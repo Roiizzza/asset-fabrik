@@ -1,0 +1,66 @@
+# Zentrale Konfiguration der Asset-Fabrik.
+nvidia:
+  chat_base_url: https://integrate.api.nvidia.com/v1
+  chat_model: nvidia/nemotron-3-ultra-550b-a55b
+  image_base_url: https://ai.api.nvidia.com/v1/genai
+  # Reihenfolge = Praeferenz. Das erste Modell, das mit deinem Key antwortet, wird genutzt.
+  # Nicht erreichbare Modelle (404 "Function not found") werden pro Lauf uebersprungen.
+  image_models:
+    - id: black-forest-labs/flux.1-schnell
+      extra: { steps: 4 }
+    - id: black-forest-labs/flux.1-dev
+      extra: { mode: base, cfg_scale: 3.5, steps: 28 }
+    - id: black-forest-labs/flux.2-klein-4b
+      extra: { steps: 4 }
+  image_size: 1024            # wird danach herunterskaliert
+  rpm_per_process: 10         # 3 parallele Jobs * 10 = 30 < 40 RPM Free-Limit
+  max_calls_per_process: 40   # harte Obergrenze pro Prozess (Schutz vor Endlosschleifen)
+  chat_max_tokens: 12000
+  chat_temperature: 0.7
+
+fallback:
+  # Wird nur genutzt, wenn OPENROUTER_API_KEY als Secret gesetzt ist.
+  openrouter_url: https://openrouter.ai/api/v1
+  openrouter_model: nvidia/nemotron-3-ultra-550b-a55b:free
+
+ideas:
+  per_run: 6
+  max_queue: 30               # keine neuen Ideen, wenn schon so viele warten
+  categories:
+    - props
+    - furniture
+    - weapons
+    - tools
+    - containers
+    - nature
+    - architecture
+    - vehicles
+    - sci-fi
+    - food
+    - decoration
+    - characters-accessories
+  styles:
+    - low-poly stylized
+    - hand-painted fantasy
+    - sci-fi hard surface
+    - cartoon chunky
+    - post-apocalyptic
+    - medieval
+    - cute pastel
+    - retro arcade
+
+build:
+  max_per_run: 8              # Matrix-Groesse pro Build-Lauf
+  max_parallel: 3
+  mesh_attempts: 3            # Versuche, das Blender-Skript zu reparieren
+  queue_attempts: 3           # Versuche pro Spec ueber mehrere Laeufe
+  max_tris: 12000
+  tris_over_budget_factor: 1.6
+  texture_size: 512
+  max_glb_mb: 4
+  preview_size: 512
+  max_assets_per_day: 24      # Schutz fuer das kostenlose Kontingent
+
+license:
+  assets: "CC0-1.0"
+  note: "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."

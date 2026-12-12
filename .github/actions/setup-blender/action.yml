@@ -1,0 +1,35 @@
+name: Setup Blender
+description: Installiert Blender (gecacht) und die noetigen Systembibliotheken.
+inputs:
+  version:
+    description: Blender-Version
+    default: "4.2.3"
+runs:
+  using: composite
+  steps:
+    - name: Blender-Cache
+      id: cache
+      uses: actions/cache@v4
+      with:
+        path: ~/blender
+        key: blender-${{ inputs.version }}-linux-x64
+    - name: Blender herunterladen
+      if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        set -euo pipefail
+        short="${INPUT_VERSION%.*}"
+        mkdir -p ~/blender
+        curl -fsSL --retry 3 "https://download.blender.org/release/Blender${short}/blender-${INPUT_VERSION}-linux-x64.tar.xz" \
+          | tar -xJ -C ~/blender --strip-components=1
+      env:
+        INPUT_VERSION: ${{ inputs.version }}
+    - name: Systembibliotheken
+      shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1
+        echo "$HOME/blender" >> "$GITHUB_PATH"
+    - name: Version pruefen
+      shell: bash
+      run: ~/blender/blender --version | head -n 1

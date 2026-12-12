@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asset-Fabrik · KI-generierte 3D-Modelle für Spiele</title>
+  <meta name="description" content="Frei downloadbare, automatisch von KI erzeugte 3D-Assets (GLB/FBX) für Godot und Unity.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div>
+        <h1>Asset-Fabrik</h1>
+        <p class="sub">3D-Modelle für Spiele, dauerhaft von KI erzeugt. Gratis für <strong>Godot</strong> &amp; <strong>Unity</strong>.</p>
+      </div>
+      <div class="stats" id="stats" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="Filter">
+      <input id="q" type="search" placeholder="Suchen: Name, Tag, Stil …" autocomplete="off">
+      <select id="sort" aria-label="Sortierung">
+        <option value="new">Neueste zuerst</option>
+        <option value="old">Älteste zuerst</option>
+        <option value="name">Name A–Z</option>
+        <option value="tris">Wenigste Dreiecke</option>
+      </select>
+    </section>
+    <div class="chips" id="chips" role="tablist" aria-label="Kategorien"></div>
+
+    <div id="selbar" class="selbar" hidden>
+      <span id="selcount"></span>
+      <button id="zipsel" class="btn primary">Auswahl als ZIP</button>
+      <button id="clearsel" class="btn">Leeren</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden></div>
+    <div class="more"><button id="more" class="btn" hidden>Mehr laden</button></div>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="license"></p>
+    <p>
+      Import: <strong>Godot 4</strong> – <code>.glb</code> ins Projekt ziehen. ·
+      <strong>Unity</strong> – <code>.fbx</code> ziehen (oder <code>.glb</code> mit dem Paket „glTFast“). ·
+      Einheit = Meter, Ursprung am Boden, mittig.
+    </p>
+    <p><a id="releases" href="#">Wochen-Pakete (Releases)</a> · <a id="repo" href="#">Quellcode &amp; Pipeline</a></p>
+  </footer>
+
+  <dialog id="dlg">
+    <button class="close" id="dlgclose" aria-label="Schließen">×</button>
+    <div class="dlg-body">
+      <div class="viewer"><img id="fallback" class="fallback" alt="" hidden><model-viewer id="mv" camera-controls auto-rotate shadow-intensity="1" exposure="1.05"
+          environment-image="neutral" interaction-prompt="none" alt="3D-Vorschau"></model-viewer></div>
+      <div class="dlg-side">
+        <h2 id="d-name"></h2>
+        <p class="meta" id="d-meta"></p>
+        <p id="d-desc"></p>
+        <div class="tags" id="d-tags"></div>
+        <div class="dl" id="d-dl"></div>
+        <details open>
+          <summary>Import-Hinweise</summary>
+          <p><strong>Godot:</strong> <code>.glb</code> in den Projektordner kopieren, es wird automatisch importiert.</p>
+          <p><strong>Unity:</strong> <code>.fbx</code> in <em>Assets/</em> ziehen. Für <code>.glb</code> das Paket <code>com.unity.cloud.gltfast</code> installieren.</p>
+        </details>
+        <details>
+          <summary>Technische Daten</summary>
+          <table class="kv" id="d-tech"></table>
+        </details>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

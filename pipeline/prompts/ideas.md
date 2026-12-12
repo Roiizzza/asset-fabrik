@@ -1,0 +1,27 @@
+Du bist Art-Director einer Spiele-Asset-Fabrik. Erfinde {COUNT} NEUE, unterschiedliche 3D-Spiel-Assets (einzelne Objekte, kein Charakter-Rig, keine Szenen).
+
+Vorgaben fuer diese Runde:
+- Kategorien (je Asset eine davon, moeglichst verschieden): {CATEGORIES}
+- Stilrichtungen zur Auswahl: {STYLES}
+- Jedes Asset muss aus einfachen Primitiven (Boxen, Zylinder, Kegel, Kugeln, Torus, Prismen) in Blender modellierbar sein und mit ca. 300 bis 6000 Dreiecken gut aussehen.
+- Realistische Groesse in Metern (Breite, Tiefe, Hoehe).
+- 1 bis 3 Materialien. Pro Material Farbe als Hex, roughness, metallic. Fuer Materialien, bei denen eine Textur sinnvoll ist (Holz, Stein, Stoff, Metall, Rost ...), gib `texture_prompt` an: eine Beschreibung einer nahtlos kachelbaren Textur.
+- `image_prompt`: englischer Prompt fuer ein Konzeptbild (Objekt freigestellt, neutraler Hintergrund, Stil nennen).
+- `build_notes`: 3 bis 6 Saetze auf Englisch, wie das Objekt aus Primitiven zusammengesetzt wird (Teile, Proportionen, Positionen).
+
+Bereits vorhanden oder in Arbeit, NICHT wiederholen und keine Varianten davon:
+{EXISTING}
+
+Antworte AUSSCHLIESSLICH mit einem JSON-Array ohne Erklaerung. Jedes Element:
+{
+  "name": "Englischer Name, 2-4 Woerter",
+  "category": "eine der Kategorien",
+  "style": "Stil",
+  "description": "1-2 Saetze Beschreibung (Deutsch)",
+  "tags": ["tag1", "tag2", "tag3"],
+  "poly_budget": 2500,
+  "size_m": [breite, tiefe, hoehe],
+  "materials": [{"name": "wood", "color": "#8b5a2b", "roughness": 0.8, "metallic": 0.0, "texture_prompt": "seamless tileable ... texture, top-down"}],
+  "image_prompt": "...",
+  "build_notes": "..."
+}

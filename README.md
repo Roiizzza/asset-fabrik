@@ -1,0 +1,76 @@
+# Asset-Fabrik
+
+Ein GitHub-Repo, das **dauerhaft 3D-Modelle für Spiele erzeugt** und auf einer Website zum Download anbietet (Godot und Unity).
+
+- **Nemotron 3 Ultra** (kostenloser NVIDIA-Endpoint) erfindet Assets und schreibt für jedes ein Blender-Skript.
+- **NVIDIA-Bild-API** (FLUX) erzeugt Konzeptbilder und kachelbare Texturen.
+- **Blender (headless in GitHub Actions)** baut daraus Modelle, rendert Vorschauen und exportiert **GLB** (Godot) und **FBX** (Unity).
+- **GitHub Pages** zeigt alles als Galerie mit 3D-Viewer, Suche, Filter, Einzel-Download und ZIP-Auswahl.
+
+## Einrichtung (einmalig, ca. 10 Minuten)
+
+1. **Repo anlegen:** Dieses Verzeichnis als **öffentliches** GitHub-Repo pushen (öffentlich = unbegrenzte Actions-Minuten und kostenloses Pages).
+2. **NVIDIA-Key:** Auf <https://build.nvidia.com> anmelden (Telefonverifizierung nötig) und einen API-Key erzeugen.
+   Im Repo unter *Settings → Secrets and variables → Actions* das Secret `NVIDIA_API_KEY` anlegen.
+   Optional: `OPENROUTER_API_KEY` als Fallback für Nemotron (nutzt die `:free`-Variante).
+3. **Pages aktivieren:** *Settings → Pages → Source: GitHub Actions*.
+4. **Workflow-Rechte:** *Settings → Actions → General → Workflow permissions: Read and write permissions*.
+5. **Probe starten:** *Actions → „0 · API-Probe" → Run workflow*. Die Tabelle zeigt, welche Modelle dein Key erreicht. Nicht erreichbare Bildmodelle werden automatisch übersprungen. Läuft gar kein Bildmodell, entstehen Modelle trotzdem, nur mit Flächenfarben statt Texturen.
+6. **Ersten Lauf auslösen:** *„1 · Ideen" → Run workflow*. Danach stößt der Ideen-Workflow den Build-Workflow selbst an.
+
+Die Seite erscheint unter `https://<dein-name>.github.io/<repo>/`.
+
+## Die Workflows
+
+| Workflow | Takt | Aufgabe |
+|---|---|---|
+| `0 · API-Probe` | manuell | Prüft Key und verfügbare Modelle |
+| `1 · Ideen` | alle 6 h | Nemotron erfindet neue Assets (Duplikatschutz, Kategorien ausgewogen) und legt sie in `queue/pending/` |
+| `2 · Bauen` | alle 3 h | **Parallele Matrix** (3 Jobs gleichzeitig, je ein Asset): Bilder, Blender-Skript, Build, QA. Danach Sammeln, Commit und Website-Deploy |
+| `3 · Wochen-Paket` | sonntags | ZIP mit allen neuen Assets als GitHub Release |
+| `Keepalive` | montags | Verhindert, dass GitHub die Zeitpläne nach 60 Tagen Inaktivität abschaltet |
+| `Website` | bei Änderungen an `docs/` | Deployt Handänderungen an der Seite |
+
+Ideen, Bauen und Veröffentlichen sind getrennt. Dadurch laufen die Asset-Jobs parallel, ein Fehler stoppt nicht die anderen, und Ideen-Läufe warten nicht auf Builds. Die Queue sind einfache JSON-Dateien im Repo, es gibt keine Datenbank.
+
+## Wie ein Asset entsteht
+
+```
+Ideen (Nemotron)  →  queue/pending/<id>.json
+   └─ Bauen (pro Asset, parallel):
+        1. FLUX: Konzeptbild + Texturen            (optional)
+        2. Nemotron schreibt build() für Blender
+        3. Sicherheitsprüfung des Skripts (AST-Allowlist, kein Netzwerk/Dateizugriff, keine Secrets in der Umgebung)
+        4. Blender: Mesh bauen, joinen, normalisieren, UV, Vorschau, GLB + FBX
+        5. QA: Dreiecksbudget, Dateigröße, gültige GLB, Vorschau nicht leer
+        6. Bei Fehlern bekommt Nemotron den Fehlertext und repariert das Skript (bis 3 Versuche)
+   └─ Sammeln: docs/assets/<id>/ + docs/catalog.json  →  Pages-Deploy
+```
+
+Fehlgeschlagene Specs werden bis zu 3 Mal in späteren Läufen neu versucht und landen danach in `queue/failed/` (mit Fehlertext).
+
+## Lokal testen
+
+```bash
+pip install -r requirements.txt bpy        # oder Blender installieren
+cd pipeline
+MOCK=1 python ideas.py --out /tmp/ideas    # Mock-Modus: kein API-Key nötig
+python queue_ops.py --src /tmp/ideas
+MOCK=1 python generate.py --id <id> --out /tmp/out
+python collect.py --artifacts /tmp/out
+python -m http.server --directory ../docs 8000
+```
+
+Mit echtem Key: `export NVIDIA_API_KEY=nvapi-...` und ohne `MOCK`.
+
+## Einstellungen (`pipeline/config.yaml`)
+
+Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config stehen Ideen pro Lauf, Kategorien und Stile, Dreiecksbudget, Texturgröße und das **Tageslimit** `max_assets_per_day` (Standard 24), das das kostenlose Kontingent schützt.
+
+## Wichtige Hinweise
+
+- **Free-Tier-Grenzen:** Der kostenlose NVIDIA-Endpoint ist ein Prototyping-Angebot mit ca. 40 Requests/Minute. Pro Asset fallen etwa 2 bis 4 Chat- und 1 bis 3 Bild-Anfragen an. Der Client drosselt auf 10 RPM pro Job (3 Jobs = 30 RPM), wiederholt bei 429 mit Backoff und stoppt bei Ausschöpfung eines Limits sauber. Ob und wann Credits oder Endpoints ablaufen, entscheidet NVIDIA. Bei einem Ausfall zeigt die Website einfach weiter die vorhandenen Modelle, und der Workflow eröffnet ein Issue.
+- **Lizenz der Assets:** `config.yaml` setzt `CC0-1.0` als Voreinstellung. Prüfe vor kommerzieller Nutzung die *NVIDIA API Trial Terms* und die Lizenz des genutzten Bildmodells. FLUX.1-schnell steht unter Apache 2.0. FLUX.1-dev ist meines Wissens nicht für kommerzielle Nutzung freigegeben. Die Reihenfolge der Bildmodelle steht in `config.yaml`, schnell zuerst.
+- **Qualität:** Die Modelle sind stilisierte Low-Poly-Assets aus Primitiven und keine fotorealistischen Meshes. Nemotron ist ein Textmodell und sieht die Ergebnisse nicht, die QA ist deshalb regelbasiert.
+- **Repo-Größe:** Ein Asset belegt ca. 50 bis 150 KB. Bei Tageslimit 24 sind das grob 1 GB pro Jahr. Die Pages-Seite darf maximal 1 GB groß sein. Wird es eng, archiviere ältere Assets als Release-ZIP und lösche sie aus `docs/assets/`.
+- **Unity und GLB:** FBX funktioniert in Unity direkt. Für GLB braucht Unity das Paket *glTFast*.

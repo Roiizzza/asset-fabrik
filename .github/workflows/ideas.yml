@@ -1,0 +1,53 @@
+name: 1 · Ideen (Nemotron)
+
+on:
+  schedule:
+    - cron: "7 */6 * * *"      # alle 6 Stunden
+  workflow_dispatch:
+    inputs:
+      count:
+        description: Anzahl neuer Ideen
+        default: "6"
+
+permissions:
+  contents: write
+  actions: write     # um den Build-Workflow anzustossen
+  issues: write
+
+jobs:
+  ideas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Ideen von Nemotron holen
+        working-directory: pipeline
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python ideas.py --out "$RUNNER_TEMP/ideas" ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
+
+      - name: In die Queue committen
+        working-directory: ${{ github.workspace }}
+        env:
+          PYTHONPATH: pipeline
+        run: |
+          chmod +x scripts/*.sh
+          scripts/push_with_retry.sh "queue: neue Asset-Ideen" python pipeline/queue_ops.py --src "$RUNNER_TEMP/ideas"
+
+      - name: Build-Workflow anstossen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml
+
+      - name: Fehler melden
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/open_issue.sh "Ideen-Workflow schlaegt fehl" "Der Ideen-Lauf ist fehlgeschlagen (API-Key, Limit oder Modell pruefen)."

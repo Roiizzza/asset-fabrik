@@ -1,0 +1,38 @@
+name: 3 · Wochen-Paket (Release)
+
+on:
+  schedule:
+    - cron: "40 20 * * 0"      # sonntags
+  workflow_dispatch:
+    inputs:
+      days:
+        description: Assets der letzten N Tage
+        default: "7"
+
+permissions:
+  contents: write
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - id: pack
+        run: python pipeline/pack_release.py --days "${{ inputs.days || 7 }}"
+      - name: Release erstellen
+        if: steps.pack.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ steps.pack.outputs.tag }}"
+          notes="${{ steps.pack.outputs.count }} neue KI-generierte 3D-Assets (GLB fuer Godot, FBX fuer Unity)."
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "${{ steps.pack.outputs.zip }}" --clobber
+          else
+            gh release create "$tag" "${{ steps.pack.outputs.zip }}" --title "Asset-Paket $tag" --notes "$notes"
+          fi

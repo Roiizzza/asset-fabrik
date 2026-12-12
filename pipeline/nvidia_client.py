@@ -1,0 +1,212 @@
+"""Duenner Client fuer die NVIDIA-API (Nemotron Chat + Bildgenerierung).
+
+- Rate-Limit pro Prozess (Free-Tier: ca. 40 RPM insgesamt)
+- Retry mit Backoff bei 429/5xx
+- Optionaler Fallback auf OpenRouter (:free) fuer Nemotron
+- MOCK=1 liefert feste Antworten fuer lokale Tests ohne API-Key
+"""
+from __future__ import annotations
+
+import base64
+import io
+import json
+import os
+import random
+import re
+import threading
+import time
+
+import requests
+from PIL import Image
+
+from common import cfg
+
+MOCK = os.environ.get("MOCK") == "1"
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+class ApiError(RuntimeError):
+    pass
+
+
+class _Limiter:
+    def __init__(self, rpm: float):
+        self.interval = 60.0 / max(rpm, 1)
+        self.lock = threading.Lock()
+        self.next_ok = 0.0
+        self.calls = 0
+
+    def wait(self, max_calls: int):
+        with self.lock:
+            if self.calls >= max_calls:
+                raise BudgetExceeded(f"API-Call-Limit pro Prozess erreicht ({max_calls})")
+            self.calls += 1
+            now = time.monotonic()
+            delay = max(0.0, self.next_ok - now)
+            self.next_ok = max(now, self.next_ok) + self.interval
+        if delay:
+            time.sleep(delay)
+
+
+_conf = cfg()
+_limiter = _Limiter(_conf["nvidia"]["rpm_per_process"])
+_dead_image_models: set[str] = set()
+
+
+def _key() -> str:
+    k = os.environ.get("NVIDIA_API_KEY", "").strip()
+    if not k:
+        raise ApiError("NVIDIA_API_KEY fehlt (GitHub Secret setzen)")
+    return k
+
+
+def _post(url: str, headers: dict, payload: dict, attempts: int = 5, timeout=(10, 420)) -> requests.Response:
+    last = None
+    for i in range(attempts):
+        _limiter.wait(_conf["nvidia"]["max_calls_per_process"])
+        try:
+            r = requests.post(url, headers=headers, json=payload, timeout=timeout)
+        except requests.RequestException as e:  # Timeout, Verbindung
+            last = f"{type(e).__name__}: {e}"
+            time.sleep(min(60, 4 * 2**i) + random.random())
+            continue
+        if r.status_code == 429 or r.status_code >= 500:
+            last = f"HTTP {r.status_code}: {r.text[:200]}"
+            retry_after = r.headers.get("Retry-After")
+            wait = float(retry_after) if retry_after and retry_after.isdigit() else min(90, 6 * 2**i)
+            time.sleep(wait + random.random())
+            continue
+        return r
+    raise ApiError(f"Anfrage nach {attempts} Versuchen fehlgeschlagen: {last}")
+
+
+# ----------------------------------------------------------------- Chat ----
+
+def _chat_once(base_url: str, key: str, model: str, messages: list[dict], max_tokens: int, temperature: float) -> str:
+    r = _post(
+        f"{base_url}/chat/completions",
+        {"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        {
+            "model": model,
+            "messages": messages,
+            "max_tokens": max_tokens,
+            "temperature": temperature,
+            "top_p": 0.95,
+            "stream": False,
+        },
+    )
+    if r.status_code != 200:
+        raise ApiError(f"Chat HTTP {r.status_code}: {r.text[:300]}")
+    choice = r.json()["choices"][0]
+    content = (choice.get("message") or {}).get("content") or ""
+    if not content.strip() and choice.get("finish_reason") == "length":
+        raise ApiError("LENGTH")  # Reasoning hat alle Tokens verbraucht
+    return content
+
+
+def chat(messages: list[dict], max_tokens: int | None = None, temperature: float | None = None) -> str:
+    if MOCK:
+        from mock_data import mock_chat
+        return mock_chat(messages)
+    n = _conf["nvidia"]
+    max_tokens = max_tokens or n["chat_max_tokens"]
+    temperature = n["chat_temperature"] if temperature is None else temperature
+    errors = []
+    try:
+        for mt in (max_tokens, min(max_tokens * 2, 60000)):
+            try:
+                text = _chat_once(n["chat_base_url"], _key(), n["chat_model"], messages, mt, temperature)
+                if text.strip():
+                    return text
+            except ApiError as e:
+                if str(e) != "LENGTH":
+                    raise
+                errors.append("Antwort leer (Token-Limit), versuche mit mehr Tokens")
+        raise ApiError("; ".join(errors) or "leere Antwort")
+    except (ApiError, KeyError, ValueError) as e:
+        orkey = os.environ.get("OPENROUTER_API_KEY", "").strip()
+        if not orkey:
+            raise
+        print(f"[nvidia_client] NVIDIA-Chat fehlgeschlagen ({e}); Fallback OpenRouter", flush=True)
+        fb = _conf["fallback"]
+        return _chat_once(fb["openrouter_url"], orkey, fb["openrouter_model"], messages, max_tokens, temperature)
+
+
+def extract_code(text: str) -> str:
+    m = re.findall(r"```(?:python|py)?\s*\n(.*?)```", text, flags=re.S)
+    return (max(m, key=len) if m else text).strip()
+
+
+def extract_json(text: str):
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
+    dec = json.JSONDecoder()
+    for m in re.finditer(r"[\[{]", text):
+        try:
+            obj, _ = dec.raw_decode(text[m.start():])
+            return obj
+        except json.JSONDecodeError:
+            continue
+    raise ValueError("Kein JSON in der Modellantwort gefunden")
+
+
+# ---------------------------------------------------------------- Bilder ---
+
+def _parse_image_response(data: dict) -> bytes | None:
+    if isinstance(data.get("artifacts"), list) and data["artifacts"]:
+        a = data["artifacts"][0]
+        if a.get("finishReason") in (None, "SUCCESS") and a.get("base64"):
+            return base64.b64decode(a["base64"])
+    if isinstance(data.get("data"), list) and data["data"]:
+        d = data["data"][0]
+        if d.get("b64_json"):
+            return base64.b64decode(d["b64_json"])
+    for k in ("image", "b64_json", "base64"):
+        if isinstance(data.get(k), str):
+            return base64.b64decode(data[k])
+    return None
+
+
+def working_image_models() -> list[str]:
+    return [m["id"] for m in _conf["nvidia"]["image_models"] if m["id"] not in _dead_image_models]
+
+
+def generate_image(prompt: str, size: int, seed: int | None = None) -> Image.Image | None:
+    """Gibt ein PIL-Bild (size x size) zurueck oder None, wenn kein Modell verfuegbar ist."""
+    if MOCK:
+        from mock_data import mock_image
+        return mock_image(prompt, size)
+    n = _conf["nvidia"]
+    seed = random.randint(0, 2**31 - 1) if seed is None else seed
+    for m in n["image_models"]:
+        mid = m["id"]
+        if mid in _dead_image_models:
+            continue
+        payload = {"prompt": prompt, "width": n["image_size"], "height": n["image_size"], "seed": seed, **m.get("extra", {})}
+        try:
+            r = _post(
+                f"{n['image_base_url']}/{mid}",
+                {"Authorization": f"Bearer {_key()}", "Accept": "application/json", "Content-Type": "application/json"},
+                payload,
+                attempts=3,
+                timeout=(10, 180),
+            )
+        except ApiError as e:
+            print(f"[nvidia_client] Bildmodell {mid}: {e}", flush=True)
+            continue
+        if r.status_code in (400, 401, 402, 403, 404, 410, 422):
+            print(f"[nvidia_client] Bildmodell {mid} nicht nutzbar (HTTP {r.status_code}): {r.text[:160]}", flush=True)
+            _dead_image_models.add(mid)
+            continue
+        if r.status_code != 200:
+            continue
+        raw = _parse_image_response(r.json())
+        if not raw:
+            print(f"[nvidia_client] Bildmodell {mid}: unbekanntes Antwortformat", flush=True)
+            _dead_image_models.add(mid)
+            continue
+        img = Image.open(io.BytesIO(raw)).convert("RGB")
+        return img.resize((size, size), Image.LANCZOS)
+    return None
