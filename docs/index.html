@@ -57,7 +57,14 @@
   <dialog id="dlg">
     <button class="close" id="dlgclose" aria-label="Schließen">×</button>
     <div class="dlg-body">
-      <div class="viewer"><img id="fallback" class="fallback" alt="" hidden><model-viewer id="mv" camera-controls auto-rotate shadow-intensity="1" exposure="1.05"
+      <div class="viewer">
+        <div class="vtabs" id="vtabs" role="tablist">
+          <button class="vtab" data-view="3d" role="tab" aria-selected="true">3D-Modell</button>
+          <button class="vtab" data-view="ref" role="tab" aria-selected="false">KI-Referenzbild</button>
+        </div>
+        <img id="refimg" class="fallback" alt="KI-Referenzbild" hidden>
+        <p id="refnote" class="refnote" hidden>Dieses Bild hat die Bild-KI als Vorlage erzeugt. Das 3D-Modell wird daraus nicht abgeleitet, sondern separat aus Beschreibung und Proportionen gebaut. Abweichungen sind normal.</p>
+        <img id="fallback" class="fallback" alt="" hidden><model-viewer id="mv" camera-controls auto-rotate shadow-intensity="1" exposure="1.05"
           environment-image="neutral" interaction-prompt="none" alt="3D-Vorschau"></model-viewer></div>
       <div class="dlg-side">
         <h2 id="d-name"></h2>

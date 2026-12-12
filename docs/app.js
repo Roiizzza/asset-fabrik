@@ -77,6 +77,7 @@
       <article class="card" data-id="${esc(a.id)}">
         <input class="pick" type="checkbox" aria-label="Auswählen" ${state.sel.has(a.id) ? "checked" : ""}>
         ${isNew(a) ? '<span class="badge">neu</span>' : ""}
+        ${a.files.concept ? '<span class="ref" title="Mit KI-Referenzbild">Ref</span>' : ""}
         <div class="thumb"><img loading="lazy" src="${esc(a.files.preview)}" alt="${esc(a.name)}"></div>
         <div class="info"><h3>${esc(a.name)}</h3>
           <div class="row"><span>${esc(a.category)}</span><span>${(a.tris || 0).toLocaleString("de-DE")} Tris</span></div>
@@ -100,6 +101,16 @@
   }
 
   /* ---------- Detailansicht ---------- */
+  function setView(view) {
+    const showRef = view === "ref";
+    document.querySelectorAll(".vtab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view)));
+    $("refimg").hidden = !showRef;
+    $("refnote").hidden = !showRef;
+    const hasViewer = !!customElements.get("model-viewer");
+    $("mv").hidden = showRef || !hasViewer;
+    $("fallback").hidden = showRef || hasViewer;
+  }
+
   function openAsset(id) {
     const a = state.all.find((x) => x.id === id);
     if (!a) return;
@@ -114,6 +125,11 @@
     mv.hidden = !hasViewer;
     if (!hasViewer) fb.src = a.files.preview;
     mv.setAttribute("src", a.files.glb);
+    const refTab = document.querySelector('.vtab[data-view="ref"]');
+    refTab.hidden = !a.files.concept;          // Tab nur, wenn es ein Referenzbild gibt
+    $("vtabs").hidden = !a.files.concept;
+    if (a.files.concept) $("refimg").src = a.files.concept;
+    setView("3d");
     mv.setAttribute("poster", a.files.preview);
     const f = a.files, b = a.bytes || {};
     $("d-dl").innerHTML = [
@@ -181,6 +197,7 @@
   });
   $("clearsel").addEventListener("click", () => { state.sel.clear(); render(); });
   $("zipsel").addEventListener("click", zipSelection);
+  $("vtabs").addEventListener("click", (e) => { const b = e.target.closest(".vtab"); if (b) setView(b.dataset.view); });
   $("dlgclose").addEventListener("click", () => $("dlg").close());
   $("dlg").addEventListener("click", (e) => { if (e.target === $("dlg")) $("dlg").close(); });
   $("dlg").addEventListener("close", () => { history.replaceState(null, "", location.pathname); $("mv").removeAttribute("src"); });
