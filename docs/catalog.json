@@ -1,1 +1,202 @@
-{"generated": null, "count": 0, "categories": {}, "assets": []}
+{
+  "generated": "2026-12-12T21:32:59Z",
+  "count": 5,
+  "categories": {
+    "weapons": 1,
+    "characters-accessories": 1,
+    "nature": 1,
+    "containers": 1,
+    "tools": 1
+  },
+  "license": {
+    "assets": "CC0-1.0",
+    "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
+  },
+  "assets": [
+    {
+      "id": "runic-warhammer",
+      "name": "Runic Warhammer",
+      "category": "weapons",
+      "style": "hand-painted fantasy",
+      "description": "Ein schwerer Zweihandhammer mit einem quadratischen, runenverzierten Kopf und einem gewickelten Ledergriff am hölzernen Stiel.",
+      "tags": [
+        "hammer",
+        "two-handed",
+        "runic",
+        "fantasy"
+      ],
+      "tris": 980,
+      "dims": [
+        0.26,
+        0.16,
+        1.1
+      ],
+      "created": "2026-12-12T21:21:31Z",
+      "method": "script",
+      "materials": [
+        "metal_head",
+        "wood_shaft",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/runic-warhammer/model.glb",
+        "preview": "assets/runic-warhammer/preview.webp",
+        "script": "assets/runic-warhammer/script.py",
+        "fbx": "assets/runic-warhammer/model.fbx",
+        "concept": "assets/runic-warhammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 116168,
+        "model.fbx": 547452
+      }
+    },
+    {
+      "id": "holographic-wing-charm",
+      "name": "Holographic Wing Charm",
+      "category": "characters-accessories",
+      "style": "sci-fi hard surface",
+      "description": "Ein schwebender, durchsichtiger Flügel-Anhänger mit geometrischer Gitterstruktur, der an Rucksätzen oder Gürteln magnetisch haftet.",
+      "tags": [
+        "charm",
+        "wings",
+        "hologram",
+        "accessory",
+        "sci-fi"
+      ],
+      "tris": 152,
+      "dims": [
+        0.12,
+        0.05,
+        0.1
+      ],
+      "created": "2026-12-12T21:14:31Z",
+      "method": "script",
+      "materials": [
+        "hardlight_frame",
+        "projector_base"
+      ],
+      "files": {
+        "glb": "assets/holographic-wing-charm/model.glb",
+        "preview": "assets/holographic-wing-charm/preview.webp",
+        "script": "assets/holographic-wing-charm/script.py",
+        "fbx": "assets/holographic-wing-charm/model.fbx",
+        "concept": "assets/holographic-wing-charm/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 81412,
+        "model.fbx": 471356
+      }
+    },
+    {
+      "id": "gnarled-bonsai-tree",
+      "name": "Gnarled Bonsai Tree",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "description": "Ein kleiner, windgezauster Bonsai mit verdrehten Ästen und einem dichten, wolkenartigen Laubdach auf einem flachen Steinsockel.",
+      "tags": [
+        "bonsai",
+        "tree",
+        "fantasy",
+        "decorative"
+      ],
+      "tris": 528,
+      "dims": [
+        0.35,
+        0.35,
+        0.492
+      ],
+      "created": "2026-12-12T21:13:11Z",
+      "method": "script",
+      "materials": [
+        "bark",
+        "foliage",
+        "stone_base"
+      ],
+      "files": {
+        "glb": "assets/gnarled-bonsai-tree/model.glb",
+        "preview": "assets/gnarled-bonsai-tree/preview.webp",
+        "script": "assets/gnarled-bonsai-tree/script.py",
+        "fbx": "assets/gnarled-bonsai-tree/model.fbx",
+        "concept": "assets/gnarled-bonsai-tree/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 184952,
+        "model.fbx": 1415324
+      }
+    },
+    {
+      "id": "hexagonal-sample-crate",
+      "name": "Hexagonal Sample Crate",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "description": "Eine sechseckige Transportkiste aus Verbundwerkstoff mit versenkbarem Griff, Datenport und magnetischen Verriegelungen an den Kanten.",
+      "tags": [
+        "crate",
+        "hexagon",
+        "sci-fi",
+        "storage"
+      ],
+      "tris": 1652,
+      "dims": [
+        0.485,
+        0.46,
+        0.45
+      ],
+      "created": "2026-12-12T21:11:51Z",
+      "method": "script",
+      "materials": [
+        "composite_shell",
+        "trim_lights",
+        "handle_grip"
+      ],
+      "files": {
+        "glb": "assets/hexagonal-sample-crate/model.glb",
+        "preview": "assets/hexagonal-sample-crate/preview.webp",
+        "script": "assets/hexagonal-sample-crate/script.py",
+        "fbx": "assets/hexagonal-sample-crate/model.fbx",
+        "concept": "assets/hexagonal-sample-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 218760,
+        "model.fbx": 1075820
+      }
+    },
+    {
+      "id": "alchemist-bellows",
+      "name": "Alchemist Bellows",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein großzügig proportionierter Blasebalg mit dicken Holzplatten, genietetem Lederbalg und einem massiven Metallauslassrohr.",
+      "tags": [
+        "bellows",
+        "alchemy",
+        "crafting",
+        "cartoon"
+      ],
+      "tris": 844,
+      "dims": [
+        0.412,
+        0.287,
+        0.365
+      ],
+      "created": "2026-12-12T21:09:54Z",
+      "method": "script",
+      "materials": [
+        "wood_plates",
+        "leather_bag",
+        "metal_nozzle"
+      ],
+      "files": {
+        "glb": "assets/alchemist-bellows/model.glb",
+        "preview": "assets/alchemist-bellows/preview.webp",
+        "script": "assets/alchemist-bellows/script.py",
+        "fbx": "assets/alchemist-bellows/model.fbx",
+        "concept": "assets/alchemist-bellows/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 166524,
+        "model.fbx": 1025388
+      }
+    }
+  ]
+}

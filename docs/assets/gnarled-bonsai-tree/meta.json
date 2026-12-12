@@ -1,0 +1,71 @@
+{
+  "id": "gnarled-bonsai-tree",
+  "name": "Gnarled Bonsai Tree",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein kleiner, windgezauster Bonsai mit verdrehten Ästen und einem dichten, wolkenartigen Laubdach auf einem flachen Steinsockel.",
+  "tags": [
+    "bonsai",
+    "tree",
+    "fantasy",
+    "decorative"
+  ],
+  "size_m": [
+    0.35,
+    0.35,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "bark",
+      "color": "#4a3728",
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "name": "foliage",
+      "color": "#2d5a27",
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "name": "stone_base",
+      "color": "#7a7a7a",
+      "roughness": 0.95,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-12T21:13:11Z",
+  "tris": 528,
+  "verts": 282,
+  "dims": [
+    0.35,
+    0.35,
+    0.492
+  ],
+  "poly_budget": 1800,
+  "attempts": 1,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein handgezeichneter, niedrig-polygoneller Bonsai-Baum mit einer runden, wolkenartigen Krone auf einem flachen Steinsockel.",
+    "problems": [
+      "Stamm: Die Äste stecken an den Gabelungen ineinander oder überschneiden sich unschön; die Meshes sollten sauber getrennt oder verbunden werden.",
+      "Krone: Der Übergang von der Blattmasse zum Stamm ist abrupt und wirkt wie ein einfaches Aufsetzen statt eines organischen Ansatzes."
+    ]
+  },
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 184952,
+    "model.fbx": 1415324
+  }
+}

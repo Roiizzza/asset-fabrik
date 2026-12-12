@@ -42,5 +42,6 @@
   "image_prompt": "Concept art of a cute pastel mini arcade cabinet, chibi proportions, rounded corners, pastel pink body, pastel blue curved screen glass, yellow joystick ball and buttons, isolated on neutral grey background, soft studio lighting, orthographic front view.",
   "build_notes": "Main cabinet is a single box with a large bevel modifier for rounded edges. The screen area is a separate box inset on the front face, scaled to follow the cabinet curvature. The marquee top is a thin box extruded upwards. Joystick base is a flat cylinder on the control panel; the stick is a thin cylinder topped with a sphere. Buttons are 3 small cylinders (low height) duplicated. All corners use Bevel modifier for the chunky cute look. Pivot at bottom center.",
   "created": "2026-12-12T20:55:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "Visuelle Pruefung (Score 2/10, du siehst aus wie: Ein klobiger, pastellfarbener Quader mit einer Bildschirmaussparung, der eher an einen Safe denn an einen Arcade-Automaten erinnert.). Probleme: Fehlender Joystick und drei Buttons: Essenziale Bedienelemente fehlen komplett oder sind nicht erkennbar.; Bildschirm nicht gewölbt: Der Screen-Bereich ist flach und eckig statt im geplanten Chibi-Stil rundlich.; Falsch platzierte Teile: Das schwarze Rechteck unten rechts wirkt wie ein losgelöstes Element ohne Kontext."
 }
