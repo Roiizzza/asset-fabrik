@@ -26,11 +26,14 @@ def parse_args():
     argv = sys.argv
     argv = argv[argv.index("--") + 1:] if "--" in argv else argv[1:]
     ap = argparse.ArgumentParser()
-    ap.add_argument("--script", required=True)
+    ap.add_argument("--script", default=None)
     ap.add_argument("--spec", required=True)
     ap.add_argument("--texdir", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--preview-size", type=int, default=512)
+    ap.add_argument("--import-glb", default=None, help="TRELLIS-Modell importieren statt Skript auszufuehren")
+    ap.add_argument("--target-tris", type=int, default=10000)
+    ap.add_argument("--texture-max", type=int, default=1024)
     return ap.parse_args(argv)
 
 
@@ -202,7 +205,7 @@ def collect_and_join():
     return obj
 
 
-def normalize(obj, target_size):
+def normalize(obj, target_size, force=False):
     me = obj.data
     xs = [v.co.x for v in me.vertices]
     ys = [v.co.y for v in me.vertices]
@@ -212,7 +215,9 @@ def normalize(obj, target_size):
         raise ScriptProblem(f"Degeneriertes Objekt, Abmessungen {dims}")
     # Hoehe an Zielhoehe angleichen, wenn sie um mehr als 15 % abweicht (max. Faktor 0.2..5)
     s = 1.0
-    if abs(dims[2] - target_size[2]) / target_size[2] > 0.15:
+    if force:
+        s = max(0.01, min(100.0, target_size[2] / dims[2]))
+    elif abs(dims[2] - target_size[2]) / target_size[2] > 0.15:
         s = max(0.2, min(5.0, target_size[2] / dims[2]))
     cx, cy, cz = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2, min(zs)
     me.transform(Matrix.Scale(s, 4) @ Matrix.Translation((-cx, -cy, -cz)))
@@ -236,6 +241,13 @@ def box_uv(obj, dims):
             loop[layer].uv = (u * scale, v * scale)
     bm.to_mesh(obj.data)
     bm.free()
+
+
+def shrink_textures(max_px):
+    for img in bpy.data.images:
+        if img.size[0] > max_px or img.size[1] > max_px:
+            k = max_px / max(img.size)
+            img.scale(max(1, int(img.size[0] * k)), max(1, int(img.size[1] * k)))
 
 
 def tri_count(obj):
@@ -318,28 +330,46 @@ def main():
     result_path = os.path.join(args.out, "result.json")
     try:
         spec = json.load(open(args.spec, encoding="utf-8"))
-        code = open(args.script, encoding="utf-8").read()
         bpy.ops.wm.read_factory_settings(use_empty=True)
         random.seed(spec["id"])
-        Ctx.mats = make_materials(spec, args.texdir)
-        Ctx.first_mat = next(iter(Ctx.mats.values()))
-
-        ns = dict(HELPERS)
-        ns.update(bpy=bpy, bmesh=bmesh, math=math, random=random, Vector=Vector, SPEC=spec, __name__="asset_script")
-        try:
-            exec(compile(code, "asset_script.py", "exec"), ns)
-            if "build" not in ns:
-                raise ScriptProblem("Skript definiert keine Funktion build()")
-            ns["build"]()
-        except ScriptProblem:
-            raise
-        except Exception as e:  # noqa: BLE001  Fehler im Modell-Code
-            raise ScriptProblem(f"{type(e).__name__}: {e}") from e
-
-        obj = collect_and_join()
-        dims = normalize(obj, spec["size_m"])
-        box_uv(obj, dims)
-        tris = tri_count(obj)
+        if args.import_glb:
+            # --- Weg A: TRELLIS-Modell importieren, vereinfachen, normalisieren
+            default = bpy.data.materials.new("default")
+            default.use_nodes = True
+            Ctx.mats, Ctx.first_mat = {}, default
+            try:
+                bpy.ops.import_scene.gltf(filepath=args.import_glb)
+            except Exception as e:  # noqa: BLE001
+                raise ScriptProblem(f"GLB-Import fehlgeschlagen: {e}") from e
+            obj = collect_and_join()
+            raw_tris = tri_count(obj)
+            if raw_tris > args.target_tris:
+                m = obj.modifiers.new("Decimate", "DECIMATE")
+                m.ratio = max(0.01, args.target_tris / raw_tris)
+                obj = collect_and_join()
+            dims = normalize(obj, spec["size_m"], force=True)
+            shrink_textures(args.texture_max)
+            tris = tri_count(obj)
+        else:
+            # --- Weg B: vom Modell geschriebenes Blender-Skript ausfuehren
+            code = open(args.script, encoding="utf-8").read()
+            Ctx.mats = make_materials(spec, args.texdir)
+            Ctx.first_mat = next(iter(Ctx.mats.values()))
+            ns = dict(HELPERS)
+            ns.update(bpy=bpy, bmesh=bmesh, math=math, random=random, Vector=Vector, SPEC=spec, __name__="asset_script")
+            try:
+                exec(compile(code, "asset_script.py", "exec"), ns)
+                if "build" not in ns:
+                    raise ScriptProblem("Skript definiert keine Funktion build()")
+                ns["build"]()
+            except ScriptProblem:
+                raise
+            except Exception as e:  # noqa: BLE001  Fehler im Modell-Code
+                raise ScriptProblem(f"{type(e).__name__}: {e}") from e
+            obj = collect_and_join()
+            dims = normalize(obj, spec["size_m"])
+            box_uv(obj, dims)
+            tris = tri_count(obj)
         render_preview(obj, dims, os.path.join(args.out, "preview.png"), args.preview_size)
         fbx_ok = export_all(obj, args.out)
         json.dump({"ok": True, "tris": tris, "verts": len(obj.data.vertices), "dims": [round(d, 3) for d in dims],

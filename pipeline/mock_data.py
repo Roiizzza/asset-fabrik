@@ -65,3 +65,32 @@ def mock_image(prompt: str, size: int) -> Image.Image:
         d.rectangle([x, y, x + rnd.randint(10, 80), y + rnd.randint(4, 30)],
                     fill=(rnd.randint(40, 220), rnd.randint(40, 220), rnd.randint(40, 220)))
     return im
+
+
+def mock_trellis(img):
+    """Minimales, gueltiges GLB (Wuerfel mit abgeschraegter Spitze) fuer Tests ohne API."""
+    import os
+    import struct
+    if os.environ.get("MOCK_TRELLIS_FAIL") == "1":
+        return None, "Mock: simulierter Ausfall"
+    v = [(-1, -1, -1), (1, -1, -1), (1, 1, -1), (-1, 1, -1), (-1, -1, 1), (1, -1, 1), (1, 1, 1), (-1, 1, 1), (0, 0, 2.2)]
+    idx = [0, 2, 1, 0, 3, 2, 0, 1, 5, 0, 5, 4, 1, 2, 6, 1, 6, 5, 2, 3, 7, 2, 7, 6, 3, 0, 4, 3, 4, 7, 4, 5, 8, 5, 6, 8, 6, 7, 8, 7, 4, 8]
+    pos = b"".join(struct.pack("<fff", *p) for p in v)
+    ind = b"".join(struct.pack("<H", i) for i in idx)
+    ind += b"\x00" * ((4 - len(ind) % 4) % 4)
+    buf = pos + ind
+    j = {"asset": {"version": "2.0"}, "scene": 0, "scenes": [{"nodes": [0]}], "nodes": [{"mesh": 0}],
+         "meshes": [{"primitives": [{"attributes": {"POSITION": 0}, "indices": 1, "material": 0}]}],
+         "materials": [{"pbrMetallicRoughness": {"baseColorFactor": [0.2, 0.6, 0.9, 1], "metallicFactor": 0, "roughnessFactor": 0.8}}],
+         "buffers": [{"byteLength": len(buf)}],
+         "bufferViews": [{"buffer": 0, "byteOffset": 0, "byteLength": len(pos), "target": 34962},
+                         {"buffer": 0, "byteOffset": len(pos), "byteLength": len(idx) * 2, "target": 34963}],
+         "accessors": [{"bufferView": 0, "componentType": 5126, "count": len(v), "type": "VEC3",
+                        "min": [-1, -1, -1], "max": [1, 1, 2.2]},
+                       {"bufferView": 1, "componentType": 5123, "count": len(idx), "type": "SCALAR"}]}
+    js = json.dumps(j).encode()
+    js += b" " * ((4 - len(js) % 4) % 4)
+    total = 12 + 8 + len(js) + 8 + len(buf)
+    glb = (b"glTF" + struct.pack("<II", 2, total) + struct.pack("<II", len(js), 0x4E4F534A) + js
+           + struct.pack("<II", len(buf), 0x004E4942) + buf)
+    return glb, f"Mock-GLB ({len(glb)} Bytes)"

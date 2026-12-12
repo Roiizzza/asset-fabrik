@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import sys
+import time
 
 import requests
 
@@ -46,6 +47,19 @@ def main() -> int:
             rows.append((m["id"], "image", r.status_code, note))
         except Exception as e:  # noqa: BLE001
             rows.append((m["id"], "image", "ERR", str(e)[:100]))
+
+    # TRELLIS: Bild erzeugen und daraus ein 3D-Modell anfordern
+    try:
+        from nvidia_client import generate_image, trellis_request
+        img = generate_image("a small wooden stool, game asset, three-quarter view, isolated on plain white background", 512)
+        if img is None:
+            rows.append(("microsoft/trellis", "image-to-3d", "-", "uebersprungen: kein Referenzbild erzeugbar"))
+        else:
+            t0 = time.time()
+            glb, note = trellis_request(img)
+            rows.append(("microsoft/trellis", "image-to-3d", 200 if glb else "FEHLER", f"{note} ({time.time() - t0:.0f} s)"))
+    except Exception as e:  # noqa: BLE001
+        rows.append(("microsoft/trellis", "image-to-3d", "ERR", str(e)[:120]))
 
     md = ["| Modell | Typ | HTTP | Hinweis |", "|---|---|---|---|"]
     md += [f"| `{a}` | {b} | {c} | {d} |" for a, b, c, d in rows]

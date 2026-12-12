@@ -19,7 +19,7 @@ from PIL import Image
 
 from common import PIPELINE, QUEUE_PENDING, cfg, now_iso, read_json, write_json
 import nvidia_client
-from nvidia_client import BudgetExceeded, chat, extract_code, generate_image, working_image_models
+from nvidia_client import BudgetExceeded, chat, extract_code, generate_image, generate_trellis, working_image_models
 from review import review_preview
 from qa import check_outputs, check_script
 
@@ -37,14 +37,17 @@ def blender_cmd() -> list[str]:
     return [sys.executable, str(PIPELINE / "blender_build.py"), "--"]
 
 
-def run_blender(script: Path, spec_path: Path, texdir: Path, work: Path, preview_size: int) -> dict:
+def run_blender(script: Path | None, spec_path: Path, texdir: Path, work: Path, preview_size: int, extra: list[str] | None = None) -> dict:
     env = {k: v for k, v in os.environ.items() if k not in SECRET_ENV}
     work.mkdir(parents=True, exist_ok=True)
     for f in work.glob("*"):
         if f.is_file():
             f.unlink()
-    cmd = blender_cmd() + ["--script", str(script), "--spec", str(spec_path), "--texdir", str(texdir),
-                           "--out", str(work), "--preview-size", str(preview_size)]
+    cmd = blender_cmd() + ["--spec", str(spec_path), "--texdir", str(texdir), "--out", str(work),
+                           "--preview-size", str(preview_size)]
+    if script:
+        cmd += ["--script", str(script)]
+    cmd += extra or []
     try:
         proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=600)
     except subprocess.TimeoutExpired:
@@ -62,7 +65,8 @@ def make_images(spec: dict, conf: dict, outdir: Path, texdir: Path) -> dict:
     """Konzeptbild + Texturen. Alles optional: ohne Bild-API entstehen Modelle mit Flaechenfarben."""
     info = {"concept": False, "textures": [], "image_model": None}
     texdir.mkdir(parents=True, exist_ok=True)
-    concept = generate_image(f"{spec['image_prompt']}, single object centered, isolated on plain neutral background, "
+    concept = generate_image(f"{spec['image_prompt']}, single object, three-quarter view, centered, entire object visible, "
+                             f"isolated on a plain pure white background, soft even lighting, no shadow, no text, "
                              f"3D game asset concept art, {spec['style']}", 768)
     if concept:
         concept.save(outdir / "concept.webp", quality=82)
@@ -92,6 +96,74 @@ def png_to_webp(src: Path, dst: Path):
     Image.open(src).convert("RGBA").save(dst, quality=85, method=6)
 
 
+def accept(build: Path, res: dict, spec: dict, conf: dict, outdir: Path, images: dict, method: str,
+           attempt: int, mesh_model: str | None, code: str | None, qa_spec: dict | None = None) -> tuple[bool, str]:
+    """QA + visuelle Pruefung + Ablegen der Dateien. Gibt (ok, Fehlertext) zurueck."""
+    png_to_webp(build / "preview.png", build / "preview.webp")
+    problems = check_outputs(build, qa_spec or spec, res, conf)
+    if problems:
+        return False, "Qualitaetspruefung: " + "; ".join(problems)
+
+    rv = None
+    if conf["review"]["enabled"]:
+        rv = review_preview(build / "preview.png", spec)
+        if rv:
+            print(f"[{spec['id']}] Review: {rv}", flush=True)
+            need = (conf["review"]["min_score"] if attempt < conf["build"]["mesh_attempts"]
+                    else conf["review"]["last_attempt_min_score"])
+            if method == "trellis":
+                need = conf["review"]["last_attempt_min_score"]
+            if rv["score"] < need:
+                return False, (f"Visuelle Pruefung (Score {rv['score']}/10, du siehst aus wie: {rv['looks_like']}). "
+                               "Probleme: " + "; ".join(rv["problems"] or ["Objekt nicht erkennbar"]))
+
+    for name in ("model.glb", "model.fbx", "preview.webp"):
+        if (build / name).exists():
+            shutil.copy(build / name, outdir / name)
+    if code:
+        (outdir / "script.py").write_text(code, encoding="utf-8")
+    meta = {
+        **{k: spec[k] for k in ("id", "name", "category", "style", "description", "tags", "size_m", "materials")},
+        "created": now_iso(),
+        "method": method,
+        "tris": res["tris"], "verts": res["verts"], "dims": res["dims"],
+        "poly_budget": spec["poly_budget"],
+        "attempts": attempt,
+        "models": {"llm": mesh_model, "image": images["image_model"],
+                   "image_to_3d": "microsoft/trellis" if method == "trellis" else None},
+        "review": rv,
+        "files": {
+            "glb": "model.glb", "preview": "preview.webp",
+            **({"script": "script.py"} if code else {}),
+            **({"fbx": "model.fbx"} if (outdir / "model.fbx").exists() else {}),
+            **({"concept": "concept.webp"} if images["concept"] else {}),
+        },
+        "bytes": {n: (outdir / n).stat().st_size for n in ("model.glb", "model.fbx") if (outdir / n).exists()},
+    }
+    write_json(outdir / "meta.json", meta)
+    return True, ""
+
+
+def try_trellis(spec: dict, conf: dict, outdir: Path, work: Path, spec_path: Path, texdir: Path, images: dict) -> tuple[bool, str]:
+    """Weg A: Referenzbild -> TRELLIS -> Blender (Import, Decimate, Normalisieren, Export)."""
+    t = conf["trellis"]
+    if not t["enabled"] or not images["concept"]:
+        return False, "TRELLIS nicht aktiv oder kein Referenzbild"
+    img = Image.open(outdir / "concept.webp").convert("RGB")
+    glb = generate_trellis(img)
+    if not glb:
+        return False, "TRELLIS lieferte kein Modell"
+    raw = work / "trellis_raw.glb"
+    raw.write_bytes(glb)
+    res = run_blender(None, spec_path, texdir, work / "build_t", conf["build"]["preview_size"],
+                      ["--import-glb", str(raw), "--target-tris", str(t["target_tris"]), "--texture-max", str(t["texture_max"])])
+    if not res.get("ok"):
+        return False, f"TRELLIS-Import: {res.get('error', '')[:300]}"
+    qa_spec = {**spec, "poly_budget": t["target_tris"]}
+    ok, err = accept(work / "build_t", res, spec, conf, outdir, images, "trellis", 1, None, None, qa_spec)
+    return ok, err
+
+
 def process(spec_id: str, out_root: Path) -> dict:
     conf = cfg()
     spec = read_json(QUEUE_PENDING / f"{spec_id}.json")
@@ -110,6 +182,19 @@ def process(spec_id: str, out_root: Path) -> dict:
         images = make_images(spec, conf, outdir, texdir)
         print(f"[{spec_id}] Bilder: {images}", flush=True)
 
+        # ---- Weg A: Image-to-3D mit TRELLIS (nutzt das Referenzbild wirklich)
+        ok, err = try_trellis(spec, conf, outdir, work, spec_path, texdir, images)
+        if ok:
+            status = {"ok": True, "id": spec_id, "method": "trellis"}
+            write_json(outdir / "status.json", status)
+            print(f"[{spec_id}] Ergebnis: {status}", flush=True)
+            shutil.rmtree(work, ignore_errors=True)
+            return status
+        print(f"[{spec_id}] TRELLIS-Weg nicht erfolgreich ({err}) -> Blender-Skript-Weg", flush=True)
+        for n in ("model.glb", "model.fbx", "preview.webp"):
+            (outdir / n).unlink(missing_ok=True)
+
+        # ---- Weg B: Blender-Skript vom Sprachmodell
         prompt = (PIPELINE / "prompts" / "meshscript.md").read_text(encoding="utf-8").replace("{SPEC}", spec_for_prompt(spec))
         messages = [{"role": "user", "content": prompt}]
         code, last_error, mesh_model = "", "", None
@@ -121,8 +206,8 @@ def process(spec_id: str, out_root: Path) -> dict:
                 fix = (fix.replace("{NAME}", spec["name"]).replace("{ERROR}", last_error[-2500:]).replace("{CODE}", code)
                        .replace("{BUDGET}", str(spec["poly_budget"])).replace("{SIZE}", str(spec["size_m"])))
                 code = extract_code(chat([{"role": "user", "content": fix}], task="mesh"))
-
             mesh_model = nvidia_client.LAST_MODEL
+
             problems = check_script(code)
             if problems:
                 last_error = "Statische Pruefung: " + "; ".join(problems)
@@ -139,49 +224,12 @@ def process(spec_id: str, out_root: Path) -> dict:
                 print(f"[{spec_id}] Versuch {attempt}: Blender-Fehler: {last_error[:300]}", flush=True)
                 continue
 
-            build = work / "build"
-            png_to_webp(build / "preview.png", build / "preview.webp")
-            problems = check_outputs(build, spec, res, conf)
-            if problems:
-                last_error = "Qualitaetspruefung: " + "; ".join(problems)
-                print(f"[{spec_id}] Versuch {attempt}: {last_error}", flush=True)
-                continue
-
-            rv = None
-            if conf["review"]["enabled"]:
-                rv = review_preview(build / "preview.png", spec)
-                if rv:
-                    print(f"[{spec_id}] Review: {rv}", flush=True)
-                    need = (conf["review"]["min_score"] if attempt < conf["build"]["mesh_attempts"]
-                            else conf["review"]["last_attempt_min_score"])
-                    if rv["score"] < need:
-                        last_error = (f"Visuelle Pruefung (Score {rv['score']}/10, du siehst aus wie: {rv['looks_like']}). "
-                                      f"Probleme: " + "; ".join(rv["problems"] or ["Objekt nicht erkennbar"]))
-                        print(f"[{spec_id}] Versuch {attempt}: {last_error}", flush=True)
-                        continue
-
-            for name in ("model.glb", "model.fbx", "preview.webp"):
-                if (build / name).exists():
-                    shutil.copy(build / name, outdir / name)
-            shutil.copy(script, outdir / "script.py")
-            meta = {
-                **{k: spec[k] for k in ("id", "name", "category", "style", "description", "tags", "size_m", "materials")},
-                "created": now_iso(),
-                "tris": res["tris"], "verts": res["verts"], "dims": res["dims"],
-                "poly_budget": spec["poly_budget"],
-                "attempts": attempt,
-                "models": {"llm": mesh_model, "image": images["image_model"]},
-                "review": rv,
-                "files": {
-                    "glb": "model.glb", "preview": "preview.webp", "script": "script.py",
-                    **({"fbx": "model.fbx"} if (outdir / "model.fbx").exists() else {}),
-                    **({"concept": "concept.webp"} if images["concept"] else {}),
-                },
-                "bytes": {n: (outdir / n).stat().st_size for n in ("model.glb", "model.fbx") if (outdir / n).exists()},
-            }
-            write_json(outdir / "meta.json", meta)
-            status = {"ok": True, "id": spec_id, "attempts": attempt}
-            break
+            ok, err = accept(work / "build", res, spec, conf, outdir, images, "script", attempt, mesh_model, code)
+            if ok:
+                status = {"ok": True, "id": spec_id, "method": "script", "attempts": attempt}
+                break
+            last_error = err
+            print(f"[{spec_id}] Versuch {attempt}: {last_error}", flush=True)
         else:
             status = {"ok": False, "id": spec_id, "error": last_error[-800:]}
     except BudgetExceeded as e:

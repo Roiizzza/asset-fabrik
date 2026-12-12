@@ -34,6 +34,11 @@ Die Seite erscheint unter `https://<dein-name>.github.io/<repo>/`.
 
 Ideen, Bauen und Veröffentlichen sind getrennt. Dadurch laufen die Asset-Jobs parallel, ein Fehler stoppt nicht die anderen, und Ideen-Läufe warten nicht auf Builds. Die Queue sind einfache JSON-Dateien im Repo, es gibt keine Datenbank.
 
+## Image-to-3D mit TRELLIS
+
+Zuerst erzeugt FLUX.2-klein ein freigestelltes Referenzbild. Dieses geht an **Microsoft TRELLIS** (gehostet bei NVIDIA), das daraus ein texturiertes 3D-Modell macht. Blender importiert es, vereinfacht es auf ca. 10.000 Dreiecke, skaliert es auf die Zielgröße und exportiert GLB und FBX. Danach folgen dieselbe QA und Bildprüfung wie sonst.
+Ist TRELLIS nicht erreichbar, zu langsam oder liefert ein schlechtes Ergebnis, baut die Pipeline das Asset automatisch wie bisher per Blender-Skript. Abschalten: `trellis.enabled: false` in `pipeline/config.yaml`. Der Probe-Workflow testet TRELLIS mit.
+
 ## Wie ein Asset entsteht
 
 ```

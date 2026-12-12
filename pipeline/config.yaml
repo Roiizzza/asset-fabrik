@@ -21,6 +21,19 @@ nvidia:
   chat_max_tokens: 12000
   chat_temperature: 0.7
 
+trellis:
+  # Image-to-3D: das KI-Referenzbild wird von Microsoft TRELLIS (gehostet bei NVIDIA) in ein texturiertes 3D-Modell
+  # verwandelt. Schlaegt das fehl (Ausfall, Limit, schlechte Qualitaet), baut die Pipeline wie bisher per Blender-Skript.
+  enabled: true
+  url: https://ai.api.nvidia.com/v1/genai/microsoft/trellis
+  status_url: https://api.nvcf.nvidia.com/v2/nvcf/pexec/status
+  mode: image
+  extra: { slat_cfg_scale: 3, ss_cfg_scale: 7.5, slat_sampling_steps: 25, ss_sampling_steps: 25 }
+  input_size: 512             # NVCF erlaubt nur kleine Inline-Bilder (~180 KB), daher JPEG 512
+  timeout_s: 300
+  target_tris: 10000          # Ziel nach dem automatischen Vereinfachen (Decimate)
+  texture_max: 1024
+
 fallback:
   # Wird nur genutzt, wenn OPENROUTER_API_KEY als Secret gesetzt ist.
   openrouter_url: https://openrouter.ai/api/v1

@@ -217,6 +217,68 @@ def image_payload(model: dict, prompt: str, seed: int | None = None) -> dict:
     return payload
 
 
+def _heal_payload(payload: dict, resp) -> bool:
+    """Entfernt Felder, die die API mit 422/extra_forbidden ablehnt. True, wenn etwas geaendert wurde."""
+    try:
+        detail = resp.json().get("detail", [])
+    except ValueError:
+        return False
+    changed = False
+    for d in detail if isinstance(detail, list) else []:
+        if d.get("type") == "extra_forbidden" and d.get("loc") and d["loc"][-1] in payload:
+            payload.pop(d["loc"][-1])
+            changed = True
+    return changed
+
+
+def trellis_request(img: Image.Image, seed: int | None = None) -> tuple[bytes | None, str]:
+    """Schickt ein Referenzbild an TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck."""
+    t = _conf["trellis"]
+    if MOCK:
+        from mock_data import mock_trellis
+        return mock_trellis(img)
+    side = t["input_size"]
+    im = img.convert("RGB").resize((side, side), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=90)
+    payload = {"mode": t["mode"], "image": "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(),
+               "seed": random.randint(1, 2**31 - 1) if seed is None else seed, **t["extra"]}
+    headers = {"Authorization": f"Bearer {_key()}", "Accept": "application/json", "Content-Type": "application/json"}
+    deadline = time.monotonic() + t["timeout_s"]
+    r = None
+    for _ in range(3):  # bis zu 2 Selbstkorrekturen bei 422
+        try:
+            r = _post(t["url"], headers, payload, attempts=2, timeout=(10, t["timeout_s"]))
+        except ApiError as e:
+            return None, f"Anfrage fehlgeschlagen: {e}"
+        if r.status_code == 422 and _heal_payload(payload, r):
+            continue
+        break
+    # NVCF: lange Aufgaben liefern 202 + Request-ID, Ergebnis per Polling abholen
+    while r.status_code == 202 and r.headers.get("NVCF-REQID") and time.monotonic() < deadline:
+        time.sleep(5)
+        r = requests.get(f"{t['status_url']}/{r.headers['NVCF-REQID']}", headers=headers, timeout=(10, 60))
+    if r.status_code != 200:
+        return None, f"HTTP {r.status_code}: {r.text[:200]}"
+    try:
+        data = r.json()
+    except ValueError:
+        return (r.content, "ok (roh)") if r.content[:4] == b"glTF" else (None, f"keine JSON-Antwort: {r.text[:120]}")
+    b64 = _find_b64(data)
+    if not b64:
+        return None, f"200, aber kein Modell erkannt: {list(data.keys()) if isinstance(data, dict) else type(data)}"
+    glb = base64.b64decode(b64.split(",")[-1])
+    if glb[:4] != b"glTF":
+        return None, f"Antwort ist keine GLB-Datei (Anfang: {glb[:8]!r})"
+    return glb, f"GLB erhalten ({len(glb)} Bytes)"
+
+
+def generate_trellis(img: Image.Image) -> bytes | None:
+    glb, note = trellis_request(img)
+    print(f"[nvidia_client] TRELLIS: {note}", flush=True)
+    return glb
+
+
 def working_image_models() -> list[str]:
     return [m["id"] for m in _conf["nvidia"]["image_models"] if m["id"] not in _dead_image_models]
 

@@ -21,7 +21,7 @@ def rebuild_catalog() -> dict:
         assets.append({
             "id": m["id"], "name": m["name"], "category": m["category"], "style": m.get("style", ""),
             "description": m.get("description", ""), "tags": m.get("tags", []), "tris": m.get("tris", 0),
-            "dims": m.get("dims", []), "created": m["created"],
+            "dims": m.get("dims", []), "created": m["created"], "method": m.get("method", "script"),
             "materials": [x["name"] for x in m.get("materials", [])],
             "files": {k: f"assets/{d}/{v}" for k, v in m.get("files", {}).items()},
             "bytes": m.get("bytes", {}),
