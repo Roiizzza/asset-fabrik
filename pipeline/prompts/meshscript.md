@@ -20,7 +20,7 @@ Alle Winkel in GRAD, Positionen als (x, y, z) in Metern. `mat` ist ein Materialn
 - `prism(name, points_xy, depth, loc, rot, mat=None)`: Polygon in der XY-Ebene (Liste von (x,y)) wird entlang Z extrudiert (zentriert um loc)
 - `mesh(name, verts, faces, loc, rot, mat=None)`: eigene Geometrie
 - `bevel(obj, width=0.02, segments=2)`: Kanten abrunden (Modifier, wird spaeter angewendet)
-- `smooth(obj, on=True)`: glatte Schattierung
+- `smooth(obj, on=True)`: glatte Schattierung (keine weiteren Parameter)
 - `assign(obj, mat)`: Material (Name aus der Spec) zuweisen
 
 # Beispiel

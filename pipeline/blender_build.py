@@ -89,43 +89,43 @@ def _place(obj, name, loc, rot, mat):
     return obj
 
 
-def assign(obj, mat):
+def assign(obj, mat, **_ignored):
     m = Ctx.mats.get(mat) or Ctx.mats.get(str(mat).lower().replace(" ", "_")) or Ctx.first_mat
     obj.data.materials.clear()
     obj.data.materials.append(m)
     return obj
 
 
-def box(name, size=(1, 1, 1), loc=(0, 0, 0), rot=(0, 0, 0), mat=None):
+def box(name, size=(1, 1, 1), loc=(0, 0, 0), rot=(0, 0, 0), mat=None, **_ignored):
     bpy.ops.mesh.primitive_cube_add(size=1)
     o = bpy.context.active_object
     o.data.transform(Matrix.Diagonal((*size, 1.0)))
     return _place(o, name, loc, rot, mat)
 
 
-def cone(name, radius1, radius2, depth, loc=(0, 0, 0), rot=(0, 0, 0), vertices=12, mat=None):
+def cone(name, radius1, radius2, depth, loc=(0, 0, 0), rot=(0, 0, 0), vertices=12, mat=None, **_ignored):
     bpy.ops.mesh.primitive_cone_add(vertices=max(3, int(vertices)), radius1=radius1, radius2=radius2, depth=depth)
     return _place(bpy.context.active_object, name, loc, rot, mat)
 
 
-def cylinder(name, radius, depth, loc=(0, 0, 0), rot=(0, 0, 0), vertices=12, mat=None):
+def cylinder(name, radius, depth, loc=(0, 0, 0), rot=(0, 0, 0), vertices=12, mat=None, **_ignored):
     return cone(name, radius, radius, depth, loc, rot, vertices, mat)
 
 
-def sphere(name, radius, loc=(0, 0, 0), rot=(0, 0, 0), segments=12, rings=8, scale=(1, 1, 1), mat=None):
+def sphere(name, radius, loc=(0, 0, 0), rot=(0, 0, 0), segments=12, rings=8, scale=(1, 1, 1), mat=None, **_ignored):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=max(3, int(segments)), ring_count=max(2, int(rings)), radius=radius)
     o = bpy.context.active_object
     o.data.transform(Matrix.Diagonal((*scale, 1.0)))
     return _place(o, name, loc, rot, mat)
 
 
-def torus(name, major, minor, loc=(0, 0, 0), rot=(0, 0, 0), major_seg=20, minor_seg=6, mat=None):
+def torus(name, major, minor, loc=(0, 0, 0), rot=(0, 0, 0), major_seg=20, minor_seg=6, mat=None, **_ignored):
     bpy.ops.mesh.primitive_torus_add(major_segments=max(3, int(major_seg)), minor_segments=max(3, int(minor_seg)),
                                      major_radius=major, minor_radius=minor)
     return _place(bpy.context.active_object, name, loc, rot, mat)
 
 
-def mesh(name, verts, faces, loc=(0, 0, 0), rot=(0, 0, 0), mat=None):
+def mesh(name, verts, faces, loc=(0, 0, 0), rot=(0, 0, 0), mat=None, **_ignored):
     me = bpy.data.meshes.new(name)
     me.from_pydata([tuple(v) for v in verts], [], [tuple(f) for f in faces])
     me.update()
@@ -135,7 +135,7 @@ def mesh(name, verts, faces, loc=(0, 0, 0), rot=(0, 0, 0), mat=None):
     return _place(o, name, loc, rot, mat)
 
 
-def prism(name, points_xy, depth, loc=(0, 0, 0), rot=(0, 0, 0), mat=None):
+def prism(name, points_xy, depth, loc=(0, 0, 0), rot=(0, 0, 0), mat=None, **_ignored):
     n = len(points_xy)
     h = depth / 2
     verts = [(x, y, -h) for x, y in points_xy] + [(x, y, h) for x, y in points_xy]
@@ -152,7 +152,7 @@ def prism(name, points_xy, depth, loc=(0, 0, 0), rot=(0, 0, 0), mat=None):
     return o
 
 
-def bevel(obj, width=0.02, segments=2):
+def bevel(obj, width=0.02, segments=2, **_ignored):
     m = obj.modifiers.new("Bevel", "BEVEL")
     m.width = width
     m.segments = max(1, int(segments))
@@ -160,7 +160,7 @@ def bevel(obj, width=0.02, segments=2):
     return obj
 
 
-def smooth(obj, on=True):
+def smooth(obj, on=True, **_ignored):
     for p in obj.data.polygons:
         p.use_smooth = bool(on)
     return obj
