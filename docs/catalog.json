@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-12T22:29:36Z",
-  "count": 5,
+  "generated": "2026-12-12T23:01:26Z",
+  "count": 6,
   "categories": {
+    "props": 1,
     "weapons": 1,
     "characters-accessories": 1,
     "nature": 1,
@@ -13,6 +14,43 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-cabinet-mini",
+      "name": "Retro Arcade Cabinet Mini",
+      "category": "props",
+      "style": "cute pastel",
+      "description": "Ein winziger, pastellfarbener Arcade-Automat mit gewölbtem Bildschirm, großem Joystick und drei runden Buttons im Chibi-Look.",
+      "tags": [
+        "arcade",
+        "retro",
+        "miniature",
+        "cute"
+      ],
+      "tris": 334,
+      "dims": [
+        0.16,
+        0.195,
+        0.25
+      ],
+      "created": "2026-12-12T23:01:15Z",
+      "method": "script",
+      "materials": [
+        "cabinet_body",
+        "screen_glass",
+        "controls"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-cabinet-mini/model.glb",
+        "preview": "assets/retro-arcade-cabinet-mini/preview.webp",
+        "script": "assets/retro-arcade-cabinet-mini/script.py",
+        "fbx": "assets/retro-arcade-cabinet-mini/model.fbx",
+        "concept": "assets/retro-arcade-cabinet-mini/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 58372,
+        "model.fbx": 455596
+      }
+    },
     {
       "id": "runic-warhammer",
       "name": "Runic Warhammer",
