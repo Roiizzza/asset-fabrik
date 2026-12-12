@@ -34,10 +34,12 @@ Die Seite erscheint unter `https://<dein-name>.github.io/<repo>/`.
 
 Ideen, Bauen und Veröffentlichen sind getrennt. Dadurch laufen die Asset-Jobs parallel, ein Fehler stoppt nicht die anderen, und Ideen-Läufe warten nicht auf Builds. Die Queue sind einfache JSON-Dateien im Repo, es gibt keine Datenbank.
 
-## Image-to-3D mit TRELLIS
+## Text-to-3D mit TRELLIS
 
-Zuerst erzeugt FLUX.2-klein ein freigestelltes Referenzbild. Dieses geht an **Microsoft TRELLIS** (gehostet bei NVIDIA), das daraus ein texturiertes 3D-Modell macht. Blender importiert es, vereinfacht es auf ca. 10.000 Dreiecke, skaliert es auf die Zielgröße und exportiert GLB und FBX. Danach folgen dieselbe QA und Bildprüfung wie sonst.
-Ist TRELLIS nicht erreichbar, zu langsam oder liefert ein schlechtes Ergebnis, baut die Pipeline das Asset automatisch wie bisher per Blender-Skript. Abschalten: `trellis.enabled: false` in `pipeline/config.yaml`. Der Probe-Workflow testet TRELLIS mit.
+**Microsoft TRELLIS** (gehostet bei NVIDIA) erzeugt aus einem kurzen englischen Prompt (max. 77 Zeichen, von Nemotron als `trellis_prompt` geschrieben) ein texturiertes 3D-Modell. Blender importiert es, vereinfacht es auf ca. 10.000 Dreiecke, skaliert es auf die Zielgröße und exportiert GLB und FBX. Danach folgen dieselbe QA und Bildprüfung wie sonst.
+Ist TRELLIS nicht erreichbar oder das Ergebnis schlecht (Review-Score unter 5), baut die Pipeline das Asset automatisch per Blender-Skript. Abschalten: `trellis.enabled: false` in `pipeline/config.yaml`.
+
+Der Image-Modus von TRELLIS ist im kostenlosen Preview-Endpoint **nicht** nutzbar: Er akzeptiert nur vier vordefinierte Beispielbilder. Das FLUX-Referenzbild ist deshalb nur eine Illustration der Idee und nicht die Vorlage für das Modell.
 
 ## Wie ein Asset entsteht
 

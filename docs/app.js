@@ -76,7 +76,7 @@
     grid.innerHTML = list.slice(0, state.shown).map((a) => `
       <article class="card" data-id="${esc(a.id)}">
         <input class="pick" type="checkbox" aria-label="Auswählen" ${state.sel.has(a.id) ? "checked" : ""}>
-        ${isNew(a) ? '<span class="badge">neu</span>' : (a.method === "trellis" ? '<span class="badge alt">Image→3D</span>' : "")}
+        ${isNew(a) ? '<span class="badge">neu</span>' : (a.method === "trellis" ? '<span class="badge alt">Text→3D</span>' : "")}
         ${a.files.concept ? '<span class="ref" title="Mit KI-Referenzbild">Ref</span>' : ""}
         <div class="thumb"><img loading="lazy" src="${esc(a.files.preview)}" alt="${esc(a.name)}"></div>
         <div class="info"><h3>${esc(a.name)}</h3>
@@ -130,7 +130,7 @@
     $("vtabs").hidden = !a.files.concept;
     if (a.files.concept) $("refimg").src = a.files.concept;
     $("refnote").textContent = a.method === "trellis"
-      ? "Dieses Bild war die Vorlage: Die KI (Microsoft TRELLIS) hat daraus das 3D-Modell erzeugt."
+      ? "Unabhängiges KI-Referenzbild zur Idee. Das 3D-Modell wurde per Text-zu-3D (Microsoft TRELLIS) erzeugt, Abweichungen sind normal."
       : "Dieses Bild hat die Bild-KI als Vorlage erzeugt. Das 3D-Modell wurde separat aus Beschreibung und Proportionen gebaut, Abweichungen sind normal.";
     setView("3d");
     mv.setAttribute("poster", a.files.preview);
@@ -147,7 +147,7 @@
       ["Dreiecke", (a.tris || 0).toLocaleString("de-DE")],
       ["Maße (B×T×H)", d.length ? d.map((x) => x.toFixed(2)).join(" × ") + " m" : "–"],
       ["Materialien", (a.materials || []).join(", ")],
-      ["Erzeugt mit", a.method === "trellis" ? "Image-to-3D (TRELLIS)" : "Blender-Skript (KI-Code)"],
+      ["Erzeugt mit", a.method === "trellis" ? "Text-to-3D (TRELLIS)" : "Blender-Skript (KI-Code)"],
       ["ID", a.id],
     ].map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");
     history.replaceState(null, "", "#" + encodeURIComponent(id));

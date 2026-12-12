@@ -112,7 +112,7 @@ def accept(build: Path, res: dict, spec: dict, conf: dict, outdir: Path, images:
             need = (conf["review"]["min_score"] if attempt < conf["build"]["mesh_attempts"]
                     else conf["review"]["last_attempt_min_score"])
             if method == "trellis":
-                need = conf["review"]["last_attempt_min_score"]
+                need = conf["trellis"]["min_score"]
             if rv["score"] < need:
                 return False, (f"Visuelle Pruefung (Score {rv['score']}/10, du siehst aus wie: {rv['looks_like']}). "
                                "Probleme: " + "; ".join(rv["problems"] or ["Objekt nicht erkennbar"]))
@@ -145,12 +145,12 @@ def accept(build: Path, res: dict, spec: dict, conf: dict, outdir: Path, images:
 
 
 def try_trellis(spec: dict, conf: dict, outdir: Path, work: Path, spec_path: Path, texdir: Path, images: dict) -> tuple[bool, str]:
-    """Weg A: Referenzbild -> TRELLIS -> Blender (Import, Decimate, Normalisieren, Export)."""
+    """Weg A: Text -> TRELLIS (Text-zu-3D) -> Blender (Import, Decimate, Normalisieren, Export)."""
     t = conf["trellis"]
-    if not t["enabled"] or not images["concept"]:
-        return False, "TRELLIS nicht aktiv oder kein Referenzbild"
-    img = Image.open(outdir / "concept.webp").convert("RGB")
-    glb = generate_trellis(img)
+    if not t["enabled"]:
+        return False, "TRELLIS deaktiviert"
+    prompt = spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}"
+    glb = generate_trellis(prompt[:77])
     if not glb:
         return False, "TRELLIS lieferte kein Modell"
     raw = work / "trellis_raw.glb"
@@ -160,8 +160,7 @@ def try_trellis(spec: dict, conf: dict, outdir: Path, work: Path, spec_path: Pat
     if not res.get("ok"):
         return False, f"TRELLIS-Import: {res.get('error', '')[:300]}"
     qa_spec = {**spec, "poly_budget": t["target_tris"]}
-    ok, err = accept(work / "build_t", res, spec, conf, outdir, images, "trellis", 1, None, None, qa_spec)
-    return ok, err
+    return accept(work / "build_t", res, spec, conf, outdir, images, "trellis", 1, None, None, qa_spec)
 
 
 def process(spec_id: str, out_root: Path) -> dict:
@@ -182,7 +181,7 @@ def process(spec_id: str, out_root: Path) -> dict:
         images = make_images(spec, conf, outdir, texdir)
         print(f"[{spec_id}] Bilder: {images}", flush=True)
 
-        # ---- Weg A: Image-to-3D mit TRELLIS (nutzt das Referenzbild wirklich)
+        # ---- Weg A: Text-zu-3D mit TRELLIS
         ok, err = try_trellis(spec, conf, outdir, work, spec_path, texdir, images)
         if ok:
             status = {"ok": True, "id": spec_id, "method": "trellis"}

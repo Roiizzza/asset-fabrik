@@ -67,7 +67,7 @@ def mock_image(prompt: str, size: int) -> Image.Image:
     return im
 
 
-def mock_trellis(img):
+def mock_trellis(prompt):
     """Minimales, gueltiges GLB (Wuerfel mit abgeschraegter Spitze) fuer Tests ohne API."""
     import os
     import struct

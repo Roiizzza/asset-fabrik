@@ -231,22 +231,18 @@ def _heal_payload(payload: dict, resp) -> bool:
     return changed
 
 
-def trellis_request(img: Image.Image, seed: int | None = None) -> tuple[bytes | None, str]:
-    """Schickt ein Referenzbild an TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck."""
+def trellis_request(prompt: str, seed: int | None = None) -> tuple[bytes | None, str]:
+    """Text-zu-3D mit TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck."""
     t = _conf["trellis"]
     if MOCK:
         from mock_data import mock_trellis
-        return mock_trellis(img)
-    side = t["input_size"]
-    im = img.convert("RGB").resize((side, side), Image.LANCZOS)
-    buf = io.BytesIO()
-    im.save(buf, "JPEG", quality=90)
-    payload = {"mode": t["mode"], "image": "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode(),
+        return mock_trellis(prompt)
+    payload = {"mode": t["mode"], "prompt": prompt.strip()[:77],
                "seed": random.randint(1, 2**31 - 1) if seed is None else seed, **t["extra"]}
     headers = {"Authorization": f"Bearer {_key()}", "Accept": "application/json", "Content-Type": "application/json"}
     deadline = time.monotonic() + t["timeout_s"]
     r = None
-    for _ in range(3):  # bis zu 2 Selbstkorrekturen bei 422
+    for _ in range(3):  # bis zu 2 Selbstkorrekturen bei 422 (abgelehnte Zusatzfelder)
         try:
             r = _post(t["url"], headers, payload, attempts=2, timeout=(10, t["timeout_s"]))
         except ApiError as e:
@@ -273,8 +269,8 @@ def trellis_request(img: Image.Image, seed: int | None = None) -> tuple[bytes | 
     return glb, f"GLB erhalten ({len(glb)} Bytes)"
 
 
-def generate_trellis(img: Image.Image) -> bytes | None:
-    glb, note = trellis_request(img)
+def generate_trellis(prompt: str) -> bytes | None:
+    glb, note = trellis_request(prompt)
     print(f"[nvidia_client] TRELLIS: {note}", flush=True)
     return glb
 

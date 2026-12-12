@@ -7,6 +7,7 @@ Vorgaben fuer diese Runde:
 - Realistische Groesse in Metern (Breite, Tiefe, Hoehe).
 - 1 bis 3 Materialien. Pro Material Farbe als Hex, roughness, metallic. Fuer Materialien, bei denen eine Textur sinnvoll ist (Holz, Stein, Stoff, Metall, Rost ...), gib `texture_prompt` an: eine Beschreibung einer nahtlos kachelbaren Textur.
 - `image_prompt`: englischer Prompt fuer ein Konzeptbild (Objekt freigestellt, neutraler Hintergrund, Stil nennen).
+- `trellis_prompt`: englische Kurzbeschreibung fuer einen Text-zu-3D-Generator, HOECHSTENS 77 Zeichen, konkret und visuell (Objekt, Material, Stil), z. B. "low-poly stylized wooden treasure chest with iron bands".
 - `build_notes`: 3 bis 6 Saetze auf Englisch, wie das Objekt aus Primitiven zusammengesetzt wird (Teile, Proportionen, Positionen).
 
 Bereits vorhanden oder in Arbeit, NICHT wiederholen und keine Varianten davon:
@@ -23,5 +24,6 @@ Antworte AUSSCHLIESSLICH mit einem JSON-Array ohne Erklaerung. Jedes Element:
   "size_m": [breite, tiefe, hoehe],
   "materials": [{"name": "wood", "color": "#8b5a2b", "roughness": 0.8, "metallic": 0.0, "texture_prompt": "seamless tileable ... texture, top-down"}],
   "image_prompt": "...",
+  "trellis_prompt": "max 77 Zeichen, englisch",
   "build_notes": "..."
 }

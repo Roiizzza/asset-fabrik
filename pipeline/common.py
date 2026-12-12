@@ -148,6 +148,7 @@ def validate_spec(raw: dict, conf: dict) -> dict:
         "size_m": size,
         "materials": materials,
         "image_prompt": str(raw.get("image_prompt", name))[:400],
+        "trellis_prompt": str(raw.get("trellis_prompt") or f"{raw.get('style', 'low-poly stylized')} {name}").strip()[:77],
         "build_notes": str(raw.get("build_notes", ""))[:1200],
     }
     return spec
