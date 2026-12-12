@@ -10,13 +10,12 @@ nvidia:
   # Reihenfolge = Praeferenz. Das erste Modell, das mit deinem Key antwortet, wird genutzt.
   # Nicht erreichbare Modelle (404 "Function not found") werden pro Lauf uebersprungen.
   image_models:
-    - id: black-forest-labs/flux.1-schnell
-      extra: { steps: 4 }
-    - id: black-forest-labs/flux.1-dev
-      extra: { mode: base, cfg_scale: 3.5, steps: 28 }
+    # FLUX.1-schnell/-dev wurden von NVIDIA abgeschaltet (HTTP 410, Stand Dez. 2026).
+    # send_seed: false -> der gehostete klein-Endpoint lehnt "seed" ab (HTTP 422), obwohl die Doku es nennt.
     - id: black-forest-labs/flux.2-klein-4b
+      send_seed: false
       extra: { steps: 4 }
-  image_size: 1024            # wird danach herunterskaliert
+  image_size: 1024            # klein unterstuetzt nur 1024x1024; wird danach herunterskaliert
   rpm_per_process: 10         # 3 parallele Jobs * 10 = 30 < 40 RPM Free-Limit
   max_calls_per_process: 40   # harte Obergrenze pro Prozess (Schutz vor Endlosschleifen)
   chat_max_tokens: 12000

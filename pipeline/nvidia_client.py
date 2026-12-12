@@ -169,19 +169,48 @@ def extract_json(text: str):
 
 # ---------------------------------------------------------------- Bilder ---
 
+def _find_b64(obj, depth=0) -> str | None:
+    """Sucht rekursiv den ersten langen Base64-String in einer JSON-Antwort."""
+    if depth > 4:
+        return None
+    if isinstance(obj, str):
+        return obj if len(obj) > 2000 and re.fullmatch(r"[A-Za-z0-9+/=\s]+", obj[:200]) else None
+    if isinstance(obj, dict):
+        for k in ("base64", "b64_json", "image", "data"):
+            if k in obj:
+                r = _find_b64(obj[k], depth + 1)
+                if r:
+                    return r
+        for v in obj.values():
+            r = _find_b64(v, depth + 1)
+            if r:
+                return r
+    if isinstance(obj, list):
+        for v in obj:
+            r = _find_b64(v, depth + 1)
+            if r:
+                return r
+    return None
+
+
 def _parse_image_response(data: dict) -> bytes | None:
     if isinstance(data.get("artifacts"), list) and data["artifacts"]:
         a = data["artifacts"][0]
-        if a.get("finishReason") in (None, "SUCCESS") and a.get("base64"):
-            return base64.b64decode(a["base64"])
-    if isinstance(data.get("data"), list) and data["data"]:
-        d = data["data"][0]
-        if d.get("b64_json"):
-            return base64.b64decode(d["b64_json"])
-    for k in ("image", "b64_json", "base64"):
-        if isinstance(data.get(k), str):
-            return base64.b64decode(data[k])
-    return None
+        if a.get("finishReason") not in (None, "SUCCESS"):
+            return None
+    b64 = _find_b64(data)
+    if not b64:
+        return None
+    raw = base64.b64decode(b64.split(",")[-1])
+    return raw
+
+
+def image_payload(model: dict, prompt: str, seed: int | None = None) -> dict:
+    n = _conf["nvidia"]
+    payload = {"prompt": prompt, "width": n["image_size"], "height": n["image_size"], **model.get("extra", {})}
+    if model.get("send_seed", True):
+        payload["seed"] = random.randint(1, 2**31 - 1) if seed is None else seed
+    return payload
 
 
 def working_image_models() -> list[str]:
@@ -194,12 +223,11 @@ def generate_image(prompt: str, size: int, seed: int | None = None) -> Image.Ima
         from mock_data import mock_image
         return mock_image(prompt, size)
     n = _conf["nvidia"]
-    seed = random.randint(0, 2**31 - 1) if seed is None else seed
     for m in n["image_models"]:
         mid = m["id"]
         if mid in _dead_image_models:
             continue
-        payload = {"prompt": prompt, "width": n["image_size"], "height": n["image_size"], "seed": seed, **m.get("extra", {})}
+        payload = image_payload(m, prompt, seed)
         try:
             r = _post(
                 f"{n['image_base_url']}/{mid}",

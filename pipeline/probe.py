@@ -33,12 +33,17 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             rows.append((m, "chat", "ERR", str(e)[:100]))
 
+    from nvidia_client import _parse_image_response, image_payload
     for m in conf["image_models"]:
         try:
-            r = requests.post(f"{conf['image_base_url']}/{m['id']}", headers=h, timeout=120, json={
-                "prompt": "a small wooden stool, game asset", "width": 1024, "height": 1024, "seed": 1, **m.get("extra", {})})
-            keys = list(r.json().keys()) if r.ok else r.text[:100].replace("\n", " ")
-            rows.append((m["id"], "image", r.status_code, keys))
+            r = requests.post(f"{conf['image_base_url']}/{m['id']}", headers=h, timeout=180,
+                              json=image_payload(m, "a small wooden stool, game asset, plain background"))
+            if r.ok:
+                raw = _parse_image_response(r.json())
+                note = f"Bild erhalten ({len(raw)} Bytes)" if raw else f"200, aber kein Bild erkannt: {list(r.json().keys())}"
+            else:
+                note = r.text[:120].replace("\n", " ")
+            rows.append((m["id"], "image", r.status_code, note))
         except Exception as e:  # noqa: BLE001
             rows.append((m["id"], "image", "ERR", str(e)[:100]))
 
