@@ -39,7 +39,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 3                 # 3 x 10 RPM = 30 RPM, unter dem 40-RPM-Limit

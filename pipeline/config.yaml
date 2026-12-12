@@ -31,7 +31,7 @@ trellis:
   mode: text
   extra: { slat_cfg_scale: 3, ss_cfg_scale: 7.5, slat_sampling_steps: 25, ss_sampling_steps: 25 }
   timeout_s: 300
-  min_score: 5                # Review-Score, ab dem das TRELLIS-Ergebnis akzeptiert wird
+  min_score: 5                # Mindest-Review-Score fuer TRELLIS-Ergebnisse
   target_tris: 10000          # Ziel nach dem automatischen Vereinfachen (Decimate)
   texture_max: 1024
 
@@ -67,9 +67,10 @@ ideas:
     - retro arcade
 
 review:
-  enabled: true               # Vision-Modell prueft die Vorschau
-  min_score: 5                # 1-10; darunter wird das Skript ueberarbeitet
-  last_attempt_min_score: 3   # im letzten Versuch wird laxer akzeptiert
+  enabled: true               # Vision-Modell prueft jedes Asset aus 4 Ansichten
+  passes: 2                   # zwei Pruefdurchlaeufe: pruefen -> Korrektur an die zustaendige KI -> neu bauen -> erneut pruefen
+  skip_above: 9               # Score >= 9 ohne Beanstandungen: keine Korrektur noetig
+  accept_score: 4             # Mindest-Score des besten Durchlaufs (Skript-Weg); darunter gilt der Weg als gescheitert
 
 build:
   max_per_run: 8              # Matrix-Groesse pro Build-Lauf

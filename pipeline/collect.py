@@ -25,6 +25,7 @@ def rebuild_catalog() -> dict:
             "materials": [x["name"] for x in m.get("materials", [])],
             "files": {k: f"assets/{d}/{v}" for k, v in m.get("files", {}).items()},
             "bytes": m.get("bytes", {}),
+            "review": m.get("review"),
         })
     assets.sort(key=lambda a: a["created"], reverse=True)
     cat = {

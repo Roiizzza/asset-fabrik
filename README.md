@@ -41,6 +41,18 @@ Ist TRELLIS nicht erreichbar oder das Ergebnis schlecht (Review-Score unter 5), 
 
 Der Image-Modus von TRELLIS ist im kostenlosen Preview-Endpoint **nicht** nutzbar: Er akzeptiert nur vier vordefinierte Beispielbilder. Das FLUX-Referenzbild ist deshalb nur eine Illustration der Idee und nicht die Vorlage für das Modell.
 
+## Zwei Prüfdurchläufe pro Asset
+
+Ein Vision-Modell (Nemotron 3.5 Super VL) bekommt ein Bild mit **vier Ansichten** (3/4, vorne, seitlich, hinten), vergibt einen Score von 1 bis 10 und schreibt Korrekturen **für die jeweils zuständige KI**:
+
+| Problem | Geht an | Aktion |
+|---|---|---|
+| Form, Proportionen, fehlende oder schwebende Teile | Modellier-KI (Kimi/Nemotron) | überarbeitet ihr Blender-Skript (bei TRELLIS: ein Textmodell schreibt den 77-Zeichen-Prompt neu) |
+| Textur falsch oder unlesbar | Bild-KI (FLUX) | erzeugt die Textur mit verbessertem Prompt neu |
+| Grundfarbe falsch | direkt in die Material-Spec | Farbe wird ersetzt |
+
+Ablauf: bauen, **Prüfung 1**, Korrekturen, neu bauen, **Prüfung 2**. Behalten wird die Version mit dem besseren Score, bei Gleichstand die spätere. Ein Score ab 9 ohne Beanstandungen überspringt die Korrektur. Liegt der beste Score unter dem Mindestwert (`review.accept_score`, bei TRELLIS `trellis.min_score`), gilt der Weg als gescheitert und die Pipeline probiert den anderen. Der Verlauf steht in `meta.json` (`review_history`) und auf der Website unter „Technische Daten".
+
 ## Endlosschleife
 
 Nach jedem erfolgreichen Bau-Lauf entscheidet der Job `loop` (`pipeline/next_step.py`), was als Nächstes passiert: sind Specs in der Queue, startet er wieder „Bauen", ist sie leer, startet er „Ideen". So läuft die Fabrik ohne Wartezeit durch, bis das Tageslimit (`build.max_assets_per_day`) erreicht ist. Schutz vor Endlosschleifen: Es wird nur weitergemacht, wenn in den letzten 90 Minuten mindestens ein Asset fertig wurde. Ab dem nächsten UTC-Tag, bzw. nach einem Ausfall, übernehmen die Cron-Zeitpläne wieder.
@@ -55,8 +67,8 @@ Ideen (Nemotron)  →  queue/pending/<id>.json
         3. Sicherheitsprüfung des Skripts (AST-Allowlist, kein Netzwerk/Dateizugriff, keine Secrets in der Umgebung)
         4. Blender: Mesh bauen, joinen, normalisieren, UV, Vorschau, GLB + FBX
         5. QA: Dreiecksbudget, Dateigröße, gültige GLB, Vorschau nicht leer
-        6. Vision-Review: Ein Bildmodell bewertet die Vorschau (Score 1-10) und nennt konkrete Probleme
-        7. Bei Fehlern (Blender, QA oder niedriger Score) bekommt das Skriptmodell den Befund und repariert das Skript (bis 3 Versuche)
+        6. Zwei KI-Prüfdurchläufe (siehe unten)
+        7. Bei Blender- oder QA-Fehlern bekommt das Skriptmodell den Fehlertext und repariert das Skript (bis 3 Versuche)
    └─ Sammeln: docs/assets/<id>/ + docs/catalog.json  →  Pages-Deploy
 ```
 

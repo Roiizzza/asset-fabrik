@@ -254,7 +254,7 @@ def tri_count(obj):
     return sum(len(p.vertices) - 2 for p in obj.data.polygons)
 
 
-def render_preview(obj, dims, path, size):
+def render_preview(obj, dims, path, size, extra_dir=None, extra_size=384):
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
@@ -300,6 +300,15 @@ def render_preview(obj, dims, path, size):
     scene.camera = cam
     scene.render.filepath = path
     bpy.ops.render.render(write_still=True)
+
+    # Zusatzansichten fuer die Pruefer-KI (vorne, seitlich, hinten)
+    if extra_dir:
+        scene.render.resolution_x = scene.render.resolution_y = extra_size
+        for name, vec in (("front", (0.0, -1.0, 0.3)), ("side", (1.0, 0.0, 0.3)), ("back", (0.0, 1.0, 0.3))):
+            cam.location = center + Vector(vec).normalized() * dist
+            cam.rotation_euler = (center - cam.location).to_track_quat("-Z", "Y").to_euler()
+            scene.render.filepath = os.path.join(extra_dir, f"view_{name}.png")
+            bpy.ops.render.render(write_still=True)
 
 
 def export_all(obj, outdir):
@@ -370,7 +379,7 @@ def main():
             dims = normalize(obj, spec["size_m"])
             box_uv(obj, dims)
             tris = tri_count(obj)
-        render_preview(obj, dims, os.path.join(args.out, "preview.png"), args.preview_size)
+        render_preview(obj, dims, os.path.join(args.out, "preview.png"), args.preview_size, extra_dir=args.out)
         fbx_ok = export_all(obj, args.out)
         json.dump({"ok": True, "tris": tris, "verts": len(obj.data.vertices), "dims": [round(d, 3) for d in dims],
                    "fbx": fbx_ok}, open(result_path, "w"))

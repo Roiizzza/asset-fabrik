@@ -30,12 +30,25 @@ def build():
 }
 
 
+_review_calls = 0
+
+
 def mock_chat(messages):
     text = messages[-1]["content"]
     if isinstance(text, list):
         text = " ".join(p.get("text", "") for p in text if p.get("type") == "text")
-    if "Du pruefst die Vorschau" in text:
-        return json.dumps({"score": 7, "looks_like": "mock", "problems": []})
+    global _review_calls
+    if "Du bist Prueferin" in text:
+        _review_calls += 1
+        if _review_calls % 2 == 1:
+            return json.dumps({"score": 5, "looks_like": "mock: Klotz", "geometry_problems": ["Mock: Beine verlaengern"],
+                               "texture_fixes": [{"material": "wood", "problem": "zu dunkel", "better_prompt": "light oak planks, seamless"}],
+                               "color_fixes": []})
+        return json.dumps({"score": 8, "looks_like": "mock: Hocker", "geometry_problems": [], "texture_fixes": [], "color_fixes": []})
+    if "Kurz-Prompt fuer Text-zu-3D" in text or "Du schreibst den Kurz-Prompt" in text:
+        return json.dumps({"trellis_prompt": "mock improved low-poly object, clear shape"})
+    if "Eine Pruefer-KI hat dein 3D-Asset" in text:
+        return "```python\n" + _SCRIPTS["stool"] + "\n```"
     if "Asset-Fabrik" in text:
         picks = random.sample(_NAMES, 3)
         out = []
