@@ -1,0 +1,42 @@
+{
+  "id": "cloud-night-light",
+  "name": "Cloud Night Light",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Eine wolkenförmige Nachttischlampe in sanften Pastelltönen mit matter Kunststoffschale und diffus leuchtendem Kern für Kinderzimmer.",
+  "tags": [
+    "decoration",
+    "lamp",
+    "cloud",
+    "pastel",
+    "cute",
+    "nightlight"
+  ],
+  "poly_budget": 700,
+  "size_m": [
+    0.32,
+    0.16,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "matte_plastic_shell",
+      "color": "#a8d0e6",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte plastic texture with subtle subsurface scattering look, smooth pastel color, top-down orthographic"
+    },
+    {
+      "name": "emissive_core",
+      "color": "#fff8e7",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft gradient glow texture fading from warm white to transparent, for emissive map, top-down orthographic"
+    }
+  ],
+  "image_prompt": "A single cute pastel cloud shaped night light, soft blue white colors, matte plastic shell with warm glowing core, isolated on neutral grey background, soft studio lighting, subsurface scattering, adorable product render",
+  "trellis_prompt": "cute pastel cloud shaped night light with soft glow matte plastic",
+  "build_notes": "Form the cloud shape by overlapping 5-7 spheres of varying sizes (larger central, smaller peripheral) merged via Boolean union or joined as separate meshes. Hollow the merged shape by scaling a duplicate inward and flipping normals for the shell. Create the base as a flattened cylinder (puck) attached to the bottom center. Place a scaled sphere inside as the emissive light source. Add a small cylinder on the back for the power cord exit.",
+  "created": "2026-12-12T23:03:49Z",
+  "attempts": 0
+}
