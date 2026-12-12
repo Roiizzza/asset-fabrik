@@ -1,0 +1,46 @@
+{
+  "id": "runic-warhammer",
+  "name": "Runic Warhammer",
+  "category": "weapons",
+  "style": "hand-painted fantasy",
+  "description": "Ein schwerer Zweihandhammer mit einem quadratischen, runenverzierten Kopf und einem gewickelten Ledergriff am hölzernen Stiel.",
+  "tags": [
+    "hammer",
+    "two-handed",
+    "runic",
+    "fantasy"
+  ],
+  "poly_budget": 2200,
+  "size_m": [
+    0.25,
+    0.25,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "metal_head",
+      "color": "#b0b8c1",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable stylized hammered steel texture, hand-painted fantasy, glowing runic engravings, subtle scratches, top-down view"
+    },
+    {
+      "name": "wood_shaft",
+      "color": "#5d3a1a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain texture, vertical orientation, hand-painted fantasy style, knots and cracks, top-down view"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3b2414",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather strips texture, hand-painted, overlapping edges, worn stitching, top-down view"
+    }
+  ],
+  "image_prompt": "Concept art of a heavy fantasy warhammer, square blocky head with glowing blue runes, dark wooden shaft, brown leather wrapped grip, isolated on neutral grey background, orthographic side view, hand-painted texture style.",
+  "build_notes": "The hammer head is a simple cube scaled flat on Y and deep on Z, with a cylindrical hole booleaned or modeled through the center for the shaft. The shaft is a long cylinder (32 segments) tapering slightly towards the pommel. The grip is 4-5 thin torus segments stacked tightly along the lower shaft. The pommel is a small sphere or flattened cone at the shaft end. Runes are modeled as thin extruded boxes on the cube faces or baked into normal map. Pivot at bottom of shaft.",
+  "created": "2026-12-12T20:55:34Z",
+  "attempts": 0
+}

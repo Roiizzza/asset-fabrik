@@ -1,0 +1,46 @@
+{
+  "id": "gnarled-bonsai-tree",
+  "name": "Gnarled Bonsai Tree",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein kleiner, windgezauster Bonsai mit verdrehten Ästen und einem dichten, wolkenartigen Laubdach auf einem flachen Steinsockel.",
+  "tags": [
+    "bonsai",
+    "tree",
+    "fantasy",
+    "decorative"
+  ],
+  "poly_budget": 1800,
+  "size_m": [
+    0.35,
+    0.35,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "bark",
+      "color": "#4a3728",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized tree bark texture, hand-painted fantasy art style, deep grooves, mossy patches, top-down view"
+    },
+    {
+      "name": "foliage",
+      "color": "#2d5a27",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized leaf cluster texture, hand-painted, varied green hues, alpha cutout edges, top-down view"
+    },
+    {
+      "name": "stone_base",
+      "color": "#7a7a7a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable flat river stone texture, hand-painted, subtle cracks, weathered surface, top-down view"
+    }
+  ],
+  "image_prompt": "Concept art of a stylized hand-painted fantasy bonsai tree, gnarled trunk, fluffy foliage cloud, flat stone base, isolated on neutral grey background, orthographic view, game asset style.",
+  "build_notes": "The trunk is a tapered cylinder twisted via proportional editing or assembled from 3-4 rotated cone segments. Main branches are 2-3 elongated cylinders intersecting the trunk at sharp angles. The foliage mass is a single large icosphere scaled non-uniformly and flattened on the bottom. The base is a flattened cylinder (puck shape) with a slightly beveled edge. All parts are separate objects sharing the pivot at the base center. UVs are planar projected for bark and stone, cube projected for foliage.",
+  "created": "2026-12-12T20:55:34Z",
+  "attempts": 0
+}

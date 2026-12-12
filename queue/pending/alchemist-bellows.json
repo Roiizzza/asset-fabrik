@@ -1,0 +1,46 @@
+{
+  "id": "alchemist-bellows",
+  "name": "Alchemist Bellows",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein großzügig proportionierter Blasebalg mit dicken Holzplatten, genietetem Lederbalg und einem massiven Metallauslassrohr.",
+  "tags": [
+    "bellows",
+    "alchemy",
+    "crafting",
+    "cartoon"
+  ],
+  "poly_budget": 1500,
+  "size_m": [
+    0.4,
+    0.2,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_plates",
+      "color": "#a07855",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized plank wood texture, cartoon chunky, thick painted edges, visible brush strokes, top-down view"
+    },
+    {
+      "name": "leather_bag",
+      "color": "#8b4513",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable accordion leather folds texture, cartoon style, exaggerated deep creases, heavy stitching seams, top-down view"
+    },
+    {
+      "name": "metal_nozzle",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed brass metal texture, cartoon chunky, slight dents, top-down view"
+    }
+  ],
+  "image_prompt": "Concept art of a cartoon chunky alchemist bellows, thick wooden top and bottom plates with exaggerated bevels, deep folded leather bag, shiny brass nozzle pipe, isolated on neutral grey background, orthographic perspective view.",
+  "build_notes": "Top and bottom plates are boxes with heavy bevels on all edges (chamfer modifier). The leather bag is a single cube scaled in Z, with loop cuts added for the accordion folds, then every other ring scaled in X/Y to create the bellows shape. The nozzle is a cylinder tapered to a smaller cylinder (cone frustum) attached to the center of the bottom plate. Rivets are small cylinders duplicated around the plate perimeters. Pivot at center of bottom plate.",
+  "created": "2026-12-12T20:55:34Z",
+  "attempts": 0
+}

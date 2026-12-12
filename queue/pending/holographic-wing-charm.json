@@ -1,0 +1,40 @@
+{
+  "id": "holographic-wing-charm",
+  "name": "Holographic Wing Charm",
+  "category": "characters-accessories",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender, durchsichtiger Flügel-Anhänger mit geometrischer Gitterstruktur, der an Rucksätzen oder Gürteln magnetisch haftet.",
+  "tags": [
+    "charm",
+    "wings",
+    "hologram",
+    "accessory",
+    "sci-fi"
+  ],
+  "poly_budget": 800,
+  "size_m": [
+    0.12,
+    0.05,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "hardlight_frame",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing wireframe mesh texture, sci-fi hardlight, sharp geometric triangles, emission map ready, top-down view"
+    },
+    {
+      "name": "projector_base",
+      "color": "#101010",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed gunmetal texture, sci-fi, small panel screws, top-down view"
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi holographic wing charm accessory, two symmetrical geometric low-poly wings made of glowing cyan wireframe, small matte black projector base at center, magnetic attachment point on back, isolated on neutral grey background, orthographic side view, glowing emission.",
+  "build_notes": "Each wing is a flat plane (grid) subdivided once, then vertices pushed along normals to create a faceted low-poly feather shape (approx 8-10 large triangles per wing). The wings are mirrored across the Y-axis. The projector base is a flat box (rectangular prism) centered between the wings. A small cylinder on the back of the base represents the magnetic mount. The wireframe geometry is separate from the base for distinct material assignment. Pivot at center of base.",
+  "created": "2026-12-12T20:55:34Z",
+  "attempts": 0
+}
