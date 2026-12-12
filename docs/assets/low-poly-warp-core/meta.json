@@ -1,0 +1,75 @@
+{
+  "id": "low-poly-warp-core",
+  "name": "Low-poly Warp Core",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter, vertikaler Warpkern mit geometrischem Gehäuse, leuchtenden Energieringen und Anschlussflanschen für Low-Poly-Sci-Fi-Szenen.",
+  "tags": [
+    "scifi",
+    "warp-core",
+    "reactor",
+    "energy",
+    "lowpoly",
+    "prop"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "dark_metal_frame",
+      "color": "#2c2c34",
+      "roughness": 0.35,
+      "metallic": 0.9
+    },
+    {
+      "name": "energy_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "accent_trim",
+      "color": "#ffcc00",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-12T23:27:01Z",
+  "method": "script",
+  "tris": 1028,
+  "verts": 582,
+  "dims": [
+    0.782,
+    0.782,
+    2.24
+  ],
+  "poly_budget": 2200,
+  "attempts": 1,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "image_to_3d": null
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein vertikaler, stilisierter Sci-Fi-Zylinder aus dunklen Platten mit goldenen Anschlüssen, der wie ein leeres Gehäuse ohne sichtbaren Energiekern wirkt.",
+    "problems": [
+      "Fehlende leuchtende Energieringe oder zentraler Kern: Das Asset entspricht nicht der Beschreibung eines Warp Cores mit Energie, da das leuchtende Innere komplett fehlt; Korrektur: Geometrische Ringe oder einen leuchtenden Zylinder im Innere",
+      "Die goldenen Anschlüsse sind sehr einfache Quader und wirken etwas klobig; Korrektur: Die Anschlüsse feiner ausarbeiten oder abfasen, um weniger nach einem 'Haufen Klötze' auszusehen."
+    ]
+  },
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 152732,
+    "model.fbx": 706492
+  }
+}

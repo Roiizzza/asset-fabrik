@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-12T23:01:26Z",
-  "count": 6,
+  "generated": "2026-12-12T23:41:19Z",
+  "count": 11,
   "categories": {
+    "vehicles": 1,
+    "architecture": 1,
+    "decoration": 1,
+    "sci-fi": 1,
+    "furniture": 1,
     "props": 1,
     "weapons": 1,
     "characters-accessories": 1,
@@ -14,6 +19,241 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "pastel-moon-buggy",
+      "name": "Pastel Moon Buggy",
+      "category": "vehicles",
+      "style": "cute pastel",
+      "description": "Ein niedliches, rundliches Mondfahrzeug in Pastellfarben mit übergroßen Ballonreifen, Panoramascheibe und kleiner Antenne.",
+      "tags": [
+        "vehicle",
+        "rover",
+        "moon",
+        "pastel",
+        "cute",
+        "sci-fi"
+      ],
+      "tris": 1608,
+      "dims": [
+        1.225,
+        1.23,
+        1.1
+      ],
+      "created": "2026-12-12T23:41:08Z",
+      "method": "script",
+      "materials": [
+        "pastel_body_paint",
+        "balloon_tire_rubber",
+        "glass_canopy"
+      ],
+      "files": {
+        "glb": "assets/pastel-moon-buggy/model.glb",
+        "preview": "assets/pastel-moon-buggy/preview.webp",
+        "script": "assets/pastel-moon-buggy/script.py",
+        "fbx": "assets/pastel-moon-buggy/model.fbx",
+        "concept": "assets/pastel-moon-buggy/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 145740,
+        "model.fbx": 506908
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedliches, rundliches Mondfahrzeug in Pastellfarben mit übergroßen Reifen und einer zentralen Kuppel, das jedoch aus lose platzierten Primitiven besteht.",
+        "problems": [
+          "Die Reifen clipping stark durch das rosa Fahrgestell, besonders an der Hinterachse; Reifenposition anpassen oder Fahrgestell höher setzen.",
+          "Die zahlreichen dünnen Antennenstangen wirken wie schwebende Primitiven und durchdringen teilweise die Karosserie; auf 1-2 fest verbundene Antennen reduzieren.",
+          "Die blaue Kuppel fehlt ein Rahmen oder eine Basis und wirkt wie eine lose Kugel auf dem Chassis; einen Rahmen hinzufügen oder bündig integrieren."
+        ]
+      }
+    },
+    {
+      "id": "modular-airlock-frame",
+      "name": "Modular Airlock Frame",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "Ein segmentierter, hochdetaillierter Türrahmen mit hydraulischen Zylindern, Warnleuchten und Gummidichtungen für modulare Sci-Fi-Korridore.",
+      "tags": [
+        "architecture",
+        "door",
+        "scifi",
+        "hard-surface",
+        "modular",
+        "airlock"
+      ],
+      "tris": 2340,
+      "dims": [
+        2.5,
+        0.411,
+        3.0
+      ],
+      "created": "2026-12-12T23:37:23Z",
+      "method": "script",
+      "materials": [
+        "painted_metal_panel",
+        "rubber_seal",
+        "emissive_strip"
+      ],
+      "files": {
+        "glb": "assets/modular-airlock-frame/model.glb",
+        "preview": "assets/modular-airlock-frame/preview.webp",
+        "script": "assets/modular-airlock-frame/script.py",
+        "fbx": "assets/modular-airlock-frame/model.fbx",
+        "concept": "assets/modular-airlock-frame/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 220012,
+        "model.fbx": 889916
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein segmentierter Metall-Türrahmen im Sci-Fi-Stil mit Verstrebungen, Nieten und einem Mittelsteg.",
+        "problems": [
+          "Fehlende hydraulische Zylinder an den Gelenken oder Ecken, wie in der Beschreibung vorgesehen; Vorschlag: Zylinder-Primitiven an den Verbindungspunkten hinzufügen.",
+          "Keine sichtbaren Gummidichtungen zwischen den Segmenten; Vorschlag: Dünne, farblich abgehobene Ringe oder Platten an den Fugen einfügen.",
+          "Die schwarzen Quadrate wirken wie Löcher statt wie Warnleuchten; Vorschlag: Leuchtende Emissive-Materialien oder hervorstehende Zylinder für Lichter verwenden."
+        ]
+      }
+    },
+    {
+      "id": "cloud-night-light",
+      "name": "Cloud Night Light",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Eine wolkenförmige Nachttischlampe in sanften Pastelltönen mit matter Kunststoffschale und diffus leuchtendem Kern für Kinderzimmer.",
+      "tags": [
+        "decoration",
+        "lamp",
+        "cloud",
+        "pastel",
+        "cute",
+        "nightlight"
+      ],
+      "tris": 408,
+      "dims": [
+        0.311,
+        0.162,
+        0.19
+      ],
+      "created": "2026-12-12T23:32:13Z",
+      "method": "script",
+      "materials": [
+        "matte_plastic_shell",
+        "emissive_core"
+      ],
+      "files": {
+        "glb": "assets/cloud-night-light/model.glb",
+        "preview": "assets/cloud-night-light/preview.webp",
+        "script": "assets/cloud-night-light/script.py",
+        "fbx": "assets/cloud-night-light/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 31440,
+        "model.fbx": 186108
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine weiße, niedrigpoly-wolkenförmige Lampe auf einem runden Sockel, bestehend aus ineinandergreifenden Kugeln ohne Farbgebung oder Leuchteffekt.",
+        "problems": [
+          "Fehlende Pastellfarben: Das Asset ist komplett weiß/grau statt in sanften Pastelltönen wie im Briefing gefordert. Korrektur: Materialfarben auf pastellblau, -rosa oder -gelb ändern.",
+          "Kein leuchtender Kern sichtbar: Der diffuse Lichtkern fehlt optisch komplett. Korrektur: Ein separates, emissives Innenobjekt oder Shader hinzufügen.",
+          "Kugeln stecken stark ineinander: Die Wolkenformen wirken wie rohe Primitiven ohne glatten Übergang. Korrektur: Boolesche Operation oder glattere Übergänge zwischen den Sphären erstellen."
+        ]
+      }
+    },
+    {
+      "id": "low-poly-warp-core",
+      "name": "Low-poly Warp Core",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter, vertikaler Warpkern mit geometrischem Gehäuse, leuchtenden Energieringen und Anschlussflanschen für Low-Poly-Sci-Fi-Szenen.",
+      "tags": [
+        "scifi",
+        "warp-core",
+        "reactor",
+        "energy",
+        "lowpoly",
+        "prop"
+      ],
+      "tris": 1028,
+      "dims": [
+        0.782,
+        0.782,
+        2.24
+      ],
+      "created": "2026-12-12T23:27:01Z",
+      "method": "script",
+      "materials": [
+        "dark_metal_frame",
+        "energy_glass",
+        "accent_trim"
+      ],
+      "files": {
+        "glb": "assets/low-poly-warp-core/model.glb",
+        "preview": "assets/low-poly-warp-core/preview.webp",
+        "script": "assets/low-poly-warp-core/script.py",
+        "fbx": "assets/low-poly-warp-core/model.fbx",
+        "concept": "assets/low-poly-warp-core/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 152732,
+        "model.fbx": 706492
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein vertikaler, stilisierter Sci-Fi-Zylinder aus dunklen Platten mit goldenen Anschlüssen, der wie ein leeres Gehäuse ohne sichtbaren Energiekern wirkt.",
+        "problems": [
+          "Fehlende leuchtende Energieringe oder zentraler Kern: Das Asset entspricht nicht der Beschreibung eines Warp Cores mit Energie, da das leuchtende Innere komplett fehlt; Korrektur: Geometrische Ringe oder einen leuchtenden Zylinder im Innere",
+          "Die goldenen Anschlüsse sind sehr einfache Quader und wirken etwas klobig; Korrektur: Die Anschlüsse feiner ausarbeiten oder abfasen, um weniger nach einem 'Haufen Klötze' auszusehen."
+        ]
+      }
+    },
+    {
+      "id": "blocky-lounge-chair",
+      "name": "Blocky Lounge Chair",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "description": "Ein klobiger, niedrig-polygonaler Clubsessel mit sichtbaren Holzrahmen und dickem Stoffpolster, passend zu stilisierten Low-Poly-Interieurs.",
+      "tags": [
+        "furniture",
+        "chair",
+        "lowpoly",
+        "wood",
+        "fabric",
+        "interior"
+      ],
+      "tris": 1080,
+      "dims": [
+        0.96,
+        1.01,
+        0.924
+      ],
+      "created": "2026-12-12T23:15:49Z",
+      "method": "script",
+      "materials": [
+        "stylized_wood",
+        "fabric_cushion"
+      ],
+      "files": {
+        "glb": "assets/blocky-lounge-chair/model.glb",
+        "preview": "assets/blocky-lounge-chair/preview.webp",
+        "script": "assets/blocky-lounge-chair/script.py",
+        "fbx": "assets/blocky-lounge-chair/model.fbx",
+        "concept": "assets/blocky-lounge-chair/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 52024,
+        "model.fbx": 36636
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein blockiger Clubsessel mit blauen Polstern und sichtbarem braunem Holzrahmen.",
+        "problems": [
+          "Die vorderen Beine sind inkonsistent ausgeführt (links wirken es wie zwei dünne Streben, rechts ein einzelner Klotz), was die blockige Einheitlichkeit stört; Korrektur: An allen vier Ecken einheitliche, einzelne Klotz-Beine verwenden.",
+          "Der vertikale Holzstreifen rechts hinter der Rückenlehne wirkt lose oder falsch platziert und nicht mit dem Sitzrahmen verbunden; Korrektur: Den Streben mit dem Rahmen verschmelzen oder entfernen."
+        ]
+      }
+    },
     {
       "id": "retro-arcade-cabinet-mini",
       "name": "Retro Arcade Cabinet Mini",
@@ -49,6 +289,16 @@
       "bytes": {
         "model.glb": 58372,
         "model.fbx": 455596
+      },
+      "review": {
+        "score": 3,
+        "looks_like": "Ein klobiger, einfarbiger rosa Quader mit einem kleineren Quader oben und einem winzigen gelben Knopf an der Seite, der nur sehr entfernt an einen Arcade-Automaten erinnert.",
+        "problems": [
+          "Fehlender gewölbter Bildschirm: Die Vorderseite ist eine flache Fläche, Korrektur: Einen abgerundeten Zylinder oder Halbzylinder als Bildschirm vor den Korpus setzen.",
+          "Fehlender großer Joystick: Kein Joystick vorhanden, Korrektur: Einen großen zylindrischen Joystick mit Kugelkopf auf der Vorderseite platzieren.",
+          "Fehlende drei runde Buttons: Nur ein einzelner kleiner gelber Punkt ist sichtbar, Korrektur: Drei gleich große, pastellfarbene runde Buttons nebeneinander anordnen.",
+          "Zu primitiv und klobig: Wirkt wie ein Haufen einfacher Quader ohne Details, Korrektur: Bedienfeldplatte, Bodenplatte und Marke als separate, proportionierte Primitiven ausarbeiten."
+        ]
       }
     },
     {
@@ -86,6 +336,15 @@
       "bytes": {
         "model.glb": 116168,
         "model.fbx": 547452
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein blockiger, zweihandiger Hammer mit einem kubischen Kopf und einem langen Stiel mit segmentiertem Griffende.",
+        "problems": [
+          "Der Kopf ist ein symmetrischer Würfel ohne erkennbare Schlagfläche oder Gegengewicht/Spitze auf der Rückseite, was für einen Warhammer untypisch ist; Korrektur: Kopf asymmetrisch gestalten (flache Vorderseite, Spitze oder Pollen hinten).",
+          "Die angeblichen Runen sind nur einfache Kreise und nicht als Schriftzeichen erkennbar; Korrektur: Echte Runen-Symbole auf die Kopfseiten texturieren oder als Erhebung modellieren.",
+          "Der Stiel tritt mittig aus der Vorderseite des Kopfes statt durch ein zentrales Auge im Kopf; Korrektur: Stiel im Kopf verankern oder ein Auge modellieren, damit es konstruktiv sinnvoll wirkt."
+        ]
       }
     },
     {
@@ -123,6 +382,16 @@
       "bytes": {
         "model.glb": 81412,
         "model.fbx": 471356
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, metallischer Mittelblock mit zwei großen, schwarzen, rechteckigen Flächen mit weißem Gitter, die grob wie Flügel angebracht sind.",
+        "problems": [
+          "Die Flügel sind einfache, flache Rechtecke ohne stilisierte Flügelform oder Aerodynamik; Korrektur: Geometrie in Flügelform modellieren oder zugespitzte Primitiven verwenden.",
+          "Keine holographische Transparenz oder Leuchtkraft erkennbar, nur opakes Schwarz mit Wireframe-Textur; Korrektur: Transparentes, evtl. emissives Material verwenden.",
+          "Kein klarer Magnet- oder Befestigungsmechanismus für Rucksack/Gürtel sichtbar; Korrektur: Einen sichtbaren Clip, Ösen oder Magnetanschluss am Gehäuse hinzufügen.",
+          "Die Teile wirken wie lose aneinandergestellte Primitiven mit harten, unschönen Übergängen; Korrektur: Kanten abrunden oder Booleans für saubere Verbindungen nutzen."
+        ]
       }
     },
     {
@@ -160,6 +429,14 @@
       "bytes": {
         "model.glb": 184952,
         "model.fbx": 1415324
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein handgezeichneter, niedrig-polygoneller Bonsai-Baum mit einer runden, wolkenartigen Krone auf einem flachen Steinsockel.",
+        "problems": [
+          "Stamm: Die Äste stecken an den Gabelungen ineinander oder überschneiden sich unschön; die Meshes sollten sauber getrennt oder verbunden werden.",
+          "Krone: Der Übergang von der Blattmasse zum Stamm ist abrupt und wirkt wie ein einfaches Aufsetzen statt eines organischen Ansatzes."
+        ]
       }
     },
     {
@@ -197,6 +474,15 @@
       "bytes": {
         "model.glb": 218760,
         "model.fbx": 1075820
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkelgrauer, sechseckiger Behälter mit offenem Oberteil, Griff und vertikalen Eckstreben, der grob einer Sci-Fi-Transportkiste ähnelt.",
+        "problems": [
+          "Die vertikalen Streben an den Ecken wirken teilweise losgelöst oder schwebend neben dem Korpus statt fest integriert; Verbindung zum Rahmen herstellen.",
+          "Der Griff besitzt keine sichtbaren Aufhängungen oder Befestigungen am Rand und scheint in die Kante zu clipping; Montagepunkte hinzufügen.",
+          "Der beschriebene Datenport ist nicht erkennbar; sollte an einer sichtbaren Seite platziert werden."
+        ]
       }
     },
     {
@@ -234,6 +520,15 @@
       "bytes": {
         "model.glb": 166524,
         "model.fbx": 1025388
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein chunky, niedrigpolygoneller Blasebalg mit Holzplatten, gefaltetem Balg und einer Metalldüse, der insgesamt erkennbar ist.",
+        "problems": [
+          "Die kleinen goldenen Würfel (Nieten) schweben los in der Umgebung statt am Holzbalg befestigt zu sein; sie sollten an den Platten angebracht oder entfernt werden.",
+          "Das Metallauslassrohr ist nur ein kleiner Kegel und wirkt nicht massiv genug; es sollte größer und robuster modelliert werden.",
+          "Die Verbindung zwischen den Holzplatten und dem Balg wirkt etwas unpräzise; leichte Überlappungen oder Befestigungsdetails würden den Zusammenhalt verbessern."
+        ]
       }
     }
   ]

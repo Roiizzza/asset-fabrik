@@ -1,0 +1,69 @@
+{
+  "id": "cloud-night-light",
+  "name": "Cloud Night Light",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Eine wolkenförmige Nachttischlampe in sanften Pastelltönen mit matter Kunststoffschale und diffus leuchtendem Kern für Kinderzimmer.",
+  "tags": [
+    "decoration",
+    "lamp",
+    "cloud",
+    "pastel",
+    "cute",
+    "nightlight"
+  ],
+  "size_m": [
+    0.32,
+    0.16,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "matte_plastic_shell",
+      "color": "#a8d0e6",
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "name": "emissive_core",
+      "color": "#fff8e7",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-12T23:32:13Z",
+  "method": "script",
+  "tris": 408,
+  "verts": 222,
+  "dims": [
+    0.311,
+    0.162,
+    0.19
+  ],
+  "poly_budget": 700,
+  "attempts": 1,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "image_to_3d": null
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine weiße, niedrigpoly-wolkenförmige Lampe auf einem runden Sockel, bestehend aus ineinandergreifenden Kugeln ohne Farbgebung oder Leuchteffekt.",
+    "problems": [
+      "Fehlende Pastellfarben: Das Asset ist komplett weiß/grau statt in sanften Pastelltönen wie im Briefing gefordert. Korrektur: Materialfarben auf pastellblau, -rosa oder -gelb ändern.",
+      "Kein leuchtender Kern sichtbar: Der diffuse Lichtkern fehlt optisch komplett. Korrektur: Ein separates, emissives Innenobjekt oder Shader hinzufügen.",
+      "Kugeln stecken stark ineinander: Die Wolkenformen wirken wie rohe Primitiven ohne glatten Übergang. Korrektur: Boolesche Operation oder glattere Übergänge zwischen den Sphären erstellen."
+    ]
+  },
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 31440,
+    "model.fbx": 186108
+  }
+}

@@ -37,5 +37,6 @@
   "trellis_prompt": "post-apocalyptic rusted sardine tin with peeling label, dented metal",
   "build_notes": "Create the main body from a vertically scaled cylinder with 16 segments. Add a second smaller cylinder on top for the lid rim. Deform the main cylinder vertices randomly to create dents and bulges. Model the pull-tab as a flattened torus segment attached to the lid. Use a scaled box for the label wrapper, conforming it to the cylinder curvature. Add a few small box primitives as peeled label corners lifting off the surface.",
   "created": "2026-12-12T23:03:49Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "us wie: Eine zerquetschte, spitzige Schachtel oder ein abstrakter Klotz, keine erkennbare Sardinenbüchse.). Probleme: Fehlende Hauptteile: Kein zylindrischer Dosenkörper, kein Deckelrand und kein Etikett sichtbar; stattdessen ragen spitze Dreiecke aus dem Unterteil hervor. Korrektur: Modellieren Sie einen flachen, rechteckigen Dosenkörper mit Deckel und fü; Falsch platzierte Teile: Die weißen, spitzen Fortsätze an den Ecken sehen aus wie Geometry-Fehler oder falsch platzierte Primitiven, nicht wie verbeultes Blech. Korrektur: Entfernen Sie die Spitzen und formen Sie den Körper durch Beulen am ; Material/Textur: Fehlende Rost- und Abblätterungseffekte; die Oberflächen sind einfarbig und wirken nicht wie alter Blech. Korrektur: Fügen Sie Rosttexturen und abblätternde Papieroberflächen hinzu."
 }

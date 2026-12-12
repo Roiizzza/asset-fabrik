@@ -1,0 +1,76 @@
+{
+  "id": "modular-airlock-frame",
+  "name": "Modular Airlock Frame",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein segmentierter, hochdetaillierter Türrahmen mit hydraulischen Zylindern, Warnleuchten und Gummidichtungen für modulare Sci-Fi-Korridore.",
+  "tags": [
+    "architecture",
+    "door",
+    "scifi",
+    "hard-surface",
+    "modular",
+    "airlock"
+  ],
+  "size_m": [
+    2.5,
+    0.4,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal_panel",
+      "color": "#3a3f47",
+      "roughness": 0.4,
+      "metallic": 0.85
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0
+    },
+    {
+      "name": "emissive_strip",
+      "color": "#ff4400",
+      "roughness": 0.1,
+      "metallic": 0.5
+    }
+  ],
+  "created": "2026-12-12T23:37:23Z",
+  "method": "script",
+  "tris": 2340,
+  "verts": 1264,
+  "dims": [
+    2.5,
+    0.411,
+    3.0
+  ],
+  "poly_budget": 4200,
+  "attempts": 1,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "image_to_3d": null
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein segmentierter Metall-Türrahmen im Sci-Fi-Stil mit Verstrebungen, Nieten und einem Mittelsteg.",
+    "problems": [
+      "Fehlende hydraulische Zylinder an den Gelenken oder Ecken, wie in der Beschreibung vorgesehen; Vorschlag: Zylinder-Primitiven an den Verbindungspunkten hinzufügen.",
+      "Keine sichtbaren Gummidichtungen zwischen den Segmenten; Vorschlag: Dünne, farblich abgehobene Ringe oder Platten an den Fugen einfügen.",
+      "Die schwarzen Quadrate wirken wie Löcher statt wie Warnleuchten; Vorschlag: Leuchtende Emissive-Materialien oder hervorstehende Zylinder für Lichter verwenden."
+    ]
+  },
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 220012,
+    "model.fbx": 889916
+  }
+}
