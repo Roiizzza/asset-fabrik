@@ -32,6 +32,10 @@ def build():
 
 def mock_chat(messages):
     text = messages[-1]["content"]
+    if isinstance(text, list):
+        text = " ".join(p.get("text", "") for p in text if p.get("type") == "text")
+    if "Du pruefst die Vorschau" in text:
+        return json.dumps({"score": 7, "looks_like": "mock", "problems": []})
     if "Asset-Fabrik" in text:
         picks = random.sample(_NAMES, 3)
         out = []

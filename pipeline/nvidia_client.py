@@ -107,32 +107,47 @@ def _chat_once(base_url: str, key: str, model: str, messages: list[dict], max_to
     return content
 
 
-def chat(messages: list[dict], max_tokens: int | None = None, temperature: float | None = None) -> str:
+LAST_MODEL = None
+
+
+def chat(messages: list[dict], max_tokens: int | None = None, temperature: float | None = None, task: str = "mesh") -> str:
+    """Chat-Anfrage fuer eine Aufgabe (ideas | mesh | review). Probiert die Modelle aus config nvidia.models[task]."""
+    global LAST_MODEL
     if MOCK:
         from mock_data import mock_chat
+        LAST_MODEL = f"mock-{task}"
         return mock_chat(messages)
     n = _conf["nvidia"]
     max_tokens = max_tokens or n["chat_max_tokens"]
     temperature = n["chat_temperature"] if temperature is None else temperature
     errors = []
-    try:
+    for model in n["models"][task]:
         for mt in (max_tokens, min(max_tokens * 2, 60000)):
             try:
-                text = _chat_once(n["chat_base_url"], _key(), n["chat_model"], messages, mt, temperature)
+                text = _chat_once(n["chat_base_url"], _key(), model, messages, mt, temperature)
                 if text.strip():
+                    LAST_MODEL = model
                     return text
+                errors.append(f"{model}: leere Antwort")
+                break
             except ApiError as e:
-                if str(e) != "LENGTH":
-                    raise
-                errors.append("Antwort leer (Token-Limit), versuche mit mehr Tokens")
-        raise ApiError("; ".join(errors) or "leere Antwort")
-    except (ApiError, KeyError, ValueError) as e:
-        orkey = os.environ.get("OPENROUTER_API_KEY", "").strip()
-        if not orkey:
-            raise
-        print(f"[nvidia_client] NVIDIA-Chat fehlgeschlagen ({e}); Fallback OpenRouter", flush=True)
+                if str(e) == "LENGTH":
+                    errors.append(f"{model}: Token-Limit, versuche mit mehr Tokens")
+                    continue
+                errors.append(f"{model}: {e}")
+                break
+            except (KeyError, ValueError) as e:
+                errors.append(f"{model}: {type(e).__name__}: {e}")
+                break
+        print(f"[nvidia_client] Modell {model} fuer '{task}' fehlgeschlagen, naechstes ...", flush=True)
+    orkey = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    if orkey and task != "review":
         fb = _conf["fallback"]
-        return _chat_once(fb["openrouter_url"], orkey, fb["openrouter_model"], messages, max_tokens, temperature)
+        print("[nvidia_client] Fallback OpenRouter", flush=True)
+        text = _chat_once(fb["openrouter_url"], orkey, fb["openrouter_model"], messages, max_tokens, temperature)
+        LAST_MODEL = fb["openrouter_model"]
+        return text
+    raise ApiError("; ".join(errors)[-600:])
 
 
 def extract_code(text: str) -> str:

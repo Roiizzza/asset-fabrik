@@ -18,7 +18,9 @@ from pathlib import Path
 from PIL import Image
 
 from common import PIPELINE, QUEUE_PENDING, cfg, now_iso, read_json, write_json
+import nvidia_client
 from nvidia_client import BudgetExceeded, chat, extract_code, generate_image, working_image_models
+from review import review_preview
 from qa import check_outputs, check_script
 
 SECRET_ENV = ("NVIDIA_API_KEY", "OPENROUTER_API_KEY", "GITHUB_TOKEN", "GH_TOKEN")
@@ -110,16 +112,17 @@ def process(spec_id: str, out_root: Path) -> dict:
 
         prompt = (PIPELINE / "prompts" / "meshscript.md").read_text(encoding="utf-8").replace("{SPEC}", spec_for_prompt(spec))
         messages = [{"role": "user", "content": prompt}]
-        code, last_error = "", ""
+        code, last_error, mesh_model = "", "", None
         for attempt in range(1, conf["build"]["mesh_attempts"] + 1):
             if attempt == 1:
-                code = extract_code(chat(messages))
+                code = extract_code(chat(messages, task="mesh"))
             else:
                 fix = (PIPELINE / "prompts" / "fix.md").read_text(encoding="utf-8")
                 fix = (fix.replace("{NAME}", spec["name"]).replace("{ERROR}", last_error[-2500:]).replace("{CODE}", code)
                        .replace("{BUDGET}", str(spec["poly_budget"])).replace("{SIZE}", str(spec["size_m"])))
-                code = extract_code(chat([{"role": "user", "content": fix}]))
+                code = extract_code(chat([{"role": "user", "content": fix}], task="mesh"))
 
+            mesh_model = nvidia_client.LAST_MODEL
             problems = check_script(code)
             if problems:
                 last_error = "Statische Pruefung: " + "; ".join(problems)
@@ -144,6 +147,19 @@ def process(spec_id: str, out_root: Path) -> dict:
                 print(f"[{spec_id}] Versuch {attempt}: {last_error}", flush=True)
                 continue
 
+            rv = None
+            if conf["review"]["enabled"]:
+                rv = review_preview(build / "preview.png", spec)
+                if rv:
+                    print(f"[{spec_id}] Review: {rv}", flush=True)
+                    need = (conf["review"]["min_score"] if attempt < conf["build"]["mesh_attempts"]
+                            else conf["review"]["last_attempt_min_score"])
+                    if rv["score"] < need:
+                        last_error = (f"Visuelle Pruefung (Score {rv['score']}/10, du siehst aus wie: {rv['looks_like']}). "
+                                      f"Probleme: " + "; ".join(rv["problems"] or ["Objekt nicht erkennbar"]))
+                        print(f"[{spec_id}] Versuch {attempt}: {last_error}", flush=True)
+                        continue
+
             for name in ("model.glb", "model.fbx", "preview.webp"):
                 if (build / name).exists():
                     shutil.copy(build / name, outdir / name)
@@ -154,7 +170,8 @@ def process(spec_id: str, out_root: Path) -> dict:
                 "tris": res["tris"], "verts": res["verts"], "dims": res["dims"],
                 "poly_budget": spec["poly_budget"],
                 "attempts": attempt,
-                "models": {"llm": conf["nvidia"]["chat_model"], "image": images["image_model"]},
+                "models": {"llm": mesh_model, "image": images["image_model"]},
+                "review": rv,
                 "files": {
                     "glb": "model.glb", "preview": "preview.webp", "script": "script.py",
                     **({"fbx": "model.fbx"} if (outdir / "model.fbx").exists() else {}),

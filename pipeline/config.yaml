@@ -1,7 +1,11 @@
 # Zentrale Konfiguration der Asset-Fabrik.
 nvidia:
   chat_base_url: https://integrate.api.nvidia.com/v1
-  chat_model: nvidia/nemotron-3-ultra-550b-a55b
+  # Pro Aufgabe eine Liste: das erste erreichbare Modell wird genutzt, die naechsten sind Fallbacks.
+  models:
+    ideas:  [nvidia/nemotron-3-ultra-550b-a55b, moonshotai/kimi-k3.1-pro]
+    mesh:   [moonshotai/kimi-k3.1-pro, nvidia/nemotron-3-ultra-550b-a55b]
+    review: [nvidia/nemotron-3.5-super-vl-120b-a12b, moonshotai/kimi-k3.1-pro]   # Vision: bekommt das Vorschaubild
   image_base_url: https://ai.api.nvidia.com/v1/genai
   # Reihenfolge = Praeferenz. Das erste Modell, das mit deinem Key antwortet, wird genutzt.
   # Nicht erreichbare Modelle (404 "Function not found") werden pro Lauf uebersprungen.
@@ -48,6 +52,11 @@ ideas:
     - medieval
     - cute pastel
     - retro arcade
+
+review:
+  enabled: true               # Vision-Modell prueft die Vorschau
+  min_score: 5                # 1-10; darunter wird das Skript ueberarbeitet
+  last_attempt_min_score: 3   # im letzten Versuch wird laxer akzeptiert
 
 build:
   max_per_run: 8              # Matrix-Groesse pro Build-Lauf

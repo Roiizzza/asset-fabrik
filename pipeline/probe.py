@@ -18,9 +18,20 @@ def main() -> int:
         return 1
     h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "Accept": "application/json"}
 
-    r = requests.post(f"{conf['chat_base_url']}/chat/completions", headers=h, timeout=180, json={
-        "model": conf["chat_model"], "max_tokens": 300, "messages": [{"role": "user", "content": "Sag nur: ok"}]})
-    rows.append((conf["chat_model"], "chat", r.status_code, r.text[:100].replace("\n", " ")))
+    models = []
+    for lst in conf["models"].values():
+        for m in lst:
+            if m not in models:
+                models.append(m)
+    chat_ok = False
+    for m in models:
+        try:
+            r = requests.post(f"{conf['chat_base_url']}/chat/completions", headers=h, timeout=240, json={
+                "model": m, "max_tokens": 400, "messages": [{"role": "user", "content": "Sag nur: ok"}]})
+            rows.append((m, "chat", r.status_code, r.text[:100].replace("\n", " ") if not r.ok else "ok"))
+            chat_ok = chat_ok or r.ok
+        except Exception as e:  # noqa: BLE001
+            rows.append((m, "chat", "ERR", str(e)[:100]))
 
     for m in conf["image_models"]:
         try:
@@ -38,7 +49,7 @@ def main() -> int:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write("## NVIDIA-Probe\n" + text + "\n")
-    return 0 if rows[0][2] == 200 else 1
+    return 0 if chat_ok else 1
 
 
 if __name__ == "__main__":

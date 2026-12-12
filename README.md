@@ -2,7 +2,8 @@
 
 Ein GitHub-Repo, das **dauerhaft 3D-Modelle für Spiele erzeugt** und auf einer Website zum Download anbietet (Godot und Unity).
 
-- **Nemotron 3 Ultra** (kostenloser NVIDIA-Endpoint) erfindet Assets und schreibt für jedes ein Blender-Skript.
+- **Nemotron 3 Ultra** (kostenloser NVIDIA-Endpoint) erfindet die Assets, **Kimi K3.1 Pro** schreibt die Blender-Skripte (mit Nemotron als Fallback), **Nemotron 3.5 Super VL** prüft die Vorschau visuell.
+- **Ein einziger API-Key** (`NVIDIA_API_KEY`) genügt für alle diese Modelle und die Bildgenerierung.
 - **NVIDIA-Bild-API** (FLUX) erzeugt Konzeptbilder und kachelbare Texturen.
 - **Blender (headless in GitHub Actions)** baut daraus Modelle, rendert Vorschauen und exportiert **GLB** (Godot) und **FBX** (Unity).
 - **GitHub Pages** zeigt alles als Galerie mit 3D-Viewer, Suche, Filter, Einzel-Download und ZIP-Auswahl.
@@ -43,7 +44,8 @@ Ideen (Nemotron)  →  queue/pending/<id>.json
         3. Sicherheitsprüfung des Skripts (AST-Allowlist, kein Netzwerk/Dateizugriff, keine Secrets in der Umgebung)
         4. Blender: Mesh bauen, joinen, normalisieren, UV, Vorschau, GLB + FBX
         5. QA: Dreiecksbudget, Dateigröße, gültige GLB, Vorschau nicht leer
-        6. Bei Fehlern bekommt Nemotron den Fehlertext und repariert das Skript (bis 3 Versuche)
+        6. Vision-Review: Ein Bildmodell bewertet die Vorschau (Score 1-10) und nennt konkrete Probleme
+        7. Bei Fehlern (Blender, QA oder niedriger Score) bekommt das Skriptmodell den Befund und repariert das Skript (bis 3 Versuche)
    └─ Sammeln: docs/assets/<id>/ + docs/catalog.json  →  Pages-Deploy
 ```
 
@@ -64,6 +66,8 @@ python -m http.server --directory ../docs 8000
 Mit echtem Key: `export NVIDIA_API_KEY=nvapi-...` und ohne `MOCK`.
 
 ## Einstellungen (`pipeline/config.yaml`)
+
+**Modelle pro Aufgabe** stehen unter `nvidia.models` (`ideas`, `mesh`, `review`). Jede Liste ist eine Fallback-Kette: Das erste erreichbare Modell wird genutzt. Welche Modelle dein Key wirklich erreicht, zeigt der Workflow „0 · API-Probe". Die Vision-Prüfung lässt sich unter `review.enabled` abschalten.
 
 Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config stehen Ideen pro Lauf, Kategorien und Stile, Dreiecksbudget, Texturgröße und das **Tageslimit** `max_assets_per_day` (Standard 24), das das kostenlose Kontingent schützt.
 

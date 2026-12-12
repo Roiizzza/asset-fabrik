@@ -44,7 +44,7 @@ def main() -> int:
               .replace("{STYLES}", ", ".join(random.sample(conf["ideas"]["styles"], 4)))
               .replace("{EXISTING}", "\n".join(f"- {n}" for n in recent) or "(noch nichts)"))
 
-    text = chat([{"role": "user", "content": prompt}], temperature=0.9)
+    text = chat([{"role": "user", "content": prompt}], temperature=0.9, task="ideas")
     try:
         items = extract_json(text)
     except ValueError as e:
