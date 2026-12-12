@@ -41,6 +41,10 @@ Ist TRELLIS nicht erreichbar oder das Ergebnis schlecht (Review-Score unter 5), 
 
 Der Image-Modus von TRELLIS ist im kostenlosen Preview-Endpoint **nicht** nutzbar: Er akzeptiert nur vier vordefinierte Beispielbilder. Das FLUX-Referenzbild ist deshalb nur eine Illustration der Idee und nicht die Vorlage für das Modell.
 
+## Endlosschleife
+
+Nach jedem erfolgreichen Bau-Lauf entscheidet der Job `loop` (`pipeline/next_step.py`), was als Nächstes passiert: sind Specs in der Queue, startet er wieder „Bauen", ist sie leer, startet er „Ideen". So läuft die Fabrik ohne Wartezeit durch, bis das Tageslimit (`build.max_assets_per_day`) erreicht ist. Schutz vor Endlosschleifen: Es wird nur weitergemacht, wenn in den letzten 90 Minuten mindestens ein Asset fertig wurde. Ab dem nächsten UTC-Tag, bzw. nach einem Ausfall, übernehmen die Cron-Zeitpläne wieder.
+
 ## Wie ein Asset entsteht
 
 ```

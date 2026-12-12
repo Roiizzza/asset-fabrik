@@ -9,6 +9,10 @@ on:
         description: Anzahl neuer Ideen
         default: "6"
 
+concurrency:
+  group: ideas
+  cancel-in-progress: false
+
 permissions:
   contents: write
   actions: write     # um den Build-Workflow anzustossen
