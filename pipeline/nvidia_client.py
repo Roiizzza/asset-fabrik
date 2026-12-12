@@ -85,7 +85,8 @@ def _post(url: str, headers: dict, payload: dict, attempts: int = 5, timeout=(10
 
 # ----------------------------------------------------------------- Chat ----
 
-def _chat_once(base_url: str, key: str, model: str, messages: list[dict], max_tokens: int, temperature: float) -> str:
+def _chat_once(base_url: str, key: str, model: str, messages: list[dict], max_tokens: int, temperature: float,
+               attempts: int = 5) -> str:
     r = _post(
         f"{base_url}/chat/completions",
         {"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
@@ -97,6 +98,7 @@ def _chat_once(base_url: str, key: str, model: str, messages: list[dict], max_to
             "top_p": 0.95,
             "stream": False,
         },
+        attempts=attempts,
     )
     if r.status_code != 200:
         raise ApiError(f"Chat HTTP {r.status_code}: {r.text[:300]}")
@@ -121,10 +123,12 @@ def chat(messages: list[dict], max_tokens: int | None = None, temperature: float
     max_tokens = max_tokens or n["chat_max_tokens"]
     temperature = n["chat_temperature"] if temperature is None else temperature
     errors = []
-    for model in n["models"][task]:
+    models = n["models"][task]
+    for i, model in enumerate(models):
+        attempts = 2 if i < len(models) - 1 else 4   # ueberlastetes Modell: schnell zum naechsten wechseln
         for mt in (max_tokens, min(max_tokens * 2, 60000)):
             try:
-                text = _chat_once(n["chat_base_url"], _key(), model, messages, mt, temperature)
+                text = _chat_once(n["chat_base_url"], _key(), model, messages, mt, temperature, attempts)
                 if text.strip():
                     LAST_MODEL = model
                     return text
