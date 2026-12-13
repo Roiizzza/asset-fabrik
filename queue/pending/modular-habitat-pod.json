@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly sci-fi habitat pod cylindrical hull solar wings airlock",
   "build_notes": "Model the central hull as a tall cylinder. Cap the top and bottom with cones for the nose and tail. Attach four wide flat boxes symmetrically as solar panel wings. Insert a rectangular box on the side for the airlock door. Add a thin vertical cylinder on top as the communications antenna. Place four short cylinders at the base as landing struts.",
   "created": "2026-12-13T02:08:27Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis) | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }

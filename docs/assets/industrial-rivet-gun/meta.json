@@ -1,0 +1,148 @@
+{
+  "id": "industrial-rivet-gun",
+  "name": "Industrial Rivet Gun",
+  "category": "tools",
+  "style": "retro arcade",
+  "description": "Ein retro-arcade-industrieller Nietpistolen-Prototyp mit stahlfarbenem Korpus, Gummigriff und Messingakzenten.",
+  "tags": [
+    "rivet",
+    "gun",
+    "industrial",
+    "retro"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#3a6ea5",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture"
+    },
+    {
+      "name": "rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber grip texture with horizontal ribbing and worn surface"
+    },
+    {
+      "name": "brass",
+      "color": "#b5a642",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture"
+    }
+  ],
+  "created": "2026-12-13T03:09:31Z",
+  "method": "script",
+  "tris": 1992,
+  "verts": 1030,
+  "dims": [
+    0.395,
+    0.14,
+    0.347
+  ],
+  "poly_budget": 2500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein silbernes Pistolenmodell mit schwarzem Griff und Messingringen, das die Grundform trifft, aber die blauen Farbpartien, den rot-weiß-blauen Streifen, Nieten und den roten Abzug vermisst.",
+    "passes": 3,
+    "chosen_pass": 3,
+    "scores": [
+      3,
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 3,
+      "looks_like": "Ein generischer grauer Sci-Fi-Blaster mit völlig anderer Geometrie, fehlendem blauen Hauptzylinder, fehlendem Messinglauf und fehlenden Referenz-Details wie Nieten oder Streifen.",
+      "geometry_problems": [
+        "Hauptgehäuse: Ersetze den aktuellen Mittelteil durch einen großen blauen Zylinder mit flacher Stirnseite vorne, ca. 0.12 m Durchmesser und 0.15 m Länge, zentriert zwischen Lauf und Verlängerung.",
+        "Laufspitze: Füge links einen offenen hohlen Messingzylinder hinzu, ca. 0.04 m Durchmesser und 0.06 m Länge, mit davorgesetztem Befestigungsring.",
+        "Griff: Ersetze den Griff durch einen schwarzen senkrechten Zylinder mit geriffelter Oberfläche und Messingring am Boden, ca. 0.08 m breit und 0.12 m hoch.",
+        "Endkappe: Füge rechts eine blaue Endkappe mit Messingring am Rand hinzu, ca. 0.06 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 3,
+      "looks_like": "Ein dünnes silbernes Rohr mit goldenen Ringen und schwarzem Griff, das dem voluminösen blauen Referenzmodell nicht ähnelt.",
+      "geometry_problems": [
+        "Hauptgehäuse: Vergrößern zu einem zylindrischen Volumen mit ca. 0.12 m Durchmesser und flacher Stirnseite vorne, statt aktueller dünner silberner Rohrform.",
+        "Streifen: Rot-weiß-blaues umlaufendes Band am Übergang zwischen Hauptgehäuse und Verlängerung hinzufügen, Breite ca. 0.02 m.",
+        "Abzug: Kleines rotes Teil unter dem Gehäuse im hinteren Bereich hinzufügen, ca. 0.03 m groß.",
+        "Nieten: Kleine silberne Zylinder am Hauptgehäuse vorne und seitlich hinzufügen, Durchmesser ca. 0.01 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 6,
+      "looks_like": "Ein silbernes Pistolenmodell mit schwarzem Griff und Messingringen, das die Grundform trifft, aber die blauen Farbpartien, den rot-weiß-blauen Streifen, Nieten und den roten Abzug vermisst.",
+      "geometry_problems": [
+        "Fehlenden rot-weiß-blauen Streifen am Übergang zwischen Hauptgehäuse und Verlängerung hinzufügen (ca. 0.02 m breit, umlaufend).",
+        "Kleine silberne Nieten am Hauptgehäuse (vorn und seitlich) hinzufügen, ca. 0.01 m Durchmesser.",
+        "Laufspitze links als hohlen Messingzylinder mit offener Vorderseite ausführen, statt massiver silberner Zylinder.",
+        "Dünnen schwarzen Stab, der unter dem Modell herausragt, entfernen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 164256,
+    "model.fbx": 745148
+  }
+}

@@ -1,8 +1,10 @@
 {
-  "generated": "2026-12-13T02:32:41Z",
-  "count": 24,
+  "generated": "2026-12-13T03:36:00Z",
+  "count": 27,
   "categories": {
-    "food": 2,
+    "food": 3,
+    "tools": 3,
+    "vehicles": 3,
     "sci-fi": 2,
     "furniture": 2,
     "characters-accessories": 2,
@@ -10,16 +12,177 @@
     "decoration": 2,
     "containers": 2,
     "architecture": 2,
-    "tools": 2,
     "nature": 2,
-    "weapons": 2,
-    "vehicles": 2
+    "weapons": 2
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "pastel-cupcake-tower",
+      "name": "Pastel Cupcake Tower",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein niedlicher pastellfarbener Cupcake-Turm aus drei gestapelten Cupcakes mit rosa Frosting und bunten Streuseln.",
+      "tags": [
+        "cupcake",
+        "tower",
+        "pastel",
+        "food"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.522,
+        0.521,
+        0.6
+      ],
+      "created": "2026-12-13T03:10:55Z",
+      "method": "trellis",
+      "materials": [
+        "cake",
+        "frosting",
+        "sprinkles"
+      ],
+      "files": {
+        "glb": "assets/pastel-cupcake-tower/model.glb",
+        "preview": "assets/pastel-cupcake-tower/preview.webp",
+        "fbx": "assets/pastel-cupcake-tower/model.fbx",
+        "concept": "assets/pastel-cupcake-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117860,
+        "model.fbx": 1849580
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein zweistufiger Cupcake-Turm mit rosa Frosting und Streuseln, aber die Förmchen sind glatt und einfarbig lila statt geriffelt und mehrfarbig gestreift.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "industrial-rivet-gun",
+      "name": "Industrial Rivet Gun",
+      "category": "tools",
+      "style": "retro arcade",
+      "description": "Ein retro-arcade-industrieller Nietpistolen-Prototyp mit stahlfarbenem Korpus, Gummigriff und Messingakzenten.",
+      "tags": [
+        "rivet",
+        "gun",
+        "industrial",
+        "retro"
+      ],
+      "tris": 1992,
+      "dims": [
+        0.395,
+        0.14,
+        0.347
+      ],
+      "created": "2026-12-13T03:09:31Z",
+      "method": "script",
+      "materials": [
+        "steel",
+        "rubber",
+        "brass"
+      ],
+      "files": {
+        "glb": "assets/industrial-rivet-gun/model.glb",
+        "preview": "assets/industrial-rivet-gun/preview.webp",
+        "script": "assets/industrial-rivet-gun/script.py",
+        "fbx": "assets/industrial-rivet-gun/model.fbx",
+        "concept": "assets/industrial-rivet-gun/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 164256,
+        "model.fbx": 745148
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein silbernes Pistolenmodell mit schwarzem Griff und Messingringen, das die Grundform trifft, aber die blauen Farbpartien, den rot-weiß-blauen Streifen, Nieten und den roten Abzug vermisst.",
+        "passes": 3,
+        "chosen_pass": 3,
+        "scores": [
+          3,
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "hover-cargo-pallet",
+      "name": "Hover Cargo Pallet",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "description": "Ein schwebender Frachtpaletten-Transporter mit vier Leuchttriebwerken, zentralem Container und seitlichen Relings.",
+      "tags": [
+        "hover",
+        "cargo",
+        "pallet",
+        "sci-fi"
+      ],
+      "tris": 3574,
+      "dims": [
+        1.364,
+        1.175,
+        0.6
+      ],
+      "created": "2026-12-13T02:55:44Z",
+      "method": "script",
+      "materials": [
+        "hull_metal",
+        "hover_glow",
+        "cargo_metal"
+      ],
+      "files": {
+        "glb": "assets/hover-cargo-pallet/model.glb",
+        "preview": "assets/hover-cargo-pallet/preview.webp",
+        "script": "assets/hover-cargo-pallet/script.py",
+        "fbx": "assets/hover-cargo-pallet/model.fbx",
+        "concept": "assets/hover-cargo-pallet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 290004,
+        "model.fbx": 803516
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein flacher Hover-Transporter mit zentralem Kasten, aber die Basis ist zu breit und die Eckleuchten sowie Kasten-Details fehlen oder sind falsch farbig.",
+        "passes": 4,
+        "chosen_pass": 3,
+        "scores": [
+          1,
+          3,
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "neon-sushi-roll",
       "name": "Neon Sushi Roll",

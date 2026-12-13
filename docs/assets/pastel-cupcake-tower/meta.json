@@ -1,0 +1,105 @@
+{
+  "id": "pastel-cupcake-tower",
+  "name": "Pastel Cupcake Tower",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein niedlicher pastellfarbener Cupcake-Turm aus drei gestapelten Cupcakes mit rosa Frosting und bunten Streuseln.",
+  "tags": [
+    "cupcake",
+    "tower",
+    "pastel",
+    "food"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "cake",
+      "color": "#d2691e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable crumbly cake texture, top-down"
+    },
+    {
+      "name": "frosting",
+      "color": "#ff69b4",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy pink frosting texture"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tiny colorful sprinkle pattern"
+    }
+  ],
+  "created": "2026-12-13T03:10:55Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8933,
+  "dims": [
+    0.522,
+    0.521,
+    0.6
+  ],
+  "poly_budget": 2500,
+  "models": {
+    "llm": null,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein zweistufiger Cupcake-Turm mit rosa Frosting und Streuseln, aber die Förmchen sind glatt und einfarbig lila statt geriffelt und mehrfarbig gestreift.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 6,
+      "looks_like": "Ein zweistufiger Cupcake-Turm mit rosa Frosting und Streuseln, aber die Förmchen sind glatt und einfarbig lila statt geriffelt und mehrfarbig gestreift.",
+      "geometry_problems": [
+        "Top-Förmchen: Füge vertikale Rillen hinzu und reduziere den Außendurchmesser um ca. 0.02 m, sodass der obere Cupcake schmaler als der untere ist.",
+        "Bottom-Förmchen: Füge vertikale Rillen hinzu und erhöhe den Außendurchmesser um ca. 0.02 m gegenüber dem Top-Förmchen.",
+        "Streusel: Ersetze die flachen Punkte durch winzige 3D-Zylinder und Kugeln mit ca. 0.005 m Größe auf beiden Frosting-Oberflächen.",
+        "Oberer Cupcake: Verringere den Gesamtdurchmesser der oberen Etage um ca. 0.02 m im Vergleich zur unteren Etage."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1117860,
+    "model.fbx": 1849580
+  }
+}

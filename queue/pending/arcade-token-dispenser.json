@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly retro arcade token dispenser metal red plastic glass",
   "build_notes": "Create a rectangular box for the main cabinet body. Attach a thin vertical cylinder on the front as the coin slot. Add a flat box on the front for the button panel with several small cube buttons. Place a short cylinder on the side as the lever. Build a small box at the bottom rear for the token hopper. Add four tiny boxes at the bottom corners as feet.",
   "created": "2026-12-13T02:08:27Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
