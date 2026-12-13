@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-13T08:03:01Z",
-  "count": 34,
+  "generated": "2026-12-13T08:25:48Z",
+  "count": 35,
   "categories": {
     "containers": 4,
+    "decoration": 3,
     "weapons": 3,
     "sci-fi": 3,
     "furniture": 3,
@@ -12,7 +13,6 @@
     "tools": 3,
     "vehicles": 3,
     "characters-accessories": 2,
-    "decoration": 2,
     "nature": 2
   },
   "license": {
@@ -20,6 +20,59 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "fantasy-lantern-post",
+      "name": "Fantasy Lantern Post",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "description": "Ein kunstvoll bemalter Laternenpfahl mit Holzstamm, Metallrahmen und Glasfenstern, der Wege in Fantasy-Welten beleuchtet.",
+      "tags": [
+        "lantern",
+        "fantasy",
+        "hand-painted"
+      ],
+      "tris": 1812,
+      "dims": [
+        1.198,
+        1.198,
+        2.586
+      ],
+      "created": "2026-12-13T08:25:35Z",
+      "method": "script",
+      "materials": [
+        "wood",
+        "metal",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/fantasy-lantern-post/model.glb",
+        "preview": "assets/fantasy-lantern-post/preview.webp",
+        "script": "assets/fantasy-lantern-post/script.py",
+        "fbx": "assets/fantasy-lantern-post/model.fbx",
+        "concept": "assets/fantasy-lantern-post/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 109708,
+        "model.fbx": 50524
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Laternenpfahl mit zu kleinem runden Sockel, langem dünnem Holzpfahl und fehlenden ornamentalen Details wie Eckbeschlägen, Verschluss und Lüftungslöchern.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-tool-chest",
       "name": "Cartoon Chunky Tool Chest",
