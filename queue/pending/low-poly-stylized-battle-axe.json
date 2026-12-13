@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized battle axe double blade wooden haft leather grip",
   "build_notes": "Create two wedge-shaped boxes (approximated by tapered boxes) for the double blade, joined at the center. Add a thin box along the blade edges to sharpen the look. Model a long cylinder as the haft (length 0.78 m, radius 0.025 m). Wrap a torus around the upper haft as a leather grip. Place two thin boxes as metal bands near the blade junction and near the pommel. Add a sphere at the haft end as a pommel. Attach a small cone on the pommel as a spike. Scatter four tiny cylinders as decorative rivets on the blade faces.",
   "created": "2026-12-13T05:13:54Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 2/10 unter Mindestwert 5 (script)"
 }

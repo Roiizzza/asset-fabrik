@@ -43,5 +43,6 @@
   "trellis_prompt": "cute pastel hover terminal with screen antenna knobs and glow strips",
   "build_notes": "Create a rounded box (approximated by a box with beveled edges) for the main body (0.4x0.35x0.2 m). Add a thin box on the front face as a screen. Place a thin cylinder on top as an antenna. Attach three small torus shapes on the side as control knobs. Add four thin boxes on the sides as cooling vents. Insert two elongated boxes along the bottom edge as light strips using the glow material. Model two small cylinders on the rear as cable ports. Finish with a cone on the top front as a hologram projector.",
   "created": "2026-12-13T05:13:54Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }

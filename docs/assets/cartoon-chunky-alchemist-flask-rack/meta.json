@@ -1,0 +1,169 @@
+{
+  "id": "cartoon-chunky-alchemist-flask-rack",
+  "name": "Cartoon Chunky Alchemist Flask Rack",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Ein buntes, klobiges Regal für Alchemistenfläschchen mit drei Halterungen, Tropfschale und dekorativen Knöpfen.",
+  "tags": [
+    "alchemy",
+    "flask",
+    "rack",
+    "cartoon"
+  ],
+  "size_m": [
+    0.5,
+    0.3,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "bright_wood",
+      "color": "#ffb347",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted wood texture, bright orange-yellow, matte finish, cartoon style"
+    },
+    {
+      "name": "glass_flask",
+      "color": "#88ccee",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture with subtle refraction, light blue tint, low poly"
+    },
+    {
+      "name": "metal_knob",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished gold metal texture, reflective, cartoon style"
+    }
+  ],
+  "created": "2026-12-13T05:40:23Z",
+  "method": "script",
+  "tris": 916,
+  "verts": 498,
+  "dims": [
+    0.571,
+    0.3,
+    0.902
+  ],
+  "poly_budget": 2500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein orange-goldenes Regal mit drei undurchsichtigen blauen Kugelkolben auf goldenen Hälsen, das farblich und strukturell stark von der bunten Referenz abweicht.",
+    "passes": 4,
+    "chosen_pass": 4,
+    "scores": [
+      1,
+      1,
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 1,
+      "looks_like": "Ein dunkles, braunes Holzfass mit Metallbändern und drei Töpfen oben, das keinerlei Ähnlichkeit mit dem bunten Alchemisten-Regal aus der Referenz hat.",
+      "geometry_problems": [
+        "Gesamte Geometrie: Ersetze das fassförmige Grundmodell durch einen kompakten, zweistufigen Ständer mit breitem, flachem Sockel, vier Beinen und einer Mittelplatte mit drei Flaschenhalterungen, ca. 0.5 x 0.3 x 0.9 m groß.",
+        "Flaschen: Füge drei Flaschen mit abgerundetem Kegel-/Kugel-Korpus, Zylinder-Hals und farbigem Inhalt (grün, orange, blau) in die Mittelplatte ein, derzeit fehlen sie komplett.",
+        "Sockel und Beine: Füge einen pinken, abgerundeten Sockel und vier Zylinder-Beine (gelb/pink) unter die Mittelplatte hinzu, derzeit fehlen beide.",
+        "Stopfen: Setze auf jeden Flaschenhals einen zylindrischen Stopfen (weiss/weiss/blau), derzeit fehlen alle Stopfen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "score": 1,
+      "looks_like": "Ein rosa gestapelter Scheibenturm mit grünen Füßen und braunen Ringen, der keinerlei Ähnlichkeit mit einem Alchemisten-Flaskenregal hat.",
+      "geometry_problems": [
+        "Gesamtform: Ersetze den gestapelten rosa Scheibenturm durch ein Regal mit drei separaten Flaschen (links grün, mitte orange, rechts blau) auf einer Mittelplatte.",
+        "Sockel: Ersetze den unteren Ring-Sockel durch einen breiten, flachen, pinken abgerundeten Quader in den Zielproportionen.",
+        "Mittelplatte: Füge eine dünne abgerundete Platte mit drei runden Aussparungen ein, Oberseite hellblau/weiss, Seite hellviolett.",
+        "Beine: Setze vier Zylinder-Beine unter die Mittelplatte (vorne links gelb, vorne rechts gelb, hinten rechts pink, hinten links gelb) statt grüner Füße am Sockel."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 3,
+      "looks_like": "Ein offenes, orangefarbenes Holzgestell mit drei weißen Flaschen und einer schwebenden Kugel, das farblich und formal stark von der bunten, chunkigen Referenz abweicht.",
+      "geometry_problems": [
+        "Sockel: Ersetze das aktuelle offene Holzgestell durch einen massiven, stark abgerundeten Sockel-Quader in Pink, ca. 0.5 m breit, 0.3 m tief und 0.15 m hoch.",
+        "Beine: Setze 4 Zylinder-Beine unter die Mittelplatte (vorne links gelb, vorne rechts gelb, hinten rechts pink, hinten links gelb), Durchmesser ca. 0.05 m.",
+        "Flaschen: Färbe die Flaschenkorpusse links grün, Mitte orange, rechts blau mit sichtbarem Inhalt und bringe die zentrale Flasche als höchstes Element auf ca. 0.9 m Gesamthöhe.",
+        "Schwebendes Objekt: Entferne die gold-weiße Kugel, die oberhalb der mittleren Flasche schwebt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Ein orange-goldenes Regal mit drei undurchsichtigen blauen Kugelkolben auf goldenen Hälsen, das farblich und strukturell stark von der bunten Referenz abweicht.",
+      "geometry_problems": [
+        "Mittelplatte: Füge drei runde Aussparungen hinzu und führe die Flaschenhälse von unten durch die Platte, statt sie nur darauf zu setzen.",
+        "Mittlere Flasche: Mache den Korpus deutlich höher und kegelförmiger, damit sie wie in der Referenz das höchste Element ist.",
+        "Sockel: Runde alle Kanten stark ab, um den chunky, abgerundeten Quader der Referenz zu erhalten.",
+        "Beine: Modelle die vier Beine als separate Zylinder unter der Platte, nicht als verschmolzenen Block."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 71824,
+    "model.fbx": 389980
+  }
+}

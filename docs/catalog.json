@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-13T05:12:26Z",
-  "count": 28,
+  "generated": "2026-12-13T06:26:31Z",
+  "count": 31,
   "categories": {
+    "furniture": 3,
+    "props": 3,
+    "containers": 3,
     "architecture": 3,
     "food": 3,
     "tools": 3,
     "vehicles": 3,
     "sci-fi": 2,
-    "furniture": 2,
     "characters-accessories": 2,
-    "props": 2,
     "decoration": 2,
-    "containers": 2,
     "nature": 2,
     "weapons": 2
   },
@@ -20,6 +20,169 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-oak-writing-desk",
+      "name": "Medieval Oak Writing Desk",
+      "category": "furniture",
+      "style": "medieval",
+      "description": "Ein massiver Eichenschreibtisch mit vier gedrechselten Beinen, einer Schublade und einem integrierten Kerzenhalter.",
+      "tags": [
+        "desk",
+        "oak",
+        "medieval",
+        "study"
+      ],
+      "tris": 1010,
+      "dims": [
+        1.086,
+        0.669,
+        0.75
+      ],
+      "created": "2026-12-13T06:14:19Z",
+      "method": "script",
+      "materials": [
+        "oak_wood",
+        "iron_fittings"
+      ],
+      "files": {
+        "glb": "assets/medieval-oak-writing-desk/model.glb",
+        "preview": "assets/medieval-oak-writing-desk/preview.webp",
+        "script": "assets/medieval-oak-writing-desk/script.py",
+        "fbx": "assets/medieval-oak-writing-desk/model.fbx",
+        "concept": "assets/medieval-oak-writing-desk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 61356,
+        "model.fbx": 34684
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein hellbrauner Low-Poly-Schreibtisch mit Schublade und vier Beinen, der der Referenz grob ähnelt, aber die massiven Seitenblenden, Eckkonsolen, überstehende Tischplatte und dunklen Holztöne vermissen",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-alchemist-flask-rack",
+      "name": "Cartoon Chunky Alchemist Flask Rack",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "Ein buntes, klobiges Regal für Alchemistenfläschchen mit drei Halterungen, Tropfschale und dekorativen Knöpfen.",
+      "tags": [
+        "alchemy",
+        "flask",
+        "rack",
+        "cartoon"
+      ],
+      "tris": 916,
+      "dims": [
+        0.571,
+        0.3,
+        0.902
+      ],
+      "created": "2026-12-13T05:40:23Z",
+      "method": "script",
+      "materials": [
+        "bright_wood",
+        "glass_flask",
+        "metal_knob"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-alchemist-flask-rack/model.glb",
+        "preview": "assets/cartoon-chunky-alchemist-flask-rack/preview.webp",
+        "script": "assets/cartoon-chunky-alchemist-flask-rack/script.py",
+        "fbx": "assets/cartoon-chunky-alchemist-flask-rack/model.fbx",
+        "concept": "assets/cartoon-chunky-alchemist-flask-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 71824,
+        "model.fbx": 389980
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein orange-goldenes Regal mit drei undurchsichtigen blauen Kugelkolben auf goldenen Hälsen, das farblich und strukturell stark von der bunten Referenz abweicht.",
+        "passes": 4,
+        "chosen_pass": 4,
+        "scores": [
+          1,
+          1,
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-ammo-crate",
+      "name": "Low-poly Stylized Ammo Crate",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Eine robuste Munitionskiste aus Holz mit Metallverstärkungen, Deckel, Tragegriffen und einem Schloss.",
+      "tags": [
+        "ammo",
+        "crate",
+        "military",
+        "storage"
+      ],
+      "tris": 900,
+      "dims": [
+        0.6,
+        0.4,
+        0.35
+      ],
+      "created": "2026-12-13T05:38:54Z",
+      "method": "script",
+      "materials": [
+        "pine_wood",
+        "steel_bands",
+        "brass_lock"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-ammo-crate/model.glb",
+        "preview": "assets/low-poly-stylized-ammo-crate/preview.webp",
+        "script": "assets/low-poly-stylized-ammo-crate/script.py",
+        "fbx": "assets/low-poly-stylized-ammo-crate/model.fbx",
+        "concept": "assets/low-poly-stylized-ammo-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 96928,
+        "model.fbx": 181436
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine stilisierte Holzkiste mit Deckel und Eckpfosten, die jedoch im Vergleich zur Referenz zu langgestreckt ist und eine starke Holzmaserung statt einer einheitlichen sandfarbenen Oberfläche zeigt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "modular-habitat-pod",
       "name": "Modular Habitat Pod",

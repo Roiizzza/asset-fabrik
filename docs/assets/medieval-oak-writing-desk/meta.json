@@ -1,0 +1,120 @@
+{
+  "id": "medieval-oak-writing-desk",
+  "name": "Medieval Oak Writing Desk",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein massiver Eichenschreibtisch mit vier gedrechselten Beinen, einer Schublade und einem integrierten Kerzenhalter.",
+  "tags": [
+    "desk",
+    "oak",
+    "medieval",
+    "study"
+  ],
+  "size_m": [
+    1.2,
+    0.7,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood grain texture, top-down view, warm brown tones"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed iron metal texture, dark gray"
+    }
+  ],
+  "created": "2026-12-13T06:14:19Z",
+  "method": "script",
+  "tris": 1010,
+  "verts": 585,
+  "dims": [
+    1.086,
+    0.669,
+    0.75
+  ],
+  "poly_budget": 2200,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein hellbrauner Low-Poly-Schreibtisch mit Schublade und vier Beinen, der der Referenz grob ähnelt, aber die massiven Seitenblenden, Eckkonsolen, überstehende Tischplatte und dunklen Holztöne vermissen",
+    "passes": 2,
+    "chosen_pass": 2,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 3,
+      "looks_like": "Ein einfarbiger, klobiger Low-Poly-Kasten mit zwei vorderen Beinen und einer Schublade, der nicht wie ein massiver Schreibtisch mit vier gedrechselten Beinen wirkt.",
+      "geometry_problems": [
+        "Beine: Ersetzen Sie die aktuellen kurzen Quader-Beine durch vier gedrechselte Beine an allen vier Ecken, Höhe ca. 0.55 m, da hinten keine Beine sichtbar sind und die vorderen zu klobig sind.",
+        "Tischplatte: Fügen Sie einen leichten Überstand von ca. 0.03 m auf allen Seiten hinzu und runden Sie die Kanten ab, da die Platte bündig abschließt und keine gerundeten Kanten hat.",
+        "Eckkonsolen und Unterrahmen: Fügen Sie geschnitzte Eckkonsolen unter der Plattenkante und einen verbindenden Unterrahmen zwischen den Beinen hinzu, da diese Teile komplett fehlen.",
+        "Schublade: Reduzieren Sie die Höhe der Schubladenfront auf ca. 0.15 m und schaffen Sie einen sichtbaren Spalt zur Platte, da die Schublade aktuell zu hoch und klobig wirkt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Ein hellbrauner Low-Poly-Schreibtisch mit Schublade und vier Beinen, der der Referenz grob ähnelt, aber die massiven Seitenblenden, Eckkonsolen, überstehende Tischplatte und dunklen Holztöne vermissen",
+      "geometry_problems": [
+        "Seitenblenden: Geschlossene vertikale Boxen zwischen den Beinen an Vorder- und Rückseite sowie den Seiten hinzufügen, Höhe ca. 0.5 m bis unter die Tischplatte, statt offener Rahmen.",
+        "Eckkonsolen: An den vier Ecken unter der Tischplatte geschnitzte Quader mit Ausparungen hinzufügen, Größe ca. 0.1 x 0.1 x 0.15 m, wie in der Referenz.",
+        "Tischplatte: Die Platte muss an allen Seiten leicht über den Korpus hinausragen (Überstand ca. 0.03 m), aktuell ist sie bündig abschließend.",
+        "Schubladenfront: Das runde Griff-Element durch ein flaches, schwarzes Schlüsselloch ersetzen, das in die Front eingelassen ist (Durchmesser ca. 0.02 m)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 61356,
+    "model.fbx": 34684
+  }
+}

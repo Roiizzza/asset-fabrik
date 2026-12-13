@@ -1,0 +1,124 @@
+{
+  "id": "low-poly-stylized-ammo-crate",
+  "name": "Low-poly Stylized Ammo Crate",
+  "category": "containers",
+  "style": "low-poly stylized",
+  "description": "Eine robuste Munitionskiste aus Holz mit Metallverstärkungen, Deckel, Tragegriffen und einem Schloss.",
+  "tags": [
+    "ammo",
+    "crate",
+    "military",
+    "storage"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "pine_wood",
+      "color": "#a67c52",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pine wood planks texture, light brown, visible grain"
+    },
+    {
+      "name": "steel_bands",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed steel texture, dark gray"
+    },
+    {
+      "name": "brass_lock",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture, golden yellow"
+    }
+  ],
+  "created": "2026-12-13T05:38:54Z",
+  "method": "script",
+  "tris": 900,
+  "verts": 488,
+  "dims": [
+    0.6,
+    0.4,
+    0.35
+  ],
+  "poly_budget": 1800,
+  "models": {
+    "llm": "moonshotai/kimi-k3.1-pro",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine stilisierte Holzkiste mit Deckel und Eckpfosten, die jedoch im Vergleich zur Referenz zu langgestreckt ist und eine starke Holzmaserung statt einer einheitlichen sandfarbenen Oberfläche zeigt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Eine Munitionskiste mit falschen Zusatzteilen wie Tragegriffen, Metallbändern und Schloss statt der schlichten Referenz.",
+      "geometry_problems": [
+        "Tragegriffe an linker und rechter Seite entfernen (Referenz sieht keine Griffe vor).",
+        "Schwarze Metallbänder mit Nieten an den Ecken entfernen und durch schmale vertikale Holz-Eckpfosten ersetzen (Referenz: keine Bänder/Nieten).",
+        "Goldfarbenes Schloss an der Vorderseite entfernen (Referenz: kein Schloss sichtbar).",
+        "Flache Seitenfelder zwischen den Eckpfosten modellieren (aktuell sind es vertikale Holzlatten)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 6,
+      "looks_like": "Eine stilisierte Holzkiste mit Deckel und Eckpfosten, die jedoch im Vergleich zur Referenz zu langgestreckt ist und eine starke Holzmaserung statt einer einheitlichen sandfarbenen Oberfläche zeigt.",
+      "geometry_problems": [
+        "Korpus: Breite von ca. 0.6 m auf ca. 0.35 m reduzieren und Höhe auf ca. 0.35 m anheben, um die würfelförmige Silhouette (ca. 1:1:1) der Referenz zu erreichen; aktuell deutlich breiter als hoch."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 96928,
+    "model.fbx": 181436
+  }
+}
