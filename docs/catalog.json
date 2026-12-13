@@ -1,25 +1,189 @@
 {
-  "generated": "2026-12-13T17:16:35Z",
-  "count": 35,
+  "generated": "2026-12-13T18:07:34Z",
+  "count": 38,
   "categories": {
+    "weapons": 4,
+    "food": 4,
     "containers": 4,
+    "nature": 3,
     "decoration": 3,
-    "weapons": 3,
     "sci-fi": 3,
     "furniture": 3,
     "props": 3,
     "architecture": 3,
-    "food": 3,
     "tools": 3,
     "vehicles": 3,
-    "characters-accessories": 2,
-    "nature": 2
+    "characters-accessories": 2
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-twin-blade-polearm",
+      "name": "Cartoon Chunky Twin Blade Polearm",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter, cartoonhafter Doppelklingen-Stab mit dickem Holzschaft, massiven Metallklingen und Ledergriff für komische Kämpfe.",
+      "tags": [
+        "polearm",
+        "twin-blade",
+        "cartoon"
+      ],
+      "tris": 1738,
+      "dims": [
+        0.7,
+        0.33,
+        2.2
+      ],
+      "created": "2026-12-13T18:07:18Z",
+      "method": "script",
+      "materials": [
+        "wood",
+        "metal",
+        "leather"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-twin-blade-polearm/model.glb",
+        "preview": "assets/cartoon-chunky-twin-blade-polearm/preview.webp",
+        "script": "assets/cartoon-chunky-twin-blade-polearm/script.py",
+        "fbx": "assets/cartoon-chunky-twin-blade-polearm/model.fbx",
+        "concept": "assets/cartoon-chunky-twin-blade-polearm/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 149192,
+        "model.fbx": 465484
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine vertikale Stangenwaffe mit blockigem Metallkopf, zentralem Stachel, zwei seitlichen Quader-Klingen, braunen Lederringen und silberner Endkappe, die jedoch zu schlank und ohne diagonale Ausrichtun",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-ration-block",
+      "name": "Post-Apocalyptic Ration Block",
+      "category": "food",
+      "style": "post-apocalyptic",
+      "description": "Ein kompakter, versiegelter Rationsblock in Plastikhülle mit Folienverschluss und Kartonverpackung für dystopische Überlebensszenarien.",
+      "tags": [
+        "ration",
+        "food",
+        "post-apocalyptic"
+      ],
+      "tris": 712,
+      "dims": [
+        0.06,
+        0.06,
+        0.05
+      ],
+      "created": "2026-12-13T17:49:32Z",
+      "method": "script",
+      "materials": [
+        "plastic",
+        "foil",
+        "cardboard"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-ration-block/model.glb",
+        "preview": "assets/post-apocalyptic-ration-block/preview.webp",
+        "script": "assets/post-apocalyptic-ration-block/script.py",
+        "fbx": "assets/post-apocalyptic-ration-block/model.fbx",
+        "concept": "assets/post-apocalyptic-ration-block/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 177792,
+        "model.fbx": 971116
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein würfelförmiger Kartonblock mit überstehendem Deckel, vertikalen Rillen statt glatter Oberfläche, fehlendem unteren Klebeband und ohne Wasserlaufspuren.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stone-obelisk",
+      "name": "Low-Poly Stone Obelisk",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein schlanker, niedrigpolygonaler Obelisk aus Stein mit konischer Spitze und dekorativen Ringen, passend für stilisierte Naturumgebungen.",
+      "tags": [
+        "obelisk",
+        "stone",
+        "low-poly"
+      ],
+      "tris": 718,
+      "dims": [
+        1.0,
+        1.0,
+        2.977
+      ],
+      "created": "2026-12-13T17:27:51Z",
+      "method": "script",
+      "materials": [
+        "stone",
+        "metal_band"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stone-obelisk/model.glb",
+        "preview": "assets/low-poly-stone-obelisk/preview.webp",
+        "script": "assets/low-poly-stone-obelisk/script.py",
+        "fbx": "assets/low-poly-stone-obelisk/model.fbx",
+        "concept": "assets/low-poly-stone-obelisk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 90648,
+        "model.fbx": 322604
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein Low-Poly-Steinobelisk mit korrekter Grundform aus Sockel, Schaft und Spitze, jedoch mit übermäßig starken dunklen Rissen in der Oberflächentextur.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "vision",
+        "candidates": 3,
+        "scores": [
+          7,
+          6
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 9,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "fantasy-lantern-post",
       "name": "Fantasy Lantern Post",

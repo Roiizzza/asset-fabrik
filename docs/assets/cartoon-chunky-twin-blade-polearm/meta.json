@@ -1,0 +1,173 @@
+{
+  "id": "cartoon-chunky-twin-blade-polearm",
+  "name": "Cartoon Chunky Twin Blade Polearm",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, cartoonhafter Doppelklingen-Stab mit dickem Holzschaft, massiven Metallklingen und Ledergriff für komische Kämpfe.",
+  "tags": [
+    "polearm",
+    "twin-blade",
+    "cartoon"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#D2B48C",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood plank texture, cartoon low poly, light beige, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable shiny steel plate texture, cartoon low poly, silver gray, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough leather texture, cartoon low poly, dark brown, top-down"
+    }
+  ],
+  "created": "2026-12-13T18:07:18Z",
+  "method": "script",
+  "tris": 1738,
+  "verts": 905,
+  "dims": [
+    0.7,
+    0.33,
+    2.2
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine vertikale Stangenwaffe mit blockigem Metallkopf, zentralem Stachel, zwei seitlichen Quader-Klingen, braunen Lederringen und silberner Endkappe, die jedoch zu schlank und ohne diagonale Ausrichtun",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein zu flacher, dünner Stab mit einem kleinen Kopf aus Platten statt klobiger Cartoon-Klingen, der die gewünschte Silhouette nicht erreicht.",
+      "geometry_problems": [
+        "Kopf: Die beiden Seitenklingen und der zentrale Stachel sind zu flach und dünn; sie müssen klobiger und voluminöser gestaltet werden mit mehr Tiefe und einem Breite-zu-Höhe-Verhältnis von ca. 2:1.",
+        "Schaft: Der Schaft ist zu dünn und zeigt ungewollte Segmentringe; er soll ein durchgehender, glatter Holzzylinder mit größerem Durchmesser sein.",
+        "Oberer Griff: Der kurze Ledergriff direkt unter dem Kopf ist kaum erkennbar und zu klein; er muss als brauner Zylinder am Schaftansatz deutlicher ausgearbeitet werden.",
+        "Unterer Griff: Der untere Griff ist nicht dicker als der Schaft; er soll leicht dicker als der Schaft ausgeführt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein dünner Speer mit einfachem Metallkopf und braunen Griffsegmenten, der die charakteristischen Zwillingsklingen und klobigen Proportionen der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Kopf: Zwei symmetrische klobige Axtklingen links und rechts am Metallkopf hinzufügen, Breite ca. 0.15 m, statt nur flachem Querstück.",
+        "Schaft: Durchmesser auf ca. 0.15 m erhöhen für klobigen Cartoon-Look (aktuell zu dünn).",
+        "Unterer Griff: Als einen dickeren Zylinder am unteren Schaftende ausführen, leicht dicker als der Schaft.",
+        "Endkappe: Unten als abgerundeter Metallzylinder ausführen, nicht als braune Lederkappe."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein dünner Stab mit einem kleinen metallischen Kopf und Endkappe, der die klobigen Zwillingsklingen und Ledergriffe der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Schaft: Vergrößere den Holzschaft auf Zielbreite/Tiefe 0.3 m, aktuell viel zu dünn für den chunky Cartoon-Stil.",
+        "Kopf: Füge zwei symmetrische Axtklingen links und rechts hinzu, aktuell fehlen die Zwillingsklingen; Breite ca. 0.15 m, Metall.",
+        "Oberer Griff: Füge einen dunkelbraunen Lederzylinder direkt unter dem Kopf am Schaftansatz ein, Höhe ca. 0.15 m.",
+        "Unterer Griff: Füge einen dunkelbraunen Lederzylinder am unteren Schaftende ein, leicht dicker als der Schaft, Höhe ca. 0.25 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Eine vertikale Stangenwaffe mit blockigem Metallkopf, zentralem Stachel, zwei seitlichen Quader-Klingen, braunen Lederringen und silberner Endkappe, die jedoch zu schlank und ohne diagonale Ausrichtun",
+      "geometry_problems": [
+        "Kopf: Die beiden Seitenklingen sind rechteckige Blöcke statt geschwungener Axtklingen; forme sie zu symmetrischen Axtklingen mit ca. 0.1 m Breite und 0.15 m Höhe links und rechts am Kopf um.",
+        "Schaft: Zu dünn für 'chunky' Stil; erhöhe den Durchmesser auf ca. 0.15 m über die gesamte Länge.",
+        "Oberer Griff: Nur schmaler Ring; mache ihn zu einem kurzen Zylinder von ca. 0.1 m Länge direkt unter dem Kopf.",
+        "Unterer Griff und Endkappe: Zu klein; mache den unteren Ledergriff dicker und füge eine abgerundete Metallkappe am unteren Ende hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 149192,
+    "model.fbx": 465484
+  }
+}

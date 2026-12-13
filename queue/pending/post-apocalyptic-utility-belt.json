@@ -42,5 +42,6 @@
   "trellis_prompt": "post-apocalyptic utility belt with leather strap metal buckle canvas pouches",
   "build_notes": "Model a long flat box for the belt strap. Add a cylindrical buckle at the center. Attach four small boxes as pouches on each side. Place a vertical cylinder as a canteen on the right. Add two thin torus loops as tool holders near the buckle. Include a small rectangular prism as a knife sheath. Use a thin box for a stitching detail along the strap edges. Keep all parts blocky and low-poly.",
   "created": "2026-12-13T07:47:55Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }

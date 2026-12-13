@@ -1,0 +1,170 @@
+{
+  "id": "post-apocalyptic-ration-block",
+  "name": "Post-Apocalyptic Ration Block",
+  "category": "food",
+  "style": "post-apocalyptic",
+  "description": "Ein kompakter, versiegelter Rationsblock in Plastikhülle mit Folienverschluss und Kartonverpackung für dystopische Überlebensszenarien.",
+  "tags": [
+    "ration",
+    "food",
+    "post-apocalyptic"
+  ],
+  "size_m": [
+    0.15,
+    0.1,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "plastic",
+      "color": "#E0E0E0",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear plastic wrap texture with subtle wrinkles, top-down"
+    },
+    {
+      "name": "foil",
+      "color": "#D3D3D3",
+      "roughness": 0.2,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable metallic foil texture, top-down"
+    },
+    {
+      "name": "cardboard",
+      "color": "#B5835D",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable corrugated cardboard texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T17:49:32Z",
+  "method": "script",
+  "tris": 712,
+  "verts": 384,
+  "dims": [
+    0.06,
+    0.06,
+    0.05
+  ],
+  "poly_budget": 800,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein würfelförmiger Kartonblock mit überstehendem Deckel, vertikalen Rillen statt glatter Oberfläche, fehlendem unteren Klebeband und ohne Wasserlaufspuren.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 3,
+      "looks_like": "Ein flacher, breit gerippter Block mit silbernem Band, der kaum an den kompakten, würfelförmigen Rationsblock erinnert.",
+      "geometry_problems": [
+        "Korpus: Auf 0.15 x 0.10 x 0.05 m skalieren, Oberfläche glätten und vertikale Rillen entfernen.",
+        "Deckel: Als separaten Quader oben hinzufügen, ca. 0.01 m überstehend.",
+        "Klebeband: Zwei senkrechte Streifen an linken Kanten (vorn und unten) hinzufügen, ca. 0.02 m breit."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein flacher, langer Kartonblock mit gerippten Seiten und silberner Oberplatte, der nicht dem würfelförmigen Referenzdesign entspricht.",
+      "geometry_problems": [
+        "Korpus: Gesamthöhe auf ca. 0.15 m erhöhen und Breite/Tiefe auf ca. 0.15 m reduzieren, um ein würfelförmiges Verhältnis (1:1:1) zur Referenz herzustellen.",
+        "Deckel: Überstand gleichmäßig an allen Seiten auf ca. 0.01-0.02 m anpassen und flacher ausführen, damit er den Korpus abschließt statt ihn zu überragen.",
+        "Klebeband: Senkrechten Streifen an vorderer linker Kante (ca. 0.15 m lang, 0.02 m breit) und unterer linker Ecke hinzufügen sowie rechteckige Fläche mittig auf dem Deckel platzieren.",
+        "Seitenflächen: Gerippte Geometrie entfernen und durch glatte Kartonwände mit sichtbaren Kanten ersetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein würfelförmiger Kartonblock mit überstehendem Deckel, vertikalen Rillen statt glatter Oberfläche, fehlendem unteren Klebeband und ohne Wasserlaufspuren.",
+      "geometry_problems": [
+        "Klebeband links-unten: Fehlenden senkrechten Streifen an der unteren linken Ecke des Korpuss hinzufügen.",
+        "Klebeband oben: Rechteckige Fläche auf dem Deckel vergrößern und mittig platzieren, statt kleines zentrales Rechteck."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein würfelförmiger Kartonblock mit leicht überstehendem Deckel, aber mit falscher geriffelter Oberfläche, fehlenden Klebebandstreifen und einem schwarzen Fremdteil hinten.",
+      "geometry_problems": [
+        "Klebeband oben: Als flaches Rechteck mittig auf dem Deckel platzieren, ca. 0.08 x 0.04 m groß und 0.001 m über der Oberfläche.",
+        "Klebeband links-oben: Senkrechten Streifen an der vorderen linken Kante zwischen Deckel und Korpus hinzufügen, ca. 0.04 m hoch und 0.01 m breit.",
+        "Klebeband links-unten: Senkrechten Streifen an der unteren linken Ecke des Korpus hinzufügen, ca. 0.03 m hoch und 0.01 m breit.",
+        "Korpus hinten: Schwarzes Geometrie-Stück an der unteren rechten Kante der Rückseite entfernen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 177792,
+    "model.fbx": 971116
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "low-poly-stone-obelisk",
+  "name": "Low-Poly Stone Obelisk",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein schlanker, niedrigpolygonaler Obelisk aus Stein mit konischer Spitze und dekorativen Ringen, passend für stilisierte Naturumgebungen.",
+  "tags": [
+    "obelisk",
+    "stone",
+    "low-poly"
+  ],
+  "size_m": [
+    1.0,
+    1.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#A8A8A8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone surface with subtle cracks, top-down"
+    },
+    {
+      "name": "metal_band",
+      "color": "#A8A8A8",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron band texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T17:27:51Z",
+  "method": "script",
+  "tris": 718,
+  "verts": 373,
+  "dims": [
+    1.0,
+    1.0,
+    2.977
+  ],
+  "poly_budget": 1800,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein Low-Poly-Steinobelisk mit korrekter Grundform aus Sockel, Schaft und Spitze, jedoch mit übermäßig starken dunklen Rissen in der Oberflächentextur.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "vision",
+    "candidates": 3,
+    "scores": [
+      7,
+      6
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 9,
+      "proportionen": 7,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein niedrigpolygonaler Obelisk mit Sockel, Schaft und Spitze, aber mit falschen schwarzen Rechtecken an den Sockel-Ecken und einer rissigen Marmor-Textur statt einheitlichem Mittelgrau.",
+      "geometry_problems": [
+        "Sockel: Entferne die schwarzen Rechtecke an den vier unteren Ecken, sie sind nicht in der Referenz und stören die Silhouette."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 7,
+      "looks_like": "Ein Low-Poly-Steinobelisk mit korrekter Grundform aus Sockel, Schaft und Spitze, jedoch mit übermäßig starken dunklen Rissen in der Oberflächentextur.",
+      "geometry_problems": [],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 9,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Ein stilisierter Obelisk mit Sockel, Schaft und Spitze, jedoch mit übermäßigen Oberflächenrissen und unebenen Kanten statt sauberer Low-Poly-Flächen.",
+      "geometry_problems": [
+        "Sockel: Zu einem sauberen quadratischen Quader ohne Risse und Unebenheiten umarbeiten, Höhe ca. 0.6 m.",
+        "Schaft: Hartkantige, facetierte Low-Poly-Oberflächen herstellen und übermäßige Risslinien entfernen.",
+        "Spitze: Zu einer sauberen vierseitigen Pyramide mit glatten, harten Kanten ohne Oberflächenrisse umarbeiten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 90648,
+    "model.fbx": 322604
+  }
+}
