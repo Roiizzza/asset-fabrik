@@ -1,0 +1,120 @@
+{
+  "id": "neon-sushi-roll",
+  "name": "Neon Sushi Roll",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein dickes, leuchtendes Sushi‑Röllchen mit knalligen Farben, typisch für Arcade‑Snack‑Stände.",
+  "tags": [
+    "sushi",
+    "neon",
+    "snack"
+  ],
+  "size_m": [
+    0.12,
+    0.05,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "rice",
+      "color": "#ffffff",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable short grain rice texture, top-down"
+    },
+    {
+      "name": "fish",
+      "color": "#ff6f61",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable salmon flesh texture with subtle marbling, top-down"
+    },
+    {
+      "name": "nori",
+      "color": "#1a1a2e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable roasted seaweed texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T02:05:26Z",
+  "method": "script",
+  "tris": 776,
+  "verts": 394,
+  "dims": [
+    0.12,
+    0.046,
+    0.056
+  ],
+  "poly_budget": 800,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein chunky Sushi-Röllchen mit Reiszylinder, Nori-Band und rosa Fischscheibe ist erkennbar, aber die Seitenansicht wirkt wie ein Rundprofil statt langer Zylinder und die Oberseite ist zu gewölbt statt ",
+    "passes": 3,
+    "chosen_pass": 3,
+    "scores": [
+      2,
+      3,
+      6
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkler Becher mit rot-weißem Zierband und rosa Inhalt, kein langes Sushi-Röllchen.",
+      "geometry_problems": [
+        "Form ist eine breite, kurze Schale statt langer Zylinder (0.12 m Länge, 0.02 m Radius). Zu langem Zylinder umformen.",
+        "Nori ist breites Band um Schale statt dünner Torus um Rollkern. Dünnen Torus (Tube 0.003 m) um Zylinder legen.",
+        "Reis füllt Schale statt kleiner Zylinder innen (Radius 0.015 m). Kleinen Zylinder für Reis einfügen.",
+        "Fisch liegt innen statt als Box (0.12×0.03×0.01 m) leicht gekrümmt oben auf der Rolle. Fisch-Box oben platzieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 3,
+      "looks_like": "Ein dunkler Zylinder mit einem rosa Block oben, der keine erkennbaren Sushi-Komponenten wie Reis oder Nori aufweist.",
+      "geometry_problems": [
+        "Ersetze den aktuellen Hauptkoerper durch einen langen, duennen Zylinder (Laenge 0.12m, Radius 0.02m) als Rollenkern.",
+        "Fuege einen duennen Torus (Tube 0.003m) um den Zylinder als Nori-Blatt hinzu.",
+        "Fuege einen kleineren Zylinder (Radius 0.015m) innen fuer den Reis hinzu.",
+        "Ersetze den oberen Quader durch eine leicht gebogene rechteckige Box (0.12x0.03x0.01m) mit Bend-Modifier fuer den Fisch."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 6,
+      "looks_like": "Ein chunky Sushi-Röllchen mit Reiszylinder, Nori-Band und rosa Fischscheibe ist erkennbar, aber die Seitenansicht wirkt wie ein Rundprofil statt langer Zylinder und die Oberseite ist zu gewölbt statt ",
+      "geometry_problems": [
+        "Fischscheibe oben ist zu stark gewölbt und zu dick; als flache rechteckige Box (0.12 × 0.03 × 0.01 m) neu erstellen, nur leicht gebogen.",
+        "Zylinder: von der Seite (seitlich) wirkt das Objekt wie ein Rundprofil/Endansicht statt langer Zylinder; Ausrichtung prüfen, sodass die Längsseite 0,12 m von der Seite sichtbar ist."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 28524,
+    "model.fbx": 34620
+  }
+}
