@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-13T04:27:56Z",
-  "count": 27,
+  "generated": "2026-12-13T05:12:26Z",
+  "count": 28,
   "categories": {
+    "architecture": 3,
     "food": 3,
     "tools": 3,
     "vehicles": 3,
@@ -11,7 +12,6 @@
     "props": 2,
     "decoration": 2,
     "containers": 2,
-    "architecture": 2,
     "nature": 2,
     "weapons": 2
   },
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "modular-habitat-pod",
+      "name": "Modular Habitat Pod",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "Ein modulares Sci-Fi-Habitat-Modul mit zylindrischem Rumpf, konischen Enden, Solarflügeln und einer Luftschleuse.",
+      "tags": [
+        "habitat",
+        "pod",
+        "sci-fi",
+        "modular"
+      ],
+      "tris": 2980,
+      "dims": [
+        6.793,
+        2.536,
+        4.0
+      ],
+      "created": "2026-12-13T05:12:13Z",
+      "method": "script",
+      "materials": [
+        "hull_metal",
+        "solar_panel",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/modular-habitat-pod/model.glb",
+        "preview": "assets/modular-habitat-pod/preview.webp",
+        "script": "assets/modular-habitat-pod/script.py",
+        "fbx": "assets/modular-habitat-pod/model.fbx",
+        "concept": "assets/modular-habitat-pod/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 216080,
+        "model.fbx": 716236
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rundes Sci-Fi-Habitat mit Solarpaneelen und Antenne, dem jedoch die seitlichen Luken, der kleine Kasten, das Bogenrohr und fast alle Oberflächendetails fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "pastel-cupcake-tower",
       "name": "Pastel Cupcake Tower",
