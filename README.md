@@ -92,7 +92,7 @@ Mit echtem Key: `export NVIDIA_API_KEY=nvapi-...` und ohne `MOCK`.
 
 **Modelle pro Aufgabe** stehen unter `nvidia.models` (`ideas`, `mesh`, `review`). Jede Liste ist eine Fallback-Kette: Das erste erreichbare Modell wird genutzt. Welche Modelle dein Key wirklich erreicht, zeigt der Workflow „0 · API-Probe". Die Vision-Prüfung lässt sich unter `review.enabled` abschalten.
 
-Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config stehen Ideen pro Lauf, Kategorien und Stile, Dreiecksbudget, Texturgröße und das **Tageslimit** `max_assets_per_day` (Standard 24), das das kostenlose Kontingent schützt.
+Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config stehen Ideen pro Lauf, Kategorien und Stile, Dreiecksbudget, Texturgröße und das **Tageslimit** `max_assets_per_day` (Standard 48), das das kostenlose Kontingent schützt.
 
 ## Wichtige Hinweise
 

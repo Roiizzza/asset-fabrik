@@ -84,7 +84,7 @@ build:
   texture_size: 512
   max_glb_mb: 4
   preview_size: 512
-  max_assets_per_day: 24      # Schutz fuer das kostenlose Kontingent
+  max_assets_per_day: 48      # Schutz fuer das kostenlose Kontingent
 
 license:
   assets: "CC0-1.0"
