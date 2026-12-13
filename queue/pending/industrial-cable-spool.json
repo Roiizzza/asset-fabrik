@@ -1,0 +1,39 @@
+{
+  "id": "industrial-cable-spool",
+  "name": "Industrial Cable Spool",
+  "category": "props",
+  "style": "low-poly stylized",
+  "description": "Ein robuster Kabel‑Spulen‑Behälter mit sichtbaren Wicklungen, passend für Werkstatt‑Umgebungen.",
+  "tags": [
+    "cable",
+    "spool",
+    "industrial"
+  ],
+  "poly_budget": 1800,
+  "size_m": [
+    0.5,
+    0.5,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "steel_frame",
+      "color": "#555555",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture with subtle scratches, top-down"
+    },
+    {
+      "name": "cable_rubber",
+      "color": "#2b2b2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable braided rubber cable texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized industrial cable spool, steel flanges, black braided cable windings, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized industrial cable spool with steel flanges and black braided",
+  "build_notes": "Model two large flat cylinders (radius 0.25 m, height 0.04 m) for the flanges, spaced 0.22 m apart. Connect them with a central cylinder (radius 0.05 m, height 0.22 m) as the hub. Create the wound cable by duplicating a thin torus (tube 0.008 m) around the hub, rotating each copy 15° and offsetting along the hub axis to form ~12 windings. Apply steel material to flanges and hub, rubber material to cable tori. Merge vertices, total triangles ~1800.",
+  "created": "2026-12-13T00:52:59Z",
+  "attempts": 0
+}

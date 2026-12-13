@@ -1,0 +1,39 @@
+{
+  "id": "pastel-bean-bag-chair",
+  "name": "Pastel Bean Bag Chair",
+  "category": "furniture",
+  "style": "cute pastel",
+  "description": "Ein weicher, runder Beanbag in sanften Pastelltönen, perfekt für gemütliche Leseecken.",
+  "tags": [
+    "beanbag",
+    "seat",
+    "soft"
+  ],
+  "poly_budget": 2500,
+  "size_m": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "fabric",
+      "color": "#ffb6c1",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft plush fabric texture with subtle stitching, top-down"
+    },
+    {
+      "name": "base_plastic",
+      "color": "#e0e0e0",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel bean bag chair, soft pink fabric, rounded organic shape, isolated on light gray background",
+  "trellis_prompt": "cute pastel bean bag chair with soft pink plush fabric and matte plastic base",
+  "build_notes": "Start with a low‑poly sphere (ico‑sphere, 2 subdivisions) scaled to 0.8 m diameter. Flatten the bottom by scaling Z to 0.6 m. Add a thin torus (radius 0.38 m, tube 0.02 m) at the base for a subtle rim. Subdivide the sphere once more for smoother curvature. Apply fabric material to the main body and plastic to the rim. Keep triangle count near 2500.",
+  "created": "2026-12-13T00:52:59Z",
+  "attempts": 0
+}
