@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky twin blade polearm with wooden shaft metal blades leather grip",
   "build_notes": "Create a thick cylinder for the central shaft. Attach two large flattened boxes at the top as symmetrical blades. Add a boxy crossguard between shaft and blades. Place a sphere at the bottom as a pommel. Wrap a short cylinder around the shaft middle for a leather grip. Add three torus rings along the shaft as decorative bands. Use a small box on each blade edge for a chunky bevel. Keep all shapes exaggerated and low-poly.",
   "created": "2026-12-13T07:47:55Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }

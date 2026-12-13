@@ -1,0 +1,125 @@
+{
+  "id": "cartoon-chunky-tool-chest",
+  "name": "Cartoon Chunky Tool Chest",
+  "category": "containers",
+  "style": "cartoon chunky",
+  "description": "Eine bunte, klobige Werkzeugkiste mit massivem Holzdeckel, Metallscharnieren, Schloss und Griff, ideal für stilisierte Werkstatt-Szenen.",
+  "tags": [
+    "tool-chest",
+    "container",
+    "cartoon"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b6b4a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted wood planks with cartoon brush strokes, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#999999",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "paint",
+      "color": "#ff6600",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-13T07:58:55Z",
+  "method": "script",
+  "tris": 2460,
+  "verts": 1312,
+  "dims": [
+    0.432,
+    0.297,
+    0.5
+  ],
+  "poly_budget": 2600,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine hellholzfarbene Klappkiste mit einem großen Ring oben auf dem Deckel statt vorne am Schloss, ohne Vorhängeschloss und mit vereinfachten Beschlägen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Eine hellholzfarbene Klappkiste mit einem großen Ring oben auf dem Deckel statt vorne am Schloss, ohne Vorhängeschloss und mit vereinfachten Beschlägen.",
+      "geometry_problems": [
+        "Griff: Der U-förmige Bügel sitzt oben auf dem Deckel statt vorne am Zentralverschluss; versetzen nach vorne auf die Zentralplatte und auf ca. 0.05 m Durchmesser verkleinern.",
+        "Vorhängeschloss: Fehlt komplett am Zentralverschluss; kleinen goldenen Quader (ca. 0.04 m Kantenlänge) am Schloss vorne hinzufügen.",
+        "Seitenschlösser: Fehlen als vertikale schmale Metallplatten links und rechts vorne; zwei schmale Quader (ca. 0.02 x 0.15 m) vorne links und rechts hinzufügen.",
+        "Bodenleiste: Fehlt als schmaler Hol Quader an der unteren Vorderkante; schmalen Quader (ca. 0.03 m hoch) unten vorne hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 4,
+      "looks_like": "Eine grob proportionierte Holzkiste ohne die charakteristischen Metallbeschläge, den Griff und das Schloss, mit einem falschen Ausschnitt an der Rückseite.",
+      "geometry_problems": [
+        "Zentralverschluss: Füge mittig vorne eine Metallplatte mit U-förmigem Griff und Vorhängeschloss hinzu, ca. 0,1 m breit und 0,15 m hoch.",
+        "Seitenschlösser: Füge links und rechts vorne je eine schmale vertikale Metallplatte hinzu, ca. 0,05 m breit und 0,2 m hoch.",
+        "Eckbeschläge: Füge an den vier vorderen Ecken oben und unten kleine silberne Quader hinzu, ca. 0,03 m Kantenlänge.",
+        "Rückseite: Entferne das große kreisförmige Loch in der Mitte der Rückseite und schließe die Fläche."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 2,
+        "proportionen": 6,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 177792,
+    "model.fbx": 484396
+  }
+}
