@@ -4,6 +4,7 @@ from __future__ import annotations
 import base64
 import io
 import json
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw
@@ -98,10 +99,14 @@ def feedback_text(rv: dict) -> str:
     return "\n".join(f"- {p}" for p in rv["geometry_problems"]) or "- (keine Geometrie-Probleme)"
 
 
-def describe_concept(concept: Image.Image, spec: dict) -> str:
-    """Vision-KI beschreibt das Konzeptbild (Teile, Proportionen, Details) als Vorlage fuer Modellier- und Pruefer-KI."""
+def describe_concept(concept: Image.Image, spec: dict) -> tuple[str, dict]:
+    """Vision-KI beschreibt das Konzeptbild (Teile, Proportionen, Details, Farben) als Vorlage fuer Modellier- und Pruefer-KI.
+    Gibt (Beschreibung, {materialname: "#hex"}) zurueck; bei Fehlern ("", {})."""
     prompt = (PIPELINE / "prompts" / "describe.md").read_text(encoding="utf-8")
-    prompt = prompt.replace("{NAME}", spec["name"]).replace("{STYLE}", spec["style"])
+    names = [m["name"] for m in spec["materials"]]
+    prompt = (prompt.replace("{NAME}", spec["name"]).replace("{STYLE}", spec["style"])
+              .replace("{MATERIALS}", ", ".join(names))
+              .replace("{MATERIAL_JSON}", json.dumps({n: "#rrggbb" for n in names})))
     img = concept.convert("RGB")
     img.thumbnail((768, 768))
     messages = [{"role": "user", "content": [
@@ -109,7 +114,16 @@ def describe_concept(concept: Image.Image, spec: dict) -> str:
         {"type": "image_url", "image_url": {"url": _data_url(img)}},
     ]}]
     try:
-        return chat(messages, max_tokens=3000, temperature=0.2, task="review").strip()[:1200]
+        text = chat(messages, max_tokens=3000, temperature=0.2, task="review").strip()
     except ApiError as e:
         print(f"[describe] Referenzanalyse uebersprungen: {e}", flush=True)
-        return ""
+        return "", {}
+    colors: dict = {}
+    m = re.search(r"FARBEN:\s*(\{.*?\})", text, re.S)
+    if m:
+        try:
+            colors = {k: str(v) for k, v in json.loads(m.group(1)).items() if k in names and HEX_RE.match(str(v))}
+        except ValueError:
+            colors = {}
+        text = text[:m.start()].strip()
+    return text[:1200], colors

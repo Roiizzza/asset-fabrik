@@ -18,12 +18,12 @@ from pathlib import Path
 
 from dataclasses import dataclass, field
 
-from PIL import Image
+from PIL import Image, ImageStat
 
-from common import PIPELINE, QUEUE_PENDING, cfg, now_iso, read_json, write_json
+from common import ASSETS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, load_catalog, now_iso, read_json, write_json
 import nvidia_client
-from nvidia_client import BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, working_image_models
-from review import describe_concept, feedback_text, review_asset
+from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, working_image_models
+from review import build_sheet, describe_concept, feedback_text, review_asset, _data_url
 from qa import check_outputs, check_script
 
 SECRET_ENV = ("NVIDIA_API_KEY", "OPENROUTER_API_KEY", "GITHUB_TOKEN", "GH_TOKEN")
@@ -81,7 +81,8 @@ def make_images(spec: dict, conf: dict, outdir: Path, texdir: Path) -> dict:
         tex = generate_image(f"{m['texture_prompt']}, seamless tileable texture, flat lighting, no perspective, "
                              f"{spec['style']}", size)
         if tex:
-            tex.save(texdir / f"tex_{m['name']}.png")
+            tex.save(texdir / f"raw_{m['name']}.png")
+            tint_texture(texdir / f"raw_{m['name']}.png", texdir / f"tex_{m['name']}.png", m["color"])
             info["textures"].append(m["name"])
     ims = working_image_models()
     info["image_model"] = ims[0] if (concept or info["textures"]) and ims else None
@@ -97,6 +98,48 @@ def spec_for_prompt(spec: dict) -> str:
 
 def png_to_webp(src: Path, dst: Path):
     Image.open(src).convert("RGBA").save(dst, quality=85, method=6)
+
+
+def tint_texture(raw: Path, out: Path, color: str) -> None:
+    """Faerbt eine Textur auf die Materialfarbe um, behaelt aber ihre Helligkeitsstruktur (Maserung, Fugen ...).
+    Ohne das waere Holz blass und Metall bunt, weil die Bild-KI die Farben frei erfindet."""
+    im = Image.open(raw).convert("RGB")
+    gray = im.convert("L")
+    mean = max(ImageStat.Stat(gray).mean[0], 1.0)
+    rgb = [int(color[i:i + 2], 16) for i in (1, 3, 5)]
+    chans = []
+    for c in rgb:
+        lut = [max(0, min(255, int(c * (1 + 0.85 * (l / mean - 1))))) for l in range(256)]
+        chans.append(gray.point(lut))
+    Image.merge("RGB", chans).save(out)
+
+
+def retint_all(cx, spec: dict) -> None:
+    for m in spec["materials"]:
+        raw = cx.texdir / f"raw_{m['name']}.png"
+        if raw.exists() and HEX_RE.match(str(m.get("color", ""))):
+            tint_texture(raw, cx.texdir / f"tex_{m['name']}.png", m["color"])
+
+
+def exemplar_block(spec: dict, n: int) -> str:
+    """Skripte der bestbewerteten bestehenden Assets (gleiche Kategorie zuerst) als Vorbild fuer die Modellier-KI."""
+    if n <= 0:
+        return ""
+    cands = []
+    for a in load_catalog().get("assets", []):
+        rv = a.get("review") or {}
+        f = ASSETS / a["id"] / "script.py"
+        if a.get("method") == "script" and rv.get("score", 0) >= 6 and f.exists() and a["id"] != spec.get("id"):
+            cands.append((a["category"] == spec["category"], rv["score"], a["created"], a, f))
+    cands.sort(key=lambda c: c[:3], reverse=True)
+    out = []
+    for _, score, _, a, f in cands[:n]:
+        code = f.read_text(encoding="utf-8")[:5000]
+        out.append(f"## {a['name']} (Pruefer-Score {score}/10, gut gelungen)\n```python\n{code}\n```")
+    if not out:
+        return ""
+    return ("# Erprobte Beispiele aus dieser Fabrik (so detailliert und strukturiert soll dein Skript etwa sein; "
+            "kopiere sie nicht, baue dein Objekt)\n" + "\n\n".join(out) + "\n")
 
 
 def fill(template: str, **kw) -> str:
@@ -120,6 +163,8 @@ class Cand:
     prompt: str | None = None      # TRELLIS-Prompt
     mesh_model: str | None = None
     rv: dict | None = None
+    source: str = "text"          # "text" (Text-Modellierer), "vision" (Modellierer mit Bildsicht), "trellis"
+    pass_no: int = 0
 
 
 class Ctx:
@@ -138,7 +183,8 @@ class Ctx:
 
 # --------------------------------------------------------------------- Bauen --
 
-def script_build(cx: Ctx, spec: dict, request: list[dict] | None = None, code: str | None = None) -> tuple[Cand | None, str]:
+def script_build(cx: Ctx, spec: dict, request: list[dict] | None = None, code: str | None = None,
+                 task: str = "mesh") -> tuple[Cand | None, str]:
     """Blender-Skript-Weg. `request` = Nachricht(en) an die Modellier-KI (erste Antwort liefert den Code),
     oder `code` = vorhandenes Skript (nur neu bauen, z. B. nach Textur-/Farbkorrektur)."""
     conf = cx.conf
@@ -149,11 +195,11 @@ def script_build(cx: Ctx, spec: dict, request: list[dict] | None = None, code: s
         if attempt == 1 and code is not None:
             pass
         elif attempt == 1:
-            code = extract_code(chat(request, task="mesh"))
+            code = extract_code(chat(request, task=task))
         else:
             fix = fill(prompt_file("fix.md"), NAME=spec["name"], ERROR=last_error[-2500:], CODE=code,
                        BUDGET=spec["poly_budget"], SIZE=spec["size_m"])
-            code = extract_code(chat([{"role": "user", "content": fix}], task="mesh"))
+            code = extract_code(chat([{"role": "user", "content": fix}], task=task))
         mesh_model = nvidia_client.LAST_MODEL or mesh_model
         problems = check_script(code)
         if problems:
@@ -215,80 +261,156 @@ def apply_texture_and_color_fixes(cx: Ctx, spec: dict, rv: dict) -> dict:
         print(f"[{spec['id']}] Bild-KI: neue Textur fuer {m['name']}: {fx['better_prompt'][:80]}", flush=True)
         tex = generate_image(f"{fx['better_prompt']}, seamless tileable texture, flat lighting, no perspective, {spec['style']}", size)
         if tex:
-            tex.save(cx.texdir / f"tex_{m['name']}.png")
+            tex.save(cx.texdir / f"raw_{m['name']}.png")
             m["texture_prompt"] = fx["better_prompt"]
     for fx in rv["color_fixes"]:
         m = next((m for m in spec["materials"] if m["name"] == fx["material"]), None)
         if m:
             m["color"] = fx["color"]
+    retint_all(cx, spec)
     return spec
 
 
-def correct(cx: Ctx, cand: Cand, rv: dict) -> tuple[Cand | None, str]:
-    """Schickt die Korrekturen der Pruefer-KI an die jeweils zustaendige KI und baut neu."""
+def correct(cx: Ctx, cand: Cand, rv: dict) -> tuple[list[Cand], str]:
+    """Schickt die Korrekturen der Pruefer-KI an die jeweils zustaendigen KIs und baut neu. Liefert 0 bis 2 neue Kandidaten."""
     spec = cand.spec
     if cand.method == "trellis":
-        # TRELLIS-Prompt neu schreiben lassen (Textmodell), dann neu generieren
         msg = fill(prompt_file("correct_trellis.md"), NAME=spec["name"], STYLE=spec["style"], PROMPT=cand.prompt,
                    LOOKS_LIKE=rv["looks_like"], FEEDBACK=feedback_text(rv))
         try:
             new_prompt = str(extract_json(chat([{"role": "user", "content": msg}], task="ideas"))["trellis_prompt"]).strip()[:77]
         except (ValueError, KeyError, TypeError) as e:
-            return None, f"Prompt-Korrektur fehlgeschlagen: {e}"
+            return [], f"Prompt-Korrektur fehlgeschlagen: {e}"
         print(f"[{spec['id']}] Korrektur an TRELLIS-Prompt-KI: '{cand.prompt}' -> '{new_prompt}'", flush=True)
-        return trellis_build(cx, spec, new_prompt)
+        c, err = trellis_build(cx, spec, new_prompt)
+        if c:
+            c.source = "trellis"
+        return ([c] if c else []), err
 
-    # Skript-Weg: Texturen/Farben an die Bild-KI bzw. Spec, Geometrie an die Modellier-KI
+    # Skript-Weg: Texturen/Farben an die Bild-KI bzw. Spec, Geometrie an die Modellier-KIs
     new_spec = apply_texture_and_color_fixes(cx, spec, rv) if (rv["texture_fixes"] or rv["color_fixes"]) else spec
-    if rv["geometry_problems"]:
-        msg = fill(prompt_file("correct_mesh.md"), NAME=spec["name"], SCORE=rv["score"], LOOKS_LIKE=rv["looks_like"],
-                   FEEDBACK=feedback_text(rv), SPEC=spec_for_prompt(new_spec), CODE=cand.code,
-                   CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar)",
-                   BUDGET=spec["poly_budget"], SIZE=spec["size_m"])
-        print(f"[{spec['id']}] Korrektur an Modellier-KI: {len(rv['geometry_problems'])} Punkte", flush=True)
-        return script_build(cx, new_spec, request=[{"role": "user", "content": msg}])
-    if new_spec is spec:
-        return None, "keine umsetzbaren Korrekturen"
-    return script_build(cx, new_spec, code=cand.code)   # nur Texturen/Farben geaendert: Skript bleibt
+    if not rv["geometry_problems"]:
+        if new_spec is spec:
+            return [], "keine umsetzbaren Korrekturen"
+        c, err = script_build(cx, new_spec, code=cand.code)   # nur Texturen/Farben geaendert: Skript bleibt
+        if c:
+            c.source = cand.source
+        return ([c] if c else []), err
+    msg = fill(prompt_file("correct_mesh.md"), NAME=spec["name"], SCORE=rv["score"], LOOKS_LIKE=rv["looks_like"],
+               FEEDBACK=feedback_text(rv), SPEC=spec_for_prompt(new_spec), CODE=cand.code,
+               CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar)", BUDGET=spec["poly_budget"], SIZE=spec["size_m"])
+    print(f"[{spec['id']}] Korrektur an Modellier-KI: {len(rv['geometry_problems'])} Punkte", flush=True)
+    out, errs = [], []
+    c, err = script_build(cx, new_spec, request=[{"role": "user", "content": msg}])
+    if c:
+        c.source = "text"
+        out.append(c)
+    else:
+        errs.append(err)
+    if cx.conf["review"].get("vision_candidates") and cx.concept_img is not None:
+        # Modellier-KI mit Bildsicht: sieht Referenz UND das aktuelle Modell (4 Ansichten) nebeneinander
+        vmsg = msg + ("\n\nDas Bild zeigt LINKS die Referenz (Ziel) und rechts dein aktuelles Modell in vier Ansichten. "
+                      "Gleiche die Form direkt mit der Referenz ab.")
+        vreq = [{"role": "user", "content": [{"type": "text", "text": vmsg},
+                {"type": "image_url", "image_url": {"url": _data_url(build_sheet(cand.build, cx.concept_img))}}]}]
+        try:
+            vc, verr = script_build(cx, new_spec, request=vreq, task="vision_mesh")
+        except (ApiError, ValueError) as e:
+            vc, verr = None, f"Vision-Modellierer: {e}"
+        if vc:
+            vc.source = "vision"
+            out.append(vc)
+        else:
+            print(f"[{spec['id']}] Vision-Korrektur nicht moeglich: {str(verr)[:200]}", flush=True)
+    return out, "; ".join(errs)
+
+
+def initial_script_cands(cx: Ctx) -> tuple[list[Cand], str]:
+    """Erster Bau: Text-Modellierer (mit Referenz-Analyse und Beispielen) und Modellierer mit Bildsicht (sieht das Konzeptbild)."""
+    spec, rcfg = cx.spec, cx.conf["review"]
+    base = fill(prompt_file("meshscript.md"), SPEC=spec_for_prompt(spec),
+                CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar, folge den Bau-Hinweisen)",
+                EXAMPLES=exemplar_block(spec, rcfg.get("examples", 0)))
+    out, err = [], ""
+    c, err = script_build(cx, spec, request=[{"role": "user", "content": base}])
+    if c:
+        c.source = "text"
+        out.append(c)
+    if rcfg.get("vision_candidates") and cx.concept_img is not None:
+        vtxt = base + "\n\nAnbei das Referenzbild des Objekts. Baue es so genau wie moeglich nach (Teile, Proportionen, Details)."
+        concept = cx.concept_img.copy()
+        concept.thumbnail((768, 768))
+        vreq = [{"role": "user", "content": [{"type": "text", "text": vtxt},
+                {"type": "image_url", "image_url": {"url": _data_url(concept)}}]}]
+        try:
+            vc, verr = script_build(cx, spec, request=vreq, task="vision_mesh")
+        except (ApiError, ValueError) as e:
+            vc, verr = None, f"Vision-Modellierer: {e}"
+        if vc:
+            vc.source = "vision"
+            out.append(vc)
+        else:
+            print(f"[{spec['id']}] Vision-Modellierer lieferte nichts: {str(verr)[:200]}", flush=True)
+            err = err or verr
+    return out, err
 
 
 def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
-    """Baut mit einer Methode und fuehrt die Pruefdurchlaeufe aus. Gibt (bestes Ergebnis, Verlauf, Fehler) zurueck."""
+    """Baut mit einer Methode (ggf. mehrere Kandidaten) und fuehrt die Pruefdurchlaeufe aus.
+    Gibt (bestes Ergebnis, Verlauf, Fehler) zurueck."""
     conf, spec = cx.conf, cx.spec
     if method == "trellis":
         if not conf["trellis"]["enabled"]:
             return None, [], "TRELLIS deaktiviert"
         cand, err = trellis_build(cx, spec, (spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}")[:77])
+        if cand:
+            cand.source = "trellis"
+        first = [cand] if cand else []
     else:
-        req = [{"role": "user", "content": fill(prompt_file("meshscript.md"), SPEC=spec_for_prompt(spec),
-                                                 CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar, folge den Bau-Hinweisen)")}]
-        cand, err = script_build(cx, spec, request=req)
-    if not cand:
+        first, err = initial_script_cands(cx)
+    if not first:
         return None, [], err
 
     rcfg = conf["review"]
-    history, cands = [], []
+    history: list[dict] = []
+    scored: list[Cand] = []
     passes = rcfg["passes"] if rcfg["enabled"] else 0
-    for p in range(1, passes + 1):
-        rv = review_asset(cand.build, cand.spec, cx.concept_img, cx.concept_desc)
-        if rv is None:                      # Pruefer nicht erreichbar: Kandidat ohne Bewertung uebernehmen
-            cands.append(cand)
-            break
-        cand.rv = rv
-        cands.append(cand)
-        history.append({"pass": p, "method": method, "score": rv["score"], "looks_like": rv["looks_like"],
-                        "geometry_problems": rv["geometry_problems"], "texture_fixes": len(rv["texture_fixes"]),
-                        "color_fixes": len(rv["color_fixes"]), "criteria": rv.get("criteria")})
-        print(f"[{spec['id']}] Pruefdurchlauf {p}/{passes} ({method}): Score {rv['score']}/10 - {rv['looks_like']}", flush=True)
-        clean = not (rv["geometry_problems"] or rv["texture_fixes"] or rv["color_fixes"])
-        if (rv["score"] >= rcfg["skip_above"] and clean) or p == passes:
-            break
-        nxt, err = correct(cx, cand, rv)
-        if not nxt:
-            print(f"[{spec['id']}] Korrektur nicht moeglich ({err}), behalte bisher bestes Ergebnis", flush=True)
-            break
-        cand = nxt
-    best = max(enumerate(cands), key=lambda ic: ((ic[1].rv or {"score": 5})["score"], ic[0]))[1]   # bester Score, bei Gleichstand der spaetere
+
+    def review_all(cands: list[Cand], p: int) -> bool:
+        ok = False
+        for c in cands:
+            c.pass_no = p
+            rv = review_asset(c.build, c.spec, cx.concept_img, cx.concept_desc)
+            scored.append(c)
+            if rv is None:              # Pruefer nicht erreichbar: Kandidat ohne Bewertung uebernehmen
+                continue
+            ok = True
+            c.rv = rv
+            history.append({"pass": p, "method": method, "source": c.source, "score": rv["score"],
+                            "looks_like": rv["looks_like"], "geometry_problems": rv["geometry_problems"],
+                            "texture_fixes": len(rv["texture_fixes"]), "color_fixes": len(rv["color_fixes"]),
+                            "criteria": rv.get("criteria")})
+            print(f"[{spec['id']}] Pruefdurchlauf {p}/{passes} ({method}/{c.source}): Score {rv['score']}/10 - {rv['looks_like']}", flush=True)
+        return ok
+
+    def best_of(cs: list[Cand]) -> Cand:
+        return max(enumerate(cs), key=lambda ic: ((ic[1].rv or {"score": 5})["score"], ic[0]))[1]   # bester Score, bei Gleichstand der spaetere
+
+    if passes and review_all(first, 1):
+        for p in range(2, passes + 1):
+            base = best_of(scored)
+            rv = base.rv
+            clean = not (rv["geometry_problems"] or rv["texture_fixes"] or rv["color_fixes"])
+            if rv["score"] >= rcfg["skip_above"] and clean:
+                break
+            nxt, err = correct(cx, base, rv)
+            if not nxt:
+                print(f"[{spec['id']}] Korrektur nicht moeglich ({err}), behalte bisher bestes Ergebnis", flush=True)
+                break
+            review_all(nxt, p)
+    else:
+        scored = list(first)
+    best = best_of(scored)
     need = conf["trellis"]["min_score"] if method == "trellis" else rcfg["accept_score"]
     if best.rv and best.rv["score"] < need:
         return None, history, f"Review-Score {best.rv['score']}/10 unter Mindestwert {need} ({method})"
@@ -302,19 +424,23 @@ def finalize(cx: Ctx, best: Cand, history: list[dict]) -> None:
             shutil.copy(best.build / name, out / name)
     if best.code:
         (out / "script.py").write_text(best.code, encoding="utf-8")
-    chosen = next((i for i, c in enumerate(history) if best.rv and c["score"] == best.rv["score"]), None)
+    hist = [h for h in history if h.get("method") == best.method] or history
+    by_pass: dict[int, int] = {}
+    for h in hist:
+        by_pass[h["pass"]] = max(by_pass.get(h["pass"], 0), h["score"])
+    scores = [by_pass[k] for k in sorted(by_pass)]
     meta = {
         **{k: spec[k] for k in ("id", "name", "category", "style", "description", "tags", "size_m", "materials")},
         "created": now_iso(),
         "method": best.method,
         "tris": best.res["tris"], "verts": best.res["verts"], "dims": best.res["dims"],
         "poly_budget": spec["poly_budget"],
-        "models": {"llm": best.mesh_model, "image": cx.images["image_model"],
+        "models": {"llm": best.mesh_model, "vision_modeller": best.source == "vision", "image": cx.images["image_model"],
                    "text_to_3d": "microsoft/trellis" if best.method == "trellis" else None,
                    "reviewer": cx.conf["nvidia"]["models"]["review"][0]},
-        "review": ({"score": best.rv["score"], "looks_like": best.rv["looks_like"], "passes": len(history),
-                    "chosen_pass": (chosen + 1) if chosen is not None else None,
-                    "scores": [h["score"] for h in history], "criteria": best.rv.get("criteria") or None,
+        "review": ({"score": best.rv["score"], "looks_like": best.rv["looks_like"], "passes": len(scores) or len(history),
+                    "chosen_pass": best.pass_no or None, "source": best.source, "candidates": len(hist),
+                    "scores": scores, "criteria": best.rv.get("criteria") or None,
                     "draft": best.rv["score"] < cx.conf["review"].get("draft_below", 0)} if best.rv else None),
         "review_history": history,
         "files": {
@@ -346,7 +472,11 @@ def process(spec_id: str, out_root: Path) -> dict:
         if cx.images["concept"]:
             cx.concept_img = Image.open(outdir / "concept.webp").convert("RGB")
             if conf["review"].get("describe_concept", True):
-                cx.concept_desc = describe_concept(cx.concept_img, spec)
+                cx.concept_desc, colors = describe_concept(cx.concept_img, spec)
+                for m in spec["materials"]:
+                    if m["name"] in colors:
+                        m["color"] = colors[m["name"]]
+                retint_all(cx, spec)
                 print(f"[{spec_id}] Referenzanalyse: {cx.concept_desc[:160].replace(chr(10), ' ')}...", flush=True)
 
         errors, all_history = [], []
@@ -356,7 +486,7 @@ def process(spec_id: str, out_root: Path) -> dict:
             if best:
                 finalize(cx, best, all_history)
                 status = {"ok": True, "id": spec_id, "method": best.method,
-                          "score": best.rv["score"] if best.rv else None, "passes": len(history)}
+                          "score": best.rv["score"] if best.rv else None, "passes": max((h["pass"] for h in history), default=0)}
                 break
             errors.append(f"{method}: {err}")
             print(f"[{spec_id}] Weg '{method}' nicht erfolgreich ({err})", flush=True)

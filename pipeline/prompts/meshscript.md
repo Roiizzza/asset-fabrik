@@ -52,4 +52,5 @@ def build():
 ```
 
 
+{EXAMPLES}
 Antworte nur mit dem Codeblock.

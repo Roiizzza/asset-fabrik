@@ -39,7 +39,7 @@ def mock_chat(messages):
         text = " ".join(p.get("text", "") for p in text if p.get("type") == "text")
     global _review_calls
     if "Referenzbild-Analyse" in text:
-        return "Mock: Hocker mit rundem Sitz, vier Beinen, Querstreben."
+        return "Mock: Hocker mit rundem Sitz, vier Beinen, Querstreben.\nFARBEN: {\"wood\": \"#a0522d\", \"metal\": \"#8899aa\", \"bogus\": \"zzz\"}"
     if "Du bist Prueferin" in text:
         _review_calls += 1
         if _review_calls % 2 == 1:

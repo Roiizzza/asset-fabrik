@@ -145,7 +145,7 @@ def chat(messages: list[dict], max_tokens: int | None = None, temperature: float
                 break
         print(f"[nvidia_client] Modell {model} fuer '{task}' fehlgeschlagen, naechstes ...", flush=True)
     orkey = os.environ.get("OPENROUTER_API_KEY", "").strip()
-    if orkey and task != "review":
+    if orkey and task not in ("review", "vision_mesh"):
         fb = _conf["fallback"]
         print("[nvidia_client] Fallback OpenRouter", flush=True)
         text = _chat_once(fb["openrouter_url"], orkey, fb["openrouter_model"], messages, max_tokens, temperature)
