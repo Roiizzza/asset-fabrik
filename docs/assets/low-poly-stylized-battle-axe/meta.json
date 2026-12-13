@@ -1,0 +1,127 @@
+{
+  "id": "low-poly-stylized-battle-axe",
+  "name": "Low-poly Stylized Battle Axe",
+  "category": "weapons",
+  "style": "low-poly stylized",
+  "description": "Eine klobige Streitaxt mit doppeltem Klingenblatt, Holzgriff, Metallbändern und einem Sporn am Ende.",
+  "tags": [
+    "axe",
+    "battle",
+    "weapon",
+    "low-poly"
+  ],
+  "size_m": [
+    0.25,
+    0.08,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "axe_steel",
+      "color": "#5a5a5a",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture, dark gray, metallic reflections"
+    },
+    {
+      "name": "haft_wood",
+      "color": "#6b4226",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark hardwood texture, straight grain, light brown wood"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#3b240b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, dark brown"
+    }
+  ],
+  "created": "2026-12-13T07:02:19Z",
+  "method": "script",
+  "tris": 2212,
+  "verts": 1148,
+  "dims": [
+    0.339,
+    0.242,
+    0.9
+  ],
+  "poly_budget": 2400,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine blockige, sternartige Low-Poly-Axt mit falscher Kopfform, fehlenden Nieten und nicht erkennbaren asymmetrischen Klingen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Ein blockiger, dunkelgrauer Axt-Entwurf mit falsch gefärbtem Griff und fehlenden Details wie Nieten, geschwungenen Klingen und silberner Knaufkappe.",
+      "geometry_problems": [
+        "Axtkopf: Die Klingen sind zu blockig und symmetrisch; forme die obere Klinge lang und spitz nach oben gerichtet sowie die untere Klinge breiter und geschwungen nach unten gerichtet, wie in der Referenz (ca. 1/3 der Gesamtlänge).",
+        "Knauf: Fehlende silberne Metallkappe; füge am unteren Ende des Schafts eine silberne, facettierte Metallkappe hinzu (ca. 0.02 m hoch).",
+        "Griffwicklung: Fehlende vier silberne Nieten (2x2); füge auf der braunen Griffwicklung mittig vier kleine zylindrische Nieten hinzu.",
+        "Unteres Metallband: Fehlende kleine dreieckige Aussparungen; füge in das untere Metallband kleine dreieckige Aussparungen ein."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Eine blockige, sternartige Low-Poly-Axt mit falscher Kopfform, fehlenden Nieten und nicht erkennbaren asymmetrischen Klingen.",
+      "geometry_problems": [
+        "Axtkopf: Die symmetrische sternartige Geometrie durch zwei asymmetrische Klingen ersetzen (obere Klinge lang und spitz nach oben, untere Klinge breiter und geschwungen nach unten), Breite ca. 0.15 m, Position oben am Schaft.",
+        "Knauf: Die aktuelle dunkle Kappe durch einen facettierten Holzknauf mit silberner Metallkappe ersetzen, Position am unteren Schaftende, Höhe ca. 0.04 m.",
+        "Griffwicklung: Vier silberne Nieten im 2x2-Muster auf die dunkelbraune Lederwicklung am Schaftmitte hinzufügen, Durchmesser ca. 0.01 m.",
+        "Unteres Metallband: Kleine dreieckige Aussparungen in das untere silberne Metallband am Schaftdrittel einarbeiten, Position ca. 0.2 m vom Knauf entfernt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 126604,
+    "model.fbx": 542796
+  }
+}

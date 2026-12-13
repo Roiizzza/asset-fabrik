@@ -1,7 +1,9 @@
 {
-  "generated": "2026-12-13T06:26:31Z",
-  "count": 31,
+  "generated": "2026-12-13T07:09:31Z",
+  "count": 33,
   "categories": {
+    "weapons": 3,
+    "sci-fi": 3,
     "furniture": 3,
     "props": 3,
     "containers": 3,
@@ -9,17 +11,124 @@
     "food": 3,
     "tools": 3,
     "vehicles": 3,
-    "sci-fi": 2,
     "characters-accessories": 2,
     "decoration": 2,
-    "nature": 2,
-    "weapons": 2
+    "nature": 2
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-battle-axe",
+      "name": "Low-poly Stylized Battle Axe",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "description": "Eine klobige Streitaxt mit doppeltem Klingenblatt, Holzgriff, Metallbändern und einem Sporn am Ende.",
+      "tags": [
+        "axe",
+        "battle",
+        "weapon",
+        "low-poly"
+      ],
+      "tris": 2212,
+      "dims": [
+        0.339,
+        0.242,
+        0.9
+      ],
+      "created": "2026-12-13T07:02:19Z",
+      "method": "script",
+      "materials": [
+        "axe_steel",
+        "haft_wood",
+        "leather_wrap"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-battle-axe/model.glb",
+        "preview": "assets/low-poly-stylized-battle-axe/preview.webp",
+        "script": "assets/low-poly-stylized-battle-axe/script.py",
+        "fbx": "assets/low-poly-stylized-battle-axe/model.fbx",
+        "concept": "assets/low-poly-stylized-battle-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 126604,
+        "model.fbx": 542796
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine blockige, sternartige Low-Poly-Axt mit falscher Kopfform, fehlenden Nieten und nicht erkennbaren asymmetrischen Klingen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-hover-terminal",
+      "name": "Cute Pastel Hover Terminal",
+      "category": "sci-fi",
+      "style": "cute pastel",
+      "description": "Ein schwebendes Terminal in Pastellfarben mit Bildschirm, Antenne, Bedienknöpfen und Lichtleisten.",
+      "tags": [
+        "terminal",
+        "hover",
+        "sci-fi",
+        "pastel"
+      ],
+      "tris": 2206,
+      "dims": [
+        0.426,
+        0.401,
+        0.515
+      ],
+      "created": "2026-12-13T06:46:11Z",
+      "method": "script",
+      "materials": [
+        "pastel_plastic",
+        "glow_accent",
+        "metal_trim"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-hover-terminal/model.glb",
+        "preview": "assets/cute-pastel-hover-terminal/preview.webp",
+        "script": "assets/cute-pastel-hover-terminal/script.py",
+        "fbx": "assets/cute-pastel-hover-terminal/model.fbx",
+        "concept": "assets/cute-pastel-hover-terminal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 122344,
+        "model.fbx": 310860
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein rosa rundes Terminal mit Antenne und Gesicht, aber die Seitenflächen sind falsch gefärbt und es hat unerwünschte Füße sowie Nieten an der Seite.",
+        "passes": 3,
+        "chosen_pass": 2,
+        "scores": [
+          3,
+          7,
+          5
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-oak-writing-desk",
       "name": "Medieval Oak Writing Desk",
