@@ -1,25 +1,250 @@
 {
-  "generated": "2026-12-13T00:51:36Z",
-  "count": 18,
+  "generated": "2026-12-13T01:40:35Z",
+  "count": 23,
   "categories": {
+    "sci-fi": 2,
+    "furniture": 2,
+    "characters-accessories": 2,
+    "props": 2,
+    "decoration": 2,
     "containers": 2,
     "architecture": 2,
     "tools": 2,
     "nature": 2,
     "weapons": 2,
     "vehicles": 2,
-    "food": 1,
-    "decoration": 1,
-    "sci-fi": 1,
-    "furniture": 1,
-    "props": 1,
-    "characters-accessories": 1
+    "food": 1
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "quantum-data-cube",
+      "name": "Quantum Data Cube",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Ein kompakter, leuchtender Datenwürfel mit geometrischen Schnittkanten, ideal für futuristische Labore.",
+      "tags": [
+        "data",
+        "cube",
+        "glow"
+      ],
+      "tris": 1068,
+      "dims": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "created": "2026-12-13T01:40:19Z",
+      "method": "script",
+      "materials": [
+        "metal_frame",
+        "core_glass"
+      ],
+      "files": {
+        "glb": "assets/quantum-data-cube/model.glb",
+        "preview": "assets/quantum-data-cube/preview.webp",
+        "script": "assets/quantum-data-cube/script.py",
+        "fbx": "assets/quantum-data-cube/model.fbx",
+        "concept": "assets/quantum-data-cube/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 77928,
+        "model.fbx": 252252
+      },
+      "review": {
+        "score": 8,
+        "looks_like": "Ein symmetrischer Low-Poly-Datenwürfel mit silbernem Rahmen und leuchtendem cyanem Kern, der von allen vier Seiten konsistent dargestellt wird.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "id": "pastel-bean-bag-chair",
+      "name": "Pastel Bean Bag Chair",
+      "category": "furniture",
+      "style": "cute pastel",
+      "description": "Ein weicher, runder Beanbag in sanften Pastelltönen, perfekt für gemütliche Leseecken.",
+      "tags": [
+        "beanbag",
+        "seat",
+        "soft"
+      ],
+      "tris": 1532,
+      "dims": [
+        0.8,
+        0.8,
+        0.6
+      ],
+      "created": "2026-12-13T01:25:35Z",
+      "method": "script",
+      "materials": [
+        "fabric",
+        "base_plastic"
+      ],
+      "files": {
+        "glb": "assets/pastel-bean-bag-chair/model.glb",
+        "preview": "assets/pastel-bean-bag-chair/preview.webp",
+        "script": "assets/pastel-bean-bag-chair/script.py",
+        "fbx": "assets/pastel-bean-bag-chair/model.fbx",
+        "concept": "assets/pastel-bean-bag-chair/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 84240,
+        "model.fbx": 567068
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein pastellrosa Sitzsack mit runder Oberseite und facettiertem Sockel, gesehen aus vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "id": "cybernetic-arm-gauntlet",
+      "name": "Cybernetic Arm Gauntlet",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "description": "Ein rauer, modulärer Unterarm‑Panzer mit sichtbaren Kabeln und leuchtenden Akzenten.",
+      "tags": [
+        "gauntlet",
+        "cybernetic",
+        "armor"
+      ],
+      "tris": 536,
+      "dims": [
+        0.21,
+        0.202,
+        0.25
+      ],
+      "created": "2026-12-13T01:11:57Z",
+      "method": "script",
+      "materials": [
+        "scrap_metal",
+        "rubber_grip",
+        "led_strip"
+      ],
+      "files": {
+        "glb": "assets/cybernetic-arm-gauntlet/model.glb",
+        "preview": "assets/cybernetic-arm-gauntlet/preview.webp",
+        "script": "assets/cybernetic-arm-gauntlet/script.py",
+        "fbx": "assets/cybernetic-arm-gauntlet/model.fbx",
+        "concept": "assets/cybernetic-arm-gauntlet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 161300,
+        "model.fbx": 1120028
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein post-apokalytischer Unterarm-Panzer als verjüngter Zylinder mit seitlichen Rüstungsplatten und pinken LED-Streifen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "id": "industrial-cable-spool",
+      "name": "Industrial Cable Spool",
+      "category": "props",
+      "style": "low-poly stylized",
+      "description": "Ein robuster Kabel‑Spulen‑Behälter mit sichtbaren Wicklungen, passend für Werkstatt‑Umgebungen.",
+      "tags": [
+        "cable",
+        "spool",
+        "industrial"
+      ],
+      "tris": 1284,
+      "dims": [
+        0.5,
+        0.5,
+        0.3
+      ],
+      "created": "2026-12-13T01:05:16Z",
+      "method": "script",
+      "materials": [
+        "steel_frame",
+        "cable_rubber"
+      ],
+      "files": {
+        "glb": "assets/industrial-cable-spool/model.glb",
+        "preview": "assets/industrial-cable-spool/preview.webp",
+        "script": "assets/industrial-cable-spool/script.py",
+        "fbx": "assets/industrial-cable-spool/model.fbx",
+        "concept": "assets/industrial-cable-spool/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 159876,
+        "model.fbx": 597148
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpoliger Spulenständer mit zwei Flanschen und einem geriffelten Mittelzylinder, aber ohne die vorgesehenen Kabelwicklungen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "id": "glowing-crystal-geode",
+      "name": "Glowing Crystal Geode",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Ein kleiner, pastellfarbener Geode mit inneren Kristallen, die sanft leuchten.",
+      "tags": [
+        "geode",
+        "crystal",
+        "glow"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.282,
+        0.284,
+        0.3
+      ],
+      "created": "2026-12-13T00:56:48Z",
+      "method": "trellis",
+      "materials": [
+        "rock_shell",
+        "crystal_core"
+      ],
+      "files": {
+        "glb": "assets/glowing-crystal-geode/model.glb",
+        "preview": "assets/glowing-crystal-geode/preview.webp",
+        "fbx": "assets/glowing-crystal-geode/model.fbx",
+        "concept": "assets/glowing-crystal-geode/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102656,
+        "model.fbx": 1755276
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedlicher, pastellfarbener Geode auf einer Basis mit einer Oeffnung und Kristallspitzen, der das Konzept grob erfasst.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          6
+        ]
+      }
+    },
     {
       "id": "rune-etched-potion-barrel",
       "name": "Rune-etched Potion Barrel",

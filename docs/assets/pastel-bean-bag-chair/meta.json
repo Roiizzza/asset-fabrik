@@ -1,0 +1,95 @@
+{
+  "id": "pastel-bean-bag-chair",
+  "name": "Pastel Bean Bag Chair",
+  "category": "furniture",
+  "style": "cute pastel",
+  "description": "Ein weicher, runder Beanbag in sanften Pastelltönen, perfekt für gemütliche Leseecken.",
+  "tags": [
+    "beanbag",
+    "seat",
+    "soft"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "fabric",
+      "color": "#ffb6c1",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft plush fabric texture, pastel pink, subtle visible stitching, soft fuzzy weave, top-down view"
+    },
+    {
+      "name": "base_plastic",
+      "color": "#e0e0e0",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T01:25:35Z",
+  "method": "script",
+  "tris": 1532,
+  "verts": 770,
+  "dims": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "poly_budget": 2500,
+  "models": {
+    "llm": "moonshotai/kimi-k3.1-pro",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein pastellrosa Sitzsack mit runder Oberseite und facettiertem Sockel, gesehen aus vier Ansichten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      7,
+      7
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 7,
+      "looks_like": "Ein sehr helles, fast weißes, kugelförmiges Objekt auf einem dünnen Ring, das nur entfernt an einen pastellfarbenen Beanbag erinnert.",
+      "geometry_problems": [
+        "Hauptkörper (Sphere): Unterseite stärker abflachen (Z-Achse reduzieren), damit es weniger wie eine Kugel und mehr wie ein flacher Sitzsack wirkt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 7,
+      "looks_like": "Ein pastellrosa Sitzsack mit runder Oberseite und facettiertem Sockel, gesehen aus vier Ansichten.",
+      "geometry_problems": [
+        "Der untere Sockel ist zu hoch und klobig; ersetze ihn durch einen dünnen Torus (Radius ca. 0.38 m, Rohr 0.02 m) an der Basis wie im Bau-Hinweis vorgesehen.",
+        "Die weißen Segmente am Sockelrand sind harte Kanten; glätte den unteren Rand oder modelliere ihn als niedrig-polygonen Ring."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 84240,
+    "model.fbx": 567068
+  }
+}

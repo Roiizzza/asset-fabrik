@@ -1,0 +1,103 @@
+{
+  "id": "cybernetic-arm-gauntlet",
+  "name": "Cybernetic Arm Gauntlet",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Ein rauer, modulärer Unterarm‑Panzer mit sichtbaren Kabeln und leuchtenden Akzenten.",
+  "tags": [
+    "gauntlet",
+    "cybernetic",
+    "armor"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.7,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rusted steel plate texture with scratches, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ribbed rubber texture, top-down"
+    },
+    {
+      "name": "led_strip",
+      "color": "#ff0066",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-13T01:11:57Z",
+  "method": "script",
+  "tris": 536,
+  "verts": 320,
+  "dims": [
+    0.21,
+    0.202,
+    0.25
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein post-apokalytischer Unterarm-Panzer als verjüngter Zylinder mit seitlichen Rüstungsplatten und pinken LED-Streifen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      7,
+      7
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 7,
+      "looks_like": "Ein post-apokalyptischer Unterarm-Panzer als verjüngter Zylinder mit seitlichen Rüstungsplatten und pinken LED-Akzenten.",
+      "geometry_problems": [
+        "Die dritte Rüstungsbox fehlt oder ist nicht 120° versetzt angeordnet; füge eine Box (0.18×0.02×0.02 m) rund um den Zylinder hinzu.",
+        "Die dünnen Kabelzylinder (Radius 0.005 m) entlang der Plattenkanten fehlen als Geometrie; modelliere sie als separate Zylinder.",
+        "Die schmale Grip-Box (0.18×0.01×0.005 m) auf der Innenseite ist nicht erkennbar; füge sie als separates Teil hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 7,
+      "looks_like": "Ein post-apokalytischer Unterarm-Panzer als verjüngter Zylinder mit seitlichen Rüstungsplatten und pinken LED-Streifen.",
+      "geometry_problems": [
+        "Dünne Kabel-Zylinder (Radius 0.005 m) entlang der Kanten der Rüstungsplatten fehlen oder sind nicht erkennbar; nach Beschreibung hinzufügen.",
+        "Schmale Box für den Gummi-Griff (0.18×0.01×0.005 m) auf der Innenseite des Unterarms nicht sichtbar; sicherstellen, dass sie platziert ist."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 161300,
+    "model.fbx": 1120028
+  }
+}

@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky neon sushi roll with pink salmon, white rice, dark nori wrappe",
   "build_notes": "Create a long cylinder (length 0.12 m, radius 0.02 m) for the roll core. Wrap a thin torus (tube 0.003 m) around the cylinder for the nori sheet. Add a smaller cylinder (radius 0.015 m) inside for rice. Place a rectangular box (0.12×0.03×0.01 m) on top for the fish slice, slightly curved with a bend modifier. Apply materials accordingly. Keep geometry low, around 800 triangles.",
   "created": "2026-12-13T00:52:59Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis) | script: Review-Score 3/10 unter Mindestwert 4 (script)"
 }

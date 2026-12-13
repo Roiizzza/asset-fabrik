@@ -1,0 +1,95 @@
+{
+  "id": "glowing-crystal-geode",
+  "name": "Glowing Crystal Geode",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein kleiner, pastellfarbener Geode mit inneren Kristallen, die sanft leuchten.",
+  "tags": [
+    "geode",
+    "crystal",
+    "glow"
+  ],
+  "size_m": [
+    0.25,
+    0.25,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "rock_shell",
+      "color": "#a8c0e6",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel matte stone texture with subtle speckles, top-down"
+    },
+    {
+      "name": "crystal_core",
+      "color": "#ffd1dc",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faceted pastel crystal texture with internal glow, top-down"
+    }
+  ],
+  "created": "2026-12-13T00:56:48Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10378,
+  "dims": [
+    0.282,
+    0.284,
+    0.3
+  ],
+  "poly_budget": 2200,
+  "models": {
+    "llm": null,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedlicher, pastellfarbener Geode auf einer Basis mit einer Oeffnung und Kristallspitzen, der das Konzept grob erfasst.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      7,
+      6
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 7,
+      "looks_like": "Ein niedlicher, pastellfarbener Geode auf einer Basis mit einer Oeffnung und Kristallspitzen, der das Konzept grob erfasst.",
+      "geometry_problems": [
+        "Innenkristalle: Platziere 8-10 schmale, nach aussen zeigende Kegel im Inneren der Geode, da derzeit zu wenige Kristalle sichtbar sind.",
+        "Ausschnitt: Stelle sicher, dass die Aussenhaube exakt bei Z=0 abgeschnitten ist, um eine saubere, symmetrische Geode-Oeffnung zu erzeugen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "score": 6,
+      "looks_like": "Ein halbierter, pastellblauer Fels mit einer Öffnung und dunklen Kristallformen im Inneren, aus vier Ansichten gezeigt.",
+      "geometry_problems": [
+        "Innere Kristalle sind nicht als 8-10 separate, nach außen zeigende spitze Kegel sichtbar; ersetze die innere Masse durch 8-10 tapered cones (Höhe 0.08 m, Basisradius 0.015 m), die vom Zentrum aus radial nach außen zeigen.",
+        "Das Objekt wirkt in der Seitenansicht zu flach; passe die Z-Skalierung an, damit die Höhe ca. 0.3 m beträgt (Zielgröße 0.25x0.25x0.3 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1102656,
+    "model.fbx": 1755276
+  }
+}
