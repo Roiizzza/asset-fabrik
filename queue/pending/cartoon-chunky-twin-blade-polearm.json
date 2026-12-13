@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-twin-blade-polearm",
+  "name": "Cartoon Chunky Twin Blade Polearm",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, cartoonhafter Doppelklingen-Stab mit dickem Holzschaft, massiven Metallklingen und Ledergriff für komische Kämpfe.",
+  "tags": [
+    "polearm",
+    "twin-blade",
+    "cartoon"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.3,
+    0.3,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#a0522d",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood plank texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#c0c0c0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable shiny steel plate texture, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough leather texture, top-down"
+    }
+  ],
+  "image_prompt": "cartoon chunky twin blade polearm with wooden shaft metal blades leather grip, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky twin blade polearm with wooden shaft metal blades leather grip",
+  "build_notes": "Create a thick cylinder for the central shaft. Attach two large flattened boxes at the top as symmetrical blades. Add a boxy crossguard between shaft and blades. Place a sphere at the bottom as a pommel. Wrap a short cylinder around the shaft middle for a leather grip. Add three torus rings along the shaft as decorative bands. Use a small box on each blade edge for a chunky bevel. Keep all shapes exaggerated and low-poly.",
+  "created": "2026-12-13T07:47:55Z",
+  "attempts": 0
+}

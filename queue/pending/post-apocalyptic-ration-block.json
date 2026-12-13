@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-ration-block",
+  "name": "Post-Apocalyptic Ration Block",
+  "category": "food",
+  "style": "post-apocalyptic",
+  "description": "Ein kompakter, versiegelter Rationsblock in Plastikhülle mit Folienverschluss und Kartonverpackung für dystopische Überlebensszenarien.",
+  "tags": [
+    "ration",
+    "food",
+    "post-apocalyptic"
+  ],
+  "poly_budget": 800,
+  "size_m": [
+    0.15,
+    0.1,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "plastic",
+      "color": "#cccccc",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear plastic wrap texture with subtle wrinkles, top-down"
+    },
+    {
+      "name": "foil",
+      "color": "#b0b0b0",
+      "roughness": 0.2,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable metallic foil texture, top-down"
+    },
+    {
+      "name": "cardboard",
+      "color": "#7a6b5a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable corrugated cardboard texture, top-down"
+    }
+  ],
+  "image_prompt": "post-apocalyptic ration block with plastic wrapper foil seal cardboard box, isolated on neutral background",
+  "trellis_prompt": "post-apocalyptic ration block with plastic wrapper foil seal cardboard box",
+  "build_notes": "Model a thin rectangular box for the cardboard outer sleeve. Inside, place a slightly smaller box as the inner ration. Wrap the inner box with a flattened box representing plastic film. Add a very thin box on top of the plastic as a foil seal strip. Attach two tiny cylinders on the sides as tear notches. Keep all parts extremely low-poly with sharp edges.",
+  "created": "2026-12-13T07:47:55Z",
+  "attempts": 0
+}

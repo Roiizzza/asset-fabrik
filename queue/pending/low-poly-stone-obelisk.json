@@ -1,0 +1,39 @@
+{
+  "id": "low-poly-stone-obelisk",
+  "name": "Low-Poly Stone Obelisk",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein schlanker, niedrigpolygonaler Obelisk aus Stein mit konischer Spitze und dekorativen Ringen, passend für stilisierte Naturumgebungen.",
+  "tags": [
+    "obelisk",
+    "stone",
+    "low-poly"
+  ],
+  "poly_budget": 1800,
+  "size_m": [
+    1.0,
+    1.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7d7d7d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone surface with subtle cracks, top-down"
+    },
+    {
+      "name": "metal_band",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron band texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized stone obelisk, isolated on neutral background, crisp edges",
+  "trellis_prompt": "low-poly stylized stone obelisk with tapered shaft and pyramidal top",
+  "build_notes": "Start with a large cube as the base. Stack a series of progressively smaller cubes to form a tapered shaft. Top the shaft with a pyramid primitive. Place three thin torus rings evenly spaced along the shaft as decorative bands. Add four small rectangular prisms on each side of the base as corner reinforcements. Keep each primitive low-poly with flat shading.",
+  "created": "2026-12-13T07:47:55Z",
+  "attempts": 0
+}
