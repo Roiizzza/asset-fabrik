@@ -1,25 +1,299 @@
 {
-  "generated": "2026-12-13T00:03:31Z",
-  "count": 12,
+  "generated": "2026-12-13T00:51:36Z",
+  "count": 18,
   "categories": {
+    "containers": 2,
+    "architecture": 2,
+    "tools": 2,
+    "nature": 2,
+    "weapons": 2,
+    "vehicles": 2,
     "food": 1,
-    "vehicles": 1,
-    "architecture": 1,
     "decoration": 1,
     "sci-fi": 1,
     "furniture": 1,
     "props": 1,
-    "weapons": 1,
-    "characters-accessories": 1,
-    "nature": 1,
-    "containers": 1,
-    "tools": 1
+    "characters-accessories": 1
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "rune-etched-potion-barrel",
+      "name": "Rune-etched Potion Barrel",
+      "category": "containers",
+      "style": "hand-painted fantasy",
+      "description": "Ein hölzernes Fass mit Eisenbändern, verziert mit leuchtenden Runen und einem Korken verschlossen.",
+      "tags": [
+        "barrel",
+        "potion",
+        "runes"
+      ],
+      "tris": 1336,
+      "dims": [
+        0.503,
+        0.485,
+        1.2
+      ],
+      "created": "2026-12-13T00:51:20Z",
+      "method": "script",
+      "materials": [
+        "wood",
+        "iron",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/rune-etched-potion-barrel/model.glb",
+        "preview": "assets/rune-etched-potion-barrel/preview.webp",
+        "script": "assets/rune-etched-potion-barrel/script.py",
+        "fbx": "assets/rune-etched-potion-barrel/model.fbx",
+        "concept": "assets/rune-etched-potion-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 117968,
+        "model.fbx": 653004
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein hölzernes Fass mit vertikalen Stäben und Mittelzylinder, aber mit einem Bügelhenkel statt der geforderten oberen Eisenband-Torusform; Runenrillen und leuchtende Band-Akzente fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "stone-watchtower",
+      "name": "Stone Watchtower",
+      "category": "architecture",
+      "style": "medieval",
+      "description": "Ein stabiler mittelalterlicher Wachturm mit Zinnen, schmalen Schießscharten und einer Holztür.",
+      "tags": [
+        "tower",
+        "medieval",
+        "defense"
+      ],
+      "tris": 2018,
+      "dims": [
+        3.9,
+        4.114,
+        12.0
+      ],
+      "created": "2026-12-13T00:42:39Z",
+      "method": "script",
+      "materials": [
+        "stone",
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/stone-watchtower/model.glb",
+        "preview": "assets/stone-watchtower/preview.webp",
+        "script": "assets/stone-watchtower/script.py",
+        "fbx": "assets/stone-watchtower/model.fbx",
+        "concept": "assets/stone-watchtower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 326188,
+        "model.fbx": 1715004
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedrigpolylanger mittelalterlicher Steinwachturm mit Zinnen, Schießscharten, eisernen Bändern und einer spitzen Dachspitze, dargestellt in vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "id": "medieval-blacksmith-tongs",
+      "name": "Medieval Blacksmith Tongs",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Schwere Eisenzangen mit genieteten Gelenken und lederumwickelten Griffen für die Schmiede.",
+      "tags": [
+        "tongs",
+        "blacksmith",
+        "iron"
+      ],
+      "tris": 788,
+      "dims": [
+        0.568,
+        0.11,
+        0.537
+      ],
+      "created": "2026-12-13T00:36:40Z",
+      "method": "script",
+      "materials": [
+        "iron",
+        "leather"
+      ],
+      "files": {
+        "glb": "assets/medieval-blacksmith-tongs/model.glb",
+        "preview": "assets/medieval-blacksmith-tongs/preview.webp",
+        "script": "assets/medieval-blacksmith-tongs/script.py",
+        "fbx": "assets/medieval-blacksmith-tongs/model.fbx",
+        "concept": "assets/medieval-blacksmith-tongs/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 179600,
+        "model.fbx": 1280172
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Medieval blacksmith tongs with iron jaws and a reddish handle wrap, shown in four orthographic views.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "fantasy-glowing-mushroom-cluster",
+      "name": "Fantasy Glowing Mushroom Cluster",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "description": "Ein Cluster biolumineszierender Pilze mit unterschiedlich geformten Kappen, dicken Stielen und sanftem Leuchten.",
+      "tags": [
+        "mushroom",
+        "glow",
+        "fantasy"
+      ],
+      "tris": 1330,
+      "dims": [
+        1.46,
+        1.435,
+        0.939
+      ],
+      "created": "2026-12-13T00:28:03Z",
+      "method": "script",
+      "materials": [
+        "cap",
+        "stem",
+        "glow"
+      ],
+      "files": {
+        "glb": "assets/fantasy-glowing-mushroom-cluster/model.glb",
+        "preview": "assets/fantasy-glowing-mushroom-cluster/preview.webp",
+        "script": "assets/fantasy-glowing-mushroom-cluster/script.py",
+        "fbx": "assets/fantasy-glowing-mushroom-cluster/model.fbx",
+        "concept": "assets/fantasy-glowing-mushroom-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 164488,
+        "model.fbx": 1014812
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rosa Pilzcluster auf grünen Stielen, aber ohne sichtbares Leuchten und mit verschmolzenen Kappen statt einzelner Kegel.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "pastel-magic-staff",
+      "name": "Pastel Magic Staff",
+      "category": "weapons",
+      "style": "cute pastel",
+      "description": "Ein schlanker pastellfarbener Stab mit leuchtendem Kristallkopf und weichem Stoffumwickelt.",
+      "tags": [
+        "staff",
+        "magic",
+        "pastel"
+      ],
+      "tris": 2664,
+      "dims": [
+        0.659,
+        0.744,
+        2.0
+      ],
+      "created": "2026-12-13T00:26:03Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "crystal",
+        "fabric"
+      ],
+      "files": {
+        "glb": "assets/pastel-magic-staff/model.glb",
+        "preview": "assets/pastel-magic-staff/preview.webp",
+        "fbx": "assets/pastel-magic-staff/model.fbx",
+        "concept": "assets/pastel-magic-staff/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 347104,
+        "model.fbx": 1457452
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedlicher pastellrosa Zauberstab mit Kristallkopf, Stoffgriff und Spitze, der dem Konzept entspricht, aber der Kristall die falsche Farbe hat.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          3
+        ]
+      }
+    },
+    {
+      "id": "chunky-hover-cart",
+      "name": "Chunky Hover Cart",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein kastenförmiger Schwebewagen mit übergroßen Rädern, knalliger Lackierung und einfacher Ladebox.",
+      "tags": [
+        "hover",
+        "cart",
+        "cartoon"
+      ],
+      "tris": 1324,
+      "dims": [
+        2.2,
+        1.89,
+        1.3
+      ],
+      "created": "2026-12-13T00:20:46Z",
+      "method": "script",
+      "materials": [
+        "plastic",
+        "metal",
+        "rubber"
+      ],
+      "files": {
+        "glb": "assets/chunky-hover-cart/model.glb",
+        "preview": "assets/chunky-hover-cart/preview.webp",
+        "script": "assets/chunky-hover-cart/script.py",
+        "fbx": "assets/chunky-hover-cart/model.fbx",
+        "concept": "assets/chunky-hover-cart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 106092,
+        "model.fbx": 449884
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein chunkiger roter Schwebewagen mit vier großen Rädern, silberner Mittelachse und Heckschwebantrieb, der dem Konzept grob entspricht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          6,
+          7
+        ]
+      }
+    },
     {
       "id": "dented-sardine-tin",
       "name": "Dented Sardine Tin",

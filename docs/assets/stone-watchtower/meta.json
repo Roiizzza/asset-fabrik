@@ -1,0 +1,102 @@
+{
+  "id": "stone-watchtower",
+  "name": "Stone Watchtower",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein stabiler mittelalterlicher Wachturm mit Zinnen, schmalen Schießscharten und einer Holztür.",
+  "tags": [
+    "tower",
+    "medieval",
+    "defense"
+  ],
+  "size_m": [
+    4.0,
+    4.0,
+    12.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7a7a7a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone wall texture, gray #7a7a7a, weathered masonry blocks, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#5b3a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak planks texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted iron plate texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T00:42:39Z",
+  "method": "script",
+  "tris": 2018,
+  "verts": 1041,
+  "dims": [
+    3.9,
+    4.114,
+    12.0
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedrigpolylanger mittelalterlicher Steinwachturm mit Zinnen, Schießscharten, eisernen Bändern und einer spitzen Dachspitze, dargestellt in vier Ansichten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      7,
+      7
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 7,
+      "looks_like": "A medieval stone watchtower with crenellated parapet, spire, and wooden door, roughly matching the brief.",
+      "geometry_problems": [
+        "Add three thin horizontal iron cylinders around the tower shaft at three distinct heights (e.g., 3m, 6m, 9m), slightly wider than the shaft, as specified."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 7,
+      "looks_like": "Ein niedrigpolylanger mittelalterlicher Steinwachturm mit Zinnen, Schießscharten, eisernen Bändern und einer spitzen Dachspitze, dargestellt in vier Ansichten.",
+      "geometry_problems": [
+        "Die Holztür ist nur als flache braune Fläche auf der Rückseite sichtbar; sie sollte als eigenständige dünne Box (1 x 0,2 x 2 m) vor die Wand gesetzt werden, damit sie als Tür erkennbar ist.",
+        "Die Zinnen auf dem oberen Parapet sind ungleichmäßig; die Aussparungen für die Merlons sollten gleichmäßig im 4 x 4 Raster auf allen vier Seiten verteilt sein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 326188,
+    "model.fbx": 1715004
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "medieval-blacksmith-tongs",
+  "name": "Medieval Blacksmith Tongs",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Schwere Eisenzangen mit genieteten Gelenken und lederumwickelten Griffen für die Schmiede.",
+  "tags": [
+    "tongs",
+    "blacksmith",
+    "iron"
+  ],
+  "size_m": [
+    0.3,
+    0.1,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forged iron texture with hammer marks, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#4b2e1e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather grip texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T00:36:40Z",
+  "method": "script",
+  "tris": 788,
+  "verts": 416,
+  "dims": [
+    0.568,
+    0.11,
+    0.537
+  ],
+  "poly_budget": 1500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Medieval blacksmith tongs with iron jaws and a reddish handle wrap, shown in four orthographic views.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      6,
+      4
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 6,
+      "looks_like": "Medieval blacksmith tongs with iron jaws and a reddish handle wrap, shown in four orthographic views.",
+      "geometry_problems": [
+        "Add a central cylinder pivot (radius 0.02m, length 0.1m) connecting the two jaws at the joint; currently the joint lacks a distinct pivot cylinder and the jaws appear merged.",
+        "Add small cylinder rivets at the four corners of the joint where the jaws meet the pivot; currently no rivets are visible.",
+        "Adjust the handle wrapping: the leather box should wrap the handles, but the side view shows an unwrapped thin shaft below a top block, suggesting the wrap is misplaced or missing on the actual handles."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 4,
+      "looks_like": "Das Objekt erinnert grob an eine Zange, besteht aber aus flachen Platten ohne echtes Volumen, lacks sichtbarem Drehzylinder, Nieten und getrennten Ledergriffen.",
+      "geometry_problems": [
+        "Ersetze die flachen Kiefen durch volumetrische, verjüngte Boxen (0.25x0.05x0.4m) mit echter Tiefe und Dicke.",
+        "Füge einen zentralen Zylinder als Drehgelenk hinzu (Radius 0.02m, Länge 0.1m) zwischen den Kiefern.",
+        "Setze kleine Zylinder als Nieten an den vier Gelenkecken der Kiefern.",
+        "Modelliere die Griffe als zwei separate, lederumwickelte Griffe (Box 0.03m dick) statt eines einzigen Blocks.",
+        "Erhöhe die Gesamttiefe auf 0.1m; die Seitenansicht ist derzeit zu flach und platt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 179600,
+    "model.fbx": 1280172
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "rune-etched-potion-barrel",
+  "name": "Rune-etched Potion Barrel",
+  "category": "containers",
+  "style": "hand-painted fantasy",
+  "description": "Ein hölzernes Fass mit Eisenbändern, verziert mit leuchtenden Runen und einem Korken verschlossen.",
+  "tags": [
+    "barrel",
+    "potion",
+    "runes"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#6b4226",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered barrel wood texture, warm brown #6b4226, vertical staves, hand-painted fantasy style, low poly"
+    },
+    {
+      "name": "iron",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark iron band texture, #4a4a4a dark gray metallic, hand-painted fantasy, low poly"
+    },
+    {
+      "name": "glass",
+      "color": "#a0d0ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, subtle refraction, #a0d0ff light blue, hand-painted fantasy, low poly"
+    }
+  ],
+  "created": "2026-12-13T00:51:20Z",
+  "method": "script",
+  "tris": 1336,
+  "verts": 684,
+  "dims": [
+    0.503,
+    0.485,
+    1.2
+  ],
+  "poly_budget": 1800,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein hölzernes Fass mit vertikalen Stäben und Mittelzylinder, aber mit einem Bügelhenkel statt der geforderten oberen Eisenband-Torusform; Runenrillen und leuchtende Band-Akzente fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "scores": [
+      4,
+      6
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 4,
+      "looks_like": "Ein graues hölzernes Fass mit vertikalen Dielen, zentralem Stopfen und Bügelgriff, aber ohne Runen, leuchtende Akzente oder korrekte Eisenbänder.",
+      "geometry_problems": [
+        "Fehlende Runen: Füge flache Rillen (thin boxes) für Runendekals auf die Fassoberfläche und kleine Kugeln als leuchtende Runenakzente auf jedes Eisenband oben und unten hinzu.",
+        "Unerwünschter Griff: Entferne den großen bogenförmigen Griff über dem Oberteil; laut Spezifikation soll nur ein kleiner Korkzylinder (0.2m Durchmesser, 0.1m Höhe) auf der Oberseite sitzen.",
+        "Störender vertikaler Grat: Entferne den dünnen vertikalen Stab, der in der Seitenansicht oberhalb und unterhalb des Fasses hervorragt.",
+        "Eisenbänder: Modelle zwei dünne Torus-Ringe oben und unten als Eisenbänder statt der aktuellen dunklen Ringe."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 6,
+      "looks_like": "Ein hölzernes Fass mit vertikalen Stäben und Mittelzylinder, aber mit einem Bügelhenkel statt der geforderten oberen Eisenband-Torusform; Runenrillen und leuchtende Band-Akzente fehlen.",
+      "geometry_problems": [
+        "Remove the arched handle spanning the top opening; replace it with a thin torus ring at the top rim.",
+        "Add a thin torus iron band at the bottom rim of the barrel body.",
+        "Carve shallow rune grooves into the barrel surface using thin boxes as decal receptacles.",
+        "Attach small glowing spheres directly onto the iron bands as rune accents; current spheres are misplaced on the body."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 117968,
+    "model.fbx": 653004
+  }
+}

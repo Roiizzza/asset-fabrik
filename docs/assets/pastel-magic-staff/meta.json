@@ -1,0 +1,101 @@
+{
+  "id": "pastel-magic-staff",
+  "name": "Pastel Magic Staff",
+  "category": "weapons",
+  "style": "cute pastel",
+  "description": "Ein schlanker pastellfarbener Stab mit leuchtendem Kristallkopf und weichem Stoffumwickelt.",
+  "tags": [
+    "staff",
+    "magic",
+    "pastel"
+  ],
+  "size_m": [
+    0.1,
+    0.1,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#ffb3d9",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel pink wood grain texture, top-down"
+    },
+    {
+      "name": "crystal",
+      "color": "#a8e6ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable translucent crystal texture with subtle facets, top-down"
+    },
+    {
+      "name": "fabric",
+      "color": "#ffd1dc",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft pastel fabric weave texture, top-down"
+    }
+  ],
+  "created": "2026-12-13T00:26:03Z",
+  "method": "trellis",
+  "tris": 2664,
+  "verts": 1862,
+  "dims": [
+    0.659,
+    0.744,
+    2.0
+  ],
+  "poly_budget": 1200,
+  "models": {
+    "llm": null,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedlicher pastellrosa Zauberstab mit Kristallkopf, Stoffgriff und Spitze, der dem Konzept entspricht, aber der Kristall die falsche Farbe hat.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "scores": [
+      7,
+      3
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "score": 7,
+      "looks_like": "Ein niedlicher pastellrosa Zauberstab mit Kristallkopf, Stoffgriff und Spitze, der dem Konzept entspricht, aber der Kristall die falsche Farbe hat.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 1
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "score": 3,
+      "looks_like": "Ein großer blauer sechseckiger Ring auf einem kurzen braunen Stab mit lila Stoffbändern, kein schlanker pastellfarbener Kristallstab.",
+      "geometry_problems": [
+        "Ersetze den großen sechseckigen Ringkopf durch eine kleine 0.15m-Icosphäre als Kristall am oberen Stabende.",
+        "Verlängere den Stabzylinder auf 2m Höhe mit 0.05m Radius; aktuell ist der Stab zu kurz und der Kopf zu dominant.",
+        "Füge einen winzigen Kegel als dekorative Spitze an der unteren Basis des Schafts hinzu.",
+        "Verschiebe die Stoffumwicklung vom Kopfansatz auf den unteren Schaft als dünnen Torus-Griff."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 347104,
+    "model.fbx": 1457452
+  }
+}
