@@ -1,0 +1,46 @@
+{
+  "id": "stone-watchtower",
+  "name": "Stone Watchtower",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein stabiler mittelalterlicher Wachturm mit Zinnen, schmalen Schießscharten und einer Holztür.",
+  "tags": [
+    "tower",
+    "medieval",
+    "defense"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    4.0,
+    4.0,
+    12.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7a7a7a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone wall texture, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#5b3a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak planks texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted iron plate texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly medieval stone watchtower with crenellations, wooden door, iron bands, isolated on neutral gray background, hand-painted fantasy style",
+  "trellis_prompt": "low-poly medieval stone watchtower with wood door and iron bands",
+  "build_notes": "Create a tall rectangular prism for the tower shaft, 4x4x10 meters. Add a smaller box on top for the crenellated parapet, 4x4x2 meters with cut-out cubes for merlons. Attach a thin vertical box for the wooden door on one face, 1x0.2x2 meters. Place thin cylinders as iron bands around the shaft at three heights. Add narrow vertical boxes as arrow slits on each side. Use a cone for an optional roof spire.",
+  "created": "2026-12-13T00:07:13Z",
+  "attempts": 0
+}
