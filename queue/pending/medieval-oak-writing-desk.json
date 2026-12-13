@@ -1,0 +1,40 @@
+{
+  "id": "medieval-oak-writing-desk",
+  "name": "Medieval Oak Writing Desk",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein massiver Eichenschreibtisch mit vier gedrechselten Beinen, einer Schublade und einem integrierten Kerzenhalter.",
+  "tags": [
+    "desk",
+    "oak",
+    "medieval",
+    "study"
+  ],
+  "poly_budget": 2200,
+  "size_m": [
+    1.2,
+    0.7,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood grain texture, top-down view, warm brown tones"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed iron metal texture, dark gray"
+    }
+  ],
+  "image_prompt": "Medieval oak writing desk, isolated on neutral gray background, realistic lighting, high detail, medieval style",
+  "trellis_prompt": "medieval oak writing desk with iron fittings, low-poly stylized",
+  "build_notes": "Create a rectangular box for the desktop (1.2x0.7x0.04 m). Add four vertical cylinders as legs at each corner (height 0.71 m, radius 0.04 m). Build a drawer front as a thinner box (0.5x0.4x0.03 m) centered on the front face. Attach a torus as a drawer pull on the drawer front. Place a small box shelf under the desktop near the back. Add a cylinder inkwell on the desktop surface. Model a cone as a quill holder beside the inkwell. Finish with a cylinder candle holder on the rear right corner.",
+  "created": "2026-12-13T05:13:54Z",
+  "attempts": 0
+}
