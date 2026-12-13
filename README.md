@@ -51,7 +51,7 @@ Ein Vision-Modell (Nemotron 3.5 Super VL) bekommt ein Bild mit **vier Ansichten*
 | Textur falsch oder unlesbar | Bild-KI (FLUX) | erzeugt die Textur mit verbessertem Prompt neu |
 | Grundfarbe falsch | direkt in die Material-Spec | Farbe wird ersetzt |
 
-Ablauf: bauen, **Prüfung 1**, Korrekturen, neu bauen, **Prüfung 2**. Behalten wird die Version mit dem besseren Score, bei Gleichstand die spätere. Ein Score ab 9 ohne Beanstandungen überspringt die Korrektur. Liegt der beste Score unter dem Mindestwert (`review.accept_score`, bei TRELLIS `trellis.min_score`), gilt der Weg als gescheitert und die Pipeline probiert den anderen. Der Verlauf steht in `meta.json` (`review_history`) und auf der Website unter „Technische Daten".
+Ablauf: bauen, **Prüfung 1**, Korrekturen, neu bauen, **Prüfung 2**. Behalten wird die Version mit dem besseren Score, bei Gleichstand die spätere. Vor dem Bauen analysiert die Vision-KI das Konzeptbild (Teile, Proportionen, Details). Diese Analyse bekommt die Modellier-KI als Vorgabe, und die Prüf-KI vergleicht das Modell direkt mit dem Konzeptbild. Sie bewertet vier Kriterien (Form, Teile, Proportionen, Details), aus denen der Score berechnet wird. Assets unter `review.draft_below` (6) tragen auf der Website das Badge „Entwurf“. Die Ideen-KI bevorzugt Hard-Surface-Props mit klaren Einzelteilen. Ein Score ab 9 ohne Beanstandungen überspringt die Korrektur. Liegt der beste Score unter dem Mindestwert (`review.accept_score`, bei TRELLIS `trellis.min_score`), gilt der Weg als gescheitert und die Pipeline probiert den anderen. Der Verlauf steht in `meta.json` (`review_history`) und auf der Website unter „Technische Daten".
 
 ## Endlosschleife
 

@@ -3,6 +3,17 @@ Du schreibst ein Python-Skript, das in Blender (headless, Version 4.2) ein einze
 # Asset
 {SPEC}
 
+# Referenzbild (so soll das Ergebnis aussehen, nutze es als Vorgabe fuer Teile, Proportionen und Details)
+{CONCEPT}
+
+# Qualitaet - das unterscheidet ein gutes von einem schlechten Ergebnis
+- Baue jedes sichtbare Teil der Referenz als EIGENES Objekt (typisch 10 bis 40 Teile). Ein einzelner Block oder zwei Platten sind nie genug.
+- Erst die Silhouette und die Hauptteile in den richtigen Proportionen, dann die Details (Baender, Nieten, Zinnen, Griffe, Kanten).
+- Runde Formen mit `cylinder`/`sphere`/`torus` und `scale=` fuer Ellipsoide, Verjuengungen mit `cone` (radius1 != radius2) oder `prism`. Keine Quader fuer Raeder, Rohre oder Kappen.
+- Wiederkehrende Teile (Zinnen, Nieten, Latten, Beine, Raeder) mit Schleifen und leichter Variation (`random.Random(1)` fuer Reproduzierbarkeit) erzeugen.
+- Alle Kanten mit `bevel(..., 0.01-0.03)` brechen, Rundes mit `smooth` glaetten. Teile muessen sich beruehren oder leicht ueberlappen, nichts darf schweben.
+- Pruefe jede Seite: auch Rueckseite und Unterseite brauchen Teile, wenn sie sichtbar sind.
+
 # Regeln
 - Liefere GENAU EIN Python-Codeblock. Darin eine Funktion `build()` ohne Argumente. Kein Rendering, kein Export, keine Datei-/Netzwerkzugriffe, keine weiteren Imports ausser `math`, `random`, `colorsys`, `itertools`.
 - Alle folgenden Namen sind bereits verfuegbar (nicht importieren): `bpy`, `bmesh`, `math`, `random`, `Vector`, `SPEC`.
@@ -23,14 +34,22 @@ Alle Winkel in GRAD, Positionen als (x, y, z) in Metern. `mat` ist ein Materialn
 - `smooth(obj, on=True)`: glatte Schattierung (keine weiteren Parameter)
 - `assign(obj, mat)`: Material (Name aus der Spec) zuweisen
 
-# Beispiel
+# Beispiel (Fass: Schleifen, Baender, Fasen, Details)
 ```python
 def build():
-    box("seat", (0.5, 0.5, 0.06), (0, 0, 0.45), mat="wood")
-    for sx in (-1, 1):
-        for sy in (-1, 1):
-            cylinder("leg", 0.03, 0.45, (sx * 0.2, sy * 0.2, 0.225), mat="wood", vertices=8)
-    bevel(box("back", (0.5, 0.05, 0.5), (0, -0.225, 0.73), mat="wood"), 0.01)
+    body = cylinder("body", 0.32, 0.8, (0, 0, 0.4), mat="wood", vertices=16)
+    bevel(body, 0.02)
+    smooth(body)
+    # bauchige Mitte: breiterer Ring ueber dem Koerper
+    smooth(cylinder("belly", 0.37, 0.4, (0, 0, 0.4), mat="wood", vertices=16))
+    for z in (0.12, 0.4, 0.68):                       # Eisenbaender
+        smooth(torus("band", 0.36 if z == 0.4 else 0.33, 0.018, (0, 0, z), mat="iron", major_seg=20))
+    cylinder("lid", 0.3, 0.04, (0, 0, 0.82), mat="wood", vertices=16)
+    for i in range(8):                                # Nieten auf dem Deckel
+        a = math.radians(i * 45)
+        sphere("rivet", 0.018, (0.24 * math.cos(a), 0.24 * math.sin(a), 0.85), mat="iron", segments=6, rings=4)
+    cylinder("bung", 0.05, 0.05, (0.0, 0.3, 0.4), (90, 0, 0), mat="iron", vertices=8)   # Spund seitlich
 ```
+
 
 Antworte nur mit dem Codeblock.

@@ -23,7 +23,7 @@ from PIL import Image
 from common import PIPELINE, QUEUE_PENDING, cfg, now_iso, read_json, write_json
 import nvidia_client
 from nvidia_client import BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, working_image_models
-from review import feedback_text, review_asset
+from review import describe_concept, feedback_text, review_asset
 from qa import check_outputs, check_script
 
 SECRET_ENV = ("NVIDIA_API_KEY", "OPENROUTER_API_KEY", "GITHUB_TOKEN", "GH_TOKEN")
@@ -127,6 +127,8 @@ class Ctx:
     def __init__(self, conf, spec, work, outdir, images):
         self.conf, self.spec, self.work, self.outdir, self.images = conf, spec, work, outdir, images
         self.texdir = work / "tex"
+        self.concept_img = None     # PIL-Konzeptbild (oder None)
+        self.concept_desc = ""      # Text-Analyse des Konzeptbilds durch die Vision-KI
         self.counter = 0
 
     def next_dir(self, prefix: str) -> Path:
@@ -241,6 +243,7 @@ def correct(cx: Ctx, cand: Cand, rv: dict) -> tuple[Cand | None, str]:
     if rv["geometry_problems"]:
         msg = fill(prompt_file("correct_mesh.md"), NAME=spec["name"], SCORE=rv["score"], LOOKS_LIKE=rv["looks_like"],
                    FEEDBACK=feedback_text(rv), SPEC=spec_for_prompt(new_spec), CODE=cand.code,
+                   CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar)",
                    BUDGET=spec["poly_budget"], SIZE=spec["size_m"])
         print(f"[{spec['id']}] Korrektur an Modellier-KI: {len(rv['geometry_problems'])} Punkte", flush=True)
         return script_build(cx, new_spec, request=[{"role": "user", "content": msg}])
@@ -257,7 +260,8 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
             return None, [], "TRELLIS deaktiviert"
         cand, err = trellis_build(cx, spec, (spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}")[:77])
     else:
-        req = [{"role": "user", "content": prompt_file("meshscript.md").replace("{SPEC}", spec_for_prompt(spec))}]
+        req = [{"role": "user", "content": fill(prompt_file("meshscript.md"), SPEC=spec_for_prompt(spec),
+                                                 CONCEPT=cx.concept_desc or "(kein Referenzbild verfuegbar, folge den Bau-Hinweisen)")}]
         cand, err = script_build(cx, spec, request=req)
     if not cand:
         return None, [], err
@@ -266,7 +270,7 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
     history, cands = [], []
     passes = rcfg["passes"] if rcfg["enabled"] else 0
     for p in range(1, passes + 1):
-        rv = review_asset(cand.build, cand.spec)
+        rv = review_asset(cand.build, cand.spec, cx.concept_img, cx.concept_desc)
         if rv is None:                      # Pruefer nicht erreichbar: Kandidat ohne Bewertung uebernehmen
             cands.append(cand)
             break
@@ -274,7 +278,7 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
         cands.append(cand)
         history.append({"pass": p, "method": method, "score": rv["score"], "looks_like": rv["looks_like"],
                         "geometry_problems": rv["geometry_problems"], "texture_fixes": len(rv["texture_fixes"]),
-                        "color_fixes": len(rv["color_fixes"])})
+                        "color_fixes": len(rv["color_fixes"]), "criteria": rv.get("criteria")})
         print(f"[{spec['id']}] Pruefdurchlauf {p}/{passes} ({method}): Score {rv['score']}/10 - {rv['looks_like']}", flush=True)
         clean = not (rv["geometry_problems"] or rv["texture_fixes"] or rv["color_fixes"])
         if (rv["score"] >= rcfg["skip_above"] and clean) or p == passes:
@@ -310,7 +314,8 @@ def finalize(cx: Ctx, best: Cand, history: list[dict]) -> None:
                    "reviewer": cx.conf["nvidia"]["models"]["review"][0]},
         "review": ({"score": best.rv["score"], "looks_like": best.rv["looks_like"], "passes": len(history),
                     "chosen_pass": (chosen + 1) if chosen is not None else None,
-                    "scores": [h["score"] for h in history]} if best.rv else None),
+                    "scores": [h["score"] for h in history], "criteria": best.rv.get("criteria") or None,
+                    "draft": best.rv["score"] < cx.conf["review"].get("draft_below", 0)} if best.rv else None),
         "review_history": history,
         "files": {
             "glb": "model.glb", "preview": "preview.webp",
@@ -338,6 +343,11 @@ def process(spec_id: str, out_root: Path) -> dict:
         cx = Ctx(conf, spec, work, outdir, None)
         cx.images = make_images(spec, conf, outdir, cx.texdir)
         print(f"[{spec_id}] Bilder: {cx.images}", flush=True)
+        if cx.images["concept"]:
+            cx.concept_img = Image.open(outdir / "concept.webp").convert("RGB")
+            if conf["review"].get("describe_concept", True):
+                cx.concept_desc = describe_concept(cx.concept_img, spec)
+                print(f"[{spec_id}] Referenzanalyse: {cx.concept_desc[:160].replace(chr(10), ' ')}...", flush=True)
 
         errors, all_history = [], []
         for method in ("trellis", "script"):

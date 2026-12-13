@@ -70,7 +70,9 @@ review:
   enabled: true               # Vision-Modell prueft jedes Asset aus 4 Ansichten
   passes: 2                   # zwei Pruefdurchlaeufe: pruefen -> Korrektur an die zustaendige KI -> neu bauen -> erneut pruefen
   skip_above: 9               # Score >= 9 ohne Beanstandungen: keine Korrektur noetig
-  accept_score: 4             # Mindest-Score des besten Durchlaufs (Skript-Weg); darunter gilt der Weg als gescheitert
+  accept_score: 5             # Mindest-Score des besten Durchlaufs (Skript-Weg); darunter gilt der Weg als gescheitert
+  draft_below: 6              # Score unter diesem Wert: Asset wird als 'Entwurf' markiert (Website-Badge)
+  describe_concept: true      # Vision-KI analysiert das Konzeptbild; Analyse geht an Modellier- und Pruefer-KI
 
 build:
   max_per_run: 8              # Matrix-Groesse pro Build-Lauf

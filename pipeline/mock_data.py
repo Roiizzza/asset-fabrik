@@ -38,13 +38,15 @@ def mock_chat(messages):
     if isinstance(text, list):
         text = " ".join(p.get("text", "") for p in text if p.get("type") == "text")
     global _review_calls
+    if "Referenzbild-Analyse" in text:
+        return "Mock: Hocker mit rundem Sitz, vier Beinen, Querstreben."
     if "Du bist Prueferin" in text:
         _review_calls += 1
         if _review_calls % 2 == 1:
-            return json.dumps({"score": 5, "looks_like": "mock: Klotz", "geometry_problems": ["Mock: Beine verlaengern"],
+            return json.dumps({"score": 5, "silhouette": 4, "teile": 5, "proportionen": 5, "details": 4, "looks_like": "mock: Klotz", "geometry_problems": ["Mock: Beine verlaengern"],
                                "texture_fixes": [{"material": "wood", "problem": "zu dunkel", "better_prompt": "light oak planks, seamless"}],
                                "color_fixes": []})
-        return json.dumps({"score": 8, "looks_like": "mock: Hocker", "geometry_problems": [], "texture_fixes": [], "color_fixes": []})
+        return json.dumps({"score": 8, "silhouette": 8, "teile": 8, "proportionen": 8, "details": 7, "looks_like": "mock: Hocker", "geometry_problems": [], "texture_fixes": [], "color_fixes": []})
     if "Kurz-Prompt fuer Text-zu-3D" in text or "Du schreibst den Kurz-Prompt" in text:
         return json.dumps({"trellis_prompt": "mock improved low-poly object, clear shape"})
     if "Eine Pruefer-KI hat dein 3D-Asset" in text:

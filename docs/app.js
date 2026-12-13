@@ -80,7 +80,7 @@
         ${a.files.concept ? '<span class="ref" title="Mit KI-Referenzbild">Ref</span>' : ""}
         <div class="thumb"><img loading="lazy" src="${esc(a.files.preview)}" alt="${esc(a.name)}"></div>
         <div class="info"><h3>${esc(a.name)}</h3>
-          <div class="row"><span>${esc(a.category)}${a.review ? " · ★" + a.review.score : ""}</span><span>${(a.tris || 0).toLocaleString("de-DE")} Tris</span></div>
+          <div class="row"><span>${esc(a.category)}${a.review ? " · ★" + a.review.score + (a.review.draft ? " · Entwurf" : "") : ""}</span><span>${(a.tris || 0).toLocaleString("de-DE")} Tris</span></div>
         </div>
       </article>`).join("");
     $("more").hidden = list.length <= state.shown;
@@ -147,7 +147,7 @@
       ["Dreiecke", (a.tris || 0).toLocaleString("de-DE")],
       ["Maße (B×T×H)", d.length ? d.map((x) => x.toFixed(2)).join(" × ") + " m" : "–"],
       ["Materialien", (a.materials || []).join(", ")],
-      ["KI-Prüfung", a.review ? `${a.review.score}/10 · ${a.review.passes} Durchläufe (${(a.review.scores || []).join(" → ")})` : "–"],
+      ["KI-Prüfung", a.review ? `${a.review.score}/10${a.review.draft ? " (Entwurf)" : ""} · ${a.review.passes} Durchläufe (${(a.review.scores || []).join(" → ")})${a.review.criteria ? " · Form " + a.review.criteria.silhouette + ", Teile " + a.review.criteria.teile + ", Proportion " + a.review.criteria.proportionen + ", Details " + a.review.criteria.details : ""}` : "–"],
       ["Erzeugt mit", a.method === "trellis" ? "Text-to-3D (TRELLIS)" : "Blender-Skript (KI-Code)"],
       ["ID", a.id],
     ].map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");

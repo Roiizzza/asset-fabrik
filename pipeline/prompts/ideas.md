@@ -4,6 +4,8 @@ Vorgaben fuer diese Runde:
 - Kategorien (je Asset eine davon, moeglichst verschieden): {CATEGORIES}
 - Stilrichtungen zur Auswahl: {STYLES}
 - Jedes Asset muss aus einfachen Primitiven (Boxen, Zylinder, Kegel, Kugeln, Torus, Prismen) in Blender modellierbar sein und mit ca. 300 bis 6000 Dreiecken gut aussehen.
+- Waehle Objekte, die aus Primitiven GUT aussehen: Hard-Surface-Props mit klaren geometrischen Einzelteilen (Fass, Kiste, Truhe, Turm, Laterne, Tisch, Regal, Schild, Brunnen, Bruecke, Tor, Lampe, Geraet, Schwert, Axt, Hammer, Schild, Zaun, Wagenrad, Container, Terminal ...). Jedes Objekt sollte aus mindestens 8 erkennbaren Einzelteilen bestehen.
+- Vermeide: organische oder weiche Formen (Pilze, Pflanzen, Tiere, Obst, Stoff, Fell, freie Kristalle), filigrane Teile (Zangen, Scheren, Ketten), Fahrzeuge mit vielen Rundungen und alles, was erst durch Feinmodellierung erkennbar wird. Hoechstens eines von {COUNT} Assets darf so ein schwierigeres Objekt sein.
 - Realistische Groesse in Metern (Breite, Tiefe, Hoehe).
 - 1 bis 3 Materialien. Pro Material Farbe als Hex, roughness, metallic. Fuer Materialien, bei denen eine Textur sinnvoll ist (Holz, Stein, Stoff, Metall, Rost ...), gib `texture_prompt` an: eine Beschreibung einer nahtlos kachelbaren Textur.
 - `image_prompt`: englischer Prompt fuer ein Konzeptbild (Objekt freigestellt, neutraler Hintergrund, Stil nennen).
