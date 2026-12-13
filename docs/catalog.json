@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-12T23:41:19Z",
-  "count": 11,
+  "generated": "2026-12-13T00:03:31Z",
+  "count": 12,
   "categories": {
+    "food": 1,
     "vehicles": 1,
     "architecture": 1,
     "decoration": 1,
@@ -19,6 +20,52 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "dented-sardine-tin",
+      "name": "Dented Sardine Tin",
+      "category": "food",
+      "style": "post-apocalyptic",
+      "description": "Eine stark verbeulte, rostige Blechdose mit teilweise abgeblättertem Papieretikett, typisch für post-apokalyptische Vorratsfunde.",
+      "tags": [
+        "food",
+        "can",
+        "rust",
+        "scavenger",
+        "survival"
+      ],
+      "tris": 352,
+      "dims": [
+        0.075,
+        0.071,
+        0.05
+      ],
+      "created": "2026-12-13T00:03:18Z",
+      "method": "script",
+      "materials": [
+        "rusted_metal",
+        "paper_label"
+      ],
+      "files": {
+        "glb": "assets/dented-sardine-tin/model.glb",
+        "preview": "assets/dented-sardine-tin/preview.webp",
+        "script": "assets/dented-sardine-tin/script.py",
+        "fbx": "assets/dented-sardine-tin/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 17484,
+        "model.fbx": 24396
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kurzer, breiter, brauner Blechkanister mit einem Bügelgriff an der Seite und weißen Etikettenresten, der eher an einen Eimer als an eine Sardinenbüchse erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "scores": [
+          4,
+          5
+        ]
+      }
+    },
     {
       "id": "pastel-moon-buggy",
       "name": "Pastel Moon Buggy",

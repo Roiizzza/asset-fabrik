@@ -1,0 +1,103 @@
+{
+  "id": "dented-sardine-tin",
+  "name": "Dented Sardine Tin",
+  "category": "food",
+  "style": "post-apocalyptic",
+  "description": "Eine stark verbeulte, rostige Blechdose mit teilweise abgeblättertem Papieretikett, typisch für post-apokalyptische Vorratsfunde.",
+  "tags": [
+    "food",
+    "can",
+    "rust",
+    "scavenger",
+    "survival"
+  ],
+  "size_m": [
+    0.085,
+    0.085,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5a4a3e",
+      "roughness": 0.85,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted corroded metal texture with flaking paint and scratches, top-down orthographic"
+    },
+    {
+      "name": "paper_label",
+      "color": "#d9c8a8",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable old dirty paper texture with faded printed text and torn edges, top-down orthographic"
+    }
+  ],
+  "created": "2026-12-13T00:03:18Z",
+  "method": "script",
+  "tris": 352,
+  "verts": 192,
+  "dims": [
+    0.075,
+    0.071,
+    0.05
+  ],
+  "poly_budget": 800,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kurzer, breiter, brauner Blechkanister mit einem Bügelgriff an der Seite und weißen Etikettenresten, der eher an einen Eimer als an eine Sardinenbüchse erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "scores": [
+      4,
+      5
+    ]
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "score": 4,
+      "looks_like": "A short brown cylindrical tin with a wire loop handle on top and white rectangular label patches, lacking dents, rust, and a pull-tab.",
+      "geometry_problems": [
+        "Replace the wire loop handle on top with a flattened torus segment pull-tab attached to the lid.",
+        "Deform the main cylinder vertices randomly to create strong dents and bulges; the body is currently too smooth.",
+        "Add a second smaller cylinder on top as a distinct lid rim; currently the lid merges into the body without a clear rim.",
+        "Replace flat white label patches with a scaled box wrapper conforming to cylinder curvature, and add small separate box primitives as peeled label corners."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "score": 5,
+      "looks_like": "Ein kurzer, breiter, brauner Blechkanister mit einem Bügelgriff an der Seite und weißen Etikettenresten, der eher an einen Eimer als an eine Sardinenbüchse erinnert.",
+      "geometry_problems": [
+        "Remove the curved wire bail handle attached to the side rim of the main body.",
+        "Add a flattened torus segment pull-tab attached to the center of the top lid instead of the side handle.",
+        "Increase random vertex displacement on the main cylinder to create deeper, more obvious dents and bulges.",
+        "Add a smaller cylinder on top of the lid to form a distinct lid rim.",
+        "Replace the flat white label patches with a single wrapped label box conforming to the cylinder curvature.",
+        "Add small box primitives at the label edges to simulate peeling corners lifting off the surface."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 17484,
+    "model.fbx": 24396
+  }
+}
