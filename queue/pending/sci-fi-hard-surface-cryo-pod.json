@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-cryo-pod",
+  "name": "Sci-Fi Hard Surface Cryo Pod",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein vertikaler Kryostase-Pod mit zylindrischer Glasröhre, weißem Komposit-Gehäuse, Kühlrippen, Statusanzeigen und einer versiegelten Luke. Hard-Surface-Sci-Fi-Ästhetik.",
+  "tags": [
+    "cryopod",
+    "sci-fi",
+    "hardsurface",
+    "stasis",
+    "medical"
+  ],
+  "poly_budget": 6800,
+  "size_m": [
+    1.1,
+    1.1,
+    2.3
+  ],
+  "materials": [
+    {
+      "name": "white_composite",
+      "color": "#e8e8ec",
+      "roughness": 0.25,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable smooth white composite panel texture, subtle hexagonal micro-pattern, clean sci-fi surface, top-down view"
+    },
+    {
+      "name": "reinforced_glass",
+      "color": "#a0d0ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable futuristic reinforced glass texture, faint grid lines, slight tint, top-down view"
+    },
+    {
+      "name": "gunmetal_trim",
+      "color": "#3b3f42",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark gunmetal grey metal texture, brushed finish, panel lines, top-down view"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface cryo pod, vertical cylindrical glass tube, white composite base and cap, cooling fins, control panel, status lights, sealed hatch, isolated on neutral background, unreal engine 5, cinematic lighting",
+  "trellis_prompt": "sci-fi cryo pod with glass tube and cooling fins",
+  "build_notes": "Base unit is a wide cube with chamfered edges. Central tube is a tall cylinder (glass material). Top and bottom caps are cones flattened at tips. Control panel is a box inset on base front. Door frame is a thin box ring on tube. Three cooling fin rows are thin boxes radiating from tube mid-section. Pipe connectors are small cylinders on rear. Status lights are tiny spheres on panel.",
+  "created": "2026-12-14T20:10:15Z",
+  "attempts": 0
+}

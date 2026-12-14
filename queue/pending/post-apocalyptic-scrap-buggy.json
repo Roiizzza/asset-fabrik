@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-scrap-buggy",
+  "name": "Post-Apocalyptic Scrap Buggy",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisiertes Geländefahrzeug aus Rohrrahmen, rostigen Blechen, einem offenen Motorblock und riesigen Geländereifen. Bewaffnet mit einer schwenkbaren Halterung für schwere Waffen.",
+  "tags": [
+    "buggy",
+    "postapocalyptic",
+    "scrap",
+    "vehicle",
+    "wasteland"
+  ],
+  "poly_budget": 7500,
+  "size_m": [
+    3.2,
+    1.9,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted steel texture, flaking paint, orange brown corrosion, top-down view"
+    },
+    {
+      "name": "scrap_metal",
+      "color": "#6b6b6b",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable scratched dented scrap metal panels, bolted patches, top-down view"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#101010",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn off-road tire tread texture, deep grooves, cracked rubber, top-down view"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap buggy, tubular roll cage, rusted sheet metal body, exposed engine block, huge knobby tires, mounted gun turret, improvised armor plates, isolated on neutral background, gritty realism, game asset",
+  "trellis_prompt": "post-apocalyptic scrap buggy with roll cage and huge tires",
+  "build_notes": "Chassis is a long flat box. Roll cage made of 8 thin cylinders forming a boxy dome. Engine block is a detailed cube on rear. Four wheels are wide cylinders with torus hubs. Body panels are thin cubes bolted to cage. Gun mount is a box with a cylinder pivot. Two fuel cans are boxes on rear fenders. Exhaust is a bent cylinder pipe.",
+  "created": "2026-12-14T20:10:15Z",
+  "attempts": 0
+}

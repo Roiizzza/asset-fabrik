@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-jetpack",
+  "name": "Sci-Fi Hard Surface Jetpack",
+  "category": "characters-accessories",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter, kastenförmiger Rückenjetpack mit zwei Hauptdüsen, seitlichen Manövriertriebwerken und einem zentralen Steuerungsmodul. Hartflächen-Design mit Paneelen und Nieten.",
+  "tags": [
+    "jetpack",
+    "sci-fi",
+    "hardsurface",
+    "flight",
+    "accessory"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.45,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#a0a8b0",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed titanium metal texture, fine linear grain, subtle panel lines, top-down view"
+    },
+    {
+      "name": "dark_polymer",
+      "color": "#1a1d21",
+      "roughness": 0.7,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable carbon fiber reinforced polymer texture, matte weave pattern, top-down view"
+    },
+    {
+      "name": "copper_accent",
+      "color": "#b87333",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished copper texture, warm reflective metal, top-down view"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface jetpack, boxy main tanks, dual rear nozzles, side maneuvering thrusters, control panel, panel lines and rivets, isolated on neutral background, unreal engine 5 render, sharp focus",
+  "trellis_prompt": "sci-fi hard surface jetpack with dual nozzles and tank",
+  "build_notes": "Two main fuel tanks are large cylinders side by side. Rectangular frame boxes connect them top and bottom. Two large rear nozzles are cones with truncated tips. Four smaller side thrusters are short cylinders. Central control unit is a detailed cube with inset faces. Strap mounts are flat boxes on rear. Intake vents are flattened cylinders on front faces.",
+  "created": "2026-12-14T20:10:15Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "low-poly-stylized-desert-cactus",
+  "name": "Low-Poly Stylized Desert Cactus",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Saguaro-Kaktus mit dickem Stamm, drei charakteristischen Armen und leuchtenden Blüten. Niedrigpoly-Design mit harten Kanten und flachen Farben für Wüsten-Szenen.",
+  "tags": [
+    "cactus",
+    "desert",
+    "lowpoly",
+    "stylized",
+    "nature"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.8,
+    0.8,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "cactus_skin",
+      "color": "#4a7c2e",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cactus skin texture, subtle vertical ridges, matte green, top-down view"
+    },
+    {
+      "name": "flower_pink",
+      "color": "#ff6fa3",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable flat cartoon flower petal texture, vibrant pink, top-down view"
+    },
+    {
+      "name": "sand_rock",
+      "color": "#c2b280",
+      "roughness": 1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse sand and small pebbles texture, dry desert ground, top-down view"
+    }
+  ],
+  "image_prompt": "Low-poly stylized desert cactus, thick trunk, three bent arms, blooming pink flowers on tips, hard edges flat shading, isolated on neutral background, bright daylight, game asset render",
+  "trellis_prompt": "low-poly stylized desert cactus with blooming flowers",
+  "build_notes": "Main trunk is a tall cylinder segmented by edge loops. Three arms are curved cylinders branching at different heights, each tapered. Three flower buds are spheres on arm tips. Base is a flattened sphere half-buried. Spikes are tiny cones duplicated on vertical rows (counted as one sub-part type). Ground mound is a scaled sphere.",
+  "created": "2026-12-14T20:10:15Z",
+  "attempts": 0
+}
