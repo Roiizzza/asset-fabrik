@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-14T22:31:01Z",
-  "count": 53,
+  "generated": "2026-12-14T22:59:59Z",
+  "count": 54,
   "categories": {
+    "decoration": 5,
     "vehicles": 5,
     "characters-accessories": 5,
     "props": 5,
     "nature": 5,
     "architecture": 5,
-    "decoration": 4,
     "furniture": 4,
     "sci-fi": 4,
     "tools": 4,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-wooden-signpost",
+      "name": "Medieval Wooden Signpost",
+      "category": "decoration",
+      "style": "medieval",
+      "description": "Ein klassischer Wegweiser aus schwerem Eichenholz mit zwei Auslegern, schmiedeeisernen Halterungen und einer Laternenaufhängung. Geeignet für Dorfplätze oder Kreuzungen in Fantasy-Welten.",
+      "tags": [
+        "signpost",
+        "medieval",
+        "wood",
+        "iron",
+        "wayfinding"
+      ],
+      "tris": 2502,
+      "dims": [
+        0.796,
+        0.289,
+        2.779
+      ],
+      "created": "2026-12-14T22:56:57Z",
+      "method": "script",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-wooden-signpost/model.glb",
+        "preview": "assets/medieval-wooden-signpost/preview.webp",
+        "script": "assets/medieval-wooden-signpost/script.py",
+        "fbx": "assets/medieval-wooden-signpost/model.fbx",
+        "concept": "assets/medieval-wooden-signpost/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 117652,
+        "model.fbx": 69564
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, grob gearbeiteter Holzpfosten mit kurzen waagerechten Armen und kleinen Haken, der dem mittelalterlichen Wegweiser nur entfernt ähnelt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-buggy",
       "name": "Post-Apocalyptic Scrap Buggy",

@@ -37,6 +37,6 @@
   "trellis_prompt": "medieval blacksmith anvil with horn heel and hardy hole",
   "build_notes": "Main body is a large cube with beveled edges. Horn is a long cone extending from front face. Heel is a smaller cube at rear. Face plate is a thin cube on top. Waist is a tapered cube section. Base stand is four rectangular boxes splayed outward. Hardy hole is a cylindrical boolean cut (modeled as tube). Pritchel hole is a small cylinder. Step block is a cube under waist.",
   "created": "2026-12-14T20:10:15Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }
