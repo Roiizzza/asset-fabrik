@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T09:22:02Z",
-  "count": 43,
+  "generated": "2026-12-14T09:56:17Z",
+  "count": 44,
   "categories": {
     "sci-fi": 4,
     "architecture": 4,
@@ -10,16 +10,70 @@
     "weapons": 4,
     "food": 4,
     "containers": 4,
+    "characters-accessories": 3,
     "decoration": 3,
     "furniture": 3,
-    "props": 3,
-    "characters-accessories": 2
+    "props": 3
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-leather-belt-pouch",
+      "name": "Medieval Leather Belt Pouch",
+      "category": "characters-accessories",
+      "style": "medieval",
+      "description": "Ein kompakter Lederbeutel mit Metallverschluss, der an einem Gürtel befestigt wird. Er besteht aus klaren geometrischen Formen wie Boxen, Zylindern und Torus.",
+      "tags": [
+        "belt",
+        "pouch",
+        "medieval"
+      ],
+      "tris": 756,
+      "dims": [
+        0.277,
+        0.156,
+        0.153
+      ],
+      "created": "2026-12-14T09:56:03Z",
+      "method": "script",
+      "materials": [
+        "leather",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/medieval-leather-belt-pouch/model.glb",
+        "preview": "assets/medieval-leather-belt-pouch/preview.webp",
+        "script": "assets/medieval-leather-belt-pouch/script.py",
+        "fbx": "assets/medieval-leather-belt-pouch/model.fbx",
+        "concept": "assets/medieval-leather-belt-pouch/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 33556,
+        "model.fbx": 32140
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, grob abgerundeter Lederbeutel mit vereinfachtem Riemen und Schnalle, der die Referenz nur annähernd wiedergibt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-plasma-battery",
       "name": "Sci-Fi Hard Surface Plasma Battery",
