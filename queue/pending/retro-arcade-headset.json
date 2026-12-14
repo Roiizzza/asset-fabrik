@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-headset",
+  "name": "Retro Arcade Headset",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger Over-Ear-Kopfhörer im 80er-Jahre-Design mit breitem Bügel, dicken Polstern und ausziehbarem Mikrofon.",
+  "tags": [
+    "headset",
+    "headphones",
+    "retro",
+    "gaming",
+    "audio"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.2,
+    0.25,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "abs_plastic",
+      "color": "#2d2d2d",
+      "roughness": 0.5,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte ABS plastic texture, slight grain, injection mold marks"
+    },
+    {
+      "name": "foam_cushion",
+      "color": "#cccccc",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft foam fabric texture, open cell structure, light grey"
+    },
+    {
+      "name": "chrome_metal",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome metal texture, mirror reflection"
+    }
+  ],
+  "image_prompt": "retro 80s arcade style chunky over-ear headphones, wide headband, thick circular ear cups, boom microphone, dark grey plastic and light grey foam, isometric view, neutral background",
+  "trellis_prompt": "retro arcade chunky over-ear headphones with boom mic",
+  "build_notes": "Headband is a large torus (major radius 0.1, minor 0.015). Ear cups are two cylinders (radius 0.07, height 0.04). Ear cushions are toruses fitting cup rims. Headband padding is a box on top inner radius. Microphone boom is a thin cylinder from left cup. Mic head is a small cone. Sliders are two small boxes on headband sides. Cable is a thin cylinder exiting left cup bottom.",
+  "created": "2026-12-14T09:59:56Z",
+  "attempts": 0
+}

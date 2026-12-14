@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-holo-projector",
+  "name": "Sci-Fi Holo Projector",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontierter Hard-Surface-Projektor für holographische Karten oder Statuen, mit Kühlrippen und Gimbal-Aufhängung.",
+  "tags": [
+    "hologram",
+    "projector",
+    "tech",
+    "wall-mounted",
+    "map"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.35,
+    0.4,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#a0a8b0",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed titanium metal texture, subtle anisotropic highlights, hard surface panel lines"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#00d4ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable high-tech optical lens texture, subtle hexagonal micro-structure, cool blue tint"
+    },
+    {
+      "name": "emissive_accent",
+      "color": "#00ffea",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy strip texture, animated pulse effect, cyan"
+    }
+  ],
+  "image_prompt": "sci-fi hard surface wall-mounted hologram projector, articulated gimbal mount, cooling fins, glowing cyan lens, detailed panel lines, neutral studio lighting, 4k render",
+  "trellis_prompt": "sci-fi hard surface wall mounted hologram projector with gimbal",
+  "build_notes": "Wall mount plate is a flat box with corner cylinders for bolts. A short cylinder extends as the base arm. Gimbal uses two intersecting toruses (rings). Projector body is a tapered box. Front lens is a cylinder face. Cooling fins are four thin boxes radiating from the rear. Cable conduit is a corrugated cylinder (torus stack). Status lights are small spheres.",
+  "created": "2026-12-14T09:59:56Z",
+  "attempts": 0
+}
