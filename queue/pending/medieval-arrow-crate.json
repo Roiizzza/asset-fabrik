@@ -1,0 +1,47 @@
+{
+  "id": "medieval-arrow-crate",
+  "name": "Medieval Arrow Crate",
+  "category": "containers",
+  "style": "medieval",
+  "description": "Eine robuste Holzkiste mit Eisenbändern, gefüllt mit Pfeilbündeln. Der Deckel ist abnehmbar (Scharnier-Zylinder). Pfeile bestehen aus Schaft-Zylindern, Spitzen-Kegeln und Feder-Boxen. Eisenbeschläge an Ecken.",
+  "tags": [
+    "ammo",
+    "arrows",
+    "crate",
+    "logistics"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.7,
+    0.4,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#6d4c31",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough oak planks texture with knots and grain, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2c2c2c",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron band texture with hammer marks, top-down"
+    },
+    {
+      "name": "feather_fletch",
+      "color": "#ddaa55",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable feather vane texture directional, top-down"
+    }
+  ],
+  "image_prompt": "Medieval wooden arrow crate, iron bound corners and bands, hinged lid open, filled with bundled arrows steel tips goose feather fletching, leather carrying straps, isometric view, gritty fantasy realism, neutral lighting",
+  "trellis_prompt": "low-poly medieval arrow crate iron bands open lid arrows",
+  "build_notes": "Crate box is six planks (boxes) forming a hollow cube. Four vertical corner posts are boxes. Iron bands are thin flattened tori around circumference. Lid is a plank box attached via two small cylinder hinges. Arrows: 20 shafts as long thin cylinders. Tips are cones on ends. Fletchings are three thin boxes per arrow splayed 120 degrees. Bundles tied by thin torus straps. Handle loops are torus on ends.",
+  "created": "2026-12-14T23:02:47Z",
+  "attempts": 0
+}

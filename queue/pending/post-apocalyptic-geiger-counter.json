@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-geiger-counter",
+  "name": "Post-Apocalyptic Geiger Counter",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Ein klobiges, handgehaltenes Strahlungsmessgerät aus verschweißtem Blech, mit rohem Analogzähler (Zylinder), drehendem Knopf (Torus), klappbarer Sonde (Box + Zylinder) und Tragegriff (Torus). Rost und Klebeband-Details.",
+  "tags": [
+    "geiger",
+    "radiation",
+    "survival",
+    "handheld"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.18,
+    0.09,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#55534d",
+      "roughness": 0.8,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted corroded steel plate texture with peeling paint, top-down"
+    },
+    {
+      "name": "yellow_tape",
+      "color": "#e8b400",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty yellow duct tape texture with wrinkles, top-down"
+    },
+    {
+      "name": "glass_face",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Post-apocalyptic handheld geiger counter, rugged sheet metal casing, rust patches, yellow duct tape wraps, round analog meter face with needle, toggle switch, folding probe antenna, carrying handle, gritty realistic style, neutral background",
+  "trellis_prompt": "low-poly post-apoc geiger counter rusty metal duct tape",
+  "build_notes": "Main case is a chamfered box. Meter face is a cylinder recessed on top. Needle is a thin long box pivoting center. Knob is a torus on side. Probe is a thin cylinder hinged on a small box bracket. Handle is a thick torus arch on top. Battery hatch is a small box on bottom. Speaker grille is a box with many tiny cylinder holes. Tape strips are thin boxes wrapped around edges.",
+  "created": "2026-12-14T23:02:47Z",
+  "attempts": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cute-pastel-donut-tower",
+  "name": "Cute Pastel Donut Tower",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein Turm aus drei großen Donuts (Tori) auf einem Teller, glasiert in Rosa, Mint und Gelb, bestreut mit winzigen Zylinder-Streuseln. Ein kleiner Flaggen-Zahnstocher (Box + Dreieck) steckt oben.",
+  "tags": [
+    "donut",
+    "dessert",
+    "tower",
+    "sweet"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.25,
+    0.25,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "dough",
+      "color": "#e8c5a0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft baked dough texture with subtle pores, top-down"
+    },
+    {
+      "name": "glaze_variants",
+      "color": "#ff99cc",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth sugary glaze texture with subtle drips, top-down"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cute pastel donut tower three rings stacked, pink mint yellow glaze, colorful rainbow sprinkles, white ceramic plate base, tiny flag toothpick top, soft shadows, isometric render, clay render style, game asset",
+  "trellis_prompt": "low-poly cute pastel donut tower three rings sprinkles plate",
+  "build_notes": "Base plate is a flat wide cylinder. Three donuts are large tori stacked centered, decreasing slightly in radius. Glaze is a slightly scaled up torus mesh on top half. Sprinkles are hundreds of tiny vertical cylinders scattered on glaze. Toothpick is a thin long box. Flag is a small triangle box on toothpick end. Shadow contact points flattened slightly.",
+  "created": "2026-12-14T23:02:47Z",
+  "attempts": 0
+}

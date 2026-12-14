@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-hard-surface-sentry-turret",
+  "name": "Sci-Fi Hard Surface Sentry Turret",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter, bodenstehender Automatikturm mit drehbarer Basis, doppeltem Zylinderlauf, kastenförmigem Munitionskasten und Sensorarray aus Kegeln und Kugeln. Alles harte Kanten, Platten und Nieten.",
+  "tags": [
+    "turret",
+    "automated",
+    "defense",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.6,
+    0.6,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "titanium_hull",
+      "color": "#a8adb3",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed titanium alloy plate texture with subtle panel lines, top-down"
+    },
+    {
+      "name": "dark_accent",
+      "color": "#1e2022",
+      "roughness": 0.25,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable anodized black metal texture with carbon fiber weave, top-down"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface sentry gun turret, twin barrel rotary cannon, angular armored chassis, glowing blue sensor lens, modular ammo box, panel lines and rivets, isometric render, neutral studio lighting, unreal engine 5 style",
+  "trellis_prompt": "low-poly sci-fi sentry turret twin barrel armored base",
+  "build_notes": "Base is a flat wide cylinder. Rotating platform is a short cylinder on top. Chassis is a chamfered box. Twin barrels are two long cylinders side-by-side with cone muzzle brakes. Ammo hopper is a tapered box feeding into rear. Sensor head is a sphere with a cone lens. Heat sinks are thin boxes radiating outward. Rivets are tiny cylinders on panel corners.",
+  "created": "2026-12-14T23:02:47Z",
+  "attempts": 0
+}
