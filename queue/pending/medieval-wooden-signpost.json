@@ -37,6 +37,6 @@
   "trellis_prompt": "medieval wooden signpost with iron brackets and lantern hook",
   "build_notes": "Main post is a tall cylinder tapered slightly at top. Base is a wide flattened cube for stability. Two sign arms are elongated boxes attached via box brackets. Iron bands are thin cylinders wrapped around post joints. Lantern hook is a torus segment bent from a cylinder. Finial is a cone on top. All parts aligned to central vertical axis.",
   "created": "2026-12-14T20:10:15Z",
-  "attempts": 1,
-  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
+  "attempts": 2,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }

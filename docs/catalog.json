@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-14T21:47:24Z",
-  "count": 52,
+  "generated": "2026-12-14T22:31:01Z",
+  "count": 53,
   "categories": {
+    "vehicles": 5,
     "characters-accessories": 5,
     "props": 5,
     "nature": 5,
@@ -9,7 +10,6 @@
     "decoration": 4,
     "furniture": 4,
     "sci-fi": 4,
-    "vehicles": 4,
     "tools": 4,
     "weapons": 4,
     "food": 4,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-scrap-buggy",
+      "name": "Post-Apocalyptic Scrap Buggy",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein improvisiertes Geländefahrzeug aus Rohrrahmen, rostigen Blechen, einem offenen Motorblock und riesigen Geländereifen. Bewaffnet mit einer schwenkbaren Halterung für schwere Waffen.",
+      "tags": [
+        "buggy",
+        "postapocalyptic",
+        "scrap",
+        "vehicle",
+        "wasteland"
+      ],
+      "tris": 7178,
+      "dims": [
+        3.219,
+        1.998,
+        1.6
+      ],
+      "created": "2026-12-14T22:16:58Z",
+      "method": "script",
+      "materials": [
+        "rusted_steel",
+        "scrap_metal",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-buggy/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-buggy/preview.webp",
+        "script": "assets/post-apocalyptic-scrap-buggy/script.py",
+        "fbx": "assets/post-apocalyptic-scrap-buggy/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 325660,
+        "model.fbx": 169692
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grobes Low-Poly-Fahrzeuggerüst mit Rohrrahmen, großen Rädern und Rohrwaffe, das nur entfernt an einen Schrott-Buggy erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "sci-fi-hard-surface-jetpack",
       "name": "Sci-Fi Hard Surface Jetpack",
