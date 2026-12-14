@@ -1,0 +1,167 @@
+{
+  "id": "fantasy-weapon-rack",
+  "name": "Fantasy Weapon Rack",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Ein stabiler Holzständer mit Metallbeschlägen zur Präsentation von Schwertern, Äxten und Hämmer. Typisch für Abenteurergilden oder Schmieden.",
+  "tags": [
+    "weapon",
+    "storage",
+    "guild",
+    "medieval"
+  ],
+  "size_m": [
+    1.0,
+    0.4,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#7a766f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged oak wood grain texture, hand-painted style, visible brush strokes, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#505050",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, hammered surface, subtle rust spots, hand-painted fantasy style"
+    }
+  ],
+  "created": "2026-12-14T19:32:54Z",
+  "method": "script",
+  "tris": 2432,
+  "verts": 1500,
+  "dims": [
+    0.748,
+    0.613,
+    1.8
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein hoher Holzrahmen mit Diagonalstreben und Eckbeschlägen, der grob an einen Waffenständer erinnert, aber zu klotzig und ohne Texturdetails wirkt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      4,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein grober, untexturierter grauer Holzrahmen-Prototyp ohne die charakteristischen Metallbänder und Nieten der Referenz.",
+      "geometry_problems": [
+        "Eckverbindungen: Fehlende Metallbänder als flache Quader um alle 4 Eckverbindungen hinzufügen, ca. 0.05 m dick, dunkelgrau.",
+        "Nieten: Kleine Zylinder (ca. 0.02 m Durchmesser) in Reihen auf die Metallbänder setzen.",
+        "Diagonalstreben: Fehlende diagonale Prismen zwischen den Eckpfosten und Querbalken im Innenraum einfügen, um die Gitterstruktur der Referenz herzustellen.",
+        "Innenfächer: Die Querbalken müssen als durchgehende offene Fächer zwischen den Pfosten verbunden sein, nicht als lose Stangen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein hohes, schmales Regal aus runden Stäben ohne die charakteristischen Metallbänder, diagonalen Streben und Waffen der Referenz.",
+      "geometry_problems": [
+        "Eckpfosten: Runde Stäbe durch rechteckige Quader (ca. 0,1 x 0,1 m) ersetzen, die senkrecht und durchgehend verlaufen.",
+        "Diagonale Streben: Fehlende diagonale Prismen-Streben im Innenraum zwischen den Eckpfosten hinzufügen.",
+        "Metallbänder: Flache Quader-Bänder um alle vier Eckverbindungen (oben, Mitte, unten) hinzufügen, ca. 0,05 m dick.",
+        "Waffen: Aktuelle runde Querstäbe durch Waffen ersetzen (Klingen als dünne Platten, Äxte, Stiele als Zylinder) im Innenraum platzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 2,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein hoher Holzrahmen mit Diagonalstreben und Eckbeschlägen, der grob an einen Waffenständer erinnert, aber zu klotzig und ohne Texturdetails wirkt.",
+      "geometry_problems": [
+        "Die Tiefe des gesamten Gestells ist im Verhältnis zur Breite zu groß; reduzieren Sie die Tiefe auf ca. 0,4 m bei 1,0 m Breite gemäß Referenz.",
+        "Die diagonalen Streben im Innenraum sind zu zahlreich und falsch angeordnet; entfernen Sie überschüssige Streben und richten Sie die verbleibenden an der offenen Gitterstruktur der Referenz aus.",
+        "Die Metallbänder an den Ecken fehlen als umlaufende flache Quader; modellieren Sie Eckbeschläge um alle Verbindungen mit ca. 0,05 m Breite und fügen Sie kleine Nieten-Zylinder hinzu.",
+        "Der mittlere waagerechte Querbalken ist nicht als deutliche Trennplatte erkennbar; fügen Sie einen Quader zwischen den Eckpfosten auf halber Höhe (ca. 0,9 m) hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein niedriger, breiter grauer Waffenständer ohne erkennbare Metallbänder, Nieten oder diagonale Streben, der die hohe schmale Silhouette der Referenz nicht erreicht.",
+      "geometry_problems": [
+        "Eckpfosten: Als durchgehende senkrechte Quader über die gesamte Höhe (ca. 1.8 m) modellieren, aktuell unterbrochen wie Regalstützen.",
+        "Diagonale Streben: Im Innenraum zwischen den Querbalken hinzufügen, Referenz zeigt diagonale Streben.",
+        "Metallbänder: Flache Quader um alle Eckverbindungen (oben, Mitte, unten) anbringen, aktuell fehlen.",
+        "Nieten: Kleine Zylinder in Reihen auf die Metallbänder setzen, aktuell nicht vorhanden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 142868,
+    "model.fbx": 63212
+  }
+}

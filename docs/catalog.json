@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-14T18:41:30Z",
-  "count": 48,
+  "generated": "2026-12-14T19:33:07Z",
+  "count": 49,
   "categories": {
     "architecture": 5,
+    "props": 4,
     "decoration": 4,
     "characters-accessories": 4,
     "furniture": 4,
@@ -12,14 +13,68 @@
     "nature": 4,
     "weapons": 4,
     "food": 4,
-    "containers": 4,
-    "props": 3
+    "containers": 4
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "fantasy-weapon-rack",
+      "name": "Fantasy Weapon Rack",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "description": "Ein stabiler Holzständer mit Metallbeschlägen zur Präsentation von Schwertern, Äxten und Hämmer. Typisch für Abenteurergilden oder Schmieden.",
+      "tags": [
+        "weapon",
+        "storage",
+        "guild",
+        "medieval"
+      ],
+      "tris": 2432,
+      "dims": [
+        0.748,
+        0.613,
+        1.8
+      ],
+      "created": "2026-12-14T19:32:54Z",
+      "method": "script",
+      "materials": [
+        "dark_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/fantasy-weapon-rack/model.glb",
+        "preview": "assets/fantasy-weapon-rack/preview.webp",
+        "script": "assets/fantasy-weapon-rack/script.py",
+        "fbx": "assets/fantasy-weapon-rack/model.fbx",
+        "concept": "assets/fantasy-weapon-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 142868,
+        "model.fbx": 63212
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein hoher Holzrahmen mit Diagonalstreben und Eckbeschlägen, der grob an einen Waffenständer erinnert, aber zu klotzig und ohne Texturdetails wirkt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "sci-fi-holo-projector",
       "name": "Sci-Fi Holo Projector",
