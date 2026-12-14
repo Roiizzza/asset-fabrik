@@ -1,0 +1,39 @@
+{
+  "id": "cartoon-chunky-ice-block",
+  "name": "Cartoon Chunky Ice Block",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein großer, würfelförmiger Eisblock mit gefrosteten Kanten und einfachen geometrischen Details.",
+  "tags": [
+    "ice",
+    "block",
+    "cartoon"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "ice",
+      "color": "#a0d0ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ice texture"
+    },
+    {
+      "name": "frost",
+      "color": "#ffffff",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable snow texture"
+    }
+  ],
+  "image_prompt": "isolated cartoon chunky ice block with frosted edges, neutral light blue background, simple shapes",
+  "trellis_prompt": "cartoon chunky ice block frosted edges simple geometry",
+  "build_notes": "Model the main mass as a large box. Add a shallow pyramid on top for a faceted peak. Attach thin wedge boxes on each side to suggest crystalline facets. Carve internal cracks using very thin boxes intersecting the volume. Scatter tiny spheres on the surface as frost particles. Place a flat box at the bottom as a base plate. Add shallow cylinders as handle grooves on two opposite faces. Finish with a small torus on top as a stylized snowflake.",
+  "created": "2026-12-14T07:43:19Z",
+  "attempts": 0
+}

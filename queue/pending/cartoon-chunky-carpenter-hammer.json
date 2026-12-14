@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-carpenter-hammer",
+  "name": "Cartoon Chunky Carpenter Hammer",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Zimmermannshammer mit breitem Kopf, Klaue und dickem Holzgriff, alles aus einfachen Primitiven gebaut.",
+  "tags": [
+    "hammer",
+    "carpenter",
+    "cartoon"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "metal_head",
+      "color": "#888888",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture"
+    },
+    {
+      "name": "wood_handle",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood grain texture"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#333333",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber texture"
+    }
+  ],
+  "image_prompt": "isolated cartoon chunky carpenter hammer with wooden handle and metal head, neutral background, bright colors",
+  "trellis_prompt": "cartoon chunky carpenter hammer wood handle metal head",
+  "build_notes": "Model the hammer head as a wide box. Attach a short cylinder on each side for the striking faces. Create the claw from two tapered boxes angled outward. Build the handle from a long cylinder, thicken the middle with a torus for a grip ring. Add a small cylinder at the end as a metal cap. Place a few thin cylinders as rivets through the head. Finish with a cone at the very end of the handle.",
+  "created": "2026-12-14T07:43:19Z",
+  "attempts": 0
+}

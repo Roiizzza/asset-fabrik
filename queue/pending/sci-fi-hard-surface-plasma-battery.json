@@ -1,0 +1,39 @@
+{
+  "id": "sci-fi-hard-surface-plasma-battery",
+  "name": "Sci-Fi Hard Surface Plasma Battery",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine kompakte Energiespeicherzelle mit leuchtendem Plasma-Kern, Kühlrippen und Anschlüssen im Hard-Surface-Stil.",
+  "tags": [
+    "battery",
+    "plasma",
+    "sci-fi"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.3,
+    0.2,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "metal_case",
+      "color": "#444444",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed aluminum texture"
+    },
+    {
+      "name": "plasma_core",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy texture"
+    }
+  ],
+  "image_prompt": "isolated sci-fi hard surface plasma battery with glowing core and cooling fins, neutral dark background, sharp edges",
+  "trellis_prompt": "sci-fi hard surface plasma battery glowing core metal case",
+  "build_notes": "Create a rectangular box for the main casing. Add two cylinders on each end as caps. Attach several thin boxes radiating outward as cooling fins. Place small cylinders on the sides for connector ports. Add tiny spheres on the front as status lights. Insert a central box for the plasma core, scaled to fit inside. Bolt the casing with small cylinders at the corners. Finish with a thin box as a label plate on one side.",
+  "created": "2026-12-14T07:43:19Z",
+  "attempts": 0
+}
