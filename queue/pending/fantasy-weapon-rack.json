@@ -36,5 +36,6 @@
   "trellis_prompt": "low-poly hand-painted fantasy wooden weapon rack with iron brackets",
   "build_notes": "The base consists of two long boxes for feet and a central box for the bottom shelf. Four vertical box posts rise from the corners. Horizontal cylindrical rails connect the posts at mid and top height to form weapon slots. Decorative conical finials cap each post. Iron brackets are thin boxes bent around joints. A top crown uses a prism shape.",
   "created": "2026-12-14T09:59:56Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }

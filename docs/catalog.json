@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-14T12:00:58Z",
-  "count": 47,
+  "generated": "2026-12-14T18:41:30Z",
+  "count": 48,
   "categories": {
     "architecture": 5,
+    "decoration": 4,
     "characters-accessories": 4,
     "furniture": 4,
     "sci-fi": 4,
@@ -12,7 +13,6 @@
     "weapons": 4,
     "food": 4,
     "containers": 4,
-    "decoration": 3,
     "props": 3
   },
   "license": {
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-holo-projector",
+      "name": "Sci-Fi Holo Projector",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "description": "Ein wandmontierter Hard-Surface-Projektor für holographische Karten oder Statuen, mit Kühlrippen und Gimbal-Aufhängung.",
+      "tags": [
+        "hologram",
+        "projector",
+        "tech",
+        "wall-mounted",
+        "map"
+      ],
+      "tris": 4294,
+      "dims": [
+        0.33,
+        0.361,
+        1.239
+      ],
+      "created": "2026-12-14T18:38:49Z",
+      "method": "script",
+      "materials": [
+        "titanium_alloy",
+        "lens_glass",
+        "emissive_accent"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-holo-projector/model.glb",
+        "preview": "assets/sci-fi-holo-projector/preview.webp",
+        "script": "assets/sci-fi-holo-projector/script.py",
+        "fbx": "assets/sci-fi-holo-projector/model.fbx",
+        "concept": "assets/sci-fi-holo-projector/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 201620,
+        "model.fbx": 374988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zu schlanker und zu hoher schwarzer Sci-Fi-Turm mit Cyan-Linse und Kühlrippen, der grob an den Holo Projector erinnert, aber wichtige Details und Proportionen vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-ticket-booth",
       "name": "Retro Arcade Ticket Booth",
