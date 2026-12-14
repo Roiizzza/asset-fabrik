@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-14T01:41:10Z",
-  "count": 38,
+  "generated": "2026-12-14T08:49:06Z",
+  "count": 42,
   "categories": {
+    "architecture": 4,
+    "vehicles": 4,
+    "tools": 4,
+    "nature": 4,
     "weapons": 4,
     "food": 4,
     "containers": 4,
-    "nature": 3,
     "decoration": 3,
     "sci-fi": 3,
     "furniture": 3,
     "props": 3,
-    "architecture": 3,
-    "tools": 3,
-    "vehicles": 3,
     "characters-accessories": 2
   },
   "license": {
@@ -20,6 +20,225 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-stone-well",
+      "name": "Hand-painted Fantasy Stone Well",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "description": "Ein runder Steinbrunnen mit Eimer, Seil und Wasseroberfläche, im handbemalten Fantasy-Look.",
+      "tags": [
+        "well",
+        "stone",
+        "fantasy"
+      ],
+      "tris": 6448,
+      "dims": [
+        1.405,
+        1.32,
+        1.451
+      ],
+      "created": "2026-12-14T08:33:51Z",
+      "method": "script",
+      "materials": [
+        "stone",
+        "water",
+        "metal_bucket"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-stone-well/model.glb",
+        "preview": "assets/hand-painted-fantasy-stone-well/preview.webp",
+        "script": "assets/hand-painted-fantasy-stone-well/script.py",
+        "fbx": "assets/hand-painted-fantasy-stone-well/model.fbx",
+        "concept": "assets/hand-painted-fantasy-stone-well/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 349972,
+        "model.fbx": 1194604
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer Fantasy-Steinbrunnen mit Eimer und Seilbügel, aber ohne Moos, mit glattem Seil statt gedrehtem Seil und fehlenden Oberflächendetails.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-mine-cart",
+      "name": "Cartoon Chunky Mine Cart",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein kleiner, kastenförmiger Lorenwagen mit Holzrahmen, Metallrädern und Kupplungshaken.",
+      "tags": [
+        "minecart",
+        "cart",
+        "vehicle"
+      ],
+      "tris": 5728,
+      "dims": [
+        1.55,
+        0.9,
+        0.544
+      ],
+      "created": "2026-12-14T08:16:09Z",
+      "method": "script",
+      "materials": [
+        "wood",
+        "metal",
+        "paint"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-mine-cart/model.glb",
+        "preview": "assets/cartoon-chunky-mine-cart/preview.webp",
+        "script": "assets/cartoon-chunky-mine-cart/script.py",
+        "fbx": "assets/cartoon-chunky-mine-cart/model.fbx",
+        "concept": "assets/cartoon-chunky-mine-cart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 332696,
+        "model.fbx": 436876
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Lorenwagen mit übergroßen, flachen Rädern und fehlender trapezförmiger Wanne sowie Chunky-Konturen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-carpenter-hammer",
+      "name": "Cartoon Chunky Carpenter Hammer",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein massiver Zimmermannshammer mit breitem Kopf, Klaue und dickem Holzgriff, alles aus einfachen Primitiven gebaut.",
+      "tags": [
+        "hammer",
+        "carpenter",
+        "cartoon"
+      ],
+      "tris": 2496,
+      "dims": [
+        0.212,
+        0.098,
+        0.4
+      ],
+      "created": "2026-12-14T08:12:52Z",
+      "method": "script",
+      "materials": [
+        "metal_head",
+        "wood_handle",
+        "rubber_grip"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-carpenter-hammer/model.glb",
+        "preview": "assets/cartoon-chunky-carpenter-hammer/preview.webp",
+        "script": "assets/cartoon-chunky-carpenter-hammer/script.py",
+        "fbx": "assets/cartoon-chunky-carpenter-hammer/model.fbx",
+        "concept": "assets/cartoon-chunky-carpenter-hammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 112668,
+        "model.fbx": 157148
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger Hammer mit Holzstiel und Metallkopf, aber der Kopf hat eine runde Schlagfläche statt flacher Fläche, ein unnötiger Ring um den Stiel und eine Kappe statt Loch am Griffende.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-ice-block",
+      "name": "Cartoon Chunky Ice Block",
+      "category": "nature",
+      "style": "cartoon chunky",
+      "description": "Ein großer, würfelförmiger Eisblock mit gefrosteten Kanten und einfachen geometrischen Details.",
+      "tags": [
+        "ice",
+        "block",
+        "cartoon"
+      ],
+      "tris": 1240,
+      "dims": [
+        0.515,
+        0.514,
+        0.487
+      ],
+      "created": "2026-12-14T08:09:05Z",
+      "method": "script",
+      "materials": [
+        "ice",
+        "frost"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-ice-block/model.glb",
+        "preview": "assets/cartoon-chunky-ice-block/preview.webp",
+        "script": "assets/cartoon-chunky-ice-block/script.py",
+        "fbx": "assets/cartoon-chunky-ice-block/model.fbx",
+        "concept": "assets/cartoon-chunky-ice-block/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 79760,
+        "model.fbx": 354844
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein klobiger, abgerundeter Eisblock mit weißem Deckel und kleinen Frostpunkten, der dem Referenzobjekt grob ähnelt, aber die charakteristischen Schmelztropfen und den wellenförmigen Übergang vermissen",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 8,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-twin-blade-polearm",
       "name": "Cartoon Chunky Twin Blade Polearm",

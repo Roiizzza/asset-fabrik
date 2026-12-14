@@ -1,0 +1,163 @@
+{
+  "id": "cartoon-chunky-ice-block",
+  "name": "Cartoon Chunky Ice Block",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein großer, würfelförmiger Eisblock mit gefrosteten Kanten und einfachen geometrischen Details.",
+  "tags": [
+    "ice",
+    "block",
+    "cartoon"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "ice",
+      "color": "#B9CDDF",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth ice texture, light blue, subtle frost, no cracks"
+    },
+    {
+      "name": "frost",
+      "color": "#D9E6F2",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable snow texture, white, soft powdery frost, no cracks"
+    }
+  ],
+  "created": "2026-12-14T08:09:05Z",
+  "method": "script",
+  "tris": 1240,
+  "verts": 736,
+  "dims": [
+    0.515,
+    0.514,
+    0.487
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein klobiger, abgerundeter Eisblock mit weißem Deckel und kleinen Frostpunkten, der dem Referenzobjekt grob ähnelt, aber die charakteristischen Schmelztropfen und den wellenförmigen Übergang vermissen",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      5,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 8,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein weißer, rissiger Eisblock in zwei Teilen mit harter Kante zwischen Deckel und Körper, fehlende Schmelztropfen und falsche, zu helle Farben.",
+      "geometry_problems": [
+        "Füge am unteren Rand des Deckels rundum kleine, tropfenförmige Geometrien hinzu, die ca. 0.02 m nach unten hängen.",
+        "Modelliere den Übergang zwischen Deckel und Körper wellenförmig und schmelzend, ohne harte Trennkante.",
+        "Entferne den flachen Sockel unter dem Körper oder runde die Basis ab, sodass sie wie in der Referenz ein durchgehender abgerundeter Quader ist."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein gestapelter, rissiger Eisblock mit separatem Deckel statt eines einzelnen klobigen, abgerundeten Würfels mit Schmelztropfen.",
+      "geometry_problems": [
+        "Körper: Rissige Oberflächentextur entfernen und in glatte, stark abgerundete Eisoberfläche umformen wie in der Referenz.",
+        "Deckel: Wellenförmigen Schmelzübergang zum Körper herstellen statt als flacher, separater Platten-Aufsatz.",
+        "Tropfen: Fehlende herunterlaufende Frost-Tropfen an der unteren Kante des Deckels rundum hinzufügen.",
+        "Silhouette: Von zwei gestapelten Blöcken zu einem einzelnen klobigen, abgerundeten Würfel mit integrierter Frost-Oberfläche umformen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein klobiger, hellblauer Eisblock mit weißem Deckel und kleinen Tropfen, der der Referenz grob ähnelt, aber mit zu dickem Deckel und zu kurzem Körper.",
+      "geometry_problems": [
+        "Deckel: Verringere die Dicke des Deckels auf ca. 0.08m und reduziere den seitlichen Überstand über den Körper, um der schlankeren Referenzform zu entsprechen.",
+        "Tropfen: Formen die Anschmelzungen an der Unterkante des Deckels tropfenförmig aus statt als runde Klumpen.",
+        "Körper: Erhöhe die Höhe des Hauptkörpers auf ca. 0.4m bei 0.5m Breite, um das 1:1:1-Verhältnis der Referenz näher zu kommen.",
+        "Übergang: Modelle einen wellenförmigen Schmelzübergang zwischen Deckel und Körper statt des harten Sitzes."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 7,
+      "looks_like": "Ein klobiger, abgerundeter Eisblock mit weißem Deckel und kleinen Frostpunkten, der dem Referenzobjekt grob ähnelt, aber die charakteristischen Schmelztropfen und den wellenförmigen Übergang vermissen",
+      "geometry_problems": [
+        "Deckel: Wellenförmigen Übergang zwischen Deckel und Körper modellieren (Schmelzeffekt), Amplitude ca. 0.02 m, statt aktuell fast gerader Kante.",
+        "Tropfen: Tropfenförmige Anschmelzungen unter dem Deckel vergrößern und tropfenförmig ausbilden, Länge ca. 0.04 m, rundum verteilt statt nur kleiner weißer Punkte."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 8,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 79760,
+    "model.fbx": 354844
+  }
+}

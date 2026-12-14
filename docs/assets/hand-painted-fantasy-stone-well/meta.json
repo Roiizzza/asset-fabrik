@@ -1,0 +1,173 @@
+{
+  "id": "hand-painted-fantasy-stone-well",
+  "name": "Hand-painted Fantasy Stone Well",
+  "category": "architecture",
+  "style": "hand-painted fantasy",
+  "description": "Ein runder Steinbrunnen mit Eimer, Seil und Wasseroberfläche, im handbemalten Fantasy-Look.",
+  "tags": [
+    "well",
+    "stone",
+    "fantasy"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#8a9298",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone texture"
+    },
+    {
+      "name": "water",
+      "color": "#253038",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable water surface texture"
+    },
+    {
+      "name": "metal_bucket",
+      "color": "#8b5a2b",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable galvanized steel texture"
+    }
+  ],
+  "created": "2026-12-14T08:33:51Z",
+  "method": "script",
+  "tris": 6448,
+  "verts": 3380,
+  "dims": [
+    1.405,
+    1.32,
+    1.451
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer Fantasy-Steinbrunnen mit Eimer und Seilbügel, aber ohne Moos, mit glattem Seil statt gedrehtem Seil und fehlenden Oberflächendetails.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein grauer, zu schlanker Steinbrunnen ohne Eimer, Moos und Wasseroberfläche, der nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Eimer hinzufügen: Holz-Zylinder oben mittig auf dem Brunnenrand platzieren, ca. 0,3 m hoch und 0,25 m Durchmesser, mit Seilhenkel und Bügel.",
+        "Wasseroberfläche ergänzen: Dunkle, flache Fläche am Boden des Brunnen-Schachts als Wasser einfügen.",
+        "Brunnenkörper anpassen: Auf Zielmaße 1,2 m Breite x 1,2 m Tiefe x 1,5 m Höhe skalieren, aktuell zu hoch und zu schlank.",
+        "Moos ergänzen: Kleine moosige Erhebung an der unteren linken Seite der untersten Steinreihe hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Steinbrunnen mit Eimer, dem jedoch der überstehende Oberrand, das Moos und die detaillierte Seilhenkel-Bügel-Konstruktion fehlen.",
+      "geometry_problems": [
+        "Oberer Steinrand: Wulstig ausformen und ca. 0.05 m über die Seitenwände hinaus überstehen lassen, statt flach bündig abzuschließen.",
+        "Moos: Unten links an der unteren Steinreihe Moosgeometrie hinzufügen, da in der Referenz vorhanden.",
+        "Seilhenkel: Vom einfachen Ring zu einem gedrehten Seil mit Knoten und Bügel über dem Eimer remodeln.",
+        "Eimer: Ca. 0.02 m tiefer in den Brunnenrand einsetzen, sodass er mittig im Rand sitzt und nicht nur darauf."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 2,
+      "looks_like": "Ein kupferfarbenes Kugelobjekt auf einem niedrigen steinernen Sockel, das keinerlei Ähnlichkeit mit einem runden Steinbrunnen mit Eimer und Seil aufweist.",
+      "geometry_problems": [
+        "Brunnenkörper: Ersetze die große kupferfarbene Kugel durch einen zylindrischen Steinbrunnen mit drei gestapelten Reihen und einem wulstigen, überstehenden oberen Rand (Breite ca. 1.2 m, Höhe ca. 1.2 m).",
+        "Eimer: Füge einen hölzernen Eimer mit Seilhenkel mittig auf den Brunnenrand hinzu (Referenz: brauner Zylinder mit Bändern und Henkel).",
+        "Wasseroberfläche: Füge eine dunkle Wasseroberfläche im Brunneninneren hinzu (aktuell fehlt das Loch/Wasser komplett).",
+        "Sockel: Passe den steinernen Sockel an, sodass er als untere Steinreihe mit Moos unten links erkennbar ist und die Gesamtproportionen Breite:Höhe ca. 1.4:1 ergeben."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Fantasy-Steinbrunnen mit Eimer und Seilbügel, aber ohne Moos, mit glattem Seil statt gedrehtem Seil und fehlenden Oberflächendetails.",
+      "geometry_problems": [
+        "Seilhenkel: Ersetze den glatten Bügel durch ein gedrehtes Seil mit Knoten und Bügel über dem Eimer, Position ca. 0.2 m über dem oberen Brunnenrand.",
+        "Moos: Füge Moos unten links am Brunnenkörper hinzu, Größe ca. 0.15 m x 0.2 m, Position untere Steinreihe links.",
+        "Steinrisse: Füge dem Steinmodell handbemalte Risse und Oberflächenunebenheiten an allen drei Steinreihen hinzu, Tiefe ca. 0.02 m.",
+        "Eimerbänder: Modelle dünne Metallbänder mit sichtbaren Nieten um den Eimer statt der aktuellen glatten Ringe, Bandbreite ca. 0.03 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 349972,
+    "model.fbx": 1194604
+  }
+}

@@ -35,5 +35,6 @@
   "trellis_prompt": "sci-fi hard surface plasma battery glowing core metal case",
   "build_notes": "Create a rectangular box for the main casing. Add two cylinders on each end as caps. Attach several thin boxes radiating outward as cooling fins. Place small cylinders on the sides for connector ports. Add tiny spheres on the front as status lights. Insert a central box for the plasma core, scaled to fit inside. Bolt the casing with small cylinders at the corners. Finish with a thin box as a label plate on one side.",
   "created": "2026-12-14T07:43:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }

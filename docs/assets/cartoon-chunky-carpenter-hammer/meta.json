@@ -1,0 +1,169 @@
+{
+  "id": "cartoon-chunky-carpenter-hammer",
+  "name": "Cartoon Chunky Carpenter Hammer",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Zimmermannshammer mit breitem Kopf, Klaue und dickem Holzgriff, alles aus einfachen Primitiven gebaut.",
+  "tags": [
+    "hammer",
+    "carpenter",
+    "cartoon"
+  ],
+  "size_m": [
+    0.12,
+    0.12,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "metal_head",
+      "color": "#A8ADB2",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture"
+    },
+    {
+      "name": "wood_handle",
+      "color": "#D9A46B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood grain texture"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#D9A46B",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber texture"
+    }
+  ],
+  "created": "2026-12-14T08:12:52Z",
+  "method": "script",
+  "tris": 2496,
+  "verts": 1288,
+  "dims": [
+    0.212,
+    0.098,
+    0.4
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": "moonshotai/kimi-k3.1-pro",
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klobiger Hammer mit Holzstiel und Metallkopf, aber der Kopf hat eine runde Schlagfläche statt flacher Fläche, ein unnötiger Ring um den Stiel und eine Kappe statt Loch am Griffende.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein klobiger Hammer mit Holzstiel und Metallkopf, aber der Kopf hat eine runde Schlagfläche statt flacher Fläche, ein unnötiger Ring um den Stiel und eine Kappe statt Loch am Griffende.",
+      "geometry_problems": [
+        "Metallkopf: Die rechte Schlagfläche ist rund und gewölbt statt flach; eine flache, rechteckige Schlagfläche rechts unten am Kopf modellieren, ca. 0.04 m breit und 0.03 m hoch.",
+        "Metallkopf: Die linke Klaue ist zu klein und blockig; eine größere, gebogene Klaue links oben am Kopf formen, ca. 0.03 m lang und nach oben gebogen.",
+        "Holzstiel: Ein unnötiger heller Ring/Kragen sitzt um den Stiel am Kopf; diesen Ring entfernen, damit der Stiel direkt durch den Kopf führt.",
+        "Holzstiel: Das untere Ende trägt eine kleine graue Kappe statt eines Lochs; die Kappe entfernen, das Ende abrunden und ein kleines Loch (ca. 0.005 m Durchmesser) bohren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein vertikaler Holzstab mit einem metallischen Kasten oben und zwei kleinen Aufsätzen, der nicht diagonal wie ein Hammer ausgerichtet ist und keine erkennbare Klaue oder Schlagfläche hat.",
+      "geometry_problems": [
+        "Stiel ist vertikal statt diagonal nach unten links ausgerichtet; um ca. 45 Grad nach links unten neigen, um der Referenz-Silhouette zu entsprechen.",
+        "Metallkopf ist ein quaderförmiger Block ohne erkennbare Klaue und Schlagfläche; zu unregelmäßigem Block mit Klaue links oben und Schlagfläche rechts unten umarbeiten, abgerundete Kanten, ca. 0.12x0.12x0.15 m.",
+        "Stiel ist nicht konisch und hat kein abgerundetes Ende mit Loch; leicht konisch zum Griffende verjüngen, unteres Ende abrunden und kleines Loch am Stielende hinzufügen.",
+        "Stiel trägt unpassende Ringe/Bänder; Ringe entfernen und glatten Zylinder verwenden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein grauer Block mit einem geraden Holzstiel darunter, der keine erkennbare Hammerklaue, Schlagfläche oder abgerundete Kanten aufweist.",
+      "geometry_problems": [
+        "Metallkopf: Fehlende Klaue und Schlagfläche; aktuellen einfachen Block in einen unregelmäßigen Zimmermannshammerkopf mit Klaue links oben und Schlagfläche rechts unten umformen, alle Kanten abrunden (Radius ca. 0.01 m), Kopf ca. 0.08 m groß.",
+        "Holzstiel: Aktuell zylindrisch; leicht konisch zum Griffende verjüngen, unteres Ende abrunden und kleines Loch (ca. 0.005 m Durchmesser) am Ende hinzufügen, Stieldurchmesser ca. 0.02 m am Griffende."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein blockiger Hammer mit senkrechtem, zu dünnem Holzstab statt diagonalem klobigem Stiel.",
+      "geometry_problems": [
+        "Stiel: Diagonal nach unten links ausrichten (statt senkrecht), Durchmesser auf ca. 0.04 m erhöhen, leicht konisch verjüngen, unteres Ende abrunden und kleines Loch (ca. 0.01 m) hinzufügen.",
+        "Kopf: Zu unregelmäßigem Block mit Klaue links oben und Schlagfläche rechts unten umformen, Kanten abrunden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 112668,
+    "model.fbx": 157148
+  }
+}
