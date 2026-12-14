@@ -1,0 +1,130 @@
+{
+  "id": "pastel-vanity-set",
+  "name": "Pastel Vanity Set",
+  "category": "furniture",
+  "style": "cute pastel",
+  "description": "Ein niedlicher Schminktisch mit ovalem Spiegel, drei Schubladen und passendem Hocker in sanften Pastelltönen.",
+  "tags": [
+    "vanity",
+    "bedroom",
+    "cute",
+    "pastel"
+  ],
+  "size_m": [
+    1.2,
+    0.55,
+    1.45
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#fadadd",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth pastel pink painted wood texture, subtle grain, matte finish, cute style"
+    },
+    {
+      "name": "white_trim",
+      "color": "#ffffff",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte white plastic texture, clean edges"
+    },
+    {
+      "name": "gold_accent",
+      "color": "#f5d76e",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable shiny gold metal texture, polished, reflective"
+    }
+  ],
+  "created": "2026-12-14T10:38:18Z",
+  "method": "script",
+  "tris": 5744,
+  "verts": 2936,
+  "dims": [
+    1.2,
+    1.13,
+    1.281
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein niedlicher pastellfarbener Schminktisch mit rechteckigem Spiegel, drei Schubladen und passendem Hocker, jedoch ohne sichtbare Griffe und Oberflächentexturen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 2,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein niedlicher pastellfarbener Schminktisch mit rechteckigem Spiegel statt ovalem, drei Schubladen und passendem Hocker in vier Ansichten.",
+      "geometry_problems": [
+        "Spiegel: Form von rechteckig zu oval ändern, Breite ca. 0.6 m, Höhe ca. 0.5 m, mittig auf der Tischplatte platziert.",
+        "Schubladen: Drei Schubladenfronten in Rückansicht klar erkennbar machen, aktuell nur zwei Griffe sichtbar, Fronten ca. 0.1 m tief.",
+        "Hocker: Sitzfläche vergrößern auf ca. 0.35 m Durchmesser, Beine stabilisieren, Sitzhöhe ca. 0.45 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein niedlicher pastellfarbener Schminktisch mit rechteckigem Spiegel, drei Schubladen und passendem Hocker, jedoch ohne sichtbare Griffe und Oberflächentexturen.",
+      "geometry_problems": [
+        "Spiegel: Form von rechteckig zu oval ändern, Breite ca. 0.6 m, Höhe ca. 0.5 m, auf der Tischplatte zentriert aufstellen.",
+        "Tischbeine: Durchmesser auf ca. 0.04 m erhöhen, aktuell zu dünn und stäbchenartig.",
+        "Hocker: Sitzfläche auf ca. 0.05 m Dicke verdicken, aktuell fast flach wie eine Linie.",
+        "Schubladen: Drei Griffe pro Schubladefront in gold_accent hinzufügen, ca. 0.04 m Durchmesser, gleichmäßig verteilt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 206296,
+    "model.fbx": 348636
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "retro-arcade-ticket-booth",
+  "name": "Retro Arcade Ticket Booth",
+  "category": "architecture",
+  "style": "retro arcade",
+  "description": "Eine kompakte, neonbeleuchtete Ticketbude im 80er-Jahre-Arcade-Stil mit Schalterfenster und blinkendem Dachschild.",
+  "tags": [
+    "arcade",
+    "building",
+    "neon",
+    "retro",
+    "ticket"
+  ],
+  "size_m": [
+    1.5,
+    1.5,
+    2.6
+  ],
+  "materials": [
+    {
+      "name": "dark_metal_frame",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless dark brushed metal panel texture, subtle scratches, sci-fi paneling lines, tileable"
+    },
+    {
+      "name": "neon_glass",
+      "color": "#4FD1C5",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless glowing neon tube texture, cyan and magenta, emissive map ready, tileable"
+    },
+    {
+      "name": "painted_metal",
+      "color": "#D97BB0",
+      "roughness": 0.5,
+      "metallic": 0.7,
+      "texture_prompt": "seamless glossy red painted metal texture, retro arcade cabinet style, tileable"
+    }
+  ],
+  "created": "2026-12-14T11:46:35Z",
+  "method": "script",
+  "tris": 5096,
+  "verts": 2612,
+  "dims": [
+    1.567,
+    1.987,
+    2.6
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rosa Ticketbüro mit blauem Sockel, cyanem Neon und Schild, das die Grundform erfasst, aber in Proportionen und Oberflächendetails von der Referenz abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      4,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein niedriger, würfelartiger rosa Kiosk mit grauem Sockel und generischem Schild, der dem hohen Retro-Ticket-Booth nur grob ähnelt.",
+      "geometry_problems": [
+        "Korpus: Höhe auf ca. 2.6 m erhöhen und Breite auf 1.5 m anpassen, um das schmale Turm-Verhältnis der Referenz zu erreichen (aktuell zu kompakt und würfelartig).",
+        "Sockel: In niedrigen, hellblauen flachen Quader umformen, aktuell dunkelgrau und zu hoch.",
+        "Vorderseite: Geschlossene Türen in offene Schalterfenster mit Rahmen umbauen, wie in der Referenz gezeigt.",
+        "Leuchtschild: Schild mit lesbarer Aufschrift 'CIDO DES' ersetzen, aktuell zeigt es nur generische Rechteckformen ohne Text."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 2,
+      "looks_like": "Ein grauer, metallischer Turm ohne die rosa Farbgebung, cyanen Neonakzente oder das Leuchtschild der Referenz.",
+      "geometry_problems": [
+        "Leuchtschild: Fehlt komplett auf dem Dach; füge einen Quader (ca. 0.6 x 0.2 x 0.3 m) oben mittig auf das Dach mit Vorderbeschriftung hinzu.",
+        "Dachneon: Fehlt an der Vorderkante des Daches; füge einen schmalen Stab (ca. 1.4 x 0.05 x 0.05 m) an der vorderen Dachkante hinzu.",
+        "Sockel: Fehlt als breiterer, separater Unterbau; erweitere die Basis um ca. 0.1 m pro Seite und setze sie als eigenen Quader unter den Korpus.",
+        "Fensterrahmen: Fehlen um die Öffnungen vorne und rechts; füge rechteckige Rahmen (ca. 0.05 m stark) um die Fensteröffnungen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein zu kurzer, zu breiter pinker Quaderbau mit überstehendem Dach und Schild, aber ohne hellblauen Sockel, ohne Dachneon, mit falschem Schildtext und störenden dünnen Stäben an allen Seiten.",
+      "geometry_problems": [
+        "Sockel: Setze unter den Korpus einen hellblauen flachen Quader als Sockel, Höhe ca. 0.15 m, Breite und Tiefe leicht größer als der Korpus.",
+        "Dachneon: Füge einen schmalen cyanen Stab an der vorderen Dachkante hinzu, Länge der Dachbreite, Dicke ca. 0.05 m.",
+        "Störende Stäbe: Entferne alle dünnen grauen/cyanen Stäbe, die an den Seiten und hinten aus dem Modell ragen.",
+        "Leuchtschild: Korrigiere den Schildtext auf 'CIDO DES' in rosa und füge der Schildseite eine graue Fläche hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Ein rosa Ticketbüro mit blauem Sockel, cyanem Neon und Schild, das die Grundform erfasst, aber in Proportionen und Oberflächendetails von der Referenz abweicht.",
+      "geometry_problems": [
+        "Fenster hinten entfernen oder zu einer geschlossenen Wand machen, da die Referenz nur Fenster vorne und rechts vorsieht.",
+        "Sockel um ca. 0.1 m pro Seite verbreitern, damit er deutlich breiter als der Korpus wirkt.",
+        "Dachüberstand an allen Seiten auf ca. 0.1 m erhöhen, um die Referenz-Silhouette zu treffen.",
+        "Fensterrahmen vorne und rechts als geschlossene Rechteckrahmen ausführen, da sie aktuell als lose Metallstäbe wirken."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 288172,
+    "model.fbx": 412508
+  }
+}

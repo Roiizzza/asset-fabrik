@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-14T09:56:17Z",
-  "count": 44,
+  "generated": "2026-12-14T12:00:58Z",
+  "count": 47,
   "categories": {
+    "architecture": 5,
+    "characters-accessories": 4,
+    "furniture": 4,
     "sci-fi": 4,
-    "architecture": 4,
     "vehicles": 4,
     "tools": 4,
     "nature": 4,
     "weapons": 4,
     "food": 4,
     "containers": 4,
-    "characters-accessories": 3,
     "decoration": 3,
-    "furniture": 3,
     "props": 3
   },
   "license": {
@@ -20,6 +20,174 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-ticket-booth",
+      "name": "Retro Arcade Ticket Booth",
+      "category": "architecture",
+      "style": "retro arcade",
+      "description": "Eine kompakte, neonbeleuchtete Ticketbude im 80er-Jahre-Arcade-Stil mit Schalterfenster und blinkendem Dachschild.",
+      "tags": [
+        "arcade",
+        "building",
+        "neon",
+        "retro",
+        "ticket"
+      ],
+      "tris": 5096,
+      "dims": [
+        1.567,
+        1.987,
+        2.6
+      ],
+      "created": "2026-12-14T11:46:35Z",
+      "method": "script",
+      "materials": [
+        "dark_metal_frame",
+        "neon_glass",
+        "painted_metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-ticket-booth/model.glb",
+        "preview": "assets/retro-arcade-ticket-booth/preview.webp",
+        "script": "assets/retro-arcade-ticket-booth/script.py",
+        "fbx": "assets/retro-arcade-ticket-booth/model.fbx",
+        "concept": "assets/retro-arcade-ticket-booth/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 288172,
+        "model.fbx": 412508
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein rosa Ticketbüro mit blauem Sockel, cyanem Neon und Schild, das die Grundform erfasst, aber in Proportionen und Oberflächendetails von der Referenz abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "retro-arcade-headset",
+      "name": "Retro Arcade Headset",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "description": "Ein klobiger Over-Ear-Kopfhörer im 80er-Jahre-Design mit breitem Bügel, dicken Polstern und ausziehbarem Mikrofon.",
+      "tags": [
+        "headset",
+        "headphones",
+        "retro",
+        "gaming",
+        "audio"
+      ],
+      "tris": 4616,
+      "dims": [
+        0.144,
+        0.134,
+        0.22
+      ],
+      "created": "2026-12-14T11:13:01Z",
+      "method": "script",
+      "materials": [
+        "abs_plastic",
+        "foam_cushion",
+        "chrome_metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-headset/model.glb",
+        "preview": "assets/retro-arcade-headset/preview.webp",
+        "script": "assets/retro-arcade-headset/script.py",
+        "fbx": "assets/retro-arcade-headset/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 195496,
+        "model.fbx": 520108
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein klobiger, grauer Over-Ear-Kopfhörer mit großem Ringbügel und Mikrofon, der jedoch keine klaren Retro-Arcade-Merkmale aufweist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          2,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "pastel-vanity-set",
+      "name": "Pastel Vanity Set",
+      "category": "furniture",
+      "style": "cute pastel",
+      "description": "Ein niedlicher Schminktisch mit ovalem Spiegel, drei Schubladen und passendem Hocker in sanften Pastelltönen.",
+      "tags": [
+        "vanity",
+        "bedroom",
+        "cute",
+        "pastel"
+      ],
+      "tris": 5744,
+      "dims": [
+        1.2,
+        1.13,
+        1.281
+      ],
+      "created": "2026-12-14T10:38:18Z",
+      "method": "script",
+      "materials": [
+        "pastel_wood",
+        "white_trim",
+        "gold_accent"
+      ],
+      "files": {
+        "glb": "assets/pastel-vanity-set/model.glb",
+        "preview": "assets/pastel-vanity-set/preview.webp",
+        "script": "assets/pastel-vanity-set/script.py",
+        "fbx": "assets/pastel-vanity-set/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 206296,
+        "model.fbx": 348636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedlicher pastellfarbener Schminktisch mit rechteckigem Spiegel, drei Schubladen und passendem Hocker, jedoch ohne sichtbare Griffe und Oberflächentexturen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-leather-belt-pouch",
       "name": "Medieval Leather Belt Pouch",
