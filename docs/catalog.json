@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-14T20:06:06Z",
-  "count": 49,
+  "generated": "2026-12-14T21:47:24Z",
+  "count": 52,
   "categories": {
+    "characters-accessories": 5,
+    "props": 5,
+    "nature": 5,
     "architecture": 5,
-    "props": 4,
     "decoration": 4,
-    "characters-accessories": 4,
     "furniture": 4,
     "sci-fi": 4,
     "vehicles": 4,
     "tools": 4,
-    "nature": 4,
     "weapons": 4,
     "food": 4,
     "containers": 4
@@ -20,6 +20,177 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-jetpack",
+      "name": "Sci-Fi Hard Surface Jetpack",
+      "category": "characters-accessories",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter, kastenförmiger Rückenjetpack mit zwei Hauptdüsen, seitlichen Manövriertriebwerken und einem zentralen Steuerungsmodul. Hartflächen-Design mit Paneelen und Nieten.",
+      "tags": [
+        "jetpack",
+        "sci-fi",
+        "hardsurface",
+        "flight",
+        "accessory"
+      ],
+      "tris": 5874,
+      "dims": [
+        0.379,
+        0.252,
+        0.55
+      ],
+      "created": "2026-12-14T21:47:08Z",
+      "method": "script",
+      "materials": [
+        "titanium_alloy",
+        "dark_polymer",
+        "copper_accent"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-jetpack/model.glb",
+        "preview": "assets/sci-fi-hard-surface-jetpack/preview.webp",
+        "script": "assets/sci-fi-hard-surface-jetpack/script.py",
+        "fbx": "assets/sci-fi-hard-surface-jetpack/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-jetpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 340080,
+        "model.fbx": 671068
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Sci-Fi-Jetpack mit kastenförmigem Korpus und zwei Düsen, dem jedoch die charakteristischen Seitendetails, Bedienfelder und die richtige Düsenneigung fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-cryo-pod",
+      "name": "Sci-Fi Hard Surface Cryo Pod",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "description": "Ein vertikaler Kryostase-Pod mit zylindrischer Glasröhre, weißem Komposit-Gehäuse, Kühlrippen, Statusanzeigen und einer versiegelten Luke. Hard-Surface-Sci-Fi-Ästhetik.",
+      "tags": [
+        "cryopod",
+        "sci-fi",
+        "hardsurface",
+        "stasis",
+        "medical"
+      ],
+      "tris": 6112,
+      "dims": [
+        1.195,
+        1.275,
+        2.34
+      ],
+      "created": "2026-12-14T21:13:05Z",
+      "method": "script",
+      "materials": [
+        "white_composite",
+        "reinforced_glass",
+        "gunmetal_trim"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cryo-pod/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cryo-pod/preview.webp",
+        "script": "assets/sci-fi-hard-surface-cryo-pod/script.py",
+        "fbx": "assets/sci-fi-hard-surface-cryo-pod/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cryo-pod/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 296576,
+        "model.fbx": 559452
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer Sci-Fi-Cryo-Pod mit falscher spitzer Kuppel und fehlender Seitensteuerung, Display und Griff.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-desert-cactus",
+      "name": "Low-Poly Stylized Desert Cactus",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Saguaro-Kaktus mit dickem Stamm, drei charakteristischen Armen und leuchtenden Blüten. Niedrigpoly-Design mit harten Kanten und flachen Farben für Wüsten-Szenen.",
+      "tags": [
+        "cactus",
+        "desert",
+        "lowpoly",
+        "stylized",
+        "nature"
+      ],
+      "tris": 408,
+      "dims": [
+        0.988,
+        1.039,
+        2.036
+      ],
+      "created": "2026-12-14T20:42:19Z",
+      "method": "script",
+      "materials": [
+        "cactus_skin",
+        "flower_pink",
+        "sand_rock"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-desert-cactus/model.glb",
+        "preview": "assets/low-poly-stylized-desert-cactus/preview.webp",
+        "script": "assets/low-poly-stylized-desert-cactus/script.py",
+        "fbx": "assets/low-poly-stylized-desert-cactus/model.fbx",
+        "concept": "assets/low-poly-stylized-desert-cactus/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 136800,
+        "model.fbx": 669804
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedrigpolyliger Saguaro-Kaktus mit zwei Armen und rosa Blüten auf sandiger Basis, erkennbar aber mit zu flachen Armen und zu kleinen Blüten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          3,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "fantasy-weapon-rack",
       "name": "Fantasy Weapon Rack",

@@ -1,0 +1,153 @@
+{
+  "id": "low-poly-stylized-desert-cactus",
+  "name": "Low-Poly Stylized Desert Cactus",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Saguaro-Kaktus mit dickem Stamm, drei charakteristischen Armen und leuchtenden Blüten. Niedrigpoly-Design mit harten Kanten und flachen Farben für Wüsten-Szenen.",
+  "tags": [
+    "cactus",
+    "desert",
+    "lowpoly",
+    "stylized",
+    "nature"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "cactus_skin",
+      "color": "#8FAE7A",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cactus skin texture, subtle vertical ridges, matte green, top-down view"
+    },
+    {
+      "name": "flower_pink",
+      "color": "#F293B8",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable flat cartoon flower petal texture, vibrant pink, top-down view"
+    },
+    {
+      "name": "sand_rock",
+      "color": "#D2B48C",
+      "roughness": 1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse sand and small pebbles texture, dry desert ground, top-down view"
+    }
+  ],
+  "created": "2026-12-14T20:42:19Z",
+  "method": "script",
+  "tris": 408,
+  "verts": 230,
+  "dims": [
+    0.988,
+    1.039,
+    2.036
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedrigpolyliger Saguaro-Kaktus mit zwei Armen und rosa Blüten auf sandiger Basis, erkennbar aber mit zu flachen Armen und zu kleinen Blüten.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 3,
+    "scores": [
+      3,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 3,
+      "looks_like": "Ein Kaktus-Modell mit vielen schwebenden Geometrie-Teilen, zu dünnen Armen und winzigen, falsch platzierten Blüten, das die Referenz nur sehr grob andeutet.",
+      "geometry_problems": [
+        "Stamm: Harte Kanten und Facetten nach Referenz hinzufügen, leicht nach oben verjüngen.",
+        "Arme: Auf zwei Arme reduzieren, diese ca. 0.3 m dick und 0.8 m lang machen, in 45° am Stamm in mittlerer Höhe verbinden.",
+        "Blüten: Als mehrlagige Blütenform oben auf beiden Armen platzieren, nicht als einzelne schwebende Spitzen.",
+        "Umgebung: Alle losen, schwebenden kleinen Platten und Spitzen um das Modell entfernen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 7,
+      "looks_like": "Ein niedrigpolyliger Saguaro-Kaktus mit zwei Armen und rosa Blüten auf sandiger Basis, erkennbar aber mit zu flachen Armen und zu kleinen Blüten.",
+      "geometry_problems": [
+        "Arme: Zu flach und plattenartig; sollen runder und dicker sein, Durchmesser ca. 0.25 m, leicht nach oben gebogen wie Referenz.",
+        "Blüten: Zu klein und einfach; sollen größer sein (ca. 0.15 m) und mehrlagige Blütenblätter haben.",
+        "Stamm: Zu wenige vertikale Rippen/Rillen; soll subtile vertikale Facetten/Rillen wie Referenz erhalten.",
+        "Basis: Sandbasis zu klein und unregelmäßig; soll ca. 0.6 m Durchmesser haben."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein blockiger Low-Poly-Kaktus mit zwei Armen und winzigen rosa Blüten-Spitzen, der die grobe Silhouette trifft, aber filigrane Blüten- und Stammdetails vermissen lässt.",
+      "geometry_problems": [
+        "Blüten: Ersetze die winzigen rosa Kegel-Spitzen durch mehrlagige Blütenblätter, die oben auf linkem und rechtem Arm sitzen, ca. 0.15 m hoch.",
+        "Arme: Modelle beide Arme als Zylinder/Prismen mit ca. 45° Aufstiegswinkel statt als abgehackte Quader, Breite ca. 0.2 m.",
+        "Stamm: Füge dem zentralen Stamm subtile vertikale Rillen und eine leichte Verjüngung nach oben hinzu, Gesamthöhe ca. 1.6 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 136800,
+    "model.fbx": 669804
+  }
+}

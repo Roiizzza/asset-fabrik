@@ -1,0 +1,154 @@
+{
+  "id": "sci-fi-hard-surface-jetpack",
+  "name": "Sci-Fi Hard Surface Jetpack",
+  "category": "characters-accessories",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter, kastenförmiger Rückenjetpack mit zwei Hauptdüsen, seitlichen Manövriertriebwerken und einem zentralen Steuerungsmodul. Hartflächen-Design mit Paneelen und Nieten.",
+  "tags": [
+    "jetpack",
+    "sci-fi",
+    "hardsurface",
+    "flight",
+    "accessory"
+  ],
+  "size_m": [
+    0.45,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed titanium metal texture, fine linear grain, subtle panel lines, top-down view"
+    },
+    {
+      "name": "dark_polymer",
+      "color": "#1a1a1a",
+      "roughness": 0.7,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable carbon fiber reinforced polymer texture, matte weave pattern, top-down view"
+    },
+    {
+      "name": "copper_accent",
+      "color": "#b87333",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished copper texture, warm reflective metal, top-down view"
+    }
+  ],
+  "created": "2026-12-14T21:47:08Z",
+  "method": "script",
+  "tris": 5874,
+  "verts": 3151,
+  "dims": [
+    0.379,
+    0.252,
+    0.55
+  ],
+  "poly_budget": 5200,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Sci-Fi-Jetpack mit kastenförmigem Korpus und zwei Düsen, dem jedoch die charakteristischen Seitendetails, Bedienfelder und die richtige Düsenneigung fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "text",
+    "candidates": 3,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Sci-Fi-Jetpack mit kastenförmigem Korpus und zwei Düsen, dem jedoch die charakteristischen Seitendetails, Bedienfelder und die richtige Düsenneigung fehlen.",
+      "geometry_problems": [
+        "Hauptkorpus: Füge auf der rechten Seite ein Bedienfeld mit Tasten, Schaltern, Displays und rotem Kippschalter hinzu, das in der Referenz vorhanden ist.",
+        "Linke Seite: Füge eine große geschraubte Platte mit vertikalem Schlitz und kreisrunder Öffnung hinzu.",
+        "Verbindungen: Füge kurze Zylinder zwischen Hauptkorpus und den beiden Hauptdüsen ein, da diese derzeit direkt und unsinnig eng am Korpus sitzen.",
+        "Düsen: Neige beide Hauptdüsen ca. 15-20 Grad nach außen und unten aus, da sie derzeit zu senkrecht stehen und die Silhouette verfälschen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein kastenförmiges Modell mit zwei senkrechten Zylindern im Inneren, das dem Referenz-Jetpack nur grob ähnelt, aber die nach außen gerichteten Düsen, Seitenbedienfelder und Oberflächendetails vermisse",
+      "geometry_problems": [
+        "Hauptkorpus und Düsen: Die beiden Düsen stehen senkrecht im Inneren des Korpus statt nach unten und außen geneigt unter dem Korpus; sie müssen ca. 0.2 m nach außen geneigt und unter dem Hauptkorpus positioniert werden, verbunden durch kurze Zylinder.",
+        "Rechte Seite: Das Bedienfeld mit Tasten, Schaltern, Displays und rotem Kippschalter fehlt vollständig; eine detaillierte Bedienfeld-Platte muss an der rechten Seite hinzugefügt werden.",
+        "Linke Seite: Die große geschraubte Platte mit vertikalem Schlitz und kreisrunder Öffnung fehlt; entsprechende Platte an der linken Seite ergänzen.",
+        "Unterseite: Der untere Rahmen und die Verbindungszylinder zwischen Korpus und Düsen fehlen; untere Befestigungsstruktur ca. 0.05 m unter dem Korpus hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 2,
+      "looks_like": "Ein vereinfachter, flacher schwarzer Block mit vertikaler Mittelstrebe, der kein Sci-Fi Jetpack darstellt und weder Düsen, Bedienfeld noch Details aufweist.",
+      "geometry_problems": [
+        "Hauptkorpus: Vom aktuellen flachen Rechteckblock zu einem kastenförmigen Korpus mit Oberseite, Seitenplatten und nach unten/außen gerichteten Düsen umbauen; Zielmaße ca. 0.45 m Breite x 0.25 m Tiefe x 0.55 m Höhe.",
+        "Düsen: Zwei große Zylinder unter dem Korpus hinzufügen, geneigt nach unten/außen, Durchmesser ca. 0.12 m, verbunden durch unteren Rahmen.",
+        "Rechte Seite: Bedienfeld mit Tasten, Schaltern, Anzeigen, Gittern und rotem Kippschalter auf der rechten Seite hinzufügen.",
+        "Linke Seite: Große geschraubte Platte mit vertikalem Schlitz und kreisrunder Öffnung auf der linken Seite hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 340080,
+    "model.fbx": 671068
+  }
+}

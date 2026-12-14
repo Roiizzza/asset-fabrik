@@ -44,5 +44,6 @@
   "trellis_prompt": "post-apocalyptic scrap buggy with roll cage and huge tires",
   "build_notes": "Chassis is a long flat box. Roll cage made of 8 thin cylinders forming a boxy dome. Engine block is a detailed cube on rear. Four wheels are wide cylinders with torus hubs. Body panels are thin cubes bolted to cage. Gun mount is a box with a cylinder pivot. Two fuel cans are boxes on rear fenders. Exhaust is a bent cylinder pipe.",
   "created": "2026-12-14T20:10:15Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
