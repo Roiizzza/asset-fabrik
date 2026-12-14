@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import traceback
 from pathlib import Path
 
@@ -98,6 +99,14 @@ def spec_for_prompt(spec: dict) -> str:
 
 def png_to_webp(src: Path, dst: Path):
     Image.open(src).convert("RGBA").save(dst, quality=85, method=6)
+
+
+_T0 = time.monotonic()
+
+
+def elapsed_frac(conf: dict) -> float:
+    """Anteil des Zeitbudgets pro Asset, der schon verbraucht ist."""
+    return (time.monotonic() - _T0) / 60 / max(conf["build"].get("asset_budget_min", 45), 1)
 
 
 def tint_texture(raw: Path, out: Path, color: str) -> None:
@@ -336,7 +345,7 @@ def initial_script_cands(cx: Ctx) -> tuple[list[Cand], str]:
     if c:
         c.source = "text"
         out.append(c)
-    if rcfg.get("vision_candidates") and cx.concept_img is not None:
+    if rcfg.get("vision_candidates") and cx.concept_img is not None and elapsed_frac(cx.conf) < 0.5:
         vtxt = base + "\n\nAnbei das Referenzbild des Objekts. Baue es so genau wie moeglich nach (Teile, Proportionen, Details)."
         concept = cx.concept_img.copy()
         concept.thumbnail((768, 768))
@@ -403,6 +412,9 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
             clean = not (rv["geometry_problems"] or rv["texture_fixes"] or rv["color_fixes"])
             if rv["score"] >= rcfg["skip_above"] and clean:
                 break
+            if elapsed_frac(conf) > 0.7:
+                print(f"[{spec['id']}] Zeitbudget fast aufgebraucht, keine weiteren Korrekturen", flush=True)
+                break
             nxt, err = correct(cx, base, rv)
             if not nxt:
                 print(f"[{spec['id']}] Korrektur nicht moeglich ({err}), behalte bisher bestes Ergebnis", flush=True)
@@ -463,6 +475,8 @@ def process(spec_id: str, out_root: Path) -> dict:
     shutil.rmtree(outdir, ignore_errors=True)
     outdir.mkdir(parents=True)
     work = Path(tempfile.mkdtemp(prefix="blend_"))
+    global _T0
+    _T0 = time.monotonic()
 
     status = {"ok": False, "id": spec_id}
     try:

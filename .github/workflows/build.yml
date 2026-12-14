@@ -2,7 +2,7 @@ name: 2 · Bauen (Blender + Bild-API)
 
 on:
   schedule:
-    - cron: "23 */3 * * *"     # alle 3 Stunden, versetzt zum Ideen-Lauf
+    - cron: "23 * * * *"     # stuendlich als Sicherheitsnetz (concurrency verhindert Doppellaeufe; GitHub verzoegert/verwirft Cron-Laeufe gelegentlich)
   workflow_dispatch:
     inputs:
       max_assets:
@@ -39,7 +39,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 80
     strategy:
       fail-fast: false
       max-parallel: 3                 # 3 x 10 RPM = 30 RPM, unter dem 40-RPM-Limit
@@ -102,7 +102,7 @@ jobs:
   # ------------------------------------------------- Website veroeffentlichen --
   deploy:
     needs: collect
-    if: needs.collect.result == 'success'
+    if: always() && needs.collect.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -129,7 +129,7 @@ jobs:
   # ----------------------------------------------- Endlosschleife -------
   loop:
     needs: collect
-    if: needs.collect.result == 'success'
+    if: always() && needs.collect.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
