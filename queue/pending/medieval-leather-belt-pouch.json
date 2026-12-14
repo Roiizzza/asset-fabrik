@@ -35,6 +35,6 @@
   "trellis_prompt": "low-poly medieval leather belt pouch with metal buckle",
   "build_notes": "Create a flat box for the belt strap. Add a torus for the buckle frame and a smaller cylinder for the pin. Build the pouch body from a taller box, attach a thinner box as the flap. Place small cylinders as rivets along the edges. Add a thin torus as a belt loop on the back. Finish with tiny cones as decorative studs on the flap.",
   "created": "2026-12-14T07:43:19Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
