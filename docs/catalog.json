@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-15T02:31:00Z",
-  "count": 64,
+  "generated": "2026-12-15T03:09:28Z",
+  "count": 65,
   "categories": {
+    "containers": 6,
     "sci-fi": 6,
     "furniture": 6,
     "nature": 6,
     "weapons": 6,
     "food": 5,
     "tools": 5,
-    "containers": 5,
     "decoration": 5,
     "vehicles": 5,
     "characters-accessories": 5,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "scifi-supply-locker",
+      "name": "Sci‑Fi Supply Locker",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "description": "Ein hoher, rechteckiger Versorgungs‑Locker mit Tür, Scharnieren, Schloss, Lüftungsschlitzen, Griff, internen Regalen und Stapelfüßen. Klare Hard‑Surface‑Geometrie.",
+      "tags": [
+        "locker",
+        "storage",
+        "sci-fi",
+        "hard-surface"
+      ],
+      "tris": 3816,
+      "dims": [
+        0.62,
+        0.778,
+        1.8
+      ],
+      "created": "2026-12-15T03:06:35Z",
+      "method": "script",
+      "materials": [
+        "hull_steel",
+        "panel_paint",
+        "seal_rubber"
+      ],
+      "files": {
+        "glb": "assets/scifi-supply-locker/model.glb",
+        "preview": "assets/scifi-supply-locker/preview.webp",
+        "script": "assets/scifi-supply-locker/script.py",
+        "fbx": "assets/scifi-supply-locker/model.fbx",
+        "concept": "assets/scifi-supply-locker/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 307624,
+        "model.fbx": 570524
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein hochrechteckiger Schrank, der grob an einen Spind erinnert, aber ohne sichtbare Scharniere, Lueftungsschlitze oder korrekten Griff und mit einer in Ansichten schwarzen statt blauen Tuer.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-energy-cell",
       "name": "Sci-Fi Energy Cell",

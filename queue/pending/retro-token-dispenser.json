@@ -43,6 +43,6 @@
   "trellis_prompt": "retro arcade token dispenser metal cabinet yellow hopper lever display",
   "build_notes": "Start with a box for the main cabinet. Add a cylindrical hopper on top front. Attach a thin box lever on the side. Place a flat rectangular box for the display panel. Create a shallow box at the bottom front as the token tray. Add four small cylinders as rubber feet at the bottom corners. Include a thin box for the coin slot on the front face. Add a small rectangular box as a decorative marquee on top.",
   "created": "2026-12-15T00:48:55Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
