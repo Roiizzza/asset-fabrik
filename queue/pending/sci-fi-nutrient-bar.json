@@ -41,5 +41,6 @@
   "trellis_prompt": "sci-fi hard surface nutrient bar with polymer shell and foil wrapper",
   "build_notes": "Model a long thin box for the main bar body. Wrap a slightly larger thin box around it as the foil wrapper. Add a flat box on one side for the printed label. Place two small cylinders at each end as sealed caps. Carve shallow grooves by adding thin boxes along the length for grip ridges. Insert a tiny box on the label area for a QR code detail. Finish with a thin box along the seam to represent the heat‑seal line.",
   "created": "2026-12-15T03:50:57Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }

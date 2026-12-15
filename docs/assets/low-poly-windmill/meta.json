@@ -1,0 +1,147 @@
+{
+  "id": "low-poly-windmill",
+  "name": "Low-Poly Windmill",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein quadratischer Steinfundament trägt einen zylindrischen Turm mit kegelförmigem Dach und vier flachen Rotorflügeln.",
+  "tags": [
+    "architecture",
+    "windmill",
+    "low-poly"
+  ],
+  "size_m": [
+    4.0,
+    4.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "stone_base",
+      "color": "#8a938c",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless rough stone texture, top-down"
+    },
+    {
+      "name": "wood_tower",
+      "color": "#c9a87a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless wood planks texture, top-down"
+    },
+    {
+      "name": "metal_blades",
+      "color": "#c9a87a",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T04:59:57Z",
+  "method": "script",
+  "tris": 9464,
+  "verts": 4924,
+  "dims": [
+    6.0,
+    6.0,
+    8.643
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob erkennbare Low-Poly-Windmühle mit zu kurzen, flachen Flügeln und einem zu kurzen, dicken Turm, der die Referenz nur annähernd wiedergibt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 3,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein zylindrischer Holzturm auf einem steinernen Sockel mit spitzem Dach, aber ohne die charakteristischen Rotorflügel einer Windmühle.",
+      "geometry_problems": [
+        "Füge vier lange Rechteckplatten als Rotorflügel kreuzförmig am Dachzentrum hinzu, schräg gestellt, mit Querstreben, ca. 3 m lang."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Low-Poly-Windmühle mit zu kurzen, flachen Flügeln und einem zu kurzen, dicken Turm, der die Referenz nur annähernd wiedergibt.",
+      "geometry_problems": [
+        "metal_blades: Die vier Rotorflügel sind nur etwa halb so lang wie die Turmbreite und zu breit; verlängere sie auf ca. 1,5x die Turmbreite, mache sie schmaler, füge abgeschrägte Enden und Querstreben hinzu und stelle sie schräg statt waagerecht aus.",
+        "wood_tower: Der Turm ist nur ca. 1,5x so hoch wie breit statt 2x und wirkt zu dick; strecke ihn vertikal auf ca. 6 m Höhe bei 3 m Durchmesser und lasse ihn leicht nach oben verjüngen.",
+        "wood_tower: Fehlende zwei horizontale Ringe/Bänder am Turm; füge sie in einem Drittel und zwei Dritteln der Turmhöhe hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein zylindrischer Holzturm auf steinernem Sockel mit Dach, dem jedoch die Rotorflügel fehlen, sodass er nicht als Windmühle erkennbar ist.",
+      "geometry_problems": [
+        "metal_blades: Füge vier lange Rechteckplatten als kreuzförmige Rotorflügel am Dachzentrum hinzu, schräg gestellt, mit Querstreben, deutlich breiter als der Turm (ca. 5.0 m Spannweite).",
+        "wood_tower: Passe die Proportionen an, sodass der Turm ca. 4.0 m hoch und 2.0 m breit ist (Breite:Höhe ca. 1:2 zur Referenz), statt aktuell zu hoch und schlank.",
+        "stone_base: Vergrößere den Sockel auf ca. 4.0 x 4.0 m Breite/Tiefe und ca. 0.5 m Höhe als flachen Quader mit sichtbaren Steinblöcken und Fugen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 738596,
+    "model.fbx": 885580
+  }
+}

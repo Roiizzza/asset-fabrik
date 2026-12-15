@@ -1,0 +1,170 @@
+{
+  "id": "chunky-street-lamp",
+  "name": "Chunky Street Lamp",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine dicke Laterne mit massivem Mast, breitem Lampenschirm, gläserner Kugel und kleinen Verzierungen im Cartoon-Look.",
+  "tags": [
+    "prop",
+    "lamp",
+    "cartoon"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "metal_pole",
+      "color": "#707070",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless painted metal texture, top-down"
+    },
+    {
+      "name": "glass_globe",
+      "color": "#F0F0F0",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "paint_accent",
+      "color": "#FFD700",
+      "roughness": 0.6,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T04:11:48Z",
+  "method": "script",
+  "tris": 1854,
+  "verts": 969,
+  "dims": [
+    0.61,
+    0.61,
+    3.39
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine erkennbare Chunky Street Lamp mit allen Hauptteilen, jedoch wirkt der Mast zu schlank und einige gelbe Akzente sowie Texturen fehlen oder sind untertrieben.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      7,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 7,
+      "looks_like": "Eine erkennbare Chunky Street Lamp mit allen Hauptteilen, jedoch wirkt der Mast zu schlank und einige gelbe Akzente sowie Texturen fehlen oder sind untertrieben.",
+      "geometry_problems": [
+        "Mast verbreitern, sodass das Breite-Höhe-Verhältnis näher an 1:3 kommt (aktuell zu schlank, ca. 0.15 m statt 0.3 m Breite bei 3.5 m Höhe).",
+        "Gelben Dachrand/Torus vergrößern und stärker seitlich überstehen lassen, damit er wie in der Referenz über die Kugel hinausragt.",
+        "Sockel etwas breiter und massiver gestalten sowie gelben Streifen am unteren Sockelrand rundum deutlicher ausarbeiten.",
+        "Obere gelbe Kuppel zu einer flacheren Halbkugel umformen statt aktueller spitzer/kugelförmiger Spitze."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Eine zu schlank geratene Straßenlaterne mit allen Teilen, aber ohne die klobige/cartoonhafte Proportion der Referenz.",
+      "geometry_problems": [
+        "Mast verbreitern auf ca. 0.12 m Durchmesser und Höhe auf ca. 2.0 m reduzieren, damit das Breite:Höhe-Verhältnis näher an 1:3 kommt und die klobige Silhouette der Referenz erreicht wird.",
+        "Weiße Glas-Kugel vergrößern auf ca. 0.25 m Durchmesser und zentraler platzieren, damit sie dominant wie in der Referenz wirkt.",
+        "Sockel verbreitern auf ca. 0.25 m Breite und massiver gestalten, damit er breiter als der Mast ist und den gelben unteren Rand trägt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare Straßenlaterne mit gelben Akzenten, aber der Mast ist zu schlank und die Proportionen weichen von der chunky Referenz ab.",
+      "geometry_problems": [
+        "Mast verbreitern auf etwa ein Drittel der Gesamthöhe, damit das Breite:Höhe-Verhältnis ca. 1:3 zur Referenz passt.",
+        "Kragen unter der Kugel zu einem durchgehenden gelben Ring umformen statt vier getrennter gelber Eckplatten.",
+        "Gelben Streifen am unteren Sockelrand als durchgehenden Ring hinzufügen oder sichtbar verstärken.",
+        "Kleine Spitze auf der gelben Kuppel entfernen, damit die Kuppel eine flache Halbkugel wie in der Referenz bleibt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein zu schmaler grauer Mast mit winziger gelber Spitze und kleiner weißer Kugel oben, der der klobigen Referenzlaterne mit großer Glaskugel und überstehendem Dachrand nicht ähnelt.",
+      "geometry_problems": [
+        "Große weiße Glas-Kugel fehlt bzw. ist zu klein; zentral unter der gelben Kuppel als große Kugel mit ca. 0.25 m Durchmesser hinzufügen.",
+        "Gelbe Kuppel oben ist eine spitze Kegelform statt Halbkugel; in eine flache gelbe Halbkugel umformen (Höhe ca. 0.1 m, Breite ca. 0.25 m).",
+        "Gelber flacher Dachrand/Ring über der Kugel fehlt; als überstehender gelber Ring direkt über der Glas-Kugel hinzufügen (Überstand ca. 0.05 m pro Seite).",
+        "Grauer Mast zu dünn; Durchmesser von geschätzt 0.05 m auf ca. 0.18 m erhöhen, um chunky Silhouette zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 76652,
+    "model.fbx": 81340
+  }
+}

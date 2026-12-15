@@ -1,7 +1,11 @@
 {
-  "generated": "2026-12-15T03:48:07Z",
-  "count": 65,
+  "generated": "2026-12-15T05:08:33Z",
+  "count": 69,
   "categories": {
+    "architecture": 6,
+    "decoration": 6,
+    "vehicles": 6,
+    "props": 6,
     "containers": 6,
     "sci-fi": 6,
     "furniture": 6,
@@ -9,17 +13,233 @@
     "weapons": 6,
     "food": 5,
     "tools": 5,
-    "decoration": 5,
-    "vehicles": 5,
-    "characters-accessories": 5,
-    "props": 5,
-    "architecture": 5
+    "characters-accessories": 5
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-windmill",
+      "name": "Low-Poly Windmill",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein quadratischer Steinfundament trägt einen zylindrischen Turm mit kegelförmigem Dach und vier flachen Rotorflügeln.",
+      "tags": [
+        "architecture",
+        "windmill",
+        "low-poly"
+      ],
+      "tris": 9464,
+      "dims": [
+        6.0,
+        6.0,
+        8.643
+      ],
+      "created": "2026-12-15T04:59:57Z",
+      "method": "script",
+      "materials": [
+        "stone_base",
+        "wood_tower",
+        "metal_blades"
+      ],
+      "files": {
+        "glb": "assets/low-poly-windmill/model.glb",
+        "preview": "assets/low-poly-windmill/preview.webp",
+        "script": "assets/low-poly-windmill/script.py",
+        "fbx": "assets/low-poly-windmill/model.fbx",
+        "concept": "assets/low-poly-windmill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 738596,
+        "model.fbx": 885580
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob erkennbare Low-Poly-Windmühle mit zu kurzen, flachen Flügeln und einem zu kurzen, dicken Turm, der die Referenz nur annähernd wiedergibt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-wall-banner",
+      "name": "Low-Poly Wall Banner",
+      "category": "decoration",
+      "style": "low-poly stylized",
+      "description": "Ein schmaler Holzpfosten trägt einen Querbalken, an dem ein rechteckiges Stoffbanner mit Quasten und einer Metallplatte befestigt ist.",
+      "tags": [
+        "decoration",
+        "banner",
+        "low-poly"
+      ],
+      "tris": 3006,
+      "dims": [
+        1.781,
+        0.166,
+        2.5
+      ],
+      "created": "2026-12-15T04:51:04Z",
+      "method": "script",
+      "materials": [
+        "wood_pole",
+        "fabric_banner",
+        "metal_fittings"
+      ],
+      "files": {
+        "glb": "assets/low-poly-wall-banner/model.glb",
+        "preview": "assets/low-poly-wall-banner/preview.webp",
+        "script": "assets/low-poly-wall-banner/script.py",
+        "fbx": "assets/low-poly-wall-banner/model.fbx",
+        "concept": "assets/low-poly-wall-banner/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 105124,
+        "model.fbx": 86444
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedrigpolydes Holzkreuz mit rotem Tuch und gezacktem Saum, das grob einem Wandbanner ähnelt, aber vereinfachte Details aufweist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          7,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-hover-truck",
+      "name": "Low-Poly Hover Truck",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "description": "Ein schwebender Liefertruck mit kastenförmiger Kabine, flachem Ladeboden und vier runden Antigrav-Pads.",
+      "tags": [
+        "vehicle",
+        "hover",
+        "low-poly"
+      ],
+      "tris": 2448,
+      "dims": [
+        2.642,
+        1.428,
+        1.2
+      ],
+      "created": "2026-12-15T04:17:02Z",
+      "method": "script",
+      "materials": [
+        "metal_body",
+        "glass_cabin",
+        "rubber_pads"
+      ],
+      "files": {
+        "glb": "assets/low-poly-hover-truck/model.glb",
+        "preview": "assets/low-poly-hover-truck/preview.webp",
+        "script": "assets/low-poly-hover-truck/script.py",
+        "fbx": "assets/low-poly-hover-truck/model.fbx",
+        "concept": "assets/low-poly-hover-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 172960,
+        "model.fbx": 411980
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grauer, kastenförmiger Low-Poly-LKW mit Schwebekissen und Rädern, der der Referenz grob ähnelt, aber die verjüngte Front und viele Kleindetails vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "chunky-street-lamp",
+      "name": "Chunky Street Lamp",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "Eine dicke Laterne mit massivem Mast, breitem Lampenschirm, gläserner Kugel und kleinen Verzierungen im Cartoon-Look.",
+      "tags": [
+        "prop",
+        "lamp",
+        "cartoon"
+      ],
+      "tris": 1854,
+      "dims": [
+        0.61,
+        0.61,
+        3.39
+      ],
+      "created": "2026-12-15T04:11:48Z",
+      "method": "script",
+      "materials": [
+        "metal_pole",
+        "glass_globe",
+        "paint_accent"
+      ],
+      "files": {
+        "glb": "assets/chunky-street-lamp/model.glb",
+        "preview": "assets/chunky-street-lamp/preview.webp",
+        "script": "assets/chunky-street-lamp/script.py",
+        "fbx": "assets/chunky-street-lamp/model.fbx",
+        "concept": "assets/chunky-street-lamp/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 76652,
+        "model.fbx": 81340
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine erkennbare Chunky Street Lamp mit allen Hauptteilen, jedoch wirkt der Mast zu schlank und einige gelbe Akzente sowie Texturen fehlen oder sind untertrieben.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          7,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "scifi-supply-locker",
       "name": "Sci‑Fi Supply Locker",

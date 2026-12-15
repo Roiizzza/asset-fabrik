@@ -41,5 +41,6 @@
   "trellis_prompt": "cartoon chunky adjustable wrench with thick handle and movable jaw",
   "build_notes": "Create a long thick box for the handle. At one end attach a wider box forming the fixed jaw. Add a second box that can slide, connected by a thin cylinder acting as the adjustment screw. Place a small cylinder as a pivot pin between the jaws. Add several thin boxes along the handle for grip ridges. Put a small box near the jaw for a measurement scale. Finish with a tiny box as a hook on the opposite end of the handle.",
   "created": "2026-12-15T03:50:57Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 2/10 unter Mindestwert 5 (script)"
 }
