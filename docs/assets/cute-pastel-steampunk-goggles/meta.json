@@ -1,0 +1,149 @@
+{
+  "id": "cute-pastel-steampunk-goggles",
+  "name": "Cute Pastel Steampunk Goggles",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Verspielte pastellfarbene Steampunk-Schutzbrille mit runden Gläsern, Zahnradverzierungen und weichen Rahmen.",
+  "tags": [
+    "goggles",
+    "steampunk",
+    "accessory"
+  ],
+  "size_m": [
+    0.18,
+    0.06,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "frame_plastic",
+      "color": "#ADD8E6",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel plastic texture, soft pink, subtle speckle"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#2F2F2F",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "gear_metal",
+      "color": "#F0E68C",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture, small gear pattern"
+    }
+  ],
+  "created": "2026-12-15T23:06:25Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9628,
+  "dims": [
+    0.205,
+    0.231,
+    0.08
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine pastellige Steampunk-Brille mit zwei runden Gläsern und Zahnrädern, aber das Profil ist zu dick und die Farben weichen von der Referenz ab.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie ein brauner Kopfhörer mit zwei großen Trichteröffnungen und keinem Bezug zu pastelligen Steampunk-Goggles.",
+      "geometry_problems": [
+        "Die beiden Hauptformen sind zu tiefe Zylinder/Trichter statt flacher runder Brillenrahmen; sie müssen flacher und breiter werden (ca. 0.18 m Breite, 0.06 m Tiefe).",
+        "Es fehlt der zentrale Steg zwischen den beiden Linsen; ein kurzer rosa Zylinder muss mittig eingefügt werden.",
+        "Es fehlen die äußeren Zahnräder an beiden Linsen; rosa/lila Zahnräder müssen außen angebracht werden.",
+        "Das Stirnband verbindet die beiden Teile direkt statt seitlich von einer Linse abgehend; es muss als lange Box/Zylinder rechtsseitig abgehend neu positioniert werden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine klobige pastellfarbene Schutzbrille mit zwei runden Gläsern und Stirnband, die aber die spezifische niedliche Steampunk-Silhouette mit Zahnrädern und schmalem Steg nicht trifft.",
+      "geometry_problems": [
+        "Rahmen zu dick und klobig, muss flacher und schmaler werden um die Referenz-Tiefe von ca. 0.06m einzuhalten",
+        "Fehlende Zahnradverzierungen außen an den Linsen und kleine Randverzierungen müssen hinzugefügt werden",
+        "Steg zwischen den Gläsern zu breit, muss schmaler werden",
+        "Stirnband zu breit und falsch positioniert, muss schmaler und seitlich abgehend sein"
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine pastellige Steampunk-Brille mit zwei runden Gläsern und Zahnrädern, aber das Profil ist zu dick und die Farben weichen von der Referenz ab.",
+      "geometry_problems": [
+        "Rahmenzylinder: Reduziere die Tiefe der beiden Hauptzylinder auf ca. 0.02 m, um das flache Profil der Referenz zu erreichen.",
+        "Stirnband: Mache das Stirnband schmaler und elastischer, ca. 0.015 m breit, statt des aktuellen breiten Gurts.",
+        "Äußeres Zahnrad rechts: Verkleinere das Zahnrad auf ca. 0.03 m Durchmesser und positioniere es bündig an der rechten Linse.",
+        "Kleine Verzierungen: Füge am Rand beider Linsen kleine kegelförmige oder zylindrische Details in Gelb/Grün hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1157432,
+    "model.fbx": 2068156
+  }
+}

@@ -1,25 +1,78 @@
 {
-  "generated": "2026-12-15T22:58:09Z",
-  "count": 105,
+  "generated": "2026-12-15T23:06:41Z",
+  "count": 107,
   "categories": {
     "architecture": 10,
     "nature": 10,
+    "characters-accessories": 9,
     "vehicles": 9,
     "food": 9,
     "decoration": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
+    "sci-fi": 8,
     "weapons": 8,
-    "furniture": 8,
-    "characters-accessories": 8,
-    "sci-fi": 7
+    "furniture": 8
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-steampunk-goggles",
+      "name": "Cute Pastel Steampunk Goggles",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "Verspielte pastellfarbene Steampunk-Schutzbrille mit runden Gläsern, Zahnradverzierungen und weichen Rahmen.",
+      "tags": [
+        "goggles",
+        "steampunk",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.205,
+        0.231,
+        0.08
+      ],
+      "created": "2026-12-15T23:06:25Z",
+      "method": "trellis",
+      "materials": [
+        "frame_plastic",
+        "lens_glass",
+        "gear_metal"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-steampunk-goggles/model.glb",
+        "preview": "assets/cute-pastel-steampunk-goggles/preview.webp",
+        "fbx": "assets/cute-pastel-steampunk-goggles/model.fbx",
+        "concept": "assets/cute-pastel-steampunk-goggles/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1157432,
+        "model.fbx": 2068156
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine pastellige Steampunk-Brille mit zwei runden Gläsern und Zahnrädern, aber das Profil ist zu dick und die Farben weichen von der Referenz ab.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-handcart",
       "name": "Cartoon Chunky Handcart",
@@ -72,6 +125,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-ion-thruster",
+      "name": "Sci-Fi Hard Surface Ion Thruster",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter Ionen-Triebwerk mit zylindrischem Gehäuse, konischem Düsenauslass, magnetischen Spulenringen und Montageflansch.",
+      "tags": [
+        "thruster",
+        "propulsion",
+        "engine"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.919,
+        1.25,
+        0.8
+      ],
+      "created": "2026-12-15T22:57:47Z",
+      "method": "trellis",
+      "materials": [
+        "titanium_alloy",
+        "plasma_nozzle",
+        "ceramic_insulator"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-ion-thruster/model.glb",
+        "preview": "assets/sci-fi-hard-surface-ion-thruster/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-ion-thruster/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-ion-thruster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156940,
+        "model.fbx": 2103356
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer Sci-Fi-Ion-Triebwerk mit Heckflansch und vorderem Stachel, aber mit zu kurzen Proportionen und fehlenden Kleindetails wie Seitenklappe und Standfüßen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          1
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
       }
     },
     {

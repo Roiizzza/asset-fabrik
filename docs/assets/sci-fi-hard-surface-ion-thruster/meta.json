@@ -1,0 +1,192 @@
+{
+  "id": "sci-fi-hard-surface-ion-thruster",
+  "name": "Sci-Fi Hard Surface Ion Thruster",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter Ionen-Triebwerk mit zylindrischem Gehäuse, konischem Düsenauslass, magnetischen Spulenringen und Montageflansch.",
+  "tags": [
+    "thruster",
+    "propulsion",
+    "engine"
+  ],
+  "size_m": [
+    0.4,
+    0.4,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#2e2e2e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed titanium texture, cool silver with faint anisotropy"
+    },
+    {
+      "name": "plasma_nozzle",
+      "color": "#1a1a1a",
+      "roughness": 0,
+      "metallic": 0
+    },
+    {
+      "name": "ceramic_insulator",
+      "color": "#7f7f7f",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte ceramic texture, pure white, subtle grain"
+    }
+  ],
+  "created": "2026-12-15T22:57:47Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 14824,
+  "dims": [
+    0.919,
+    1.25,
+    0.8
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer Sci-Fi-Ion-Triebwerk mit Heckflansch und vorderem Stachel, aber mit zu kurzen Proportionen und fehlenden Kleindetails wie Seitenklappe und Standfüßen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      1
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell ist ein einfacher grauer Zylinder mit Flansch und Öffnung, dem der konische Körper, der spitze Stachel und die meisten Oberflächendetails fehlen.",
+      "geometry_problems": [
+        "Unterer Stachel fehlt: Füge unten vorne einen spitzen Kegel hinzu, der nach unten-links zeigt, Länge ca. 0.1 m, Basisdurchmesser ca. 0.05 m.",
+        "Hauptgehäuse nicht konisch: Verjünge den Zylinder nach vorne hin, sodass das Verhältnis Länge zu Durchmesser ca. 1.6:1 beträgt (Referenz: 0.8 m Länge, 0.4 m Durchmesser).",
+        "Frontdüse fehlt: Setze vorne einen kleinen hohlen Kegel als Düsenauslass ein, Öffnungsdurchmesser ca. 0.15 m.",
+        "Seitenklappe fehlt: Fräse oben seitlich eine rechteckige Vertiefung ein und setze runde Nieten darum."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Sci-Fi-Ion-Triebwerk mit Heckflansch und vorderem Stachel, aber mit zu kurzen Proportionen und fehlenden Kleindetails wie Seitenklappe und Standfüßen.",
+      "geometry_problems": [
+        "Unterer Stachel: Verlängere den spitzen Kegel unten vorne auf ca. 0.15 m und richte ihn stärker nach unten-links aus, da er im Modell zu kurz und fast vertikal ist.",
+        "Seitenklappe: Füge oben seitlich am Hauptgehäuse eine rechteckige Vertiefung mit Nieten hinzu, da dieses Teil im Modell fehlt.",
+        "Kühlringe: Mache konzentrische Ringe durch eine rechteckige Öffnung rechts am Gehäuse sichtbar, da sie im Modell nicht erkennbar sind.",
+        "Standfüße: Füge unten am Heckflansch winzige Zylinder als Standfüße hinzu, da sie im Modell fehlen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein kompakter, fast kugelförmiger Körper mit äußerem Ring und mehreren Beinen, der nicht an einen länglichen Ion Thruster erinnert.",
+      "geometry_problems": [
+        "Hauptgehäuse: Verlängere den Körper auf ca. 0.8 m Länge und forme ihn konisch verjüngt nach vorne (aktuell zu kurz und kugelförmig, ca. 0.4 x 0.4 x 0.4 m).",
+        "Heckflansch: Entferne den ringförmigen Außenrand um den gesamten Körper und setze stattdessen eine flache Heckscheibe mit ca. 0.4 m Durchmesser nur am Heck an.",
+        "Frontdüse: Füge vorne einen kleinen hohlen konischen Auslass mit sichtbarer Öffnung (ca. 0.1 m) hinzu, statt der aktuellen flachen Frontöffnung.",
+        "Unterer Stachel: Füge unten vorne einen einzelnen spitzen Kegel hinzu (ca. 0.1 m lang, nach unten-links gerichtet), statt der aktuellen kurzen Standbeine."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt ein insektenartiges Objekt mit Flügeln und Stacheln statt eines zylindrischen Sci-Fi-Ion-Triebwerks.",
+      "geometry_problems": [
+        "Hauptgehäuse: komplett als konischer Zylinder neu modellieren, Länge 0.8 m, Durchmesser 0.4 m, nach vorne verjüngt.",
+        "Heckflansch: großen runden Flansch hinten hinzufügen, Durchmesser ca. 0.4 m, mit Randbohrungen.",
+        "Frontdüse: hohlen Kegel vorne hinzufügen mit sichtbarer Öffnung.",
+        "Unterer Stachel: spitzen Kegel unten vorne hinzufügen, nach unten-links gerichtet."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein blockiges, sternförmiges Sci-Fi-Raumschiff mit Schriftzügen, kein Ion-Triebwerk.",
+      "geometry_problems": [
+        "Hauptgehäuse: Ersetze das blockige Gehäuse durch einen zylindrisch-konischen Körper, Länge 0.8 m, Durchmesser 0.4 m, verjüngt zur Front.",
+        "Heckflansch: Füge am Heck einen großen runden Flansch mit Randbohrungen hinzu, breitestes Teil des Objekts.",
+        "Frontdüse: Füge an der Front einen kleinen hohlen konischen Düsenauslass hinzu.",
+        "Unterer Stachel: Füge unten vorne einen spitzen Kegel hinzu, nach unten-links gerichtet."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1156940,
+    "model.fbx": 2103356
+  }
+}
