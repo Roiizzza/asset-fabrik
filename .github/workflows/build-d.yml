@@ -1,0 +1,157 @@
+name: 2d · Bauen (Worker D, vierter API-Schluessel)
+
+on:
+  schedule:
+    - cron: "38 * * * *"     # stuendlich (versetzt zu den anderen Workern) als Sicherheitsnetz (concurrency verhindert Doppellaeufe; GitHub verzoegert/verwirft Cron-Laeufe gelegentlich)
+  workflow_dispatch:
+    inputs:
+      max_assets:
+        description: Max. Assets in diesem Lauf (optional)
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-d
+  cancel-in-progress: false
+
+jobs:
+  # ------------------------------------------------------------ Planung --
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ACTIVE: "${{ secrets.NVIDIA_API_KEY != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_2 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_3 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_4 != '' && '1' || '0' }}"
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install pyyaml
+      - id: plan
+        run: python pipeline/plan_matrix.py --slot 3 --active "$ACTIVE" ${{ inputs.max_assets && format('--max {0}', inputs.max_assets) || '' }}
+
+  # ---------------------------------------------- parallele Asset-Jobs --
+  build:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      max-parallel: 3                 # 3 x 10 RPM = 30 RPM, unter dem 40-RPM-Limit
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: ./.github/actions/setup-blender
+
+      - name: Asset bauen
+        working-directory: pipeline
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY_4 }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python generate.py --id "${{ matrix.id }}" --out "${{ github.workspace }}/out"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: asset-${{ matrix.id }}
+          path: out/${{ matrix.id }}
+          retention-days: 3
+          if-no-files-found: ignore
+
+  # ------------------------------------------------- Ergebnisse sammeln --
+  collect:
+    needs: [plan, build]
+    if: always() && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install pyyaml
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: asset-*
+          path: ${{ runner.temp }}/artifacts
+      - name: Ins Repo uebernehmen
+        run: |
+          chmod +x scripts/*.sh
+          scripts/push_with_retry.sh "assets: neue Modelle" python pipeline/collect.py --artifacts "$RUNNER_TEMP/artifacts"
+      - name: Fehler melden
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/open_issue.sh "Build-Workflow: Ergebnisse konnten nicht committet werden" "Das Sammeln der Assets ist fehlgeschlagen."
+
+  # ------------------------------------------------- Website veroeffentlichen --
+  deploy:
+    needs: collect
+    if: always() && needs.collect.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # frischer Stand inkl. neuer Assets
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # ----------------------------------------------- Endlosschleife -------
+  loop:
+    needs: collect
+    env:
+      ACTIVE: "${{ secrets.NVIDIA_API_KEY != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_2 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_3 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_4 != '' && '1' || '0' }}"
+    if: always() && needs.collect.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # frischer Stand inkl. neuer Assets
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - id: next
+        run: python pipeline/next_step.py --slot 3 --active "$ACTIVE"
+      - name: Naechsten Lauf starten
+        if: steps.next.outputs.next != 'none'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ steps.next.outputs.next }}" = "build" ]; then gh workflow run build-d.yml; else gh workflow run ideas.yml; fi

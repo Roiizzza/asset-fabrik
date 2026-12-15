@@ -154,7 +154,19 @@ def validate_spec(raw: dict, conf: dict) -> dict:
     return spec
 
 
+def worker_slots(active: str) -> list[int]:
+    """'1,1,0,1' (Schluessel 1-4 gesetzt?) -> aktive Slots [0, 1, 3]."""
+    flags = [x.strip() for x in str(active).split(",") if x.strip() != ""]
+    return [i for i, f in enumerate(flags) if f == "1"] or [0]
+
+
+def my_worker(slot: int, active: str) -> tuple[int, int]:
+    """(Rang dieses Slots unter den aktiven, Anzahl aktiver). Rang -1, wenn der Slot keinen Schluessel hat."""
+    act = worker_slots(active)
+    return (act.index(slot) if slot in act else -1), len(act)
+
+
 def worker_of(spec_id: str, workers: int) -> int:
-    """Stabile Zuteilung einer Idee zu einem Build-Worker (0 = Schluessel 1, 1 = Schluessel 2). Verhindert Doppelarbeit."""
+    """Stabile Zuteilung einer Idee zu einem aktiven Worker. Verhindert Doppelarbeit."""
     import hashlib
     return int(hashlib.sha1(spec_id.encode()).hexdigest(), 16) % max(workers, 1)

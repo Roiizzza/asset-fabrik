@@ -13,10 +13,11 @@ import argparse
 import os
 from datetime import datetime, timedelta, timezone
 
-from common import assets_created_today, cfg, load_catalog, pending_specs, worker_of
+from common import assets_created_today, cfg, load_catalog, my_worker, pending_specs, worker_of
 
 
-def decide(worker: int = 0, workers: int = 1) -> str:
+def decide(slot: int = 0, active: str = "1") -> str:
+    worker, workers = my_worker(slot, active)
     conf = cfg()
     b = conf["build"]
     if assets_created_today() >= b["max_assets_per_day"]:
@@ -26,7 +27,7 @@ def decide(worker: int = 0, workers: int = 1) -> str:
         return "none"
     pending = pending_specs()
     ready = [s for s in pending if s.get("attempts", 0) < b["queue_attempts"] and worker_of(s["id"], workers) == worker]
-    if worker >= workers:
+    if worker < 0:
         return "none"
     if ready:
         return "build"
@@ -37,10 +38,10 @@ def decide(worker: int = 0, workers: int = 1) -> str:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--worker", type=int, default=0)
-    ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--slot", type=int, default=0)
+    ap.add_argument("--active", default="1")
     a = ap.parse_args()
-    nxt = decide(a.worker, a.workers)
+    nxt = decide(a.slot, a.active)
     print(f"Naechster Schritt: {nxt}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

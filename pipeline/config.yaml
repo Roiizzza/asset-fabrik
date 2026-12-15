@@ -98,7 +98,7 @@ build:
   max_glb_mb: 4
   preview_size: 512
   asset_budget_min: 45         # Zeitbudget pro Asset: danach keine weiteren Kandidaten/Korrekturen mehr (Job-Timeout 80 min)
-  max_assets_per_day: 96      # Schutz fuer das kostenlose Kontingent
+  max_assets_per_day: 192      # Schutz fuer das kostenlose Kontingent
 
 license:
   assets: "CC0-1.0"

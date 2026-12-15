@@ -5,14 +5,14 @@ import argparse
 import json
 import os
 
-from common import assets_created_today, cfg, pending_specs, worker_of
+from common import assets_created_today, cfg, my_worker, pending_specs, worker_of
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=None)
-    ap.add_argument("--worker", type=int, default=0, help="Nummer dieses Workers (0 = Schluessel 1, 1 = Schluessel 2)")
-    ap.add_argument("--workers", type=int, default=1, help="Anzahl aktiver Worker (2 nur, wenn der zweite Schluessel gesetzt ist)")
+    ap.add_argument("--slot", type=int, default=0, help="Slot dieses Workflows (0 = Schluessel 1 ... 3 = Schluessel 4)")
+    ap.add_argument("--active", default="1", help="Welche Schluessel gesetzt sind, z. B. 1,1,0,1")
     args = ap.parse_args()
     conf = cfg()
     b = conf["build"]
@@ -20,13 +20,14 @@ def main() -> None:
     budget_today = max(0, b["max_assets_per_day"] - assets_created_today())
     limit = min(args.max or b["max_per_run"], b["max_per_run"], budget_today)
     ready = [s for s in pending_specs() if s.get("attempts", 0) < b["queue_attempts"]]
-    if args.worker >= args.workers:         # Worker ohne eigenen Schluessel: nichts tun
+    rank, workers = my_worker(args.slot, args.active)
+    if rank < 0:                            # dieser Slot hat keinen Schluessel: nichts tun
         ready = []
-    else:                                    # jede Idee gehoert genau einem Worker -> kein Doppelbau
-        ready = [s for s in ready if worker_of(s["id"], args.workers) == args.worker]
+    else:                                    # jede Idee gehoert genau einem aktiven Worker -> kein Doppelbau
+        ready = [s for s in ready if worker_of(s["id"], workers) == rank]
     ready.sort(key=lambda s: (s.get("attempts", 0), s.get("created", "")))
     ids = [s["id"] for s in ready[:limit]]
-    print(f"Worker {args.worker}/{args.workers}: {len(ready)} bereit, heute noch {budget_today} erlaubt -> baue {ids}")
+    print(f"Slot {args.slot} (Rang {rank}/{workers}): {len(ready)} bereit, heute noch {budget_today} erlaubt -> baue {ids}")
 
     out = os.environ.get("GITHUB_OUTPUT")
     lines = [f"matrix={json.dumps({'id': ids})}", f"count={len(ids)}"]

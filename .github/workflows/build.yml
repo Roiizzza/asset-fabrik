@@ -21,6 +21,8 @@ jobs:
   plan:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      ACTIVE: "${{ secrets.NVIDIA_API_KEY != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_2 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_3 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_4 != '' && '1' || '0' }}"
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       count: ${{ steps.plan.outputs.count }}
@@ -32,7 +34,7 @@ jobs:
           cache: pip
       - run: pip install pyyaml
       - id: plan
-        run: python pipeline/plan_matrix.py --worker 0 --workers ${{ secrets.NVIDIA_API_KEY_2 != '' && '2' || '1' }} ${{ inputs.max_assets && format('--max {0}', inputs.max_assets) || '' }}
+        run: python pipeline/plan_matrix.py --slot 0 --active "$ACTIVE" ${{ inputs.max_assets && format('--max {0}', inputs.max_assets) || '' }}
 
   # ---------------------------------------------- parallele Asset-Jobs --
   build:
@@ -129,6 +131,8 @@ jobs:
   # ----------------------------------------------- Endlosschleife -------
   loop:
     needs: collect
+    env:
+      ACTIVE: "${{ secrets.NVIDIA_API_KEY != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_2 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_3 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_4 != '' && '1' || '0' }}"
     if: always() && needs.collect.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -144,7 +148,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - id: next
-        run: python pipeline/next_step.py --worker 0 --workers ${{ secrets.NVIDIA_API_KEY_2 != '' && '2' || '1' }}
+        run: python pipeline/next_step.py --slot 0 --active "$ACTIVE"
       - name: Naechsten Lauf starten
         if: steps.next.outputs.next != 'none'
         env:
