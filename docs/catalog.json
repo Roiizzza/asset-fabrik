@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-15T21:51:50Z",
-  "count": 91,
+  "generated": "2026-12-15T21:54:03Z",
+  "count": 93,
   "categories": {
+    "tools": 9,
     "props": 9,
+    "architecture": 8,
     "furniture": 8,
     "characters-accessories": 8,
     "nature": 8,
-    "tools": 8,
     "containers": 8,
     "food": 7,
-    "architecture": 7,
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-cargo-bay-door",
+      "name": "Sci-Fi Hard Surface Cargo Bay Door",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "Ein massives, mechanisches Frachttor für Raumschiffe, bestehend aus verschiebbaren Paneelen, Hydraulikzylindern und einem Kontrollmodul.",
+      "tags": [
+        "sci-fi",
+        "door",
+        "cargo",
+        "hard-surface"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.156,
+        1.764,
+        3.0
+      ],
+      "created": "2026-12-15T21:53:37Z",
+      "method": "trellis",
+      "materials": [
+        "frame_metal",
+        "panel_metal",
+        "accent_lights"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cargo-bay-door/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cargo-bay-door/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-cargo-bay-door/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cargo-bay-door/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136800,
+        "model.fbx": 1866188
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Sci-Fi-Frachttor, dem jedoch die massiven Eckverstärkungen, Lüftungsgitter, Klemmverschlüsse, das rote Oberchild und die inneren Warnleuchten fehlen, wobei die Tiefe stark reduzie",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-blacksmith-anvil",
+      "name": "Medieval Blacksmith Anvil",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
+      "tags": [
+        "anvil",
+        "blacksmith",
+        "medieval",
+        "tool",
+        "iron"
+      ],
+      "tris": 4208,
+      "dims": [
+        1.457,
+        0.473,
+        0.45
+      ],
+      "created": "2026-12-15T21:43:07Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "tool_steel_face"
+      ],
+      "files": {
+        "glb": "assets/medieval-blacksmith-anvil/model.glb",
+        "preview": "assets/medieval-blacksmith-anvil/preview.webp",
+        "fbx": "assets/medieval-blacksmith-anvil/model.fbx",
+        "concept": "assets/medieval-blacksmith-anvil/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 502372,
+        "model.fbx": 1541020
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer Amboss mit Horn und zwei Löchern, doch der Standfuß fehlt als vier separate Beine und das Horn ist zu kurz und stumpf.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-royal-throne",
       "name": "Cartoon Chunky Royal Throne",

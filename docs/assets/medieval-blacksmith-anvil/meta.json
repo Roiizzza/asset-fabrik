@@ -1,0 +1,187 @@
+{
+  "id": "medieval-blacksmith-anvil",
+  "name": "Medieval Blacksmith Anvil",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
+  "tags": [
+    "anvil",
+    "blacksmith",
+    "medieval",
+    "tool",
+    "iron"
+  ],
+  "size_m": [
+    0.55,
+    0.35,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#1a1a1a",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark cast iron texture, subtle casting pores, slight oxidation, top-down view"
+    },
+    {
+      "name": "tool_steel_face",
+      "color": "#333333",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished tool steel texture, very fine scratches, high reflectivity, top-down view"
+    }
+  ],
+  "created": "2026-12-15T21:43:07Z",
+  "method": "trellis",
+  "tris": 4208,
+  "verts": 3172,
+  "dims": [
+    1.457,
+    0.473,
+    0.45
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer Amboss mit Horn und zwei Löchern, doch der Standfuß fehlt als vier separate Beine und das Horn ist zu kurz und stumpf.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein niedriger, buckliger dunkler Klumpen mit spitzen Aufsätzen und runder Basis, der keinerlei Ähnlichkeit mit einem Schmiedeamboss hat.",
+      "geometry_problems": [
+        "Horn: Fehlenden langen, spitz zulaufenden Keil links oben hinzufügen, ca. 0.2 m lang.",
+        "Arbeitsplatte: Fehlende flache rechteckige Platte oben zentral hinzufügen, ca. 0.3 x 0.2 m groß.",
+        "Standfuß: Runde Basis durch vier breite, nach außen geneigte Beine mit trapezförmigen Füßen ersetzen, ca. 0.15 m hoch.",
+        "Löcher: Rundes Hardy-Loch in der Arbeitsplatte und rundes Pritchelloch im vorderen Körper bohren, Durchmesser ca. 0.04 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell wirkt wie ein überstilisierter, klobiger Fantasy-Gegenstand mit zylindrischem Sockel statt vierfüßigem Ständer und fehlt an den charakteristischen Amboss-Löchern.",
+      "geometry_problems": [
+        "Standfuß: Ersetze den zylindrischen, gestapelten Sockel durch vier breite, nach außen geneigte Beine mit trapezförmigen Füßen, wie in der Referenz.",
+        "Horn: Vereinfache das Horn zu einem langen, spitz zulaufenden Keil ohne überflüssige Kanten und Ringe.",
+        "Arbeitsplatte: Mache die obere Platte flach und rechteckig statt unregelmäßig und überladen.",
+        "Löcher: Füge ein rundes Hardy-Loch oben und ein Pritchelloch vorne als Durchgangslöcher hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blockiger, schwarz lackierter Amboss mit stumpfem Horn, fehlenden Arbeitslöchern und einem ringförmigen statt vierfüßigem Ständer.",
+      "geometry_problems": [
+        "Horn: Zu kurz und stumpf, muss länger und spitz zulaufend nach links geformt werden (ca. 0.15 m mehr Länge).",
+        "Arbeitsplatte: Nicht flach und rechteckig, muss als flache, erhöhte rechteckige Platte oben ausgebildet werden.",
+        "Löcher: Hardy-Loch oben und Pritchelloch vorn fehlen komplett, müssen als runde Durchgangslöcher eingefügt werden.",
+        "Standfuß: Aktuell ringförmiges Gestell, muss durch vier breite, nach außen geneigte Beine mit trapezförmigen Füßen ersetzt werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein stumpfer, blockiger Klumpen mit Nieten, der eher an einen mittelalterlichen Helm oder Rüstungsteil erinnert als an einen Schmiedeamboss.",
+      "geometry_problems": [
+        "Horn: Fehlendes spitzes Ambosshorn links oben als langer, nach vorne-links zulaufender Keil hinzufügen, Länge ca. 0.20 m.",
+        "Arbeitsplatte: Oben fehlende flache rechteckige Arbeitsplatte mit rundem Hardy-Loch (Durchmesser ca. 0.05 m) hinzufügen.",
+        "Pritchelloch: Fehlendes rundes Pritchelloch vorn links im Körper (Durchmesser ca. 0.04 m) als Durchgangsbohrung einfügen.",
+        "Standfuß: Aktuellen massiven Block durch vier breite, nach außen geneigte Beine mit trapezförmigen Füßen ersetzen, Standfußhöhe ca. 0.15 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer Amboss mit Horn und zwei Löchern, doch der Standfuß fehlt als vier separate Beine und das Horn ist zu kurz und stumpf.",
+      "geometry_problems": [
+        "Standfuß: In vier separate, nach außen geneigte Beine mit trapezförmigen Füßen umarbeiten, statt als massiver Block; Breite pro Fuß ca. 0.1 m, Höhe ca. 0.15 m.",
+        "Horn: Verlängern und spitzer zulaufen lassen, Länge ca. 0.15 m, Breite an der Spitze ca. 0.02 m.",
+        "Arbeitsplatte: Etwas flacher ausbilden und Hardy-Loch mittiger platzieren, Durchmesser ca. 0.04 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 502372,
+    "model.fbx": 1541020
+  }
+}

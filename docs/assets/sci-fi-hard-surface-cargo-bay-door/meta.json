@@ -1,0 +1,193 @@
+{
+  "id": "sci-fi-hard-surface-cargo-bay-door",
+  "name": "Sci-Fi Hard Surface Cargo Bay Door",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein massives, mechanisches Frachttor für Raumschiffe, bestehend aus verschiebbaren Paneelen, Hydraulikzylindern und einem Kontrollmodul.",
+  "tags": [
+    "sci-fi",
+    "door",
+    "cargo",
+    "hard-surface"
+  ],
+  "size_m": [
+    4.0,
+    0.5,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#8a8a8a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "panel_metal",
+      "color": "#2a2a2a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable plated metal texture, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#ffcc00",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-15T21:53:37Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9778,
+  "dims": [
+    3.156,
+    1.764,
+    3.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Sci-Fi-Frachttor, dem jedoch die massiven Eckverstärkungen, Lüftungsgitter, Klemmverschlüsse, das rote Oberchild und die inneren Warnleuchten fehlen, wobei die Tiefe stark reduzie",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kompaktes, stilisiertes Sci-Fi-Panel mit blauen Akzentlichtern, das nur grob an ein massives Frachttor erinnert, aber die charakteristische Silhouette und Details vermissen lässt.",
+      "geometry_problems": [
+        "Aussenrahmen: Eckverstärkungen und Massivität fehlen; Rahmen auf 4.0 m Breite x 3.0 m Höhe vergrößern und massiver gestalten.",
+        "Oberer Sturz: Rotes Schild und zentrales Gitter fehlen; waagerechten Balken mit Gitter und rotem Schild hinzufügen.",
+        "Linke Wand: Zwei horizontale Lüftungsgitter und senkrechte Rohre am Außenrand fehlen; Lüftungsgitter oben/unten und Rohre hinzufügen.",
+        "Rechte Wand: Zwei zylindrische Klemmverschlüsse und kleine rechteckige Bedienfelder fehlen; Klemmverschlüsse und Bedienfelder hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Sci-Fi-Frachttor, dem jedoch die massiven Eckverstärkungen, Lüftungsgitter, Klemmverschlüsse, das rote Oberchild und die inneren Warnleuchten fehlen, wobei die Tiefe stark reduzie",
+      "geometry_problems": [
+        "Eckverstärkungen: Die abgeschrägten Ecken des Außenrahmens sollen durch massive rechteckige Blöcke ersetzt werden, die ca. 0.3 m über die Rahmenaußenkante hinausragen und die volle Höhe von 3.0 m einnehmen.",
+        "Linke Wand: An der linken Vertikalplatte sollen zwei horizontale Lüftungsgitter (oben und unten, je ca. 0.4 m breit) sowie senkrechte Rohre (Durchmesser ca. 0.08 m) am Außenrand hinzugefügt werden.",
+        "Rechte Wand: An der rechten Wand sollen zwei zylindrische Klemmverschlüsse (Durchmesser ca. 0.15 m, vertikaler Abstand ca. 1.0 m) und kleine rechteckige Bedienfelder (ca. 0.2 x 0.3 m) angebracht werden.",
+        "Oberer Sturz: In den oberen waagerechten Balken sollen ein rotes Schild (ca. 0.4 x 0.2 m) und ein zentrales Gitter (ca. 0.5 x 0.3 m) in die Mitte eingefügt werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein kompaktes, abgeschrägtes Sci-Fi-Tor mit blauen Akzentlichtern, das eher an eine Luftschleuse denn an ein massives 4x3m-Frachttor erinnert und viele Referenzdetails vermissen lässt.",
+      "geometry_problems": [
+        "Außenrahmen: Die Ecken sind abgeschrägt statt rechteckig massiv; alle vier Ecken auf rechteckige Eckverstärkungen ohne Fase umarbeiten, Kantenbreite ca. 0.15 m.",
+        "Linke/rechte Wand: Senkrechte Rohre am Außenrand fehlen; an jeder äußeren senkrechten Kante ein Zylinder (Durchmesser ca. 0.08 m) über die volle Höhe von 3.0 m hinzufügen.",
+        "Inneres Tor: Zentrale Anzeige zeigt blaues Licht statt gelbes Warnsymbol; vier gelbe Leuchten fehlen; gelbes Warnsymbol in die Mitte setzen und vier gelbe Leuchten im Radius von ca. 0.4 m anordnen.",
+        "Bodenschwelle: Fehlt; untere Vorderkante des Rahmens mit einer flachen Metallplatte (Breite 4.0 m, Tiefe 0.2 m, Höhe 0.1 m) als Schwelle ergänzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein blockiges, stilisiertes Sci-Fi-Frachttor in Grautönen, das grob an die Referenz erinnert, aber viele Details und die korrekten Proportionen vermissen lässt.",
+      "geometry_problems": [
+        "Gesamtes Modell: Höhe auf 3.0m und Breite auf 4.0m anpassen, da das Tor aktuell zu breit und zu niedrig wirkt im Vergleich zur Referenz.",
+        "Linke Wand: Zwei horizontale Lüftungsgitter (je ca. 0.4m breit) oben und unten hinzufügen.",
+        "Oberer Sturz: Zentrales Gitter (ca. 0.3m) und rotes Schild (ca. 0.2m hoch) in der Mitte hinzufügen.",
+        "Rechte Wand: Zwei zylindrische Klemmverschlüsse (je ca. 0.15m Durchmesser) und kleine rechteckige Bedienfelder hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein stilisiertes Sci-Fi-Tor mit abgeschrägten Ecken und blauen Akzenten, das nicht den massiven rechteckigen Rahmen der Referenz widerspiegelt.",
+      "geometry_problems": [
+        "Außenrahmen-Ecken: Die massiven rechteckigen Eckverstärkungen sind durch abgeschrägte, unregelmäßige Vorsprünge ersetzt; Ecken als gerade Quader-Kanten mit ca. 0.3 m Kantenlänge neu modellieren.",
+        "Oberer Sturz: Fehlendes zentrales Gitter und rotes Schild; Sturz als waagerechten Balken mit zentralem Gitter und rotem Schild ausführen, Höhe ca. 0.4 m.",
+        "Rechte Wand: Fehlende zwei zylindrische Klemmverschlüsse und Bedienfelder; zwei Zylinder (Ø ca. 0.15 m) und kleine rechteckige Bedienfelder an der rechten Wand hinzufügen.",
+        "Inneres Tor: Fehlende zentrale gelbe Warnanzeige, vier gelbe Leuchten und roter Taster; stattdessen blauer Kreis; Innenfläche mit gelber zentraler Anzeige, vier gelben Leuchten und rotem Taster unten ausführen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1136800,
+    "model.fbx": 1866188
+  }
+}
