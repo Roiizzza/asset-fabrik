@@ -1,0 +1,163 @@
+{
+  "id": "medieval-iron-brazier",
+  "name": "Medieval Iron Brazier",
+  "category": "props",
+  "style": "medieval",
+  "description": "Ein massiver eiserner Feuerkorb auf drei Beinen, mit dekorativen Ringen und einem herausnehmbaren Grillrost.",
+  "tags": [
+    "brazier",
+    "iron",
+    "medieval"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "iron",
+      "color": "#3d3d3d",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark iron metal texture with subtle hammer marks, top-down"
+    },
+    {
+      "name": "grill",
+      "color": "#333333",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable steel grate texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T23:21:12Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10004,
+  "dims": [
+    0.993,
+    0.803,
+    0.8
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer Feuerkorb mit quadratischem Rost und drei kurzen, fußartigen Beinen statt gespreizten trapezförmigen Beinen; der Korpus ist zu kugelförmig und Nieten fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein massiver eiserner Feuerkorb auf drei Beinen mit Bändern und seitlichem Ringhenkel, dem jedoch der charakteristische quadratische Grillrost oben fehlt.",
+      "geometry_problems": [
+        "Rost fehlt komplett: Füge ein quadratisches Gitterrost (ca. 0,55 x 0,55 m) auf den oberen Rand der Schale hinzu.",
+        "Nieten fehlen: Füge kleine Nietkugeln (ca. 0,02 m Durchmesser) in regelmäßigen Reihen auf beide horizontalen Bänder der Schale hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer Feuerkorb mit quadratischem Rost und drei kurzen, fußartigen Beinen statt gespreizten trapezförmigen Beinen; der Korpus ist zu kugelförmig und Nieten fehlen.",
+      "geometry_problems": [
+        "Beine: Ersetze die kurzen, runden Fuß-ähnlichen Beine durch drei trapezförmige, nach außen gespreizte Beine, verlängere sie auf ca. 0.25 m und verjünge sie nach unten.",
+        "Schale: Mache den bauchigen Korpus zylindrischer mit geraderen Seitenwänden, um der Referenzsilhouette zu entsprechen.",
+        "Baender: Füge kleine Nietenkugeln gleichmäßig auf den beiden horizontalen Bändern hinzu.",
+        "Rost: Setze den quadratischen Gitterrost bündig und waagerecht auf den oberen Schalenrand."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer Feuerkorb auf drei dünnen Beinen mit Fußring, ohne Grillrost und mit zu runder Schale statt Zylinder.",
+      "geometry_problems": [
+        "Rost: Fehlenden quadratischen Grillrost oben auf der Schalenrand hinzufügen, Gitter mit Schlitzen, Breite ca. 0.5m, Tiefe ca. 0.5m, Höhe ca. 0.02m.",
+        "Beine: Drei Beine sind zu dünn und stäbchenartig; zu trapezförmigen Prismen umformen, nach außen geneigt, obere Breite ca. 0.1m, untere Breite ca. 0.05m, Länge ca. 0.25m.",
+        "Schale: Korpus ist zu kugelförmig; zu zylindrischem Topf umformen, Durchmesser ca. 0.5m, Höhe ca. 0.45m, gerade Seitenwände.",
+        "Fußring: Unteren Verbindungsring zwischen den Beinen entfernen, da in der Referenz nicht vorhanden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein bauchiger eiserner Topf mit zwei Henkeln und Bändern, aber ohne die drei gespreizten Beine und ohne den quadratischen Grillrost der Referenz.",
+      "geometry_problems": [
+        "Beine: Füge drei trapezförmige, nach außen geneigte Beine unter den Korpus hinzu, da sie in der Referenz das Objekt tragen.",
+        "Rost: Setze ein quadratisches Gitter als herausnehmbaren Grillrost auf den oberen Schalenrand, da er im Modell fehlt.",
+        "Henkel: Ersetze die beiden seitlichen Henkel durch einen kleinen Ringhenkel am unteren Band, um der Referenz zu entsprechen.",
+        "Korpus: Ändere die bauchige Tonne in einen zylindrischen Schalenkorpus, wie in der Referenz gezeigt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1105444,
+    "model.fbx": 1831516
+  }
+}

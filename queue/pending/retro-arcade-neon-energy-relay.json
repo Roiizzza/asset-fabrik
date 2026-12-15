@@ -43,5 +43,6 @@
   "trellis_prompt": "retro arcade neon energy relay with connector plates",
   "build_notes": "Build a central cube from a box for the chassis. Add four thin boxes on each face as connector plates. Run thin cylinders (tubes) from the center of the cube to each plate, color them neon pink. Place a small sphere at the core for the energy core. Enclose the core with a transparent glass box. Add a thin torus around the midsection as a decorative ring.",
   "created": "2026-12-15T23:01:04Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
