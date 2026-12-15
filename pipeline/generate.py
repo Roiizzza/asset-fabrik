@@ -21,7 +21,7 @@ from dataclasses import dataclass, field
 
 from PIL import Image, ImageStat
 
-from common import ASSETS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, load_catalog, now_iso, read_json, write_json
+from common import ASSETS, DOCS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, load_catalog, now_iso, read_json, write_json
 import nvidia_client
 from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, working_image_models
 from review import build_sheet, describe_concept, feedback_text, review_asset, _data_url
@@ -101,6 +101,7 @@ def png_to_webp(src: Path, dst: Path):
     Image.open(src).convert("RGBA").save(dst, quality=85, method=6)
 
 
+DOCS_CURATED = DOCS / "curated.json"
 _T0 = time.monotonic()
 
 
@@ -135,16 +136,18 @@ def exemplar_block(spec: dict, n: int) -> str:
     if n <= 0:
         return ""
     cands = []
+    ok = (read_json(DOCS_CURATED, {}) or {}).get("items", {})   # vom Nutzer als brauchbar markierte Assets zuerst
     for a in load_catalog().get("assets", []):
         rv = a.get("review") or {}
         f = ASSETS / a["id"] / "script.py"
-        if a.get("method") == "script" and rv.get("score", 0) >= 6 and f.exists() and a["id"] != spec.get("id"):
-            cands.append((a["category"] == spec["category"], rv["score"], a["created"], a, f))
-    cands.sort(key=lambda c: c[:3], reverse=True)
+        if a.get("method") == "script" and f.exists() and a["id"] != spec.get("id") and (rv.get("score", 0) >= 6 or a["id"] in ok):
+            cands.append((a["id"] in ok, a["category"] == spec["category"], rv.get("score", 0), a["created"], a, f))
+    cands.sort(key=lambda c: c[:4], reverse=True)
     out = []
-    for _, score, _, a, f in cands[:n]:
+    for *_, a, f in cands[:n]:
+        score = (a.get("review") or {}).get("score", "?")
         code = f.read_text(encoding="utf-8")[:5000]
-        out.append(f"## {a['name']} (Pruefer-Score {score}/10, gut gelungen)\n```python\n{code}\n```")
+        out.append(f"## {a['name']} ({'vom Nutzer als brauchbar markiert' if a['id'] in ok else f'Pruefer-Score {score}/10'}, gut gelungen)\n```python\n{code}\n```")
     if not out:
         return ""
     return ("# Erprobte Beispiele aus dieser Fabrik (so detailliert und strukturiert soll dein Skript etwa sein; "

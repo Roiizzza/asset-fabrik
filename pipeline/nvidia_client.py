@@ -242,14 +242,26 @@ def trellis_request(prompt: str, seed: int | None = None) -> tuple[bytes | None,
     headers = {"Authorization": f"Bearer {_key()}", "Accept": "application/json", "Content-Type": "application/json"}
     deadline = time.monotonic() + t["timeout_s"]
     r = None
-    for _ in range(3):  # bis zu 2 Selbstkorrekturen bei 422 (abgelehnte Zusatzfelder)
+    tries = int(t.get("attempts", 5))
+    for k in range(tries):
+        # Der gehostete TRELLIS-Dienst antwortet oft mit HTTP 500; ein neuer Versuch mit neuem Seed klappt haeufig.
+        payload["seed"] = random.randint(1, 2**31 - 1)
         try:
-            r = _post(t["url"], headers, payload, attempts=2, timeout=(10, t["timeout_s"]))
+            r = _post(t["url"], headers, payload, attempts=1, timeout=(10, t["timeout_s"]))
         except ApiError as e:
-            return None, f"Anfrage fehlgeschlagen: {e}"
-        if r.status_code == 422 and _heal_payload(payload, r):
-            continue
-        break
+            r = None
+            last = f"Anfrage fehlgeschlagen: {e}"
+        else:
+            if r.status_code == 422 and _heal_payload(payload, r):
+                continue
+            if r.status_code < 500 and r.status_code != 429:
+                break
+            last = f"HTTP {r.status_code}: {r.text[:120]}"
+        if k < tries - 1:
+            print(f"[nvidia_client] TRELLIS Versuch {k + 1}/{tries}: {last}, neuer Versuch", flush=True)
+            time.sleep(min(45, 8 * (k + 1)) + random.random() * 3)
+    if r is None or r.status_code >= 500 or r.status_code == 429:
+        return None, f"nach {tries} Versuchen kein Ergebnis: {last}"
     # NVCF: lange Aufgaben liefern 202 + Request-ID, Ergebnis per Polling abholen
     while r.status_code == 202 and r.headers.get("NVCF-REQID") and time.monotonic() < deadline:
         time.sleep(5)

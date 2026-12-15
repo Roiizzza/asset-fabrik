@@ -2,7 +2,24 @@
 (() => {
   const PAGE = 48;
   const $ = (id) => document.getElementById(id);
-  const state = { all: [], cat: "alle", q: "", sort: "new", shown: PAGE, sel: new Set(), meta: null };
+  const state = { all: [], cat: "alle", q: "", sort: "new", shown: PAGE, sel: new Set(), meta: null,
+                  mode: "all", cur: {}, pend: {} };
+  const PEND_KEY = "asset-fabrik-pending-v1";
+  const DEFAULT_CATS = ["Props", "Waffen", "Möbel", "Gebäude", "Umgebung", "Fahrzeuge", "Sci-Fi", "Fantasy", "Charakter-Zubehör", "Deko", "Sonstiges"];
+
+  /* Auswahl: veröffentlichter Stand (curated.json) + noch nicht gespeicherte Änderungen (localStorage) */
+  const cur = (id) => (id in state.pend ? state.pend[id] : state.cur[id]) || null;    // {usable, category} oder null
+  const isOk = (id) => !!cur(id)?.usable;
+  const catOf = (a) => (state.mode === "ok" && isOk(a.id) ? cur(a.id).category : a.category);
+  function savePend() { try { localStorage.setItem(PEND_KEY, JSON.stringify(state.pend)); } catch (e) { /* ignorieren */ } }
+  function setCur(id, usable, category) {
+    const a = state.all.find((x) => x.id === id);
+    const val = usable ? { usable: true, category: (category || cur(id)?.category || a?.category || "Sonstiges").trim().slice(0, 40) } : null;
+    const base = state.cur[id] || null;
+    const same = JSON.stringify(val) === JSON.stringify(base);
+    if (same) delete state.pend[id]; else state.pend[id] = val;
+    savePend();
+  }
 
   const fmtBytes = (n) => (n >= 1e6 ? (n / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1e3)) + " KB");
   const fmtDate = (s) => new Date(s).toLocaleDateString("de-DE", { day: "2-digit", month: "short", year: "numeric" });
@@ -17,6 +34,17 @@
     } catch (e) {
       state.meta = { assets: [], categories: {} };
     }
+    try {
+      const r = await fetch("curated.json", { cache: "no-cache" });
+      state.cur = (await r.json()).items || {};
+    } catch (e) { state.cur = {}; }
+    try {
+      state.pend = JSON.parse(localStorage.getItem(PEND_KEY) || "{}");
+      for (const id of Object.keys(state.pend)) {          // schon gespeicherte Änderungen aus dem Zwischenspeicher entfernen
+        if (JSON.stringify(state.pend[id]) === JSON.stringify(state.cur[id] || null)) delete state.pend[id];
+      }
+      savePend();
+    } catch (e) { state.pend = {}; }
     setupLinks();
     renderStats();
     renderChips();
@@ -45,6 +73,7 @@
     const tris = a.reduce((s, x) => s + (x.tris || 0), 0);
     $("stats").innerHTML = [
       [a.length, "Modelle"],
+      [a.filter((x) => isOk(x.id)).length, "brauchbar"],
       [today, "letzte 24 h"],
       [Object.keys(state.meta.categories || {}).length, "Kategorien"],
       [tris.toLocaleString("de-DE"), "Dreiecke"],
@@ -52,15 +81,21 @@
   }
 
   function renderChips() {
-    const cats = state.meta.categories || {};
+    const cats = {};
+    for (const a of modeList()) cats[catOf(a)] = (cats[catOf(a)] || 0) + 1;
     const mk = (id, label, n) =>
       `<button class="chip" role="tab" data-cat="${esc(id)}" aria-selected="${state.cat === id}">${esc(label)}<small>${n}</small></button>`;
-    $("chips").innerHTML = mk("alle", "Alle", state.all.length) + Object.entries(cats).map(([c, n]) => mk(c, c, n)).join("");
+    $("chips").innerHTML = mk("alle", "Alle", modeList().length) +
+      Object.entries(cats).sort((x, y) => x[0].localeCompare(y[0])).map(([c, n]) => mk(c, c, n)).join("");
+  }
+
+  function modeList() {
+    return state.all.filter((a) => state.mode === "all" || (state.mode === "ok" ? isOk(a.id) : !cur(a.id)));
   }
 
   function filtered() {
     const q = state.q.trim().toLowerCase();
-    let list = state.all.filter((a) => state.cat === "alle" || a.category === state.cat);
+    let list = modeList().filter((a) => state.cat === "alle" || catOf(a) === state.cat);
     if (q) list = list.filter((a) => [a.name, a.style, a.description, ...(a.tags || [])].join(" ").toLowerCase().includes(q));
     const s = state.sort;
     list = [...list];
@@ -74,13 +109,14 @@
     const list = filtered();
     const grid = $("grid");
     grid.innerHTML = list.slice(0, state.shown).map((a) => `
-      <article class="card" data-id="${esc(a.id)}">
+      <article class="card ${isOk(a.id) ? "is-ok" : ""} ${a.files.concept ? "has-ref" : ""}" data-id="${esc(a.id)}">
         <input class="pick" type="checkbox" aria-label="Auswählen" ${state.sel.has(a.id) ? "checked" : ""}>
         ${isNew(a) ? '<span class="badge">neu</span>' : (a.method === "trellis" ? '<span class="badge alt">Text→3D</span>' : "")}
         ${a.files.concept ? '<span class="ref" title="Mit KI-Referenzbild">Ref</span>' : ""}
+        <button class="ok" title="Als brauchbar markieren">${isOk(a.id) ? "✓ brauchbar" : "☐ brauchbar"}</button>
         <div class="thumb"><img loading="lazy" src="${esc(a.files.preview)}" alt="${esc(a.name)}"></div>
         <div class="info"><h3>${esc(a.name)}</h3>
-          <div class="row"><span>${esc(a.category)}${a.review ? " · ★" + a.review.score + (a.review.draft ? " · Entwurf" : "") : ""}</span><span>${(a.tris || 0).toLocaleString("de-DE")} Tris</span></div>
+          <div class="row"><span>${isOk(a.id) ? `<b class="curcat-badge">${esc(cur(a.id).category)}</b>` : esc(a.category)}${a.review ? " · ★" + a.review.score + (a.review.draft ? " · Entwurf" : "") : ""}</span><span>${(a.tris || 0).toLocaleString("de-DE")} Tris</span></div>
         </div>
       </article>`).join("");
     $("more").hidden = list.length <= state.shown;
@@ -92,12 +128,42 @@
         : "Noch keine Modelle. Der erste Lauf der Pipeline füllt diese Seite automatisch.";
     }
     renderSel();
+    renderSave();
   }
 
   function renderSel() {
     const n = state.sel.size;
     $("selbar").hidden = n === 0;
     $("selcount").textContent = `${n} ausgewählt`;
+  }
+
+  function renderSave() {
+    const n = Object.keys(state.pend).length;
+    $("savebar").hidden = n === 0;
+    $("savecount").textContent = `${n} Änderung${n === 1 ? "" : "en"} der Auswahl noch nicht dauerhaft gespeichert (nur in diesem Browser)`;
+    $("okbar").hidden = state.mode !== "ok" || !modeList().length;
+    const cats = new Set([...DEFAULT_CATS, ...Object.values({ ...state.cur }).map((v) => v.category)]);
+    $("catlist").innerHTML = [...cats].map((c) => `<option value="${esc(c)}">`).join("");
+  }
+
+  /* Änderungen dauerhaft speichern: vorausgefülltes GitHub-Issue, das ein Workflow ins Repo übernimmt (nur vom Besitzer) */
+  function saveToRepo() {
+    const m = location.hostname.match(/^(.+)\.github\.io$/);
+    const repo = location.pathname.split("/").filter(Boolean)[0];
+    if (!m || !repo) return alert("Speichern geht nur auf der GitHub-Pages-Seite.");
+    const entries = Object.entries(state.pend);
+    const chosen = {};
+    let url = "";
+    for (const [id, v] of entries) {
+      const next = { ...chosen, [id]: v || { usable: false } };
+      const body = "```json\n" + JSON.stringify({ curate: next }) + "\n```";
+      const u = `https://github.com/${m[1]}/${repo}/issues/new?title=${encodeURIComponent("curate: " + Object.keys(next).length + " Aenderungen")}&body=${encodeURIComponent(body)}`;
+      if (u.length > 7000 && Object.keys(chosen).length) break;
+      Object.assign(chosen, { [id]: v || { usable: false } });
+      url = u;
+    }
+    if (entries.length > Object.keys(chosen).length) alert("Es sind viele Änderungen. Ich speichere jetzt den ersten Teil; danach die Seite neu laden und nochmal „Dauerhaft speichern“ klicken.");
+    window.open(url, "_blank", "noopener");
   }
 
   /* ---------- Detailansicht ---------- */
@@ -133,6 +199,10 @@
       ? "Unabhängiges KI-Referenzbild zur Idee. Das 3D-Modell wurde per Text-zu-3D (Microsoft TRELLIS) erzeugt, Abweichungen sind normal."
       : "Dieses Bild hat die Bild-KI als Vorlage erzeugt. Das 3D-Modell wurde separat aus Beschreibung und Proportionen gebaut, Abweichungen sind normal.";
     setView("3d");
+    state.openId = id;
+    $("d-ok").checked = isOk(id);
+    $("d-catwrap").hidden = !isOk(id);
+    $("d-cat").value = cur(id)?.category || a.category;
     mv.setAttribute("poster", a.files.preview);
     const f = a.files, b = a.bytes || {};
     $("d-dl").innerHTML = [
@@ -168,7 +238,7 @@
       for (const key of ["glb", "fbx", "preview"]) {
         if (!a.files[key]) continue;
         const r = await fetch(a.files[key]);
-        if (r.ok) zip.file(`${a.category}/${a.id}/${a.files[key].split("/").pop()}`, await r.blob());
+        if (r.ok) zip.file(`${isOk(a.id) ? cur(a.id).category : a.category}/${a.id}/${a.files[key].split("/").pop()}`, await r.blob());
       }
     }
     const blob = await zip.generateAsync({ type: "blob" });
@@ -183,6 +253,20 @@
 
   /* ---------- Events ---------- */
   $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+  $("mode").addEventListener("change", (e) => { state.mode = e.target.value; state.cat = "alle"; state.shown = PAGE; renderChips(); render(); });
+  $("savebtn").addEventListener("click", saveToRepo);
+  $("undobtn").addEventListener("click", () => { state.pend = {}; savePend(); renderStats(); renderChips(); render(); });
+  $("zipok").addEventListener("click", () => { state.sel = new Set(modeList().map((a) => a.id)); renderSel(); zipSelection(); });
+  $("d-ok").addEventListener("change", (e) => {
+    setCur(state.openId, e.target.checked, $("d-cat").value);
+    $("d-catwrap").hidden = !e.target.checked;
+    renderStats(); renderChips(); render();
+  });
+  $("d-cat").addEventListener("change", (e) => {
+    if (!isOk(state.openId)) return;
+    setCur(state.openId, true, e.target.value || "Sonstiges");
+    renderStats(); renderChips(); render();
+  });
   $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   $("more").addEventListener("click", () => { state.shown += PAGE; render(); });
   $("chips").addEventListener("click", (e) => {
@@ -194,6 +278,10 @@
     const card = e.target.closest(".card");
     if (!card) return;
     const id = card.dataset.id;
+    if (e.target.classList.contains("ok")) {
+      setCur(id, !isOk(id));
+      renderStats(); renderChips(); return render();
+    }
     if (e.target.classList.contains("pick")) {
       e.target.checked ? state.sel.add(id) : state.sel.delete(id);
       return renderSel();

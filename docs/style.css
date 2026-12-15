@@ -90,3 +90,18 @@ summary { cursor: pointer; font-weight: 600; }
 .card .ref { position: absolute; left: 8px; bottom: 58px; background: rgba(15,17,23,.85); color: var(--muted); font-size: 11px; padding: 2px 8px; border-radius: 999px; }
 
 .badge.alt { background: #8b5cf6; }
+
+/* Auswahl "brauchbar" */
+.card .ok { position: absolute; left: 8px; bottom: 58px; border: 1px solid var(--line); background: rgba(15,17,23,.85); color: var(--muted); font-size: 12px; padding: 3px 10px; border-radius: 999px; cursor: pointer; }
+.card .ok:hover { color: #fff; border-color: #4ade80; }
+.card.is-ok { border-color: #4ade80; }
+.card.is-ok .ok { background: #16a34a; color: #fff; border-color: #16a34a; }
+.card.has-ref .ok { left: auto; right: 8px; }
+.card .curcat-badge { color: #4ade80; }
+.cur { margin: 14px 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel2); }
+.curcheck { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.curcheck input { width: 18px; height: 18px; accent-color: #16a34a; }
+.curcat { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.curcat input { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: inherit; font: inherit; }
+.savebar { border-color: #f59e0b; }
+.okbar { margin-bottom: 16px; }

@@ -15,6 +15,9 @@ Vorgaben fuer diese Runde:
 Bereits vorhanden oder in Arbeit, NICHT wiederholen und keine Varianten davon:
 {EXISTING}
 
+# Vom Nutzer als brauchbar markierte Assets (Art, Komplexitaet und Stil gerne aehnlich, aber keine Duplikate)
+{LIKED}
+
 Antworte AUSSCHLIESSLICH mit einem JSON-Array ohne Erklaerung. Jedes Element:
 {
   "name": "Englischer Name, 2-4 Woerter",

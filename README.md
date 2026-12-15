@@ -101,3 +101,10 @@ Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config st
 - **Qualität:** Die Modelle sind stilisierte Low-Poly-Assets aus Primitiven und keine fotorealistischen Meshes. Nemotron ist ein Textmodell und sieht die Ergebnisse nicht, die QA ist deshalb regelbasiert.
 - **Repo-Größe:** Ein Asset belegt ca. 50 bis 150 KB. Bei Tageslimit 24 sind das grob 1 GB pro Jahr. Die Pages-Seite darf maximal 1 GB groß sein. Wird es eng, archiviere ältere Assets als Release-ZIP und lösche sie aus `docs/assets/`.
 - **Unity und GLB:** FBX funktioniert in Unity direkt. Für GLB braucht Unity das Paket *glTFast*.
+
+
+## Brauchbare Modelle markieren
+
+Auf der Website hat jedes Modell einen Button „☐ brauchbar“. Im Detaildialog kannst du dazu eine eigene Kategorie wählen oder eintippen (Waffen, Möbel, Gebäude …). Der Filter „✓ Brauchbar“ zeigt nur diese, gruppiert nach deiner Kategorie, und ein Button lädt alle als ZIP herunter (Ordner pro Kategorie).
+
+Die Auswahl steht zuerst nur in deinem Browser. Mit „Dauerhaft speichern“ öffnet sich ein vorausgefülltes GitHub-Issue. Absenden genügt: Der Workflow `4 · Auswahl speichern` übernimmt es in `docs/curated.json` (nur wenn das Issue von dir als Repo-Besitzer stammt), schließt das Issue und aktualisiert die Website. Die Pipeline lernt daraus: Als brauchbar markierte Skript-Assets dienen als Vorbilder beim Modellieren, und die Ideen-KI bekommt sie als Beispiele.

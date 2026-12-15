@@ -6,7 +6,7 @@ import collections
 import random
 import sys
 
-from common import (PIPELINE, assets_created_today, cfg, is_duplicate, known_names, load_catalog, now_iso,
+from common import (DOCS, PIPELINE, read_json, assets_created_today, cfg, is_duplicate, known_names, load_catalog, now_iso,
                     pending_specs, slugify, validate_spec, write_json)
 from nvidia_client import chat, extract_json
 
@@ -39,9 +39,12 @@ def main() -> int:
     existing = known_names()
     recent = existing[-150:]
     prompt = (PIPELINE / "prompts" / "ideas.md").read_text(encoding="utf-8")
+    ok = (read_json(DOCS / "curated.json", {}) or {}).get("items", {})
+    liked = [f"- {a['name']} ({ok[a['id']]['category']})" for a in load_catalog().get("assets", []) if a["id"] in ok][-40:]
     prompt = (prompt.replace("{COUNT}", str(count))
               .replace("{CATEGORIES}", ", ".join(pick_categories(conf, count)))
               .replace("{STYLES}", ", ".join(random.sample(conf["ideas"]["styles"], 4)))
+              .replace("{LIKED}", "\n".join(liked) or "(noch nichts markiert)")
               .replace("{EXISTING}", "\n".join(f"- {n}" for n in recent) or "(noch nichts)"))
 
     text = chat([{"role": "user", "content": prompt}], temperature=0.9, task="ideas")

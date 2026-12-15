@@ -24,6 +24,11 @@
   <main class="wrap">
     <section class="toolbar" aria-label="Filter">
       <input id="q" type="search" placeholder="Suchen: Name, Tag, Stil …" autocomplete="off">
+      <select id="mode" aria-label="Auswahl-Filter">
+        <option value="all">Alle Modelle</option>
+        <option value="ok">✓ Brauchbar</option>
+        <option value="open">Noch nicht bewertet</option>
+      </select>
       <select id="sort" aria-label="Sortierung">
         <option value="new">Neueste zuerst</option>
         <option value="old">Älteste zuerst</option>
@@ -32,6 +37,15 @@
       </select>
     </section>
     <div class="chips" id="chips" role="tablist" aria-label="Kategorien"></div>
+
+    <div id="savebar" class="selbar savebar" hidden>
+      <span id="savecount"></span>
+      <button id="savebtn" class="btn primary">Dauerhaft speichern</button>
+      <button id="undobtn" class="btn">Verwerfen</button>
+    </div>
+    <div id="okbar" class="okbar" hidden>
+      <button id="zipok" class="btn primary">Alle brauchbaren als ZIP (nach Kategorie sortiert)</button>
+    </div>
 
     <div id="selbar" class="selbar" hidden>
       <span id="selcount"></span>
@@ -71,6 +85,13 @@
         <p class="meta" id="d-meta"></p>
         <p id="d-desc"></p>
         <div class="tags" id="d-tags"></div>
+        <div class="cur" id="d-cur">
+          <label class="curcheck"><input type="checkbox" id="d-ok"> <b>Brauchbar</b> (für Spiele nutzbar)</label>
+          <label id="d-catwrap" class="curcat" hidden>Kategorie
+            <input id="d-cat" list="catlist" maxlength="40" placeholder="z. B. Waffen, Möbel, Gebäude …" autocomplete="off">
+          </label>
+          <datalist id="catlist"></datalist>
+        </div>
         <div class="dl" id="d-dl"></div>
         <details open>
           <summary>Import-Hinweise</summary>
