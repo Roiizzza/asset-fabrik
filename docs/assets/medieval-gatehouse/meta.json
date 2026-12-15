@@ -1,0 +1,131 @@
+{
+  "id": "medieval-gatehouse",
+  "name": "Medieval Gatehouse",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "A sturdy stone gatehouse with twin towers, a wooden portcullis, and a flag‑topped battlement.",
+  "tags": [
+    "gatehouse",
+    "stone",
+    "medieval",
+    "fortification"
+  ],
+  "size_m": [
+    4.0,
+    3.0,
+    6.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6e7377",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone wall texture, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#483525",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak planks texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#353535",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T13:03:58Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13518,
+  "dims": [
+    7.271,
+    2.659,
+    6.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Das Modell zeigt ein Low-Poly-Torhaus mit zwei Türmen und Zinnen, aber in einheitlichem Braun statt Stein, ohne Fahne und mit eckigen statt runden Türmen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Zwei rechteckige Türme mit spitzen Dächern und einem offenen Rundbogen-Tor, ohne Zinnen, Fahne oder runde Turmformen.",
+      "geometry_problems": [
+        "Türme: rechteckige Quader durch zylindrische Türme ersetzen, nach oben leicht verjüngen, Durchmesser ca. 1.2 m, Höhe ca. 5.0 m.",
+        "Dächer: spitze Dachaufbauten entfernen und durch flache Zinnenkrone (Krenellationen) auf allen Mauerabschnitten ersetzen, Höhe ca. 0.3 m.",
+        "Fahnenstange: fehlende dünne Metallstange (Ø ca. 0.05 m) mit Fahne auf dem Turmspitze hinzufügen.",
+        "Tor: offenen Stein-Rundbogen durch geschlossene Holz-Doppeltür mit X-Streben und Metallbändern ersetzen, Breite ca. 1.5 m, Höhe ca. 2.5 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Das Modell zeigt ein Low-Poly-Torhaus mit zwei Türmen und Zinnen, aber in einheitlichem Braun statt Stein, ohne Fahne und mit eckigen statt runden Türmen.",
+      "geometry_problems": [
+        "Fahnenstange (ca. 0,3 m hoch) mit Fahne auf der linken Turmspitze hinzufügen.",
+        "Türme zu Zylindern mit leichter Verjüngung nach oben umformen (aktuell eckige Low-Poly-Form).",
+        "Rechten Turm um ca. 0,8 m höher als den linken Turm bauen (Referenz: recht ca. 1:1.3 höher).",
+        "Tor als Doppeltür mit Holz-X-Streben und sichtbaren Metallbändern ausarbeiten (aktuell nur einfacher Bogenöffnung)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1187160,
+    "model.fbx": 2217036
+  }
+}

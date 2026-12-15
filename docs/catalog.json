@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-15T12:56:55Z",
-  "count": 84,
+  "generated": "2026-12-15T13:34:46Z",
+  "count": 85,
   "categories": {
     "tools": 8,
     "props": 8,
     "containers": 8,
+    "architecture": 7,
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
@@ -12,14 +13,68 @@
     "vehicles": 7,
     "furniture": 7,
     "characters-accessories": 6,
-    "food": 6,
-    "architecture": 6
+    "food": 6
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-gatehouse",
+      "name": "Medieval Gatehouse",
+      "category": "architecture",
+      "style": "medieval",
+      "description": "A sturdy stone gatehouse with twin towers, a wooden portcullis, and a flag‑topped battlement.",
+      "tags": [
+        "gatehouse",
+        "stone",
+        "medieval",
+        "fortification"
+      ],
+      "tris": 10000,
+      "dims": [
+        7.271,
+        2.659,
+        6.0
+      ],
+      "created": "2026-12-15T13:03:58Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "wood",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/medieval-gatehouse/model.glb",
+        "preview": "assets/medieval-gatehouse/preview.webp",
+        "fbx": "assets/medieval-gatehouse/model.fbx",
+        "concept": "assets/medieval-gatehouse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1187160,
+        "model.fbx": 2217036
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Das Modell zeigt ein Low-Poly-Torhaus mit zwei Türmen und Zinnen, aber in einheitlichem Braun statt Stein, ohne Fahne und mit eckigen statt runden Türmen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-pixel-screwdriver",
       "name": "Retro Arcade Pixel Screwdriver",
