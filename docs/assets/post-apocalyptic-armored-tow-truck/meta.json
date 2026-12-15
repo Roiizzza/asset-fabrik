@@ -1,0 +1,194 @@
+{
+  "id": "post-apocalyptic-armored-tow-truck",
+  "name": "Post-Apocalyptic Armored Tow Truck",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein schwerer, rostiger Abschleppwagen mit kastenförmigem Fahrerhaus, Ladefläche und verstärkter Front. Alle Teile sind aus einfachen Boxen, Zylindern und Kegeln gebaut.",
+  "tags": [
+    "vehicle",
+    "tow-truck",
+    "scrap",
+    "hard-surface"
+  ],
+  "size_m": [
+    2.5,
+    5.0,
+    2.8
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#8B7355",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted steel plate texture, top-down, high contrast"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1A1A1A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tire tread rubber texture, top-down"
+    },
+    {
+      "name": "cracked_glass",
+      "color": "#D3D3D3",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked glass pane texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T22:16:55Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11376,
+  "dims": [
+    2.388,
+    5.799,
+    2.8
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer, blockiger Abschleppwagen mit Kranausleger, der die grobe Form trifft, aber an Proportionen, Details und Rosttextur mangelt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob modellierter militärischer LKW mit Kran, der nur entfernt an den rostigen Abschleppwagen erinnert.",
+      "geometry_problems": [
+        "Motorhaube um ca. 0.8 m nach vorne verlängern und um 0.3 m flacher ausführen.",
+        "Ausleger zu einem einfachen vertikalen Kasten mit oberer Krümmung umarbeiten, aktuelle mehrgliedrige Kranstruktur entfernen.",
+        "Reifen Durchmesser um ca. 0.3 m vergrößern und Kotflügel stärker gewölben.",
+        "Heckrohr rechts hinten als vertikales Rohr hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger, zu niedriger Abschleppwagen mit kurzer Motorhaube, fehlendem Heckrohr und ohne erkennbare Detailgeometrie.",
+      "geometry_problems": [
+        "Motorhaube um ca. 0.8 m nach vorne verlängern.",
+        "Fahrerhaus um ca. 0.4 m in der Höhe erhöhen, damit es würfeliger wirkt.",
+        "Ausleger vereinfachen: vorhandene Seilstruktur entfernen und durch einen hohen vertikalen Kasten mit gekröpftem oberen Ende ersetzen.",
+        "Heckrohr rechts hinten als vertikales Rohr mit ca. 0.3 m Höhe hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer, blockiger Abschleppwagen mit Kranausleger, der die grobe Form trifft, aber an Proportionen, Details und Rosttextur mangelt.",
+      "geometry_problems": [
+        "Motorhaube: Um ca. 0.8 m verlängern und um ca. 0.3 m flacher geneigt gestalten, um der langen, flachen Haube der Referenz zu entsprechen.",
+        "Fahrerkabine: Höhe um ca. 0.3 m reduzieren und Proportionen würfeliger an die Referenz anpassen.",
+        "Räder: Durchmesser um ca. 0.2 m vergrößern, um die großen Reifen der Referenz abzubilden.",
+        "Heckrohr: Rechts hinten ein vertikales Rohr ca. 0.4 m hoch hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein geschlossener, klobiger LKW ohne erkennbaren Abschlepp-Ausleger und offene Ladefläche, der nur grob an einen LKW erinnert.",
+      "geometry_problems": [
+        "Ausleger: Fehlt komplett hinter der Kabine; füge einen vertikalen Ausleger ca. 1.2 m hoch mit gekröpftem Oberteil hinzu.",
+        "Ladefläche: Ist geschlossen statt offen; entferne das Dach und mache den Ladeflächen-Kasten offen wie in der Referenz.",
+        "Heckrohr: Fehlt rechts hinten; füge ein vertikales Heckrohr ca. 0.8 m hoch hinzu.",
+        "Außenspiegel: Fehlt an der Türseite; füge einen eckigen Außenspiegel hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein militärischer Lastwagen mit geschlossener Ladefläche statt eines rostigen Abschleppwagens mit Ausleger und offener Ladefläche.",
+      "geometry_problems": [
+        "Ladefläche: Ersetze den geschlossenen Heckkasten durch eine offene rechteckige Ladefläche und platziere einen vertikalen Ausleger hinter der Kabine (Höhe ca. 1.2 m, Breite ca. 0.4 m).",
+        "Frontgrill: Füge ein rechteckiges Grill mit vertikalen Streben mittig unter der Motorhaube ein (Breite ca. 0.8 m, Höhe ca. 0.5 m).",
+        "Stoßstange: Füge einen massiven Rechteckblock als Stoßstange unter dem Grill hinzu (Tiefe ca. 0.3 m, Höhe ca. 0.3 m).",
+        "Heckrohr: Füge ein vertikales Rohr rechts hinten am Fahrzeug hinzu (Höhe ca. 0.8 m, Durchmesser ca. 0.15 m)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1136888,
+    "model.fbx": 2019932
+  }
+}

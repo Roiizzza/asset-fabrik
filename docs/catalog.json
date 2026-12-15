@@ -1,25 +1,80 @@
 {
-  "generated": "2026-12-15T22:13:34Z",
-  "count": 97,
+  "generated": "2026-12-15T22:17:11Z",
+  "count": 98,
   "categories": {
     "nature": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
+    "vehicles": 8,
     "decoration": 8,
     "food": 8,
     "architecture": 8,
     "furniture": 8,
     "characters-accessories": 8,
     "weapons": 7,
-    "sci-fi": 7,
-    "vehicles": 7
+    "sci-fi": 7
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-armored-tow-truck",
+      "name": "Post-Apocalyptic Armored Tow Truck",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein schwerer, rostiger Abschleppwagen mit kastenförmigem Fahrerhaus, Ladefläche und verstärkter Front. Alle Teile sind aus einfachen Boxen, Zylindern und Kegeln gebaut.",
+      "tags": [
+        "vehicle",
+        "tow-truck",
+        "scrap",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.388,
+        5.799,
+        2.8
+      ],
+      "created": "2026-12-15T22:16:55Z",
+      "method": "trellis",
+      "materials": [
+        "rusty_metal",
+        "rubber_tire",
+        "cracked_glass"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-armored-tow-truck/model.glb",
+        "preview": "assets/post-apocalyptic-armored-tow-truck/preview.webp",
+        "fbx": "assets/post-apocalyptic-armored-tow-truck/model.fbx",
+        "concept": "assets/post-apocalyptic-armored-tow-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136888,
+        "model.fbx": 2019932
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer, blockiger Abschleppwagen mit Kranausleger, der die grobe Form trifft, aber an Proportionen, Details und Rosttextur mangelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-award-pedestal",
       "name": "Low-Poly Stylized Award Pedestal",
