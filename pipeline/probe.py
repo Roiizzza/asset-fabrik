@@ -52,7 +52,7 @@ def main() -> int:
     try:
         from nvidia_client import trellis_request
         t0 = time.time()
-        glb, note = trellis_request("low-poly stylized wooden stool")
+        glb, note = trellis_request("low-poly stylized wooden stool", max_tries=3)
         rows.append(("microsoft/trellis", "text-to-3d", 200 if glb else "FEHLER", f"{note} ({time.time() - t0:.0f} s)"))
     except Exception as e:  # noqa: BLE001
         rows.append(("microsoft/trellis", "text-to-3d", "ERR", str(e)[:120]))

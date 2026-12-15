@@ -1,0 +1,48 @@
+{
+ "id": "cryo-pod-control-panel",
+ "name": "Cryo Pod Control Panel",
+ "category": "sci-fi",
+ "style": "sci-fi hard surface",
+ "description": "Ein wandmontiertes Bedienfeld für Kryokapseln mit Vitalmonitor, Notfallhebel, Tastatur und Status-LEDs.",
+ "tags": [
+  "cryo",
+  "control",
+  "panel",
+  "medical",
+  "spaceship"
+ ],
+ "poly_budget": 5500,
+ "size_m": [
+  0.75,
+  0.15,
+  0.55
+ ],
+ "materials": [
+  {
+   "name": "brushed_steel",
+   "color": "#bdc3c7",
+   "roughness": 0.4,
+   "metallic": 0.9,
+   "texture_prompt": "seamless tileable brushed stainless steel texture, directional grain, clean sci-fi paneling"
+  },
+  {
+   "name": "screen_glass",
+   "color": "#0a0a1a",
+   "roughness": 0.05,
+   "metallic": 0,
+   "texture_prompt": "seamless tileable dark tempered glass texture, subtle reflection, ready for emissive UI overlay"
+  },
+  {
+   "name": "plastic_button",
+   "color": "#34495e",
+   "roughness": 0.6,
+   "metallic": 0.1,
+   "texture_prompt": "seamless tileable matte dark plastic texture, slight texture for grip"
+  }
+ ],
+ "image_prompt": "sci-fi hard surface wall mounted cryo pod control panel, rectangular screen, grid of square buttons, large emergency lever, status indicator lights, antenna, brushed metal finish, isometric view",
+ "trellis_prompt": "sci-fi hard surface cryo pod control panel with screen and lever",
+ "build_notes": "Main chassis is a box with beveled edges. Screen recess is a thinner box inset. Screen glass is a flat box. Button grid uses 12 small cubes in 3x4 array. Large emergency lever base is a cylinder, handle is a box. Keyboard area is a flattened box with 20 tiny cubes for keys. Antenna is a thin tall cylinder on top corner. Status lights are 6 small cylinders on front face. Ventilation slots are thin cutout boxes (modeled as separate thin boxes).",
+ "created": "2026-12-14T09:59:56Z",
+ "attempts": 0
+}

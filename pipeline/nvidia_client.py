@@ -220,54 +220,70 @@ def image_payload(model: dict, prompt: str, seed: int | None = None) -> dict:
 def _heal_payload(payload: dict, resp) -> bool:
     """Entfernt Felder, die die API mit 422/extra_forbidden ablehnt. True, wenn etwas geaendert wurde."""
     try:
-        detail = resp.json().get("detail", [])
-    except ValueError:
+        body = resp.json()
+        detail = body.get("detail", []) if isinstance(body, dict) else []
+    except (ValueError, AttributeError):
         return False
     changed = False
     for d in detail if isinstance(detail, list) else []:
-        if d.get("type") == "extra_forbidden" and d.get("loc") and d["loc"][-1] in payload:
+        if isinstance(d, dict) and d.get("type") == "extra_forbidden" and d.get("loc") and d["loc"][-1] in payload:
             payload.pop(d["loc"][-1])
             changed = True
     return changed
 
 
-def trellis_request(prompt: str, seed: int | None = None) -> tuple[bytes | None, str]:
-    """Text-zu-3D mit TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck."""
+def trellis_request(prompt: str, seed: int | None = None, extra: dict | None = None,
+                    deadline: float | None = None, max_tries: int | None = None) -> tuple[bytes | None, str]:
+    """Text-zu-3D mit TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck.
+    Der gehostete Dienst liefert oft HTTP 500/Timeouts: es wird mit neuem Seed und wachsender Wartezeit so lange
+    wiederholt, bis `deadline` (monotonic) oder `max_tries` erreicht ist. Meldungen mit "FATAL:" sind nicht wiederholbar."""
     t = _conf["trellis"]
     if MOCK:
         from mock_data import mock_trellis
         return mock_trellis(prompt)
-    payload = {"mode": t["mode"], "prompt": prompt.strip()[:77],
-               "seed": random.randint(1, 2**31 - 1) if seed is None else seed, **t["extra"]}
+    base = {"mode": t["mode"], "prompt": prompt.strip()[:77], **t["extra"], **(extra or {})}
     headers = {"Authorization": f"Bearer {_key()}", "Accept": "application/json", "Content-Type": "application/json"}
-    deadline = time.monotonic() + t["timeout_s"]
-    r = None
-    tries = int(t.get("attempts", 5))
-    for k in range(tries):
-        # Der gehostete TRELLIS-Dienst antwortet oft mit HTTP 500; ein neuer Versuch mit neuem Seed klappt haeufig.
-        payload["seed"] = random.randint(1, 2**31 - 1)
+    if deadline is None:
+        deadline = time.monotonic() + t.get("retry_window_min", 35) * 60
+    k, last = 0, "kein Versuch"
+    while True:
+        if k and (time.monotonic() > deadline or (max_tries and k >= max_tries)):
+            break
+        k += 1
+        payload = {**base, "seed": random.randint(1, 2**31 - 1) if (seed is None or k > 1) else seed}
+        r = None
         try:
-            r = _post(t["url"], headers, payload, attempts=1, timeout=(10, t["timeout_s"]))
-        except ApiError as e:
+            r = requests.post(t["url"], headers=headers, json=payload, timeout=(10, t["timeout_s"]))
+            for _heal in range(2):          # abgelehnte Zusatzfelder (422) selbst entfernen
+                if r.status_code == 422 and _heal_payload(payload, r):
+                    base = {kk: v for kk, v in payload.items() if kk != "seed"}
+                    r = requests.post(t["url"], headers=headers, json=payload, timeout=(10, t["timeout_s"]))
+            poll_until = time.monotonic() + t["timeout_s"]
+            while r.status_code == 202 and r.headers.get("NVCF-REQID") and time.monotonic() < poll_until:
+                time.sleep(5)       # NVCF: lange Aufgaben liefern 202 + Request-ID, Ergebnis per Polling
+                r = requests.get(f"{t['status_url']}/{r.headers['NVCF-REQID']}", headers=headers, timeout=(10, 60))
+        except requests.RequestException as e:
+            last = f"{type(e).__name__}: {str(e)[:100]}"
             r = None
-            last = f"Anfrage fehlgeschlagen: {e}"
-        else:
-            if r.status_code == 422 and _heal_payload(payload, r):
-                continue
-            if r.status_code < 500 and r.status_code != 429:
-                break
-            last = f"HTTP {r.status_code}: {r.text[:120]}"
-        if k < tries - 1:
-            print(f"[nvidia_client] TRELLIS Versuch {k + 1}/{tries}: {last}, neuer Versuch", flush=True)
-            time.sleep(min(45, 8 * (k + 1)) + random.random() * 3)
-    if r is None or r.status_code >= 500 or r.status_code == 429:
-        return None, f"nach {tries} Versuchen kein Ergebnis: {last}"
-    # NVCF: lange Aufgaben liefern 202 + Request-ID, Ergebnis per Polling abholen
-    while r.status_code == 202 and r.headers.get("NVCF-REQID") and time.monotonic() < deadline:
-        time.sleep(5)
-        r = requests.get(f"{t['status_url']}/{r.headers['NVCF-REQID']}", headers=headers, timeout=(10, 60))
-    if r.status_code != 200:
-        return None, f"HTTP {r.status_code}: {r.text[:200]}"
+        if r is not None:
+            if r.status_code == 200:
+                glb, note = _trellis_parse(r)
+                if glb:
+                    return glb, note + (f" (Versuch {k})" if k > 1 else "")
+                last = note
+            elif r.status_code in (401, 403, 404, 410) or (r.status_code == 422):
+                return None, f"FATAL: HTTP {r.status_code}: {r.text[:200]}"
+            else:
+                last = f"HTTP {r.status_code}: {r.text[:100]}"
+        wait = min(60, 10 * k) + random.random() * 4
+        if time.monotonic() + wait > deadline and k > 0:
+            break
+        print(f"[nvidia_client] TRELLIS Versuch {k}: {last}, neuer Versuch in {wait:.0f}s", flush=True)
+        time.sleep(wait)
+    return None, f"nach {k} Versuchen kein Ergebnis: {last}"
+
+
+def _trellis_parse(r) -> tuple[bytes | None, str]:
     try:
         data = r.json()
     except ValueError:
@@ -275,16 +291,20 @@ def trellis_request(prompt: str, seed: int | None = None) -> tuple[bytes | None,
     b64 = _find_b64(data)
     if not b64:
         return None, f"200, aber kein Modell erkannt: {list(data.keys()) if isinstance(data, dict) else type(data)}"
-    glb = base64.b64decode(b64.split(",")[-1])
+    try:
+        glb = base64.b64decode(b64.split(",")[-1])
+    except ValueError:
+        return None, "Base64 ungueltig"
     if glb[:4] != b"glTF":
         return None, f"Antwort ist keine GLB-Datei (Anfang: {glb[:8]!r})"
     return glb, f"GLB erhalten ({len(glb)} Bytes)"
 
 
-def generate_trellis(prompt: str) -> bytes | None:
-    glb, note = trellis_request(prompt)
+def generate_trellis(prompt: str, extra: dict | None = None, deadline: float | None = None,
+                     max_tries: int | None = None) -> tuple[bytes | None, str]:
+    glb, note = trellis_request(prompt, extra=extra, deadline=deadline, max_tries=max_tries)
     print(f"[nvidia_client] TRELLIS: {note}", flush=True)
-    return glb
+    return glb, note
 
 
 def working_image_models() -> list[str]:

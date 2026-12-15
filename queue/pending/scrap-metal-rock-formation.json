@@ -1,0 +1,47 @@
+{
+ "id": "scrap-metal-rock-formation",
+ "name": "Scrap Metal Rock Formation",
+ "category": "nature",
+ "style": "post-apocalyptic",
+ "description": "Eine postapokalyptische Felsformation aus rostigen Metallplatten, Rohren, verwittertem Stein und Moosflecken.",
+ "tags": [
+  "scrap",
+  "rock",
+  "formation",
+  "post-apocalyptic"
+ ],
+ "poly_budget": 3500,
+ "size_m": [
+  2.0,
+  1.5,
+  1.8
+ ],
+ "materials": [
+  {
+   "name": "rusted_metal",
+   "color": "#8b4513",
+   "roughness": 0.9,
+   "metallic": 0.8,
+   "texture_prompt": "seamless tileable rusted iron texture"
+  },
+  {
+   "name": "rock",
+   "color": "#555555",
+   "roughness": 0.95,
+   "metallic": 0,
+   "texture_prompt": "seamless tileable rough stone texture"
+  },
+  {
+   "name": "moss",
+   "color": "#4a7c2e",
+   "roughness": 0.9,
+   "metallic": 0,
+   "texture_prompt": "seamless tileable green moss texture"
+  }
+ ],
+ "image_prompt": "Post-apocalyptic scrap metal rock formation, jagged metal plates and pipes mixed with weathered stones and patches of moss, isolated on neutral ground, harsh daylight",
+ "trellis_prompt": "low-poly post-apocalyptic scrap metal rock formation rust moss",
+ "build_notes": "Arrange five varied sized boxes in a rough cluster to form the rock base. Insert two horizontal cylinders between the boxes as exposed pipes. Lay a flat rectangular box across the top as a metal plate. Add a single large cylinder on one side as a rusted barrel. Scatter a few small boxes and cylinders as debris. Apply rust, stone, and moss materials to respective parts.",
+ "created": "2026-12-13T02:08:27Z",
+ "attempts": 0
+}

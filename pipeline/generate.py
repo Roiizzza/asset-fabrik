@@ -65,7 +65,7 @@ def run_blender(script: Path | None, spec_path: Path, texdir: Path, work: Path, 
     return res
 
 
-def make_images(spec: dict, conf: dict, outdir: Path, texdir: Path) -> dict:
+def make_images(spec: dict, conf: dict, outdir: Path, texdir: Path, textures: bool = True) -> dict:
     """Konzeptbild + Texturen. Alles optional: ohne Bild-API entstehen Modelle mit Flaechenfarben."""
     info = {"concept": False, "textures": [], "image_model": None}
     texdir.mkdir(parents=True, exist_ok=True)
@@ -76,7 +76,7 @@ def make_images(spec: dict, conf: dict, outdir: Path, texdir: Path) -> dict:
         concept.save(outdir / "concept.webp", quality=82)
         info["concept"] = True
     size = conf["build"]["texture_size"]
-    for m in spec["materials"]:
+    for m in (spec["materials"] if textures else []):
         if not m.get("texture_prompt"):
             continue
         tex = generate_image(f"{m['texture_prompt']}, seamless tileable texture, flat lighting, no perspective, "
@@ -186,6 +186,8 @@ class Ctx:
         self.texdir = work / "tex"
         self.concept_img = None     # PIL-Konzeptbild (oder None)
         self.concept_desc = ""      # Text-Analyse des Konzeptbilds durch die Vision-KI
+        self.trellis_prompts: list[str] = []   # Prompt-Varianten (max. 77 Zeichen) aus dem Konzeptbild
+        self.trellis_deadline = 0.0
         self.counter = 0
 
     def next_dir(self, prefix: str) -> Path:
@@ -238,12 +240,31 @@ def script_build(cx: Ctx, spec: dict, request: list[dict] | None = None, code: s
     return None, last_error[-800:]
 
 
-def trellis_build(cx: Ctx, spec: dict, prompt: str) -> tuple[Cand | None, str]:
-    """Text-zu-3D mit TRELLIS, danach Import/Decimate/Normalisieren in Blender."""
+def make_trellis_prompts(cx: Ctx) -> list[str]:
+    """Drei TRELLIS-Prompt-Varianten (<= 77 Zeichen) aus Idee und Referenzbild-Analyse (Form / Material+Farbe / Details)."""
+    spec = cx.spec
+    base = (spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}")[:77]
+    if not cx.concept_desc:
+        return [base]
+    msg = fill(prompt_file("trellis_prompts.md"), NAME=spec["name"], STYLE=spec["style"], DESCRIPTION=spec["description"],
+               PROMPT=base, CONCEPT=cx.concept_desc)
+    try:
+        items = extract_json(chat([{"role": "user", "content": msg}], task="ideas"))["prompts"]
+        out = [str(s).strip()[:77] for s in items if str(s).strip()]
+    except (ApiError, ValueError, KeyError, TypeError) as e:
+        print(f"[{spec['id']}] Prompt-Varianten nicht moeglich ({e}), nutze Standard-Prompt", flush=True)
+        out = []
+    return (out[:3] or []) + [base]
+
+
+def trellis_build(cx: Ctx, spec: dict, prompt: str, extra: dict | None = None,
+                  max_tries: int | None = None) -> tuple[Cand | None, str]:
+    """Text-zu-3D mit TRELLIS (bei Serverfehlern wiederholt), danach Import/Decimate/Normalisieren in Blender.
+    Fehlertexte mit Praefix "INFRA" bedeuten: TRELLIS hat gar kein Modell geliefert (Dienst gestoert)."""
     t = cx.conf["trellis"]
-    glb = generate_trellis(prompt[:77])
+    glb, note = generate_trellis(prompt[:77], extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
     if not glb:
-        return None, "TRELLIS lieferte kein Modell"
+        return None, ("TRELLIS fehlerhaft: " if note.startswith("FATAL") else "INFRA: TRELLIS lieferte kein Modell: ") + note[:200]
     raw = cx.work / f"trellis_raw_{cx.counter + 1}.glb"
     raw.write_bytes(glb)
     spec_path = cx.work / f"spec_{cx.counter + 1}.json"
@@ -291,13 +312,22 @@ def correct(cx: Ctx, cand: Cand, rv: dict) -> tuple[list[Cand], str]:
                    LOOKS_LIKE=rv["looks_like"], FEEDBACK=feedback_text(rv))
         try:
             new_prompt = str(extract_json(chat([{"role": "user", "content": msg}], task="ideas"))["trellis_prompt"]).strip()[:77]
-        except (ValueError, KeyError, TypeError) as e:
+        except (ApiError, ValueError, KeyError, TypeError) as e:
             return [], f"Prompt-Korrektur fehlgeschlagen: {e}"
         print(f"[{spec['id']}] Korrektur an TRELLIS-Prompt-KI: '{cand.prompt}' -> '{new_prompt}'", flush=True)
-        c, err = trellis_build(cx, spec, new_prompt)
-        if c:
-            c.source = "trellis"
-        return ([c] if c else []), err
+        t = cx.conf["trellis"]
+        sweep = t.get("sweep") or [{}]
+        out, err = [], ""
+        for i in range(int(t.get("correction_candidates", 1))):
+            if i and elapsed_frac(cx.conf) > 0.75:
+                break
+            c, e = trellis_build(cx, spec, new_prompt, extra=sweep[i % len(sweep)], max_tries=None if i == 0 else 3)
+            if c:
+                c.source = "trellis"
+                out.append(c)
+            else:
+                err = err or e
+        return out, err
 
     # Skript-Weg: Texturen/Farben an die Bild-KI bzw. Spec, Geometrie an die Modellier-KIs
     new_spec = apply_texture_and_color_fixes(cx, spec, rv) if (rv["texture_fixes"] or rv["color_fixes"]) else spec
@@ -372,12 +402,26 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
     Gibt (bestes Ergebnis, Verlauf, Fehler) zurueck."""
     conf, spec = cx.conf, cx.spec
     if method == "trellis":
-        if not conf["trellis"]["enabled"]:
+        tc = conf["trellis"]
+        if not tc["enabled"]:
             return None, [], "TRELLIS deaktiviert"
-        cand, err = trellis_build(cx, spec, (spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}")[:77])
-        if cand:
-            cand.source = "trellis"
-        first = [cand] if cand else []
+        cx.trellis_deadline = time.monotonic() + tc.get("retry_window_min", 25) * 60
+        prompts = cx.trellis_prompts or [(spec.get("trellis_prompt") or f"{spec['style']} {spec['name']}")[:77]]
+        sweep = tc.get("sweep") or [{}]
+        first, err = [], ""
+        for i in range(int(tc.get("candidates", 1))):
+            if i and elapsed_frac(conf) > 0.5:
+                break
+            # erster Kandidat wird bis zum Ende des Retry-Fensters wiederholt, weitere nur kurz (Bonus)
+            c, e = trellis_build(cx, spec, prompts[i % len(prompts)], extra=sweep[i % len(sweep)], max_tries=None if i == 0 else 3)
+            if c:
+                c.source = "trellis"
+                first.append(c)
+                print(f"[{spec['id']}] TRELLIS-Kandidat {i + 1}: '{c.prompt}'", flush=True)
+            else:
+                err = err or e
+                if i == 0 and e.startswith("INFRA"):
+                    break       # Dienst gestoert: nicht noch mehr Zeit verbrennen
     else:
         first, err = initial_script_cands(cx)
     if not first:
@@ -484,7 +528,9 @@ def process(spec_id: str, out_root: Path) -> dict:
     status = {"ok": False, "id": spec_id}
     try:
         cx = Ctx(conf, spec, work, outdir, None)
-        cx.images = make_images(spec, conf, outdir, cx.texdir)
+        tc = conf["trellis"]
+        methods = (["trellis"] if tc["enabled"] else []) + (["script"] if (tc["script_fallback"] or not tc["enabled"]) else [])
+        cx.images = make_images(spec, conf, outdir, cx.texdir, textures="script" in methods)
         print(f"[{spec_id}] Bilder: {cx.images}", flush=True)
         if cx.images["concept"]:
             cx.concept_img = Image.open(outdir / "concept.webp").convert("RGB")
@@ -496,8 +542,12 @@ def process(spec_id: str, out_root: Path) -> dict:
                 retint_all(cx, spec)
                 print(f"[{spec_id}] Referenzanalyse: {cx.concept_desc[:160].replace(chr(10), ' ')}...", flush=True)
 
+        if "trellis" in methods:
+            cx.trellis_prompts = make_trellis_prompts(cx)
+            print(f"[{spec_id}] TRELLIS-Prompts: {cx.trellis_prompts}", flush=True)
+
         errors, all_history = [], []
-        for method in ("trellis", "script"):
+        for method in methods:
             best, history, err = run_method(cx, method)
             all_history += history
             if best:
@@ -509,6 +559,8 @@ def process(spec_id: str, out_root: Path) -> dict:
             print(f"[{spec_id}] Weg '{method}' nicht erfolgreich ({err})", flush=True)
         else:
             status = {"ok": False, "id": spec_id, "error": " | ".join(errors)[-800:]}
+            if len(errors) == 1 and errors[0].startswith("trellis: INFRA"):
+                status["retry_later"] = True      # TRELLIS-Dienst gestoert: kein Versuch verbrauchen, spaeter erneut
     except BudgetExceeded as e:
         status = {"ok": False, "id": spec_id, "error": str(e), "retry_later": True}
     except Exception as e:  # noqa: BLE001

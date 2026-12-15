@@ -1,0 +1,46 @@
+{
+ "id": "sci-fi-railgun",
+ "name": "Sci-Fi Railgun",
+ "category": "weapons",
+ "style": "sci-fi hard surface",
+ "description": "Ein schlanker Sci-Fi-Railgun mit rechteckigem Lauf, Kühlflossen und leuchtendem Energiekern.",
+ "tags": [
+  "weapon",
+  "railgun",
+  "sci-fi"
+ ],
+ "poly_budget": 6000,
+ "size_m": [
+  0.3,
+  0.15,
+  0.6
+ ],
+ "materials": [
+  {
+   "name": "metal_hull",
+   "color": "#4a4a4a",
+   "roughness": 0.5,
+   "metallic": 1,
+   "texture_prompt": "seamless tileable brushed steel texture"
+  },
+  {
+   "name": "energy_core_glass",
+   "color": "#00ffff",
+   "roughness": 0.05,
+   "metallic": 0,
+   "texture_prompt": "seamless tileable glowing cyan glass texture"
+  },
+  {
+   "name": "cooling_fin_metal",
+   "color": "#777777",
+   "roughness": 0.6,
+   "metallic": 1,
+   "texture_prompt": "seamless tileable brushed aluminum texture"
+  }
+ ],
+ "image_prompt": "A sleek sci-fi railgun with rectangular barrel, cooling fins, glowing cyan core, hard-surface style, neutral background.",
+ "trellis_prompt": "sci-fi hard surface railgun with glowing core",
+ "build_notes": "The main barrel is a long box 0.3x0.05x0.05 m. Four thin boxes attached as cooling fins run along the barrel length. A cylindrical connector at the rear houses the power cell. A glowing cylindrical core sits inside the barrel front. Two small boxes form the trigger guard and grip. All pieces are aligned on a central axis.",
+ "created": "2026-12-15T07:23:20Z",
+ "attempts": 0
+}

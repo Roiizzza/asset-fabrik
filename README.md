@@ -108,3 +108,17 @@ Takt der Workflows steht in `.github/workflows/*.yml` (`cron`). In der Config st
 Auf der Website hat jedes Modell einen Button „☐ brauchbar“. Im Detaildialog kannst du dazu eine eigene Kategorie wählen oder eintippen (Waffen, Möbel, Gebäude …). Der Filter „✓ Brauchbar“ zeigt nur diese, gruppiert nach deiner Kategorie, und ein Button lädt alle als ZIP herunter (Ordner pro Kategorie).
 
 Die Auswahl steht zuerst nur in deinem Browser. Mit „Dauerhaft speichern“ öffnet sich ein vorausgefülltes GitHub-Issue. Absenden genügt: Der Workflow `4 · Auswahl speichern` übernimmt es in `docs/curated.json` (nur wenn das Issue von dir als Repo-Besitzer stammt), schließt das Issue und aktualisiert die Website. Die Pipeline lernt daraus: Als brauchbar markierte Skript-Assets dienen als Vorbilder beim Modellieren, und die Ideen-KI bekommt sie als Beispiele.
+
+
+## TRELLIS ist der Hauptweg
+
+Die Modelle entstehen primär per **Text-zu-3D mit Microsoft TRELLIS**. Bild-zu-3D ist im kostenlosen Preview-Endpoint von NVIDIA nicht möglich: Er akzeptiert nur 4 fest vorgegebene Beispielbilder (laut API-Doku), eigene Bilder werden mit HTTP 422 abgelehnt. Der Prompt darf höchstens 77 Zeichen lang sein.
+
+Die Qualität kommt deshalb aus dem Drumherum:
+1. Die Vision-KI analysiert das Konzeptbild (Form, Material, Farben). Daraus entstehen drei Prompt-Varianten (Form zuerst, Material und Farbe zuerst, Details zuerst).
+2. TRELLIS erzeugt pro Variante einen Kandidaten, mit leicht unterschiedlichen CFG-Werten und Seeds.
+3. Die Prüf-KI vergleicht jeden Kandidaten mit dem Konzeptbild und die beste Variante gewinnt.
+4. Bei Mängeln schreibt eine Text-KI den Prompt neu, und TRELLIS erzeugt zwei neue Kandidaten.
+5. Der gehostete Dienst antwortet oft mit HTTP 500. Jeder Aufruf wird deshalb bis zu 25 Minuten lang mit neuem Seed und wachsender Wartezeit wiederholt (`trellis.retry_window_min`). Fällt TRELLIS ganz aus, bleibt die Idee in der Warteschlange, ohne dass ein Versuch verbraucht wird, und wird beim nächsten Lauf erneut versucht.
+
+Das Blender-Skript ist nur noch Reserve (`trellis.script_fallback: true` schaltet es wieder zu).
