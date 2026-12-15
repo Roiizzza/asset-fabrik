@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-high-score-pedestal",
+  "name": "Retro Arcade High Score Pedestal",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein futuristisches Sockel-Display mit Neon-Rand, Bildschirmrahmen und Bedienfeld im 80er-Jahre-Arcade-Stil.",
+  "tags": [
+    "arcade",
+    "pedestal",
+    "neon",
+    "display",
+    "retro"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#101018",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark ABS plastic texture, subtle injection molding marks"
+    },
+    {
+      "name": "neon_pink",
+      "color": "#ff00aa",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon tube texture, hot pink, emissive"
+    },
+    {
+      "name": "chrome_trim",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome texture, mirror finish"
+    }
+  ],
+  "image_prompt": "Concept art of a retro arcade high score pedestal, isolated, 80s synthwave aesthetic, dark cabinet with pink neon glow, chrome accents, CRT screen frame, orthographic view",
+  "trellis_prompt": "low-poly retro arcade high score pedestal with neon trim and chrome accents",
+  "build_notes": "The base is a large box with a recessed bottom. A central column is a cylinder connecting to the top plate. The top plate is a thick cylinder holding the display. A neon trim is a torus around the top plate edge. The screen frame is a box with a cutout. The control panel is an angled box on the front. Buttons are small cylinders in a grid array. A coin slot is a thin box with a cylinder hole. Speaker grills are boxes with repeated cylinder holes.",
+  "created": "2026-12-15T23:59:41Z",
+  "attempts": 0
+}

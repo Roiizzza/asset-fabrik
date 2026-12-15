@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-power-core",
+  "name": "Retro Arcade Power Core",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein kompakter Energie-Reaktor mit rotierenden Ringen, zentraler Kugel und Kühlrippen im stilisierten Arcade-Look.",
+  "tags": [
+    "reactor",
+    "energy",
+    "sci-fi",
+    "arcade",
+    "prop"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.4,
+    0.4,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#2c3e50",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable gunmetal alloy texture, dark blue-grey, brushed finish"
+    },
+    {
+      "name": "energy_blue",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable plasma energy texture, electric cyan, animated glow style"
+    },
+    {
+      "name": "transparent_glass",
+      "color": "#a0d0ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sci-fi forcefield texture, hexagonal grid, semi-transparent cyan"
+    }
+  ],
+  "image_prompt": "Concept art of a retro arcade sci-fi power core, isolated, stylized low-poly, glowing cyan core, three rotating rings, gunmetal housing, cooling fins, orthographic perspective",
+  "trellis_prompt": "low-poly retro arcade sci-fi power core with cyan glow and rotating rings",
+  "build_notes": "The base is a hexagonal prism. A central column is a cylinder. The core is a sphere at the center. Three rings are tori of varying diameters oriented XY, XZ, YZ around the core. Four coolant pipes are cylinders connecting base to column. Cooling fins are thin boxes radiating from the column. Mounting brackets are L-shaped boxes at the base corners. Indicator lights are small cones on the base faces. A containment field is a scaled icosphere (subdivided) around the rings.",
+  "created": "2026-12-15T23:59:41Z",
+  "attempts": 0
+}

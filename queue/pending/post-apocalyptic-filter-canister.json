@@ -1,0 +1,47 @@
+{
+  "id": "post-apocalyptic-filter-canister",
+  "name": "Post-Apocalyptic Filter Canister",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Ein zylindrischer Gasmaske-Filter mit Gewindeanschluss, Schlauchstutzen und Befestigungsclips, verwittert und funktional.",
+  "tags": [
+    "gas-mask",
+    "filter",
+    "survival",
+    "hard-surface"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.1,
+    0.1,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#5d4e3d",
+      "roughness": 0.9,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted steel texture, flaking paint, orange-brown rust patches, scratches"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber texture, matte, subtle porous surface"
+    },
+    {
+      "name": "label_paper",
+      "color": "#e8dcc8",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged paper texture, yellowed, faded typewriter text, torn edges"
+    }
+  ],
+  "image_prompt": "Concept art of a post-apocalyptic gas mask filter canister, isolated, heavy weathering, rust and dents, rubber hose connector, paper label, neutral lighting",
+  "trellis_prompt": "low-poly post-apocalyptic rusted gas mask filter canister with hose connector",
+  "build_notes": "The main body is a cylinder. Top and bottom caps are flattened cylinders with beveled rims. A threaded neck is a smaller cylinder on top. A hose barb is a tapered cylinder on the side. Two mounting clips are bent boxes on opposite sides. A rubber gasket is a thin torus inside the top cap. A label plate is a thin box on the side. Three indicator stripes are thin flattened boxes wrapped around the body.",
+  "created": "2026-12-15T23:59:41Z",
+  "attempts": 0
+}

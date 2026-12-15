@@ -1,0 +1,47 @@
+{
+  "id": "hand-painted-fantasy-wall-sconce",
+  "name": "Hand-Painted Fantasy Wall Sconce",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "Ein verzierter Wandleuchter mit geschwungenem Arm, dekorativer Rückplatte und stilisierter Flamme im handbemalten Fantasy-Look.",
+  "tags": [
+    "wall",
+    "light",
+    "fantasy",
+    "hand-painted"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "iron_dark",
+      "color": "#3a3a3a",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron texture with subtle hammer marks and rust streaks, top-down"
+    },
+    {
+      "name": "flame_glow",
+      "color": "#ff8800",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized fire gradient texture, bright orange to yellow, emissive map style"
+    },
+    {
+      "name": "bronze_accent",
+      "color": "#cd7f32",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished bronze texture with faint scratches"
+    }
+  ],
+  "image_prompt": "Concept art of a hand-painted fantasy wall sconce, isolated on neutral grey background, stylized textures, visible brush strokes, warm fire glow, orthographic view",
+  "trellis_prompt": "low-poly hand-painted fantasy iron wall sconce with bronze accents and styliz",
+  "build_notes": "The backplate is a flattened box with beveled edges. A curved arm extends from the center, built from a bent cylinder or torus segment. A ring-shaped flame holder sits at the arm's end. The flame is a cone with a scaled sphere tip. Decorative bolts are cylinders on the backplate. A small drip pan is a flattened cone under the holder. Two mounting brackets are boxes on the rear. A bronze decorative band wraps the arm base as a thin torus.",
+  "created": "2026-12-15T23:59:41Z",
+  "attempts": 0
+}

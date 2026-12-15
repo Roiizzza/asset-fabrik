@@ -1,0 +1,40 @@
+{
+  "id": "medieval-carpenter-mallet",
+  "name": "Medieval Carpenter Mallet",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein schwerer Holzhammer mit Metallbändern und Keilbefestigung, typisch für mittelalterlichen Holzbau.",
+  "tags": [
+    "hammer",
+    "woodworking",
+    "medieval",
+    "tool"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b6b42",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood grain texture, straight grain, visible pores, warm brown"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable wrought iron texture, dark grey, slight pitting and hammer marks"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval carpenter mallet, isolated on neutral background, realistic materials, worn wood and dark iron bands, orthographic side view",
+  "trellis_prompt": "low-poly medieval wooden mallet with iron bands and metal wedge",
+  "build_notes": "The head is a large box with slightly rounded edges via bevel. The handle is a long cylinder tapering slightly via scaling. Two iron bands are thin tori fitted tightly around the head ends. Two rectangular side plates are flat boxes covering the band gaps. A metal wedge is a triangular prism driven into the handle top. A pommel is a sphere at the handle bottom. Two rivets are small cylinders on each side plate. The handle grip area has subtle cylindrical ridges.",
+  "created": "2026-12-15T23:59:41Z",
+  "attempts": 0
+}
