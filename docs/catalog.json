@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-15T00:09:39Z",
-  "count": 59,
+  "generated": "2026-12-15T00:46:37Z",
+  "count": 60,
   "categories": {
+    "food": 5,
     "sci-fi": 5,
     "tools": 5,
     "containers": 5,
@@ -12,14 +13,69 @@
     "characters-accessories": 5,
     "props": 5,
     "nature": 5,
-    "architecture": 5,
-    "food": 4
+    "architecture": 5
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-donut-tower",
+      "name": "Cute Pastel Donut Tower",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein Turm aus drei großen Donuts (Tori) auf einem Teller, glasiert in Rosa, Mint und Gelb, bestreut mit winzigen Zylinder-Streuseln. Ein kleiner Flaggen-Zahnstocher (Box + Dreieck) steckt oben.",
+      "tags": [
+        "donut",
+        "dessert",
+        "tower",
+        "sweet"
+      ],
+      "tris": 2906,
+      "dims": [
+        0.268,
+        0.28,
+        0.36
+      ],
+      "created": "2026-12-15T00:46:22Z",
+      "method": "script",
+      "materials": [
+        "dough",
+        "glaze_variants",
+        "sprinkles"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-donut-tower/model.glb",
+        "preview": "assets/cute-pastel-donut-tower/preview.webp",
+        "script": "assets/cute-pastel-donut-tower/script.py",
+        "fbx": "assets/cute-pastel-donut-tower/model.fbx",
+        "concept": "assets/cute-pastel-donut-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 147376,
+        "model.fbx": 429372
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein weißer, dreistufiger Donut-Turm mit Flagge auf Teller, der die Grundsilhouette trifft, aber pastellige Farben, Glasur-Details und Streusel weitgehend vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 3,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 2
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-sentry-turret",
       "name": "Sci-Fi Hard Surface Sentry Turret",
