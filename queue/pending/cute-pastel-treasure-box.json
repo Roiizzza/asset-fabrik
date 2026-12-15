@@ -1,0 +1,39 @@
+{
+  "id": "cute-pastel-treasure-box",
+  "name": "Cute Pastel Treasure Box",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Eine kleine pastellfarbene Truhe mit gewölbtem Deckel, goldenen Beschlägen und einem Herz-Schloss.",
+  "tags": [
+    "treasure",
+    "box",
+    "pastel"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.35,
+    0.25,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#ffb3ba",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel pink wood grain texture, top-down"
+    },
+    {
+      "name": "gold",
+      "color": "#ffd700",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny gold metal texture, top-down"
+    }
+  ],
+  "image_prompt": "Cute pastel treasure box, rounded lid, gold hinges and heart-shaped lock, soft lighting, isolated on white background",
+  "trellis_prompt": "cute pastel treasure box with gold hinges heart lock",
+  "build_notes": "Make a box for the base and add a half-sphere (scaled sphere) for the rounded lid. Attach two thin boxes as hinges on the back edge. Create a small heart shape from two cones and a box for the lock body. Add a thin torus for the lock loop. Place a tiny cylinder as a decorative stud on the front.",
+  "created": "2026-12-15T23:01:04Z",
+  "attempts": 0
+}

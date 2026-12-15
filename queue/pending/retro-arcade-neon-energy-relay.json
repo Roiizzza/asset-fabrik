@@ -1,0 +1,47 @@
+{
+  "id": "retro-arcade-neon-energy-relay",
+  "name": "Retro Arcade Neon Energy Relay",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein neonbeleuchtetes Energie-Relais mit mehreren Anschlussplatten und leuchtenden Röhren, im Arcade-Stil.",
+  "tags": [
+    "energy",
+    "relay",
+    "neon",
+    "sci-fi"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    0.6,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "dark_metal",
+      "color": "#1a1a2e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark sci-fi metal panel texture, top-down"
+    },
+    {
+      "name": "neon_pink",
+      "color": "#ff00ff",
+      "roughness": 0.05,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable glowing neon magenta texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#ffffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade neon energy relay, cubic chassis with multiple connector plates, glowing magenta tubes, isolated on dark background",
+  "trellis_prompt": "retro arcade neon energy relay with connector plates",
+  "build_notes": "Build a central cube from a box for the chassis. Add four thin boxes on each face as connector plates. Run thin cylinders (tubes) from the center of the cube to each plate, color them neon pink. Place a small sphere at the core for the energy core. Enclose the core with a transparent glass box. Add a thin torus around the midsection as a decorative ring.",
+  "created": "2026-12-15T23:01:04Z",
+  "attempts": 0
+}

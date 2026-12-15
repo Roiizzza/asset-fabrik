@@ -1,0 +1,32 @@
+{
+  "id": "low-poly-stylized-stone-cairn",
+  "name": "Low-Poly Stylized Stone Cairn",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein Haufen flacher Steine, zu einem Cairn gestapelt, low-poly und stilisiert.",
+  "tags": [
+    "cairn",
+    "stone",
+    "nature"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.5,
+    0.5,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7f7f7f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable gray stone texture with subtle cracks, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized stone cairn, stacked flat rocks, muted gray colors, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized stone cairn stacked rocks",
+  "build_notes": "Create seven flat boxes of varying width and depth for the stones. Stack them offsetting each layer slightly to mimic a natural cairn. Taper the stack by reducing the size of each successive layer. Add a small box on top as a capstone. Include a thin cylinder as a tiny pebble on the side for detail.",
+  "created": "2026-12-15T23:01:04Z",
+  "attempts": 0
+}
