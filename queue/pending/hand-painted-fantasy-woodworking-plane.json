@@ -42,5 +42,6 @@
   "trellis_prompt": "hand-painted fantasy wood plane with steel blade",
   "build_notes": "Main body: a long rectangular box. Sole plate: a thin box flush with bottom. Blade: a thin wedge‑shaped box (triangular prism). Chip breaker: a small box atop blade. Depth adjustment knob: a cylinder with a conical cap. Lateral handle: a rounded box. Front tote: a cylinder. Rear knob: a cylinder with a torus ring. All parts snapped to a 0.01 m grid.",
   "created": "2026-12-15T22:46:37Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
