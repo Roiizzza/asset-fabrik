@@ -1,39 +1,40 @@
 {
- "id": "pastel-ribbon-hair-clip",
- "name": "Pastel Ribbon Hair Clip",
- "category": "characters-accessories",
- "style": "cute pastel",
- "description": "Ein kleines pastellfarbenes Haarclip in Schleifenform mit einer zentralen Perle.",
- "tags": [
-  "accessory",
-  "hair",
-  "pastel"
- ],
- "poly_budget": 3000,
- "size_m": [
-  0.08,
-  0.05,
-  0.06
- ],
- "materials": [
-  {
-   "name": "pastel_plastic",
-   "color": "#a8d0e6",
-   "roughness": 0.4,
-   "metallic": 0,
-   "texture_prompt": "seamless tileable smooth pastel plastic texture"
-  },
-  {
-   "name": "pearl",
-   "color": "#f8f8ff",
-   "roughness": 0.1,
-   "metallic": 0.5,
-   "texture_prompt": "seamless tileable pearl iridescent texture"
-  }
- ],
- "image_prompt": "A small pastel ribbon hair clip shaped like a bow with a central pearl, soft studio lighting, neutral background, cute pastel style.",
- "trellis_prompt": "cute pastel ribbon hair clip with pearl center",
- "build_notes": "The clip body is a flattened box 0.08x0.04x0.01 m. Two mirrored curved boxes form the bow loops on each side. A small torus sits at the center as the knot. A tiny sphere on top of the torus acts as the pearl. Two thin cylinders serve as the hinge pins. All components are centered on the same axis.",
- "created": "2026-12-15T07:23:20Z",
- "attempts": 0
+  "id": "pastel-ribbon-hair-clip",
+  "name": "Pastel Ribbon Hair Clip",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Ein kleines pastellfarbenes Haarclip in Schleifenform mit einer zentralen Perle.",
+  "tags": [
+    "accessory",
+    "hair",
+    "pastel"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.08,
+    0.05,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#a8d0e6",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth pastel plastic texture"
+    },
+    {
+      "name": "pearl",
+      "color": "#f8f8ff",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable pearl iridescent texture"
+    }
+  ],
+  "image_prompt": "A small pastel ribbon hair clip shaped like a bow with a central pearl, soft studio lighting, neutral background, cute pastel style.",
+  "trellis_prompt": "cute pastel ribbon hair clip with pearl center",
+  "build_notes": "The clip body is a flattened box 0.08x0.04x0.01 m. Two mirrored curved boxes form the bow loops on each side. A small torus sits at the center as the knot. A tiny sphere on top of the torus acts as the pearl. Two thin cylinders serve as the hinge pins. All components are centered on the same axis.",
+  "created": "2026-12-15T07:23:20Z",
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }

@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized cargo sled with wooden deck and metal runners",
   "build_notes": "Create a long rectangular base box for the deck. Add two curved runner shapes using tapered cylinders or bent boxes at the bottom. Build a low cargo container box on the deck. Attach a tow hook cylinder at front. Place a small control console box with lever cylinders at rear. Add an antenna thin cylinder on console. Put two lantern boxes on sides. Include reinforcing strut boxes between deck and runners.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }
