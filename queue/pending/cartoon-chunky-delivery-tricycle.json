@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-delivery-tricycle",
+  "name": "Cartoon Chunky Delivery Tricycle",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein buntes Lieferdreirad mit kastenförmigem Rahmen, drei dicken Rädern, Laderaum, Lenker, Sitz, Pedalen, Glocke und Korb.",
+  "tags": [
+    "tricycle",
+    "delivery",
+    "cartoon",
+    "vehicle"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    1.2,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "metal_bright",
+      "color": "#1e90ff",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable bright painted metal with subtle gloss, top-down view"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#111111",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tire tread pattern, top-down view"
+    },
+    {
+      "name": "wood_cargo",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wood plank texture, top-down view"
+    }
+  ],
+  "image_prompt": "Cartoon chunky delivery tricycle isolated, exaggerated proportions, vivid blue frame, black tires, wooden cargo box",
+  "trellis_prompt": "cartoon chunky delivery tricycle bright metal rubber wood",
+  "build_notes": "Main frame is a rectangular box. Front fork is a box with a cylindrical steering column. Handlebars are two short cylinders. Three wheels are thick cylinders with tire material. Cargo box is a larger box at rear. Seat is a flat box. Pedal cranks are thin cylinders attached to front axle. Bell is a small sphere on handlebar. Front basket is a box with open top.",
+  "created": "2026-12-15T22:19:28Z",
+  "attempts": 0
+}

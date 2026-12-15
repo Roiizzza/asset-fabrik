@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-burger-stack",
+  "name": "Cartoon Chunky Burger Stack",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Burger aus klaren geometrischen Schichten: Brötchen, Patty, Käse, Salat, Tomate, Zwiebelring, Gurke und Sesamkörner.",
+  "tags": [
+    "burger",
+    "cartoon",
+    "food",
+    "stack"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.2,
+    0.2,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "bread",
+      "color": "#d9a86b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft bread texture with subtle pores, top-down view"
+    },
+    {
+      "name": "meat",
+      "color": "#5b2a1a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cooked meat texture with fine grain, top-down view"
+    },
+    {
+      "name": "toppings",
+      "color": "#6ab04c",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fresh vegetable texture mixing lettuce, tomato, onion, pickle, top-down view"
+    }
+  ],
+  "image_prompt": "Cartoon chunky burger stack isolated on neutral background, bright colors, exaggerated proportions, high detail",
+  "trellis_prompt": "cartoon chunky burger stack with bun patty cheese lettuce tomato",
+  "build_notes": "Base bun is a flattened cylinder. Top bun mirrors it. Patty is a thick cylinder. Cheese is a thin box covering patty. Lettuce is a wavy thin box. Tomato slice is a thin cylinder. Onion ring is a torus. Pickles are small boxes. Sesame seeds are tiny cylinders scattered on top bun.",
+  "created": "2026-12-15T22:19:28Z",
+  "attempts": 0
+}

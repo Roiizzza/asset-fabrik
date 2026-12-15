@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-hard-surface-drone-charging-station",
+  "name": "Sci-Fi Hard Surface Drone Charging Station",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine modulare Ladestation für Drohnen mit quadratischem Sockel, vier ausfahrbaren Ladearmen, zentralem Antennenkegel, Statusanzeigen und Kabelspulen.",
+  "tags": [
+    "drone",
+    "charging",
+    "station",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.5,
+    1.5,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#2b2b2b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark metal panel with subtle scratches, top-down view"
+    },
+    {
+      "name": "glow_panel",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0.8
+    },
+    {
+      "name": "cable_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber cable sheath texture, top-down view"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface drone charging station isolated, angular geometry, glowing blue panels, metallic finish",
+  "trellis_prompt": "sci-fi hard surface drone charging station with arms antenna panels",
+  "build_notes": "Base is a large box. Four charging arms are long cylinders attached at mid-height, each ending in a conical connector. Central antenna is a tall cone on a cylindrical mount. Status display is a thin box with emissive material. Cable spools are cylinders with wrapped torus bands. Cooling vents are rows of thin boxes. Mounting bolts are small cylinders on corners.",
+  "created": "2026-12-15T22:19:28Z",
+  "attempts": 0
+}
