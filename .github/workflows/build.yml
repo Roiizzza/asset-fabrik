@@ -32,7 +32,7 @@ jobs:
           cache: pip
       - run: pip install pyyaml
       - id: plan
-        run: python pipeline/plan_matrix.py ${{ inputs.max_assets && format('--max {0}', inputs.max_assets) || '' }}
+        run: python pipeline/plan_matrix.py --worker 0 --workers ${{ secrets.NVIDIA_API_KEY_2 != '' && '2' || '1' }} ${{ inputs.max_assets && format('--max {0}', inputs.max_assets) || '' }}
 
   # ---------------------------------------------- parallele Asset-Jobs --
   build:
@@ -144,7 +144,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - id: next
-        run: python pipeline/next_step.py
+        run: python pipeline/next_step.py --worker 0 --workers ${{ secrets.NVIDIA_API_KEY_2 != '' && '2' || '1' }}
       - name: Naechsten Lauf starten
         if: steps.next.outputs.next != 'none'
         env:

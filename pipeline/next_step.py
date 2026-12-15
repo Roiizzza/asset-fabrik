@@ -9,13 +9,14 @@ Regeln:
 """
 from __future__ import annotations
 
+import argparse
 import os
 from datetime import datetime, timedelta, timezone
 
-from common import assets_created_today, cfg, load_catalog, pending_specs
+from common import assets_created_today, cfg, load_catalog, pending_specs, worker_of
 
 
-def decide() -> str:
+def decide(worker: int = 0, workers: int = 1) -> str:
     conf = cfg()
     b = conf["build"]
     if assets_created_today() >= b["max_assets_per_day"]:
@@ -24,7 +25,9 @@ def decide() -> str:
     if not any(a["created"] >= since for a in load_catalog().get("assets", [])):
         return "none"
     pending = pending_specs()
-    ready = [s for s in pending if s.get("attempts", 0) < b["queue_attempts"]]
+    ready = [s for s in pending if s.get("attempts", 0) < b["queue_attempts"] and worker_of(s["id"], workers) == worker]
+    if worker >= workers:
+        return "none"
     if ready:
         return "build"
     if len(pending) < conf["ideas"]["max_queue"]:
@@ -33,7 +36,11 @@ def decide() -> str:
 
 
 if __name__ == "__main__":
-    nxt = decide()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--worker", type=int, default=0)
+    ap.add_argument("--workers", type=int, default=1)
+    a = ap.parse_args()
+    nxt = decide(a.worker, a.workers)
     print(f"Naechster Schritt: {nxt}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

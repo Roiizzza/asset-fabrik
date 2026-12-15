@@ -152,3 +152,9 @@ def validate_spec(raw: dict, conf: dict) -> dict:
         "build_notes": str(raw.get("build_notes", ""))[:1200],
     }
     return spec
+
+
+def worker_of(spec_id: str, workers: int) -> int:
+    """Stabile Zuteilung einer Idee zu einem Build-Worker (0 = Schluessel 1, 1 = Schluessel 2). Verhindert Doppelarbeit."""
+    import hashlib
+    return int(hashlib.sha1(spec_id.encode()).hexdigest(), 16) % max(workers, 1)

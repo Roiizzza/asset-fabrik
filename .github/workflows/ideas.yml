@@ -48,7 +48,9 @@ jobs:
       - name: Build-Workflow anstossen
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run build.yml
+        run: |
+          gh workflow run build.yml
+          gh workflow run build-b.yml || true     # Worker B (zweiter Schluessel), tut ohne Schluessel nichts
 
       - name: Fehler melden
         if: failure()
