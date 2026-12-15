@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade prize cabinet neon glass shelves ticket dispenser",
   "build_notes": "The main carcass is a large hollow box. The glass front is a thin scaled box fitting the frame. Neon trim uses torus primitives bent along the vertical edges. Three internal shelves are thin boxes spanning the width. The ticket dispenser is a box protrusion at mid-height with a thin slot. The coin slot is a horizontal cylinder on the side. Speaker grilles are boxes with boolean-subtracted cylinder arrays (simulated by thin boxes). The top marquee is a box with a cylindrical speaker on each side.",
   "created": "2026-12-15T21:38:23Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

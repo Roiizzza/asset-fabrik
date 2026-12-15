@@ -44,5 +44,6 @@
   "trellis_prompt": "cute pastel bento box pink plastic food compartments low poly",
   "build_notes": "The main container is a hollow box with thick walls. The lid is a slightly larger box with a torus handle on top. Internal divider walls are thin boxes creating four compartments. Rice is a flattened sphere textured. Salmon slice is a thin rounded box. Tamago is a small rectangular block. Broccoli uses a cone base with small spheres. Umeboshi is a small sphere.",
   "created": "2026-12-15T21:38:23Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
