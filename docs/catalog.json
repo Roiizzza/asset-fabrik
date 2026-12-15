@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-15T21:21:11Z",
-  "count": 90,
+  "generated": "2026-12-15T21:34:40Z",
+  "count": 91,
   "categories": {
     "props": 9,
+    "furniture": 8,
     "characters-accessories": 8,
     "nature": 8,
     "tools": 8,
@@ -12,14 +13,68 @@
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
-    "vehicles": 7,
-    "furniture": 7
+    "vehicles": 7
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-royal-throne",
+      "name": "Cartoon Chunky Royal Throne",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter, klobiger Thron mit hohen Lehnen, Armlehnen und stilisierten Verzierungen, ganz im Cartoon-Look.",
+      "tags": [
+        "cartoon",
+        "chunky",
+        "throne",
+        "furniture"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.795,
+        1.997,
+        2.0
+      ],
+      "created": "2026-12-15T21:34:25Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "velvet",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-royal-throne/model.glb",
+        "preview": "assets/cartoon-chunky-royal-throne/preview.webp",
+        "fbx": "assets/cartoon-chunky-royal-throne/model.fbx",
+        "concept": "assets/cartoon-chunky-royal-throne/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1137180,
+        "model.fbx": 1946620
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein klobiger Thron mit hoher Rückenlehne und goldenen Akzenten, aber die Proportionen wirken gestreckt und einige Details wie die Eckkugeln sind falsch gefärbt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-cat-ear-headband",
       "name": "Cute Pastel Cat Ear Headband",

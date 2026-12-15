@@ -1,0 +1,194 @@
+{
+  "id": "cartoon-chunky-royal-throne",
+  "name": "Cartoon Chunky Royal Throne",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, klobiger Thron mit hohen Lehnen, Armlehnen und stilisierten Verzierungen, ganz im Cartoon-Look.",
+  "tags": [
+    "cartoon",
+    "chunky",
+    "throne",
+    "furniture"
+  ],
+  "size_m": [
+    1.2,
+    1.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#7D3C98",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carved wood texture, top-down"
+    },
+    {
+      "name": "velvet",
+      "color": "#8E44AD",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable velvet fabric texture, top-down"
+    },
+    {
+      "name": "gold",
+      "color": "#D4AF37",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold filigree texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T21:34:25Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12272,
+  "dims": [
+    1.795,
+    1.997,
+    2.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein klobiger Thron mit hoher Rückenlehne und goldenen Akzenten, aber die Proportionen wirken gestreckt und einige Details wie die Eckkugeln sind falsch gefärbt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfarbiger, glatter Sessel in Beige ohne die charakteristischen goldenen Verzierungen, violetten Samtpolsterungen und Kugelfuesse des Referenzthrons.",
+      "geometry_problems": [
+        "Rueckenlehne: Fehlende goldene Voluten und Eckkugeln am oberen Abschluss hinzufügen, wie in der Referenz oben auf der Lehne (ca. 0.15 m hoch).",
+        "Armlehnen: Fehlende goldene runde Kappen an den Außenseiten der Armlehnenenden hinzufügen (ca. 0.08 m Durchmesser).",
+        "Unterrahmen: Fehlenden goldenen Sockelrahmen und 4 goldene Kugelfuesse an den Sockel-Ecken hinzufügen (Kugeln ca. 0.1 m Durchmesser).",
+        "Seitenwangen: Fehlende violette Holzplatten unter den Armlehnen seitlich hinzufügen (ca. 0.05 m dick)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein klobiger Thron mit hoher Rückenlehne und goldenen Akzenten, aber die Proportionen wirken gestreckt und einige Details wie die Eckkugeln sind falsch gefärbt.",
+      "geometry_problems": [
+        "Eckkugeln an der oberen Lehnenumrahmung: Ersetze die vier weißen Kugeln durch goldene Kugeln (#D4AF37) und platziere sie exakt an den vier oberen Ecken der Lehneninfassung.",
+        "Seitenwangen: Entferne die goldenen Kreuzstreben und reduziere die Fläche auf eine einfache violette Holzplatte ohne zusätzliche Ornamente.",
+        "Rückenlehne: Verringere die Höhe um ca. 0.3 m und erhöhe die Breite um ca. 0.2 m, um die gebogene Schalenform der Referenz statt des hohen Käfig-Profils zu treffen.",
+        "Armlehnen-Kappen: Verkleinere die goldenen runden Scheiben an den Armlehnenenden um ca. 0.1 m im Durchmesser und setze sie bündiger an den Enden an."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein klobiger, blockiger Thron mit goldener Einfassung, dem die charakteristischen gerollten Armlehnen, goldenen Eckkugeln, Kugelfuße und violetten Samtpolyster fehlen.",
+      "geometry_problems": [
+        "Armlehnen als dicke, gerollte Zylinder (ca. 0,2 m Durchmesser) seitlich links und rechts ausbilden und von den Seitenwangen trennen.",
+        "Vier goldene Kugeln (Durchmesser ca. 0,1 m) an den oberen Ecken der Rueckenlehnen-Einfassung hinzufuegen.",
+        "Goldene runde Scheiben (Durchmesser ca. 0,15 m) als Kappen an den aeusseren Enden der Armlehnen anbringen.",
+        "Vier goldene Kugelfuesse (Durchmesser ca. 0,12 m) an den Ecken des Unterrahmens positionieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein überladener Thron mit zahlreichen schwebenden und falsch platzierten goldenen Kugeln, der die klare Cartoon-Silhouette und die spezifischen Zierelemente der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Schwebende goldene Kugeln in der 3/4- und Seitenansicht entfernen, die keinen Kontakt zum Thron haben.",
+        "Überzählige goldene Kugeln an den Seiten und der Rückenlehne entfernen, sodass nur die vier Eckkugeln an den oberen Ecken der Lehnenfassung verbleiben.",
+        "Armlehnen zu glatten, gerollten Zylindern umarbeiten und die goldenen Endkappen bündig an den Außenseiten platzieren.",
+        "Sitzkissen zu einer flachen, rechteckigen Polsterung ebnen und die unregelmäßige Sitzfläche glätten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedriger, blobby lila Sessel mit goldenen Kugeln, der die hohe chunky Thron-Silhouette und die getrennten Bauteile nicht erreicht.",
+      "geometry_problems": [
+        "Rueckenlehne: Erhoehen und als gebogene Schale formen, aktuell zu niedrig und rundlich (Ziel ca. 1.6 m Hoehe statt ca. 0.8 m).",
+        "Armlehnen: Als separate dicke gerollte Zylinder an den Seiten modellieren, aktuell verschmolzene Klumpen ohne klare Zylinderform.",
+        "Oberer Abschluss: Muschelfoermiges Gold-Zierstuck mit Voluten oben auf der Rueckenlehne hinzufuegen, fehlt komplett.",
+        "Sitzkissen und Seitenwangen: Als separate rechteckige Polster und Platten ausarbeiten, aktuell in den blobby Korpus verschmolzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1137180,
+    "model.fbx": 1946620
+  }
+}
