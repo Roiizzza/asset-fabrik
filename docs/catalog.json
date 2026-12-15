@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-15T06:41:42Z",
-  "count": 76,
+  "generated": "2026-12-15T07:21:06Z",
+  "count": 77,
   "categories": {
+    "vehicles": 7,
     "tools": 7,
     "furniture": 7,
     "props": 7,
@@ -10,7 +11,6 @@
     "food": 6,
     "architecture": 6,
     "decoration": 6,
-    "vehicles": 6,
     "sci-fi": 6,
     "nature": 6,
     "weapons": 6
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-forklift",
+      "name": "Low-Poly Stylized Forklift",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "description": "Ein kompakter Gabelstapler mit kastenförmigem Chassis, aus Zylindern gebautem Mast und dünnen Box-Gabeln.",
+      "tags": [
+        "forklift",
+        "vehicle",
+        "lowpoly",
+        "industrial"
+      ],
+      "tris": 2892,
+      "dims": [
+        1.03,
+        3.0,
+        2.435
+      ],
+      "created": "2026-12-15T07:20:47Z",
+      "method": "script",
+      "materials": [
+        "chassis",
+        "mast"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-forklift/model.glb",
+        "preview": "assets/low-poly-stylized-forklift/preview.webp",
+        "script": "assets/low-poly-stylized-forklift/script.py",
+        "fbx": "assets/low-poly-stylized-forklift/model.fbx",
+        "concept": "assets/low-poly-stylized-forklift/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 200676,
+        "model.fbx": 272236
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger gelber Low-Poly-Gabelstapler mit zu kurzen Gabeln, fehlendem grünen Sitz und zu dünnem, falsch platziertem Mast, der nur grob an die Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-hand-drill",
       "name": "Low-Poly Stylized Hand Drill",
