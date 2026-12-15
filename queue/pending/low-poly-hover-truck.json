@@ -1,0 +1,45 @@
+{
+  "id": "low-poly-hover-truck",
+  "name": "Low-Poly Hover Truck",
+  "category": "vehicles",
+  "style": "low-poly stylized",
+  "description": "Ein schwebender Liefertruck mit kastenförmiger Kabine, flachem Ladeboden und vier runden Antigrav-Pads.",
+  "tags": [
+    "vehicle",
+    "hover",
+    "low-poly"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    3.0,
+    1.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "metal_body",
+      "color": "#7a7a7a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed steel texture, top-down"
+    },
+    {
+      "name": "glass_cabin",
+      "color": "#a0d0ff",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "rubber_pads",
+      "color": "#333333",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber mat texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized hover truck, boxy cabin, flat cargo bed, four glowing anti-gravity pads, neutral gray background, isometric view",
+  "trellis_prompt": "low-poly stylized hover truck with anti-gravity pads",
+  "build_notes": "Create a rectangular box for the chassis. Add a smaller box on top for the cabin. Attach four flat cylinders underneath as anti-gravity pads. Build a flat box at the rear for the cargo bed. Add a thin box at the front for a grill and two small boxes for rear lights. Place a thin cylinder on the roof as an antenna. Add two small boxes on the sides for mirrors.",
+  "created": "2026-12-15T03:50:57Z",
+  "attempts": 0
+}

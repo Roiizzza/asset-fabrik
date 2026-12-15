@@ -1,0 +1,45 @@
+{
+  "id": "chunky-adjustable-wrench",
+  "name": "Chunky Adjustable Wrench",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Schraubenschlüssel mit breitem Griff, verstellbarem Maul, sichtbarer Stellschraube und groben Rillen für besseren Halt.",
+  "tags": [
+    "tool",
+    "wrench",
+    "cartoon"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.05,
+    0.05,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "steel_body",
+      "color": "#999999",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless brushed steel texture, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#222222",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber grip texture, top-down"
+    },
+    {
+      "name": "paint_highlight",
+      "color": "#ff4444",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "cartoon chunky adjustable wrench, thick handle, wide movable jaw, visible adjustment screw, red accent, simple shading, neutral background",
+  "trellis_prompt": "cartoon chunky adjustable wrench with thick handle and movable jaw",
+  "build_notes": "Create a long thick box for the handle. At one end attach a wider box forming the fixed jaw. Add a second box that can slide, connected by a thin cylinder acting as the adjustment screw. Place a small cylinder as a pivot pin between the jaws. Add several thin boxes along the handle for grip ridges. Put a small box near the jaw for a measurement scale. Finish with a tiny box as a hook on the opposite end of the handle.",
+  "created": "2026-12-15T03:50:57Z",
+  "attempts": 0
+}

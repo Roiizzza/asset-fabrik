@@ -1,0 +1,46 @@
+{
+  "id": "low-poly-windmill",
+  "name": "Low-Poly Windmill",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein quadratischer Steinfundament trägt einen zylindrischen Turm mit kegelförmigem Dach und vier flachen Rotorflügeln.",
+  "tags": [
+    "architecture",
+    "windmill",
+    "low-poly"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    4.0,
+    4.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "stone_base",
+      "color": "#888888",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless rough stone texture, top-down"
+    },
+    {
+      "name": "wood_tower",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless wood planks texture, top-down"
+    },
+    {
+      "name": "metal_blades",
+      "color": "#555555",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed metal texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized windmill, square stone base, cylindrical wooden tower, conical roof, four flat blades, bright daylight, neutral background",
+  "trellis_prompt": "low-poly stylized windmill with stone base and wooden tower",
+  "build_notes": "Start with a large square box for the stone foundation. Stack a tall cylinder on top for the tower. Place a cone on the cylinder as the roof. Attach a small cylinder at the roof peak as the hub. Create four long thin boxes radiating from the hub for the blades. Add a ladder using thin boxes on one side of the tower. Insert a rectangular box for a door and several small boxes for windows.",
+  "created": "2026-12-15T03:50:57Z",
+  "attempts": 0
+}
