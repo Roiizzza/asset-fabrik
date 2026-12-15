@@ -1,7 +1,9 @@
 {
-  "generated": "2026-12-15T05:08:33Z",
-  "count": 69,
+  "generated": "2026-12-15T05:37:51Z",
+  "count": 71,
   "categories": {
+    "tools": 6,
+    "food": 6,
     "architecture": 6,
     "decoration": 6,
     "vehicles": 6,
@@ -11,8 +13,6 @@
     "furniture": 6,
     "nature": 6,
     "weapons": 6,
-    "food": 5,
-    "tools": 5,
     "characters-accessories": 5
   },
   "license": {
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "chunky-adjustable-wrench",
+      "name": "Chunky Adjustable Wrench",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein massiver Schraubenschlüssel mit breitem Griff, verstellbarem Maul, sichtbarer Stellschraube und groben Rillen für besseren Halt.",
+      "tags": [
+        "tool",
+        "wrench",
+        "cartoon"
+      ],
+      "tris": 3000,
+      "dims": [
+        0.11,
+        0.123,
+        0.3
+      ],
+      "created": "2026-12-15T05:37:38Z",
+      "method": "script",
+      "materials": [
+        "steel_body",
+        "rubber_grip",
+        "paint_highlight"
+      ],
+      "files": {
+        "glb": "assets/chunky-adjustable-wrench/model.glb",
+        "preview": "assets/chunky-adjustable-wrench/preview.webp",
+        "script": "assets/chunky-adjustable-wrench/script.py",
+        "fbx": "assets/chunky-adjustable-wrench/model.fbx",
+        "concept": "assets/chunky-adjustable-wrench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 134000,
+        "model.fbx": 266460
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein zu langer und zu schlanker, blockiger Schraubenschlüssel in Hellgrau mit roten Akzenten, der die massige Diagonale der Referenz nicht trifft.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-nutrient-bar",
+      "name": "Sci-Fi Nutrient Bar",
+      "category": "food",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter Nährstoffriegel in glänzender Polymerhülle, versiegelt mit Folie, bedrucktem Etikett und kleinen Griffrillen.",
+      "tags": [
+        "food",
+        "nutrient",
+        "sci-fi"
+      ],
+      "tris": 3340,
+      "dims": [
+        0.022,
+        0.022,
+        0.05
+      ],
+      "created": "2026-12-15T05:34:18Z",
+      "method": "script",
+      "materials": [
+        "polymer_shell",
+        "foil_wrapper",
+        "label_print"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-nutrient-bar/model.glb",
+        "preview": "assets/sci-fi-nutrient-bar/preview.webp",
+        "script": "assets/sci-fi-nutrient-bar/script.py",
+        "fbx": "assets/sci-fi-nutrient-bar/model.fbx",
+        "concept": "assets/sci-fi-nutrient-bar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 196256,
+        "model.fbx": 481116
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zu kurzer und zu breiter Nährstoffriegel mit silbernen Endkappen und zentralem Etikett, der die charakteristische schlanke Silhouette und Griffrillen der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-windmill",
       "name": "Low-Poly Windmill",

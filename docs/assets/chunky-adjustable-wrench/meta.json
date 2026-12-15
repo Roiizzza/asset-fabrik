@@ -1,0 +1,171 @@
+{
+  "id": "chunky-adjustable-wrench",
+  "name": "Chunky Adjustable Wrench",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Schraubenschlüssel mit breitem Griff, verstellbarem Maul, sichtbarer Stellschraube und groben Rillen für besseren Halt.",
+  "tags": [
+    "tool",
+    "wrench",
+    "cartoon"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "steel_body",
+      "color": "#9c6055",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless brushed steel texture, gray metallic, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#b0b8c0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber grip texture, light gray, top-down"
+    },
+    {
+      "name": "paint_highlight",
+      "color": "#d86e5e",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T05:37:38Z",
+  "method": "script",
+  "tris": 3000,
+  "verts": 1540,
+  "dims": [
+    0.11,
+    0.123,
+    0.3
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein zu langer und zu schlanker, blockiger Schraubenschlüssel in Hellgrau mit roten Akzenten, der die massige Diagonale der Referenz nicht trifft.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 1,
+      "looks_like": "Ein kupferfarbener vertikaler Zylinder mit Kopfaufsatz, der keinerlei Ähnlichkeit mit einem Schraubenschlüssel aufweist.",
+      "geometry_problems": [
+        "Griffkörper: Ersetze den vertikalen Zylinder durch einen breiten, diagonal ausgerichteten, abgerundeten Quader (ca. 0.3m lang, 0.05m breit), positioniert unten links.",
+        "Kopf: Ersetze den aktuellen Kopfaufsatz durch zwei klobige graue Backen mit verstellbarer Spalte, positioniert oben rechts.",
+        "Stellhebel: Füge einen kleinen roten Zylinder seitlich am Kopfansatz hinzu.",
+        "Zahnräder: Füge sichtbare kupferfarbene Zahnräder in die Kopf- und Grifföffnung ein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein kupferfarbener Schraubenschlüssel in grober Schlüsselform, aber ohne die charakteristische graue Färbung, rote Akzente und chunky Proportionen der Referenz.",
+      "geometry_problems": [
+        "Griffkörper: Zu dünn und zu lang; breiter und kürzer gestalten, um chunky Proportionen zur Referenz herzustellen.",
+        "Kopf: Zu hoch und schmal; massiver und breiter gestalten, Backen nach außen verbreitern.",
+        "Griffkörper: Rechteckige Griffmulde fehlt; mittig eine rechteckige Vertiefung einfügen.",
+        "Griffende: Sechseckige Öffnung mit Zahnrädern fehlt; am unteren Ende eine sechseckige Öffnung mit sichtbaren Zahnrädern hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 3,
+      "looks_like": "Ein vertikal gestapelter, blockiger Schraubenschlüssel ohne klare diagonale Silhouette und fehlende Materialunterschiede.",
+      "geometry_problems": [
+        "Griffkörper: Vom vertikalen Blockstapel in einen diagonal ausgerichteten, abgerundeten Quader umformen (ca. 0.25 m lang, 0.05 m breit, 0.05 m dick), von unten links nach oben rechts.",
+        "Kopf: Den Kopfblock in zwei klobige Backen mit verstellbarer Spalte und roter Kappe umgestalten (Kopfbreite ca. 0.05 m, Höhe ca. 0.08 m, oben rechts positioniert).",
+        "Zahnräder: Kupferfarbene Zahnrad-Zylinder als sichtbare Innenverzahnung in Kopf- und Grifföffnung hinzufügen (Durchmesser ca. 0.01 m).",
+        "Griffmulde: Rechteckige Vertiefung im Griffkörper als Haltemulde ausgearbeiten (Tiefe ca. 0.005 m, mittig im Griff)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Ein zu langer und zu schlanker, blockiger Schraubenschlüssel in Hellgrau mit roten Akzenten, der die massige Diagonale der Referenz nicht trifft.",
+      "geometry_problems": [
+        "griff_koerper: Verkürze den Griff, mache ihn breiter und dicker und runde alle Kanten stark ab, um die massige, cartoon-chunky Form der Referenz zu treffen.",
+        "kopf: Vergrößere den Kopf und die Backen, damit sie im richtigen chunky Verhältnis zum Griff stehen.",
+        "untere_griff_oeffnung: Füge am Griffende klare sichtbare sechseckige Zahnrad-Zahnstände hinzu, wie in der Referenz zu sehen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 134000,
+    "model.fbx": 266460
+  }
+}
