@@ -1,0 +1,159 @@
+{
+  "id": "low-poly-stylized-fuel-drum",
+  "name": "Low-Poly Stylized Fuel Drum",
+  "category": "containers",
+  "style": "post-apocalyptic",
+  "description": "Ein verwitterter Stahl-Fass mit verschraubtem Deckel, Seitengriffen, Entlüftung und verblassten Warnstreifen.",
+  "tags": [
+    "drum",
+    "fuel",
+    "container",
+    "postapoc",
+    "industrial"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "color": "#8B4513",
+      "roughness": 0.9,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable rusted steel metal surface with pitted rust, faded diagonal yellow-black hazard stripe decals, peeling paint, post-apocalyptic weathered texture"
+    },
+    {
+      "name": "lid_handles",
+      "color": "#4E342E",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark brushed steel metal, dark rusted scratched surface, low-poly stylized"
+    }
+  ],
+  "created": "2026-12-15T05:56:34Z",
+  "method": "script",
+  "tris": 1964,
+  "verts": 1012,
+  "dims": [
+    0.999,
+    0.666,
+    0.92
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rostiges Low-Poly-Fass mit klobigen rechteckigen Seitengriffen statt Drahtschlaufen und ohne die charakteristischen gelb-schwarzen Warnstreifen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 3,
+      "looks_like": "Ein rostiger Low-Poly-Zylinder mit fehlenden seitlichen Griften, falschem oberen Bügel, seitlichen Stacheln und ohne Warnstreifen oder Verstärkungsrippen.",
+      "geometry_problems": [
+        "Body: Entferne alle seitlich und unten herausragenden Stäbchen/Spieße; füge drei horizontale Verstärkungsrippen (je ca. 0.02 m tief) in gleichen Abständen über die 0.9 m Höhe hinzu und befestige zwei seitliche Drahtschlaufen-Griffe (Durchmesser ca. 0.15 m) an Ösen in mittlerer Höhe (ca. 0.45 m) link",
+        "Deckel: Entferne den oberen Bügelgriff und den zentralen langen Stift; forme eine flache Kreisplatte (Durchmesser ca. 0.55 m) mit kleiner zentraler Einfüllöffnung (ca. 0.05 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein rostiges Zylinderfass mit falschem Sockel und klobigen seitlichen Grifffen, ohne Warnstreifen.",
+      "geometry_problems": [
+        "Entferne die schwarze quadratische Sockelplatte unter dem Body (ca. 0.05 m hoch, nicht in der Referenz vorhanden).",
+        "Ersetze die beiden seitlichen rechteckigen Griffe (je ca. 0.15 m lang) durch Drahtschlaufen/Bügelgriffe in mittlerer Höhe, an Ösen befestigt.",
+        "Glätte den Zylinderkörper (Breite 0.6 m, Höhe 0.9 m) und entferne die sichtbaren Segmentnähte oder forme sie zu drei flachen Verstärkungsrippen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein rostiges Low-Poly-Fass mit klobigen rechteckigen Seitengriffen statt Drahtschlaufen und ohne gelb-schwarze Warnstreifen.",
+      "geometry_problems": [
+        "Griffe: Ersetze die flachen rechteckigen Seitenplatten durch dünne Drahtschlaufen (ca. 0.05 m Stärke) an seitlichen Ösen, mittig auf Body-Höhe, statt als 0.1 m breite Blöcke am Body."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein rostiges Low-Poly-Fass mit klobigen rechteckigen Seitengriffen statt Drahtschlaufen und ohne die charakteristischen gelb-schwarzen Warnstreifen.",
+      "geometry_problems": [
+        "Griffe: Ersetze die massiven rechteckigen seitlichen Platten durch offene Drahtschlaufen an Ösen, links und rechts in mittlerer Höhe, Schlaufendurchmesser ca. 0.05 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 192828,
+    "model.fbx": 896364
+  }
+}

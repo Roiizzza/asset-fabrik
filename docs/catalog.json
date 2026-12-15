@@ -1,25 +1,302 @@
 {
-  "generated": "2026-12-15T05:37:51Z",
-  "count": 71,
+  "generated": "2026-12-15T06:41:42Z",
+  "count": 76,
   "categories": {
-    "tools": 6,
+    "tools": 7,
+    "furniture": 7,
+    "props": 7,
+    "containers": 7,
+    "characters-accessories": 6,
     "food": 6,
     "architecture": 6,
     "decoration": 6,
     "vehicles": 6,
-    "props": 6,
-    "containers": 6,
     "sci-fi": 6,
-    "furniture": 6,
     "nature": 6,
-    "weapons": 6,
-    "characters-accessories": 5
+    "weapons": 6
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-hand-drill",
+      "name": "Low-Poly Stylized Hand Drill",
+      "category": "tools",
+      "style": "low-poly stylized",
+      "description": "Ein kantiger Akku-Bohrer mit zylindrischem Bohrfutter, Abzug, Akkupack und Lüftungsschlitzen.",
+      "tags": [
+        "drill",
+        "handtool",
+        "lowpoly",
+        "cordless"
+      ],
+      "tris": 1736,
+      "dims": [
+        0.288,
+        0.14,
+        0.219
+      ],
+      "created": "2026-12-15T06:41:16Z",
+      "method": "script",
+      "materials": [
+        "body",
+        "metal_parts"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-hand-drill/model.glb",
+        "preview": "assets/low-poly-stylized-hand-drill/preview.webp",
+        "script": "assets/low-poly-stylized-hand-drill/script.py",
+        "fbx": "assets/low-poly-stylized-hand-drill/model.fbx",
+        "concept": "assets/low-poly-stylized-hand-drill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 96448,
+        "model.fbx": 303644
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer, aber stark stilisierter Akku-Bohrer mit zu rundlichem Griff, fehlendem deutlichen Abzug und einheitlich grauer Oberfläche ohne Texturunterschiede.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-visor",
+      "name": "Retro Arcade Pixel Visor",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "description": "Ein klobiger Neon-Visor mit pixeligen Seiten-Dekoren, der als Kopf-Accessoire getragen wird.",
+      "tags": [
+        "visor",
+        "neon",
+        "pixel",
+        "headwear"
+      ],
+      "tris": 2384,
+      "dims": [
+        0.278,
+        0.156,
+        0.131
+      ],
+      "created": "2026-12-15T06:38:33Z",
+      "method": "script",
+      "materials": [
+        "frame",
+        "lens"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-visor/model.glb",
+        "preview": "assets/retro-arcade-pixel-visor/preview.webp",
+        "script": "assets/retro-arcade-pixel-visor/script.py",
+        "fbx": "assets/retro-arcade-pixel-visor/model.fbx",
+        "concept": "assets/retro-arcade-pixel-visor/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 112224,
+        "model.fbx": 135404
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger magenter Quader mit cyaner Mitte, der grob an einen Visor erinnert, aber abgerundete Ecken, Nasenausschnitt und Retro-Details vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-neon-bench",
+      "name": "Retro Arcade Neon Bench",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Eine schlanke Bank mit leuchtenden Neon-Röhren an den Sitzkanten, getragen von winkelförmigen Metallbeinen.",
+      "tags": [
+        "bench",
+        "neon",
+        "retro",
+        "arcade",
+        "furniture"
+      ],
+      "tris": 1224,
+      "dims": [
+        1.192,
+        0.473,
+        0.443
+      ],
+      "created": "2026-12-15T06:25:14Z",
+      "method": "script",
+      "materials": [
+        "seat",
+        "neon_tubes"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-neon-bench/model.glb",
+        "preview": "assets/retro-arcade-neon-bench/preview.webp",
+        "script": "assets/retro-arcade-neon-bench/script.py",
+        "fbx": "assets/retro-arcade-neon-bench/model.fbx",
+        "concept": "assets/retro-arcade-neon-bench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 53120,
+        "model.fbx": 43132
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine niedrige Bank mit schwarzer Sitzfläche und cyanem Neonstreifen, aber mit zu dicken, schwarzen Beinen und nicht abgerundeten Sitz-Ecken.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-fire-hydrant",
+      "name": "Low-Poly Stylized Fire Hydrant",
+      "category": "props",
+      "style": "low-poly stylized",
+      "description": "Ein kompakter Hydrant aus Boxen und Zylindern, leuchtend rot mit silberner Kappe.",
+      "tags": [
+        "hydrant",
+        "fire",
+        "lowpoly",
+        "street"
+      ],
+      "tris": 956,
+      "dims": [
+        0.446,
+        0.352,
+        1.0
+      ],
+      "created": "2026-12-15T05:58:53Z",
+      "method": "script",
+      "materials": [
+        "body",
+        "cap"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-fire-hydrant/model.glb",
+        "preview": "assets/low-poly-stylized-fire-hydrant/preview.webp",
+        "script": "assets/low-poly-stylized-fire-hydrant/script.py",
+        "fbx": "assets/low-poly-stylized-fire-hydrant/model.fbx",
+        "concept": "assets/low-poly-stylized-fire-hydrant/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 110308,
+        "model.fbx": 267516
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedrigpolygoneller Feuerhydrant in Rot mit silberner Kappe, der die Grundform erfasst, aber an den Seitenauslässen und der Fußbreite Details und Proportionen der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          7,
+          7
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-fuel-drum",
+      "name": "Low-Poly Stylized Fuel Drum",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "description": "Ein verwitterter Stahl-Fass mit verschraubtem Deckel, Seitengriffen, Entlüftung und verblassten Warnstreifen.",
+      "tags": [
+        "drum",
+        "fuel",
+        "container",
+        "postapoc",
+        "industrial"
+      ],
+      "tris": 1964,
+      "dims": [
+        0.999,
+        0.666,
+        0.92
+      ],
+      "created": "2026-12-15T05:56:34Z",
+      "method": "script",
+      "materials": [
+        "body",
+        "lid_handles"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-fuel-drum/model.glb",
+        "preview": "assets/low-poly-stylized-fuel-drum/preview.webp",
+        "script": "assets/low-poly-stylized-fuel-drum/script.py",
+        "fbx": "assets/low-poly-stylized-fuel-drum/model.fbx",
+        "concept": "assets/low-poly-stylized-fuel-drum/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 192828,
+        "model.fbx": 896364
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rostiges Low-Poly-Fass mit klobigen rechteckigen Seitengriffen statt Drahtschlaufen und ohne die charakteristischen gelb-schwarzen Warnstreifen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "chunky-adjustable-wrench",
       "name": "Chunky Adjustable Wrench",

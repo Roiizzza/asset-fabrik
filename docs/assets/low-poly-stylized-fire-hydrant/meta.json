@@ -1,0 +1,159 @@
+{
+  "id": "low-poly-stylized-fire-hydrant",
+  "name": "Low-Poly Stylized Fire Hydrant",
+  "category": "props",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter Hydrant aus Boxen und Zylindern, leuchtend rot mit silberner Kappe.",
+  "tags": [
+    "hydrant",
+    "fire",
+    "lowpoly",
+    "street"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "color": "#E74C3C",
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable red painted metal, subtle rust speckles, low contrast, clean surface"
+    },
+    {
+      "name": "cap",
+      "color": "#B0BEC5",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed stainless steel, top-down"
+    }
+  ],
+  "created": "2026-12-15T05:58:53Z",
+  "method": "script",
+  "tris": 956,
+  "verts": 504,
+  "dims": [
+    0.446,
+    0.352,
+    1.0
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedrigpolygoneller Feuerhydrant in Rot mit silberner Kappe, der die Grundform erfasst, aber an den Seitenauslässen und der Fußbreite Details und Proportionen der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      7,
+      7
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 7,
+      "looks_like": "Ein roter Low-Poly-Feuerhydrant mit silberner Kappe, der grob erkennbar ist, aber falsch geformte Seitenauslässe und einen fehlenden Kragen aufweist.",
+      "geometry_problems": [
+        "Seitenauslässe: Ersetze die aktuellen Stangen mit Endringen durch Zylinder mit zentraler Sechskantmutter, ca. 0.06 m Durchmesser, links und rechts am Schaft.",
+        "Kragen: Füge einen dünnen silbernen Ring zwischen Schaft und Kappe hinzu, ca. 0.02 m hoch."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 8,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 7,
+      "looks_like": "Ein roter Low-Poly-Hydrant mit silberner Kappe, aber die Seitenauslässe sind zu klein und fehlen die Sechskantmuttern.",
+      "geometry_problems": [
+        "Seitenauslässe: Vergrößern und mit Sechskantmutter am Endstück versehen (Referenz: deutlich größer, ca. 0.06 m Durchmesser), derzeit zu klein und glatt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein roter Low-Poly-Hydrant mit silberner Kappe, der die Grundsilhouette trifft, aber wichtige Details wie Sechskantmuttern, Kragen und Kappenspitze vermissen lässt.",
+      "geometry_problems": [
+        "Seitenauslasse links und rechts: Runde Abdeckung mit zentraler Sechskantmutter hinzufügen, Abdeckung ca. 0.08 m Durchmesser, zentral auf den vorhandenen Zylinderstumpf gesetzt.",
+        "Kappe: Kleine Sechskantmutter auf der Kappenspitze hinzufügen, ca. 0.04 m hoch, als Oktogon-Prisma oben auf die Kappe gesetzt.",
+        "Kragen: Duenner silberner Ring zwischen Schaft und Kappe einfügen, ca. 0.02 m hoch, bueendig abschliessend."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 7,
+      "looks_like": "Ein niedrigpolygoneller Feuerhydrant in Rot mit silberner Kappe, der die Grundform erfasst, aber an den Seitenauslässen und der Fußbreite Details und Proportionen der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Seitenauslässe: Die seitlichen Zylinder fehlen die zentrale Sechskantmutter/Flansch-Struktur aus der Referenz; eine kleine Sechskantmutter (ca. 0.02 m) am Ende jedes Auslasses hinzufügen.",
+        "Fuß: Das untere Oktogon-Prisma ist im Vergleich zur Referenz zu schmal; die Breite des Fußes leicht erhöhen, um die Stabilität und die Silhouette (Breite:Höhe ca. 1:2.5) zu verbessern."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 110308,
+    "model.fbx": 267516
+  }
+}

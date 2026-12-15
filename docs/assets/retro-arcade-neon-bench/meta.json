@@ -1,0 +1,165 @@
+{
+  "id": "retro-arcade-neon-bench",
+  "name": "Retro Arcade Neon Bench",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Eine schlanke Bank mit leuchtenden Neon-Röhren an den Sitzkanten, getragen von winkelförmigen Metallbeinen.",
+  "tags": [
+    "bench",
+    "neon",
+    "retro",
+    "arcade",
+    "furniture"
+  ],
+  "size_m": [
+    1.2,
+    0.45,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "seat",
+      "color": "#000000",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark matte plastic with subtle grain, top-down"
+    },
+    {
+      "name": "neon_tubes",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T06:25:14Z",
+  "method": "script",
+  "tris": 1224,
+  "verts": 640,
+  "dims": [
+    1.192,
+    0.473,
+    0.443
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine niedrige Bank mit schwarzer Sitzfläche und cyanem Neonstreifen, aber mit zu dicken, schwarzen Beinen und nicht abgerundeten Sitz-Ecken.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 3,
+      "looks_like": "Eine schwarze Bank mit zwei falsch platzierten vertikalen Neonstäben statt durchgehender Unterkantenbeleuchtung und schwarzen statt grauen Beinen.",
+      "geometry_problems": [
+        "neon_tubes: Ersetze die zwei vertikalen cyan-Stäbe durch eine durchgehende, dünne horizontale Neonröhre unter der gesamten Sitzkante entlang des Sitzumfangs.",
+        "seat: Runde die vier Ecken der Sitzfläche stark ab, damit sie der Referenz mit stark abgerundeten Ecken entspricht.",
+        "legs: Färbe die vier Beine grau-metallisch und neige sie an den Ecken nach außen, statt sie schwarz und gerade zu lassen.",
+        "frame: Entferne die horizontalen Querstreben zwischen den Beinen, sodass nur vier einzelne Eckbeine bleiben."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 6,
+      "looks_like": "Eine niedrige Bank mit schwarzer Sitzfläche und cyanem Neonstreifen, aber mit zu dicken, schwarzen Beinen und nicht abgerundeten Sitz-Ecken.",
+      "geometry_problems": [
+        "Beine: Auf schlanke Rechteckprismen reduzieren, nach außen geneigt, Breite ca. 0.05 m statt aktuell ca. 0.15 m, Höhe an Referenz anpassen.",
+        "Sitz: Ecken stark abrunden (Radius ca. 0.1 m), aktuell zu rechtwinkelig.",
+        "neon_tubes: Durchmesser auf dünnen Streifen reduzieren, ca. 0.02 m, aktuell zu klobig."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Retro-Arcade-Bank mit schwarzem Sitz, cyanem Neonstreifen und vier Beinen, die jedoch keine abgerundeten Sitz-Ecken, keine runde Neonröhre und schwarze statt graue Beine aufweist.",
+      "geometry_problems": [
+        "Sitz: Ecken stark abrunden (Radius ca. 0.06 m), um die rechteckige Sitzfläche mit abgerundeten Ecken der Referenz zu erzeugen.",
+        "Neonröhre: Flache Leiste durch dünnen gebogenen Zylinder-Streifen ersetzen (Durchmesser ca. 0.025 m), der entlang der unteren Sitzkante verläuft.",
+        "Beine: Beine schlanker gestalten (Querschnitt ca. 0.04 x 0.04 m) und grau-metallisch einfärben statt schwarz, nach außen geneigt beibehalten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Eine schwarze Bank mit cyanem Neonstreifen und geneigten Beinen, aber mit zusätzlichen Stützen und nicht stark abgerundeten Ecken.",
+      "geometry_problems": [
+        "Seitliche Ansicht: Entferne die zusätzliche zentrale vertikale Stütze unter der Sitzbank (Referenz hat nur 4 Eckbeine).",
+        "Vorne und hinten: Entferne die horizontale Strebe zwischen den inneren Beinen (nicht in der Referenz vorhanden).",
+        "Sitz: Runde die Ecken deutlich stärker ab (Referenz zeigt stark abgerundete Ecken, nicht rechtwinklige Kanten).",
+        "Neonroehre: Modelle die Neonroehre als duennen, gebogenen Zylinder-Streifen um die gesamte Sitzunterkante, nicht nur als flacher Streifen an Vorder- und Seitenkante."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 53120,
+    "model.fbx": 43132
+  }
+}

@@ -36,5 +36,6 @@
   "trellis_prompt": "low-poly stylized yellow forklift gray steel mast forks",
   "build_notes": "The chassis is a long rectangular box with a raised cabin box at the front. The mast consists of three stacked cylinders of decreasing diameter. Fork arms are two thin elongated boxes attached to the lowest cylinder. Wheels are four flattened cylinders at the chassis corners. A box counterweight sits at the rear. Small box bolts detail the mast joints. A thin torus forms the steering wheel.",
   "created": "2026-12-15T05:41:35Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
