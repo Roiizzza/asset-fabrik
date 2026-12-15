@@ -43,5 +43,6 @@
   "trellis_prompt": "hand-painted fantasy candle chandelier wood iron wax",
   "build_notes": "Central vertical rod is a cylinder. Six arms are angled cylinders ending in conical candle holders. Each holder carries a cylindrical candle with a small cone flame. Decorative beads are spheres along arms. Chain suspension is a series of torus links. Base plate is a flat box with carved details.",
   "created": "2026-12-15T22:19:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
