@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly medieval arrow quiver leather wood metal fittings strap",
   "build_notes": "1. Main tube: a cylinder (height 0.75 m, radius 0.12 m) leather. 2. Wooden spine: a central box running full height inside tube. 3. Top rim: a thin torus (radius 0.13 m) metal. 4. Bottom cap: a flat cone (leather) closing tube. 5. Strap: a torus (major radius 0.25 m) leather attached to side. 6. Buckles: two small boxes on strap ends metal. 7. Arrow slots: twelve thin boxes radiating from spine inside tube. 8. Decorative studs: tiny cylinders on leather surface.",
   "created": "2026-12-15T22:09:29Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
