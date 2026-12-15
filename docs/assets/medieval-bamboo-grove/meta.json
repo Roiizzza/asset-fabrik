@@ -1,0 +1,158 @@
+{
+  "id": "medieval-bamboo-grove",
+  "name": "Medieval Bamboo Grove",
+  "category": "nature",
+  "style": "medieval",
+  "description": "Ein stilisierter mittelalterlicher Bambushain mit segmentierten Stängeln und einfachen Blattbüscheln.",
+  "tags": [
+    "nature",
+    "bamboo",
+    "medieval"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "bamboo_green",
+      "color": "#A6B38C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bamboo stalk texture, olive green, low poly game asset"
+    },
+    {
+      "name": "bamboo_node_brown",
+      "color": "#8B7D6B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bamboo node texture"
+    }
+  ],
+  "created": "2026-12-15T07:59:36Z",
+  "method": "script",
+  "tris": 3222,
+  "verts": 2021,
+  "dims": [
+    1.249,
+    1.137,
+    2.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein stilisierter Bambushain mit vertikalen Stielen, Knotenringen und Blattbüscheln an der Spitze, der der Referenz grob entspricht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 4,
+    "scores": [
+      6,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 8,
+      "details": 7
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein niedrigpolyliner Bambushain auf Basisplatte mit Knoten und Blattspitzen, der von der Referenz durch falsche Farben und zu gleichmäßige Stielhöhen abweicht.",
+      "geometry_problems": [
+        "Basisplatte entfernen, da Referenz keine platte Grundplatte zeigt und Stiele frei stehen sollen.",
+        "Stielhöhen variieren: Höhendifferenz von ca. 0.4 m zwischen kürzestem und längstem Stiel herstellen, statt aktuell fast identisch."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Das Modell wirkt wie eine Gruppe von fünf bis sechs zu dicken, hellgrauen Säulen mit spitzen Kronen auf einer Plattform, nicht wie ein dichter olivgrüner Bambushain.",
+      "geometry_problems": [
+        "Stiele: Anzahl erhöhen von ca. 5-6 auf 12-15 vertikale Zylinder, dichter gedrängt und mit leicht unterschiedlichen Höhen.",
+        "Stiele: Durchmesser deutlich reduzieren, da sie im Verhältnis zur Referenz zu massiv wirken.",
+        "Basisplatte: Entfernen oder stark abflachen, da sie in der Referenz nicht vorkommt und die Silhouette verfälscht.",
+        "Blattbüschel: Die spitzen, stacheligen Strukturen an den Stielspitzen in weiche, nach oben gerichtete Blattbüschel umformen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein Low-Poly Bambushain mit vertikalen Stielen, Knoten und Blattbüscheln, der die Grundform erfasst aber zu massiv und zu kurz wirkt.",
+      "geometry_problems": [
+        "Stiele: Durchmesser um ca. 30% reduzieren und zur Spitze hin leicht verjüngen, um den schlanken Referenz-Stielen zu entsprechen.",
+        "Stiele: Anzahl auf 12–15 Stück erhöhen und dichter anordnen, um den dichten Hain der Referenz zu erzeugen.",
+        "Gesamthöhe: Modell auf ca. 2,5 m Höhe bei 1,2 m Breite erhöhen, um das Referenz-Verhältnis von 2,5x Höhe zur Breite zu erreichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 7,
+      "looks_like": "Ein stilisierter Bambushain mit vertikalen Stielen, Knotenringen und Blattbüscheln an der Spitze, der der Referenz grob entspricht.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 8,
+        "details": 7
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 272084,
+    "model.fbx": 541580
+  }
+}

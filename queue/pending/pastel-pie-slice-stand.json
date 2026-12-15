@@ -34,5 +34,6 @@
   "trellis_prompt": "low-poly pastel pie slice stand with wooden base",
   "build_notes": "The base is a flat box 0.6x0.4x0.1 m. Three triangular prisms form the pie slices, each 0.15 m thick, placed side by side on the base. A thin cylindrical rod runs through the center of each slice for the crust. A small box on top of each slice represents the glaze. Four short legs made of thin boxes support the base. All parts align to a simple grid.",
   "created": "2026-12-15T07:23:20Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "ApiError: moonshotai/kimi-k3.1-pro: Anfrage nach 2 Versuchen fehlgeschlagen: HTTP 504: ; nvidia/nemotron-3-ultra-550b-a55b: Anfrage nach 4 Versuchen fehlgeschlagen: HTTP 429: {\"status\":429,\"title\":\"Too Many Requests\"}"
 }

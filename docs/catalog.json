@@ -1,7 +1,9 @@
 {
-  "generated": "2026-12-15T07:21:06Z",
-  "count": 77,
+  "generated": "2026-12-15T08:46:30Z",
+  "count": 79,
   "categories": {
+    "decoration": 7,
+    "nature": 7,
     "vehicles": 7,
     "tools": 7,
     "furniture": 7,
@@ -10,9 +12,7 @@
     "characters-accessories": 6,
     "food": 6,
     "architecture": 6,
-    "decoration": 6,
     "sci-fi": 6,
-    "nature": 6,
     "weapons": 6
   },
   "license": {
@@ -20,6 +20,114 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-scrap-wall-art",
+      "name": "Post-Apocalyptic Scrap Wall Art",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "description": "Eine postapokalyptische Wandplakette aus rostigen Metallplatten, Schrauben und einem verblassten Emblem.",
+      "tags": [
+        "decoration",
+        "wall-art",
+        "post-apocalyptic"
+      ],
+      "tris": 2184,
+      "dims": [
+        0.805,
+        0.6,
+        0.617
+      ],
+      "created": "2026-12-15T08:14:02Z",
+      "method": "script",
+      "materials": [
+        "rusted_metal",
+        "paint",
+        "bolt_metal"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-wall-art/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-wall-art/preview.webp",
+        "script": "assets/post-apocalyptic-scrap-wall-art/script.py",
+        "fbx": "assets/post-apocalyptic-scrap-wall-art/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 148468,
+        "model.fbx": 70828
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine orangefarbene rechteckige Wandplakette mit vier Eckschrauben, einem hellen Mittelrechteck und zwei abstehenden Drahtstäben als Halterung.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-bamboo-grove",
+      "name": "Medieval Bamboo Grove",
+      "category": "nature",
+      "style": "medieval",
+      "description": "Ein stilisierter mittelalterlicher Bambushain mit segmentierten Stängeln und einfachen Blattbüscheln.",
+      "tags": [
+        "nature",
+        "bamboo",
+        "medieval"
+      ],
+      "tris": 3222,
+      "dims": [
+        1.249,
+        1.137,
+        2.5
+      ],
+      "created": "2026-12-15T07:59:36Z",
+      "method": "script",
+      "materials": [
+        "bamboo_green",
+        "bamboo_node_brown"
+      ],
+      "files": {
+        "glb": "assets/medieval-bamboo-grove/model.glb",
+        "preview": "assets/medieval-bamboo-grove/preview.webp",
+        "script": "assets/medieval-bamboo-grove/script.py",
+        "fbx": "assets/medieval-bamboo-grove/model.fbx",
+        "concept": "assets/medieval-bamboo-grove/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 272084,
+        "model.fbx": 541580
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein stilisierter Bambushain mit vertikalen Stielen, Knotenringen und Blattbüscheln an der Spitze, der der Referenz grob entspricht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 4,
+        "scores": [
+          6,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 8,
+          "details": 7
+        },
+        "draft": false
+      }
+    },
     {
       "id": "low-poly-stylized-forklift",
       "name": "Low-Poly Stylized Forklift",

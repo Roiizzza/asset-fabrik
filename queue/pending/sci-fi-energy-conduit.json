@@ -42,5 +42,6 @@
   "trellis_prompt": "sci-fi hard surface energy conduit hexagonal tubing",
   "build_notes": "The conduit segment is a hexagonal prism 0.4 m across, 1.0 m long. Flange connectors are short boxes at each end. Three glowing strips are thin boxes running along the prism edges. Internal support ribs are thin boxes spaced evenly inside. Two cylindrical ports on the sides allow linking. All parts follow a modular grid.",
   "created": "2026-12-15T07:23:20Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
