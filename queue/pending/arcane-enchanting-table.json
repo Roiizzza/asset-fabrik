@@ -43,6 +43,6 @@
   "trellis_prompt": "hand-painted fantasy enchanting table stone wood glowing runes",
   "build_notes": "The tabletop is a large flattened box with a chamfered edge. Four tapered legs are boxes scaled non-uniformly. A central cylindrical pedestal holds a spherical mana crystal. Four corner pillars are cylinders supporting a partial canopy frame made of thin boxes. Two candle holders are cylinders with conical candles on the table surface. An open book stand uses thin boxes angled on the top.",
   "created": "2026-12-15T21:38:23Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

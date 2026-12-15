@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-15T22:12:32Z",
-  "count": 95,
+  "generated": "2026-12-15T22:13:34Z",
+  "count": 97,
   "categories": {
+    "nature": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
+    "decoration": 8,
     "food": 8,
     "architecture": 8,
     "furniture": 8,
     "characters-accessories": 8,
-    "nature": 8,
     "weapons": 7,
     "sci-fi": 7,
-    "decoration": 7,
     "vehicles": 7
   },
   "license": {
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-award-pedestal",
+      "name": "Low-Poly Stylized Award Pedestal",
+      "category": "decoration",
+      "style": "low-poly stylized",
+      "description": "Ein dreistufiges Siegertreppchen mit Podest, Säule, Trophäe und Beleuchtung, im Low-Poly-Look.",
+      "tags": [
+        "low-poly",
+        "pedestal",
+        "award",
+        "decoration"
+      ],
+      "tris": 7458,
+      "dims": [
+        1.015,
+        1.014,
+        2.5
+      ],
+      "created": "2026-12-15T22:13:19Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "metal",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-award-pedestal/model.glb",
+        "preview": "assets/low-poly-stylized-award-pedestal/preview.webp",
+        "fbx": "assets/low-poly-stylized-award-pedestal/model.fbx",
+        "concept": "assets/low-poly-stylized-award-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 814052,
+        "model.fbx": 1532412
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein viel zu hohes und schmales Siegertreppchen mit Pokal in falschen, zu dunklen Farben.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-geothermal-vent",
+      "name": "Low-Poly Stylized Geothermal Vent",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein geothermischer Schlot mit Dampfaustritt, Rohrleitung, Steuerkasten und Wartungsplattform, als Naturphänomen stilisiert.",
+      "tags": [
+        "low-poly",
+        "geothermal",
+        "vent",
+        "nature"
+      ],
+      "tris": 9999,
+      "dims": [
+        4.116,
+        4.135,
+        4.0
+      ],
+      "created": "2026-12-15T22:07:17Z",
+      "method": "trellis",
+      "materials": [
+        "rock",
+        "metal",
+        "steam"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-geothermal-vent/model.glb",
+        "preview": "assets/low-poly-stylized-geothermal-vent/preview.webp",
+        "fbx": "assets/low-poly-stylized-geothermal-vent/model.fbx",
+        "concept": "assets/low-poly-stylized-geothermal-vent/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125716,
+        "model.fbx": 1917324
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrig-polygoner Geothermal Vent mit Felsbasis und zentralem Rohr, dem jedoch die Leiter, der rechte Kasten, Verbindungsrohre und der richtige Dampf fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "pastel-bento-box",
       "name": "Pastel Bento Box",

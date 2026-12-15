@@ -1,0 +1,193 @@
+{
+  "id": "low-poly-stylized-geothermal-vent",
+  "name": "Low-Poly Stylized Geothermal Vent",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein geothermischer Schlot mit Dampfaustritt, Rohrleitung, Steuerkasten und Wartungsplattform, als Naturphänomen stilisiert.",
+  "tags": [
+    "low-poly",
+    "geothermal",
+    "vent",
+    "nature"
+  ],
+  "size_m": [
+    2.0,
+    2.0,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "rock",
+      "color": "#9C7A68",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable volcanic rock texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#8A8A8A",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable corroded steel texture, top-down"
+    },
+    {
+      "name": "steam",
+      "color": "#FFFFFF",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T22:07:17Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9646,
+  "dims": [
+    4.116,
+    4.135,
+    4.0
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedrig-polygoner Geothermal Vent mit Felsbasis und zentralem Rohr, dem jedoch die Leiter, der rechte Kasten, Verbindungsrohre und der richtige Dampf fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein flacher, brauner Vulkan-Krater auf einer runden Platte ohne Rohr, Dampf, Geländer oder Kästen.",
+      "geometry_problems": [
+        "Hauptrohr: Fehlendes senkrechtes Hauptrohr in der Mitte hinzufügen, zylindrisch, ca. 0,4 m Durchmesser, 2,0 m hoch, mit Flanschring oben.",
+        "Dampf: Weißer niedrig-polygoner Dampfkörper oberhalb der Rohröffnung hinzufügen.",
+        "Plattform mit Geländer: Rechteckige Plattform auf der Felsbasis mit Geländer um die Kante hinzufügen.",
+        "Kästen und Leiter: Linke und rechte Kästen sowie schräge Leiter rechts außen am Geländer hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Felshaufen mit Plattform und senkrechtem Rohr, aber ohne Geländer, Leiter, Dampf, Seitenrohr und Kästen.",
+      "geometry_problems": [
+        "Dampf fehlt: Füge oben am Hauptrohr einen weißen, niedrig-polygonen Wolkenkörper hinzu.",
+        "Geländer fehlt: Setze einen rechteckigen Rahmen aus dünnen Zylindern um die Plattformkante.",
+        "Leiter fehlt: Füge rechts außen eine schräge Leiter mit Sprossen an der Plattform an.",
+        "Seitenrohr und Kästen fehlen: Füge rechts ein gebogenes Seitenrohr sowie links und rechts Quader als Kästen mit Verbindungsrohren zum Hauptrohr hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder Metall-Sockel mit Plattform und zentralem Rohr, ohne Felsbasis, Dampfausstoß, Leiter oder die beschriebenen Kästen.",
+      "geometry_problems": [
+        "Felsbasis: Ersetzen Sie den runden zylindrischen Sockel durch einen unregelmäßigen niedrig-polygonen Felskegel, ca. 2,0 m breit und 1,0 m hoch, unter der Plattform.",
+        "Dampf: Fügen Sie oben an der Rohröffnung einen weißen niedrig-polygonen Wolkenkörper als Dampfausstoß hinzu, ca. 0,5 m hoch und 0,8 m breit.",
+        "Leiter: Fügen Sie eine schräge Leiter rechts außen an der Plattformkante hinzu, ca. 1,2 m lang.",
+        "Kasten links: Fügen Sie einen kleinen Quader links auf der Plattform hinzu, ca. 0,4 x 0,4 x 0,5 m, mit roter Anzeige."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedrig-polygoner Geothermal Vent mit Felsbasis und zentralem Rohr, dem jedoch die Leiter, der rechte Kasten, Verbindungsrohre und der richtige Dampf fehlen.",
+      "geometry_problems": [
+        "Leiter fehlt komplett; füge eine schräge Leiter rechts außen am Geländer hinzu, ca. 1,2 m hoch und 0,2 m breit.",
+        "Kasten rechts fehlt; setze einen mittelgroßen Quader rechts am Hauptrohr ein, ca. 0,5 x 0,4 x 0,6 m.",
+        "Dampf ist eine kleine Kugel statt niedrig-polygoner Wolke; ersetze ihn durch einen weißen, facettierten Wolkenkörper oben am Rohr, ca. 0,6 m hoch.",
+        "Verbindungsrohre zwischen Kästen und Hauptrohr fehlen; füge kleine gebogene Zylinder hinzu, ca. 0,3 m lang."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stark vereinfachtes, untexturiertes Grau-Modell mit rundem Felskegel, runder Plattform und zentralem Rohr, dem Dampf, beiden Kästen, dem Seitenrohr, der Leiter und fast allen Details fehlen.",
+      "geometry_problems": [
+        "Dampf fehlt oben am Hauptrohr; füge einen weißen, niedrig-polygonen Wolkenkörper (ca. 0,5 m hoch, 0,6 m breit) als Dampfausstoß direkt über der Rohröffnung hinzu.",
+        "Kasten links und Kasten rechts fehlen; setze einen kleinen Quader (ca. 0,4 m) links auf die Plattform und einen mittelgroßen Quader (ca. 0,6 m) rechts ans Hauptrohr.",
+        "Plattform ist rund statt rechteckig; ersetze die runde Plattform durch einen flachen rechteckigen Quader (ca. 1,2 x 1,2 m) mittig auf dem Fels.",
+        "Geländer ist rund statt rechteckig; ersetze das runde Geländer durch einen rechteckigen Rahmen mit Geländerstreben um die Plattformkante."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1125716,
+    "model.fbx": 1917324
+  }
+}

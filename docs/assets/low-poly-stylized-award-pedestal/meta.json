@@ -1,0 +1,187 @@
+{
+  "id": "low-poly-stylized-award-pedestal",
+  "name": "Low-Poly Stylized Award Pedestal",
+  "category": "decoration",
+  "style": "low-poly stylized",
+  "description": "Ein dreistufiges Siegertreppchen mit Podest, Säule, Trophäe und Beleuchtung, im Low-Poly-Look.",
+  "tags": [
+    "low-poly",
+    "pedestal",
+    "award",
+    "decoration"
+  ],
+  "size_m": [
+    1.0,
+    1.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#BDBDBD",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable polished stone texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#D4AF37",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed gold texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#000000",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T22:13:19Z",
+  "method": "trellis",
+  "tris": 7458,
+  "verts": 4498,
+  "dims": [
+    1.015,
+    1.014,
+    2.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein viel zu hohes und schmales Siegertreppchen mit Pokal in falschen, zu dunklen Farben.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein gestufter Steinsockel mit einem überdimensionalen, henkelosen Kelch oben statt eines schlanken Pokals auf zentraler Säule.",
+      "geometry_problems": [
+        "Pokal: Zwei seitliche Henkel am Kelch ergänzen (je ca. 0,1 m breit, beidseitig am oberen Kelchrand befestigt).",
+        "Säule: Zentrale Stein-Säule zwischen oberster Sockelstufe und Pokal-Fuß einfügen (hoher Quader, ca. 0,8 m hoch, 0,2 m breit, mittig).",
+        "Pokal-Kelch: Oberen grauen Kelch verkleinern und als Kegelstumpf umformen (Durchmesser oben ca. 0,4 m, unten ca. 0,2 m, nicht breiter als Sockelbasis)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein viel zu hohes und schmales Siegertreppchen mit Pokal in falschen, zu dunklen Farben.",
+      "geometry_problems": [
+        "Säule: Stark zu lang und zu dünn, um ca. 0,6 m kürzer und 0,2 m breiter machen.",
+        "Sockel: Zu viele Stufen (5 statt 3), auf drei klare Stufen reduzieren und unterste Stufe breiter gestalten.",
+        "Pokal-Fuß: Zu klein und schmal, leicht vergrößern für stabileren Stand.",
+        "Oberplatte: Zu klein im Verhältnis zur Säule, leicht verbreitern."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein metallener Pokal mit Henkeln auf rundem Sockel statt eines dreistufigen Stein-Siegertreppchens mit zentraler Säule.",
+      "geometry_problems": [
+        "Sockel: Ersetze den runden Sockel durch ein dreistufiges Stein-Podest aus drei abgestuften Quadern (Basis ca. 1.0 x 1.0 m, Gesamthöhe ca. 1.2 m, stufenweise kleiner werdend nach oben).",
+        "Säule: Füge eine zentrale Stein-Säule ein (Quader, ca. 0.2 x 0.2 m Breite/Tiefe, Höhe ca. 1.0 m, mittig auf Sockelstufe 1).",
+        "Pokal: Setze den Pokal mittig auf die Säule statt auf den runden Fuß; Basis des Pokals ca. 0.3 x 0.3 m.",
+        "Pokal-Fuß: Entferne den aktuellen runden Sockel unter dem Pokal, damit kein schwebendes oder unsinnig ineinandergestecktes Teil entsteht."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein graues, dreistufiges Säulenmonument ohne Pokal, das eher einem Pfeiler als einem Award-Pedestal ähnelt.",
+      "geometry_problems": [
+        "Füge oben auf der zentralen Säule einen kompletten goldenen Pokal hinzu (Kelch als Kegelstumpf, zwei seitliche Henkel, Stiel und Fuß), zentriert und ca. 0,6 m hoch, damit die Silhouette zum Referenzbild passt.",
+        "Ersetze den flachen steinernen Deckel oben auf der Säule durch die Pokal-Basis, da die Referenz oben keinen steinernen Abschluss hat."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dreistufiger steinerner Sockel mit zentraler Säule, dem jedoch der goldene Pokal oben fehlt.",
+      "geometry_problems": [
+        "Pokal (Metall) komplett ergänzen: Kelch als Kegelstumpf, zwei seitliche Henkel, Stiel und Fuß auf der Säulenmitte platzieren, Gesamthöhe ca. 0,6 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 814052,
+    "model.fbx": 1532412
+  }
+}
