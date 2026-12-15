@@ -1,0 +1,193 @@
+{
+  "id": "post-apocalyptic-utility-belt",
+  "name": "Post-Apocalyptic Utility Belt",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Ein abgenutzter Utility-Gürtel aus Leder mit Metallschnalle, Canvas-Beuteln, Trinkflasche und Werkzeugschlaufen für Überlebensausrüstung.",
+  "tags": [
+    "belt",
+    "utility",
+    "post-apocalyptic"
+  ],
+  "size_m": [
+    0.9,
+    0.1,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#5c4a3d",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather grain with scuff marks, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#8a8f88",
+      "roughness": 0.55,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable scratched steel texture, top-down"
+    },
+    {
+      "name": "canvas",
+      "color": "#6e735e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse canvas weave, top-down"
+    }
+  ],
+  "created": "2026-12-15T15:38:01Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10124,
+  "dims": [
+    0.295,
+    0.175,
+    0.2
+  ],
+  "poly_budget": 2200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein blockiger Low-Poly-Utility-Gürtel mit drei Taschen und Riemen, der die grobe Silhouette erahnen lässt, aber feine Details und abgenutzte Oberflächen vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine dunkle, westenartige Rüstung mit Brusttaschen und Körperöffnung statt eines horizontalen Ledergürtels mit Beuteln.",
+      "geometry_problems": [
+        "Hauptkoerper: Von vertikaler Weste mit Kopf- und Armausschnitt zu geschlossenem horizontalen Taillengürtel umbauen, Breite ca. 0.9 m, Hoehe ca. 0.2 m, Tiefe ca. 0.1 m.",
+        "Taschen: Drei rechteckige Canvas-Beutel vorne links, mitte und rechts am Gürtel anbringen, nicht als Brusttaschen auf einer Weste.",
+        "Zentralplatte: Flache Metallplatte mit zentraler Niete in die Gürtelmitte setzen, keine Brustplatte.",
+        "Oeffnung: Grossen Ausschnitt in der Mitte entfernen, da ein Gürtel geschlossen sein muss."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hoher, schmaler Schultergurt mit vertikal gestapelten Taschen statt eines breiten, horizontalen Taillengürtels.",
+      "geometry_problems": [
+        "Hauptkoerper: Zu einem breiten, horizontalen Taillenband umformen (Breite ca. 0.9 m, Hoehe ca. 0.2 m), leicht nach vorne gewoelbt, statt hoher schmaler Bogen.",
+        "Taschen: 3 Taschen horizontal nebeneinander auf der Vorderseite anordnen statt vertikal gestapelt, Breite pro Tasche ca. 0.2 m.",
+        "Zentralplatte: Flaches Metallrechteck (ca. 0.15 m x 0.1 m) mit zentraler Niete in der Mitte der Vorderseite hinzufügen.",
+        "Seitenloops: Kleine Lederlaschen oben links und rechts am Hauptkoerper anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein massives, rostbraunes Objekt mit zylindrischen Enden statt eines flachen Canvas-Leder-Gürtels mit Taschen und Riemen.",
+      "geometry_problems": [
+        "Hauptkoerper: Reduziere die Hoehe auf ca. 0.2 m und die Tiefe auf ca. 0.1 m, forme ihn als flaches umlaufendes Canvas-Zylindersegment statt als massiven Block.",
+        "Seitenenden: Ersetze die grossen zylindrischen Enden links und rechts durch kleine Lederlaschen (Seitenloops) ausserhalb der Taschen.",
+        "Vorderseite: Fuege drei rechteckige Canvas-Taschen mit Klappen und senkrechten Lederriemen hinzu.",
+        "Zentralplatte: Ersetze die mittlere Oeffnung durch ein flaches Metallrechteck mit zentraler Niete."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger Low-Poly-Utility-Gürtel mit drei Taschen und Riemen, der die grobe Silhouette erahnen lässt, aber feine Details und abgenutzte Oberflächen vermissen lässt.",
+      "geometry_problems": [
+        "Taschen: Zu klobig und zu tief, sollten flacher und weniger kantig geformt sein (ca. 0.03 m statt 0.06 m Tiefe).",
+        "Seitenloops: Fehlen als separate Lederlaschen außen links und rechts oben am Gürtel.",
+        "Zentralplatte: Nicht als eigenständiges flaches Metallrechteck mit zentraler Niete in der Mitte erkennbar.",
+        "Lederriemen: Zu breit und starr, sollten als schmale Streifen über den Taschenklappen verlaufen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein zylindrischer Behälter mit zwei herabhängenden Schlaufen, der keinerlei Ähnlichkeit mit einem Utility-Gürtel hat.",
+      "geometry_problems": [
+        "Hauptkoerper: Ersetze den einzelnen Zylinder durch ein breites, flaches horizontales Taillenband aus Canvas mit ca. 0.9 m Breite, 0.1 m Tiefe und 0.2 m Hoehe.",
+        "Taschen: Fuege drei rechteckige Canvas-Taschen vorne links, mitte und rechts am Taillenband hinzu.",
+        "Zentralplatte: Fuege eine flache Metallplatte mit zentraler Niete in der Mitte des Taillenbands hinzu.",
+        "Herhaengende Teile: Entferne die zwei langen, beinartigen Schlaufen unter dem Zylinder, da sie in der Referenz nicht vorkommen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1115408,
+    "model.fbx": 1864988
+  }
+}

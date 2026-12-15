@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-15T13:34:46Z",
-  "count": 85,
+  "generated": "2026-12-15T16:08:03Z",
+  "count": 86,
   "categories": {
     "tools": 8,
     "props": 8,
     "containers": 8,
+    "characters-accessories": 7,
     "architecture": 7,
     "weapons": 7,
     "sci-fi": 7,
@@ -12,7 +13,6 @@
     "nature": 7,
     "vehicles": 7,
     "furniture": 7,
-    "characters-accessories": 6,
     "food": 6
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-utility-belt",
+      "name": "Post-Apocalyptic Utility Belt",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "description": "Ein abgenutzter Utility-Gürtel aus Leder mit Metallschnalle, Canvas-Beuteln, Trinkflasche und Werkzeugschlaufen für Überlebensausrüstung.",
+      "tags": [
+        "belt",
+        "utility",
+        "post-apocalyptic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.295,
+        0.175,
+        0.2
+      ],
+      "created": "2026-12-15T15:38:01Z",
+      "method": "trellis",
+      "materials": [
+        "leather",
+        "metal",
+        "canvas"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-utility-belt/model.glb",
+        "preview": "assets/post-apocalyptic-utility-belt/preview.webp",
+        "fbx": "assets/post-apocalyptic-utility-belt/model.fbx",
+        "concept": "assets/post-apocalyptic-utility-belt/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1115408,
+        "model.fbx": 1864988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blockiger Low-Poly-Utility-Gürtel mit drei Taschen und Riemen, der die grobe Silhouette erahnen lässt, aber feine Details und abgenutzte Oberflächen vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-gatehouse",
       "name": "Medieval Gatehouse",
