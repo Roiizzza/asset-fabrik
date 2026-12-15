@@ -1,0 +1,121 @@
+{
+  "id": "pastel-pie-slice-stand",
+  "name": "Pastel Pie Slice Stand",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein pastellfarbener Präsentationsständer hält drei dreieckige Kuchenstücke, jedes mit glänzendem Überzug.",
+  "tags": [
+    "food",
+    "display",
+    "pastel"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#F0E68C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light wood grain texture, top-down"
+    },
+    {
+      "name": "glaze",
+      "color": "#FFC8DD",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-15T16:22:37Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7810,
+  "dims": [
+    2.493,
+    2.494,
+    0.8
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flacher Teller mit kleinen runden Macarons statt vier pastellfarbenen Kuchenkeilen im Kreis.",
+      "geometry_problems": [
+        "Ersetze die Macarons auf dem Teller durch vier große dreieckige Kuchenkeile, die zentral aufeinandertreffen.",
+        "Forme die Keile mit abgerundeten Kanten und flacher Oberseite statt als kleine runde Gebäckstücke.",
+        "Positioniere die vier Keile in einer runden Anordnung ohne dazwischenliegenden Teller.",
+        "Skaliere die Segmente auf die Referenzproportionen (Breite:Höhe ca. 3:1) statt flacher Tellerform."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flacher runder Präsentationsständer mit kleinen pastellfarbenen Würfeln statt der vier großen Kuchenstück-Segmente.",
+      "geometry_problems": [
+        "Kuchenstück-Segmente: Ersetze die vier kleinen Würfel durch große pastellfarbene Keil-Segmente (rosa, hellblau, mintgrün, blassgelb), die zentral aufeinandertreffen und die runde Silhouette bilden (je ca. 0.15 m hoch, 0.3 m breit an der Außenseite)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein mehrstöckiger, grauer Kuchenständer mit runden Etagen und zentraler Stange statt vier pastellfarbener Kuchenstücke im Kreis.",
+      "geometry_problems": [
+        "Ersetze die gestapelten runden Platten und die zentrale Stange durch vier dreieckige Kuchenstück-Segmente (Keile), die im Kreis zentral aufeinandertreffen.",
+        "Füge die vier pastellfarbenen Segmente hinzu (rosa oben rechts, hellblau unten vorne, mintgrün links, blassgelb oben links) mit abgerundeten Kanten und flacher Oberseite.",
+        "Ändere die Gesamtform von einem mehrstöckigen Turm zu einer flachen, runden Anordnung mit Breite:Höhe ca. 3:1."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1092256,
+    "model.fbx": 1721260
+  }
+}

@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-15T16:13:10Z",
-  "count": 87,
+  "generated": "2026-12-15T16:22:55Z",
+  "count": 88,
   "categories": {
     "props": 9,
     "tools": 8,
     "containers": 8,
+    "food": 7,
     "characters-accessories": 7,
     "architecture": 7,
     "weapons": 7,
@@ -12,14 +13,48 @@
     "decoration": 7,
     "nature": 7,
     "vehicles": 7,
-    "furniture": 7,
-    "food": 6
+    "furniture": 7
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "pastel-pie-slice-stand",
+      "name": "Pastel Pie Slice Stand",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein pastellfarbener Präsentationsständer hält drei dreieckige Kuchenstücke, jedes mit glänzendem Überzug.",
+      "tags": [
+        "food",
+        "display",
+        "pastel"
+      ],
+      "tris": 9999,
+      "dims": [
+        2.493,
+        2.494,
+        0.8
+      ],
+      "created": "2026-12-15T16:22:37Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "glaze"
+      ],
+      "files": {
+        "glb": "assets/pastel-pie-slice-stand/model.glb",
+        "preview": "assets/pastel-pie-slice-stand/preview.webp",
+        "fbx": "assets/pastel-pie-slice-stand/model.fbx",
+        "concept": "assets/pastel-pie-slice-stand/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1092256,
+        "model.fbx": 1721260
+      },
+      "review": null
+    },
     {
       "id": "arcade-token-dispenser",
       "name": "Arcade Token Dispenser",
