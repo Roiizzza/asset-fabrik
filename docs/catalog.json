@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-15T22:51:51Z",
-  "count": 103,
+  "generated": "2026-12-15T22:54:01Z",
+  "count": 104,
   "categories": {
     "architecture": 10,
     "nature": 10,
+    "food": 9,
     "decoration": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
     "weapons": 8,
     "vehicles": 8,
-    "food": 8,
     "furniture": 8,
     "characters-accessories": 8,
     "sci-fi": 7
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-burger-stack",
+      "name": "Cartoon Chunky Burger Stack",
+      "category": "food",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter Burger aus klaren geometrischen Schichten: Brötchen, Patty, Käse, Salat, Tomate, Zwiebelring, Gurke und Sesamkörner.",
+      "tags": [
+        "burger",
+        "cartoon",
+        "food",
+        "stack"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.307,
+        0.309,
+        0.3
+      ],
+      "created": "2026-12-15T22:53:40Z",
+      "method": "trellis",
+      "materials": [
+        "bread",
+        "meat",
+        "toppings"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-burger-stack/model.glb",
+        "preview": "assets/cartoon-chunky-burger-stack/preview.webp",
+        "fbx": "assets/cartoon-chunky-burger-stack/model.fbx",
+        "concept": "assets/cartoon-chunky-burger-stack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143600,
+        "model.fbx": 1945148
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein realistischer brauner Burger statt des bunten cartoonhaften Referenzburgers, zu flach und ohne charakteristische Übertreibungen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "low-poly-stylized-market-stall",
       "name": "Low-Poly Stylized Market Stall",

@@ -1,0 +1,173 @@
+{
+  "id": "cartoon-chunky-burger-stack",
+  "name": "Cartoon Chunky Burger Stack",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Burger aus klaren geometrischen Schichten: Brötchen, Patty, Käse, Salat, Tomate, Zwiebelring, Gurke und Sesamkörner.",
+  "tags": [
+    "burger",
+    "cartoon",
+    "food",
+    "stack"
+  ],
+  "size_m": [
+    0.2,
+    0.2,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "bread",
+      "color": "#F5A623",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft bread texture with subtle pores, top-down view"
+    },
+    {
+      "name": "meat",
+      "color": "#EC407A",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cooked meat texture with fine grain, top-down view"
+    },
+    {
+      "name": "toppings",
+      "color": "#4CAF50",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fresh vegetable texture mixing lettuce, tomato, onion, pickle, top-down view"
+    }
+  ],
+  "created": "2026-12-15T22:53:40Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9043,
+  "dims": [
+    0.307,
+    0.309,
+    0.3
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein realistischer brauner Burger statt des bunten cartoonhaften Referenzburgers, zu flach und ohne charakteristische Übertreibungen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfarbiger Stapel aus runden braunen Scheiben ohne farbige Beläge, Sesamkörner oder charakteristische Burger-Formen.",
+      "geometry_problems": [
+        "Füge zwischen den Brötchenhälften die fehlenden farbigen Belagsschichten hinzu (rosa Patty, grüner Salat, gelber Käse, lila/weißer Belag) mit welligen Kanten, entsprechend der Referenz.",
+        "Setze kleine Sesamkörner als Kugeln auf die Ober- und Unterseite des Brötchens, vorne und oben sichtbar.",
+        "Flache das untere Brötchen ab auf ca. 0.04 m Höhe und gib dem oberen Brötchen eine gewölbte Kuppelform statt einer flachen Scheibe.",
+        "Gib dem Patty eine dickere, unregelmäßige Form mit ca. 0.06 m Dicke und welligen Rändern, statt einer dünnen braunen Scheibe."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner Burger-Stapel ohne Sesamkörner und ohne die bunten, tropfenden Beläge der Referenz, mit dunkelbraunem statt rosaem Patty.",
+      "geometry_problems": [
+        "Belag oben: Wellige Schichten (Käse/Sauce) in Gelb, Weiß, Lila und Grün direkt unter dem oberen Brötchen hinzufügen, Gesamthöhe ca. 0.05 m, dieser Belag fehlt komplett.",
+        "Oberes Brötchen: Sesamkörner als kleine Kugeln (Durchmesser ca. 0.005 m) auf der Oberfläche hinzufügen, gleichmäßig verteilt wie in der Referenz.",
+        "Patty: Dicke Scheibe mit unregelmäßigen welligen Kanten modellieren, Dicke ca. 0.04 m, aktuell zu dünn und gleichmäßig.",
+        "Unteres Brötchen: Sesamkörner als kleine Kugeln (Durchmesser ca. 0.005 m) an der Vorderseite hinzufügen, aktuell fehlen diese komplett."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein realistischer brauner Burger statt des bunten cartoonhaften Referenzburgers, zu flach und ohne charakteristische Übertreibungen.",
+      "geometry_problems": [
+        "Oberes Brötchen: Zu flach, Kuppelform stärker ausprägen und um ca. 0.04 m nach oben vergrößern.",
+        "Patty: Zu dünn, Dicke um ca. 0.03 m erhöhen, um dicke Scheibe zu erhalten.",
+        "Gesamthöhe: Zu niedrig im Verhältnis zur Breite, um ca. 0.05 m erhöhen um Verhältnis 1:1.6 zu erreichen.",
+        "Unteres Brötchen: Zu flach, leicht gewölbter und um ca. 0.02 m höher machen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher, breit wirkender Burger in Beige- und Dunkelrot-Tönen, der nur grob an den farbenfrohen, hoch gewölbten Cartoon-Burger erinnert.",
+      "geometry_problems": [
+        "Oberes Brötchen: Kuppelform stärker ausprägen und um ca. 0.04 m nach oben verlängern, um die Referenz-Silhouette (Breite:Höhe 1:1.6) zu erreichen.",
+        "Unteres Brötchen: Dicke um ca. 0.02 m reduzieren, damit der Stapel nicht zu breit und flach wirkt.",
+        "Patty: Unregelmäßige, wellige Kanten hinzufügen, aktuell zu glatt und rund.",
+        "Belag oben: Tropfende Schichten in Gelb, Weiß, Lila und Grün modellieren, aktuell fehlen oder sind kaum erkennbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1143600,
+    "model.fbx": 1945148
+  }
+}
