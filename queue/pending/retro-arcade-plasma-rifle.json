@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-plasma-rifle",
+  "name": "Retro Arcade Plasma Rifle",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Ein klobiger, pixeliger Plasmagewehr-Prop mit Energiezelle, Laufkühlung, Pistolengriff und Mündungsbremse im 80er-Jahre-Look.",
+  "tags": [
+    "sci-fi",
+    "weapon",
+    "plasma",
+    "retro",
+    "prop"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.85,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#2d2d3a",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable matte dark grey plastic, subtle grid texture, injection mold seams"
+    },
+    {
+      "name": "energy_core",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy cell texture, cyan pulsing lines, sci-fi panel"
+    },
+    {
+      "name": "gunmetal_accents",
+      "color": "#5a5a6e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal steel, fine brushed lines, wear on edges"
+    }
+  ],
+  "image_prompt": "concept art of a retro arcade plasma rifle, blocky low-poly shape, dark grey plastic body, glowing cyan energy magazine, cylindrical barrel with cooling fins, pistol grip, boxy stock, muzzle brake, isolated, vibrant synthwave colors",
+  "trellis_prompt": "retro arcade plasma rifle blocky cyan energy magazine low poly",
+  "build_notes": "The main receiver is a long box. The barrel is a cylinder extending forward with a conical muzzle brake. Cooling vents are four thin boxes radiating from the barrel base. The grip is an angled box with a trigger guard torus. The trigger is a small box. The stock is a box frame made of three boxes (butt, neck, strut). The energy magazine is a box inserted vertically with a cylindrical glowing core. The sight rail is a thin box on top. The charging handle is a small box on the side.",
+  "created": "2026-12-15T21:38:23Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "pastel-bento-box",
+  "name": "Pastel Bento Box",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Eine niedliche, quadratische Bento-Box in Pastellfarben mit Unterteilungen, Reis, Lachs, Ei und Brokkoli.",
+  "tags": [
+    "food",
+    "japanese",
+    "lunch",
+    "cute",
+    "plastic"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.18,
+    0.12,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#ffb3d9",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic surface, subtle injection molding marks, pastel pink"
+    },
+    {
+      "name": "white_rice",
+      "color": "#ffffff",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable short grain rice texture, tiny individual grains, matte white"
+    },
+    {
+      "name": "food_assortment",
+      "color": "#ff6b6b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized food texture atlas, salmon pink, tamago yellow, broccoli green, plum purple, flat colors"
+    }
+  ],
+  "image_prompt": "concept art of a cute pastel bento box, pink plastic container with lid, divided compartments containing rice, salmon, tamago egg, broccoli, umeboshi, isolated on soft pastel background, chibi style",
+  "trellis_prompt": "cute pastel bento box pink plastic food compartments low poly",
+  "build_notes": "The main container is a hollow box with thick walls. The lid is a slightly larger box with a torus handle on top. Internal divider walls are thin boxes creating four compartments. Rice is a flattened sphere textured. Salmon slice is a thin rounded box. Tamago is a small rectangular block. Broccoli uses a cone base with small spheres. Umeboshi is a small sphere.",
+  "created": "2026-12-15T21:38:23Z",
+  "attempts": 0
+}

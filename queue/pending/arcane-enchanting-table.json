@@ -1,0 +1,47 @@
+{
+  "id": "arcane-enchanting-table",
+  "name": "Arcane Enchanting Table",
+  "category": "furniture",
+  "style": "hand-painted fantasy",
+  "description": "Ein massiver Steintisch mit arkanen Runen, Kerzenhaltern und einem zentralen Manastein für Rituale.",
+  "tags": [
+    "fantasy",
+    "magic",
+    "ritual",
+    "stone",
+    "wood"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    0.8,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "runic_stone",
+      "color": "#5a5a6e",
+      "roughness": 0.85,
+      "metallic": 0.05,
+      "texture_prompt": "seamless tileable dark fantasy stone texture with carved runic grooves, moss in recesses, top-down view"
+    },
+    {
+      "name": "dark_wood",
+      "color": "#2b1a0f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged dark oak wood grain, rough planks, subtle cracks"
+    },
+    {
+      "name": "mana_glow",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy enchanting table, stone top with glowing runes, wooden legs, candles, central mana crystal, isolated on neutral grey background, stylized painterly look",
+  "trellis_prompt": "hand-painted fantasy enchanting table stone wood glowing runes",
+  "build_notes": "The tabletop is a large flattened box with a chamfered edge. Four tapered legs are boxes scaled non-uniformly. A central cylindrical pedestal holds a spherical mana crystal. Four corner pillars are cylinders supporting a partial canopy frame made of thin boxes. Two candle holders are cylinders with conical candles on the table surface. An open book stand uses thin boxes angled on the top.",
+  "created": "2026-12-15T21:38:23Z",
+  "attempts": 0
+}

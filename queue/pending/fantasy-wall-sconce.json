@@ -1,0 +1,47 @@
+{
+  "id": "fantasy-wall-sconce",
+  "name": "Fantasy Wall Sconce",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "Eine verzierte Wandlaterne aus Bronze mit Tropfschale, Kerzenhalter, Wachskerze und flackernder Flamme.",
+  "tags": [
+    "fantasy",
+    "lighting",
+    "wall",
+    "bronze",
+    "candle"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.25,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "aged_bronze",
+      "color": "#8c7853",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable aged bronze metal, green verdigris in crevices, polished highlights on edges"
+    },
+    {
+      "name": "wax_candle",
+      "color": "#f5f0e1",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dripping wax texture, off-white, vertical runnels, matte"
+    },
+    {
+      "name": "flame_glow",
+      "color": "#ffaa00",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy wall sconce, ornate bronze backplate, curved arm, drip pan, candle socket, white wax candle with dripping wax, glowing orange flame, isolated on neutral background, painterly style",
+  "trellis_prompt": "hand-painted fantasy wall sconce bronze candle flame ornate",
+  "build_notes": "The backplate is a rectangular box with a decorative prism on top. The arm is a curved assembly of two torus segments and a connecting cylinder. The drip pan is a wide shallow cone inverted. The candle socket is a short cylinder atop the pan. The candle is a taller cylinder with a slightly tapered top (cone). The flame is a cone with a rounded tip (sphere). Two decorative leaf brackets are flattened cones attached to the arm base. A small chain link (single torus) hangs from the backplate corner.",
+  "created": "2026-12-15T21:38:23Z",
+  "attempts": 0
+}

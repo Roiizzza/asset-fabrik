@@ -1,0 +1,48 @@
+{
+  "id": "arcade-prize-display",
+  "name": "Arcade Prize Display",
+  "category": "architecture",
+  "style": "retro arcade",
+  "description": "Ein beleuchteter Arcade-Preisschrank mit Glasfront, Neon-Rahmen, Regalböden und Münzschlitz für Tickets.",
+  "tags": [
+    "arcade",
+    "cabinet",
+    "prizes",
+    "neon",
+    "ticket"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    1.0,
+    0.6,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "cabinet_metal",
+      "color": "#1a1a2e",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark brushed aluminum panel, subtle hexagonal perforation pattern for vents"
+    },
+    {
+      "name": "neon_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon tube texture, cyan and magenta alternating, glass glow effect"
+    },
+    {
+      "name": "clear_glass",
+      "color": "#e0f7ff",
+      "roughness": 0.02,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass pane texture, subtle smudges, high transparency"
+    }
+  ],
+  "image_prompt": "concept art of a retro arcade prize display cabinet, tall dark metal box, glowing cyan magenta neon trim, clear glass front door, internal shelves with plush toys, ticket dispenser slot, coin slot, marquee top, isolated, vibrant 80s aesthetic",
+  "trellis_prompt": "retro arcade prize cabinet neon glass shelves ticket dispenser",
+  "build_notes": "The main carcass is a large hollow box. The glass front is a thin scaled box fitting the frame. Neon trim uses torus primitives bent along the vertical edges. Three internal shelves are thin boxes spanning the width. The ticket dispenser is a box protrusion at mid-height with a thin slot. The coin slot is a horizontal cylinder on the side. Speaker grilles are boxes with boolean-subtracted cylinder arrays (simulated by thin boxes). The top marquee is a box with a cylindrical speaker on each side.",
+  "created": "2026-12-15T21:38:23Z",
+  "attempts": 0
+}
