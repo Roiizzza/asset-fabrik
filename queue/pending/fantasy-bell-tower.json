@@ -1,0 +1,47 @@
+{
+  "id": "fantasy-bell-tower",
+  "name": "Fantasy Bell Tower",
+  "category": "architecture",
+  "style": "hand-painted fantasy",
+  "description": "Ein schlanker, handbemalter Glockenturm mit quadratischem Grundriss, Spitzdach und einer hängenden Glocke. Besteht aus Boxen, Zylindern, Kegeln und einem Torus.",
+  "tags": [
+    "architecture",
+    "bell-tower",
+    "fantasy",
+    "hand-painted"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    3.0,
+    3.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "stone_wall",
+      "color": "#7d7a73",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stone block texture, top-down"
+    },
+    {
+      "name": "wood_beam",
+      "color": "#8b5a2b",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted wooden beam texture, top-down"
+    },
+    {
+      "name": "bronze_bell",
+      "color": "#c9a84c",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable aged bronze texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly fantasy bell tower, stone walls, wooden beams, bronze bell, steep conical roof, isolated on neutral background, hand-painted style",
+  "trellis_prompt": "low-poly fantasy bell tower stone wood bronze bell conical roof",
+  "build_notes": "1. Base: a 3 m × 3 m × 1 m stone box. 2. Tower shaft: a 2.5 m × 2.5 m × 5 m stone box centered on base. 3. Four corner pillars: cylinders (radius 0.15 m) running full height. 4. Window openings: subtracted boxes on each face (three levels). 5. Wooden balcony: a thin box ring at 4 m height with torus railings. 6. Roof: a tall cone (height 2 m) atop the shaft. 7. Bell: a torus (major radius 0.4 m, minor 0.1 m) hanging from a cylinder chain. 8. Decorative finial: a small sphere on roof tip.",
+  "created": "2026-12-15T22:09:29Z",
+  "attempts": 0
+}

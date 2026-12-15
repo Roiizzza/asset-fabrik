@@ -1,0 +1,47 @@
+{
+  "id": "medieval-arrow-quiver",
+  "name": "Medieval Arrow Quiver",
+  "category": "characters-accessories",
+  "style": "medieval",
+  "description": "Ein lederner Köcher mit Holzrahmen, Metallbeschlägen und Platz für 12 Pfeile. Aufbau aus Zylindern, Boxen, Kegeln und einem Torus als Tragriemen.",
+  "tags": [
+    "accessory",
+    "quiver",
+    "arrows",
+    "medieval"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.3,
+    0.3,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#5b3a29",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable distressed leather texture, top-down"
+    },
+    {
+      "name": "wood_frame",
+      "color": "#8b5a2b",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted wood plank texture, top-down"
+    },
+    {
+      "name": "metal_fitting",
+      "color": "#7a7a7a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged steel texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly medieval arrow quiver, leather body, wooden frame, metal buckles, strap torus, isolated on neutral background",
+  "trellis_prompt": "low-poly medieval arrow quiver leather wood metal fittings strap",
+  "build_notes": "1. Main tube: a cylinder (height 0.75 m, radius 0.12 m) leather. 2. Wooden spine: a central box running full height inside tube. 3. Top rim: a thin torus (radius 0.13 m) metal. 4. Bottom cap: a flat cone (leather) closing tube. 5. Strap: a torus (major radius 0.25 m) leather attached to side. 6. Buckles: two small boxes on strap ends metal. 7. Arrow slots: twelve thin boxes radiating from spine inside tube. 8. Decorative studs: tiny cylinders on leather surface.",
+  "created": "2026-12-15T22:09:29Z",
+  "attempts": 0
+}

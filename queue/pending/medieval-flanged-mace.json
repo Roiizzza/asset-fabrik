@@ -1,0 +1,47 @@
+{
+  "id": "medieval-flanged-mace",
+  "name": "Medieval Flanged Mace",
+  "category": "weapons",
+  "style": "medieval",
+  "description": "Ein einhändiger Streitkolben mit einem zylindrischen Griff, einem kugelförmigen Kopf und acht metallenen Flanken. Alles aus Boxen, Zylindern, Kegeln und einer Kugel zusammengesetzt.",
+  "tags": [
+    "weapon",
+    "mace",
+    "flanged",
+    "medieval"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.15,
+    0.15,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#b0b8c0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished steel texture, top-down"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#4a3020",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    },
+    {
+      "name": "iron_spike",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly medieval flanged mace, steel head with eight flanges, leather-wrapped handle, iron spikes, isolated on neutral background",
+  "trellis_prompt": "low-poly medieval flanged mace steel head leather grip",
+  "build_notes": "1. Handle: a long cylinder (length 0.7 m, radius 0.025 m). 2. Grip wrap: a torus around the handle middle. 3. Pommel: a sphere at the handle end. 4. Head core: a sphere (radius 0.07 m). 5. Eight flanges: thin boxes radiating from the core, each 0.12 m long. 6. Flange tips: small cones on each box end. 7. Central spike: a cone on top of the core. 8. Rivet details: tiny cylinders on flange bases.",
+  "created": "2026-12-15T22:09:29Z",
+  "attempts": 0
+}
