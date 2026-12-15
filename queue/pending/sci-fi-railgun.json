@@ -42,6 +42,6 @@
   "trellis_prompt": "sci-fi hard surface railgun with glowing core",
   "build_notes": "The main barrel is a long box 0.3x0.05x0.05 m. Four thin boxes attached as cooling fins run along the barrel length. A cylindrical connector at the rear houses the power cell. A glowing cylindrical core sits inside the barrel front. Two small boxes form the trigger guard and grip. All pieces are aligned on a central axis.",
   "created": "2026-12-15T07:23:20Z",
-  "attempts": 1,
-  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
+  "attempts": 2,
+  "last_error": "ApiError: moonshotai/kimi-k3.1-pro: Anfrage nach 2 Versuchen fehlgeschlagen: HTTP 429: {\"status\":429,\"title\":\"Too Many Requests\"}; nvidia/nemotron-3-ultra-550b-a55b: Anfrage nach 4 Versuchen fehlgeschlagen: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }

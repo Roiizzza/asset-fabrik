@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-15T08:46:30Z",
-  "count": 79,
+  "generated": "2026-12-15T09:59:48Z",
+  "count": 80,
   "categories": {
+    "sci-fi": 7,
     "decoration": 7,
     "nature": 7,
     "vehicles": 7,
@@ -12,7 +13,6 @@
     "characters-accessories": 6,
     "food": 6,
     "architecture": 6,
-    "sci-fi": 6,
     "weapons": 6
   },
   "license": {
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-energy-conduit",
+      "name": "Sci-Fi Energy Conduit",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein modulares Sci-Fi-Energieleitungsstück mit sechseckigen Rohren, Flanschverbindern und leuchtenden Anzeigestreifen.",
+      "tags": [
+        "sci-fi",
+        "conduit",
+        "hard-surface"
+      ],
+      "tris": 3956,
+      "dims": [
+        0.434,
+        0.434,
+        1.065
+      ],
+      "created": "2026-12-15T09:31:43Z",
+      "method": "script",
+      "materials": [
+        "conduit_metal",
+        "glow_strip",
+        "connector_metal"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-energy-conduit/model.glb",
+        "preview": "assets/sci-fi-energy-conduit/preview.webp",
+        "script": "assets/sci-fi-energy-conduit/script.py",
+        "fbx": "assets/sci-fi-energy-conduit/model.fbx",
+        "concept": "assets/sci-fi-energy-conduit/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 199412,
+        "model.fbx": 606140
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Das Modell erahnt grob die Form eines Sci-Fi-Energieleitungsstücks mit Sockel und seitlichem Flansch, wirkt aber zu zylindrisch, zu hoch und zu glatt im Vergleich zur Referenz.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-wall-art",
       "name": "Post-Apocalyptic Scrap Wall Art",
