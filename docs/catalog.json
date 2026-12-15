@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-15T00:46:37Z",
-  "count": 60,
+  "generated": "2026-12-15T02:31:00Z",
+  "count": 64,
   "categories": {
+    "sci-fi": 6,
+    "furniture": 6,
+    "nature": 6,
+    "weapons": 6,
     "food": 5,
-    "sci-fi": 5,
     "tools": 5,
     "containers": 5,
-    "furniture": 5,
-    "weapons": 5,
     "decoration": 5,
     "vehicles": 5,
     "characters-accessories": 5,
     "props": 5,
-    "nature": 5,
     "architecture": 5
   },
   "license": {
@@ -20,6 +20,230 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-energy-cell",
+      "name": "Sci-Fi Energy Cell",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter zylindrischer Energiespeicher mit seitlichen Lüftungsschlitzen, zwei Endkappen und einem leuchtenden Kern. Ideal für futuristische Level‑Props.",
+      "tags": [
+        "energy",
+        "cylinder",
+        "hard-surface",
+        "glow"
+      ],
+      "tris": 4136,
+      "dims": [
+        0.784,
+        0.455,
+        0.5
+      ],
+      "created": "2026-12-15T01:42:45Z",
+      "method": "script",
+      "materials": [
+        "hull_metal",
+        "core_glow",
+        "seal_rubber"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-energy-cell/model.glb",
+        "preview": "assets/sci-fi-energy-cell/preview.webp",
+        "script": "assets/sci-fi-energy-cell/script.py",
+        "fbx": "assets/sci-fi-energy-cell/model.fbx",
+        "concept": "assets/sci-fi-energy-cell/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 266196,
+        "model.fbx": 1024140
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer liegender Zylinder mit Nieten und Ringen, aber ohne leuchtenden Kern, Dichtring, Lüftungsschlitze und ohne die charakteristische Verjüngung der Referenz.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "lowpoly-workbench",
+      "name": "Low‑Poly Workbench",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "description": "Eine stilisierte Werkbank mit massiver Tischplatte, vier Beinen, unterer Ablage, Lochwand, Schraubstock, Werkzeughaltern und einer Schublade. Klare geometrische Formen für Low‑Poly‑Look.",
+      "tags": [
+        "workbench",
+        "lowpoly",
+        "stylized",
+        "furniture"
+      ],
+      "tris": 5780,
+      "dims": [
+        1.264,
+        0.788,
+        0.96
+      ],
+      "created": "2026-12-15T01:42:08Z",
+      "method": "script",
+      "materials": [
+        "top_wood",
+        "frame_metal",
+        "pegboard_metal"
+      ],
+      "files": {
+        "glb": "assets/lowpoly-workbench/model.glb",
+        "preview": "assets/lowpoly-workbench/preview.webp",
+        "script": "assets/lowpoly-workbench/script.py",
+        "fbx": "assets/lowpoly-workbench/model.fbx",
+        "concept": "assets/lowpoly-workbench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 242408,
+        "model.fbx": 127756
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine grob erkennbare Low-Poly-Werkbank mit Platte, Beinen, Schublade und Rückwand, aber ohne Lochraster und Werkzeughalter.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 3,
+        "scores": [
+          6,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "lowpoly-rocky-outcrop",
+      "name": "Low‑Poly Rocky Outcrop",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Eine stilisierte Felsformation aus mehreren kantigen Blöcken, Prismen und einer Spalte, mit Moosflecken. Geeignet für Low‑Poly‑Umgebungen.",
+      "tags": [
+        "rock",
+        "outcrop",
+        "lowpoly",
+        "nature"
+      ],
+      "tris": 784,
+      "dims": [
+        2.414,
+        1.91,
+        1.51
+      ],
+      "created": "2026-12-15T01:16:12Z",
+      "method": "script",
+      "materials": [
+        "rock_stone",
+        "moss_green",
+        "dirt_brown"
+      ],
+      "files": {
+        "glb": "assets/lowpoly-rocky-outcrop/model.glb",
+        "preview": "assets/lowpoly-rocky-outcrop/preview.webp",
+        "script": "assets/lowpoly-rocky-outcrop/script.py",
+        "fbx": "assets/lowpoly-rocky-outcrop/model.fbx",
+        "concept": "assets/lowpoly-rocky-outcrop/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 119448,
+        "model.fbx": 559948
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grauer Blockhaufen auf einer flachen Basisplatte mit schwarzen Löchern, der grob an einen Fels erinnert, aber den spitzen zentralen Keil und die Moosflecken der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "postapocalyptic-scrap-sword",
+      "name": "Post‑Apocalyptic Scrap Sword",
+      "category": "weapons",
+      "style": "post-apocalyptic",
+      "description": "Eine grob geschmiedete Klinge aus Schrottmetall mit breitem Fuller, einfacher Parierstange, gewickeltem Griff und stumpfem Knauf. Zeigt Verschleiß und Rost.",
+      "tags": [
+        "sword",
+        "scrap",
+        "postapoc",
+        "weapon"
+      ],
+      "tris": 3252,
+      "dims": [
+        0.2,
+        0.079,
+        1.119
+      ],
+      "created": "2026-12-15T01:13:51Z",
+      "method": "script",
+      "materials": [
+        "blade_steel",
+        "grip_leather",
+        "guard_steel"
+      ],
+      "files": {
+        "glb": "assets/postapocalyptic-scrap-sword/model.glb",
+        "preview": "assets/postapocalyptic-scrap-sword/preview.webp",
+        "script": "assets/postapocalyptic-scrap-sword/script.py",
+        "fbx": "assets/postapocalyptic-scrap-sword/model.fbx",
+        "concept": "assets/postapocalyptic-scrap-sword/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 245216,
+        "model.fbx": 1352700
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein langes, schmales Schwert mit Parierstange und kugelförmigem Knauf, dessen Griff jedoch eine spiralförmige Struktur statt Lederwindungen aufweist und dessen Klinge spitz statt abgerundet endet.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-donut-tower",
       "name": "Cute Pastel Donut Tower",

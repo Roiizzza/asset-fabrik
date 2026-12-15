@@ -1,0 +1,174 @@
+{
+  "id": "sci-fi-energy-cell",
+  "name": "Sci-Fi Energy Cell",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter zylindrischer Energiespeicher mit seitlichen Lüftungsschlitzen, zwei Endkappen und einem leuchtenden Kern. Ideal für futuristische Level‑Props.",
+  "tags": [
+    "energy",
+    "cylinder",
+    "hard-surface",
+    "glow"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#5a5f63",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel metal texture, scratches, scuffs, worn industrial surface, PBR"
+    },
+    {
+      "name": "core_glow",
+      "color": "#f0d060",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive plasma texture, top-down"
+    },
+    {
+      "name": "seal_rubber",
+      "color": "#2b2b2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber gasket texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T01:42:45Z",
+  "method": "script",
+  "tris": 4136,
+  "verts": 2152,
+  "dims": [
+    0.784,
+    0.455,
+    0.5
+  ],
+  "poly_budget": 5200,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer liegender Zylinder mit Nieten und Ringen, aber ohne leuchtenden Kern, Dichtring, Lüftungsschlitze und ohne die charakteristische Verjüngung der Referenz.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 2,
+      "looks_like": "Ein stehender, offener grauer Zylinder mit Bändern und seitlichen Flanschen, der keinerlei Ähnlichkeit mit dem liegenden Sci-Fi-Energiespeicher mit leuchtendem Kern aufweist.",
+      "geometry_problems": [
+        "Hauptzylinder: Um 90 Grad drehen, sodass der Zylinder liegend ist und die Öffnung linksseitig zeigt (Länge ca. 0.5 m, Durchmesser ca. 0.3 m).",
+        "Kernöffnung: An der linken Stirnseite eine kreisförmige Öffnung mit leuchtendem Kern hinzufügen (Durchmesser ca. 0.1 m).",
+        "Dichtring: Einen dicken Gummi-Ring um die linke Kernöffnung positionieren.",
+        "Seitenplatte: Die rechte Stirnseite mit einer flachen Platte, ovaler Vertiefung und Lüftungsschlitzen gestalten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein grauer, untexturierter Zylinder mit flacher Endplatte rechts; der leuchtende Kern, Dichtring, Lüftungsschlitze, Bänder und Nieten fehlen vollständig.",
+      "geometry_problems": [
+        "Kernöffnung: Füge linksseitig eine kreisförmige Öffnung mit ca. 0.1 m Durchmesser hinzu und platziere einen leuchtenden Kern (core_glow) darin.",
+        "Dichtring: Setze um die linke Kernöffnung einen dichten Gummi-Dichtring (seal_rubber) mit ca. 0.14 m Außendurchmesser.",
+        "Lüftungsschlitze: Füge auf der rechten flachen Seitenplatte und der unteren Zylinderhälfte schmale rechteckige Lüftungsschlitze (ca. 0.02 x 0.08 m) hinzu.",
+        "Bänder: Füge zwei schmale Metallbänder (hull_metal, Breite ca. 0.02 m) um den Hauptzylinder mittig und hinten hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer liegender Zylinder mit Nieten und Ringen, aber ohne leuchtenden Kern, Dichtring, Lüftungsschlitze und ohne die charakteristische Verjüngung der Referenz.",
+      "geometry_problems": [
+        "Kern: Füge einen leuchtenden zylindrischen Kern (Durchmesser ca. 1/3 des Zylinders) auf der linken Stirnseite hinzu.",
+        "Dichtring: Füge einen dicken dunkelgrauen Dichtring um die linke Kernöffnung hinzu.",
+        "Lüftungsschlitze: Füge schmale rechteckige Lüftungsschlitze auf der rechten flachen Seitenplatte und an der unteren Zylinderhälfte hinzu.",
+        "Verjüngung: Verjünge den Hauptzylinder leicht von links nach rechts, sodass er spitzer ausläuft (Referenz: Länge:Durchmesser ca. 2.5:1)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein dunkelgrauer liegender Zylinder mit zwei ähnlichen Endplatten, ohne leuchtenden Kern und ohne die charakteristische asymmetrische Form der Referenz.",
+      "geometry_problems": [
+        "Kernöffnung linksseitig fehlt: kreisförmige Öffnung mit Durchmesser ca. 1/3 des Zylinders hinzufügen, leuchtenden Kern einsetzen und dicken Dichtring drumherum platzieren.",
+        "Seitenplatte rechtsseitig falsch geformt: von quadratisch mit rundem Kreis zu flacher Platte mit ovaler Vertiefung und Lüftungsschlitzen ändern.",
+        "Lüftungsschlitze fehlen: schmale Rechtecke auf der rechten Seitenplatte und unterer Zylinderhälfte hinzufügen.",
+        "Stirnvorsprünge rechts fehlen: kleine Zylinder an der rechten Stirnkante hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 266196,
+    "model.fbx": 1024140
+  }
+}

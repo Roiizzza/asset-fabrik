@@ -43,5 +43,6 @@
   "trellis_prompt": "sci-fi hard surface tall supply locker metal door vents shelves",
   "build_notes": "Create a tall box for the main hull. Add a second box of same footprint but thinner as the door, attached with two thin cylinder hinges on one side. Place a small box on the door for the lock mechanism. Cut four thin boxes on the sides as vent grilles. Attach a horizontal cylinder as a handle on the door. Inside, add three evenly spaced thin boxes as shelves. Add four short cylinders at the bottom corners as stacking feet. Finish with a thin torus around the door frame as a rubber seal.",
   "created": "2026-12-15T00:48:55Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 3/10 unter Mindestwert 5 (script)"
 }
