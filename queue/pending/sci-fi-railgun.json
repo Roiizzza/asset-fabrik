@@ -43,5 +43,5 @@
   "build_notes": "The main barrel is a long box 0.3x0.05x0.05 m. Four thin boxes attached as cooling fins run along the barrel length. A cylindrical connector at the rear houses the power cell. A glowing cylindrical core sits inside the barrel front. Two small boxes form the trigger guard and grip. All pieces are aligned on a central axis.",
   "created": "2026-12-15T07:23:20Z",
   "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 6 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }

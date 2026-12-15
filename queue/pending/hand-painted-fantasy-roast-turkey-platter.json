@@ -43,5 +43,6 @@
   "trellis_prompt": "hand-painted fantasy roast turkey platter with herbs and garnish",
   "build_notes": "Model the turkey body as a large tapered cylinder for the breast and two smaller cylinders for legs. Add wing boxes attached to sides. Create a platter as a thin flattened box. Place the turkey centered on platter. Add herb sprigs as small cone clusters around. Include vegetable chunks as irregular boxes (carrots, potatoes). Add a gravy boat as a small cylinder with spout. Finish with decorative leaf planes.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }
