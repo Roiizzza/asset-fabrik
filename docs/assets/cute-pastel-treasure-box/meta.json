@@ -1,0 +1,165 @@
+{
+  "id": "cute-pastel-treasure-box",
+  "name": "Cute Pastel Treasure Box",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Eine kleine pastellfarbene Truhe mit gewölbtem Deckel, goldenen Beschlägen und einem Herz-Schloss.",
+  "tags": [
+    "treasure",
+    "box",
+    "pastel"
+  ],
+  "size_m": [
+    0.35,
+    0.25,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#E6E6FA",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel pink wood grain texture, top-down"
+    },
+    {
+      "name": "gold",
+      "color": "#E6C868",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny gold metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T23:25:45Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7403,
+  "dims": [
+    0.263,
+    0.244,
+    0.2
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine pastellviolette Schatztruhe mit deutlich zu hohem und stark gewölbtem Deckel, fehlendem Herzschloss sowie zusätzlichen goldenen Bändern und Seitenverzierungen statt der vorgesehenen Zierpunkte.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein pastellfarbener, stark gerundeter Behälter mit gewölbtem Deckel und goldenen Bändern, der eher an ein kleines Fass erinnert als an die rechteckige Schatztruhe mit Herzschloss.",
+      "geometry_problems": [
+        "Unterteil: Die Seiten sind zu stark gerundet und zylindrisch statt rechteckig mit abgeschrägten Ecken; Grundfläche auf ca. 0.35 x 0.25 m geradeziehen und Ecken dezent abrunden.",
+        "Deckel: Der Deckel sitzt als durchgehender Bogen über dem Körper statt als separater, aufliegender Quader mit gewölbter Oberseite; Deckel flacher ausführen und Naht zum Unterteil sichtbar machen.",
+        "Verschluss: Das Schloss ist ein kleiner runder Riegel statt eines Herzens; herzförmiges Schloss vorne mittig ersetzen, ca. 0.05 m hoch.",
+        "Zierpunkte: Fehlende zwei kleine weiße Kugeln links und rechts neben dem Verschluss hinzufügen, je ca. 0.02 m Durchmesser."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine pastellviolette Schatztruhe mit deutlich zu hohem und stark gewölbtem Deckel, fehlendem Herzschloss sowie zusätzlichen goldenen Bändern und Seitenverzierungen statt der vorgesehenen Zierpunkte.",
+      "geometry_problems": [
+        "Deckel: Höhe reduzieren auf ca. 0.07 m (1/3 der Gesamthohe von 0.2 m) und Oberwolbung flacher gestalten, um der Referenzsilhouette zu entsprechen.",
+        "Verschluss: Aktuelles Band/Schnalle entfernen und durch herzformiges goldenes Schloss vorne mittig ersetzen, bestehend aus Herz unten und kreisförmigen Elementen oben.",
+        "Zierpunkte: Zwei kleine hellweiße Kugeln (ca. 0.02 m Durchmesser) vorne links und rechts neben dem Verschluss hinzufugen.",
+        "Seitenflächen: Breite goldene Banden und weiße Herz-Verzierungen an den Seiten entfernen, da diese in der Referenz nicht vorhanden sind."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine große, offene pastellfarbene Kiste mit Bällen im Inneren, Seitengriffen und geöffnetem Deckel statt einer geschlossenen niedrigen Schatztruhe mit Herzschloss.",
+      "geometry_problems": [
+        "Deckel: Schließen und in eine gewölbte Form bringen, die flach auf dem Unterteil aufliegt (aktuell geöffnet nach hinten geklappt).",
+        "Vorderseite: Herzförmiges goldenes Schloss mittig hinzufügen (aktuell fehlt als Hauptmerkmal).",
+        "Vorderseite: Zwei kleine hellweiße Kugeln links und rechts neben dem Schloss hinzufügen (aktuell fehlen als Zierpunkte).",
+        "Unterteil: Von offener Kiste mit Eckenverstärkungen und Seitengriffen in einen geschlossenen, stark abgerundeten Quader umformen (aktuell völlig andere Geometrie)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine pastellviolette Truhe mit Polka-Dots, großen Eckkugeln und goldenen Ringen statt des herzförmigen Schlosses.",
+      "geometry_problems": [
+        "Verschluss: Das vorne mittig angebrachte goldene Ring-Schloss entfernen und durch ein herzförmiges Schloss ersetzen, ca. 0.05 m hoch und 0.04 m breit, zentriert auf der Front.",
+        "Zierpunkte: Zwei kleine hellweiße Kugeln (Durchmesser ca. 0.02 m) vorne links und rechts neben dem Schloss hinzufügen; die großen Kugeln an den vier Ecken entfernen und die Ecken stattdessen stark abrunden.",
+        "Deckel: Eine sichtbare Naht zwischen Deckel und Unterteil einarbeiten, umlaufend, ca. 0.01 m tief.",
+        "Seiten: Die großen goldenen Ringe an den Seitenseiten entfernen und durch kleine goldene Nieten oder glatte Fläche ersetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1114504,
+    "model.fbx": 1752636
+  }
+}

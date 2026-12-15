@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-15T23:26:26Z",
-  "count": 108,
+  "generated": "2026-12-15T23:26:50Z",
+  "count": 109,
   "categories": {
+    "containers": 10,
     "props": 10,
     "architecture": 10,
     "nature": 10,
@@ -9,7 +10,6 @@
     "vehicles": 9,
     "food": 9,
     "decoration": 9,
-    "containers": 9,
     "tools": 9,
     "sci-fi": 8,
     "weapons": 8,
@@ -20,6 +20,59 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-treasure-box",
+      "name": "Cute Pastel Treasure Box",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Eine kleine pastellfarbene Truhe mit gewölbtem Deckel, goldenen Beschlägen und einem Herz-Schloss.",
+      "tags": [
+        "treasure",
+        "box",
+        "pastel"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.263,
+        0.244,
+        0.2
+      ],
+      "created": "2026-12-15T23:25:45Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-treasure-box/model.glb",
+        "preview": "assets/cute-pastel-treasure-box/preview.webp",
+        "fbx": "assets/cute-pastel-treasure-box/model.fbx",
+        "concept": "assets/cute-pastel-treasure-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114504,
+        "model.fbx": 1752636
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine pastellviolette Schatztruhe mit deutlich zu hohem und stark gewölbtem Deckel, fehlendem Herzschloss sowie zusätzlichen goldenen Bändern und Seitenverzierungen statt der vorgesehenen Zierpunkte.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-iron-brazier",
       "name": "Medieval Iron Brazier",
