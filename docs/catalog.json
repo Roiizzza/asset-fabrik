@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-15T21:57:38Z",
-  "count": 93,
+  "generated": "2026-12-15T21:59:58Z",
+  "count": 94,
   "categories": {
     "tools": 9,
     "props": 9,
+    "food": 8,
     "architecture": 8,
     "furniture": 8,
     "characters-accessories": 8,
     "nature": 8,
     "containers": 8,
-    "food": 7,
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "pastel-bento-box",
+      "name": "Pastel Bento Box",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Eine niedliche, quadratische Bento-Box in Pastellfarben mit Unterteilungen, Reis, Lachs, Ei und Brokkoli.",
+      "tags": [
+        "food",
+        "japanese",
+        "lunch",
+        "cute",
+        "plastic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.215,
+        0.215,
+        0.06
+      ],
+      "created": "2026-12-15T21:59:31Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_plastic",
+        "white_rice",
+        "food_assortment"
+      ],
+      "files": {
+        "glb": "assets/pastel-bento-box/model.glb",
+        "preview": "assets/pastel-bento-box/preview.webp",
+        "fbx": "assets/pastel-bento-box/model.fbx",
+        "concept": "assets/pastel-bento-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132792,
+        "model.fbx": 1845948
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine pastellrosa Bento-Box mit Deckel und Lebensmitteln, die grob der Referenz entspricht, aber feine Details wie das Reisgesicht und die Deckel-Griffmulde fehlen und die Proportionen leicht abweichen",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "sci-fi-hard-surface-cargo-bay-door",
       "name": "Sci-Fi Hard Surface Cargo Bay Door",

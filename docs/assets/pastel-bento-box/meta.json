@@ -1,0 +1,191 @@
+{
+  "id": "pastel-bento-box",
+  "name": "Pastel Bento Box",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Eine niedliche, quadratische Bento-Box in Pastellfarben mit Unterteilungen, Reis, Lachs, Ei und Brokkoli.",
+  "tags": [
+    "food",
+    "japanese",
+    "lunch",
+    "cute",
+    "plastic"
+  ],
+  "size_m": [
+    0.18,
+    0.12,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#F4C2D7",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic surface, subtle injection molding marks, pastel pink"
+    },
+    {
+      "name": "white_rice",
+      "color": "#FFFFFF",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable short grain rice texture, tiny individual grains, matte white"
+    },
+    {
+      "name": "food_assortment",
+      "color": "#4CAF50",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized food texture atlas, salmon pink, tamago yellow, broccoli green, plum purple, flat colors"
+    }
+  ],
+  "created": "2026-12-15T21:59:31Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11631,
+  "dims": [
+    0.215,
+    0.215,
+    0.06
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine pastellrosa Bento-Box mit Deckel und Lebensmitteln, die grob der Referenz entspricht, aber feine Details wie das Reisgesicht und die Deckel-Griffmulde fehlen und die Proportionen leicht abweichen",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine pastellrosa Bento-Box mit Deckel und Lebensmitteln, die grob der Referenz entspricht, aber feine Details wie das Reisgesicht und die Deckel-Griffmulde fehlen und die Proportionen leicht abweichen",
+      "geometry_problems": [
+        "Deckel: Griffmulde auf der Oberseite fehlt; eine ovale Vertiefung als Griff hinzufügen, ca. 0.02 m breit und 0.004 m tief, mittig auf der Deckeloberseite.",
+        "Reis: Gesicht fehlt; zwei kleine Punkte als Augen und einen kleinen Strich als Mund im Reishaufen oben links modellieren, jeweils ca. 0.003 m groß."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine offene pastellrosa Bento-Box ohne Deckel und ohne Gesicht im Reis, mit den meisten Speisen darin.",
+      "geometry_problems": [
+        "Deckel fehlt komplett und muss als ovaler, flacher Zylinder mit Griffmulde oben links schräg auf die Schale gesetzt werden (ca. 0.18 x 0.12 x 0.02 m).",
+        "Reis: Fehlendes Gesicht (zwei Punkte und kleiner Mund) muss auf dem weißen Reishaufen oben links hinzugefügt werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine pastellrosa Bento-Box mit Deckel, aber ohne jegliche Inneninhalte, Trennwände oder Lebensmittel und mit flach aufliegendem statt schräg gesetztem Deckel.",
+      "geometry_problems": [
+        "Deckel: Setze den Deckel schräg auf die Schale, sodass er oben links aufliegt, statt flach und mittig aufzusitzen.",
+        "Innenraum: Füge Trennwände und die fehlenden Lebensmittel (Reis, Lachs, Ei, Brokkoli, dunkle Kugel) in die Schale ein.",
+        "Deckel: Füge eine Griffmulde auf die Oberseite des Deckels hinzu.",
+        "Schale: Runde die Ecken der Schale stärker ab, um der Referenzsilhouette zu entsprechen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine leere, längliche pastellviolette Schachtel ohne Deckel, Trennwände oder Nahrungsmittel, die nicht wie eine Bento-Box aussieht.",
+      "geometry_problems": [
+        "Hauptschale: Von der aktuellen länglichen Ovalform auf eine quadratische Form mit abgerundeten Ecken ändern, Breite ca. 0.18 m, Tiefe ca. 0.12 m, Höhe ca. 0.06 m.",
+        "Deckel: Fehlenden Deckel als flachen Ovalzylinder oben links hinzufügen, geneigt schräg aufgesetzt mit Griffmulde oben.",
+        "Trennwand: Fehlende Innen-Trennwände für die Fächer in der Schale hinzufügen.",
+        "Nahrungsteile: Fehlende Elemente Reis, Lachs, Brokkoli, Ei und dunkle Kugel als separate Meshes an den Referenzpositionen hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine pastellrosa Bento-Box mit durchgehender körniger Oberfläche, flach aufliegendem Deckel und ohne erkennbare Innenfächer, Lebensmittel oder Gesicht.",
+      "geometry_problems": [
+        "Deckel: Positioniere den Deckel schräg auf der oberen linken Schalenkante statt flach mittig.",
+        "Schale: Reduziere die Gesamthöhe auf ca. 0.06 m, um das flache 2:1-Verhältnis der Referenz zu erreichen.",
+        "Fächer: Füge Innen-Trennwände hinzu, um die vier Fächer der Referenz abzubilden.",
+        "Lebensmittel: Füge die fehlenden Einzelteile (Reis mit Gesicht, Lachs, Brokkoli, Ei, dunkle Kugel) als separate Geometrien in den Fächern hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132792,
+    "model.fbx": 1845948
+  }
+}
