@@ -35,6 +35,6 @@
   "trellis_prompt": "cartoon chunky wooden fence panel with metal caps",
   "build_notes": "Two vertical posts: tall boxes. Three horizontal rails: long boxes spaced evenly. Top decorative finials: cones on each post. Bottom base plates: thin boxes. Four metal caps: small cylinders on post tops and rail ends. All components aligned to a 0.05 m grid.",
   "created": "2026-12-15T22:46:37Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
