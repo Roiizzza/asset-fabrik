@@ -1,0 +1,172 @@
+{
+  "id": "cartoon-chunky-handcart",
+  "name": "Cartoon Chunky Handcart",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein simpler, klobiger Handkarren mit kastenförmigem Holzaufbau, zwei großen Rädern und einem stabilen Griff.",
+  "tags": [
+    "handcart",
+    "cart",
+    "transport"
+  ],
+  "size_m": [
+    0.9,
+    0.5,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#E6CFA5",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered timber texture, top-down, warm brown"
+    },
+    {
+      "name": "metal_wheel",
+      "color": "#C99A86",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron texture, dark gray with subtle pitting"
+    },
+    {
+      "name": "metal_axle",
+      "color": "#B07A60",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed steel texture"
+    }
+  ],
+  "created": "2026-12-15T22:57:48Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10313,
+  "dims": [
+    0.929,
+    0.626,
+    0.7
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein holzener Karren mit vier Speichenrädern und kurzen Bügelgriffen statt der langen gebogenen Griffe und massiven Räder der Referenz.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, untexturierter Low-Poly-Karren mit Speichenrädern und nach vorne ragenden Deichseln statt der vorgesehenen nach oben gebogenen Griffe.",
+      "geometry_problems": [
+        "Griffe: Die beiden Stangen ragen nach vorne statt nach oben hinten; baue sie um zu zwei gebogenen Griffen, die ca. 0.35 m hoch nach hinten oben zeigen.",
+        "Räder: Die Speichenräder müssen durch dicke Zylinder-Räder mit ca. 0.2 m Durchmesser ersetzt werden.",
+        "Wannenrand: Fehlender heller Randstreifen oben an der Ladewanne hinzufügen.",
+        "Naben: Kleine helle Nabenkreise in die Radmitte setzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein brauner, speichiger Karren mit langer Deichsel vorne statt eines chunkigen Handkarren mit Griffe hinten und dicken Rädern.",
+      "geometry_problems": [
+        "Griff: Die beiden hinteren Stützen in gebogene Griffe nach oben umformen, ca. 0.3 m hoch, oben abgeflacht, statt senkrechter Stützen.",
+        "Rad: Die speichigen Wagenräder durch dicke Zylinder ohne Speichen ersetzen, Durchmesser ca. 0.35 m, chunky Stil.",
+        "Ladewanne: Die flache Ladefläche mit Latten zu einer geschlossenen, kastenförmigen Wanne umbauen, Höhe ca. 0.25 m, leicht nach oben erweiternd.",
+        "Deichsel: Die lange Deichsel vorne entfernen, da im Referenzbild nicht vorhanden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein holzener Karren mit vier Speichenrädern und kurzen Bügelgriffen statt der langen gebogenen Griffe und massiven Räder der Referenz.",
+      "geometry_problems": [
+        "Griffe: Die beiden langen, nach hinten gebogenen Griffe fehlen; ersetze die kurzen Bügel an der Wanne durch zwei lange gebogene Zylindergriffe hinten, ca. 0.4 m lang, nach oben und hinten gerichtet.",
+        "Räder: Die vier Räder sind Speichenräder statt massiver dicker Zylinder; ändere sie zu massiven rosa-braunen Zylindern mit ca. 0.35 m Durchmesser und kleinen hellen Naben in der Mitte.",
+        "Wannenrand: Der obere Rand der Ladewanne fehlt als dicker heller Streifen; füge einen ca. 0.05 m hohen hellen Holzrand oben an der Wanne hinzu.",
+        "Bodenplatte: Die Bodenplatte unter der Wanne ragt nicht leicht vor; lasse sie ca. 0.02 m über die Wanne hinausragen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkelbrauner, lattenverkleideter Karren mit Speichenrädern und geraden Stangen, der nicht dem hellen, klobigen Cartoon-Handkarren mit dicken Rädern und gebogenen Griffen entspricht.",
+      "geometry_problems": [
+        "griffe: Gerade Stangen durch gebogene Zylinder nach oben hinten ersetzen, oben abgeflacht, ca. 0.3 m hoch",
+        "raeder: Speichenräder durch vier dicke Zylinder-Räder ersetzen, Durchmesser ca. 0.25 m, an den Ecken positioniert",
+        "ladewanne: Latten/Gitter-Konstruktion durch massiven offenen Quader mit abgerundeten Kanten ersetzen, Breite ca. 0.6 m",
+        "bodenplatte: Fehlende dünne Bodenplatte unter der Wanne hinzufügen, leicht vorstehend, ca. 0.05 m dick"
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1142284,
+    "model.fbx": 1953532
+  }
+}

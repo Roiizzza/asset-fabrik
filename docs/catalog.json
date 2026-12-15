@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-15T22:54:01Z",
-  "count": 104,
+  "generated": "2026-12-15T22:58:09Z",
+  "count": 105,
   "categories": {
     "architecture": 10,
     "nature": 10,
+    "vehicles": 9,
     "food": 9,
     "decoration": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
     "weapons": 8,
-    "vehicles": 8,
     "furniture": 8,
     "characters-accessories": 8,
     "sci-fi": 7
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-handcart",
+      "name": "Cartoon Chunky Handcart",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein simpler, klobiger Handkarren mit kastenförmigem Holzaufbau, zwei großen Rädern und einem stabilen Griff.",
+      "tags": [
+        "handcart",
+        "cart",
+        "transport"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.929,
+        0.626,
+        0.7
+      ],
+      "created": "2026-12-15T22:57:48Z",
+      "method": "trellis",
+      "materials": [
+        "wood_body",
+        "metal_wheel",
+        "metal_axle"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-handcart/model.glb",
+        "preview": "assets/cartoon-chunky-handcart/preview.webp",
+        "fbx": "assets/cartoon-chunky-handcart/model.fbx",
+        "concept": "assets/cartoon-chunky-handcart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142284,
+        "model.fbx": 1953532
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein holzener Karren mit vier Speichenrädern und kurzen Bügelgriffen statt der langen gebogenen Griffe und massiven Räder der Referenz.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-burger-stack",
       "name": "Cartoon Chunky Burger Stack",
