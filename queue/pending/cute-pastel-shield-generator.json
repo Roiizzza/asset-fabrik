@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly cute pastel shield generator pink cube cyan glow metal frame",
   "build_notes": "1. Core: a 0.6 m cube (pastel plastic). 2. Four vertical emitter rings: thin toruses (radius 0.35 m) spaced evenly around core. 3. Central emission sphere: a 0.25 m sphere (glow material) floating 0.1 m above core. 4. Frame corners: eight thin boxes connecting core corners to ring centers. 5. Base platform: a flat box (1 m × 1 m × 0.1 m) metal frame. 6. Control panel: a small box on one side with cylinder knobs. 7. Antenna: a thin cylinder (height 0.4 m) topped with a cone. 8. Decorative bolts: tiny cylinders on frame edges.",
   "created": "2026-12-15T22:09:29Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

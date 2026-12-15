@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T22:35:36Z",
-  "count": 98,
+  "generated": "2026-12-15T22:38:23Z",
+  "count": 99,
   "categories": {
-    "nature": 9,
+    "nature": 10,
     "containers": 9,
     "tools": 9,
     "props": 9,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "fantasy-prism-crystal-cluster",
+      "name": "Fantasy Prism Crystal Cluster",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "description": "Eine Gruppe facettierter Kristallprismen auf einem steinernen Sockel, handbemalt mit leuchtenden Farbkanten. Besteht aus Prismen, Pyramiden, Kegeln und einer Box als Basis.",
+      "tags": [
+        "nature",
+        "crystal",
+        "prism",
+        "fantasy"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.173,
+        1.179,
+        1.5
+      ],
+      "created": "2026-12-15T22:26:49Z",
+      "method": "trellis",
+      "materials": [
+        "faceted_crystal",
+        "stone_base"
+      ],
+      "files": {
+        "glb": "assets/fantasy-prism-crystal-cluster/model.glb",
+        "preview": "assets/fantasy-prism-crystal-cluster/preview.webp",
+        "fbx": "assets/fantasy-prism-crystal-cluster/model.fbx",
+        "concept": "assets/fantasy-prism-crystal-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1140832,
+        "model.fbx": 1882124
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kompakter, bunter Kristallcluster auf einem pinken Sockel, der grob an die Referenz erinnert, aber in Form, Farbe und Proportionen stark abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-armored-tow-truck",
       "name": "Post-Apocalyptic Armored Tow Truck",

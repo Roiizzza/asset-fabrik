@@ -1,0 +1,184 @@
+{
+  "id": "fantasy-prism-crystal-cluster",
+  "name": "Fantasy Prism Crystal Cluster",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Eine Gruppe facettierter Kristallprismen auf einem steinernen Sockel, handbemalt mit leuchtenden Farbkanten. Besteht aus Prismen, Pyramiden, Kegeln und einer Box als Basis.",
+  "tags": [
+    "nature",
+    "crystal",
+    "prism",
+    "fantasy"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "faceted_crystal",
+      "color": "#B8D8E0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faceted crystal glass texture with subtle color shift, top-down"
+    },
+    {
+      "name": "stone_base",
+      "color": "#A8A898",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone slab texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T22:26:49Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10469,
+  "dims": [
+    1.173,
+    1.179,
+    1.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kompakter, bunter Kristallcluster auf einem pinken Sockel, der grob an die Referenz erinnert, aber in Form, Farbe und Proportionen stark abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein rein lila gefärbter Kristallhaufen ohne steinernen Sockel und ohne die farbigen, gestuften Kristalle der Referenz.",
+      "geometry_problems": [
+        "stone_base: Füge einen runden, rissigen steinernen Sockel unter den Kristallcluster hinzu, ca. 0,6 m Durchmesser und 0,15 m Höhe.",
+        "central_crystal: Setze einen hohen zentralen Kristallprisma mit Pyramide in die Mitte, der ca. 1,0 m hoch ist und die seitlichen Kristalle überragt.",
+        "side_crystals: Ordne seitliche Kristalle stufenweise niedriger und nach außen geneigt an, mit großen Kristallen links hinten und rechts hinten.",
+        "small_crystals: Füge kleine Kristallkegel und -prismen zwischen Sockel und großen Kristallen hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbig blauer Kristallcluster auf grauem Sockel, der die vielfarbigen, gestuften Kristalle und den rissigen Steinsockel der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Zentraler Kristall: Höhe um ca. 0,3 m erhöhen und Spitze spitzer ausformen, um auf Referenzhöhe von ca. 1,5 m zu kommen.",
+        "Seitliche Kristalle: Stufenweise niedriger anordnen und nach außen neigen, statt gleichhoch aufrecht zu stehen.",
+        "Basis: Rissige, unregelmäßige Kanten hinzufügen statt glatter Zylinderform.",
+        "Kleine Kristalle: Zwischen Basis und großen Kristallen kleine Kegel/Prismen hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein monochrom grauer Kristallcluster auf Sockel, der die grobe Umrissform andeutet, aber Farben, Materialien und feine Details komplett vermissen lässt.",
+      "geometry_problems": [
+        "Sockel: Als runder, flacher Zylinder mit sichtbaren Rissen neu modellieren, aktuell nicht als steinerner Sockel erkennbar (Breite ca. 1.2 m, flach).",
+        "Kleine untere Kristalle: Fehlende kleine Kegel und Prismen zwischen Basis und großen Kristallen hinzufügen.",
+        "Zentraler Kristall: Als hohes sechseckiges Prisma mit spitzer Pyramide ausformen und auf ca. 1.5 m Höhe bringen, aktuell zu kurz und klobig.",
+        "Seitliche Kristalle: Vier seitliche Prismen in den Ecken positionieren und stufenweise nach außen neigen, aktuell als unklarer grauer Haufen angeordnet."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Kristallcluster auf einem unregelmäßigen Fels-Sockel, der farblich und geometrisch stark von der hellen Referenz abweicht.",
+      "geometry_problems": [
+        "stone_base: Flacher rissiger Zylinder/Platte statt unregelmäßigem hohen Felsbrocken, Gesamthöhe auf ca. 0.2 m reduzieren und runde Form anpassen.",
+        "faceted_crystal: Seitliche Kristalle stärker nach außen geneigen (ca. 0.3 m Versatz) und stufenweise niedriger ausrichten, zentraler Kristall bleibt höchster Punkt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein kompakter, bunter Kristallcluster auf einem pinken Sockel, der grob an die Referenz erinnert, aber in Form, Farbe und Proportionen stark abweicht.",
+      "geometry_problems": [
+        "Basis: Umformen zu einem flachen, runden, rissigen Steinsockel statt des aktuellen pinken, hohen Behälters; Durchmesser ca. 1.0 m, Höhe ca. 0.2 m.",
+        "Seitliche Kristalle: Stufenweise niedriger und nach außen geneigt anordnen wie in der Referenz, zentraler Kristall höher setzen (Gesamthöhe ca. 1.5 m).",
+        "Kleine Kristalle: Kleine Kegel/Prismen zwischen Basis und großen Kristallen hinzufügen, da in der Referenz vorhanden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1140832,
+    "model.fbx": 1882124
+  }
+}
