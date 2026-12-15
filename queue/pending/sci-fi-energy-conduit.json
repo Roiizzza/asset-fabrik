@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-energy-conduit",
+  "name": "Sci-Fi Energy Conduit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein modulares Sci-Fi-Energieleitungsstück mit sechseckigen Rohren, Flanschverbindern und leuchtenden Anzeigestreifen.",
+  "tags": [
+    "sci-fi",
+    "conduit",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.4,
+    0.4,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "conduit_metal",
+      "color": "#3a3a3a",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark steel panel texture"
+    },
+    {
+      "name": "glow_strip",
+      "color": "#00ffcc",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable neon teal glow texture"
+    },
+    {
+      "name": "connector_metal",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed metal flange texture"
+    }
+  ],
+  "image_prompt": "A sci-fi energy conduit segment with hexagonal tubing, flange connectors, and glowing teal indicator strips, hard-surface style, neutral background.",
+  "trellis_prompt": "sci-fi hard surface energy conduit hexagonal tubing",
+  "build_notes": "The conduit segment is a hexagonal prism 0.4 m across, 1.0 m long. Flange connectors are short boxes at each end. Three glowing strips are thin boxes running along the prism edges. Internal support ribs are thin boxes spaced evenly inside. Two cylindrical ports on the sides allow linking. All parts follow a modular grid.",
+  "created": "2026-12-15T07:23:20Z",
+  "attempts": 0
+}
