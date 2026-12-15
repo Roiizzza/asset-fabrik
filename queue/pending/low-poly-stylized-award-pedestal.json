@@ -43,5 +43,5 @@
   "build_notes": "Create three tiered step boxes decreasing in size upward. Place a central column cylinder on top tier. Add a trophy as a cup shape using a cylinder and two handle tori. Mount four spotlight cones around column. Include plaque boxes on column faces. Add railing as thin torus around top tier. Finish with base platform box.",
   "created": "2026-12-15T16:15:13Z",
   "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 4 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
