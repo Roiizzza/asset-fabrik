@@ -1,0 +1,194 @@
+{
+  "id": "hand-painted-fantasy-candle-chandelier",
+  "name": "Hand-painted Fantasy Candle Chandelier",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "Ein handbemalter Kronleuchter aus dunklem Holz, Eisengestell, WachsKerzen und dekorativen Perlen, der an einer Kettenaufhängung hängt.",
+  "tags": [
+    "chandelier",
+    "candle",
+    "fantasy",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood_dark",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged wood grain with painted floral motifs, top-down view"
+    },
+    {
+      "name": "metal_iron",
+      "color": "#2b1b10",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable wrought iron texture with rivets, top-down view"
+    },
+    {
+      "name": "wax",
+      "color": "#f5f5f5",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth candle wax texture with subtle drips, top-down view"
+    }
+  ],
+  "created": "2026-12-15T22:43:20Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9030,
+  "dims": [
+    1.085,
+    1.084,
+    1.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbarer Kronleuchter mit zentraler Achse, mehreren Armen, Kerzen und Spitzen, aber ohne die charakteristischen geschwungenen Rankenarme und die Kettenaufhängung der Referenz.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, mehrstöckiger Kronleuchter mit vielen Armen und Kerzen, der nicht der schlanken vertikalen Referenzsilhouette entspricht.",
+      "geometry_problems": [
+        "Arme: Anzahl von aktuell vielen auf 4 reduzieren; jeden Arm als gebogenen Zylinder ca. 0.35 m lang seitlich nach außen und unten ausführen (Referenzbreite 0.8 m).",
+        "Kerzen: Bestehende Tassen-ähnliche Halter entfernen und an jedem Armende einen stumpfen Kegel als Halter plus einen weißen Zylinder ca. 0.2 m hoch als Kerze mit leichten Wachstropfen platzieren.",
+        "Spitzen: Obere und untere Spitze als schlanke Pyramiden/Kegel ca. 0.1 m hoch zentral ausrichten, sodass das Objekt insgesamt spitz zuläuft (Referenzhöhe 1.2 m).",
+        "Zentraler Stab: Um den zentralen Stab ca. 0.8 m lange ornamentale Metall-Ranken und Blätter anbringen, statt aktueller glatter Struktur."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Kronleuchter mit zentraler Achse, mehreren Armen, Kerzen und Spitzen, aber ohne die charakteristischen geschwungenen Rankenarme und die Kettenaufhängung der Referenz.",
+      "geometry_problems": [
+        "Fehlende Kettenaufhängung oben am zentralen Stab hinzufügen, damit das Objekt wie in der Referenz an einer Kette hängt.",
+        "Anzahl der Arme auf 4 reduzieren und die Armform stärker geschwungen und rankenartig gestalten wie im Referenzbild.",
+        "Kerzenhalter von einfachen Tellern zu stumpfen Kegeln umformen wie in der Referenz.",
+        "Untere Spitze proportionell kürzer und weniger nadelartig gestalten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein ringförmiger Kronleuchter mit vielen Armen statt der vertikalen, vierteiligen Referenzform.",
+      "geometry_problems": [
+        "Obere Spitze: Ersetze den aktuellen Aufsatz durch einen kleinen Pyramiden-Kegel, zentral oben, ca. 0.1 m hoch.",
+        "Arme: Reduziere auf vier Arme und biege sie seitlich nach außen und unten, je ca. 0.3 m lang.",
+        "Untere Spitze: Füge zentral unten einen nach unten zeigenden Kegel hinzu, ca. 0.15 m lang.",
+        "Kerzen: Reduziere auf vier weiße Kerzen in stumpfen Kegel-Halterungen, je ca. 0.2 m hoch, mit leichten Wachstropfen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkler, buschiger Kronleuchter mit vielen hängenden Spitzen statt der vier Kerzenarme und der vertikalen Rankenstruktur der Referenz.",
+      "geometry_problems": [
+        "Zentraler Stab: Einen langen dunkelbraunen Zylinder (ca. 1.0 m hoch, 0.08 m Ø) mit metallischen Ranken und Blättern in der Mitte einfügen, von der oberen bis zur unteren Spitze durchgehend.",
+        "Arme: Vier gebogene Arme seitlich nach außen und unten hinzufügen (je ca. 0.3 m lang), jeweils mit einem stumpfen Kegel als Kerzenhalter am Ende.",
+        "Kerzen und Flammen: Vier weiße Kerzenzylinder (ca. 0.06 m Ø, 0.25 m hoch) mit leichten Wachtropfen und gelbe Tropfenflammen oben auf die Armenden setzen.",
+        "Spitzen: Obere kleine Pyramiden-Kegelspitze und unteren zentralen nach unten zeigenden Kegel hinzufügen, um die vertikal spitz zulaufende Silhouette (Breite:Höhe ca. 1:1.1) zu erreichen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, stacheliger Kronleuchter mit vielen Spitzen, der kaum Ähnlichkeit mit dem Referenzbild hat und weder die vier Kerzenarme noch die Flammen zeigt.",
+      "geometry_problems": [
+        "Arme: Ersetzen Sie die vielen kleinen seitlichen Spitzen durch 4 gebogene Metallarme, die vom zentralen Stab ausgehen und nach außen-unten gebogen sind.",
+        "Kerzen: Fügen Sie an die Enden der 4 Arme weiße Kerzenzylinder hinzu, die derzeit komplett fehlen.",
+        "Flammen: Setzen Sie auf jede Kerze eine leuchtende, tropfenförmige gelbe Flamme, die derzeit fehlt.",
+        "Zentraler Stab: Ersetzen Sie die aktuelle dünne Aufhängung durch einen stabilen, dunkelbraunen zentralen Zylinder, der vertikal durch das Objekt verläuft."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1164664,
+    "model.fbx": 2076460
+  }
+}

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-15T22:38:23Z",
-  "count": 99,
+  "generated": "2026-12-15T22:43:40Z",
+  "count": 100,
   "categories": {
     "nature": 10,
+    "decoration": 9,
     "containers": 9,
     "tools": 9,
     "props": 9,
     "vehicles": 8,
-    "decoration": 8,
     "food": 8,
     "architecture": 8,
     "furniture": 8,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-candle-chandelier",
+      "name": "Hand-painted Fantasy Candle Chandelier",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "description": "Ein handbemalter Kronleuchter aus dunklem Holz, Eisengestell, WachsKerzen und dekorativen Perlen, der an einer Kettenaufhängung hängt.",
+      "tags": [
+        "chandelier",
+        "candle",
+        "fantasy",
+        "hand-painted"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.085,
+        1.084,
+        1.2
+      ],
+      "created": "2026-12-15T22:43:20Z",
+      "method": "trellis",
+      "materials": [
+        "wood_dark",
+        "metal_iron",
+        "wax"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-candle-chandelier/model.glb",
+        "preview": "assets/hand-painted-fantasy-candle-chandelier/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-candle-chandelier/model.fbx",
+        "concept": "assets/hand-painted-fantasy-candle-chandelier/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164664,
+        "model.fbx": 2076460
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer Kronleuchter mit zentraler Achse, mehreren Armen, Kerzen und Spitzen, aber ohne die charakteristischen geschwungenen Rankenarme und die Kettenaufhängung der Referenz.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "fantasy-prism-crystal-cluster",
       "name": "Fantasy Prism Crystal Cluster",
