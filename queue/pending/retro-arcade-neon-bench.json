@@ -1,0 +1,40 @@
+{
+  "id": "retro-arcade-neon-bench",
+  "name": "Retro Arcade Neon Bench",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Eine schlanke Bank mit leuchtenden Neon-Röhren an den Sitzkanten, getragen von winkelförmigen Metallbeinen.",
+  "tags": [
+    "bench",
+    "neon",
+    "retro",
+    "arcade",
+    "furniture"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    0.45,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "seat",
+      "color": "#1a1a2e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark matte plastic with subtle grain, top-down"
+    },
+    {
+      "name": "neon_tubes",
+      "color": "#00bfff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Retro arcade neon bench, dark seat with glowing blue neon tubing, angular metal legs, isolated on neutral background",
+  "trellis_prompt": "retro arcade neon bench dark seat blue glowing tubes",
+  "build_notes": "The seat is a long flat box with a slight curvature on the front edge. Two cylindrical neon tubes run along the front and rear edges of the seat. Four angular box legs support the seat at each corner. A thin box crossbrace connects the legs midway. Small box bolts fasten the legs to the seat. The neon tubes are separate emissive cylinders.",
+  "created": "2026-12-15T05:41:35Z",
+  "attempts": 0
+}

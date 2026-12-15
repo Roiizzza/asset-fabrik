@@ -1,0 +1,39 @@
+{
+  "id": "retro-arcade-pixel-visor",
+  "name": "Retro Arcade Pixel Visor",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger Neon-Visor mit pixeligen Seiten-Dekoren, der als Kopf-Accessoire getragen wird.",
+  "tags": [
+    "visor",
+    "neon",
+    "pixel",
+    "headwear"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.25,
+    0.15,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "frame",
+      "color": "#ff00aa",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable neon plastic with subtle grid lines, top-down"
+    },
+    {
+      "name": "lens",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Retro arcade style pixel visor, neon pink frame, cyan lens, isolated on neutral gray background, high contrast lighting",
+  "trellis_prompt": "retro arcade neon pixel visor with pink frame cyan lens",
+  "build_notes": "The visor frame is a rounded rectangular box forming the front curvature. Two cylindrical side arms extend from the frame to the temples. A thin torus forms the nose bridge. The lens is a flat scaled cylinder with a transparent material. Small box bolts decorate the front corners. A thin box strip runs along the top for the pixel decal.",
+  "created": "2026-12-15T05:41:35Z",
+  "attempts": 0
+}

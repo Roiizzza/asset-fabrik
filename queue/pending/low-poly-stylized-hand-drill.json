@@ -1,0 +1,40 @@
+{
+  "id": "low-poly-stylized-hand-drill",
+  "name": "Low-Poly Stylized Hand Drill",
+  "category": "tools",
+  "style": "low-poly stylized",
+  "description": "Ein kantiger Akku-Bohrer mit zylindrischem Bohrfutter, Abzug, Akkupack und Lüftungsschlitzen.",
+  "tags": [
+    "drill",
+    "handtool",
+    "lowpoly",
+    "cordless"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.18,
+    0.12,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "color": "#2c3e50",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte dark gray plastic with subtle injection molding lines, top-down"
+    },
+    {
+      "name": "metal_parts",
+      "color": "#7f8c8d",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized cordless hand drill, dark gray body, steel chuck and trigger, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized cordless hand drill dark gray steel",
+  "build_notes": "The drill housing is a rectangular box with rounded edges. A cylindrical chuck protrudes from the front. A box trigger sits beneath the handle. The battery pack is a flattened box at the rear. Vent grilles are modeled as thin boxes with cutout patterns. A small cylinder forms the forward/reverse selector. Two box screws secure the chuck. A thin torus acts as the grip ring.",
+  "created": "2026-12-15T05:41:35Z",
+  "attempts": 0
+}
