@@ -44,5 +44,5 @@
   "build_notes": "Create a thin torus for the headband ring. Attach two tall triangular prisms on top for the cat ears, slightly angled outward. Place a small flattened box at the center front for the bow knot, with two smaller boxes as bow loops. Add a thin cylindrical strap inside the torus for thickness. Add two tiny cylindrical studs on the band for extra detail. Apply pastel fabric material to band and ears, bow fabric to bow, and glitter material as a second UV layer on the band.",
   "created": "2026-12-15T10:03:20Z",
   "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 4 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
