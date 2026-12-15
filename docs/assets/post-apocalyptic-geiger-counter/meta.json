@@ -1,0 +1,130 @@
+{
+  "id": "post-apocalyptic-geiger-counter",
+  "name": "Post-Apocalyptic Geiger Counter",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Ein klobiges, handgehaltenes Strahlungsmessgerät aus verschweißtem Blech, mit rohem Analogzähler (Zylinder), drehendem Knopf (Torus), klappbarer Sonde (Box + Zylinder) und Tragegriff (Torus). Rost und Klebeband-Details.",
+  "tags": [
+    "geiger",
+    "radiation",
+    "survival",
+    "handheld"
+  ],
+  "size_m": [
+    0.18,
+    0.09,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#55534d",
+      "roughness": 0.8,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted corroded steel plate texture with peeling paint, top-down"
+    },
+    {
+      "name": "yellow_tape",
+      "color": "#e8b400",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty yellow duct tape texture with wrinkles, top-down"
+    },
+    {
+      "name": "glass_face",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-14T23:46:27Z",
+  "method": "script",
+  "tris": 3152,
+  "verts": 1738,
+  "dims": [
+    0.28,
+    0.135,
+    0.296
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein klobiges, graues Handmessgerät mit Tragegriff oben, seitlicher Sonde und rundem Analogzähler vorne, das jedoch rostige und klebebandartige Details vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 2,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein klobiges, graues Low-Poly-Gerät mit Tragegriff und gelbem Streifen, das grob an einen Geigerzähler erinnert, aber klare Details und Texturen fehlen.",
+      "geometry_problems": [
+        "Analogzylinder fehlt auf der Front; blaue Kugel sitzt falsch im Griff - Zylinder auf Front anbringen, Kugel aus Griff entfernen.",
+        "Sonde ist nur ein Zylinder ohne Box-Basis - als Box mit Zylinder oben am Gehäuse modellieren.",
+        "Griff-Torus ist nicht fest mit dem Körper verbunden, nur lose Befestigungspunkte - Griff starr am Gehäuse verschweißen.",
+        "Dünnes Bein an der Unterseite der Rückansicht ist nicht vorgesehen - entfernt werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 6,
+      "looks_like": "Ein klobiges, graues Handmessgerät mit Tragegriff oben, seitlicher Sonde und rundem Analogzähler vorne, das jedoch rostige und klebebandartige Details vermissen lässt.",
+      "geometry_problems": [
+        "Hauptbox: Ändere die Proportionen auf Breite 0.18 m, Tiefe 0.09 m, Höhe 0.28 m; aktuell wirkt das Gehäuse zu würfelartig und zu tief.",
+        "Seitliche Sonde: Füge eine umschließende Box um den seitlichen Zylinder hinzu, da aktuell nur ein nackter Zylinder sichtbar ist (Soll: Box + Zylinder).",
+        "Tragegriff: Verbinde den Torus-Griff stoffschlüssig mit den oberen Eckenpfosten der Box; aktuell sitzt er lose mit sichtbaren Lücken.",
+        "Analogzähler: Platziere den runden blauen Zähler mittig auf der Vorderseite; aktuell sitzt er versetzt und wirkt lose aufgesetzt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 141824,
+    "model.fbx": 80204
+  }
+}

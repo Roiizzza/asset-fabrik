@@ -1,25 +1,302 @@
 {
-  "generated": "2026-12-14T22:59:59Z",
-  "count": 54,
+  "generated": "2026-12-15T00:09:39Z",
+  "count": 59,
   "categories": {
+    "sci-fi": 5,
+    "tools": 5,
+    "containers": 5,
+    "furniture": 5,
+    "weapons": 5,
     "decoration": 5,
     "vehicles": 5,
     "characters-accessories": 5,
     "props": 5,
     "nature": 5,
     "architecture": 5,
-    "furniture": 4,
-    "sci-fi": 4,
-    "tools": 4,
-    "weapons": 4,
-    "food": 4,
-    "containers": 4
+    "food": 4
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-sentry-turret",
+      "name": "Sci-Fi Hard Surface Sentry Turret",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter, bodenstehender Automatikturm mit drehbarer Basis, doppeltem Zylinderlauf, kastenförmigem Munitionskasten und Sensorarray aus Kegeln und Kugeln. Alles harte Kanten, Platten und Nieten.",
+      "tags": [
+        "turret",
+        "automated",
+        "defense",
+        "hard-surface"
+      ],
+      "tris": 4462,
+      "dims": [
+        1.034,
+        1.144,
+        1.1
+      ],
+      "created": "2026-12-15T00:09:11Z",
+      "method": "script",
+      "materials": [
+        "titanium_hull",
+        "dark_accent",
+        "emitter_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sentry-turret/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sentry-turret/preview.webp",
+        "script": "assets/sci-fi-hard-surface-sentry-turret/script.py",
+        "fbx": "assets/sci-fi-hard-surface-sentry-turret/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sentry-turret/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 270812,
+        "model.fbx": 610908
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grober Klotz mit zwei kurzen Rohren vorne und einer runden Basis, der nur entfernt an eine Sentry-Turret erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-geiger-counter",
+      "name": "Post-Apocalyptic Geiger Counter",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "description": "Ein klobiges, handgehaltenes Strahlungsmessgerät aus verschweißtem Blech, mit rohem Analogzähler (Zylinder), drehendem Knopf (Torus), klappbarer Sonde (Box + Zylinder) und Tragegriff (Torus). Rost und Klebeband-Details.",
+      "tags": [
+        "geiger",
+        "radiation",
+        "survival",
+        "handheld"
+      ],
+      "tris": 3152,
+      "dims": [
+        0.28,
+        0.135,
+        0.296
+      ],
+      "created": "2026-12-14T23:46:27Z",
+      "method": "script",
+      "materials": [
+        "scrap_metal",
+        "yellow_tape",
+        "glass_face"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-geiger-counter/model.glb",
+        "preview": "assets/post-apocalyptic-geiger-counter/preview.webp",
+        "script": "assets/post-apocalyptic-geiger-counter/script.py",
+        "fbx": "assets/post-apocalyptic-geiger-counter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 141824,
+        "model.fbx": 80204
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein klobiges, graues Handmessgerät mit Tragegriff oben, seitlicher Sonde und rundem Analogzähler vorne, das jedoch rostige und klebebandartige Details vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-arrow-crate",
+      "name": "Medieval Arrow Crate",
+      "category": "containers",
+      "style": "medieval",
+      "description": "Eine robuste Holzkiste mit Eisenbändern, gefüllt mit Pfeilbündeln. Der Deckel ist abnehmbar (Scharnier-Zylinder). Pfeile bestehen aus Schaft-Zylindern, Spitzen-Kegeln und Feder-Boxen. Eisenbeschläge an Ecken.",
+      "tags": [
+        "ammo",
+        "arrows",
+        "crate",
+        "logistics"
+      ],
+      "tris": 3940,
+      "dims": [
+        0.267,
+        0.16,
+        0.35
+      ],
+      "created": "2026-12-14T23:42:35Z",
+      "method": "script",
+      "materials": [
+        "oak_wood",
+        "wrought_iron",
+        "feather_fletch"
+      ],
+      "files": {
+        "glb": "assets/medieval-arrow-crate/model.glb",
+        "preview": "assets/medieval-arrow-crate/preview.webp",
+        "script": "assets/medieval-arrow-crate/script.py",
+        "fbx": "assets/medieval-arrow-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 225296,
+        "model.fbx": 95276
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine braune Holzkiste mit schwarzen Ecken und rundem Verschluss, auf der mehrere lange, dünne Stäbe mit schwarzen Spitzen und goldenen Halterungen senkrecht stehen; es fehlen Eisenbänder, Pfeilfedern ",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-wardrobe",
+      "name": "Cute Pastel Wardrobe",
+      "category": "furniture",
+      "style": "cute pastel",
+      "description": "Ein niedlicher, zweiflügeliger Kleiderschrank in Pastellfarben mit runden Knopfgriffen, geschwungenen Sockelleisten aus Torussen und einer Krone aus Kegeln. Innenleben angedeutet durch eine Stange und Regalböden.",
+      "tags": [
+        "wardrobe",
+        "storage",
+        "bedroom",
+        "kawaii"
+      ],
+      "tris": 3496,
+      "dims": [
+        1.067,
+        0.93,
+        1.9
+      ],
+      "created": "2026-12-14T23:30:36Z",
+      "method": "script",
+      "materials": [
+        "pastel_pink",
+        "pastel_blue",
+        "white_trim"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-wardrobe/model.glb",
+        "preview": "assets/cute-pastel-wardrobe/preview.webp",
+        "script": "assets/cute-pastel-wardrobe/script.py",
+        "fbx": "assets/cute-pastel-wardrobe/model.fbx",
+        "concept": "assets/cute-pastel-wardrobe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 182448,
+        "model.fbx": 791836
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zu hoher und schmaler pastellfarbener Zweitürenschrank mit rosa Rahmen, blauer rechter Tür und weißen Kugelgriffen, dessen kompakte Silhouette der Referenz nicht getroffen wird.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 7,
+          "proportionen": 4,
+          "details": 6
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-arbalest-crossbow",
+      "name": "Medieval Arbalest Crossbow",
+      "category": "weapons",
+      "style": "medieval",
+      "description": "Eine schwere, stählerne Armbrust mit Holzschaft, Sehne aus gedrehten Zylindern und einem mechanischen Spanner aus Kasten- und Zylinderprimitiven. Der Lauf ist ein langes Prisma, der Abzug ein einfacher Hebel.",
+      "tags": [
+        "crossbow",
+        "ranged",
+        "heavy",
+        "ironwood"
+      ],
+      "tris": 4536,
+      "dims": [
+        1.72,
+        1.217,
+        0.55
+      ],
+      "created": "2026-12-14T23:25:12Z",
+      "method": "script",
+      "materials": [
+        "wood_stock",
+        "steel_prod",
+        "rope_string"
+      ],
+      "files": {
+        "glb": "assets/medieval-arbalest-crossbow/model.glb",
+        "preview": "assets/medieval-arbalest-crossbow/preview.webp",
+        "script": "assets/medieval-arbalest-crossbow/script.py",
+        "fbx": "assets/medieval-arbalest-crossbow/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 177692,
+        "model.fbx": 131756
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob blockige Armbrust aus einfachen Primitiven mit schwebenden Zylindern und ohne erkennbare Oberflächentexturen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-wooden-signpost",
       "name": "Medieval Wooden Signpost",

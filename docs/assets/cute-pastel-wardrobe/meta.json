@@ -1,0 +1,171 @@
+{
+  "id": "cute-pastel-wardrobe",
+  "name": "Cute Pastel Wardrobe",
+  "category": "furniture",
+  "style": "cute pastel",
+  "description": "Ein niedlicher, zweiflügeliger Kleiderschrank in Pastellfarben mit runden Knopfgriffen, geschwungenen Sockelleisten aus Torussen und einer Krone aus Kegeln. Innenleben angedeutet durch eine Stange und Regalböden.",
+  "tags": [
+    "wardrobe",
+    "storage",
+    "bedroom",
+    "kawaii"
+  ],
+  "size_m": [
+    1.0,
+    0.55,
+    1.9
+  ],
+  "materials": [
+    {
+      "name": "pastel_pink",
+      "color": "#F8C8DC",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable subtle fabric weave texture pastel pink soft cloth"
+    },
+    {
+      "name": "pastel_blue",
+      "color": "#B0E0E6",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable subtle fabric weave texture pastel blue soft cloth"
+    },
+    {
+      "name": "white_trim",
+      "color": "#FFFFFF",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-14T23:30:36Z",
+  "method": "script",
+  "tris": 3496,
+  "verts": 1812,
+  "dims": [
+    1.067,
+    0.93,
+    1.9
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein zu hoher und schmaler pastellfarbener Zweitürenschrank mit rosa Rahmen, blauer rechter Tür und weißen Kugelgriffen, dessen kompakte Silhouette der Referenz nicht getroffen wird.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 4,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 7,
+      "proportionen": 4,
+      "details": 6
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein pastellrosa-blauer Zweitürenschrank mit abgerundeten Ecken, dem jedoch die weißen Kugelgriffe fehlen und der fälschlicherweise eine Kegelkrone auf dem Deckel trägt.",
+      "geometry_problems": [
+        "Griffe: Füge zwei weiße Kugeln (ca. 0.05 m Durchmesser) mittig auf die Außenseite jeder Tür hinzu.",
+        "Deckel: Entferne die spitze Kegelkrone oben; der Deckel muss eine flache rosa Box mit weißen Kanten sein.",
+        "Linke Seitenwand: Teile die linke Seitenwand horizontal in oben pastel_blue und unten pastel_pink.",
+        "Türen: Verbreitere die Türen, sie sind im Verhältnis zum Korpus zu schmal und hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein hoher, schmaler rosa Schrankblock ohne Füße, Griffe, abgerundete Ecken oder blaue Türen.",
+      "geometry_problems": [
+        "Fuesse: 4 kleine rosa Kegel an den unteren Ecken hinzufügen, ca. 0.04 m hoch.",
+        "Griffe: 2 weiße Kugeln mittig auf der Türfuge hinzufügen, Durchmesser ca. 0.03 m.",
+        "Korpus: Alle Ecken des Korpuss stark abrunden (Radius ca. 0.08 m), um die Referenz-Silhouette zu treffen.",
+        "Tueren: Die Vorderseite in zwei Türen unterteilen mit sichtbarem Spalt; rechte Tür muss pastel_blue sein."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein zu hoher und schmaler pastellfarbener Zweitürenschrank mit rosa Rahmen, blauer rechter Tür und weißen Kugelgriffen, dessen kompakte Silhouette der Referenz nicht getroffen wird.",
+      "geometry_problems": [
+        "Korpus: Das Modell ist deutlich zu hoch und zu schmal im Vergleich zur kompakten Referenz; Hoehe um etwa 0.4m reduzieren und Breite um etwa 0.2m erhoehen, damit das Hoehe-zu-Breite-Verhaeltnis ca. 1.5 betraegt.",
+        "Fuesse: Die Fuesse wirken wie Kugeln statt wie kleine Kegel; zu kegelfoermigen Fuessen an den unteren Ecken aendern, Hoehe ca. 0.05m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 4,
+      "looks_like": "Ein zu hoch und schmal geratener, pastellfarbener Zweitürenschrank mit fehlenden Griffen und unpassenden Proportionen.",
+      "geometry_problems": [
+        "Korpus: Verbreitern und verkürzen auf Zielproportionen [1.0, 0.55, 1.9], aktuell zu hoch und zu schmal.",
+        "Griffe: Zwei weiße Kugelgriffe mittig auf den Türen hinzufügen, aktuell fehlen sie komplett.",
+        "Korpus: Ecken stark abrunden wie in der Referenz, aktuell zu kantig.",
+        "Füßchen: Von Kugeln zu kleinen Kegeln ändern, aktuell falsche Form."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 182448,
+    "model.fbx": 791836
+  }
+}

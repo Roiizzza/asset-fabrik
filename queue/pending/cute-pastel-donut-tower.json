@@ -42,5 +42,6 @@
   "trellis_prompt": "low-poly cute pastel donut tower three rings sprinkles plate",
   "build_notes": "Base plate is a flat wide cylinder. Three donuts are large tori stacked centered, decreasing slightly in radius. Glaze is a slightly scaled up torus mesh on top half. Sprinkles are hundreds of tiny vertical cylinders scattered on glaze. Toothpick is a thin long box. Flag is a small triangle box on toothpick end. Shadow contact points flattened slightly.",
   "created": "2026-12-14T23:02:47Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }
