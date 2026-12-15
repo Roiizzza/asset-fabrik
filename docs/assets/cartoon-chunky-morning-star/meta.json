@@ -1,0 +1,153 @@
+{
+  "id": "cartoon-chunky-morning-star",
+  "name": "Cartoon Chunky Morning Star",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "A massive cartoon morning star with a thick wooden shaft, a spiked metal ball head, and a leather grip.",
+  "tags": [
+    "morning-star",
+    "weapon",
+    "cartoon",
+    "spiked"
+  ],
+  "size_m": [
+    0.2,
+    0.2,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "wood_shaft",
+      "color": "#D2B48C",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon wood grain texture, top-down"
+    },
+    {
+      "name": "metal_spikes",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark steel texture, top-down"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#A0522D",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T11:42:35Z",
+  "method": "script",
+  "tris": 3040,
+  "verts": 1570,
+  "dims": [
+    0.359,
+    0.309,
+    0.835
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": "nvidia/nemotron-3-ultra-550b-a55b",
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein Morgenstern mit Kugel und Stacheln, aber der Stiel ist zu dünn, zu hell und ohne Holzmaserung, während der untere Griff, das breite Lederband und die Nieten fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "text",
+    "candidates": 3,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein grober Morgenstern mit Kugel und Stacheln, dem jedoch das Lederband, die Metallkappe und der dunkelbraune untere Holzgriff fehlen, sodass er nicht wie das Referenzasset aussieht.",
+      "geometry_problems": [
+        "Lederband am Kugel-Stiel-Übergang fehlt; füge ein braunes Lederband mit Nieten um den Übergang zwischen Metallkugel und Holzstiel hinzu.",
+        "Metallkappe am Stielende fehlt; setze eine kleine silberne Metallkappe an das untere Ende des Holzstiels.",
+        "Unterer Holzgriff fehlt als separater dickerer Teil; ersetze das orangefarbene Band am Stielende durch einen dunkelbraunen, zylindrischen Holzgriff, der durch eine Naht vom oberen Stiel abgesetzt ist.",
+        "Holzstiel ist nicht konisch; forme den Stiel leicht konisch, sodass er nach unten zum Griff hin allmählich verdickt wird."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein Morgenstern mit Kugel und Stacheln, aber der Stiel ist zu dünn, zu hell und ohne Holzmaserung, während der untere Griff, das breite Lederband und die Nieten fehlen.",
+      "geometry_problems": [
+        "Holzstiel: Unteren Griffteil nach unten hin deutlich verdicken auf ca. 0.04 m Durchmesser und dunkelbraun ausführen, getrennt durch eine sichtbare Naht vom oberen Stielteil.",
+        "Lederband: Breite am Kugel-Stiel-Übergang auf ca. 0.06 m erhöhen und rundum den Übergang wickeln, statt nur eines dünnen Rings.",
+        "Nieten: Kleine runde Nieten am Lederband in regelmäßigen Abständen hinzufügen.",
+        "Holzstiel: Oberen Stielteil leicht konisch nach unten zulaufen lassen (von ca. 0.03 m oben auf 0.04 m unten)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 3,
+      "looks_like": "Ein dünner, einfarbiger Stiel mit stacheliger Kugel oben, der den chunky Morgenstern mit Lederband, dickem Griff und Metallkappe nicht wiedergibt.",
+      "geometry_problems": [
+        "Unterer Holzgriff fehlt: Füge einen separaten, dunklerbraunen Zylinder unter den hellen Stiel, ca. 0.15 m lang und 0.07 m im Durchmesser, als dicken Griff.",
+        "Lederband fehlt: Wickle ein Lederband um den Übergang von Kugel zu Stiel, ca. 0.04 m breit, mit sichtbaren Nieten.",
+        "Metallkappe fehlt: Setze eine kleine silberne Kappe ans untere Stielende, ca. 0.02 m hoch.",
+        "Stiel zu dünn: Vergrößere den Stiel auf ca. 0.05 m (oben) bzw. 0.07 m (unten) Durchmesser für chunky Proportionen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 107296,
+    "model.fbx": 78380
+  }
+}

@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly cute pastel cat ear headband pink band triangular ears mint bow glit",
   "build_notes": "Create a thin torus for the headband ring. Attach two tall triangular prisms on top for the cat ears, slightly angled outward. Place a small flattened box at the center front for the bow knot, with two smaller boxes as bow loops. Add a thin cylindrical strap inside the torus for thickness. Add two tiny cylindrical studs on the band for extra detail. Apply pastel fabric material to band and ears, bow fabric to bow, and glitter material as a second UV layer on the band.",
   "created": "2026-12-15T10:03:20Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: TRELLIS lieferte kein Modell | script: Review-Score 4/10 unter Mindestwert 5 (script)"
 }

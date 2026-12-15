@@ -1,25 +1,247 @@
 {
-  "generated": "2026-12-15T10:57:21Z",
-  "count": 80,
+  "generated": "2026-12-15T12:20:38Z",
+  "count": 84,
   "categories": {
+    "tools": 8,
+    "props": 8,
+    "containers": 8,
+    "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
     "nature": 7,
     "vehicles": 7,
-    "tools": 7,
     "furniture": 7,
-    "props": 7,
-    "containers": 7,
     "characters-accessories": 6,
     "food": 6,
-    "architecture": 6,
-    "weapons": 6
+    "architecture": 6
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-screwdriver",
+      "name": "Retro Arcade Pixel Screwdriver",
+      "category": "tools",
+      "style": "retro arcade",
+      "description": "A chunky pixel‑art screwdriver with a bright cyan handle, gray shaft, and a flat orange tip.",
+      "tags": [
+        "screwdriver",
+        "pixel",
+        "retro",
+        "tool"
+      ],
+      "tris": 1608,
+      "dims": [
+        0.028,
+        0.027,
+        0.3
+      ],
+      "created": "2026-12-15T12:20:22Z",
+      "method": "script",
+      "materials": [
+        "plastic_handle",
+        "metal_shaft",
+        "plastic_tip"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-screwdriver/model.glb",
+        "preview": "assets/retro-arcade-pixel-screwdriver/preview.webp",
+        "script": "assets/retro-arcade-pixel-screwdriver/script.py",
+        "fbx": "assets/retro-arcade-pixel-screwdriver/model.fbx",
+        "concept": "assets/retro-arcade-pixel-screwdriver/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 104812,
+        "model.fbx": 399116
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein vertikal ausgerichteter, klobiger Low-Poly-Schraubendreher mit falschen Teilproportionen und ohne kantige Pixel-Art-Kontur.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "vision",
+        "candidates": 3,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-neon-sign",
+      "name": "Retro Arcade Neon Sign",
+      "category": "props",
+      "style": "retro arcade",
+      "description": "A glowing neon sign reading “PLAY” in block letters, mounted on a dark metal frame with a brick backing.",
+      "tags": [
+        "neon-sign",
+        "arcade",
+        "prop",
+        "glow"
+      ],
+      "tris": 4968,
+      "dims": [
+        2.114,
+        0.21,
+        1.1
+      ],
+      "created": "2026-12-15T12:10:56Z",
+      "method": "script",
+      "materials": [
+        "metal_frame",
+        "brick_backing",
+        "neon_tube"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-neon-sign/model.glb",
+        "preview": "assets/retro-arcade-neon-sign/preview.webp",
+        "script": "assets/retro-arcade-neon-sign/script.py",
+        "fbx": "assets/retro-arcade-neon-sign/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 326184,
+        "model.fbx": 90924
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rechteckiges Schild mit schwarzem Rahmen und roter Ziegelstein-Fläche, auf dessen Rückseite lila \"YALA\"-Buchstaben stehen statt des geplanten \"PLAY\"-Neonzeichens vorne.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 2,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 3,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-morning-star",
+      "name": "Cartoon Chunky Morning Star",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "A massive cartoon morning star with a thick wooden shaft, a spiked metal ball head, and a leather grip.",
+      "tags": [
+        "morning-star",
+        "weapon",
+        "cartoon",
+        "spiked"
+      ],
+      "tris": 3040,
+      "dims": [
+        0.359,
+        0.309,
+        0.835
+      ],
+      "created": "2026-12-15T11:42:35Z",
+      "method": "script",
+      "materials": [
+        "wood_shaft",
+        "metal_spikes",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-morning-star/model.glb",
+        "preview": "assets/cartoon-chunky-morning-star/preview.webp",
+        "script": "assets/cartoon-chunky-morning-star/script.py",
+        "fbx": "assets/cartoon-chunky-morning-star/model.fbx",
+        "concept": "assets/cartoon-chunky-morning-star/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 107296,
+        "model.fbx": 78380
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Morgenstern mit Kugel und Stacheln, aber der Stiel ist zu dünn, zu hell und ohne Holzmaserung, während der untere Griff, das breite Lederband und die Nieten fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "text",
+        "candidates": 3,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-treasure-chest",
+      "name": "Cartoon Chunky Treasure Chest",
+      "category": "containers",
+      "style": "cartoon chunky",
+      "description": "A bulky cartoon treasure chest with a rounded lid, thick iron bands, a big lock, and gold coin spill.",
+      "tags": [
+        "treasure-chest",
+        "cartoon",
+        "container",
+        "loot"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.374,
+        0.505,
+        0.4
+      ],
+      "created": "2026-12-15T11:12:59Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "iron",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-treasure-chest/model.glb",
+        "preview": "assets/cartoon-chunky-treasure-chest/preview.webp",
+        "fbx": "assets/cartoon-chunky-treasure-chest/model.fbx",
+        "concept": "assets/cartoon-chunky-treasure-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127264,
+        "model.fbx": 1821020
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob ähnliche Truhe mit gewölbtem Deckel, aber mit falschen Deckelbändern, zentralem Schloss statt rechtsseitigem, fehlenden Münzen und zu dunklen Metallteilen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-energy-conduit",
       "name": "Sci-Fi Energy Conduit",

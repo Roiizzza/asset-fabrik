@@ -1,0 +1,131 @@
+{
+  "id": "cartoon-chunky-treasure-chest",
+  "name": "Cartoon Chunky Treasure Chest",
+  "category": "containers",
+  "style": "cartoon chunky",
+  "description": "A bulky cartoon treasure chest with a rounded lid, thick iron bands, a big lock, and gold coin spill.",
+  "tags": [
+    "treasure-chest",
+    "cartoon",
+    "container",
+    "loot"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#C9643A",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon wood planks texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#5D4037",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron band texture, top-down"
+    },
+    {
+      "name": "gold",
+      "color": "#FFD700",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny gold coin texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T11:12:59Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9118,
+  "dims": [
+    0.374,
+    0.505,
+    0.4
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob ähnliche Truhe mit gewölbtem Deckel, aber mit falschen Deckelbändern, zentralem Schloss statt rechtsseitigem, fehlenden Münzen und zu dunklen Metallteilen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Schatztruhe mit gewölbtem Deckel, die jedoch durch fehlende Münzen, falsch platziertes Schloss und graue statt dunkelbrauner Bänder stark von der Referenz abweicht.",
+      "geometry_problems": [
+        "Schloss: Verschiebe das Schloss von der Mitte der Vorderseite nach rechts an die Vorderkante, ca. 0,1 m vom rechten Rand, und setze die Höhe auf ca. 0,15 m.",
+        "Münzen: Füge flache goldene Zylinder als Münzhaufen am Boden vor der Kiste hinzu, verteilt über ca. 0,3 m Breite und 0,15 m Tiefe.",
+        "Oberes Band: Füge ein gebogenes Eisenband (Torus-Segment) über die Deckelwölbung hinzu, das die Seitenbänder verbindet, Breite ca. 0,04 m.",
+        "Eckbeschläge: Füge kleine eiserne Quader an den vier unteren Ecken des Korpus hinzu, Kantenlänge ca. 0,05 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob ähnliche Truhe mit gewölbtem Deckel, aber mit falschen Deckelbändern, zentralem Schloss statt rechtsseitigem, fehlenden Münzen und zu dunklen Metallteilen.",
+      "geometry_problems": [
+        "Deckelbänder: Die mehreren horizontalen Streifen auf dem Deckel entfernen und durch ein einzelnes gebogenes Band über die Deckelwölbung ersetzen, ca. 0.05 m breit, mittig verlaufend.",
+        "Schlossposition: Das Schloss von der Mitte der Vorderseite nach rechts versetzen, ca. 0.15 m vom rechten Rand, als zusammengesetztes Element aus Zylindern und Quadern.",
+        "Mittelband: Ein horizontales Eisenband um die Rumpfmitte hinzufügen, das den Korpus umschließt, ca. 0.06 m breit.",
+        "Münzen: Einen Haufen flacher goldener Zylinder am Boden vor der Kiste hinzufügen, verteilt wie in der Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1127264,
+    "model.fbx": 1821020
+  }
+}

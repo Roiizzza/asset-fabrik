@@ -1,0 +1,153 @@
+{
+  "id": "retro-arcade-pixel-screwdriver",
+  "name": "Retro Arcade Pixel Screwdriver",
+  "category": "tools",
+  "style": "retro arcade",
+  "description": "A chunky pixel‑art screwdriver with a bright cyan handle, gray shaft, and a flat orange tip.",
+  "tags": [
+    "screwdriver",
+    "pixel",
+    "retro",
+    "tool"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "plastic_handle",
+      "color": "#20d9d9",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy plastic texture, top-down"
+    },
+    {
+      "name": "metal_shaft",
+      "color": "#7f8b8c",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "plastic_tip",
+      "color": "#ff9f0b",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T12:20:22Z",
+  "method": "script",
+  "tris": 1608,
+  "verts": 816,
+  "dims": [
+    0.028,
+    0.027,
+    0.3
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "vision_modeller": true,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": null,
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein vertikal ausgerichteter, klobiger Low-Poly-Schraubendreher mit falschen Teilproportionen und ohne kantige Pixel-Art-Kontur.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "vision",
+    "candidates": 3,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "script",
+      "source": "text",
+      "score": 4,
+      "looks_like": "Ein zu kurzer und zu dicker, vertikal ausgerichteter Schraubendreher mit überstehenden seitlichen Platten und falschen Teilproportionen, der nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Oberer türkiser Schaft: zu kurz und zu dick; verlängern auf ca. 2/5 der Gesamtlänge und schmaler machen, passend zur Referenz.",
+        "Unterer türkiser Griff: zu kurz, zu dick und nicht verjüngt; auf ca. 1/3 der Länge bringen, leicht verjüngen und als Vieleckprisma formen.",
+        "Orange Spitze: zu lang und zu dick, nicht sechskantig; auf ca. 1/10 der Länge verkürzen und als facettiertes Sechskantprisma mit flachem Ende ausformen.",
+        "Seitliche Platten/Flossen an den türkisen Teilen: entfernen, da sie in der Referenz nicht vorkommen und die Silhouette stören."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "text",
+      "score": 5,
+      "looks_like": "Ein vertikal ausgerichteter Low-Poly-Schraubendreher mit türkisem Griff, grauem Mittelteil und orangefarbener Spitze, der die Referenz grob erahnen lässt, aber die kantige Pixel-Silhouette, korrekten ",
+      "geometry_problems": [
+        "Unterer türkiser Griff: verlängere auf ca. 0,10 m (1/3 der 0,30 m Gesamtlänge) und reduziere die Stubsigkeit, damit er im Verhältnis zum oberen Schaft nicht zu kurz und dick wirkt.",
+        "Oberer türkiser Schaft: verkürze auf ca. 0,12 m (2/5 der Länge) und mache ihn schmaler als den Griff.",
+        "Kontur: harte, facettierte Pixel-Kanten an Griff und Schaft statt abgerundeter Low-Poly-Rundungen.",
+        "Obere graue Kappe: flache, rechteckig abgeflachte Form statt aktueller zylindrischer Kappe."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "script",
+      "source": "vision",
+      "score": 5,
+      "looks_like": "Ein vertikal ausgerichteter, klobiger Low-Poly-Schraubendreher mit falschen Teilproportionen und ohne kantige Pixel-Art-Kontur.",
+      "geometry_problems": [
+        "Unterer türkiser Griff: zu lang und zu dick, auf ca. 0.1 m Länge verkürzen und schmaler ausführen (Referenz: ca. 1/3 der Gesamtlänge).",
+        "Oranges Endstück: zu lang und zu dick, auf ca. 0.03 m Länge reduzieren und als facettiertes Sechskantprisma mit flachem Ende ausformen.",
+        "Grauer Mittelschaft: zu kurz und zu dünn, auf ca. 0.03 m Länge verlängern und verbreitern (Referenz: ca. 1/10 der Gesamtlänge).",
+        "Oberer türkiser Körper: zu kurz und zu dick, auf ca. 0.12 m Länge verlängern und schmaler als den unteren Griff ausführen (Referenz: ca. 2/5 der Gesamtlänge)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "script": "script.py",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 104812,
+    "model.fbx": 399116
+  }
+}
