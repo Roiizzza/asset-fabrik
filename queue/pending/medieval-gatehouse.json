@@ -43,6 +43,6 @@
   "trellis_prompt": "low-poly medieval stone gatehouse with twin towers and wooden portcullis",
   "build_notes": "Create a rectangular base box for the gatehouse floor. Add two tall cylindrical towers at the front corners. Place a conical roof primitive on each tower. Build a central arch using a tall box with a cylindrical cutout. Attach a wooden portcullis made of thin vertical boxes and horizontal torus rings. Add battlements as a row of small boxes along the top edges. Place a thin cylinder flagpole on one tower with a small rectangular flag box. Finish with stone, wood, and iron materials.",
   "created": "2026-12-15T10:03:20Z",
-  "attempts": 1,
-  "last_error": "ApiError: moonshotai/kimi-k3.1-pro: Anfrage nach 2 Versuchen fehlgeschlagen: HTTP 429: {\"status\":429,\"title\":\"Too Many Requests\"}; nvidia/nemotron-3-ultra-550b-a55b: Anfrage nach 4 Versuchen fehlgeschlagen: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "attempts": 2,
+  "last_error": "ApiError: moonshotai/kimi-k3.1-pro: Anfrage nach 2 Versuchen fehlgeschlagen: HTTP 504: ; nvidia/nemotron-3-ultra-550b-a55b: Anfrage nach 4 Versuchen fehlgeschlagen: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 }
