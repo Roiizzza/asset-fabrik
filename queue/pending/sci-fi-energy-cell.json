@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-energy-cell",
+  "name": "Sci-Fi Energy Cell",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter zylindrischer Energiespeicher mit seitlichen Lüftungsschlitzen, zwei Endkappen und einem leuchtenden Kern. Ideal für futuristische Level‑Props.",
+  "tags": [
+    "energy",
+    "cylinder",
+    "hard-surface",
+    "glow"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.3,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#4a4f56",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "core_glow",
+      "color": "#00ffcc",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive plasma texture, top-down"
+    },
+    {
+      "name": "seal_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber gasket texture, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface energy cell, cylindrical metal hull with glowing core, side vents, isolated on neutral gray background, high detail, studio lighting",
+  "trellis_prompt": "sci-fi hard surface cylindrical energy cell with glowing core and vents",
+  "build_notes": "Create a tall cylinder for the main hull. Add two thinner cylinders as end caps at top and bottom. Place four thin box vents evenly around the mid‑section. Insert a smaller concentric cylinder for the glowing core. Attach four small rectangular brackets near the base for mounting. Add thin torus rings as rubber seals between hull and caps. Keep all parts aligned to the central axis.",
+  "created": "2026-12-15T00:48:55Z",
+  "attempts": 0
+}

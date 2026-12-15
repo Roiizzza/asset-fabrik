@@ -1,0 +1,47 @@
+{
+  "id": "lowpoly-rocky-outcrop",
+  "name": "Low‑Poly Rocky Outcrop",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine stilisierte Felsformation aus mehreren kantigen Blöcken, Prismen und einer Spalte, mit Moosflecken. Geeignet für Low‑Poly‑Umgebungen.",
+  "tags": [
+    "rock",
+    "outcrop",
+    "lowpoly",
+    "nature"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    2.0,
+    2.0,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "rock_stone",
+      "color": "#7a7a7a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable grey granite texture, top-down"
+    },
+    {
+      "name": "moss_green",
+      "color": "#4a6b3c",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable mossy ground texture, top-down"
+    },
+    {
+      "name": "dirt_brown",
+      "color": "#5d4e37",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry dirt texture, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized rocky outcrop, several angular stone blocks and prisms forming a cliff, moss patches, small fissure, isolated on neutral background, soft daylight",
+  "trellis_prompt": "low-poly stylized rocky outcrop stone blocks moss fissure",
+  "build_notes": "Start with a large box as the base platform. Stack three larger boxes of varying size to form the main boulders. Add two triangular prisms leaning against the boulders for secondary rocks. Insert a thin tall box between two boulders as a fissure. Place several small flat boxes on top surfaces for moss patches. Scatter a few tiny boxes at the base for dirt debris. Keep all pieces snapped to a grid for low‑poly aesthetic.",
+  "created": "2026-12-15T00:48:55Z",
+  "attempts": 0
+}

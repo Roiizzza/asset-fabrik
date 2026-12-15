@@ -1,0 +1,47 @@
+{
+  "id": "postapocalyptic-scrap-sword",
+  "name": "Post‑Apocalyptic Scrap Sword",
+  "category": "weapons",
+  "style": "post-apocalyptic",
+  "description": "Eine grob geschmiedete Klinge aus Schrottmetall mit breitem Fuller, einfacher Parierstange, gewickeltem Griff und stumpfem Knauf. Zeigt Verschleiß und Rost.",
+  "tags": [
+    "sword",
+    "scrap",
+    "postapoc",
+    "weapon"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.08,
+    0.05,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "blade_steel",
+      "color": "#4a4a4a",
+      "roughness": 0.55,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rusted steel texture, top-down"
+    },
+    {
+      "name": "grip_leather",
+      "color": "#3b2a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather wrap texture, top-down"
+    },
+    {
+      "name": "guard_steel",
+      "color": "#5a5a5a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark steel texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap sword, long rectangular blade with fuller, simple crossguard, leather-wrapped grip, pommel sphere, rusted metal look, isolated on neutral background, harsh lighting",
+  "trellis_prompt": "post-apocalyptic scrap sword rusted blade leather grip simple crossguard",
+  "build_notes": "Create a long thin box for the blade. Cut a narrower box along the center as the fuller. Add a short box perpendicular at the hilt for the crossguard. Build a cylinder for the grip, then wrap a thin torus around it for leather binding. Place a sphere at the pommel end. Attach four small cylinders as rivets on the guard. Add a few thin cone spikes on the blade edges for a jagged look. Keep all parts aligned on the sword’s central axis.",
+  "created": "2026-12-15T00:48:55Z",
+  "attempts": 0
+}
