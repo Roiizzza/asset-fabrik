@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-hard-surface-cargo-bay-door",
+  "name": "Sci-Fi Hard Surface Cargo Bay Door",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein massives, mechanisches Frachttor für Raumschiffe, bestehend aus verschiebbaren Paneelen, Hydraulikzylindern und einem Kontrollmodul.",
+  "tags": [
+    "sci-fi",
+    "door",
+    "cargo",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    4.0,
+    0.5,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "panel_metal",
+      "color": "#6b6b6b",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable plated metal texture, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "sci-fi hard surface cargo bay door, massive sliding panels, hydraulic pistons, control panel, warning lights, neutral background, concept art",
+  "trellis_prompt": "sci-fi hard surface cargo bay door with sliding panels and hydraulics",
+  "build_notes": "Start with a rectangular frame built from scaled boxes for the outer border. Add two large door panels as thin boxes that slide horizontally. Attach four hydraulic cylinders (cylinders) on each side connecting frame to panels. Place a control panel box with button cylinders on the frame. Add warning light cones on top corners. Include sealing rubber strips as thin flattened boxes along panel edges. Finish with locking bolt cylinders on the panel sides.",
+  "created": "2026-12-15T16:15:13Z",
+  "attempts": 0
+}

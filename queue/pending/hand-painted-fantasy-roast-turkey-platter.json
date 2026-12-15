@@ -1,0 +1,47 @@
+{
+  "id": "hand-painted-fantasy-roast-turkey-platter",
+  "name": "Hand-Painted Fantasy Roast Turkey Platter",
+  "category": "food",
+  "style": "hand-painted fantasy",
+  "description": "Ein prächtig garnierter Braten auf einer Holzplatte, mit Beilagen und Kräutern, im malerischen Fantasy-Stil.",
+  "tags": [
+    "hand-painted",
+    "fantasy",
+    "food",
+    "feast"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.4,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "turkey",
+      "color": "#c97b3d",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable roasted turkey skin texture, top-down"
+    },
+    {
+      "name": "platter_wood",
+      "color": "#6b4423",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark wood plank texture, top-down"
+    },
+    {
+      "name": "garnish",
+      "color": "#2d5a27",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable herb leaves texture, top-down"
+    }
+  ],
+  "image_prompt": "hand-painted fantasy roast turkey on wooden platter, golden skin, garnish herbs, side vegetables, painterly style, neutral background",
+  "trellis_prompt": "hand-painted fantasy roast turkey platter with herbs and garnish",
+  "build_notes": "Model the turkey body as a large tapered cylinder for the breast and two smaller cylinders for legs. Add wing boxes attached to sides. Create a platter as a thin flattened box. Place the turkey centered on platter. Add herb sprigs as small cone clusters around. Include vegetable chunks as irregular boxes (carrots, potatoes). Add a gravy boat as a small cylinder with spout. Finish with decorative leaf planes.",
+  "created": "2026-12-15T16:15:13Z",
+  "attempts": 0
+}

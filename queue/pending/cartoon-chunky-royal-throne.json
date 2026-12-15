@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-royal-throne",
+  "name": "Cartoon Chunky Royal Throne",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, klobiger Thron mit hohen Lehnen, Armlehnen und stilisierten Verzierungen, ganz im Cartoon-Look.",
+  "tags": [
+    "cartoon",
+    "chunky",
+    "throne",
+    "furniture"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    1.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carved wood texture, top-down"
+    },
+    {
+      "name": "velvet",
+      "color": "#800020",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable velvet fabric texture, top-down"
+    },
+    {
+      "name": "gold",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold filigree texture, top-down"
+    }
+  ],
+  "image_prompt": "cartoon chunky royal throne, oversized seat, high backrest, armrests, gold trim, velvet cushions, bright colors, neutral background",
+  "trellis_prompt": "cartoon chunky royal throne with velvet cushions and gold trim",
+  "build_notes": "Build seat as a large box. Attach a tall backrest box. Add two armrest boxes on sides. Create four thick leg boxes at corners. Place cushion boxes on seat and backrest (velvet). Add decorative gold trim as thin boxes along edges. Top backrest with a crown shape made from cone and torus primitives. Include small gem spheres on armrests.",
+  "created": "2026-12-15T16:15:13Z",
+  "attempts": 0
+}
