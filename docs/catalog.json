@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-15T16:08:03Z",
-  "count": 86,
+  "generated": "2026-12-15T16:13:10Z",
+  "count": 87,
   "categories": {
+    "props": 9,
     "tools": 8,
-    "props": 8,
     "containers": 8,
     "characters-accessories": 7,
     "architecture": 7,
@@ -20,6 +20,43 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "arcade-token-dispenser",
+      "name": "Arcade Token Dispenser",
+      "category": "props",
+      "style": "retro arcade",
+      "description": "Ein klassischer Arcade-Token-Automat mit metallischem Gehäuse, roten Kunststoffknöpfen und einem Glas-Münzeinwurf.",
+      "tags": [
+        "arcade",
+        "token",
+        "dispenser",
+        "retro"
+      ],
+      "tris": 5427,
+      "dims": [
+        0.138,
+        0.137,
+        0.5
+      ],
+      "created": "2026-12-15T16:12:53Z",
+      "method": "trellis",
+      "materials": [
+        "chrome",
+        "red_plastic",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/arcade-token-dispenser/model.glb",
+        "preview": "assets/arcade-token-dispenser/preview.webp",
+        "fbx": "assets/arcade-token-dispenser/model.fbx",
+        "concept": "assets/arcade-token-dispenser/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 642624,
+        "model.fbx": 1569484
+      },
+      "review": null
+    },
     {
       "id": "post-apocalyptic-utility-belt",
       "name": "Post-Apocalyptic Utility Belt",

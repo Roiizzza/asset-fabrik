@@ -1,0 +1,113 @@
+{
+  "id": "arcade-token-dispenser",
+  "name": "Arcade Token Dispenser",
+  "category": "props",
+  "style": "retro arcade",
+  "description": "Ein klassischer Arcade-Token-Automat mit metallischem Gehäuse, roten Kunststoffknöpfen und einem Glas-Münzeinwurf.",
+  "tags": [
+    "arcade",
+    "token",
+    "dispenser",
+    "retro"
+  ],
+  "size_m": [
+    0.4,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "chrome",
+      "color": "#C0C0C0",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed chrome metal texture"
+    },
+    {
+      "name": "red_plastic",
+      "color": "#FF0000",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte red plastic texture"
+    },
+    {
+      "name": "glass",
+      "color": "#ADD8E6",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture"
+    }
+  ],
+  "created": "2026-12-15T16:12:53Z",
+  "method": "trellis",
+  "tris": 5427,
+  "verts": 3840,
+  "dims": [
+    0.138,
+    0.137,
+    0.5
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner Arcade-Automat mit Holzmaserung, fehlenden Bedienelementen und leerer Rückseite statt eines chromenen Token-Dispensers.",
+      "geometry_problems": [
+        "Kopf: Breite um ca. 0.05 m pro Seite reduzieren und überstehenden oberen Rand flacher gestalten, um der Referenz-Silhouette zu entsprechen.",
+        "Bedienfeld: 8 rote Zylinder-Knöpfe (Durchmesser ca. 0.02 m) hinzufügen, 4 links und 4 rechts in zwei Reihen.",
+        "Korpus unten links: Rechteckigen Münzschlitz (ca. 0.05 x 0.02 m) mit vertikalen Lamellen als Aussparung einfügen.",
+        "Korpus unten rechts: Kreisförmige Öffnung (Durchmesser ca. 0.04 m) mit Glasabdeckung und Metallring als Token-Ausgabe hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein orangefarbener klassischer Arcade-Automat mit gekrümmter Front statt des silbernen rechteckigen Token-Dispensers.",
+      "geometry_problems": [
+        "Korpus: Ändere die Form von der aktuellen gebogenen Arcade-Konsole zu einem rechteckigen Quader mit Breite 0.4 m, Tiefe 0.3 m und Höhe 0.5 m, leicht nach oben verjüngt.",
+        "Kopf: Setze einen flachen chromfarbenen Quader als überstehenden Kopf auf die Oberseite des Korpus.",
+        "Glasfront: Füge eine rechteckige, geneigte Glasfront über dem Bedienfeld ein, statt der aktuellen offenen oder dunklen Bildschirmfläche.",
+        "Knöpfe: Platziere 8 rote Zylinder (4 links, 4 rechts) auf dem Bedienfeld statt der aktuellen falsch farbigen und falsch angeordneten Bedienelemente."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 642624,
+    "model.fbx": 1569484
+  }
+}
