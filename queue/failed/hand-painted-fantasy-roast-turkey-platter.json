@@ -43,6 +43,6 @@
   "trellis_prompt": "hand-painted fantasy roast turkey platter with herbs and garnish",
   "build_notes": "Model the turkey body as a large tapered cylinder for the breast and two smaller cylinders for legs. Add wing boxes attached to sides. Create a platter as a thin flattened box. Place the turkey centered on platter. Add herb sprigs as small cone clusters around. Include vegetable chunks as irregular boxes (carrots, potatoes). Add a gravy boat as a small cylinder with spout. Finish with decorative leaf planes.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
