@@ -1,0 +1,45 @@
+{
+  "id": "cute-pastel-steampunk-goggles",
+  "name": "Cute Pastel Steampunk Goggles",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Verspielte pastellfarbene Steampunk-Schutzbrille mit runden Gläsern, Zahnradverzierungen und weichen Rahmen.",
+  "tags": [
+    "goggles",
+    "steampunk",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.18,
+    0.06,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "frame_plastic",
+      "color": "#FFB6C1",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel plastic texture, soft pink, subtle speckle"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#A0D0FF",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "gear_metal",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture, small gear pattern"
+    }
+  ],
+  "image_prompt": "Cute pastel steampunk goggles, round lenses, decorative gears, soft pastel colors, isolated on white background",
+  "trellis_prompt": "cute pastel steampunk goggles with gear accents",
+  "build_notes": "Two lens cylinders (thin). Two frame boxes wrapping each lens. Bridge box connecting frames. Two strap boxes extending rearward. Four decorative gear toruses (two per side) attached to frame corners. Nose pad: a small flattened sphere. All parts centered on a 0.01 m grid.",
+  "created": "2026-12-15T22:46:37Z",
+  "attempts": 0
+}

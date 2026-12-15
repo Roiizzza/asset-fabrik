@@ -1,0 +1,39 @@
+{
+  "id": "cartoon-chunky-fence-panel",
+  "name": "Cartoon Chunky Fence Panel",
+  "category": "decoration",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger Zaunabschnitt aus dicken Holzpfählen, Querriegeln und metallenen Kappen, ideal für stilisierte Außenbereiche.",
+  "tags": [
+    "fence",
+    "panel",
+    "outdoor"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.0,
+    0.1,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#A0522D",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough pine texture, top-down, visible knots and grain"
+    },
+    {
+      "name": "metal_cap",
+      "color": "#888888",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable galvanized metal texture, subtle rust speckles"
+    }
+  ],
+  "image_prompt": "Cartoon chunky fence panel, simple geometric wooden planks with metal caps, bright stylized colors, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky wooden fence panel with metal caps",
+  "build_notes": "Two vertical posts: tall boxes. Three horizontal rails: long boxes spaced evenly. Top decorative finials: cones on each post. Bottom base plates: thin boxes. Four metal caps: small cylinders on post tops and rail ends. All components aligned to a 0.05 m grid.",
+  "created": "2026-12-15T22:46:37Z",
+  "attempts": 0
+}

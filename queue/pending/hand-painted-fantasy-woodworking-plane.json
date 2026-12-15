@@ -1,0 +1,46 @@
+{
+  "id": "hand-painted-fantasy-woodworking-plane",
+  "name": "Hand-painted Fantasy Woodworking Plane",
+  "category": "tools",
+  "style": "hand-painted fantasy",
+  "description": "Ein handbemalter Fantasy-Hobel mit massivem Holzkörper, einer scharfen Stahlklinge und einem verzierten Messingknopf.",
+  "tags": [
+    "plane",
+    "woodworking",
+    "fantasy"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.3,
+    0.07,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#6B4226",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak texture, top-down, visible grain and subtle wear"
+    },
+    {
+      "name": "steel_blade",
+      "color": "#A8A8A8",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished steel texture, slight scratches"
+    },
+    {
+      "name": "brass_knob",
+      "color": "#C9A84C",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed brass texture, warm golden hue"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy woodworking plane, stylized low-poly, wood body with metal blade and brass knob, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy wood plane with steel blade",
+  "build_notes": "Main body: a long rectangular box. Sole plate: a thin box flush with bottom. Blade: a thin wedge‑shaped box (triangular prism). Chip breaker: a small box atop blade. Depth adjustment knob: a cylinder with a conical cap. Lateral handle: a rounded box. Front tote: a cylinder. Rear knob: a cylinder with a torus ring. All parts snapped to a 0.01 m grid.",
+  "created": "2026-12-15T22:46:37Z",
+  "attempts": 0
+}

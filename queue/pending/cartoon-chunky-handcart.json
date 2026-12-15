@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-handcart",
+  "name": "Cartoon Chunky Handcart",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein simpler, klobiger Handkarren mit kastenförmigem Holzaufbau, zwei großen Rädern und einem stabilen Griff.",
+  "tags": [
+    "handcart",
+    "cart",
+    "transport"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.9,
+    0.5,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#8B6B4A",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered timber texture, top-down, warm brown"
+    },
+    {
+      "name": "metal_wheel",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron texture, dark gray with subtle pitting"
+    },
+    {
+      "name": "metal_axle",
+      "color": "#777777",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed steel texture"
+    }
+  ],
+  "image_prompt": "Cartoon chunky handcart, boxy wooden body, two large cylindrical wheels, simple handle, bright stylized colors, isolated on gray background",
+  "trellis_prompt": "cartoon chunky wooden handcart with metal wheels",
+  "build_notes": "Body: a rectangular box. Two side panels: thinner boxes. Front and back panels: boxes. Floor: a flat box. Two wheels: large cylinders with thin torus rims. Axle: a long cylinder through wheel centers. Handle: a bent box (two boxes forming an L). Reinforcement brackets: four small L‑shaped boxes at corners. All snapped to a 0.05 m grid.",
+  "created": "2026-12-15T22:46:37Z",
+  "attempts": 0
+}
