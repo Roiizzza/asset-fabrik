@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-15T22:07:27Z",
-  "count": 94,
+  "generated": "2026-12-15T22:08:56Z",
+  "count": 95,
   "categories": {
+    "containers": 9,
     "tools": 9,
     "props": 9,
     "food": 8,
@@ -9,7 +10,6 @@
     "furniture": 8,
     "characters-accessories": 8,
     "nature": 8,
-    "containers": 8,
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
@@ -72,6 +72,61 @@
           "teile": 7,
           "proportionen": 6,
           "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "rusted-jerrycan",
+      "name": "Rusted Jerrycan",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "description": "Ein verbeulter, rostiger Metallkanister mit Tragegriff, Ausgussrohr und Schraubverschluss für Wasser oder Kraftstoff.",
+      "tags": [
+        "wasteland",
+        "fuel",
+        "water",
+        "metal",
+        "rust"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.373,
+        0.302,
+        0.45
+      ],
+      "created": "2026-12-15T21:59:24Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rubber_seal",
+        "bare_metal"
+      ],
+      "files": {
+        "glb": "assets/rusted-jerrycan/model.glb",
+        "preview": "assets/rusted-jerrycan/preview.webp",
+        "fbx": "assets/rusted-jerrycan/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1141612,
+        "model.fbx": 1956028
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein weißer, verbeulter Metallkanister mit rostigen Flecken, Tragegriff und Verschluss auf der Oberseite, gesehen aus vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
         },
         "draft": false
       }

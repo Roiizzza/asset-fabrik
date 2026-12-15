@@ -35,6 +35,6 @@
   "trellis_prompt": "cute pastel ribbon hair clip with pearl center",
   "build_notes": "The clip body is a flattened box 0.08x0.04x0.01 m. Two mirrored curved boxes form the bow loops on each side. A small torus sits at the center as the knot. A tiny sphere on top of the torus acts as the pearl. Two thin cylinders serve as the hinge pins. All components are centered on the same axis.",
   "created": "2026-12-15T07:23:20Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

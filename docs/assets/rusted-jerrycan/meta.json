@@ -1,0 +1,186 @@
+{
+  "id": "rusted-jerrycan",
+  "name": "Rusted Jerrycan",
+  "category": "containers",
+  "style": "post-apocalyptic",
+  "description": "Ein verbeulter, rostiger Metallkanister mit Tragegriff, Ausgussrohr und Schraubverschluss für Wasser oder Kraftstoff.",
+  "tags": [
+    "wasteland",
+    "fuel",
+    "water",
+    "metal",
+    "rust"
+  ],
+  "size_m": [
+    0.35,
+    0.18,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8b4513",
+      "roughness": 0.95,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal sheet, orange-brown flaking rust, dark pits, scratches, top-down"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn black rubber texture, subtle cracks, matte finish"
+    },
+    {
+      "name": "bare_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable scratched bare steel metal, brushed finish, minor dents"
+    }
+  ],
+  "created": "2026-12-15T21:59:24Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7802,
+  "dims": [
+    0.373,
+    0.302,
+    0.45
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein weißer, verbeulter Metallkanister mit rostigen Flecken, Tragegriff und Verschluss auf der Oberseite, gesehen aus vier Ansichten.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein dunkelgrauer Metallkanister mit Griff und Verschluss, der aufgrund fehlender Rostoptik nicht wie ein rostiger Kanister wirkt.",
+      "geometry_problems": [],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein rostiger Metall-Jerrycan mit Griff, Ausguss und Verstärkungsrippen, der grob den Zielproportionen entspricht.",
+      "geometry_problems": [
+        "Griff: Zu flach und brettartig in Seitenansicht, sollte runder sein mit ca. 0.04 m Durchmesser.",
+        "Ausgussrohr: Zu kurz und stumpf, sollte ca. 0.05 m langer sein und sauberer mit dem Körper verbunden werden.",
+        "Unterkanten: Zu scharfkantig, sollten leicht abgerundet werden mit ca. 0.01 m Radius."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob modellierter, rostbrauner Metallkanister mit Griff und Ausguss, der die Grundform eines Jerrycans trifft, aber an Proportionen und Oberflächendetails mangelt.",
+      "geometry_problems": [
+        "Griff: Im 3/4-Ansichtssitz zu hoch und zu weit hinten am Körper, nach vorne und unten versetzen, ca. 0.05 m.",
+        "Ausgussrohr: In der Seitenansicht zu kurz und zu dick, auf ca. 0.08 m Länge und 0.03 m Durchmesser reduzieren.",
+        "Körper: Zu breit und zu kurz, Höhe auf 0.45 m, Breite auf 0.35 m und Tiefe auf 0.18 m anpassen.",
+        "Rückseite: Vertikale Nähte unregelmäßig und zu tief, auf gleichmäßige flache Schweißnähte glätten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiger Metallkanister mit Tragegriff und Ausguss, der jedoch von der Seite zu schmal und zylindrisch wirkt statt wie ein typischer rechteckiger Jerrycan.",
+      "geometry_problems": [
+        "Körper: Von der Seite zu schmal und zylindrisch; auf ca. 0.18 m Tiefe verbreitern und flacher gestalten, um die Jerrycan-Silhouette zu erreichen.",
+        "Ausgussrohr: Zu lang und stark nach außen gebogen; auf ca. 0.08 m kürzen und enger am Körper ansetzen.",
+        "Griff: Zu hoch über dem Körper angebracht; um ca. 0.02 m tiefer positionieren, damit er flacher aufliegt.",
+        "Verschluss: Zu groß und zu weit vorstehend; Durchmesser um ca. 0.03 m reduzieren und bündiger mit dem Körper verbinden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein weißer, verbeulter Metallkanister mit rostigen Flecken, Tragegriff und Verschluss auf der Oberseite, gesehen aus vier Ansichten.",
+      "geometry_problems": [
+        "Schraubverschluss/Ausgussrohr: Das Oberteil wirkt wie eine flache Scheibe statt eines rohrförmigen Ausgusses mit Kappe; es muss nach oben als Rohr mit ca. 0.05 m Höhe modelliert und mit einer Kappe versehen werden.",
+        "Tragegriff: Die Befestigungspunkte am Kanisterkörper weisen in der Frontansicht kleine Lücken auf und wirken lose; sie müssen bündig mit dem oberen Rand verschweißt werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1141612,
+    "model.fbx": 1956028
+  }
+}

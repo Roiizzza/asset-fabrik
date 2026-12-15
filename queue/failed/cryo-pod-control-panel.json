@@ -44,6 +44,6 @@
   "trellis_prompt": "sci-fi hard surface cryo pod control panel with screen and lever",
   "build_notes": "Main chassis is a box with beveled edges. Screen recess is a thinner box inset. Screen glass is a flat box. Button grid uses 12 small cubes in 3x4 array. Large emergency lever base is a cylinder, handle is a box. Keyboard area is a flattened box with 20 tiny cubes for keys. Antenna is a thin tall cylinder on top corner. Status lights are 6 small cylinders on front face. Ventilation slots are thin cutout boxes (modeled as separate thin boxes).",
   "created": "2026-12-14T09:59:56Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
