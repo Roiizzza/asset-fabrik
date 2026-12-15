@@ -42,6 +42,5 @@
   "trellis_prompt": "sci-fi hard surface cargo bay door with sliding panels and hydraulics",
   "build_notes": "Start with a rectangular frame built from scaled boxes for the outer border. Add two large door panels as thin boxes that slide horizontally. Attach four hydraulic cylinders (cylinders) on each side connecting frame to panels. Place a control panel box with button cylinders on the frame. Add warning light cones on top corners. Include sealing rubber strips as thin flattened boxes along panel edges. Finish with locking bolt cylinders on the panel sides.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "attempts": 0
 }

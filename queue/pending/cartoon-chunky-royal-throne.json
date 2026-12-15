@@ -43,6 +43,5 @@
   "trellis_prompt": "cartoon chunky royal throne with velvet cushions and gold trim",
   "build_notes": "Build seat as a large box. Attach a tall backrest box. Add two armrest boxes on sides. Create four thick leg boxes at corners. Place cushion boxes on seat and backrest (velvet). Add decorative gold trim as thin boxes along edges. Top backrest with a crown shape made from cone and torus primitives. Include small gem spheres on armrests.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "attempts": 0
 }

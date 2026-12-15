@@ -1,0 +1,172 @@
+{
+  "id": "cute-pastel-cat-ear-headband",
+  "name": "Cute Pastel Cat Ear Headband",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "A soft pastel headband with two triangular cat ears, a tiny bow, and a subtle glitter finish.",
+  "tags": [
+    "headband",
+    "cat-ears",
+    "accessory",
+    "pastel"
+  ],
+  "size_m": [
+    0.2,
+    0.05,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "pastel_fabric",
+      "color": "#ffb6c1",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft pastel fabric texture, top-down"
+    },
+    {
+      "name": "glitter",
+      "color": "#ffd1dc",
+      "roughness": 0.2,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable subtle glitter overlay texture, top-down"
+    },
+    {
+      "name": "bow_fabric",
+      "color": "#a8e6cf",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel ribbon texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T21:17:50Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8319,
+  "dims": [
+    0.103,
+    0.116,
+    0.15
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein pastellfarbenes Low-Poly-Katzenohren-Headband, das jedoch eher wie eine geschlossene Kapuze mit Schleife wirkt als wie ein schmales Stirnband.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedlicher, runder pastellfarbener Tierkopf mit Ohren und Gesichtszügen statt eines flachen Katzenohren-Haarbands.",
+      "geometry_problems": [
+        "Die Basis ist ein runder Kopf statt eines flachen Headbands; forme sie zu einem schmalen Band um (ca. 0.05 m tief, 0.2 m breit, 0.15 m hoch).",
+        "Es fehlt die kleine Schleife am Band; füge eine pastellgrüne Schleife an der Seite oder Mitte hinzu.",
+        "Die Ohren sind zu groß und zu voluminös für ein Headband; verkleinere und flächere sie als Aufsteckohren.",
+        "Gesichtsmerkmale wie Augen, Schnauze und Mund sind vorhanden, gehören aber nicht zu einem Headband; entferne sie."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedrig polygonaler Kopf mit Katzenohren und rosa Stirnband, kein reines Headband-Accessoire.",
+      "geometry_problems": [
+        "head: Entferne die kugelförmige Kopfgeometrie komplett; das Asset ist ein Headband-Accessoire, kein Kopf.",
+        "bow: Füge eine winzige Schleife in der Stirnbandmitte hinzu; sie fehlt.",
+        "headband: Verringere die Banddicke auf ca. 0.01 m und passe die Breite an ein Accessoire an.",
+        "cat_ears: Setze die Katzenohren direkt auf das Stirnband statt auf einen Kopf."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein pastellfarbenes Low-Poly-Katzenohren-Headband, das jedoch eher wie eine geschlossene Kapuze mit Schleife wirkt als wie ein schmales Stirnband.",
+      "geometry_problems": [
+        "Hauptteil: Reduziere das Volumen der Kopfbedeckung auf ein schmales Stirnband mit ca. 0.05 m Tiefe, statt einer geschlossenen Kapuze zu modellieren.",
+        "Ohren: Verkleinere die Katzenohren und platziere sie näher beieinander, damit sie proportional zu einem schmalen Headband passen.",
+        "Bow: Verschiebe das Schleifchen nach oben auf das Stirnband und verkleinere es, damit es nicht wie eine Augenmaske über den Augen sitzt.",
+        "Rückseite: Öffne die Rückseite oder forme sie zu schmalen Stirnband-Enden, statt einer geschlossenen Kappe."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein graues, stark blockiges Low-Poly-Modell mit einem dicken Stirnband und zwei Ohren, ohne Schleife und ohne Pastellfarben.",
+      "geometry_problems": [
+        "Stirnband: Flacher und dünner gestalten, Tiefe auf ca. 0.05 m reduzieren, aktuell zu klobig und helmartig.",
+        "Ohren: Spitzer und dreieckiger formen, aktuell zu stumpf und zu groß im Verhältnis zum Band.",
+        "Schleife: Winzige Schleife am Zentrum des Stirnbands hinzufügen, fehlt komplett.",
+        "Ohrenbasis: Übergang zwischen Ohren und Stirnband sauberer modellieren, aktuell unsauber verschmolzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1117168,
+    "model.fbx": 1869628
+  }
+}

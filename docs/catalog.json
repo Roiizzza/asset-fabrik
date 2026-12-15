@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-15T21:03:28Z",
-  "count": 89,
+  "generated": "2026-12-15T21:18:09Z",
+  "count": 90,
   "categories": {
     "props": 9,
+    "characters-accessories": 8,
     "nature": 8,
     "tools": 8,
     "containers": 8,
     "food": 7,
-    "characters-accessories": 7,
     "architecture": 7,
     "weapons": 7,
     "sci-fi": 7,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-cat-ear-headband",
+      "name": "Cute Pastel Cat Ear Headband",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "A soft pastel headband with two triangular cat ears, a tiny bow, and a subtle glitter finish.",
+      "tags": [
+        "headband",
+        "cat-ears",
+        "accessory",
+        "pastel"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.103,
+        0.116,
+        0.15
+      ],
+      "created": "2026-12-15T21:17:50Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_fabric",
+        "glitter",
+        "bow_fabric"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-cat-ear-headband/model.glb",
+        "preview": "assets/cute-pastel-cat-ear-headband/preview.webp",
+        "fbx": "assets/cute-pastel-cat-ear-headband/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1117168,
+        "model.fbx": 1869628
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein pastellfarbenes Low-Poly-Katzenohren-Headband, das jedoch eher wie eine geschlossene Kapuze mit Schleife wirkt als wie ein schmales Stirnband.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "pastel-pie-slice-stand",
       "name": "Pastel Pie Slice Stand",

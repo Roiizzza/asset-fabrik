@@ -43,6 +43,5 @@
   "trellis_prompt": "retro arcade token dispenser metal cabinet yellow hopper lever display",
   "build_notes": "Start with a box for the main cabinet. Add a cylindrical hopper on top front. Attach a thin box lever on the side. Place a flat rectangular box for the display panel. Create a shallow box at the bottom front as the token tray. Add four small cylinders as rubber feet at the bottom corners. Include a thin box for the coin slot on the front face. Add a small rectangular box as a decorative marquee on top.",
   "created": "2026-12-15T00:48:55Z",
-  "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "attempts": 0
 }
