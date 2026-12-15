@@ -73,6 +73,12 @@ def main() -> None:
             else:
                 write_json(pending, spec)
             failed += 1
+    if ok:      # Dienst funktioniert wieder: alte Stoerungsmeldungen loeschen, damit der Ausfall-Schutz in plan_matrix greift/endet
+        for f in QUEUE_PENDING.glob("*.json"):
+            s = read_json(f)
+            if s and "INFRA" in str(s.get("last_error", "")):
+                s.pop("last_error", None)
+                write_json(f, s)
     cat = rebuild_catalog()
     print(f"{ok} Assets uebernommen, {failed} fehlgeschlagen, Katalog: {cat['count']} Assets.")
 

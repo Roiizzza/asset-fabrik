@@ -26,6 +26,12 @@ def main() -> None:
     else:                                    # jede Idee gehoert genau einem aktiven Worker -> kein Doppelbau
         ready = [s for s in ready if worker_of(s["id"], workers) == rank]
     ready.sort(key=lambda s: (s.get("attempts", 0), s.get("created", "")))
+    outage = sum(1 for s in pending_specs() if "INFRA" in str(s.get("last_error", "")))
+    if outage >= b.get("outage_probe_threshold", 3):
+        # Ausfall-Schutz: Der TRELLIS-Dienst liefert gerade nichts. Statt viele Jobs gleichzeitig haengen zu lassen,
+        # testet jeder Worker mit genau einem Asset. Sobald eins gelingt, loescht collect.py die Stoerungsmarken.
+        limit = min(limit, 1)
+        print(f"Ausfall-Schutz aktiv ({outage} Ideen mit Dienst-Stoerung): nur 1 Asset pro Worker als Test")
     ids = [s["id"] for s in ready[:limit]]
     print(f"Slot {args.slot} (Rang {rank}/{workers}): {len(ready)} bereit, heute noch {budget_today} erlaubt -> baue {ids}")
 

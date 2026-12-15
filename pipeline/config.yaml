@@ -39,8 +39,8 @@ trellis:
     - { ss_cfg_scale: 6, slat_cfg_scale: 3 }
   candidates: 3               # TRELLIS-Varianten im ersten Durchlauf; die Pruefer-KI waehlt die beste
   correction_candidates: 2    # Varianten nach der Prompt-Korrektur
-  timeout_s: 300
-  retry_window_min: 25        # so lange wird ein Aufruf bei 500er-Fehlern/Timeouts immer wieder versucht
+  timeout_s: 180              # Lesezeitlimit pro Anfrage (haengende Verbindungen nicht ewig halten)
+  retry_window_min: 12        # so lange wird ein Aufruf bei 500er-Fehlern/Timeouts immer wieder versucht
   script_fallback: false      # true: bei Ausfall/schlechtem Ergebnis zusaetzlich per Blender-Skript bauen
   min_score: 5                # Mindest-Review-Score fuer TRELLIS-Ergebnisse
   target_tris: 10000          # Ziel nach dem automatischen Vereinfachen (Decimate)
@@ -97,6 +97,8 @@ build:
   texture_size: 512
   max_glb_mb: 4
   preview_size: 512
+  loop_idle_wait_s: 600        # ohne neues Asset (API gestoert): so lange warten, dann Loop weiterlaufen lassen
+  loop_give_up_hours: 12       # nach so vielen Stunden ohne neues Asset endet die Kette (Cron/Klick startet neu)
   asset_budget_min: 45         # Zeitbudget pro Asset: danach keine weiteren Kandidaten/Korrekturen mehr (Job-Timeout 80 min)
   max_assets_per_day: 192      # Schutz fuer das kostenlose Kontingent
 

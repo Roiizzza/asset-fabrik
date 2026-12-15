@@ -135,7 +135,7 @@ jobs:
       ACTIVE: "${{ secrets.NVIDIA_API_KEY != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_2 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_3 != '' && '1' || '0' }},${{ secrets.NVIDIA_API_KEY_4 != '' && '1' || '0' }}"
     if: always() && needs.collect.result == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     permissions:
       contents: read
       actions: write
@@ -149,6 +149,9 @@ jobs:
       - run: pip install pyyaml
       - id: next
         run: python pipeline/next_step.py --slot 3 --active "$ACTIVE"
+      - name: Warten (nur wenn ohne Fortschritt, z. B. API-Stoerung)
+        if: steps.next.outputs.next != 'none' && steps.next.outputs.wait != '0'
+        run: sleep "${{ steps.next.outputs.wait }}"
       - name: Naechsten Lauf starten
         if: steps.next.outputs.next != 'none'
         env:
