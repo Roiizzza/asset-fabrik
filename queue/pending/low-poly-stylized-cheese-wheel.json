@@ -28,5 +28,6 @@
   "trellis_prompt": "low-poly stylized yellow cheese wheel with holes",
   "build_notes": "Start with a short cylinder for the wheel body. Add a thin torus around the side for the rind. Subdivide the top face and extrude several small cylinders to form the characteristic holes. Place a flat box on the bottom as a base plate. Add a small wedge-shaped cone to suggest a cut slice. Attach a tiny rectangular box as a label on the side.",
   "created": "2026-12-15T23:01:04Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
