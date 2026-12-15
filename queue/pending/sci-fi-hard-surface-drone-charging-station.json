@@ -42,6 +42,6 @@
   "trellis_prompt": "sci-fi hard surface drone charging station with arms antenna panels",
   "build_notes": "Base is a large box. Four charging arms are long cylinders attached at mid-height, each ending in a conical connector. Central antenna is a tall cone on a cylindrical mount. Status display is a thin box with emissive material. Cable spools are cylinders with wrapped torus bands. Cooling vents are rows of thin boxes. Mounting bolts are small cylinders on corners.",
   "created": "2026-12-15T22:19:28Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
