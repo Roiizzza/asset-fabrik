@@ -1,0 +1,173 @@
+{
+  "id": "low-poly-stylized-market-stall",
+  "name": "Low-Poly Stylized Market Stall",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein einfacher Marktstand mit Holzplattform, pyramidenförmigem Dach, Stützpfeilern, Theke, Markise, Kisten, Schild und Laterne.",
+  "tags": [
+    "market",
+    "stall",
+    "low-poly",
+    "architecture"
+  ],
+  "size_m": [
+    2.5,
+    2.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "wood_light",
+      "color": "#c9a66b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light pine wood planks with subtle knots, top-down view"
+    },
+    {
+      "name": "canvas",
+      "color": "#e8dcc8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse canvas fabric texture, top-down view"
+    },
+    {
+      "name": "metal_roof",
+      "color": "#7a7a7a",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable corrugated metal sheet texture, top-down view"
+    }
+  ],
+  "created": "2026-12-15T22:48:48Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7888,
+  "dims": [
+    2.691,
+    1.77,
+    3.0
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedrig-poly Marktstand mit braunem Holzgerüst, mehrfarbigem geneigtem Dach und farbigem Thekenkasten, der die Grundidee erahnen lässt, aber in Dachform, Proportionen und Farbgebung deutlich von d",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein geschlossener, dunkelgrauer Low-Poly-Block mit spitzem Dach und orangefarbener Markise, der eher einer Hütte als einem offenen Marktstand ähnelt.",
+      "geometry_problems": [
+        "Dachplatte: Vom pyramidenförmigen Dach in eine flache Quaderplatte mit ca. 0.2 m Überstand an allen Seiten ändern und Gesamthöhe auf ca. 3.0 m reduzieren.",
+        "Thekenkasten: Geschlossenen dunkelgrauen Korpus öffnen und Vorderseite in vier vertikale Pastell-Paneele (rosa, hellgelb, hellblau, mintgruen) unterteilen.",
+        "Eckpfeiler: Vier senkrechte Quader-Pfeiler an den Thekenecken von Thekenrand bis Dachunterkante hinzufügen.",
+        "Markisensaum: Orangefarbene Markise von der Sägezahn-Kante befreien und als gerade horizontale Strebe unter der Dachplatte zwischen den Pfeilern positionieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfacher Holztisch mit einfarbiger Markise statt des bunten, boxartigen Marktstands mit farbigen Paneelen und segmentiertem Dach.",
+      "geometry_problems": [
+        "Thekenkasten: Füge einen farbigen Quader mit Pastell-Paneelen als Thekenfront hinzu, der die Plattform umschließt und eine offene Oberseite hat.",
+        "Dachplatte: Ersetze die einfarbige Markise durch einen flachen, farblich segmentierten Quader (Rosa, Hellgrün, Hellgelb, Hellblau), der leicht über die Seiten übersteht.",
+        "Markisensaum: Füge horizontale Streben unter der Dachplatte zwischen den Pfeilern hinzu, die herabhängend wirken.",
+        "Eckpfeiler: Positioniere die 4 Pfeiler senkrecht an den Thekenecken von Thekenrand bis Dachunterkante (aktuell als Tischbeine zu weit auseinander)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Marktstand mit Dachüberstand und Zackensaum, aber die Rückseite ist ein geschlossener grauer Block, die bunten Pastell-Paneele fehlen und es sind keine Materialtexturen sichtbar.",
+      "geometry_problems": [
+        "Rückwand: Geschlossenen grauen Quader entfernen oder öffnen, damit die Rückseite wie in der Referenz offen und durchsichtig ist.",
+        "Thekenvorderseite: Vertikale farbige Pastell-Paneele in Rosa, Hellgelb, Hellblau und Mintgrün hinzufügen, aktuell einfarbig und mehrschichtig.",
+        "Dachplatte: Oberseite in farbige Segmente (Rosa, Hellgrün, Hellgelb, Hellblau) unterteilen, aktuell einfarbig.",
+        "Thekenkasten: Höhe um ca. 0.3 m reduzieren und offene Oberseite herstellen, aktuell zu hoch und klobig."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedrig-poly Marktstand mit braunem Holzgerüst, mehrfarbigem geneigtem Dach und farbigem Thekenkasten, der die Grundidee erahnen lässt, aber in Dachform, Proportionen und Farbgebung deutlich von d",
+      "geometry_problems": [
+        "Dachplatte: Vom aktuellen geneigten Dach zu einem flachen Quader ändern, der die Seiten um ca. 0.15 m übersteht, wie in der Referenz.",
+        "Eckpfeiler: Kürzen, sodass sie von der Thekenoberkante bis zur Dachunterkante reichen und nicht vom Boden bis zum Dach.",
+        "Thekenkasten: Die umlaufenden vertikalen Farbstreifen entfernen und stattdessen nur an der Vorderseite klare vertikale Pastell-Paneele in Rosa, Hellgelb, Hellblau und Mintgrün erstellen.",
+        "Gesamthöhe: Das Modell wirkt im Verhältnis zu Breite und Tiefe zu hoch; Dach- und Pfeilerhöhen an die Referenz-Proportionen anpassen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1102000,
+    "model.fbx": 1726972
+  }
+}

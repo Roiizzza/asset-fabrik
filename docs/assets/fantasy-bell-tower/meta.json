@@ -1,0 +1,191 @@
+{
+  "id": "fantasy-bell-tower",
+  "name": "Fantasy Bell Tower",
+  "category": "architecture",
+  "style": "hand-painted fantasy",
+  "description": "Ein schlanker, handbemalter Glockenturm mit quadratischem Grundriss, Spitzdach und einer hängenden Glocke. Besteht aus Boxen, Zylindern, Kegeln und einem Torus.",
+  "tags": [
+    "architecture",
+    "bell-tower",
+    "fantasy",
+    "hand-painted"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "stone_wall",
+      "color": "#8a9399",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stone block texture, top-down"
+    },
+    {
+      "name": "wood_beam",
+      "color": "#6b4a3a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted wooden beam texture, top-down"
+    },
+    {
+      "name": "bronze_bell",
+      "color": "#b8860b",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable aged bronze texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T22:47:35Z",
+  "method": "trellis",
+  "tris": 7826,
+  "verts": 5585,
+  "dims": [
+    5.98,
+    3.763,
+    8.0
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer Fantasy-Glockenturm mit falsch gefärbtem Dach und vereinfachtem Stein-Sockel.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Fantasy-Glockenturm mit blauem Dach, zu niedrigem Sockel und fehlenden Oberflächendetails.",
+      "geometry_problems": [
+        "Stein-Sockel vergrößern auf ca. 35 % der Gesamthöhe (ca. 2,8 m) und volle Grundrissbreite (3,0 m), aktuell zu niedrig und schmal.",
+        "Holz-Pfosten an den Ecken schlanker ausführen, aktuell zu klobig und überdimensioniert.",
+        "Dach-Traufen stärker überstehen lassen, aktuell schließen sie bündig am Holzrahmen ab statt überzustehen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Fantasy-Glockenturm mit korrekter Grundform, aber falsch blauer Dachfarbe, fehlenden Steinfugen im Sockel und fehlenden Oberflächendetails.",
+      "geometry_problems": [
+        "Stein-Sockel: Trapezförmig verbreitern (breiter unten), gestapelte Blöcke mit sichtbaren Steinfugen modellieren und Höhe auf ca. 2,8 m (35 % der 8 m Gesamthöhe) anpassen.",
+        "Holz-Dach: Farbe von Blau auf dunkelbraun ändern und sichtbare Plattenfugen/Nähte in die Pyramidenoberfläche einarbeiten.",
+        "Bronze-Glocke: Aufhängung oben sichtbarer gestalten und Glockenrand betonen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Fantasy-Glockenturm mit falsch gefärbtem Dach und vereinfachtem Stein-Sockel.",
+      "geometry_problems": [
+        "Stein-Sockel: Trapezförmig gestalten (breiter unten, ca. 35% Gesamthöhe) und sichtbare Steinfugen sowie gestapelte Blöcke hinzufügen, statt eines glatten Quaders.",
+        "Holz-Dach: Auf dunkelbraune Holzplatten-Textur umstellen, sichtbare Plattenfugen und zentralen First modellieren, überstehende Traufen verstärken.",
+        "Schwebende Artefakte: Kleine rote/graue Würfel neben dem Modell in allen Ansichten entfernen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein massiver steinerner Turm mit spitzem Dach und Fenstern, bei dem die offene Holz-Glockenstube und die Bronzeglocke fehlen.",
+      "geometry_problems": [
+        "Bronze-Glocke fehlt komplett; füge eine trichterförmige Glocke (ca. 1,0 m hoch, 0,8 m Durchmesser) zentral unter dem Dach ein.",
+        "Oberer Turmteil besteht aus geschlossenen Steinwänden statt offenem Holzrahmen; ersetze die Wände im oberen Bereich durch vier Eck-Pfosten und horizontale Querbalken.",
+        "Stein-Sockel ist zu hoch (ca. 60 % statt 35 % der Gesamthöhe); reduziere die Sockelhöhe von ca. 5,0 m auf ca. 2,8 m.",
+        "Dach hat keine überstehenden Traufen; verlängere die Dachkanten um ca. 0,4 m über die Turmkanten hinaus."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein geschlossener, pagodenartiger Steinturm mit mehrstufigem Dach statt eines offenen Holz-Glockenturms mit Spitzdach und hängender Glocke.",
+      "geometry_problems": [
+        "Bronze-Glocke fehlt komplett; zentral im oberen Aufbau eine hängende Trichter-Glocke aus Bronze hinzufügen, ca. 1.0 m hoch und 0.8 m breit.",
+        "Vier vertikale Holz-Pfosten an den Ecken und horizontale Querbalken fehlen; als offenes Glockenbett zwischen Sockel und Dach einfügen.",
+        "Stein-Sockel ist glatt und ohne Blöcke; in sichtbare, gestapelte Steinquadern mit Fugen unterteilen, trapezförmig, ca. 35 % der Gesamthohe (ca. 2.8 m).",
+        "Dach ist mehrstufig wie eine Pagode statt einer einzelnen steilen Pyramide; in ein vierseitiges Spitzdach mit uberstehenden Traufen umarbeiten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 876900,
+    "model.fbx": 1596764
+  }
+}

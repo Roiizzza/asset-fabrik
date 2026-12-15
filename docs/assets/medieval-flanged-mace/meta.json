@@ -1,0 +1,193 @@
+{
+  "id": "medieval-flanged-mace",
+  "name": "Medieval Flanged Mace",
+  "category": "weapons",
+  "style": "medieval",
+  "description": "Ein einhändiger Streitkolben mit einem zylindrischen Griff, einem kugelförmigen Kopf und acht metallenen Flanken. Alles aus Boxen, Zylindern, Kegeln und einer Kugel zusammengesetzt.",
+  "tags": [
+    "weapon",
+    "mace",
+    "flanged",
+    "medieval"
+  ],
+  "size_m": [
+    0.15,
+    0.15,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#808080",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished steel texture, top-down"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    },
+    {
+      "name": "iron_spike",
+      "color": "#808080",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T22:41:52Z",
+  "method": "trellis",
+  "tris": 4826,
+  "verts": 3939,
+  "dims": [
+    0.368,
+    0.362,
+    0.9
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein stacheliger Morgenstern mit zu großem Kopf und fehlenden Flanschen, der nur grob an eine Medieval Flanged Mace erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stacheliger Morgenstern mit zu dünnem Stabgriff, der keine erkennbaren Flansche, Kragen oder Lederwicklung aufweist.",
+      "geometry_problems": [
+        "Griff: Durchmesser von geschätzt 0.006 m auf ca. 0.025 m erhöhen und Gesamtlänge um ca. 0.15 m reduzieren, damit ein zylindrischer Ledergriff statt eines dünnen Stabs entsteht.",
+        "Kopf-Griff-Übergang: Zwei Stahl-Zylinder-Ringe (Kragen) mit je ca. 0.015 m Höhe und 0.04 m Außendurchmesser zwischen Kopf und Griff einfügen.",
+        "Endkappe: Am unteren Griffende einen Stahlkegel mit ca. 0.03 m Höhe und 0.025 m Basisdurchmesser hinzufügen.",
+        "Kopf: Acht flache Stahl-Flansche (Kreise/Platten) mit ca. 0.035 m Durchmesser radial auf der Kopfoberfläche anordnen und leicht einlassen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stacheliger Morgenstern mit zu großem Kopf und fehlenden Flanschen, der nur grob an eine Medieval Flanged Mace erinnert.",
+      "geometry_problems": [
+        "Kopf: Füge flache Stahl-Flansche als eingelassene Platten am Kopf hinzu, derzeit fehlen die Flansche und nur lange Spikes sind vorhanden.",
+        "Griff: Modelliere den Griff als zylindrischen Ledergriff mit spiralförmigen Rillen und Nähten, derzeit nur glatte braune Ringe ohne Lederstruktur.",
+        "Stacheln: Reduziere die Anzahl der Stacheln und variiere deren Länge, derzeit zu viele gleich lange Spikes ohne Flansch-Abstand.",
+        "Kragen: Arbeite zwei getrennte Stahl-Kragen-Ringe am Kopf-Griff-Übergang deutlicher aus, derzeit verschmolzen und unklar."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell zeigt einen Streitkolben mit braunem Griff, aber der Kopf ist flach und breit mit seitlichen Flügeln statt kugelförmig mit radialen Stacheln.",
+      "geometry_problems": [
+        "Kopf: Ersetzen Sie die flachen, seitlichen Flügel-Platten durch eine kugelförmige Stahlform mit ca. 0.15 m Durchmesser und fügen Sie acht radiale Stahlstacheln sowie eingelassene Flansche hinzu.",
+        "Stacheln: Die vorhandenen Spitzen sind zu groß und unregelmäßig; ersetzen Sie sie durch acht gleichmäßig verteilte, kürzere metallene Stacheln am Kopf.",
+        "Kopf: Reduzieren Sie die Gesamtbreite des Kopfes auf 0.15 m, um die vertikale, kopflastige Silhouette wiederherzustellen.",
+        "Griff: Formen Sie einen zylindrischen Ledergriff mit ca. 0.03 m Durchmesser, da er aktuell im Verhältnis zum Kopf zu dünn wirkt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein stilisierter Streitkolben mit flachem, kreuzförmigem Kopf statt kugelförmigem Kopf und zu dünnem Griff.",
+      "geometry_problems": [
+        "Kopf: Kugelförmige Grundform fehlt; aktuellen flachen Stern-Kopf durch eine Kugel (Durchmesser ca. 0.15 m) ersetzen.",
+        "Flansche: Acht radiale metallene Flansche fehlen; acht flache Stahlplatten (je ca. 0.04 m Durchmesser) gleichmäßig auf dem Kopf verteilen und leicht einlassen.",
+        "Griff: Zu dünn; Zylinderdurchmesser auf ca. 0.025 m erhöhen und auf Gesamtlänge ca. 0.9 m abstimmen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein blockiger Streitkolben mit kreuzförmigem Kopf und goldenen Ringen statt einer kugelförmigen Flanged Mace mit radialen Stacheln.",
+      "geometry_problems": [
+        "Kopf: Den blockigen, kreuzförmigen Kopf in eine Kugel umformen, Durchmesser ca. 0.12 m, zentral am Griff oben platziert.",
+        "Stacheln: Die vier breiten seitlichen Flansche entfernen und durch 8 schlanke radiale Stahl-Stacheln ersetzen, Länge ca. 0.05 m, gleichmäßig um den Kopf verteilt.",
+        "Flansche: Auf der Kugeloberfläche 8 flache eingelassene Stahl-Kreise hinzufügen, statt der aktuellen großen seitlichen Platten.",
+        "Kragen: Die beiden goldenen Ringe am Kopf-Griff-Übergang durch stählerne Zylinder-Ringe ersetzen, Farbe #808080, Dicke ca. 0.02 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 594604,
+    "model.fbx": 1699868
+  }
+}
