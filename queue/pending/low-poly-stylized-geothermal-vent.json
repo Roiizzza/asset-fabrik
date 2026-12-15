@@ -42,5 +42,6 @@
   "trellis_prompt": "low-poly stylized geothermal vent with pipe, steam, and platform",
   "build_notes": "Form a rocky base using several scaled boxes and a central cone for the vent mound. Insert a vertical metal pipe cylinder through the cone top. Attach a control box cube at pipe base with button cylinders. Build a ladder from thin box rungs on pipe side. Add a platform box around pipe at mid-height with railing torus. Place steam particle cones at pipe top. Include support strut boxes from base to platform.",
   "created": "2026-12-15T16:15:13Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }
