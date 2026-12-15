@@ -1,47 +1,48 @@
 {
- "id": "retro-token-dispenser",
- "name": "Retro Token Dispenser",
- "category": "props",
- "style": "retro arcade",
- "description": "Ein klassischer Arcade‑Token‑Automat mit quadratischem Gehäuse, runder Münzschacht, Hebel, Anzeigetafel und Ausgabefach. Perfekt für Retro‑Arcade‑Szenen.",
- "tags": [
-  "arcade",
-  "token",
-  "dispenser",
-  "retro"
- ],
- "poly_budget": 4100,
- "size_m": [
-  0.4,
-  0.3,
-  0.6
- ],
- "materials": [
-  {
-   "name": "body_metal",
-   "color": "#c0c0c0",
-   "roughness": 0.4,
-   "metallic": 0.85,
-   "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
-  },
-  {
-   "name": "hopper_plastic",
-   "color": "#ffdd00",
-   "roughness": 0.6,
-   "metallic": 0,
-   "texture_prompt": "seamless tileable glossy yellow plastic texture, top-down"
-  },
-  {
-   "name": "display_glass",
-   "color": "#000000",
-   "roughness": 0.05,
-   "metallic": 0,
-   "texture_prompt": "seamless tileable dark glass screen texture, top-down"
-  }
- ],
- "image_prompt": "Retro arcade token dispenser, boxy metal cabinet with yellow plastic hopper, lever, digital display, token tray, isolated on neutral background, vibrant colors, studio lighting",
- "trellis_prompt": "retro arcade token dispenser metal cabinet yellow hopper lever display",
- "build_notes": "Start with a box for the main cabinet. Add a cylindrical hopper on top front. Attach a thin box lever on the side. Place a flat rectangular box for the display panel. Create a shallow box at the bottom front as the token tray. Add four small cylinders as rubber feet at the bottom corners. Include a thin box for the coin slot on the front face. Add a small rectangular box as a decorative marquee on top.",
- "created": "2026-12-15T00:48:55Z",
- "attempts": 0
+  "id": "retro-token-dispenser",
+  "name": "Retro Token Dispenser",
+  "category": "props",
+  "style": "retro arcade",
+  "description": "Ein klassischer Arcade‑Token‑Automat mit quadratischem Gehäuse, runder Münzschacht, Hebel, Anzeigetafel und Ausgabefach. Perfekt für Retro‑Arcade‑Szenen.",
+  "tags": [
+    "arcade",
+    "token",
+    "dispenser",
+    "retro"
+  ],
+  "poly_budget": 4100,
+  "size_m": [
+    0.4,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "body_metal",
+      "color": "#c0c0c0",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
+    },
+    {
+      "name": "hopper_plastic",
+      "color": "#ffdd00",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy yellow plastic texture, top-down"
+    },
+    {
+      "name": "display_glass",
+      "color": "#000000",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark glass screen texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade token dispenser, boxy metal cabinet with yellow plastic hopper, lever, digital display, token tray, isolated on neutral background, vibrant colors, studio lighting",
+  "trellis_prompt": "retro arcade token dispenser metal cabinet yellow hopper lever display",
+  "build_notes": "Start with a box for the main cabinet. Add a cylindrical hopper on top front. Attach a thin box lever on the side. Place a flat rectangular box for the display panel. Create a shallow box at the bottom front as the token tray. Add four small cylinders as rubber feet at the bottom corners. Include a thin box for the coin slot on the front face. Add a small rectangular box as a decorative marquee on top.",
+  "created": "2026-12-15T00:48:55Z",
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }

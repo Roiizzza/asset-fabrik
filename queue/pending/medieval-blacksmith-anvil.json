@@ -1,41 +1,42 @@
 {
- "id": "medieval-blacksmith-anvil",
- "name": "Medieval Blacksmith Anvil",
- "category": "tools",
- "style": "medieval",
- "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
- "tags": [
-  "anvil",
-  "blacksmith",
-  "medieval",
-  "tool",
-  "iron"
- ],
- "poly_budget": 4800,
- "size_m": [
-  0.55,
-  0.35,
-  0.45
- ],
- "materials": [
-  {
-   "name": "cast_iron",
-   "color": "#2c2c2c",
-   "roughness": 0.55,
-   "metallic": 0.95,
-   "texture_prompt": "seamless tileable dark cast iron texture, subtle casting pores, slight oxidation, top-down view"
-  },
-  {
-   "name": "tool_steel_face",
-   "color": "#4a4a4a",
-   "roughness": 0.3,
-   "metallic": 0.9,
-   "texture_prompt": "seamless tileable polished tool steel texture, very fine scratches, high reflectivity, top-down view"
-  }
- ],
- "image_prompt": "Medieval blacksmith anvil, cast iron body, pointed horn, flat face, hardy and pritchel holes, waist, heel, sturdy four-legged base stand, isolated on neutral background, realistic game asset, dramatic lighting",
- "trellis_prompt": "medieval blacksmith anvil with horn heel and hardy hole",
- "build_notes": "Main body is a large cube with beveled edges. Horn is a long cone extending from front face. Heel is a smaller cube at rear. Face plate is a thin cube on top. Waist is a tapered cube section. Base stand is four rectangular boxes splayed outward. Hardy hole is a cylindrical boolean cut (modeled as tube). Pritchel hole is a small cylinder. Step block is a cube under waist.",
- "created": "2026-12-14T20:10:15Z",
- "attempts": 0
+  "id": "medieval-blacksmith-anvil",
+  "name": "Medieval Blacksmith Anvil",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
+  "tags": [
+    "anvil",
+    "blacksmith",
+    "medieval",
+    "tool",
+    "iron"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.55,
+    0.35,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#2c2c2c",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark cast iron texture, subtle casting pores, slight oxidation, top-down view"
+    },
+    {
+      "name": "tool_steel_face",
+      "color": "#4a4a4a",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished tool steel texture, very fine scratches, high reflectivity, top-down view"
+    }
+  ],
+  "image_prompt": "Medieval blacksmith anvil, cast iron body, pointed horn, flat face, hardy and pritchel holes, waist, heel, sturdy four-legged base stand, isolated on neutral background, realistic game asset, dramatic lighting",
+  "trellis_prompt": "medieval blacksmith anvil with horn heel and hardy hole",
+  "build_notes": "Main body is a large cube with beveled edges. Horn is a long cone extending from front face. Heel is a smaller cube at rear. Face plate is a thin cube on top. Waist is a tapered cube section. Base stand is four rectangular boxes splayed outward. Hardy hole is a cylindrical boolean cut (modeled as tube). Pritchel hole is a small cylinder. Step block is a cube under waist.",
+  "created": "2026-12-14T20:10:15Z",
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
 }

@@ -1,0 +1,113 @@
+{
+  "id": "scrap-metal-rock-formation",
+  "name": "Scrap Metal Rock Formation",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Eine postapokalyptische Felsformation aus rostigen Metallplatten, Rohren, verwittertem Stein und Moosflecken.",
+  "tags": [
+    "scrap",
+    "rock",
+    "formation",
+    "post-apocalyptic"
+  ],
+  "size_m": [
+    2.0,
+    1.5,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#704214",
+      "roughness": 0.9,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted iron texture"
+    },
+    {
+      "name": "rock",
+      "color": "#B0B0B0",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone texture"
+    },
+    {
+      "name": "moss",
+      "color": "#3D4F1C",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable green moss texture"
+    }
+  ],
+  "created": "2026-12-15T16:21:36Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11992,
+  "dims": [
+    1.615,
+    1.537,
+    1.8
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher, breiter Haufen brauner Fragmente ohne erkennbare Felsbasis, Rohre oder Metallspitzen und ohne Moos.",
+      "geometry_problems": [
+        "Felsbasis: Ersetze den einzelnen flachen Basisblock durch mehrere unregelmäßige Stein-Prismen und Kugeln rundherum und unten, variierende Größe, ca. 0,3–0,6 m groß.",
+        "Metallspitzen: Verlängere die 6–8 Metallspitzen auf ca. 0,6–0,8 m, mache sie schmaler und richte sie steiler nach oben und außen aus.",
+        "Rohre: Füge 4–5 dicke liegende Zylinder (Ø ca. 0,15 m, Länge ca. 0,8 m) mittig und seitlich ein, sodass sie durch den Haufen gesteckt wirken.",
+        "Gesamtform: Reduziere die Breite auf das 1,5-fache der Höhe und erhöhe die Gesamthöhe auf ca. 1,8 m für eine kompaktere Silhouette."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, kompakter Felshaufen mit Moos auf einem Sockel, dem die charakteristischen rostigen Metallspitzen, Rohre und Platten der Referenz komplett fehlen.",
+      "geometry_problems": [
+        "Metallspitzen: 6-8 lange, schmale Dreiecksprismen oben und seitlich hinzufügen, steil geneigt, Länge ca. 0.5 m, Breite ca. 0.05 m.",
+        "Rohre: 4-5 dicke Zylinder mittig und seitlich einfügen, liegend, durch den Haufen gesteckt, Durchmesser ca. 0.15 m, Länge ca. 0.9 m.",
+        "Metallplatten: 3-4 flache unregelmäßige Platten seitlich an den Rohren befestigen, Größe ca. 0.4 x 0.3 m.",
+        "Kleine Zylinder: 2-3 kurze Zylinder zwischen den großen Teilen hinzufügen, Höhe ca. 0.12 m, Durchmesser ca. 0.08 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1147504,
+    "model.fbx": 2065740
+  }
+}

@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-15T17:26:50Z",
-  "count": 88,
+  "generated": "2026-12-15T17:33:39Z",
+  "count": 89,
   "categories": {
     "props": 9,
+    "nature": 8,
     "tools": 8,
     "containers": 8,
     "food": 7,
@@ -11,7 +12,6 @@
     "weapons": 7,
     "sci-fi": 7,
     "decoration": 7,
-    "nature": 7,
     "vehicles": 7,
     "furniture": 7
   },
@@ -52,6 +52,43 @@
       "bytes": {
         "model.glb": 1092256,
         "model.fbx": 1721260
+      },
+      "review": null
+    },
+    {
+      "id": "scrap-metal-rock-formation",
+      "name": "Scrap Metal Rock Formation",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "description": "Eine postapokalyptische Felsformation aus rostigen Metallplatten, Rohren, verwittertem Stein und Moosflecken.",
+      "tags": [
+        "scrap",
+        "rock",
+        "formation",
+        "post-apocalyptic"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.615,
+        1.537,
+        1.8
+      ],
+      "created": "2026-12-15T16:21:36Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rock",
+        "moss"
+      ],
+      "files": {
+        "glb": "assets/scrap-metal-rock-formation/model.glb",
+        "preview": "assets/scrap-metal-rock-formation/preview.webp",
+        "fbx": "assets/scrap-metal-rock-formation/model.fbx",
+        "concept": "assets/scrap-metal-rock-formation/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147504,
+        "model.fbx": 2065740
       },
       "review": null
     },

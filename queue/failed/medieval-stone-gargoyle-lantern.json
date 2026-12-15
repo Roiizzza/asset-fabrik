@@ -43,6 +43,6 @@
   "trellis_prompt": "medieval stone gargoyle lantern with glass panes iron hook candle",
   "build_notes": "Form a square box as the stone base (0.35x0.35x0.15 m). Build a lantern cage from eight thin boxes arranged as vertical bars and a top/bottom frame. Insert four plane objects as glass panes in the cage openings. Add a cone on top of the cage as a finial. Attach a torus on the finial as a chain hook using the iron material. Place a cylinder inside the cage as a candle. Model a small cone above the candle as a flame. Add decorative ridges by placing four thin cylinders around the base perimeter.",
   "created": "2026-12-13T05:13:54Z",
-  "attempts": 2,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 5 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=300)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
