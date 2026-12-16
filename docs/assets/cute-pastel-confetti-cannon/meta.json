@@ -1,0 +1,173 @@
+{
+  "id": "cute-pastel-confetti-cannon",
+  "name": "Cute Pastel Confetti Cannon",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein niedlicher, pastellfarbener Konfettikanonen-Zylinder mit kegelförmigem Auslass, Griff und Druckanzeige. Perfekt für Feier-Events in Casual-Spielen.",
+  "tags": [
+    "party",
+    "celebration",
+    "prop",
+    "festive"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#F4C2D7",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte pastel plastic texture, subtle subsurface scattering, soft pink"
+    },
+    {
+      "name": "metal_accents",
+      "color": "#E6C878",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed gold metal texture, shiny reflective"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#EAA8C0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft rubber texture, matte dark grey"
+    }
+  ],
+  "created": "2026-12-16T15:18:09Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7930,
+  "dims": [
+    1.375,
+    0.502,
+    0.55
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine pastellrosa Konfettikanone mit Basis, Stiel, Trichter und goldenen Ringen, die jedoch ohne Konfetti und Spirale auskommt und stark von den Referenz-Proportionen abweicht.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine pastellrosa Konfettikanone mit Basis, Stiel, Trichter und goldenen Ringen, die jedoch ohne Konfetti und Spirale auskommt und stark von den Referenz-Proportionen abweicht.",
+      "geometry_problems": [
+        "Lauf: Länge um ca. 0.1 m verkürzen und Trichteröffnung auf ca. 0.15 m Durchmesser reduzieren, um zur Referenz zu passen.",
+        "Stiel: Höhe um ca. 0.15 m auf ca. 0.25 m erhöhen und Durchmesser auf ca. 0.06 m verringern.",
+        "Konfetti: Kleine goldene Würfel und rosa Quadrate als lose Teile vor der Mündung hinzufügen.",
+        "Mündung: Goldene Spirale im Inneren des Trichters platzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein goldener Ring mit einem Zylinder in der Mitte, der keinerlei Ähnlichkeit mit einer pastellrosa Konfettikanone hat.",
+      "geometry_problems": [
+        "Basis: Füge einen flachen rosa Quader als Sockel unter den Stiel hinzu, wie in der Referenz.",
+        "Stiel: Füge einen senkrechten rosa Zylinder auf die Basis hinzu, auf dem der Lauf sitzt.",
+        "Lauf: Ersetze den zentralen Zylinder durch einen geneigten rosa Lauf mit Trichter-Mündung nach vorne rechts.",
+        "Griff: Füge einen gebogenen Bügel als Griff am Übergang zwischen Stiel und Lauf hinzu und entferne den großen falschen Ring."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein bunter Kanonenwagen auf Rädern mit blauem und grünem Körper statt einer pastellrosa Konfettikanone auf Sockel.",
+      "geometry_problems": [
+        "Basis: Ersetze den aktuellen Wagen-Unterbau durch einen flachen rosa Quader als Sockel (ca. 0.3 x 0.3 x 0.05 m), zentriert unter der Kanone.",
+        "Stiel: Füge einen senkrechten rosa Zylinder (Durchmesser ca. 0.12 m, Höhe ca. 0.3 m) zwischen Sockel und Lauf ein.",
+        "Mündung: Formen Sie das Rohrende zu einem rosa Trichter mit Öffnung nach vorne rechts um (Öffnungsdurchmesser ca. 0.1 m).",
+        "Griff: Fügen Sie seitlich am Übergang Stiel/Lauf einen gebogenen Bügel-Griff hinzu (Höhe ca. 0.1 m)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein blau-lila kariertes Kanonenmodell auf Rädern statt einer pastellrosa Konfettikanone auf Sockel.",
+      "geometry_problems": [
+        "Basis: Ersetze die Räder durch einen flachen rosa Quader als Sockel, ca. 0.3 x 0.3 x 0.05 m.",
+        "Stiel: Füge einen senkrechten rosa Zylinder zwischen Basis und Lauf ein, Höhe ca. 0.25 m.",
+        "Lauf: Richte den Lauf geneigt nach oben rechts aus und verjünge ihn leicht zur Mündung, Länge ca. 0.35 m.",
+        "Ringe: Füge zwei goldene Zylinder-Ringe um den Lauf in Abständen von ca. 0.1 m hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1125984,
+    "model.fbx": 1801660
+  }
+}

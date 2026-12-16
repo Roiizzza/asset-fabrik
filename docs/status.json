@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T15:15:32Z",
-  "pending": 10,
+  "updated": "2026-12-16T15:18:44Z",
+  "pending": 9,
   "failed": 75,
-  "today": 111,
+  "today": 112,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 111,
-    "trixie": 111,
-    "vera": 494,
-    "ida": 10
+    "flo": 112,
+    "trixie": 112,
+    "vera": 498,
+    "ida": 9
   },
-  "total": 141,
+  "total": 142,
   "recent": [
+    {
+      "id": "cute-pastel-confetti-cannon",
+      "name": "Cute Pastel Confetti Cannon",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T15:18:09Z"
+    },
     {
       "id": "medieval-pillory",
       "name": "Medieval Pillory",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:26:43Z"
-    },
-    {
-      "id": "fantasy-gazebo",
-      "name": "Fantasy Gazebo",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T14:05:59Z"
     }
   ]
 }
