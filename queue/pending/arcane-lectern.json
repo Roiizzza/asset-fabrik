@@ -44,6 +44,6 @@
   "trellis_prompt": "hand-painted fantasy wooden lectern with iron bands and glowing runes",
   "build_notes": "Create a rectangular base from a scaled box and add four corner cylinders as legs. Build a central column from a tall box and attach a slanted top slab using a tapered box. Add side support brackets from thin boxes and place decorative iron bands as thin torus rings around column and legs. Add rune plates as small flattened boxes on the front and finish with a book rest lip as a thin box along the top edge.",
   "created": "2026-12-16T05:49:38Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

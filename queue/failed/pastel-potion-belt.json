@@ -43,6 +43,6 @@
   "trellis_prompt": "cute pastel canvas belt with colorful glass potion bottles and pouches",
   "build_notes": "The belt strap is a flattened box with rounded edges via bevel. The buckle is a box with a cylindrical pin. Each potion bottle is a cylinder body, a cone neck, a small cylinder lip, and a sphere stopper. Corks are short cylinders on top. Two pouches are boxes with a hinged flap box attached. Small cylinder loops hold the bottles onto the strap.",
   "created": "2026-12-16T05:36:50Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

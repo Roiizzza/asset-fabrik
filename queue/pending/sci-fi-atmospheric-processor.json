@@ -43,6 +43,6 @@
   "trellis_prompt": "sci-fi hard surface atmospheric processor white metal cyan vents modular",
   "build_notes": "Create a square base platform from a scaled box. Extrude a central cylinder upward for the main tower. Add four radial intake housings using boxes attached mid-height. Build cooling fins from an array of thin, tall boxes around the upper tower. Cap the tower with a conical exhaust cowl. Attach a rectangular control panel box on one side. Add pipe connectors using short cylinders on the base sides. Top with a thin cylinder antenna and a small sphere sensor.",
   "created": "2026-12-16T05:55:17Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
