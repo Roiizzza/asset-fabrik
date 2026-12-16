@@ -1,0 +1,47 @@
+{
+  "id": "jury-rigged-water-filter",
+  "name": "Jury-Rigged Water Filter",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig zusammengeschweißter Wasserfilter aus Ölfässern, Schläuchen und Handpumpe. Zeigt Rost, Dellen und Improvisation.",
+  "tags": [
+    "survival",
+    "scrap",
+    "utility",
+    "rusted"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#6b3b2a",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture with flaking paint and orange-brown stains, top-down"
+    },
+    {
+      "name": "rubber_plastic",
+      "color": "#222222",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn black rubber hose texture with ribbed rings, top-down"
+    },
+    {
+      "name": "glass_gauge",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked glass texture with subtle refraction lines, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a post-apocalyptic jury-rigged water filter, made from scrap metal drums and pipes, hand pump lever, pressure gauge, rusty orange-brown colors, isolated on neutral background, gritty realistic style",
+  "trellis_prompt": "post-apocalyptic scrap water filter rusted drum hand pump gauge",
+  "build_notes": "Form the main body from a vertical cylinder (repurposed drum). Insert an inner filter cartridge as a smaller cylinder. Attach an input hose connector cylinder on the lower side. Build the output spout from a tapered cone and cylinder. Create a hand pump lever using a long box pivoting on a cylinder axle. Add a pressure gauge housing (cylinder) with a glass dome (sphere). Weld four angular leg brackets from boxes to the base. Add mounting lugs as small boxes on the upper rim.",
+  "created": "2026-12-16T05:55:17Z",
+  "attempts": 0
+}

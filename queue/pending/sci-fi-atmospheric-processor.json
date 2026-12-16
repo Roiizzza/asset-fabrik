@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-atmospheric-processor",
+  "name": "Sci-Fi Atmospheric Processor",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein industrieller Luftreiniger mit zentralem Turm, Kühllamellen und Anschlüssen für Rohrleitungen. Wirkt funktional und modular.",
+  "tags": [
+    "industrial",
+    "modular",
+    "life-support",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    2.0,
+    2.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "white_panel",
+      "color": "#e0e0e0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sci-fi white metal panel texture with subtle hex grid lines, top-down"
+    },
+    {
+      "name": "dark_trim",
+      "color": "#1a1a2e",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark brushed metal texture with fine scratches, top-down"
+    },
+    {
+      "name": "glow_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive cyan energy field texture, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface atmospheric processor, modular industrial design, white and dark grey metal panels, glowing cyan vents, isolated on neutral grey background, orthographic view, high detail",
+  "trellis_prompt": "sci-fi hard surface atmospheric processor white metal cyan vents modular",
+  "build_notes": "Create a square base platform from a scaled box. Extrude a central cylinder upward for the main tower. Add four radial intake housings using boxes attached mid-height. Build cooling fins from an array of thin, tall boxes around the upper tower. Cap the tower with a conical exhaust cowl. Attach a rectangular control panel box on one side. Add pipe connectors using short cylinders on the base sides. Top with a thin cylinder antenna and a small sphere sensor.",
+  "created": "2026-12-16T05:55:17Z",
+  "attempts": 0
+}

@@ -1,0 +1,47 @@
+{
+  "id": "roasted-boar-head",
+  "name": "Roasted Boar Head",
+  "category": "food",
+  "style": "hand-painted fantasy",
+  "description": "Ein ganzer, gebratener Eberkopf auf Holzbrett mit Stoßzähnen, knuspriger Schwarte und Garnitur. Stilvoll bemalt, nicht fotorealistisch.",
+  "tags": [
+    "feast",
+    "medieval",
+    "banquet",
+    "hand-painted"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.6,
+    0.4,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "cooked_skin",
+      "color": "#c86b3a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted crispy roasted pork skin texture with crackling patterns and fat bubbles, stylized brush strokes, top-down"
+    },
+    {
+      "name": "bone_ivory",
+      "color": "#f5f0e1",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized aged bone texture with subtle yellowing and pores, top-down"
+    },
+    {
+      "name": "wood_platter",
+      "color": "#5d3a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted dark oak wood grain texture with knife marks, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a hand-painted fantasy roasted boar head on a wooden platter, stylized crispy brown skin, white tusks, garnish herbs, vibrant colors, thick brush strokes, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy roasted boar head wooden platter tusks stylized",
+  "build_notes": "Block the main skull shape using a large box, scaled wider than tall. Attach a tapered cone for the snout. Add two long, curved cones for the tusks protruding from the jaw. Create ears from two flattened, rotated boxes on top sides. Place two small spheres for eye sockets. Mount the head on a thick rectangular box platter. Add decorative apple garnish using a sphere with a cylinder stem. Define the jaw separation with a thin box inset.",
+  "created": "2026-12-16T05:55:17Z",
+  "attempts": 0
+}

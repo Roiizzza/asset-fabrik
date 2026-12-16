@@ -1,0 +1,47 @@
+{
+  "id": "heraldic-banner-stand",
+  "name": "Heraldic Banner Stand",
+  "category": "decoration",
+  "style": "medieval",
+  "description": "Ein dreibeiniger Bannerständer mit Querstange, Wappenstoff und verzierten Endstücken. Repräsentativ für Burghöfe oder Turniere.",
+  "tags": [
+    "heraldry",
+    "castle",
+    "tournament",
+    "flag"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    1.0,
+    1.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#3b2a1a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged oak wood texture with visible grain and knots, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2c2c2c",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable forged wrought iron texture with hammer marks and dark patina, top-down"
+    },
+    {
+      "name": "banner_cloth",
+      "color": "#c0392b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy linen fabric texture with painted heraldic lion rampant, faded edges, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval heraldic banner stand, tripod base, vertical pole, horizontal crossbar, red fabric banner with gold lion emblem, wrought iron finials, isolated on neutral background, realistic style",
+  "trellis_prompt": "medieval heraldic banner stand tripod iron finials red cloth lion",
+  "build_notes": "Construct a tripod base from three angled boxes or cylinders meeting at a central hub box. Insert a long vertical cylinder as the main pole. Attach a horizontal crossbar cylinder near the top. Hang a flattened, wide box for the banner cloth from the crossbar using small cylinder rings. Cap the pole top with a decorative sphere finial. Add a cone finial at the pole bottom. Create bracket supports from boxes connecting pole to tripod legs. Add a cleat box on the pole for rope tying.",
+  "created": "2026-12-16T05:55:17Z",
+  "attempts": 0
+}
