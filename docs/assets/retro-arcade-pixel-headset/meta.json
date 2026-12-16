@@ -1,0 +1,191 @@
+{
+  "id": "retro-arcade-pixel-headset",
+  "name": "Retro Arcade Pixel Headset",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein pixelartiges Over-Ear-Headset mit klobigen Ohrmuscheln, dickem Bügel und leuchtenden Akzenten.",
+  "tags": [
+    "headset",
+    "accessory",
+    "retro",
+    "pixel"
+  ],
+  "size_m": [
+    0.2,
+    0.18,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "plastic",
+      "color": "#000000",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    },
+    {
+      "name": "cushion",
+      "color": "#F4D03F",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable foam fabric texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:06:13Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7924,
+  "dims": [
+    0.216,
+    0.088,
+    0.22
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein komplett schwarzes Over-Ear-Headset mit grober Kopfhörer-Form, das die charakteristischen gelben Polster und den silbernen Metallbügel der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      1,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt einen blauen Arcade-Spielautomaten statt des geplanten Retro-Headsets.",
+      "geometry_problems": [
+        "Kopfbuge: Fehlt komplett; modelliere einen gebogenen silbernen Metallbügel oben, der beide Seiten verbindet, Gesamthohe ca. 0.22 m.",
+        "Ohrmuscheln: Fehlen komplett; füge zwei blockige schwarze Kunststoff-Ohrmuscheln links und rechts hinzu, Breite ca. 0.08 m, Tiefe ca. 0.07 m.",
+        "Ohrpolster: Fehlen komplett; setze gelbe ringformige Polster mit schwarzem Innenloch in die Ohrmuscheln, Durchmesser ca. 0.06 m.",
+        "Gelenke: Fehlen komplett; füge kleine schwarze Kunststoffgelenke zwischen Bügel und Ohrmuscheln hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt einen stehenden Retro-Arcade-Spielautomaten mit Bildschirm und Joystick statt eines Over-Ear-Headsets.",
+      "geometry_problems": [
+        "Gesamtes Modell ersetzen: Aktuelles Arcade-Cabinet entfernen und durch ein Over-Ear-Headset mit gebogenem Metallbügel und zwei blockigen Ohrmuscheln ersetzen, Zielgröße ca. 0.2 x 0.18 x 0.22 m.",
+        "Kopfbügel hinzufügen: Gebogener Metallbügel oben zentral, verbindet beide Seiten, Höhe ca. 0.1 m über den Muscheln, Durchmesser ca. 0.01 m.",
+        "Ohrmuscheln hinzufügen: Zwei schwarze blockige/achteckige Kunststoff-Gehäuse links und rechts am Bügel, je ca. 0.07 x 0.07 x 0.07 m.",
+        "Ohrpolster hinzufügen: Zwei gelbe ringförmige Polster innen in den Gehäusen mit zentralem schwarzem Loch, Außendurchmesser ca. 0.05 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt eine Arcade-Spielkonsole statt eines Over-Ear-Headsets; es fehlen völlig Bügel, Ohrmuscheln und Polster.",
+      "geometry_problems": [
+        "Gesamtmodell: Ersetze die Arcade-Konsole durch ein Over-Ear-Headset mit gebogenem Metallbügel, blockigen Ohrmuscheln und gelben Polstern (Referenzgröße ca. 0.2x0.18x0.22 m).",
+        "Kopfbügel: Füge einen gebogenen Metallbügel hinzu, der beide Ohrmuscheln verbindet (ca. 0.18 m Spannweite, 0.02 m Durchmesser).",
+        "Ohrmuscheln: Füge zwei schwarze, blockig-achteckige Ohrmuschel-Gehäuse links und rechts am Bügel an (je ca. 0.08x0.08x0.06 m).",
+        "Ohrpolster: Füge gelbe, ringförmige Ohrpolster mit schwarzem Innenloch in die Gehäuse ein (Außen Ø ca. 0.06 m, Innen Ø ca. 0.03 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein komplett schwarzer, generischer Kopfhörer mit dünnem Bügel und runden Muscheln, der kein Retro-Arcade-Pixel-Headset darstellt.",
+      "geometry_problems": [
+        "Kopfbuel: Zu dünn und nicht gebogen; zu einem hoch gewölbten Metallbogen umformen, Durchmesser ca. 0.08 m statt aktuell ca. 0.02 m.",
+        "Ohrmuschel-Gehäuse: Zu rund; in blockige/achteckige Form bringen wie in der Referenz.",
+        "Ohrpolster: Falsch ausgeführt; zu ringförmigen gelben Polstern mit schwarzer Innenöffnung umarbeiten.",
+        "Gelenke: Fehlen; kleine schwarze Kunststoff-Gelenke zwischen Bügel und Muschel hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein komplett schwarzes Over-Ear-Headset mit grober Kopfhörer-Form, das die charakteristischen gelben Polster und den silbernen Metallbügel der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Ohrmuschel-Gehäuse: Gehäuse sind zu rundlich, sollen blockig-achteckig sein wie in der Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1094144,
+    "model.fbx": 1686156
+  }
+}

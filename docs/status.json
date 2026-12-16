@@ -1,21 +1,42 @@
 {
-  "updated": "2026-12-16T06:00:21Z",
-  "pending": 24,
+  "updated": "2026-12-16T06:15:54Z",
+  "pending": 20,
   "failed": 39,
-  "today": 62,
+  "today": 66,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 62,
-    "trixie": 62,
-    "vera": 274,
-    "ida": 24
+    "flo": 66,
+    "trixie": 66,
+    "vera": 294,
+    "ida": 20
   },
-  "total": 92,
+  "total": 96,
   "recent": [
+    {
+      "id": "retro-arcade-pixel-headset",
+      "name": "Retro Arcade Pixel Headset",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:06:13Z"
+    },
+    {
+      "id": "cartoon-chunky-forklift",
+      "name": "Cartoon Chunky Forklift",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:05:52Z"
+    },
+    {
+      "id": "cute-pastel-pizza-slice",
+      "name": "Cute Pastel Pizza Slice",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:00:41Z"
+    },
     {
       "id": "medieval-stone-well",
       "name": "Medieval Stone Well",
@@ -45,32 +66,11 @@
       "created": "2026-12-16T05:55:55Z"
     },
     {
-      "id": "medieval-writing-desk",
-      "name": "Medieval Writing Desk",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T05:47:24Z"
-    },
-    {
-      "id": "low-poly-stylized-hay-wagon",
-      "name": "Low-Poly Stylized Hay Wagon",
+      "id": "cartoon-chunky-rocket-launcher",
+      "name": "Cartoon Chunky Rocket Launcher",
       "score": 5,
       "method": "trellis",
-      "created": "2026-12-16T05:45:30Z"
-    },
-    {
-      "id": "low-poly-stylized-trophy-cup",
-      "name": "Low-Poly Stylized Trophy Cup",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T05:42:31Z"
-    },
-    {
-      "id": "medieval-supply-crate",
-      "name": "Medieval Supply Crate",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:40:29Z"
+      "created": "2026-12-16T05:53:57Z"
     }
   ]
 }

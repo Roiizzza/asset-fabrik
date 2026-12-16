@@ -1,0 +1,193 @@
+{
+  "id": "cartoon-chunky-rocket-launcher",
+  "name": "Cartoon Chunky Rocket Launcher",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Raketenwerfer mit dickem Rohr, klobigem Griff und simplen Visier.",
+  "tags": [
+    "rocket-launcher",
+    "weapon",
+    "cartoon",
+    "chunky"
+  ],
+  "size_m": [
+    0.3,
+    1.2,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "tube",
+      "color": "#555555",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable gunmetal texture, top-down"
+    },
+    {
+      "name": "grip",
+      "color": "#222222",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber grip texture, top-down"
+    },
+    {
+      "name": "sight",
+      "color": "#222222",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T05:53:57Z",
+  "method": "trellis",
+  "tris": 5230,
+  "verts": 3999,
+  "dims": [
+    1.113,
+    0.185,
+    0.4
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein schwarz-roter Raketenwerfer mit geradem Rohr, rotem Griff und falsch farbigen Ringen, der der grauen Referenz nur grob ähnelt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein langes, geriffeltes Sci-Fi-Rohr mit Stativbeinen statt eines pummeligen Cartoon-Raketenwerfers mit Pistolengriff.",
+      "geometry_problems": [
+        "Griff: Ersetzen Sie die aktuellen Stativbeine unterhalb des Rohrs durch einen schwarzen, gekrümmten Pistolengriff, ca. 0.2 m hoch und 0.15 m tief, angebracht am hinteren Rohrende.",
+        "Rohr: Modellieren Sie das Rohr als dicken, pummeligen Zylinder mit abgerundeter Vorderseite und einfacher Öffnung statt der aktuellen geriffelten Mündung; Durchmesser ca. 0.25 m, Länge ca. 0.8 m.",
+        "Ring Mitte: Fügen Sie einen schwarzen Ring/Torus um das Rohr in der Mitte hinzu, ca. 0.05 m breit.",
+        "Ring Hint: Fügen Sie einen roten Ring/Torus am hinteren Rohrende hinzu, ca. 0.05 m breit."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein langes, dünnes schwarzes Rohr mit klobigem Unterbau, das nicht an den pummeligen Raketenwerfer der Referenz erinnert.",
+      "geometry_problems": [
+        "Rohr: Verkürze das Rohr in Längsrichtung auf ca. 1.2 m und verbreitere es auf ca. 0.3 m Breite und 0.4 m Höhe, um die pummelige Silhouette der Referenz zu erreichen.",
+        "Griff: Ersetze den aktuellen klobigen Unterbau durch einen gekrümmten schwarzen Pistolengriff, der unterhalb des Rohrs hinten angebracht ist.",
+        "Ringe: Füge einen schwarzen Torus-Ring mit ca. 0.05 m Dicke in der Rohrmitte und einen roten Torus-Ring am hinteren Rohrende hinzu.",
+        "Abzug: Füge einen kleinen roten Abzugshebel mit ca. 0.05 m Länge im Griff hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein schwarz-roter Raketenwerfer mit geradem Rohr, rotem Griff und falsch farbigen Ringen, der der grauen Referenz nur grob ähnelt.",
+      "geometry_problems": [
+        "Rohr: Vorne pummeliger und abgerundeter gestalten, aktuell zu zylindrisch und gerade (Referenz: bäulich, ca. 0.4 m Durchmesser).",
+        "Griff: Als gekrümmten Pistolengriff unter das hintere Rohrende setzen, aktuell zu klobig und falsch platziert.",
+        "Ring Mitte: Einen schwarzen Ring mittig am Rohr hinzufügen, aktuell fehlt oder ist rot.",
+        "Mündung: Öffnung vorne vergrößern und abgerundeter gestalten, aktuell zu klein und flach."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schlanker, einfarbig blau-grauer Rohrkörper mit Bügelgriff, der dem pummeligen Raketenwerfer nicht ähnelt.",
+      "geometry_problems": [
+        "Rohr: Zu schlank und lang; Durchmesser vergrößern und Länge verkürzen für pummelige Form (Ziel ca. 0.4 m hoch, 1.2 m lang).",
+        "Griff: Bügel-Form durch gekrümmten Pistolengriff ersetzen, unter dem hinteren Rohrende positionieren.",
+        "Ringe: Fehlenden schwarzen Mittelring und roten Hinterring als Torus um das Rohr hinzufügen.",
+        "Abzug: Fehlenden roten Abzug im Griffbereich hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu langes, gleichmaessiges Rohr mit Griff, das nicht die pummelige Cartoon-Silhouette der Referenz trifft und wichtige Ringe sowie den Abzug vermissen laesst.",
+      "geometry_problems": [
+        "Rohr: Vorderende bueliger und ueberdimensionierter gestalten, Durchmesser um ca. 0.05 m erhoehen, aktuell zu gleichmaessig zylindrisch.",
+        "Ring Mitte: Schwarzen Torus um das Rohr in der Mitte hinzufuegen, aktuell fehlt er komplett.",
+        "Ring Hint: Roten Torus am hinteren Rohrende hinzufuegen, aktuell fehlt er komplett.",
+        "Griff: Griff unter das Rohr hinten versetzen und gekruehmen, aktuell zu flach und falsch positioniert."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 601036,
+    "model.fbx": 1450988
+  }
+}

@@ -1,25 +1,193 @@
 {
-  "generated": "2026-12-16T06:00:21Z",
-  "count": 92,
+  "generated": "2026-12-16T06:15:54Z",
+  "count": 96,
   "categories": {
+    "vehicles": 10,
+    "food": 9,
     "architecture": 9,
     "tools": 9,
-    "vehicles": 9,
     "furniture": 9,
     "nature": 9,
     "props": 8,
     "containers": 8,
-    "food": 8,
     "decoration": 7,
-    "sci-fi": 6,
-    "weapons": 5,
-    "characters-accessories": 5
+    "characters-accessories": 6,
+    "weapons": 6,
+    "sci-fi": 6
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-headset",
+      "name": "Retro Arcade Pixel Headset",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "description": "Ein pixelartiges Over-Ear-Headset mit klobigen Ohrmuscheln, dickem Bügel und leuchtenden Akzenten.",
+      "tags": [
+        "headset",
+        "accessory",
+        "retro",
+        "pixel"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.216,
+        0.088,
+        0.22
+      ],
+      "created": "2026-12-16T06:06:13Z",
+      "method": "trellis",
+      "materials": [
+        "plastic",
+        "cushion",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-headset/model.glb",
+        "preview": "assets/retro-arcade-pixel-headset/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-headset/model.fbx",
+        "concept": "assets/retro-arcade-pixel-headset/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094144,
+        "model.fbx": 1686156
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein komplett schwarzes Over-Ear-Headset mit grober Kopfhörer-Form, das die charakteristischen gelben Polster und den silbernen Metallbügel der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          1,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-forklift",
+      "name": "Cartoon Chunky Forklift",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein klobiger, gelber Gabelstapler mit überdimensionierten Zinken und einem schützenden Überrollbügel. Das Design betont einfache, große Formen und eine freundliche, schwerelose Ästhetik.",
+      "tags": [
+        "vehicle",
+        "industrial",
+        "yellow",
+        "forklift",
+        "cartoon"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.295,
+        3.231,
+        2.1
+      ],
+      "created": "2026-12-16T06:05:52Z",
+      "method": "trellis",
+      "materials": [
+        "yellow_paint",
+        "dark_grey_metal",
+        "black_rubber"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-forklift/model.glb",
+        "preview": "assets/cartoon-chunky-forklift/preview.webp",
+        "fbx": "assets/cartoon-chunky-forklift/model.fbx",
+        "concept": "assets/cartoon-chunky-forklift/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124012,
+        "model.fbx": 1797324
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein orangefarbener Gabelstapler mit schwarzen Gabeln und Mast, der die gelbe chunky Ästhetik der Referenz nicht trifft.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-pizza-slice",
+      "name": "Cute Pastel Pizza Slice",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein einzelnes, dickes Pizzastück mit weichen Kanten, pastellfarbenem Belag und einem lächelnden Gesichtsausdruck aus Oliven und Peperoni. Perfekt für ein gemütliches Sammelspiel.",
+      "tags": [
+        "food",
+        "pizza",
+        "cute",
+        "pastel",
+        "slice",
+        "snack"
+      ],
+      "tris": 4614,
+      "dims": [
+        0.685,
+        0.88,
+        0.06
+      ],
+      "created": "2026-12-16T06:00:41Z",
+      "method": "trellis",
+      "materials": [
+        "crust_beige",
+        "cheese_yellow",
+        "topping_mix"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-pizza-slice/model.glb",
+        "preview": "assets/cute-pastel-pizza-slice/preview.webp",
+        "fbx": "assets/cute-pastel-pizza-slice/model.fbx",
+        "concept": "assets/cute-pastel-pizza-slice/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 535056,
+        "model.fbx": 1447820
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Pizzastück mit Kruste und Belag, aber ohne den charakteristischen grünen Mund und die Olive, und die Spitze ist zu spitz.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          2,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-stone-well",
       "name": "Medieval Stone Well",
@@ -239,6 +407,61 @@
           "details": 5
         },
         "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-rocket-launcher",
+      "name": "Cartoon Chunky Rocket Launcher",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter Raketenwerfer mit dickem Rohr, klobigem Griff und simplen Visier.",
+      "tags": [
+        "rocket-launcher",
+        "weapon",
+        "cartoon",
+        "chunky"
+      ],
+      "tris": 5230,
+      "dims": [
+        1.113,
+        0.185,
+        0.4
+      ],
+      "created": "2026-12-16T05:53:57Z",
+      "method": "trellis",
+      "materials": [
+        "tube",
+        "grip",
+        "sight"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-rocket-launcher/model.glb",
+        "preview": "assets/cartoon-chunky-rocket-launcher/preview.webp",
+        "fbx": "assets/cartoon-chunky-rocket-launcher/model.fbx",
+        "concept": "assets/cartoon-chunky-rocket-launcher/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 601036,
+        "model.fbx": 1450988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein schwarz-roter Raketenwerfer mit geradem Rohr, rotem Griff und falsch farbigen Ringen, der der grauen Referenz nur grob ähnelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

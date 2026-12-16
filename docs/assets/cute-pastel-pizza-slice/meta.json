@@ -1,0 +1,196 @@
+{
+  "id": "cute-pastel-pizza-slice",
+  "name": "Cute Pastel Pizza Slice",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein einzelnes, dickes Pizzastück mit weichen Kanten, pastellfarbenem Belag und einem lächelnden Gesichtsausdruck aus Oliven und Peperoni. Perfekt für ein gemütliches Sammelspiel.",
+  "tags": [
+    "food",
+    "pizza",
+    "cute",
+    "pastel",
+    "slice",
+    "snack"
+  ],
+  "size_m": [
+    0.3,
+    0.25,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "crust_beige",
+      "color": "#F8E1DE",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked bread crust texture, soft golden beige, subtle pores, top-down"
+    },
+    {
+      "name": "cheese_yellow",
+      "color": "#FFF59D",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable melted cheese texture, smooth pastel yellow, subtle bubbles, top-down"
+    },
+    {
+      "name": "topping_mix",
+      "color": "#F48FB1",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable mixed topping texture, pepperoni red, mushroom beige, green pepper chunks, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:00:41Z",
+  "method": "trellis",
+  "tris": 4614,
+  "verts": 2816,
+  "dims": [
+    0.685,
+    0.88,
+    0.06
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein Pizzastück mit Kruste und Belag, aber ohne den charakteristischen grünen Mund und die Olive, und die Spitze ist zu spitz.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      2,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein klobiges, nach oben spitzes Pizzastück-Block ohne Gesichtszüge und mit falschen Proportionen.",
+      "geometry_problems": [
+        "Gesamte Ausrichtung: Das Modell um 180 Grad um die vertikale Achse drehen, damit die spitze Spitze nach unten zeigt wie in der Referenz.",
+        "Fehlende Teile: Salami-Augen, Pilze, grünen Mund und Olive als separate Mesh-Teile auf dem Käse hinzufügen, nichts darf fehlen.",
+        "Kruste: Die äußere Kruste von ca. 0.06 m Gesamthöhe auf eine dünne, gerundete Schicht reduzieren und alle Kanten weich abrufen.",
+        "Käse-Kruste-Trennung: Den Käse als innere Dreiecksfläche unter der Kruste modellieren, sodass beide Teile deutlich getrennt erkennbar sind."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder Teller mit vier kleinen Füßen und flachen Dreiecksformen darauf, kein dreieckiges Pizzastück.",
+      "geometry_problems": [
+        "Gesamte Form: Ersetze die runde Platte durch ein dreieckiges Pizzastück mit Spitze nach unten und gerundeten Ecken, Breite ca. 0.3 m, Höhe ca. 0.42 m.",
+        "Kruste: Füge einen dicken, gerundeten Krustenrand um das Pizzastück hinzu, der den Käse oben und seitlich umschließt, Gesamtdicke ca. 0.06 m.",
+        "Füße: Entferne die vier kleinen Klötzchen an den Ecken der runden Basis, sie sind nicht Teil der Referenz.",
+        "Belag: Setze Salami, Pilze, Mund und Olive auf das dreieckige Pizzastück mit korrekter räumlicher Tiefe statt auf eine flache Platte."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, niedrig aufgelöstes Pizzastück-Dreieck mit vielen kleinen roten Punkten, ohne 3D-Kruste, Gesicht oder charakteristische Belagteile.",
+      "geometry_problems": [
+        "Kruste: Modelliere ein dickes, gerundetes Dreieck mit Spitze nach unten; die Kruste muss als voluminöser Außenrand den Käse oben und seitlich umschließen (Gesamthöhe ca. 0.06 m, Breite ca. 0.3 m).",
+        "Belag: Ersetze die vielen kleinen roten Punkte durch zwei große rosa Salami-Kreise (Durchmesser ca. 0.04 m) als Augen, platziert oberhalb der Mitte links und rechts.",
+        "Gesicht: Füge zwei weiße Pilze (Hut + Stiel) auf die Salami-Kreise, einen grünen gebogenen Mund (Halbmond, Länge ca. 0.08 m) unten mittig und eine kleine braungraue Olive (ca. 0.015 m) in die Mundmitte ein.",
+        "Kanten: Runde alle Kanten des Modells stark ab, sodass keine scharfen Ecken mehr vorhanden sind (weiche, pastellige Form)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Pizzastück mit Kruste und Belag, aber ohne den charakteristischen grünen Mund und die Olive, und die Spitze ist zu spitz.",
+      "geometry_problems": [
+        "mund: Fehlenden grünen gebogenen Zylinder (Halbmond) unten mittig hinzufügen, Breite ca. 0.04 m, Höhe ca. 0.01 m.",
+        "olive: Kleinen braungrauen Zylinder/Kugel in die Mitte des Mundes setzen, Durchmesser ca. 0.01 m.",
+        "pilze: Zwei weiße Pilzformen (Hut + Stiel) auf die rosa Salami-Kreise setzen, Höhe ca. 0.02 m pro Pilz.",
+        "spitze: Untere Spitze des Pizzastücks abrunden, Radius ca. 0.02 m, um der Referenz zu entsprechen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flacher, runder Pizzaboden ohne dreieckige Form, dicke Kruste oder Gesichtsteile aus Belag.",
+      "geometry_problems": [
+        "Gesamte Form: Von runder Scheibe zu dreieckigem Pizzastück mit Spitze nach unten umformen, ca. 0,3 m breit und proportionale Höhe gemäß Referenz.",
+        "Kruste: Dicke, gerundete Kruste als äußeren Rand hinzufügen, die Käse und Belag seitlich und oben umschließt.",
+        "Belagsteile: Zwei rosa Salami-Kreise als Augen oberhalb der Mitte platzieren.",
+        "Gesicht vervollständigen: Zwei Pilze auf den Salami, grünen gebogenen Mund unten mittig und kleine braungraue Olive in der Mundmitte hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 535056,
+    "model.fbx": 1447820
+  }
+}

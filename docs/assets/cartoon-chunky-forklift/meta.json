@@ -1,0 +1,193 @@
+{
+  "id": "cartoon-chunky-forklift",
+  "name": "Cartoon Chunky Forklift",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, gelber Gabelstapler mit überdimensionierten Zinken und einem schützenden Überrollbügel. Das Design betont einfache, große Formen und eine freundliche, schwerelose Ästhetik.",
+  "tags": [
+    "vehicle",
+    "industrial",
+    "yellow",
+    "forklift",
+    "cartoon"
+  ],
+  "size_m": [
+    1.2,
+    2.0,
+    2.1
+  ],
+  "materials": [
+    {
+      "name": "yellow_paint",
+      "color": "#F0C419",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable painted metal texture with subtle scratches and orange peel effect, top-down"
+    },
+    {
+      "name": "dark_grey_metal",
+      "color": "#4F4A3A",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark brushed steel texture, top-down"
+    },
+    {
+      "name": "black_rubber",
+      "color": "#121212",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tire rubber texture with subtle tread pattern, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:05:52Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9131,
+  "dims": [
+    1.295,
+    3.231,
+    2.1
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein orangefarbener Gabelstapler mit schwarzen Gabeln und Mast, der die gelbe chunky Ästhetik der Referenz nicht trifft.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger Gabelstapler, der grob erkennbar ist, aber mit orange-braunem Gitter statt gelben Gabeln und einem dunkelgrauen statt gelben Überrollbügel.",
+      "geometry_problems": [
+        "Gabeln: ersetze das orange-braune Gitter durch zwei lange gelbe Flachprismen, ca. 0.6 m lang, 0.1 m dick, spitz zulaufend und nach vorne-unten geneigt.",
+        "Schutzbügel: ändere Farbe von dunkelgrau auf gelb (#F0C419), behalte offenes Rohrgestell über dem Sitz bei.",
+        "Mast: forme den offenen Rahmen zu einem massiven dunkelgrauen Quader um, leicht nach oben verjüngt, ca. 1.2 m hoch.",
+        "Hydraulikzylinder: füge zwei schmale dunkelgraue Stangen im Mastinneren hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger gelber Gabelstapler mit übermäßig breitem Mast, falsch gefärbten Gabeln und Schutzbügel sowie fehlenden Hydraulikzylindern.",
+      "geometry_problems": [
+        "Mast: Breite deutlich reduzieren und nach oben leicht verjüngen, um der schlanken Referenzform zu entsprechen.",
+        "Gabeln: Länge erhöhen, Dicke verringern und nach vorne-unten neigen, Spitzen spitz zulaufend gestalten.",
+        "Hydraulikzylinder: Als schmale dunkelgraue Stangen im Mastinneren hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Gabelstapler, dessen Silhouette durch zu kurze Gabeln und gleich große Räder stark von der Referenz abweicht.",
+      "geometry_problems": [
+        "Gabeln: Verlängern auf ca. 0.8 m, flacher ausführen und ca. 15 Grad nach vorne-unten neigen, Enden spitz zulaufend statt stumpf.",
+        "Vorderrad: Durchmesser vergrößern auf ca. 0.6 m, sodass es deutlich größer als das Hinterrad ist.",
+        "Gabelträger: Höhe und Position korrigieren, damit die verlängerten Gabeln stabil am Mast angeschlossen sind."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein orangefarbener Gabelstapler mit schwarzen Gabeln und Mast, der die gelbe chunky Ästhetik der Referenz nicht trifft.",
+      "geometry_problems": [
+        "Gabeln: Verlängern und nach vorne-unten neigen, aktuell zu kurz und waagerecht.",
+        "Vorderrad: Durchmesser vergrößern, damit es deutlich größer als das Hinterrad ist.",
+        "Schutzbügel: Als offenes gelbes Rohrgestell neu modellieren, aktuell schwarzer massiver Block.",
+        "Mast: Breite reduzieren, damit er schlanker und weniger klotzig wirkt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein klobiger gelber Block mit Rädern und grauem Mast, dem die charakteristischen Gabeln und das gelbe Schutzbügel-Gestell fehlen.",
+      "geometry_problems": [
+        "Gabeln: Fehlen komplett; füge zwei lange gelbe Flachprismen vorne links hinzu, ca. 0.6 m lang, 0.1 m dick, nach vorne-unten geneigt und spitz zulaufend.",
+        "Mast: Zu breit und klobig; reduziere Breite auf ca. 0.3 m, setze Höhe auf ca. 1.2 m, mache ihn zu einem schmalen senkrechten Quader, leicht nach oben verjüngt, dunkelgrau.",
+        "Vorderrad: Zu klein und gleich groß wie Hinterrad; vergrößere Durchmesser auf ca. 0.5 m, sodass es größer als das Hinterrad ist.",
+        "Hydraulikzylinder: Fehlen im Mastinneren; füge zwei schmale dunkelgraue Stangen hinzu, ca. 0.02 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1124012,
+    "model.fbx": 1797324
+  }
+}
