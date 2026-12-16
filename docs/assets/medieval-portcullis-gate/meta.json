@@ -1,0 +1,173 @@
+{
+  "id": "medieval-portcullis-gate",
+  "name": "Medieval Portcullis Gate",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein massives Fallgatter (Portcullis) mit vertikalen Spitzenstäben, horizontalen Streben, Laufrollen, Kettenführung und Seilwindenkasten.",
+  "tags": [
+    "portcullis",
+    "gate",
+    "castle",
+    "defense",
+    "medieval-architecture"
+  ],
+  "size_m": [
+    3.0,
+    0.4,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "weathered_iron",
+      "color": "#3a3a3a",
+      "roughness": 0.65,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rusted wrought iron texture with pitting and flaking paint, top-down"
+    },
+    {
+      "name": "oak_wood",
+      "color": "#3a3a3a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough oak plank texture with grain and cracks, top-down"
+    },
+    {
+      "name": "rust_accents",
+      "color": "#3a3a3a",
+      "roughness": 0.9,
+      "metallic": 0.2
+    }
+  ],
+  "created": "2026-12-16T11:01:56Z",
+  "method": "trellis",
+  "tris": 6831,
+  "verts": 7676,
+  "dims": [
+    5.019,
+    0.446,
+    4.0
+  ],
+  "poly_budget": 7200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Fallgatter mit vertikalen Stäben und horizontalen Streben, aber die Spitzen sind oben abgerundet und unten fehlen sie, zudem fehlen die diagonale Strebe und die seitlichen Ketten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnliches Gitter, aber mit falschen, massiven seitlichen Pfeilern und fehlenden Details wie Ketten, Nieten und diagonaler Strebe.",
+      "geometry_problems": [
+        "Seitliche Rahmen/Pfeiler: Reduziere die massiven seitlichen Pfeiler mit Zinnen auf flache, schmale Rahmen (ca. 0.1 m breit) ohne Aufsätze, passend zur Referenz.",
+        "Vertikale Stäbe: Ersetze die unregelmäßigen Stäbe durch 10 gleichmäßig verteilte Zylinder mit kegelförmigen Spitzen oben und unten, Durchmesser ca. 0.04 m.",
+        "Diagonale Strebe: Füge unten rechts eine diagonale Quader-Strebe hinzu, die die Unterstrebe mit dem rechten vertikalen Stab verbindet (ca. 0.05 m Querschnitt).",
+        "Ketten: Befestige zwei Ketten aus Torus-Gliedern links und rechts an Mittel- und Unterstrebe."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Fallgatter mit vertikalen Stäben und horizontalen Streben, aber die Spitzen sind oben abgerundet und unten fehlen sie, zudem fehlen die diagonale Strebe und die seitlichen Ketten.",
+      "geometry_problems": [
+        "Diagonale Strebe unten rechts fehlt: Quader hinzufügen, der die untere Querstrebe mit dem rechten äußeren vertikalen Stab verbindet, ca. 0.7 m lang und 45 Grad geneigt.",
+        "Seitliche Ketten fehlen: Torus-Glieder-Ketten links und rechts zwischen oberer und unterer Querstrebe anbringen, jede ca. 1.5 m lang.",
+        "Obere Stabspitzen falsch geformt: Die aktuellen abgerundeten Enden durch scharfe, kegelförmige Spitzen ersetzen, ca. 0.15 m lang.",
+        "Untere Stabspitzen fehlen: An den unteren Enden der vertikalen Stäbe spitze Ausläufe hinzufügen, ca. 0.15 m lang, die unter den Rahmen hinausragen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein kreisförmiges, stacheliges Low-Poly-Modell mit zwei kugelförmigen Aufbauten, das keinerlei Ähnlichkeit mit einem mittelalterlichen Fallgatter-Portcullis hat.",
+      "geometry_problems": [
+        "Gesamtmodell: Verwerfe das aktuelle Modell und baue ein rechteckiges Fallgatter-Gitter (3.0m breit x 0.4m tief x 4.0m hoch).",
+        "Vertikale Staebe: Füge 10 Zylinder-Staebe mit kegelförmigen Spitzen oben und unten hinzu, gleichmäßig über die 3.0m Breite verteilt.",
+        "Horizontale Streben: Füge 3 Quader-Streben (oben, Mitte, unten) ein, die alle vertikalen Staebe durchbohren.",
+        "Ketten und Diagonale: Füge links und rechts Ketten (Torus-Glieder) sowie eine diagonale Strebe unten rechts hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkelbraunes hölzernes Gittertor mit zwei seitlichen Türmen statt eines geschlossenen eisernen Fallgitters mit 10 Stäben.",
+      "geometry_problems": [
+        "Ersetze das aktuelle hölzerne Zweiteil-Tor durch ein geschlossenes Fallgatter mit 10 gleichmäßig verteilten vertikalen Zylinder-Stäben, die oben und unten kegelförmige Spitzen haben und durch 3 horizontale Quader-Streben verbunden sind.",
+        "Füge 2 seitliche Ketten aus Torus-Gliedern links und rechts an Mittel- und Unterstrebe hinzu.",
+        "Füge eine diagonale Quader-Strebe unten rechts hinzu, die die Unterstrebe mit dem rechten vertikalen Stab verbindet.",
+        "Setze kleine zylindrische Nieten an allen Kreuzungen von Querstreben und vertikalen Stäben."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 845748,
+    "model.fbx": 1977852
+  }
+}

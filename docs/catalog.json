@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T10:54:53Z",
-  "count": 130,
+  "generated": "2026-12-16T11:02:26Z",
+  "count": 131,
   "categories": {
+    "architecture": 12,
     "tools": 12,
     "nature": 12,
     "food": 11,
@@ -10,7 +11,6 @@
     "decoration": 11,
     "containers": 11,
     "characters-accessories": 11,
-    "architecture": 11,
     "weapons": 10,
     "vehicles": 10,
     "sci-fi": 9
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-portcullis-gate",
+      "name": "Medieval Portcullis Gate",
+      "category": "architecture",
+      "style": "medieval",
+      "description": "Ein massives Fallgatter (Portcullis) mit vertikalen Spitzenstäben, horizontalen Streben, Laufrollen, Kettenführung und Seilwindenkasten.",
+      "tags": [
+        "portcullis",
+        "gate",
+        "castle",
+        "defense",
+        "medieval-architecture"
+      ],
+      "tris": 6831,
+      "dims": [
+        5.019,
+        0.446,
+        4.0
+      ],
+      "created": "2026-12-16T11:01:56Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_iron",
+        "oak_wood",
+        "rust_accents"
+      ],
+      "files": {
+        "glb": "assets/medieval-portcullis-gate/model.glb",
+        "preview": "assets/medieval-portcullis-gate/preview.webp",
+        "fbx": "assets/medieval-portcullis-gate/model.fbx",
+        "concept": "assets/medieval-portcullis-gate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 845748,
+        "model.fbx": 1977852
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Fallgatter mit vertikalen Stäben und horizontalen Streben, aber die Spitzen sind oben abgerundet und unten fehlen sie, zudem fehlen die diagonale Strebe und die seitlichen Ketten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-shave-horse",
       "name": "Medieval Shave Horse",

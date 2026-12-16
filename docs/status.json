@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T10:54:53Z",
-  "pending": 7,
+  "updated": "2026-12-16T11:02:26Z",
+  "pending": 6,
   "failed": 62,
-  "today": 100,
+  "today": 101,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 100,
-    "trixie": 100,
-    "vera": 446,
-    "ida": 7
+    "flo": 101,
+    "trixie": 101,
+    "vera": 450,
+    "ida": 6
   },
-  "total": 130,
+  "total": 131,
   "recent": [
+    {
+      "id": "medieval-portcullis-gate",
+      "name": "Medieval Portcullis Gate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T11:01:56Z"
+    },
     {
       "id": "medieval-shave-horse",
       "name": "Medieval Shave Horse",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:46:34Z"
-    },
-    {
-      "id": "medieval-bedside-table",
-      "name": "Medieval Bedside Table",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T09:30:25Z"
     }
   ]
 }
