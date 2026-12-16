@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T15:42:34Z",
-  "count": 143,
+  "generated": "2026-12-16T15:42:11Z",
+  "count": 142,
   "categories": {
     "architecture": 14,
     "food": 13,
@@ -79,6 +79,7 @@
       "name": "Cute Pastel Confetti Cannon",
       "category": "decoration",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein niedlicher, pastellfarbener Konfettikanonen-Zylinder mit kegelförmigem Auslass, Griff und Druckanzeige. Perfekt für Feier-Events in Casual-Spielen.",
       "tags": [
         "party",
@@ -134,6 +135,7 @@
       "name": "Medieval Pillory",
       "category": "props",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein hölzerner Pranger auf einem Steinfundament mit beweglichen Klappen für Kopf und Hände, typisch für mittelalterliche Marktplätze.",
       "tags": [
         "medieval",
@@ -190,6 +192,7 @@
       "name": "Cartoon Chunky Roast Turkey",
       "category": "food",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein massiver, blockiger Brathahn auf einer Platte mit Keulen, Flügeln, Schwanzfeder und Garnitur. Alles aus groben Primitiven für einen humorvollen Cartoon-Look.",
       "tags": [
         "thanksgiving",
@@ -245,6 +248,7 @@
       "name": "Retro Arcade Popcorn Bucket",
       "category": "food",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein klassischer rot-weiß gestreifter Popcorn-Eimer im Arcade-Look, gefüllt mit stilisierten Popcorn-Stücken und einem Tragegriff.",
       "tags": [
         "snack",
@@ -301,6 +305,7 @@
       "name": "Sci-Fi Radar Dish",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Eine kompakte Überwachungsradar-Station mit schwenkbarem Parabolspiegel, stabiler Basis und Steuerungseinheit. Typisch für Außenposten oder Raumschiffsdecks.",
       "tags": [
         "radar",
@@ -357,6 +362,7 @@
       "name": "Low-Poly Stylized Mine Cart",
       "category": "vehicles",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein klassischer Grubenhunt mit kastenförmiger Mulde, vier Radsätzen auf zwei Achsen, Kupplungshaken und Bremshebel, optimiert für Schienen-Transport.",
       "tags": [
         "low-poly",
@@ -411,6 +417,7 @@
       "name": "Low-Poly Stylized Armchair",
       "category": "furniture",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein gemütlicher Ohrensessel mit hohem Rücken, breiten Armlehnen und vier gedrechselten Beinen, reduziert auf klare geometrische Formen.",
       "tags": [
         "chair",
@@ -466,6 +473,7 @@
       "name": "Cartoon Chunky Potion Belt",
       "category": "characters-accessories",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein breiter, komischer Gürtel mit vier dicken Tränkefläschchen, zwei Beuteln, einer großen Schnalle und einem Dolchscheide. Die Formen sind übertrieben rund und massiv, typisch für Cartoon-Chunky-Stil.",
       "tags": [
         "belt",
@@ -522,6 +530,7 @@
       "name": "Fantasy Gazebo",
       "category": "architecture",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein sechseckiger Gartenpavillon mit Kuppeldach, gedrehten Säulen, geschwungenem Geländer und aufgesetzter Wetterfahne, märchenhaft bemalt.",
       "tags": [
         "gazebo",
@@ -577,6 +586,7 @@
       "name": "Post-Apocalyptic Scrap Buggy",
       "category": "vehicles",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein offenes, zusammengewürfeltes Buggy-Fahrzeug aus Schrottmetall mit freiliegendem Motorblock, Rollkäfig, vier groben Geländerädern und einem Benzinkanister. Rost und Dellen erzählen Geschichten vom Überleben.",
       "tags": [
         "buggy",
@@ -633,6 +643,7 @@
       "name": "Fantasy Spellbook Case",
       "category": "containers",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein reich verzierter Lederband-Umschlag für ein Zauberbuch mit Messingbeschlägen, Eckenschonern, Schnappschloss und Edelsteinverzierung.",
       "tags": [
         "spellbook",
@@ -689,6 +700,7 @@
       "name": "Medieval Portcullis Gate",
       "category": "architecture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein massives Fallgatter (Portcullis) mit vertikalen Spitzenstäben, horizontalen Streben, Laufrollen, Kettenführung und Seilwindenkasten.",
       "tags": [
         "portcullis",
@@ -745,6 +757,7 @@
       "name": "Medieval Shave Horse",
       "category": "tools",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein traditionelles Schnitzenpferd (Shave Horse) mit Sitzbalken, Fußhebel, Spannbacke und vier Beinen. Robuste Holzkonstruktion mit wenigen Metalleinsätzen.",
       "tags": [
         "shave-horse",
@@ -800,6 +813,7 @@
       "name": "Cute Pastel Pancake Stack",
       "category": "food",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein fröhlicher Stapel fluffiger Pfannkuchen mit Butterstück, Sirup und Beeren auf einem Teller. Perfekt für ein gemütliches Frühstücks-Setting in Pastellfarben.",
       "tags": [
         "food",
@@ -856,6 +870,7 @@
       "name": "Cute Pastel Brass Telescope",
       "category": "props",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein verspieltes Messingteleskop auf Dreibeinstativ mit pastellblauen Akzenten. Ein charmantes Requisit für Entdecker oder Astronomen in einer bunten Welt.",
       "tags": [
         "telescope",
@@ -913,6 +928,7 @@
       "name": "Medieval Trestle Table",
       "category": "furniture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein stabiler Truhen-Tisch mit dicker Bohlenplatte und zwei Bockgestellen, verbunden durch Holzkeile. Klassische Mittelalter-Möblierung für Tavernen oder Hallen.",
       "tags": [
         "medieval",
@@ -967,6 +983,7 @@
       "name": "Sci-Fi Oxygen Canister",
       "category": "sci-fi",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein druckfester Sauerstofftank mit Ventil, Manometer und Tragegriff für Sci-Fi-Szenarien.",
       "tags": [
         "sci-fi",
@@ -1023,6 +1040,7 @@
       "name": "Medieval Wall Sconce",
       "category": "decoration",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Eine schmiedeeiserne Wandleuchte mit Tropfschale und Kerzenhalter, typisch für Burggänge und Tavernen. Das Design nutzt klare geometrische Formen für einen robusten Low-Poly-Look.",
       "tags": [
         "medieval",
@@ -1079,6 +1097,7 @@
       "name": "Medieval Standing Stone",
       "category": "nature",
       "style": "medieval",
+      "theme": "medieval",
       "description": "A tall weathered standing stone with carved runes and moss patches, typical of ancient ritual sites.",
       "tags": [
         "nature",
@@ -1133,6 +1152,7 @@
       "name": "Medieval Bedside Table",
       "category": "furniture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "A sturdy bedside table with a drawer and lower shelf, crafted from dark oak and iron hardware.",
       "tags": [
         "furniture",
@@ -1186,6 +1206,7 @@
       "name": "Hand-Painted Fantasy Paper Lantern",
       "category": "decoration",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "A decorative paper lantern with a wooden frame and glowing interior, suited for fantasy taverns.",
       "tags": [
         "lantern",
@@ -1240,6 +1261,7 @@
       "name": "Post-Apocalyptic Geometric Succulent",
       "category": "nature",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Eine geometrische Sukkulente in einem rostigen Blechtopf, die im Wasteland überlebt. Low-Poly-Pflanzenstil mit harten Kanten und gedämpften Farben.",
       "tags": [
         "nature",
@@ -1297,6 +1319,7 @@
       "name": "Post-Apocalyptic Ration Crate",
       "category": "containers",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Eine robuste, verrostete Metallkiste für Notfallrationen mit Deckel, Scharnieren, Spannverschluss, Tragegriff und Verstärkungsecken. Wirkt schwer und gebraucht.",
       "tags": [
         "post-apocalyptic",
@@ -1352,6 +1375,7 @@
       "name": "Medieval Heraldic Wall Banner",
       "category": "decoration",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein an der Wand montierter Bannerhalter mit Querstab, Stoffbanner, Quasten und verzierten Halterungen. Typisch für Burghöfe oder Turnierplätze.",
       "tags": [
         "medieval",
@@ -1408,6 +1432,7 @@
       "name": "Low-Poly Stylized Poleaxe",
       "category": "weapons",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Eine zweihändige Hellebarde mit Axtblatt, Hammerkopf, Spitzendraufsatz, seitlichen Langetten und Metallbeschlag am Stielende. Klare Kanten, gut lesbare Silhouette.",
       "tags": [
         "weapon",
@@ -1464,6 +1489,7 @@
       "name": "Cute Pastel Piggy Bank",
       "category": "containers",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein rundliches Sparschwein in Mintgrün mit Rosé-Akzenten, Münzschlitz und Gummistopfen. Ein charmantes Accessoire für Kinderzimmer-Szenen.",
       "tags": [
         "piggy-bank",
@@ -1520,6 +1546,7 @@
       "name": "Low-Poly Stylized Power Cell Charger",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Eine kompakte Ladestation für Energiezellen mit vier Schächten, Statusanzeigen, Lüftungsschlitzen und Tragegriff. Klare Hard-Surface-Formen im Low-Poly-Look.",
       "tags": [
         "sci-fi",
@@ -1576,6 +1603,7 @@
       "name": "Cute Pastel Royal Crown",
       "category": "characters-accessories",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine kleine Krone aus Gold mit rotem Samteinlag, Hermelinrand, fünf Zinken mit Kugeln, Kreuz-Orb und bunten Edelsteinen. Für Cosplay oder Haustier-Accessoires.",
       "tags": [
         "crown",
@@ -1633,6 +1661,7 @@
       "name": "Post-Apocalyptic Scrap Shovel",
       "category": "tools",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein notdürftig reparierter Spaten aus rostigem Blech, gesplittertem Holzgriff, Klebebandwickeln und Nietverstärkungen. Zeigt harten Überlebensalltag.",
       "tags": [
         "shovel",
@@ -1689,6 +1718,7 @@
       "name": "Cute Pastel Ceramic Vase",
       "category": "decoration",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine bauchige Keramikvase in Pastellfarben mit zwei Henkeln und dekorativem Rand.",
       "tags": [
         "cute",
@@ -1744,6 +1774,7 @@
       "name": "Cute Pastel Bubble Gun",
       "category": "weapons",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine Spielzeug-Seifenblasenpistole in Pastellfarben mit Tank und Pumpenhebel.",
       "tags": [
         "cute",
@@ -1799,6 +1830,7 @@
       "name": "Post-Apocalyptic Scrap Gas Mask",
       "category": "characters-accessories",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "A rugged gas mask assembled from scrap metal, rubber hose, and cracked lenses.",
       "tags": [
         "accessory",
@@ -1853,6 +1885,7 @@
       "name": "Cartoon Chunky Donut Tower",
       "category": "food",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "A towering stack of cartoon donuts with colorful icing and sprinkles.",
       "tags": [
         "food",
@@ -1907,6 +1940,7 @@
       "name": "Low-Poly Stylized Brace Drill",
       "category": "tools",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Eine handbetriebene Brustbohrmaschine (Brace) mit U-förmigem Rahmen, seitlichem Kurbelgriff, vierbackigem Bohrfutter und einem oberen Druckknauf. Die Geometrie ist kantig, aber klar lesbar, mit flachen Schraffuren als Texturersatz.",
       "tags": [
         "brace",
@@ -1963,6 +1997,7 @@
       "name": "Low-Poly Stylized Windmill",
       "category": "architecture",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein kleiner, vierflügeliger Holländerwindmühle mit konischem Turm, einer kastenförmigen Haube, die sich drehen kann, und vier rechteckigen Flügeln aus einem Rahmen mit Segeltuch. Eine Luke und Fenster unterbrechen die Turmwand.",
       "tags": [
         "windmill",
@@ -2019,6 +2054,7 @@
       "name": "Sci-Fi Hard Surface Sentry Turret",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Eine kompakte, automatische Turmkanone mit Doppellauf, Sensorkopf und Munitionskasten. Montierbar auf Wänden oder Boden.",
       "tags": [
         "sci-fi",
@@ -2075,6 +2111,7 @@
       "name": "Cartoon Chunky Double Axe",
       "category": "weapons",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Eine massive Doppelaxt mit zwei breiten, halbmondförmigen Klingen, die an einem zentralen, quaderförmigen Kopf befestigt sind. Der Stiel ist kurz und dick, mit einem runden Knauf und gewickelten Griffbändern.",
       "tags": [
         "double-axe",
@@ -2131,6 +2168,7 @@
       "name": "Arcane Lectern",
       "category": "props",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein verzierter Lespult aus dunklem Holz mit Metallbeschlägen, Runenverzierungen und einer schrägen Ablage für Zauberbücher.",
       "tags": [
         "lectern",
@@ -2187,6 +2225,7 @@
       "name": "Cartoon Chunky Jetpack",
       "category": "characters-accessories",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein klobiger, rucksackartiger Jetpack mit zwei seitlichen Treibstofftanks, einem zentralen Steuerkasten und vier nach unten gerichteten Düsen. Die Gurte und Schnallen sind überdimensioniert und farblich abgesetzt.",
       "tags": [
         "jetpack",
@@ -2243,6 +2282,7 @@
       "name": "Fantasy Runestone",
       "category": "nature",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein aufrechter Runenstein mit flacher Basis, gemeißelten Runen und einem verzierten Kapitell.",
       "tags": [
         "runestone",
@@ -2299,6 +2339,7 @@
       "name": "Cute Pastel Robot Backpack",
       "category": "characters-accessories",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein kastenförmiger Rucksack im Roboter-Design mit Antennen, Knöpfen und verstellbaren Riemen in sanften Pastellfarben.",
       "tags": [
         "backpack",
@@ -2354,6 +2395,7 @@
       "name": "Cryo-Pod Canister",
       "category": "containers",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein zylindrischer Kryo-Transportbehälter mit Kuppeln, Sichtfenster, Statusanzeigen und Anschlüssen. Für den Versand von Stasiskapseln.",
       "tags": [
         "cryo",
@@ -2409,6 +2451,7 @@
       "name": "Wasteland Goggles",
       "category": "characters-accessories",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Robuste Schutzbrille aus Schrottmetall mit runden Gläsern, verstellbarem Nasensteg und breitem Lederriemen.",
       "tags": [
         "goggles",
@@ -2464,6 +2507,7 @@
       "name": "Low-Poly Stylized Toll Booth",
       "category": "architecture",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein kleiner Holzpavillon mit Schieferdach, Schalterfenster und einer Schranke. Typisch für Brückenübergänge oder Stadtmauern.",
       "tags": [
         "low-poly",
@@ -2520,6 +2564,7 @@
       "name": "Scrap Machete",
       "category": "weapons",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Eine schwere Machete aus geschärftem Federstahl mit gewickeltem Griff, Parierstange und Öse. Roh, funktional, kampferprobt.",
       "tags": [
         "melee",
@@ -2574,6 +2619,7 @@
       "name": "Jury-Rigged Water Filter",
       "category": "props",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein notdürftig zusammengeschweißter Wasserfilter aus Ölfässern, Schläuchen und Handpumpe. Zeigt Rost, Dellen und Improvisation.",
       "tags": [
         "survival",
@@ -2628,6 +2674,7 @@
       "name": "Retro Arcade Pixel Headset",
       "category": "characters-accessories",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein pixelartiges Over-Ear-Headset mit klobigen Ohrmuscheln, dickem Bügel und leuchtenden Akzenten.",
       "tags": [
         "headset",
@@ -2683,6 +2730,7 @@
       "name": "Cartoon Chunky Forklift",
       "category": "vehicles",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein klobiger, gelber Gabelstapler mit überdimensionierten Zinken und einem schützenden Überrollbügel. Das Design betont einfache, große Formen und eine freundliche, schwerelose Ästhetik.",
       "tags": [
         "vehicle",
@@ -2739,6 +2787,7 @@
       "name": "Cute Pastel Pizza Slice",
       "category": "food",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein einzelnes, dickes Pizzastück mit weichen Kanten, pastellfarbenem Belag und einem lächelnden Gesichtsausdruck aus Oliven und Peperoni. Perfekt für ein gemütliches Sammelspiel.",
       "tags": [
         "food",
@@ -2796,6 +2845,7 @@
       "name": "Medieval Stone Well",
       "category": "architecture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein runder Steinbrunnen mit Mauerring, Holzdeckel, Kurbelwinde und Holzeimer.",
       "tags": [
         "well",
@@ -2852,6 +2902,7 @@
       "name": "Hand-Painted Fantasy Runic Hammer",
       "category": "tools",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein schwerer Schmiedehammer mit Runenverzierungen am Kopf und Lederwicklung am Stiel. Wirkt magisch und handwerklich zugleich.",
       "tags": [
         "fantasy",
@@ -2908,6 +2959,7 @@
       "name": "Medieval Weapon Rack",
       "category": "props",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein stabiler Holzständer mit Eisenbeschlägen zur Aufbewahrung von Schwertern, Äxten und Speeren. Geeignet für Burghöfe oder Waffenkammern.",
       "tags": [
         "medieval",
@@ -2962,6 +3014,7 @@
       "name": "Wasteland Sand Skiff",
       "category": "vehicles",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein flaches Schwebefahrzeug aus Schrottmetall mit seitlichen Pontons, offener Kabine und nach hinten gerichteten Triebwerken.",
       "tags": [
         "skiff",
@@ -3017,6 +3070,7 @@
       "name": "Cartoon Chunky Rocket Launcher",
       "category": "weapons",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensionierter Raketenwerfer mit dickem Rohr, klobigem Griff und simplen Visier.",
       "tags": [
         "rocket-launcher",
@@ -3072,6 +3126,7 @@
       "name": "Medieval Writing Desk",
       "category": "furniture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein massiver Schreibtisch mit Schublade, Tintenfass und Gänsekiel. Die grobe Handwerkskunst zeigt sich in sichtbaren Zapfenverbindungen und dunklem Holz.",
       "tags": [
         "medieval",
@@ -3129,6 +3184,7 @@
       "name": "Low-Poly Stylized Hay Wagon",
       "category": "vehicles",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein einfacher Holzbauernwagen mit vier Speichenrädern, hochgezogenen Bordwänden und einem lockeren Heuhaufen. Ideal für Farm-Settings.",
       "tags": [
         "low-poly",
@@ -3185,6 +3241,7 @@
       "name": "Low-Poly Stylized Trophy Cup",
       "category": "decoration",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein pastellfarbener Pokal mit breiter Schale, schlankem Stiel und dekorativen Henkeln.",
       "tags": [
         "trophy",
@@ -3240,6 +3297,7 @@
       "name": "Medieval Supply Crate",
       "category": "containers",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Eine robuste Holzkiste mit Eiseneckbeschlägen, Bändern und einem Vorhängeschloss. Wirkt wetterfest und stapelbar, ideal für Burghöfe oder Karawanen.",
       "tags": [
         "medieval",
@@ -3297,6 +3355,7 @@
       "name": "Low-Poly Stylized Wedding Cake",
       "category": "food",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Eine dreistöckige Hochzeitstorte mit klaren Kanten, Zuckerguss-Rändern, Säulen und einem Brautpaar-Topper. Low-Poly-Look mit flachen Farbflächen.",
       "tags": [
         "cake",
@@ -3353,6 +3412,7 @@
       "name": "Low-Poly Stylized Saguaro Cactus",
       "category": "nature",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein ikonischer Saguaro-Kaktus mit Hauptstamm und drei charakteristischen Armen. Die low-poly Facettierung betont die geometrische Schönheit der Wüstenpflanze.",
       "tags": [
         "nature",
@@ -3410,6 +3470,7 @@
       "name": "Cartoon Chunky Flatbed Truck",
       "category": "vehicles",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein klobiger, bunt lackierter Flatbed-LKW mit übertriebenen Proportionen und einfachen geometrischen Formen.",
       "tags": [
         "vehicle",
@@ -3465,6 +3526,7 @@
       "name": "Medieval Armoire",
       "category": "furniture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein massiver, hölzerner Kleiderschrank mit zwei Flügeltüren, Eisenbeschlägen, Schnitzleisten und Füßen. Klassisches Mittelalter-Möbelstück.",
       "tags": [
         "wardrobe",
@@ -3520,6 +3582,7 @@
       "name": "Low-Poly Stylized Meteorite",
       "category": "nature",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein stilisierter Meteorit mit facettierter Oberfläche, leuchtenden Rissen und kleinen Kratern.",
       "tags": [
         "meteorite",
@@ -3574,6 +3637,7 @@
       "name": "Cartoon Chunky Bench Vise",
       "category": "tools",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein massiver Parallelschraubstock mit dicken Backen, großem Holzgriff, sichtbarem Gewindetrieb und Amboss-Horn. Robustes Cartoon-Werkzeug.",
       "tags": [
         "vise",
@@ -3630,6 +3694,7 @@
       "name": "Cartoon Chunky Notice Board",
       "category": "props",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Eine dicke, runde Korktafel mit breitem Holzrahmen, vier bunten Pinnnadeln, Zetteln und einem Faden. Fröhlicher Cartoon-Look mit dicken Outlines.",
       "tags": [
         "bulletin-board",
@@ -3686,6 +3751,7 @@
       "name": "Low-Poly Stylized Power Core",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Ein modularer Energiekern mit leuchtenden Panels und Verbindungsringen, ideal für Sci-Fi-Innenräume.",
       "tags": [
         "power-core",
@@ -3741,6 +3807,7 @@
       "name": "Cartoon Chunky Lounge Chair",
       "category": "furniture",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensionierter, gemütlicher Sessel mit dicken Polstern und massiven Beinen im Cartoon-Look.",
       "tags": [
         "lounge-chair",
@@ -3796,6 +3863,7 @@
       "name": "Cartoon Chunky Watchtower",
       "category": "architecture",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein klobiger, freundlicher Wachturm mit Plattform, Zinnen, Leiter, Fahne und Fenstern, gebaut aus dicken Holzbohlen und Schindeldach.",
       "tags": [
         "architecture",
@@ -3852,6 +3920,7 @@
       "name": "Sci-Fi Hard Surface Habitat Module",
       "category": "architecture",
       "style": "sci-fi",
+      "theme": "scifi",
       "description": "Ein zylindrisches Wohnmodul mit Airlock, Fenstern und Antenne für Sci-Fi-Basen.",
       "tags": [
         "habitat",
@@ -3907,6 +3976,7 @@
       "name": "Hand-Painted Fantasy Alchemist Distillery",
       "category": "props",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein kunstvoller Alchemisten-Destillierapparat mit Kupferkessel, Kühlschlange, Auffangkolben und gemauertem Brennofen, bemalt im Fantasy-Stil.",
       "tags": [
         "fantasy",
@@ -3961,6 +4031,7 @@
       "name": "Low-Poly Stylized Comm Relay",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Ein kompakter Kommunikations-Relais-Turm mit Solarpaneelen, Schüsselantenne und modularen Elektronikboxen, optimiert für Low-Poly-Asthetik.",
       "tags": [
         "sci-fi",
@@ -4017,6 +4088,7 @@
       "name": "Post-Apocalyptic Metal Footlocker",
       "category": "containers",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Eine schwere, verrostete Metalltruhe mit verstärkten Ecken, Riemenverschlüssen, Vorhängeschloss und Tragegriffen, typisch für Wasteland-Ausrüstung.",
       "tags": [
         "postapoc",
@@ -4072,6 +4144,7 @@
       "name": "Low-Poly Stylized Sandstone Arch",
       "category": "nature",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein natürlicher Sandsteinbogen aus verwitterten Blöcken, Keilsteinen und Felstrümmern, ideal als Wahrzeichen in Wüsten- oder Canyonszenen.",
       "tags": [
         "nature",
@@ -4129,6 +4202,7 @@
       "name": "Cartoon Chunky Ice Cream Sundae",
       "category": "food",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensioniertes, stilisiertes Eisbecher-Dessert mit drei Kugeln, Sahnehaube, Kirsche, Waffelrolle und Schokosoße in knalligen Farben.",
       "tags": [
         "food",
@@ -4185,6 +4259,7 @@
       "name": "Cartoon Chunky Sledgehammer",
       "category": "tools",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensionierter, bunter Vorschlaghammer mit dickem Holzstiel, massivem Metallkopf und dekorativen Ringen.",
       "tags": [
         "hammer",
@@ -4240,6 +4315,7 @@
       "name": "Post-Apocalyptic Scrap Kart",
       "category": "vehicles",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein notdürftig zusammengeschweißtes Go-Kart aus Metallrohren, Holzbrettern und einem exponierten Motorblock ohne Karosserie.",
       "tags": [
         "kart",
@@ -4295,6 +4371,7 @@
       "name": "Retro Arcade Laser Pistol",
       "category": "weapons",
       "style": "retro arcade",
+      "theme": null,
       "description": "Eine klobige Laserpistole mit kantigem Griff, quadratischem Lauf, Energiezellen-Magazin und leuchtendem Mündungsbereich im 80er-Jahre-Arcade-Look.",
       "tags": [
         "laser",
@@ -4349,6 +4426,7 @@
       "name": "Sci-Fi Server Rack",
       "category": "sci-fi",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein kompakter Server-Rack mit blinkenden Status-Lichtern, Kühlrippen und Kabelanschlüssen für Sci-Fi-Innenräume.",
       "tags": [
         "server",
@@ -4404,6 +4482,7 @@
       "name": "Retro Arcade Vending Machine",
       "category": "furniture",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein klassischer Arcade-Automat mit quadratischem Display, Münzschlitz, Ausgabefach und bunten Getränkedosen im Sichtfenster.",
       "tags": [
         "vending",
@@ -4459,6 +4538,7 @@
       "name": "Cute Pastel Gumball Machine",
       "category": "decoration",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein runder Kaugummiautomat mit glasklarer Kugel, Münzeinwurf, Drehknauf und bunten Kugeln im Inneren als dekoratives Accessoire.",
       "tags": [
         "gumball",
@@ -4514,6 +4594,7 @@
       "name": "Sci-Fi Hard Surface Plasma Conduit",
       "category": "sci-fi",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein modularer Plasmaleitungsabschnitt mit Flanschen, Halterungen und leuchtendem Kern für Raumschiff‑Innenräume.",
       "tags": [
         "plasma",
@@ -4569,6 +4650,7 @@
       "name": "Low-Poly Stylized Basalt Column Cluster",
       "category": "nature",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Eine Gruppe hexagonaler Basaltsäulen unterschiedlicher Höhe, typisch für vulkanische Formationen, stilisiert und low‑poly.",
       "tags": [
         "basalt",
@@ -4623,6 +4705,7 @@
       "name": "Cartoon Chunky Workbench",
       "category": "furniture",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Eine massive, überdimensionierte Werkbank mit Schraubstock, Schublade und Lochwand. Dicke Holzbalken und rote Metallbeschläge dominieren den Look.",
       "tags": [
         "workbench",
@@ -4679,6 +4762,7 @@
       "name": "Hand-painted Fantasy Alchemist Mortar",
       "category": "tools",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein schwerer Steintrichter mit messingverziertem Rand und passendem Stößel, auf einem dreibeinigen Holzgestell mit Runenverzierung.",
       "tags": [
         "mortar",
@@ -4735,6 +4819,7 @@
       "name": "Retro Arcade Ammo Crate",
       "category": "props",
       "style": "retro arcade",
+      "theme": null,
       "description": "Eine militärische Munitionskiste im Voxel-Look: Olive-lackiertes Metall, verstärkte Ecken, Gummidichtung, Klappdeckel und Tragegriffe. Perfekt stapelbar.",
       "tags": [
         "crate",
@@ -4791,6 +4876,7 @@
       "name": "Post-Apocalyptic Scrap Wind Chime",
       "category": "decoration",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein Windspiel aus Schrottmetall: ungleich lange Rohre, ein zentraler Ring, ein Schlägel und Aufhängung. Rostige Patina und verbogene Teile erzählen Geschichte.",
       "tags": [
         "windchime",
@@ -4845,6 +4931,7 @@
       "name": "Cute Pastel Messenger Bag",
       "category": "characters-accessories",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine rechteckige Umhängetasche in Pastellfarben mit Klappe, verstellbarem Gurt, Schnallen und aufgenähtem Abzeichen. Weiche Kanten durch Fase, aber harte Primitive-Formen.",
       "tags": [
         "bag",
@@ -4901,6 +4988,7 @@
       "name": "Retro Arcade Pixel Wrench",
       "category": "tools",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein pixeliger Schraubenschlüssel mit klobigem Griff, verstellbarem Maul und leuchtenden Konturen im Arcade-Stil.",
       "tags": [
         "wrench",
@@ -4955,6 +5043,7 @@
       "name": "Cute Pastel Toolbox",
       "category": "containers",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein handliches Kunststoff-Werkzeugkasten in Mint und Rosa mit klappbarem Tragegriff, zwei Schnappverschlüssen und herausnehmbarem Einlegeboden.",
       "tags": [
         "toolbox",
@@ -5010,6 +5099,7 @@
       "name": "Cartoon Chunky Pipe Wrench",
       "category": "tools",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensioniertes Rohrschraubwerkzeug mit stufenlos verstellbarem Maul, dickem Griff und markantem Gewinde. Komplett aus Boxen, Zylindern und Torus-Segmenten gebaut.",
       "tags": [
         "wrench",
@@ -5066,6 +5156,7 @@
       "name": "Low-Poly Stylized Mineral Vein",
       "category": "nature",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Eine Gruppe kantiger Erzbrocken, die als Mineralader aus dem Boden ragen, bestehend aus mehreren prismatischen Blöcken.",
       "tags": [
         "mineral",
@@ -5119,6 +5210,7 @@
       "name": "Cartoon Chunky Street Lamp",
       "category": "props",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Eine überdimensionale Laterne mit massivem Sockel, dickem Mast, Laternenkopf und dekorativen Streben im Cartoon-Look.",
       "tags": [
         "street-lamp",
@@ -5173,6 +5265,7 @@
       "name": "Cartoon Chunky Wall Clock",
       "category": "decoration",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Eine große Wanduhr mit dickem Rahmen, klaren Ziffern, zeigenden Zeigern und einem pendelnden Gewicht im Cartoon-Look.",
       "tags": [
         "wall-clock",
@@ -5227,6 +5320,7 @@
       "name": "Cute Pastel Stone Totem",
       "category": "nature",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein pastellfarbener Steintotem aus gestapelten geometrischen Blöcken, gekrönt von einem sanften Kegel.",
       "tags": [
         "totem",
@@ -5281,6 +5375,7 @@
       "name": "Cartoon Chunky Explorer Satchel",
       "category": "characters-accessories",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "A boxy satchel with a flap, shoulder strap, and multiple external pockets, all in bold colors.",
       "tags": [
         "accessory",
@@ -5335,6 +5430,7 @@
       "name": "Cartoon Chunky Trash Can",
       "category": "props",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "A bulky, rounded trash can with a flip lid, reinforced rim, and sturdy base wheels.",
       "tags": [
         "props",
@@ -5385,64 +5481,11 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
       "tags": [
         "barrel",
@@ -5493,10 +5536,66 @@
       }
     },
     {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
       "id": "sci-fi-power-relay",
       "name": "Sci-Fi Power Relay",
       "category": "sci-fi",
       "style": "low-poly stylized",
+      "theme": "scifi",
       "description": "Ein kompakter Energieverteiler mit zentralem Mast und vier ausstrahlenden Armen, typisch für Sci-Fi-Stationen.",
       "tags": [
         "power",
@@ -5551,6 +5650,7 @@
       "name": "Cute Pastel Tea Chest",
       "category": "containers",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine kleine, quadratische Teekiste mit Scharnierdeckel, Metallbeschlägen, innenliegenden Fächern und einer zarten Blumenverzierung.",
       "tags": [
         "storage",
@@ -5607,6 +5707,7 @@
       "name": "Low-Poly Stylized Drawbridge",
       "category": "architecture",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein modulares Zugbrücken-Element mit Holzbohlen, seitlichen Seilführungen, Kettenrollen und massiven Gegengewichten für Burganlagen.",
       "tags": [
         "castle",
@@ -5663,6 +5764,7 @@
       "name": "Cartoon Chunky Executioner Axe",
       "category": "weapons",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein massives, überdimensioniertes Henkerbeil mit breiter Klinge, dickem Stiel, Metallbändern und einem keulenförmigen Gegengewicht.",
       "tags": [
         "heavy-weapon",
@@ -5718,6 +5820,7 @@
       "name": "Post-Apocalyptic Crowbar",
       "category": "tools",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "A rusted, heavy crowbar with a curved pry end, reinforced grip, and chipped paint.",
       "tags": [
         "tool",
@@ -5770,6 +5873,7 @@
       "name": "Sci-Fi Ion Blade",
       "category": "weapons",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "A sleek energy sword with a dark metal hilt, glowing cyan blade core, cooling vents and rubber grip.",
       "tags": [
         "sword",
@@ -5824,6 +5928,7 @@
       "name": "Retro Arcade Soda Can",
       "category": "food",
       "style": "retro arcade",
+      "theme": null,
       "description": "A low‑poly pixel‑style soda can with a pull tab, red label band and tiny condensation droplets.",
       "tags": [
         "soda",
@@ -5878,6 +5983,7 @@
       "name": "Sci-Fi Landing Pad",
       "category": "architecture",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "A modular landing platform with a grid surface, perimeter lights, ramp, support pylons and a central beacon.",
       "tags": [
         "landing-pad",
@@ -5932,6 +6038,7 @@
       "name": "Medieval Siege Mantlet",
       "category": "vehicles",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein mobiler Schutzschild auf Rädern mit Seilbindung, Sichtschlitz und Schiebgriff, gebaut aus Brettern und Eisenbeschlägen.",
       "tags": [
         "siege",
@@ -5988,6 +6095,7 @@
       "name": "Retro Arcade High Score Pedestal",
       "category": "furniture",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein futuristisches Sockel-Display mit Neon-Rand, Bildschirmrahmen und Bedienfeld im 80er-Jahre-Arcade-Stil.",
       "tags": [
         "arcade",
@@ -6044,6 +6152,7 @@
       "name": "Retro Arcade Bar Stool",
       "category": "furniture",
       "style": "retro arcade",
+      "theme": null,
       "description": "A low‑poly bar stool with a cylindrical seat, four legs, chrome footrest ring and a simple backrest.",
       "tags": [
         "stool",
@@ -6098,6 +6207,7 @@
       "name": "Medieval Carpenter Mallet",
       "category": "tools",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein schwerer Holzhammer mit Metallbändern und Keilbefestigung, typisch für mittelalterlichen Holzbau.",
       "tags": [
         "hammer",
@@ -6152,6 +6262,7 @@
       "name": "Cartoon Chunky Delivery Tricycle",
       "category": "vehicles",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein buntes Lieferdreirad mit kastenförmigem Rahmen, drei dicken Rädern, Laderaum, Lenker, Sitz, Pedalen, Glocke und Korb.",
       "tags": [
         "tricycle",
@@ -6207,6 +6318,7 @@
       "name": "Low-Poly Stylized Cheese Wheel",
       "category": "food",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein runder Käse-Laib mit charakteristischen Löchern, in leuchtendem Gelb, low-poly Stil.",
       "tags": [
         "cheese",
@@ -6258,6 +6370,7 @@
       "name": "Retro Arcade Pixel Desk",
       "category": "furniture",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein pixeliger Schreibtisch mit eingebautem Monitor, Tastatur und Joystick, im Arcade-Look.",
       "tags": [
         "desk",
@@ -6312,6 +6425,7 @@
       "name": "Cute Pastel Treasure Box",
       "category": "containers",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine kleine pastellfarbene Truhe mit gewölbtem Deckel, goldenen Beschlägen und einem Herz-Schloss.",
       "tags": [
         "treasure",
@@ -6365,6 +6479,7 @@
       "name": "Medieval Iron Brazier",
       "category": "props",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein massiver eiserner Feuerkorb auf drei Beinen, mit dekorativen Ringen und einem herausnehmbaren Grillrost.",
       "tags": [
         "brazier",
@@ -6418,6 +6533,7 @@
       "name": "Cute Pastel Steampunk Goggles",
       "category": "characters-accessories",
       "style": "cute pastel",
+      "theme": null,
       "description": "Verspielte pastellfarbene Steampunk-Schutzbrille mit runden Gläsern, Zahnradverzierungen und weichen Rahmen.",
       "tags": [
         "goggles",
@@ -6471,6 +6587,7 @@
       "name": "Cartoon Chunky Handcart",
       "category": "vehicles",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein simpler, klobiger Handkarren mit kastenförmigem Holzaufbau, zwei großen Rädern und einem stabilen Griff.",
       "tags": [
         "handcart",
@@ -6525,6 +6642,7 @@
       "name": "Sci-Fi Hard Surface Ion Thruster",
       "category": "sci-fi",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein kompakter Ionen-Triebwerk mit zylindrischem Gehäuse, konischem Düsenauslass, magnetischen Spulenringen und Montageflansch.",
       "tags": [
         "thruster",
@@ -6579,6 +6697,7 @@
       "name": "Cartoon Chunky Burger Stack",
       "category": "food",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensionierter Burger aus klaren geometrischen Schichten: Brötchen, Patty, Käse, Salat, Tomate, Zwiebelring, Gurke und Sesamkörner.",
       "tags": [
         "burger",
@@ -6634,6 +6753,7 @@
       "name": "Low-Poly Stylized Market Stall",
       "category": "architecture",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein einfacher Marktstand mit Holzplattform, pyramidenförmigem Dach, Stützpfeilern, Theke, Markise, Kisten, Schild und Laterne.",
       "tags": [
         "market",
@@ -6689,6 +6809,7 @@
       "name": "Fantasy Bell Tower",
       "category": "architecture",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein schlanker, handbemalter Glockenturm mit quadratischem Grundriss, Spitzdach und einer hängenden Glocke. Besteht aus Boxen, Zylindern, Kegeln und einem Torus.",
       "tags": [
         "architecture",
@@ -6744,6 +6865,7 @@
       "name": "Hand-painted Fantasy Candle Chandelier",
       "category": "decoration",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Ein handbemalter Kronleuchter aus dunklem Holz, Eisengestell, WachsKerzen und dekorativen Perlen, der an einer Kettenaufhängung hängt.",
       "tags": [
         "chandelier",
@@ -6799,6 +6921,7 @@
       "name": "Medieval Flanged Mace",
       "category": "weapons",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein einhändiger Streitkolben mit einem zylindrischen Griff, einem kugelförmigen Kopf und acht metallenen Flanken. Alles aus Boxen, Zylindern, Kegeln und einer Kugel zusammengesetzt.",
       "tags": [
         "weapon",
@@ -6854,6 +6977,7 @@
       "name": "Fantasy Prism Crystal Cluster",
       "category": "nature",
       "style": "hand-painted fantasy",
+      "theme": "medieval",
       "description": "Eine Gruppe facettierter Kristallprismen auf einem steinernen Sockel, handbemalt mit leuchtenden Farbkanten. Besteht aus Prismen, Pyramiden, Kegeln und einer Box als Basis.",
       "tags": [
         "nature",
@@ -6908,6 +7032,7 @@
       "name": "Post-Apocalyptic Armored Tow Truck",
       "category": "vehicles",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein schwerer, rostiger Abschleppwagen mit kastenförmigem Fahrerhaus, Ladefläche und verstärkter Front. Alle Teile sind aus einfachen Boxen, Zylindern und Kegeln gebaut.",
       "tags": [
         "vehicle",
@@ -6963,6 +7088,7 @@
       "name": "Low-Poly Stylized Award Pedestal",
       "category": "decoration",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein dreistufiges Siegertreppchen mit Podest, Säule, Trophäe und Beleuchtung, im Low-Poly-Look.",
       "tags": [
         "low-poly",
@@ -7018,6 +7144,7 @@
       "name": "Low-Poly Stylized Geothermal Vent",
       "category": "nature",
       "style": "low-poly stylized",
+      "theme": null,
       "description": "Ein geothermischer Schlot mit Dampfaustritt, Rohrleitung, Steuerkasten und Wartungsplattform, als Naturphänomen stilisiert.",
       "tags": [
         "low-poly",
@@ -7073,6 +7200,7 @@
       "name": "Pastel Bento Box",
       "category": "food",
       "style": "cute pastel",
+      "theme": null,
       "description": "Eine niedliche, quadratische Bento-Box in Pastellfarben mit Unterteilungen, Reis, Lachs, Ei und Brokkoli.",
       "tags": [
         "food",
@@ -7129,6 +7257,7 @@
       "name": "Rusted Jerrycan",
       "category": "containers",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein verbeulter, rostiger Metallkanister mit Tragegriff, Ausgussrohr und Schraubverschluss für Wasser oder Kraftstoff.",
       "tags": [
         "wasteland",
@@ -7184,6 +7313,7 @@
       "name": "Sci-Fi Hard Surface Cargo Bay Door",
       "category": "architecture",
       "style": "sci-fi hard surface",
+      "theme": "scifi",
       "description": "Ein massives, mechanisches Frachttor für Raumschiffe, bestehend aus verschiebbaren Paneelen, Hydraulikzylindern und einem Kontrollmodul.",
       "tags": [
         "sci-fi",
@@ -7239,6 +7369,7 @@
       "name": "Medieval Blacksmith Anvil",
       "category": "tools",
       "style": "medieval",
+      "theme": "medieval",
       "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
       "tags": [
         "anvil",
@@ -7294,6 +7425,7 @@
       "name": "Cartoon Chunky Royal Throne",
       "category": "furniture",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "Ein überdimensionierter, klobiger Thron mit hohen Lehnen, Armlehnen und stilisierten Verzierungen, ganz im Cartoon-Look.",
       "tags": [
         "cartoon",
@@ -7349,6 +7481,7 @@
       "name": "Cute Pastel Cat Ear Headband",
       "category": "characters-accessories",
       "style": "cute pastel",
+      "theme": null,
       "description": "A soft pastel headband with two triangular cat ears, a tiny bow, and a subtle glitter finish.",
       "tags": [
         "headband",
@@ -7403,6 +7536,7 @@
       "name": "Pastel Pie Slice Stand",
       "category": "food",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein pastellfarbener Präsentationsständer hält drei dreieckige Kuchenstücke, jedes mit glänzendem Überzug.",
       "tags": [
         "food",
@@ -7438,6 +7572,7 @@
       "name": "Scrap Metal Rock Formation",
       "category": "nature",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Eine postapokalyptische Felsformation aus rostigen Metallplatten, Rohren, verwittertem Stein und Moosflecken.",
       "tags": [
         "scrap",
@@ -7475,6 +7610,7 @@
       "name": "Arcade Token Dispenser",
       "category": "props",
       "style": "retro arcade",
+      "theme": null,
       "description": "Ein klassischer Arcade-Token-Automat mit metallischem Gehäuse, roten Kunststoffknöpfen und einem Glas-Münzeinwurf.",
       "tags": [
         "arcade",
@@ -7512,6 +7648,7 @@
       "name": "Post-Apocalyptic Utility Belt",
       "category": "characters-accessories",
       "style": "post-apocalyptic",
+      "theme": null,
       "description": "Ein abgenutzter Utility-Gürtel aus Leder mit Metallschnalle, Canvas-Beuteln, Trinkflasche und Werkzeugschlaufen für Überlebensausrüstung.",
       "tags": [
         "belt",
@@ -7566,6 +7703,7 @@
       "name": "Medieval Gatehouse",
       "category": "architecture",
       "style": "medieval",
+      "theme": "medieval",
       "description": "A sturdy stone gatehouse with twin towers, a wooden portcullis, and a flag‑topped battlement.",
       "tags": [
         "gatehouse",
@@ -7621,6 +7759,7 @@
       "name": "Cartoon Chunky Treasure Chest",
       "category": "containers",
       "style": "cartoon chunky",
+      "theme": null,
       "description": "A bulky cartoon treasure chest with a rounded lid, thick iron bands, a big lock, and gold coin spill.",
       "tags": [
         "treasure-chest",
@@ -7676,6 +7815,7 @@
       "name": "Pastel Cupcake Tower",
       "category": "food",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein niedlicher pastellfarbener Cupcake-Turm aus drei gestapelten Cupcakes mit rosa Frosting und bunten Streuseln.",
       "tags": [
         "cupcake",
@@ -7728,6 +7868,7 @@
       "name": "Glowing Crystal Geode",
       "category": "decoration",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein kleiner, pastellfarbener Geode mit inneren Kristallen, die sanft leuchten.",
       "tags": [
         "geode",
@@ -7772,6 +7913,7 @@
       "name": "Pastel Magic Staff",
       "category": "weapons",
       "style": "cute pastel",
+      "theme": null,
       "description": "Ein schlanker pastellfarbener Stab mit leuchtendem Kristallkopf und weichem Stoffumwickelt.",
       "tags": [
         "staff",

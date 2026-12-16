@@ -191,5 +191,6 @@
   "bytes": {
     "model.glb": 1090376,
     "model.fbx": 1671900
-  }
+  },
+  "theme": "medieval"
 }

@@ -77,6 +77,26 @@ ideas:
     - cute pastel
     - retro arcade
 
+# Themen-Pakete: ein Worker-Slot baut dauerhaft nur ein Thema in einheitlichem Stil (-> verkaufsfertiges Paket).
+# Slots ohne Thema (hier C und D) bauen weiter gemischte Ideen.
+themes:
+  medieval:
+    slot: A
+    name: Mittelalter-Fantasy
+    style: medieval fantasy hand-painted
+    look: "Holz, Eisen, Stein, Leder, abgenutzt und handbemalt, warme Erdfarben"
+    categories: [weapons, tools, containers, furniture, architecture, props, decoration]
+    per_run: 4
+    max_queue: 10
+  scifi:
+    slot: B
+    name: Sci-Fi
+    style: sci-fi hard surface
+    look: "Metallpaneele, Kanten, Leuchtstreifen, sauber und technisch, kuehle Farben mit Akzentlicht"
+    categories: [sci-fi, props, containers, architecture, vehicles, tools, decoration]
+    per_run: 4
+    max_queue: 10
+
 review:
   enabled: true               # Vision-Modell prueft jedes Asset aus 4 Ansichten
   passes: 2                   # zwei Pruefdurchlaeufe: pruefen -> Korrektur an die zustaendige KI -> neu bauen -> erneut pruefen

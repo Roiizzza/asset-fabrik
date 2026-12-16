@@ -190,5 +190,6 @@
   "bytes": {
     "model.glb": 1111024,
     "model.fbx": 1751260
-  }
+  },
+  "theme": null
 }

@@ -28,9 +28,10 @@ function boot() {
   const MIN_ROOMS = 4, letter = (i) => String.fromCharCode(65 + i);
   const makeRoom = (i) => {
     const nm = NAMES[i % NAMES.length], sfx = i >= NAMES.length ? ` ${Math.floor(i / NAMES.length) + 1}` : "";
-    return { slot: letter(i), title: `Raum ${letter(i)}`, staff: [...ROLES, GUEST].map((r, k) => ({ ...r, name: nm[k] + sfx, key: `${letter(i)}:${r.id}` })) };
+    const th = (state.status?.themes || []).find((x) => x.slot === letter(i));
+    return { slot: letter(i), title: th ? th.name : "Allrounder", sub: `Raum ${letter(i)}` + (th ? ` · ${th.assets} Assets im Paket` : " · gemischt"), staff: [...ROLES, GUEST].map((r, k) => ({ ...r, name: nm[k] + sfx, key: `${letter(i)}:${r.id}` })) };
   };
-  const IDEA_ROOM = { slot: "ideas", title: "Ideenlabor", small: true, staff: [{ ...ROLES[0], name: "Sven", key: "ideas:ida" }] };
+  const IDEA_ROOM = { slot: "ideas", title: "Ideenlabor", sub: "Aufträge & neue Ideen", small: true, staff: [{ ...ROLES[0], name: "Sven", key: "ideas:ida" }] };
   const IDLE = { ida: "sortiert Ideenzettel", flo: "skizziert nur so", vera: "putzt die Brille", trixie: "dreht einen Würfel", kimi: "schläft auf der Bank" };
 
   const state = { live: null, status: null, seenLog: new Set(), firstLog: true, liveNote: "", sel: null, focus: "all" };
@@ -143,8 +144,8 @@ function boot() {
     for (let i = 1; i < w; i += 2) g.add(box(0.04, 0.01, RD, M(0x343a56), -w / 2 + i, 0.01, 0, false));
     g.add(box(w, WALL_H, 0.3, wallMat, 0, WALL_H / 2, -RD / 2 + 0.15)); g.add(box(w, 0.25, 0.34, trimMat, 0, 0.12, -RD / 2 + 0.17));
     g.add(box(0.3, WALL_H, RD, wallMat, -w / 2 + 0.15, WALL_H / 2, 0)); g.add(box(0.34, 0.25, RD, trimMat, -w / 2 + 0.17, 0.12, 0));
-    const sign = textPlane(3.2, 0.9, 512, (gg, W, H) => { gg.fillStyle = "#e2e8f0"; rr(gg, 4, 4, W - 8, H - 8, 24); gg.fill(); gg.fillStyle = "#1e293b"; gg.font = "800 74px system-ui"; gg.textAlign = "center"; gg.fillText(r.title, W / 2, H * 0.68); });
-    sign.position.set(-w / 2 + 2.4, 2.45, -RD / 2 + 0.32); g.add(sign);
+    const sign = textPlane(4.6, 1.15, 768, (gg, W, H) => { gg.fillStyle = "#e2e8f0"; rr(gg, 4, 4, W - 8, H - 8, 28); gg.fill(); gg.fillStyle = "#1e293b"; let fs = 92; gg.font = `800 ${fs}px system-ui`; while (gg.measureText(r.title).width > W - 50 && fs > 40) { fs -= 4; gg.font = `800 ${fs}px system-ui`; } gg.textAlign = "center"; gg.fillText(r.title, W / 2, H * 0.55); gg.fillStyle = "#64748b"; gg.font = "600 40px system-ui"; gg.fillText(r.sub || "", W / 2, H * 0.88); });
+    sign.position.set(-w / 2 + 3.2, 2.45, -RD / 2 + 0.32); g.add(sign);
     if (!r.small) {
       g.add(box(1.5, 2.6, 0.1, woodDark, 5.6, 1.3, -RD / 2 + 0.33)); g.add(box(1.2, 2.3, 0.1, woodMat, 5.6, 1.2, -RD / 2 + 0.4)); const knob = new THREE.Mesh(new THREE.SphereGeometry(0.07), M(0xfde047)); knob.position.set(6.0, 1.2, -RD / 2 + 0.5); g.add(knob);
       const bench = new THREE.Group(); bench.add(box(2.6, 0.3, 1.1, M(0x475569), 0, 0.5, 0), box(2.6, 0.7, 0.25, M(0x475569), 0, 0.95, -0.5), box(0.12, 0.5, 0.9, woodDark, -1.15, 0.25, 0), box(0.12, 0.5, 0.9, woodDark, 1.15, 0.25, 0)); bench.position.set(4.6, 0, 1.9); bench.rotation.y = -0.35; g.add(bench);
@@ -380,7 +381,8 @@ function boot() {
   function ensureRooms() {
     const letters = Object.values(state.live?.jobs || {}).map((j) => String(j.slot || "").toUpperCase()).filter((s) => /^[A-Z]$/.test(s)).map((s) => s.charCodeAt(0) - 64);
     const n = Math.min(26, Math.max(MIN_ROOMS, state.status?.workers || 0, ...letters));
-    if (rooms.length - 1 !== n) buildAll(n);
+    const sig = (state.status?.themes || []).map((x) => x.slot + x.name).join();
+    if (rooms.length - 1 !== n || sig !== state.themeSig) { state.themeSig = sig; buildAll(n); }
   }
   function render() {
     ensureRooms();

@@ -187,5 +187,6 @@
   "bytes": {
     "model.glb": 1169728,
     "model.fbx": 2145260
-  }
+  },
+  "theme": "scifi"
 }

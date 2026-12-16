@@ -3,6 +3,7 @@ Du siehst ein Bild. {SHEET_LAYOUT}
 
 Geplantes Asset: "{NAME}" ({CATEGORY}, Stil: {STYLE})
 Beschreibung: {DESCRIPTION}
+Wenn der Stil zu einem Themen-Paket gehoert (z. B. "medieval fantasy hand-painted" oder "sci-fi hard surface"): Das Asset muss stilistisch zu diesem Paket passen (Materialien, Farben, Formensprache). Passt es nicht, ziehe bei "details" ab und nenne es in den Korrekturen.
 Zielgroesse (Breite x Tiefe x Hoehe in m): {SIZE}
 Materialien: {MATERIALS}
 Analyse des Referenzbilds (so soll das Objekt aussehen):

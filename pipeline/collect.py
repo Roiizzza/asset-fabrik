@@ -19,7 +19,7 @@ def rebuild_catalog() -> dict:
             continue
         d = meta_path.parent.name
         assets.append({
-            "id": m["id"], "name": m["name"], "category": m["category"], "style": m.get("style", ""),
+            "id": m["id"], "name": m["name"], "category": m["category"], "style": m.get("style", ""), "theme": m.get("theme"),
             "description": m.get("description", ""), "tags": m.get("tags", []), "tris": m.get("tris", 0),
             "dims": m.get("dims", []), "created": m["created"], "method": m.get("method", "script"),
             "materials": [x["name"] for x in m.get("materials", [])],

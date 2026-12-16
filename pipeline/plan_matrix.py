@@ -5,7 +5,7 @@ import argparse
 import json
 import os
 
-from common import assets_created_today, cfg, my_worker, pending_specs, worker_of
+from common import assets_created_today, cfg, my_worker, owner_slot, pending_specs
 
 
 def main() -> None:
@@ -24,7 +24,7 @@ def main() -> None:
     if rank < 0:                            # dieser Slot hat keinen Schluessel: nichts tun
         ready = []
     else:                                    # jede Idee gehoert genau einem aktiven Worker -> kein Doppelbau
-        ready = [s for s in ready if worker_of(s["id"], workers) == rank]
+        ready = [s for s in ready if owner_slot(s, args.active, conf) == args.slot]
     ready.sort(key=lambda s: (-int(s.get("priority", 0)), s.get("attempts", 0), s.get("created", "")))
     outage = sum(1 for s in pending_specs() if "INFRA" in str(s.get("last_error", "")))
     if outage >= b.get("outage_probe_threshold", 3):

@@ -90,7 +90,7 @@
   }
 
   function modeList() {
-    return state.all.filter((a) => state.mode === "all" || (state.mode === "ok" ? isOk(a.id) : !cur(a.id)));
+    return state.all.filter((a) => (!state.pack || (state.pack === "_none" ? !a.theme : a.theme === state.pack)) && (state.mode === "all" || (state.mode === "ok" ? isOk(a.id) : !cur(a.id))));
   }
 
   function filtered() {
@@ -253,6 +253,14 @@
 
   /* ---------- Events ---------- */
   $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+  // Pakete (Themen) aus status.json: Mittelalter-Fantasy, Sci-Fi ...
+  state.pack = "";
+  fetch("status.json", { cache: "no-cache" }).then((r) => r.json()).then((s) => {
+    const sel = $("pack"); const have = new Set(state.all.map((a) => a.theme).filter(Boolean));
+    for (const t of s.themes || []) if (have.has(t.slug) || t.assets) sel.insertAdjacentHTML("beforeend", `<option value="${esc(t.slug)}">📦 ${esc(t.name)} (${t.assets})</option>`);
+    sel.insertAdjacentHTML("beforeend", `<option value="_none">Ohne Paket (gemischt)</option>`);
+  }).catch(() => {});
+  $("pack").addEventListener("change", (e) => { state.pack = e.target.value; state.cat = "alle"; state.shown = PAGE; renderChips(); render(); });
   $("mode").addEventListener("change", (e) => { state.mode = e.target.value; state.cat = "alle"; state.shown = PAGE; renderChips(); render(); });
   $("savebtn").addEventListener("click", saveToRepo);
   $("undobtn").addEventListener("click", () => { state.pend = {}; savePend(); renderStats(); renderChips(); render(); });

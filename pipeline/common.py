@@ -170,3 +170,23 @@ def worker_of(spec_id: str, workers: int) -> int:
     """Stabile Zuteilung einer Idee zu einem aktiven Worker. Verhindert Doppelarbeit."""
     import hashlib
     return int(hashlib.sha1(spec_id.encode()).hexdigest(), 16) % max(workers, 1)
+
+
+def theme_slots(conf: dict | None = None) -> dict[int, str]:
+    """{Slot-Index: Themen-Kuerzel} aus config.themes (Slot 'A' -> 0 ...)."""
+    conf = conf or cfg()
+    return {ord(str(v.get("slot", "")).upper()[:1] or "?") - 65: k for k, v in (conf.get("themes") or {}).items()}
+
+
+def owner_slot(spec: dict, active: str, conf: dict | None = None) -> int:
+    """Welcher Slot baut diese Idee? Themen-Ideen gehen an den Themen-Slot (wenn er einen Schluessel hat),
+    alle anderen werden stabil auf die nicht zugewiesenen aktiven Slots verteilt."""
+    conf = conf or cfg()
+    act = worker_slots(active)
+    ts = theme_slots(conf)
+    by_theme = {v: k for k, v in ts.items() if k in act}
+    th = spec.get("theme")
+    if th in by_theme:
+        return by_theme[th]
+    free = [s for s in act if s not in by_theme.values()] or act
+    return free[worker_of(spec["id"], len(free))]

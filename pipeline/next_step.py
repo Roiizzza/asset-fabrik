@@ -13,7 +13,7 @@ import argparse
 import os
 from datetime import datetime, timedelta, timezone
 
-from common import assets_created_today, cfg, load_catalog, my_worker, pending_specs, worker_of
+from common import assets_created_today, cfg, load_catalog, my_worker, owner_slot, pending_specs
 
 
 def decide(slot: int = 0, active: str = "1") -> tuple[str, int]:
@@ -34,7 +34,7 @@ def decide(slot: int = 0, active: str = "1") -> tuple[str, int]:
             return "none", 0
         wait = int(b.get("loop_idle_wait_s", 600))
     pending = pending_specs()
-    ready = [s for s in pending if s.get("attempts", 0) < b["queue_attempts"] and worker_of(s["id"], workers) == worker]
+    ready = [s for s in pending if s.get("attempts", 0) < b["queue_attempts"] and owner_slot(s, active, conf) == slot]
     if ready:
         return "build", wait
     if len(pending) < conf["ideas"]["max_queue"]:

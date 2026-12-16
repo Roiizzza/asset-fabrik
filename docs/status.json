@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T15:42:34Z",
-  "pending": 11,
+  "updated": "2026-12-16T15:42:08Z",
+  "pending": 12,
   "failed": 77,
   "today": 113,
   "cap": 192,
@@ -14,7 +14,23 @@
     "vera": 503,
     "ida": 11
   },
-  "total": 143,
+  "themes": [
+    {
+      "slot": "A",
+      "slug": "medieval",
+      "name": "Mittelalter-Fantasy",
+      "assets": 29,
+      "pending": 0
+    },
+    {
+      "slot": "B",
+      "slug": "scifi",
+      "name": "Sci-Fi",
+      "assets": 15,
+      "pending": 0
+    }
+  ],
+  "total": 142,
   "recent": [
     {
       "id": "pastel-gazebo",

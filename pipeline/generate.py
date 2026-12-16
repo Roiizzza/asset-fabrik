@@ -498,6 +498,7 @@ def finalize(cx: Ctx, best: Cand, history: list[dict]) -> None:
     meta = {
         **{k: spec[k] for k in ("id", "name", "category", "style", "description", "tags", "size_m", "materials")},
         "created": now_iso(),
+        "theme": spec.get("theme"),
         "method": best.method,
         "tris": best.res["tris"], "verts": best.res["verts"], "dims": best.res["dims"],
         "poly_budget": spec["poly_budget"],
