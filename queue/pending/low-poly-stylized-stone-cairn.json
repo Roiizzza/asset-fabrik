@@ -28,6 +28,6 @@
   "trellis_prompt": "low-poly stylized stone cairn stacked rocks",
   "build_notes": "Create seven flat boxes of varying width and depth for the stones. Stack them offsetting each layer slightly to mimic a natural cairn. Taper the stack by reducing the size of each successive layer. Add a small box on top as a capstone. Include a thin cylinder as a tiny pebble on the side for detail.",
   "created": "2026-12-15T23:01:04Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
