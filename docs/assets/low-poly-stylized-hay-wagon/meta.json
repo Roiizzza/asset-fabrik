@@ -1,0 +1,188 @@
+{
+  "id": "low-poly-stylized-hay-wagon",
+  "name": "Low-Poly Stylized Hay Wagon",
+  "category": "vehicles",
+  "style": "low-poly stylized",
+  "description": "Ein einfacher Holzbauernwagen mit vier Speichenrädern, hochgezogenen Bordwänden und einem lockeren Heuhaufen. Ideal für Farm-Settings.",
+  "tags": [
+    "low-poly",
+    "wagon",
+    "farm",
+    "hay",
+    "cart"
+  ],
+  "size_m": [
+    2.6,
+    1.3,
+    1.9
+  ],
+  "materials": [
+    {
+      "name": "weathered_wood",
+      "color": "#7a6345",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered pine wood planks texture, cracked ends and nail holes, top-down view"
+    },
+    {
+      "name": "iron_rim",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.95
+    },
+    {
+      "name": "dry_hay",
+      "color": "#e8d5a0",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry straw hay texture, chaotic thin strands, yellow beige, top-down view"
+    }
+  ],
+  "created": "2026-12-16T05:45:30Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9846,
+  "dims": [
+    3.825,
+    1.556,
+    1.9
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein hölzerner Bauernwagen mit vier Speichenrädern, der statt eines losen Heuhaufens eine glatte braune Plane als Abdeckung trägt und dessen Rückseite offen wirkt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein leerer Holzbauernwagen ohne Heuhaufen, mit überlangem Deichsel und spitzen Bordwand-Abschlüssen, der nur grob an den Referenzwagen erinnert.",
+      "geometry_problems": [
+        "Heuhaufen: Fehlt komplett auf der Ladefläche; muss als lockerer Haufen ca. 0.8 m hoch hinzugefügt werden.",
+        "Räder: Wirken wie einfache Scheiben ohne erkennbare Speichen; müssen zu 4-Speichen-Rädern wie in der Referenz überarbeitet werden.",
+        "Bordwände: Oberkante hat spitze Zinnen/Pfosten, die in der Referenz nicht vorkommen; auf gerade oder leicht abgerundete Kante glätten.",
+        "Deichsel: Raggt übermäßig weit vorne heraus; auf passende Länge zur Referenz verkürzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelbrauner Bauernwagen mit überhöhten, spitz zulaufenden Bordwänden und einem glatten Heuklumpen statt lockeren Heus.",
+      "geometry_problems": [
+        "Bordwände: Die Oberkante ist stark spitz und zinnenartig ausgebildet statt gerade; auf Referenzhöhe ca. 0,7 m reduzieren und Oberkante glatt ausrichten.",
+        "Heuhaufen: Der Heuhaufen ist ein glatter, kompakter Klumpen statt eines lockeren, unregelmäßigen Haufens; in chaotische Form ummodellieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hölzerner Bauernwagen mit vier Speichenrädern, der statt eines losen Heuhaufens eine glatte braune Plane als Abdeckung trägt und dessen Rückseite offen wirkt.",
+      "geometry_problems": [
+        "Ladung: Ersetze die glatte Plane durch einen lockeren, unregelmäßigen Heuhaufen, der ca. 0,5 m über die Bordwände ragt und chaotische Strähnen bildet.",
+        "Hintere Bordwand: Erhöhe die Rückwand auf ca. 0,8 m Höhe und schließe sie lückenlos, wie in der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flacher Plattformwagen ohne Heuladung und mit stark reduzierten, zu niedrigen Bordwänden, der nicht wie ein beladener Heuwagen wirkt.",
+      "geometry_problems": [
+        "Heuhaufen fehlt komplett auf der Ladefläche; füge einen lockeren, niedrigen Heuhaufen hinzu, der ca. 0,5 m über die Oberkante der Bordwände ragt.",
+        "Bordwände sind viel zu niedrig; ziehe alle vier Seitenwände auf ca. 0,5 m Höhe hoch.",
+        "Vorderachse zeigt zusätzliche diagonale Streben, die nicht in der Referenz vorkommen; entferne diese und belasse eine einfache Achse."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkler Bauernwagen mit Stoffplane und grauen Rädern statt eines Heuwagens mit losem Heuhaufen und Holzrädern.",
+      "geometry_problems": [
+        "Wagenkasten: Entferne die Stoffplane oben und ersetze sie durch einen lockeren Heuhaufen, der über die Bordwände ragt.",
+        "Bordwände: Ändere die vertikalen Latten an den Seitenwänden in horizontale Holzplanken um.",
+        "Räder: Ersetze die dunkelgrauen Räder durch holzfarbene Speichenräder mit breiteren Felgen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1118344,
+    "model.fbx": 1853772
+  }
+}

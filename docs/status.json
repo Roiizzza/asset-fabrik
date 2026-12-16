@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T05:38:51Z",
-  "pending": 21,
+  "updated": "2026-12-16T05:46:08Z",
+  "pending": 20,
   "failed": 38,
-  "today": 54,
+  "today": 55,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 54,
-    "trixie": 54,
-    "vera": 237,
-    "ida": 21
+    "flo": 55,
+    "trixie": 55,
+    "vera": 242,
+    "ida": 20
   },
-  "total": 84,
+  "total": 85,
   "recent": [
+    {
+      "id": "low-poly-stylized-hay-wagon",
+      "name": "Low-Poly Stylized Hay Wagon",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:45:30Z"
+    },
     {
       "id": "low-poly-stylized-wedding-cake",
       "name": "Low-Poly Stylized Wedding Cake",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T05:11:08Z"
-    },
-    {
-      "id": "low-poly-stylized-power-core",
-      "name": "Low-Poly Stylized Power Core",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:09:55Z"
     }
   ]
 }
