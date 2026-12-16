@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:37:35Z",
+  "generated": "2026-12-16T04:42:59Z",
   "count": 72,
   "categories": {
     "architecture": 7,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-watchtower",
+      "name": "Cartoon Chunky Watchtower",
+      "category": "architecture",
+      "style": "cartoon chunky",
+      "description": "Ein klobiger, freundlicher Wachturm mit Plattform, Zinnen, Leiter, Fahne und Fenstern, gebaut aus dicken Holzbohlen und Schindeldach.",
+      "tags": [
+        "architecture",
+        "tower",
+        "defense",
+        "cartoon",
+        "fantasy"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.163,
+        3.194,
+        7.0
+      ],
+      "created": "2026-12-16T04:42:40Z",
+      "method": "trellis",
+      "materials": [
+        "wood_plank",
+        "roof_shingle",
+        "metal_band"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-watchtower/model.glb",
+        "preview": "assets/cartoon-chunky-watchtower/preview.webp",
+        "fbx": "assets/cartoon-chunky-watchtower/model.fbx",
+        "concept": "assets/cartoon-chunky-watchtower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129436,
+        "model.fbx": 1884604
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer cartoonhafter Wachturm auf Stelzen mit rotem Dach, dem jedoch Fenster, Läden und Plattform-Zinnen fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "hand-painted-fantasy-alchemist-distillery",
       "name": "Hand-Painted Fantasy Alchemist Distillery",
@@ -124,62 +180,6 @@
         "criteria": {
           "silhouette": 5,
           "teile": 4,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
-      "id": "cartoon-chunky-watchtower",
-      "name": "Cartoon Chunky Watchtower",
-      "category": "architecture",
-      "style": "cartoon chunky",
-      "description": "Ein klobiger, freundlicher Wachturm mit Plattform, Zinnen, Leiter, Fahne und Fenstern, gebaut aus dicken Holzbohlen und Schindeldach.",
-      "tags": [
-        "architecture",
-        "tower",
-        "defense",
-        "cartoon",
-        "fantasy"
-      ],
-      "tris": 9999,
-      "dims": [
-        3.07,
-        2.917,
-        7.0
-      ],
-      "created": "2026-12-16T04:33:15Z",
-      "method": "trellis",
-      "materials": [
-        "wood_plank",
-        "roof_shingle",
-        "metal_band"
-      ],
-      "files": {
-        "glb": "assets/cartoon-chunky-watchtower/model.glb",
-        "preview": "assets/cartoon-chunky-watchtower/preview.webp",
-        "fbx": "assets/cartoon-chunky-watchtower/model.fbx",
-        "concept": "assets/cartoon-chunky-watchtower/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1153144,
-        "model.fbx": 2021452
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein grob ähnlicher Wachturm in Holzoptik, dem jedoch die Flagge, die Stange, die Metallbänder und die Fensterläden fehlen und dessen Dach grau statt rot ist.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          4,
-          5
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 5,
           "proportionen": 6,
           "details": 4
         },

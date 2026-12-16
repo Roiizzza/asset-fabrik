@@ -26,7 +26,7 @@
     },
     {
       "name": "roof_shingle",
-      "color": "#C62828",
+      "color": "#D90429",
       "roughness": 0.7,
       "metallic": 0,
       "texture_prompt": "seamless tileable cartoon roof shingles texture, overlapping red tiles, simplified"
@@ -38,13 +38,13 @@
       "metallic": 0.8
     }
   ],
-  "created": "2026-12-16T04:33:15Z",
+  "created": "2026-12-16T04:42:40Z",
   "method": "trellis",
-  "tris": 9999,
-  "verts": 10678,
+  "tris": 10000,
+  "verts": 9127,
   "dims": [
-    3.07,
-    2.917,
+    3.163,
+    3.194,
     7.0
   ],
   "poly_budget": 6500,
@@ -56,84 +56,84 @@
     "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   "review": {
-    "score": 5,
-    "looks_like": "Ein grob ähnlicher Wachturm in Holzoptik, dem jedoch die Flagge, die Stange, die Metallbänder und die Fensterläden fehlen und dessen Dach grau statt rot ist.",
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer cartoonhafter Wachturm auf Stelzen mit rotem Dach, dem jedoch Fenster, Läden und Plattform-Zinnen fehlen.",
     "passes": 2,
-    "chosen_pass": 2,
+    "chosen_pass": 1,
     "source": "trellis",
     "candidates": 5,
     "scores": [
-      4,
+      6,
       5
     ],
     "criteria": {
       "silhouette": 6,
       "teile": 5,
-      "proportionen": 6,
-      "details": 4
+      "proportionen": 7,
+      "details": 5
     },
-    "draft": true
+    "draft": false
   },
   "review_history": [
     {
       "pass": 1,
       "method": "trellis",
       "source": "trellis",
-      "score": 2,
-      "looks_like": "Ein dunkles, offenes Holzgerüst ohne Dach, Turmkörper, Leiter oder Flagge, das nicht an den kompakten Cartoon-Wachturm erinnert.",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer cartoonhafter Wachturm auf Stelzen mit rotem Dach, dem jedoch Fenster, Läden und Plattform-Zinnen fehlen.",
       "geometry_problems": [
-        "Dach: Setze ein spitzes Pyramidendach aus roten Schindeln auf den zentrierten Turmkörper (Referenzhöhe ca. 1,5 m).",
-        "Turmkörper: Ersetze die offenen Diagonalstreben durch einen massiven, zentrierten Holzquader auf der Plattform (ca. 1,5 m x 1,5 m x 2,5 m).",
-        "Plattform: Ersetze das offene Gerüst durch eine geschlossene Holzplattform mit umlaufenden rechteckigen Zinnen.",
-        "Leiter: Füge eine lehnende Leiter an der linken Vorderkante der Plattform hinzu."
+        "Turmkörper: Fensteröffnungen mit Läden auf den beiden sichtbaren Seiten hinzufügen, rechteckige Aussparungen ca. 0.4m breit x 0.6m hoch, zentriert.",
+        "Plattform: Randumlaufende Zinnen hinzufügen, kleine Quader ca. 0.3m hoch x 0.3m breit, gleichmäßig am Plattformrand verteilt.",
+        "Leiter: An der Plattform befestigen und Stufen deutlicher ausbilden, derzeit nicht sauber mit der Plattform verbunden.",
+        "Stelzenfüße: Klotziger und massiver ausbilden, untere Enden der Stelzen aktuell zu schmal."
       ],
-      "texture_fixes": 1,
-      "color_fixes": 1,
-      "criteria": {
-        "silhouette": 1,
-        "teile": 2,
-        "proportionen": 3,
-        "details": 1
-      }
-    },
-    {
-      "pass": 1,
-      "method": "trellis",
-      "source": "trellis",
-      "score": 4,
-      "looks_like": "Ein schlanker Holz-Gerüstturm mit Pyramidendach, dem die klobigen Stützen, Zinnen, Leiter, Flagge und Fensterläden der Referenz fehlen.",
-      "geometry_problems": [
-        "Stützen: Ersetze das dünne Kreuzstreben-Gerüst an den vier Ecken durch dicke, massive Zylinder auf quadratischen Fußplatten (Durchmesser ca. 0.4 m, klobig wie Referenz).",
-        "Plattform: Ersetze das einfache Geländer durch umlaufende rechteckige Zinnen als klobige Brüstungsmauer mit Lücken.",
-        "Turmkörper: Füge den geschlossenen Quader mit zwei Fensterläden (Vorder- und Seitenwand) und Scharnieren hinzu, statt nur eines offenen Aufsatzes.",
-        "Zusatzteile: Füge die lehnende Leiter an der linken Vorderkante und die Flaggenstange mit Flagge und Kugel hinten links hinzu."
-      ],
-      "texture_fixes": 2,
+      "texture_fixes": 0,
       "color_fixes": 0,
       "criteria": {
-        "silhouette": 4,
-        "teile": 3,
-        "proportionen": 4,
-        "details": 3
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 5
       }
     },
     {
       "pass": 1,
       "method": "trellis",
       "source": "trellis",
-      "score": 4,
-      "looks_like": "Ein mehrstöckiger hölzerner Wachturm mit mehreren überstehenden Dächern und Turmöffnungen, der nicht der kompakten Referenzsilhouette entspricht.",
+      "score": 5,
+      "looks_like": "Ein klobiger Holzturm mit Plattform und Dach, dem jedoch die charakteristischen schrägen Stelzen, Zinnen und die Leiter fehlen; das Dach ist zudem zu flach und rosa statt rot.",
       "geometry_problems": [
-        "Dach: Entferne die mehrstöckigen Dächer und setze ein einzelnes spitzes Pyramidendach (ca. 1.0 m hoch) auf den zentrierten Turmkörper.",
-        "Unterbau: Ersetze die massive untere Konstruktion durch vier dicke Zylinder-Stützen (ca. 0.4 m Durchmesser) auf quadratischen Fußplatten, die eine Plattform tragen.",
-        "Zinnen: Füge umlaufende rechteckige Zinnen auf der Plattformkante hinzu, statt Öffnungen im Turmkörper.",
-        "Leiter und Flagge: Platziere die Leiter lehnend an der linken Vorderkante der Plattform und setze die Flaggenstange hinten links mit einer Kugel auf der Spitze."
+        "Stelzen: Füge vier dicke, nach außen geneigte Holzpfosten mit klotzigen Füßen unter die Plattform hinzu, wie in der Referenz.",
+        "Zinnen: Füge randumlaufende Zinnen als kleine Quader auf die Plattformkante hinzu.",
+        "Leiter: Füge eine Holzleiter rechtsseitig zur Plattform hinzu.",
+        "Dach: Mache das Dach zu einer spitzeren roten Pyramide mit vier Flächen statt des aktuellen flachen Zeltdachs."
       ],
-      "texture_fixes": 1,
+      "texture_fixes": 0,
       "color_fixes": 1,
       "criteria": {
-        "silhouette": 3,
+        "silhouette": 5,
         "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zu schlanker, dunkelbrauner Wachturm auf Stelzen mit falsch gefärbtem Dach und Fahne, der die klobige Cartoon-Silhouette nur grob andeutet.",
+      "geometry_problems": [
+        "Stelzen: Nach außen stärker geneigen und die Füße klotzig breiter ausführen (ca. 0.4 m), um der Referenz zu entsprechen.",
+        "Turmkörper: Breite auf ca. 3.0 m erhöhen und Gesamthöhe reduzieren, um klobigere Proportionen (Breite:Höhe ca. 1:2.5) zu erreichen.",
+        "Fahne: Als wehendes rotes Tuch an der Stange rechts hinten modellieren, nicht als graues flaches Stück.",
+        "Fenster: Auf den sichtbaren Turmseiten Fenster mit Läden als erhabene Quader hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
         "proportionen": 4,
         "details": 4
       }
@@ -142,21 +142,20 @@
       "pass": 2,
       "method": "trellis",
       "source": "trellis",
-      "score": 3,
-      "looks_like": "Ein schlankes, hohes Holzgerüst mit gekreuzten Stützen und spitzem Dach, das nicht den klobigen Wachturm der Referenz wiedergibt.",
+      "score": 4,
+      "looks_like": "Ein dunkler, offener Wachturm ohne Dach und Fahne mit Plattform und Zinnen, der der Referenz in Silhouette und Details nicht entspricht.",
       "geometry_problems": [
-        "Stützen: Die vier unteren Stützen sind schräg gestellt und kreuzförmig verbaut statt als vier dicke vertikale Zylinder auf quadratischen Fußplatten; sie sollen senkrecht stehen und ca. 0,5 m Durchmesser haben.",
-        "Plattform: Es fehlt eine geschlossene quadratische Plattform mit umlaufenden rechteckigen Zinnen auf den Stützen; aktuell ist nur ein offenes Gerüst sichtbar.",
-        "Turmkörper: Der zentrierte quaderförmige Turmkörper zwischen Plattform und Dach fehlt; ein massiver Holzquader muss eingefügt werden.",
-        "Anbauteile: Leiter an linker Vorderkante, Flaggenstange mit Kugel und Flagge hinten links sowie Fensterläden fehlen komplett und müssen gemäß Referenz angebracht werden."
+        "Dach: Füge ein rotes Pyramidendach mit 4 Flächen über dem Turmkörper hinzu, zentral positioniert, ca. 1,5 m hoch und 3,0 m breit an der Basis.",
+        "Fahnenstange: Füge rechts hinten eine Fahnenstange mit Kugel oben und roter Fahne hinzu, ca. 2,0 m hoch.",
+        "Turmkörper: Schließe den offenen oberen Bereich mit einem geschlossenen Holzkasten unter dem Dach, mit Fenstern und Läden an zwei sichtbaren Seiten."
       ],
-      "texture_fixes": 1,
-      "color_fixes": 1,
+      "texture_fixes": 2,
+      "color_fixes": 2,
       "criteria": {
-        "silhouette": 3,
-        "teile": 3,
-        "proportionen": 3,
-        "details": 2
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
       }
     },
     {
@@ -164,20 +163,19 @@
       "method": "trellis",
       "source": "trellis",
       "score": 5,
-      "looks_like": "Ein grob ähnlicher Wachturm in Holzoptik, dem jedoch die Flagge, die Stange, die Metallbänder und die Fensterläden fehlen und dessen Dach grau statt rot ist.",
+      "looks_like": "Ein grauer steinerner Wachturm auf Stelzen mit rotem Dach, der der Holz-Referenz in Material, Farbe und fehlender Fahne nicht entspricht.",
       "geometry_problems": [
-        "Flaggenstange hinten links hinzufügen: Zylinder 0.12m Durchmesser, 2.2m hoch, mit Kugel (0.15m) oben und blauem Flaggentuch.",
-        "Metallbänder an den vier Plattform-Ecken und Stützenansätzen hinzufügen: flache Streifen 0.15m breit, dunkelbraun.",
-        "Fensterläden an Vorder- und Seitenwand hinzufügen: rechteckige Platten 0.3m breit x 0.6m hoch mit sichtbaren Scharnieren.",
-        "Stützen vergrößern: Durchmesser von ca. 0.2m auf 0.5m erhöhen, um klobigen Cartoon-Look zu erreichen."
+        "Fahnenstange mit Kugel und roter Fahne rechts hinten am Turm hinzufügen (fehlt komplett).",
+        "Fensteröffnungen mit Holzrahmen und Läden versehen statt nur dunkle Rechtecke (vorne und seitlich).",
+        "Stelzen etwas kürzer und dicker ausführen, damit der Turm klobiger wirkt und nicht zu gestreckt ist."
       ],
       "texture_fixes": 1,
       "color_fixes": 0,
       "criteria": {
-        "silhouette": 6,
+        "silhouette": 5,
         "teile": 5,
-        "proportionen": 6,
-        "details": 4
+        "proportionen": 5,
+        "details": 3
       }
     }
   ],
@@ -188,7 +186,7 @@
     "concept": "concept.webp"
   },
   "bytes": {
-    "model.glb": 1153144,
-    "model.fbx": 2021452
+    "model.glb": 1129436,
+    "model.fbx": 1884604
   }
 }

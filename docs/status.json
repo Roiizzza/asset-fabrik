@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:37:35Z",
+  "updated": "2026-12-16T04:42:59Z",
   "pending": 19,
   "failed": 35,
   "today": 42,
@@ -17,6 +17,13 @@
   "total": 72,
   "recent": [
     {
+      "id": "cartoon-chunky-watchtower",
+      "name": "Cartoon Chunky Watchtower",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T04:42:40Z"
+    },
+    {
       "id": "hand-painted-fantasy-alchemist-distillery",
       "name": "Hand-Painted Fantasy Alchemist Distillery",
       "score": 7,
@@ -29,13 +36,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:36:49Z"
-    },
-    {
-      "id": "cartoon-chunky-watchtower",
-      "name": "Cartoon Chunky Watchtower",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:33:15Z"
     },
     {
       "id": "post-apocalyptic-metal-footlocker",
