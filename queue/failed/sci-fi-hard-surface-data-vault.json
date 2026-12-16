@@ -36,6 +36,6 @@
   "trellis_prompt": "low-poly stylized sci-fi data vault hexagonal door keypad lights",
   "build_notes": "Build the main body from a large box. Carve a hexagonal door by extruding a hexagonal prism from the front face. Add a thin box recessed into the door for the keypad. Place three thin horizontal boxes along the side as glowing status strips. Use small cylinders as hinge pivots on the door edge. Add a torus ring around the door perimeter for a seal detail.",
   "created": "2026-12-16T01:05:46Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

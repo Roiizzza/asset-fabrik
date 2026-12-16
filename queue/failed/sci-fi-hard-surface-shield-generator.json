@@ -36,6 +36,6 @@
   "trellis_prompt": "low-poly stylized sci-fi shield generator hexagonal base glowing core",
   "build_notes": "Create a hexagonal prism for the base using six tapered boxes. Add a central cylinder for the emitter core. Attach four thin box fins around the core for cooling. Place a torus ring at the top as a mounting bracket. Use small boxes for bolt details on the base. Keep all parts aligned to the center axis.",
   "created": "2026-12-16T01:05:46Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
