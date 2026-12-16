@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T00:05:51Z",
-  "count": 112,
+  "generated": "2026-12-16T00:10:05Z",
+  "count": 113,
   "categories": {
+    "tools": 10,
     "vehicles": 10,
     "food": 10,
     "containers": 10,
@@ -11,7 +12,6 @@
     "furniture": 9,
     "characters-accessories": 9,
     "decoration": 9,
-    "tools": 9,
     "sci-fi": 8,
     "weapons": 8
   },
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-carpenter-mallet",
+      "name": "Medieval Carpenter Mallet",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Ein schwerer Holzhammer mit Metallbändern und Keilbefestigung, typisch für mittelalterlichen Holzbau.",
+      "tags": [
+        "hammer",
+        "woodworking",
+        "medieval",
+        "tool"
+      ],
+      "tris": 2954,
+      "dims": [
+        0.104,
+        0.151,
+        0.4
+      ],
+      "created": "2026-12-16T00:09:47Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-carpenter-mallet/model.glb",
+        "preview": "assets/medieval-carpenter-mallet/preview.webp",
+        "fbx": "assets/medieval-carpenter-mallet/model.fbx",
+        "concept": "assets/medieval-carpenter-mallet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 368408,
+        "model.fbx": 1333084
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob T-förmiger Holzhammer mit zu rundem Kopf, geriffeltem Stiel und falsch platzierter Niete, der nur entfernt an die Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-delivery-tricycle",
       "name": "Cartoon Chunky Delivery Tricycle",

@@ -1,0 +1,187 @@
+{
+  "id": "medieval-carpenter-mallet",
+  "name": "Medieval Carpenter Mallet",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein schwerer Holzhammer mit Metallbändern und Keilbefestigung, typisch für mittelalterlichen Holzbau.",
+  "tags": [
+    "hammer",
+    "woodworking",
+    "medieval",
+    "tool"
+  ],
+  "size_m": [
+    0.12,
+    0.12,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#5d5048",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood grain texture, straight grain, visible pores, warm brown"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3d3d3d",
+      "roughness": 0.6,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable wrought iron texture, dark grey, slight pitting and hammer marks"
+    }
+  ],
+  "created": "2026-12-16T00:09:47Z",
+  "method": "trellis",
+  "tris": 2954,
+  "verts": 1989,
+  "dims": [
+    0.104,
+    0.151,
+    0.4
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob T-förmiger Holzhammer mit zu rundem Kopf, geriffeltem Stiel und falsch platzierter Niete, der nur entfernt an die Referenz erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Holzhammer mit schräg gestelltem Stiel, zu kurzem Kopf und fehlenden Details, der nur entfernt an einen mittelalterlichen Zimmermannsmallet erinnert.",
+      "geometry_problems": [
+        "Stiel: Senkrecht vertikal unter dem Kopf ausrichten (nicht schräg/gekippt), mittig in den Kopf eingesteckt.",
+        "Kopf: Horizontale Länge erhöhen auf ca. 2,5-fache Stiel-Breite (aktuell zu kurz und würfelig).",
+        "Niete: Als kleine Zylinder/Kugel mittig auf dem Metallband hinzufügen.",
+        "Band: Als flacher Ring mittig am Stiel-Austritt am Kopf positionieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer, segmentierter T-Hammer mit mehreren Metallringen, der eher wie ein mechanisches Bauteil als wie ein grober hölzerner Zimmermannsmallet aussieht.",
+      "geometry_problems": [
+        "Kopf: Ersetzen Sie den aktuellen mehrteiligen, segmentierten Kopf durch einen einzelnen groben Holzzylinder mit unregelmäßiger Oberfläche, Länge ca. 0.30 m und Durchmesser ca. 0.12 m, horizontal ausgerichtet.",
+        "Band: Ersetzen Sie die mehreren Ringe um den Kopf durch einen einzigen flachen Eisenring (Breite ca. 0.02 m), der den Stiel am Austritt aus dem Kopf umschließt.",
+        "Stiel: Verjüngen Sie den Stiel leicht nach unten und stellen Sie sicher, dass er mittig im Kopf sitzt und nicht als separates Rohr vor dem Kopf endet.",
+        "Niete: Fügen Sie eine einzelne kleine Niete (Durchmesser ca. 0.01 m) mittig auf das Band hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Holzhammer mit einem zusätzlichen Querbalken am Stiel, der die T-Silhouette zerstört und den Stiel unpassend durch den Kopf laufen lässt.",
+      "geometry_problems": [
+        "Stiel: Entferne das horizontale Querstück/Kreuzbalken am Stiel, das in allen vier Ansichten sichtbar ist und in der Referenz nicht vorkommt; der Stiel soll ein einfacher vertikaler Zylinder sein.",
+        "Kopf/Stiel: Der Stiel muss mittig in den Kopf eingesteckt sein und nicht durch den Kopf hindurchragen oder davor schweben (deutlich in 3/4-Ansicht sichtbar).",
+        "Niete: Füge eine kleine runde/zylindrische Niete mittig auf das Metallband hinzu, da sie aktuell fehlt oder kaum sichtbar ist.",
+        "Kopf: Mache den Kopf weniger perfekt zylindrisch und füge grobe Behauungen/Unebenheiten hinzu, um dem verwitterten Holzblock der Referenz zu entsprechen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Das gebaute Modell hat keine T-förmige Silhouette; Stiel und Kopf sind falsch orientiert und die Niete schwebt neben dem Objekt statt auf dem Band.",
+      "geometry_problems": [
+        "Stiel: Falsch orientiert, aktuell horizontal mit Kopf am Ende; muss um 90 Grad gedreht werden, sodass der Stiel vertikal unter dem horizontalen Kopf steht (T-Silhouette).",
+        "Niete: Schwebt als separates kleines Objekt neben dem Modell; muss mittig auf dem Metallband am Kopf positioniert werden.",
+        "Kopf: Zu kurz und kugelig; muss ein langer horizontaler Zylinder sein mit Länge ca. 0.3 m (ca. 2,5x Stielbreite) statt aktueller kompakten Form.",
+        "Band: Fehlt oder sitzt falsch; muss als flacher Ring um den Kopf am Stiel-Austritt angebracht werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob T-förmiger Holzhammer mit zu rundem Kopf, geriffeltem Stiel und falsch platzierter Niete, der nur entfernt an die Referenz erinnert.",
+      "geometry_problems": [
+        "Kopf: Zu kurz und rund wie eine Kapsel; soll grob behauener horizontaler Zylinder sein, Länge ca. 0.25 m, mit unregelmäßigen Kanten statt glatter Oberfläche.",
+        "Stiel: Zu dünn und mit Seil-ähnlicher Geriffelung; soll glatter Zylinder/Kegelstumpf sein, Durchmesser ca. 0.04 m, leicht nach unten verjüngt.",
+        "Band: Keine flache Ringform erkennbar; soll flaches Torus-Segment um den Kopf am Stiel-Austritt sein, Breite ca. 0.02 m.",
+        "Niete: Sitzt am Kopfende statt auf dem Band; soll mittig auf dem Band platziert werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 368408,
+    "model.fbx": 1333084
+  }
+}
