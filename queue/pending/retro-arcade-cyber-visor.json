@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-cyber-visor",
+  "name": "Retro Arcade Cyber Visor",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Eine futuristische Cyber-Brille im 80er-Jahre-Arcade-Stil mit eckigem Rahmen, leuchtenden Linsen, seitlichen Energiezellen und Antenne.",
+  "tags": [
+    "visor",
+    "cybernetic",
+    "headwear",
+    "retro-futurism",
+    "accessory"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.2,
+    0.05,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "glossy_plastic",
+      "color": "#1a1a2e",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy abs plastic texture, top-down"
+    },
+    {
+      "name": "emissive_lens",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 0
+    },
+    {
+      "name": "chrome_metal",
+      "color": "#cccccc",
+      "roughness": 0.05,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a retro arcade cybernetic visor, chunky low poly, dark glossy frame, glowing magenta lenses, chrome side pods, thin antenna, isolated on neutral background, synthwave aesthetic, orthographic render",
+  "trellis_prompt": "retro arcade cybernetic visor headset glowing lenses",
+  "build_notes": "Frame front is a curved wide box. Two lens housings are cylinders cut into frame. Lenses are flat cylinders inside housings. Nose bridge is a small box center. Temple arms are two long bent boxes extending back. Ear hooks are cones at arm ends. Side pod is a box on right temple. Antenna is a thin cylinder with cone tip on pod. Cable conduit is a torus section connecting pod to frame.",
+  "created": "2026-12-16T10:17:10Z",
+  "attempts": 0
+}

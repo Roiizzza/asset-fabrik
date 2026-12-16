@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-deployable-cover",
+  "name": "Sci-Fi Deployable Cover",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer, aufklappbarer Energieschild-Generator mit Kühlrippen, Antennenarray und Batteriemagazin. Hartes Surface-Design mit klaren Kanten und technischen Details.",
+  "tags": [
+    "cover",
+    "shield",
+    "deployable",
+    "hard-surface",
+    "sci-fi-prop"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.8,
+    0.8,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "armor_plating",
+      "color": "#3a3f4b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal panel texture with subtle scratches and bolt heads, top-down"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "rubber_base",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface deployable cover shield generator, low poly, sharp edges, metallic grey and cyan accents, isolated on neutral grey background, orthographic view, game asset style",
+  "trellis_prompt": "sci-fi hard surface deployable cover shield generator",
+  "build_notes": "Base is a large box. Projector housing is a vertical cylinder on top. Emitter lens is a flat cone at cylinder top. Cooling fins are thin boxes radiating from housing sides. Antenna array uses a cone tip on a thin cylinder. Battery magazine is a box with beveled edges on the rear. Control panel is a thin box on front. Four mounting feet are cones at base corners. All parts align to a central vertical axis.",
+  "created": "2026-12-16T10:17:10Z",
+  "attempts": 0
+}

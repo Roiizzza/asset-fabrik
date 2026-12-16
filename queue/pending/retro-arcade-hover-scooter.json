@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-hover-scooter",
+  "name": "Retro Arcade Hover Scooter",
+  "category": "vehicles",
+  "style": "retro arcade",
+  "description": "Ein klobiger, würfelförmiger Hover-Roller im Arcade-Look mit quadratischen Hover-Pads, konischen Triebwerken und pixeligem Dashboard.",
+  "tags": [
+    "hover",
+    "scooter",
+    "vehicle",
+    "retro",
+    "arcade"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.0,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "plastic_body",
+      "color": "#e84d2e",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy plastic texture with subtle injection molding marks, top-down"
+    },
+    {
+      "name": "metal_accents",
+      "color": "#b0b0b0",
+      "roughness": 0.2,
+      "metallic": 0.8
+    },
+    {
+      "name": "screen_glass",
+      "color": "#000000",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a retro arcade style hover scooter, chunky low poly, bright red and chrome, square hover pads, cone thrusters, pixel art dashboard, isolated on neutral background, orthographic render",
+  "trellis_prompt": "retro arcade chunky hover scooter vehicle",
+  "build_notes": "Chassis is a long horizontal box with rounded corners via bevel. Seat is a thinner box on top rear. Handlebar stem is a vertical cylinder. Grips are two small cylinders at stem ends. Four hover pads are flat cylinders at bottom corners. Two thruster cones attach to rear underside. Dashboard is a sloped box at front. Antenna is a thin cylinder with a cone tip on dashboard.",
+  "created": "2026-12-16T10:17:10Z",
+  "attempts": 0
+}
