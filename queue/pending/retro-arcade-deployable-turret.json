@@ -1,0 +1,50 @@
+{
+  "id": "retro-arcade-deployable-turret",
+  "name": "Retro Arcade Deployable Turret",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein kompakter, automatisch aufstellbarer Geschützturm im Stil klassischer Arcade-Shooter. Er besitzt einen drehbaren Lauf, eine Trommelmagazin und leuchtende Sensoren.",
+  "tags": [
+    "turret",
+    "automated",
+    "arcade",
+    "weapon-platform",
+    "hard-surface"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#4a5568",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed gunmetal texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "energy_accent",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon grid pattern, emissive cyan on dark background, top-down"
+    },
+    {
+      "name": "rubber_base",
+      "color": "#1a1a2e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough rubber mat texture with diamond plate pattern, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly retro arcade deployable turret, chunky geometric shapes, gunmetal grey chassis with cyan glowing neon accents, isometric view, plain grey background, crisp edges, vibrant arcade aesthetic",
+  "trellis_prompt": "low-poly retro arcade deployable turret gunmetal neon cyan glowing",
+  "build_notes": "The base is a flattened box with a rubber bottom cylinder. The main chassis is a vertical cylinder with beveled top/bottom boxes for mounting. The barrel assembly uses a long thin cylinder for the barrel, a thicker cylinder for the muzzle brake, and a box for the receiver. A drum magazine is a cylinder intersecting the side. Three legs are tapered boxes pivoting from the base. A sensor head is a small box on a short cylinder neck. A torus forms the shield emitter ring on top. Panel lines are inset boxes.",
+  "created": "2026-12-16T03:02:42Z",
+  "attempts": 0,
+  "priority": 1,
+  "order": "Charaktere low poly"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cartoon-chunky-workbench",
+  "name": "Cartoon Chunky Workbench",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Eine massive, überdimensionierte Werkbank mit Schraubstock, Schublade und Lochwand. Dicke Holzbalken und rote Metallbeschläge dominieren den Look.",
+  "tags": [
+    "workbench",
+    "crafting",
+    "garage",
+    "heavy-duty",
+    "storage"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.2,
+    0.6,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "heavy_wood",
+      "color": "#5d4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy oak planks texture with visible grain, knots, and slight color variation, top-down"
+    },
+    {
+      "name": "cast_iron",
+      "color": "#263238",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable cast iron texture with subtle pitting and machining marks, dark grey, top-down"
+    },
+    {
+      "name": "paint_red",
+      "color": "#c62828",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red enamel paint texture with subtle orange peel effect, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly cartoon chunky workbench, exaggerated thick wooden top and legs, bright red cast iron vise and metal brackets, pegboard back panel, single drawer, isometric view, solid colors, plain background",
+  "trellis_prompt": "low-poly cartoon chunky workbench thick wood red metal vise pegboard",
+  "build_notes": "The tabletop is a thick box with rounded edge bevels. Four legs are sturdy tapered boxes with foot boxes. A lower shelf is a thinner box spanning between legs. The vise base is a box bolted to the top; the screw is a cylinder with a torus handle; jaws are two blocks. A drawer is a box with a cylindrical pull. The pegboard is a thin box with an array of small cylinder holes. Metal corner brackets are thin boxes at joints. A power strip box sits on the back.",
+  "created": "2026-12-16T03:02:42Z",
+  "attempts": 0,
+  "priority": 1,
+  "order": "Charaktere low poly"
+}
