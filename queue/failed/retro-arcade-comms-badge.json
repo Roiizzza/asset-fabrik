@@ -45,6 +45,6 @@
   "trellis_prompt": "low-poly retro arcade comms badge with antenna screen and clip",
   "build_notes": "Main body is a rounded box (box with beveled edges simulated by scaling). Screen is a thin box on front face. Antenna is a thin tall cylinder on top center. Belt clip is a box on back with a gap. Three buttons are small cylinders on side. Status light is a small sphere on front. Speaker grill is a box with texture. Battery cover is a box on bottom. All parts share center planes.",
   "created": "2026-12-16T07:18:49Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
