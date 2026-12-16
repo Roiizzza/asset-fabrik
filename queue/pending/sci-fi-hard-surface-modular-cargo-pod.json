@@ -44,6 +44,7 @@
   "trellis_prompt": "modular sci-fi cargo container with stacking pins and glowing blue ports",
   "build_notes": "Start with a large box for the main hull. Add four corner boxes on top and bottom as stacking pins, tapered to cones. Attach two clamp assemblies (box + cylinder piston) on each long side. Create a hatch on top using an inset box. Place a status display box on one end. Add cylindrical fuel/data ports on the lower corners. Use thin boxes for reinforcing ribs along edges. Bevel all corners for panel breaks.",
   "created": "2026-12-16T22:50:30Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
