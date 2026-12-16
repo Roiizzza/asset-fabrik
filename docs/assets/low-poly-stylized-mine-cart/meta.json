@@ -1,0 +1,165 @@
+{
+  "id": "low-poly-stylized-mine-cart",
+  "name": "Low-Poly Stylized Mine Cart",
+  "category": "vehicles",
+  "style": "low-poly stylized",
+  "description": "Ein klassischer Grubenhunt mit kastenförmiger Mulde, vier Radsätzen auf zwei Achsen, Kupplungshaken und Bremshebel, optimiert für Schienen-Transport.",
+  "tags": [
+    "low-poly",
+    "minecart",
+    "rail",
+    "mining",
+    "vehicle"
+  ],
+  "size_m": [
+    1.0,
+    0.7,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "weathered_wood",
+      "color": "#5d4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark weathered pine planks texture, vertical orientation, cracks, nail heads, top-down view"
+    },
+    {
+      "name": "rusted_iron",
+      "color": "#4a3728",
+      "roughness": 0.7,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted cast iron texture, pitted surface, flaking rust, dark brown black, top-down view"
+    }
+  ],
+  "created": "2026-12-16T14:43:42Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10225,
+  "dims": [
+    0.741,
+    1.509,
+    0.6
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 8,
+    "looks_like": "Ein niedrigpolygonales Grubenhunt-Modell mit Mulde, vier Rädern, Deichsel und Kupplung in vier Ansichten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      8,
+      7
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 8,
+      "proportionen": 8,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 8,
+      "looks_like": "Ein niedrigpolygonisierter Grubenhunt mit Holzmulde, vier Rädern und Kupplungshaken, der in vier Ansichten gezeigt wird.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 7
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein stilisierter Low-Poly Grubenhunt mit kastenförmiger Mulde, Fahrgestell, Rädern und Kupplung in vier Ortho-Ansichten.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 8,
+      "looks_like": "Ein niedrigpolygonales Grubenhunt-Modell mit Mulde, vier Rädern, Deichsel und Kupplung in vier Ansichten.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 8,
+        "proportionen": 8,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein dunkelbrauner, low-poly Grubenhunt mit kastenförmiger Mulde, vier Rädern und Kupplungen vorne und hinten, der etwas klobig wirkt und feine Oberflächendetails vermissen lässt.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkelgrauer, kastenförmiger Grubenhunt mit vier Rädern und Eckbändern, aber ohne sichtbaren Bremshebel und Kupplungshaken, aus vier Ansichten gezeigt.",
+      "geometry_problems": [
+        "Bremshebel: Seitlich an der Mulde einen Bremshebel hinzufügen, ca. 0.2 m hoch, senkrecht montiert mit Griff oben.",
+        "Kupplungshaken: An Vorder- und Rückseite unter dem Fahrgestell einen Kupplungshaken hinzufügen, ca. 0.1 m groß, nach außen gerichtet."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1137172,
+    "model.fbx": 1956348
+  }
+}

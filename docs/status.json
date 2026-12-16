@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:34:43Z",
-  "pending": 13,
+  "updated": "2026-12-16T14:44:22Z",
+  "pending": 12,
   "failed": 71,
-  "today": 106,
+  "today": 107,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 106,
-    "trixie": 106,
-    "vera": 469,
-    "ida": 13
+    "flo": 107,
+    "trixie": 107,
+    "vera": 474,
+    "ida": 12
   },
-  "total": 136,
+  "total": 137,
   "recent": [
+    {
+      "id": "low-poly-stylized-mine-cart",
+      "name": "Low-Poly Stylized Mine Cart",
+      "score": 8,
+      "method": "trellis",
+      "created": "2026-12-16T14:43:42Z"
+    },
     {
       "id": "low-poly-stylized-armchair",
       "name": "Low-Poly Stylized Armchair",
@@ -64,13 +71,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T10:54:14Z"
-    },
-    {
-      "id": "cute-pastel-pancake-stack",
-      "name": "Cute Pastel Pancake Stack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T10:43:30Z"
     }
   ]
 }

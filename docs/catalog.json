@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T14:34:43Z",
-  "count": 136,
+  "generated": "2026-12-16T14:44:22Z",
+  "count": 137,
   "categories": {
     "architecture": 13,
+    "vehicles": 12,
     "furniture": 12,
     "characters-accessories": 12,
     "containers": 12,
     "tools": 12,
     "nature": 12,
-    "vehicles": 11,
     "food": 11,
     "props": 11,
     "decoration": 11,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-mine-cart",
+      "name": "Low-Poly Stylized Mine Cart",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "description": "Ein klassischer Grubenhunt mit kastenförmiger Mulde, vier Radsätzen auf zwei Achsen, Kupplungshaken und Bremshebel, optimiert für Schienen-Transport.",
+      "tags": [
+        "low-poly",
+        "minecart",
+        "rail",
+        "mining",
+        "vehicle"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.741,
+        1.509,
+        0.6
+      ],
+      "created": "2026-12-16T14:43:42Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_wood",
+        "rusted_iron"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-mine-cart/model.glb",
+        "preview": "assets/low-poly-stylized-mine-cart/preview.webp",
+        "fbx": "assets/low-poly-stylized-mine-cart/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1137172,
+        "model.fbx": 1956348
+      },
+      "review": {
+        "score": 8,
+        "looks_like": "Ein niedrigpolygonales Grubenhunt-Modell mit Mulde, vier Rädern, Deichsel und Kupplung in vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          8,
+          7
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 8,
+          "proportionen": 8,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "low-poly-stylized-armchair",
       "name": "Low-Poly Stylized Armchair",
@@ -4999,60 +5053,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -5104,6 +5104,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {
