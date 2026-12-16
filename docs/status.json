@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T15:13:31Z",
-  "pending": 12,
-  "failed": 74,
-  "today": 110,
+  "updated": "2026-12-16T15:15:32Z",
+  "pending": 10,
+  "failed": 75,
+  "today": 111,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 110,
-    "trixie": 110,
-    "vera": 489,
-    "ida": 12
+    "flo": 111,
+    "trixie": 111,
+    "vera": 494,
+    "ida": 10
   },
-  "total": 140,
+  "total": 141,
   "recent": [
+    {
+      "id": "medieval-pillory",
+      "name": "Medieval Pillory",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T15:01:18Z"
+    },
     {
       "id": "cartoon-chunky-roast-turkey",
       "name": "Cartoon Chunky Roast Turkey",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:05:59Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-buggy",
-      "name": "Post-Apocalyptic Scrap Buggy",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T13:44:07Z"
     }
   ]
 }

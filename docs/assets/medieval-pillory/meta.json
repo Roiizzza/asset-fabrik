@@ -1,0 +1,193 @@
+{
+  "id": "medieval-pillory",
+  "name": "Medieval Pillory",
+  "category": "props",
+  "style": "low-poly stylized",
+  "description": "Ein hölzerner Pranger auf einem Steinfundament mit beweglichen Klappen für Kopf und Hände, typisch für mittelalterliche Marktplätze.",
+  "tags": [
+    "medieval",
+    "punishment",
+    "stocks",
+    "wood",
+    "stone"
+  ],
+  "size_m": [
+    1.2,
+    0.8,
+    2.4
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#B8956E",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood planks texture, vertical grain, rough sawn surface, subtle knots, top-down view"
+    },
+    {
+      "name": "stone",
+      "color": "#A8ADB0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval cobblestone texture, irregular shapes, moss in crevices, top-down view"
+    },
+    {
+      "name": "iron",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, hammered finish, subtle rust spots, top-down view"
+    }
+  ],
+  "created": "2026-12-16T15:01:18Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9016,
+  "dims": [
+    1.497,
+    1.668,
+    2.4
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedrigpolylanger Holzpranger mit Pfosten, Plattformen und Eisenbändern, der jedoch auf einzelnen grauen Füßen statt auf einem breiten steinernen Sockel steht.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein geschlossener steinerner Wachturm mit Holzrahmen und Zinnen statt eines offenen hölzernen Prangers auf Steinfundament.",
+      "geometry_problems": [
+        "Entferne die geschlossenen Steinwandfüllungen zwischen den vier Holzpfosten und modelliere stattdessen eine offene Holzkonstruktion mit diagonalen X-Streben in der unteren Hälfte.",
+        "Ersetze die oberste Konstruktion mit Zinnen durch eine flache, quadratische Holzplattform aus Dielen, die leicht über die Pfosten hinausragt.",
+        "Ersetze den kegelförmigen Sockel durch einen breiten, flachen Steinblock aus mehreren Quaderblöcken mit einer Höhe von ca. 20% der Gesamthöhe.",
+        "Füge oben rechts am vorderen Holzpfosten eine hängende Eisenkette mit Gliedern hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedrigpolylanger Holzpranger mit Pfosten, Plattformen und Eisenbändern, der jedoch auf einzelnen grauen Füßen statt auf einem breiten steinernen Sockel steht.",
+      "geometry_problems": [
+        "Sockel: Ersetze die einzelnen grauen Füße unter den vier Pfosten durch einen durchgehenden, breiten, flachen Stein-Sockel (ca. 20 % der Gesamthöhe, aus mehreren Blöcken), auf dem das Holzgestell steht.",
+        "Diagonalstreben: Verschiebe die X-förmigen Diagonalstreben tiefer in die untere Hälfte zwischen den Pfosten, damit sie wie in der Referenz im unteren Bereich sitzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell zeigt eine völlig andere Konstruktion mit zwei ungleichen Sockeln und einer horizontalen Stange mit Hängematerial statt eines mittelalterlichen Prangers mit vier Pfosten und Stein-Sockel.",
+      "geometry_problems": [
+        "Sockel: Ersetze die beiden ungleichen Sockel (rund und quadratisch) durch einen einzelnen breiten, flachen Stein-Sockel aus mehreren Blöcken, ca. 0,48 m hoch und 1,2 x 0,8 m groß.",
+        "Pfosten: Füge 4 senkrechte, quaderförmige Holzpfosten an den Ecken des Sockels hinzu, die bis zur Oberplatte reichen.",
+        "Oberplatte: Setze eine quadratische Holz-Oberplatte aus Dielen oben auf die 4 Pfosten, leicht überstehend.",
+        "Querstange und Streben: Entferne die horizontale Stange mit Hängematerial und füge eine Mittelplattform sowie X-förmige Diagonalstreben in der unteren Hälfte zwischen den Pfosten hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hölzerner Rahmen mit zwei Pfosten und gebogener Oberstrebe ohne steinernen Sockel, der nicht wie ein mittelalterlicher Pranger aussieht.",
+      "geometry_problems": [
+        "Sockel: Füge einen steinernen Sockel aus mehreren Blöcken unter das Modell hinzu, ca. 0,48 m hoch und breiter als das Holzgestell, flach und quaderförmig.",
+        "Pfosten: Ersetze die vorhandene Ständerkonstruktion durch vier vertikale Holzkantpfosten an den Ecken, die vom Sockel bis zur Oberplatte reichen.",
+        "Plattformen und Streben: Füge eine quadratische Holz-Oberplatte und eine Mittelplattform ein sowie X-förmige Diagonalstreben in der unteren Hälfte zwischen den Pfosten.",
+        "Befestigungen: Bringe flache Eisenbänder mit Nieten an allen Holzknoten an und füge eine Gliederkette oben rechts am Pfosten hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedriger, kompakter hölzerner Rahmen ohne steinernen Sockel, ohne Ketten und ohne Eisenbänder, der eher wie ein kleiner Tisch als wie ein mittelalterlicher Pranger wirkt.",
+      "geometry_problems": [
+        "Sockel fehlt komplett: Füge einen steinernen, quaderförmigen Sockel aus mehreren Blöcken unter das Holzgestell hinzu, ca. 0.48 m hoch (20 % der 2.4 m Gesamthöhe) und breit.",
+        "Diagonalstreben fehlen: Füge X-förmige Holzstreben in der unteren Hälfte zwischen den vier vertikalen Pfosten hinzu.",
+        "Eisenbänder fehlen: Füge flache Eisenbänder mit Nieten an allen Holzknoten zwischen Pfosten und Platten hinzu.",
+        "Kette fehlt: Hänge eine Gliederkette aus Eisen oben rechts an einem der vertikalen Pfosten auf."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1123252,
+    "model.fbx": 1821244
+  }
+}

@@ -43,6 +43,6 @@
   "trellis_prompt": "medieval torsion catapult mangonel wood rope iron low-poly",
   "build_notes": "Base frame is 4 long boxes (2 side, 2 cross) + 4 wheel cylinders. Axle is a cylinder through wheels. Torsion bundle is 4 thick cylinders bound by torus rings. Throwing arm is a long box. Arm pivot is a horizontal cylinder through frame uprights. Winch drum is a cylinder with box handles. Ratchet pawl is a small box. Trigger catch is a box + cylinder. Projectile bucket is a scaled box on arm tip. Stone projectile is a low-poly icosphere. Rope is a cylinder from winch to arm. Support braces are angled boxes.",
   "created": "2026-12-16T13:07:49Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
