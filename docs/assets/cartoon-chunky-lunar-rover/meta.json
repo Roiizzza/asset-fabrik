@@ -1,0 +1,196 @@
+{
+  "id": "cartoon-chunky-lunar-rover",
+  "name": "Cartoon Chunky Lunar Rover",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein niedlicher, klobiger Mondrover mit sechs Rädern, Solarpanel, Greifarm und Probenkasten im Cartoon-Look.",
+  "tags": [
+    "lunar-rover",
+    "space-vehicle",
+    "six-wheeled",
+    "solar-panel",
+    "cartoon"
+  ],
+  "size_m": [
+    3.0,
+    2.0,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "white_paint",
+      "color": "#F5F5F5",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean white painted metal texture, slight orange peel effect, cartoon flat shading, top-down"
+    },
+    {
+      "name": "gold_foil",
+      "color": "#C9A227",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable crinkled gold foil insulation texture, reflective, spacecraft thermal blanket, top-down"
+    },
+    {
+      "name": "dark_tread",
+      "color": "#2B2B2B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable chunky tire tread pattern, deep grooves, rubbery matte black, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:21:13Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13450,
+  "dims": [
+    1.898,
+    2.43,
+    1.8
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klobiger Rover mit vier Rädern und Solarmodul, aber die Karosserie ist zu flach und breit, die Naben sind goldfarben statt weiss und mehrere Kleinteile fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger Rover mit vier Rädern und Solarmodul, aber die Karosserie ist zu flach und breit, die Naben sind goldfarben statt weiss und mehrere Kleinteile fehlen.",
+      "geometry_problems": [
+        "Karosserie: Zu flach und breit, muss höher und würfelförmiger werden (ca. 0.5 m höher, 0.4 m schmaler, vertikal strecken).",
+        "Heckbox: Zwei fehlende Verbindungs-Schläuche zwischen Dach und Heckbox hinzufügen (graue Rohre, ca. 0.1 m Durchmesser).",
+        "Frontplatte: Zwei senkrechte Lüftungsschlitze an der Frontplatte unten hinzufügen (je ca. 0.1 m breit, 0.3 m hoch).",
+        "Seitliche Türplatte: Fehlende seitliche Türplatte an der Karosserie hinzufügen (flache Platte, ca. 0.2 m x 0.3 m)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger Rover mit stark übergroßen Rädern, fehlenden Fenstern und goldenen statt weißen Naben, der nur entfernt an die Referenz erinnert.",
+      "geometry_problems": [
+        "Räder: Durchmesser der Reifen stark reduzieren und Naben auf white_paint (weiß) ändern, aktuell goldfarben und überproportional groß im Verhältnis zur Karosserie.",
+        "Karosserie: Form auf würfelförmig mit abgerundeten Kanten bringen und Höhe verringern, aktuell zu hoch und unregelmäßig.",
+        "Fenster: Drei dunkle Scheiben (vorne links, seitlich links/rechts) an der Karosserie hinzufügen, aktuell komplett fehlend.",
+        "Heckbox: Zwei graue Verbindungsschläuche zwischen Dach und Heckbox hinzufügen, aktuell nicht vorhanden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher, grauer Mondrover mit vier Rädern und Solarpaneel, der die klobige Cartoon-Silhouette und die Details der Referenz nicht erreicht.",
+      "geometry_problems": [
+        "Karosserie: Zu flach und langgestreckt statt würfelförmig und klobig; auf Referenzproportionen (ca. 1:1:1.5) bringen und um ca. 0.4 m in der Höhe vergrößern.",
+        "Räder: Zu klein und nicht übergroß wie in der Referenz; Reifendurchmesser um ca. 0.3 m vergrößern und an den vier Ecken der Karosserie platzieren.",
+        "Frontplatte: Fehlende flache Frontplatte mit zwei senkrechten Lüftungsschlitzen vorne unten hinzufügen.",
+        "Fenster: Drei dunkle Fenster (vorne links, seitlich links und rechts) in die Karosserie einsetzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober, offener Rahmen mit vier kleinen Rädern, der dem klobigen Lunar Rover nur entfernt ähnelt und viele Details sowie korrekte Materialien vermissen lässt.",
+      "geometry_problems": [
+        "Räder: Vergrößern auf ca. 0.6 m Durchmesser und an die vier Ecken der Karosserie versetzen, aktuell zu klein und unter dem Körper platziert.",
+        "Karosserie: Als geschlossenen weißen Quader mit abgerundeten Kanten modellieren (ca. 1.5 m lang, 1 m breit, 1 m hoch), aktuell offener Rahmen ohne geschlossene Seiten.",
+        "Heckbox: Rechts hinten am Heck ansetzen statt mittig, als goldener Quader mit weißem Deckel ausführen, aktuell weißer Block mittig hinten.",
+        "Dach: Rechteckiges Solarmodul mit Gitter auf weißen Halterungen auf dem Dach platzieren, aktuell fehlend oder als offener Rahmen ausgeführt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, klobiger Rover mit sechs Rädern und zylindrischem Dachaufsatz statt des referenzkonformen vierrädrigen Designs mit goldener Heckbox.",
+      "geometry_problems": [
+        "Radanzahl: Entferne die beiden zusätzlichen Räder pro Seite, sodass nur noch vier Räder an den Ecken verbleiben (Referenz: vier Räder).",
+        "Heckbox: Füge rechts hinten einen goldenen Quader mit weissem Deckel an der Karosserie an.",
+        "Dach: Ersetze den zylindrischen Aufsatz durch eine flache weisse Platte und montiere das rechteckige Solarmodul darauf.",
+        "Reifen: Modelliere die vier Räder als übergrosse Reifen mit tiefem Profil und weissen Naben an den Ecken."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1186916,
+    "model.fbx": 2302028
+  }
+}

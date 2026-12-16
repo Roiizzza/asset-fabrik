@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T16:23:22Z",
-  "count": 148,
+  "generated": "2026-12-16T16:32:25Z",
+  "count": 150,
   "categories": {
     "containers": 15,
+    "vehicles": 14,
     "architecture": 14,
     "characters-accessories": 13,
-    "vehicles": 13,
+    "nature": 13,
     "food": 13,
     "decoration": 12,
     "props": 12,
     "furniture": 12,
     "tools": 12,
-    "nature": 12,
     "sci-fi": 10,
     "weapons": 10
   },
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-lunar-rover",
+      "name": "Cartoon Chunky Lunar Rover",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein niedlicher, klobiger Mondrover mit sechs Rädern, Solarpanel, Greifarm und Probenkasten im Cartoon-Look.",
+      "tags": [
+        "lunar-rover",
+        "space-vehicle",
+        "six-wheeled",
+        "solar-panel",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.898,
+        2.43,
+        1.8
+      ],
+      "created": "2026-12-16T16:21:13Z",
+      "method": "trellis",
+      "materials": [
+        "white_paint",
+        "gold_foil",
+        "dark_tread"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-lunar-rover/model.glb",
+        "preview": "assets/cartoon-chunky-lunar-rover/preview.webp",
+        "fbx": "assets/cartoon-chunky-lunar-rover/model.fbx",
+        "concept": "assets/cartoon-chunky-lunar-rover/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1186916,
+        "model.fbx": 2302028
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger Rover mit vier Rädern und Solarmodul, aber die Karosserie ist zu flach und breit, die Naben sind goldfarben statt weiss und mehrere Kleinteile fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "hand-painted-fantasy-rune-pendant",
       "name": "Hand-Painted Fantasy Rune Pendant",
@@ -72,6 +129,62 @@
           "teile": 6,
           "proportionen": 6,
           "details": 3
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "fantasy-stone-cairn",
+      "name": "Fantasy Stone Cairn",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein handbemalter Steinhaufen (Cairn) als Wegmarkierung, aus unregelmäßig gestapelten Felsblöcken mit Moosbewuchs.",
+      "tags": [
+        "cairn",
+        "landmark",
+        "stacked-stones",
+        "moss",
+        "trail-marker"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.251,
+        2.211,
+        1.8
+      ],
+      "created": "2026-12-16T16:16:10Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_stone",
+        "green_moss"
+      ],
+      "files": {
+        "glb": "assets/fantasy-stone-cairn/model.glb",
+        "preview": "assets/fantasy-stone-cairn/preview.webp",
+        "fbx": "assets/fantasy-stone-cairn/model.fbx",
+        "concept": "assets/fantasy-stone-cairn/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1174780,
+        "model.fbx": 2191228
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein zu regelmäßig gestapelter, quaderförmiger Steinhaufen mit kaum sichtbarem Moos und nicht handbemalter Steinoptik.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
         },
         "draft": false
       }

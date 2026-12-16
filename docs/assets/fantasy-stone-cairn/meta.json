@@ -1,0 +1,188 @@
+{
+  "id": "fantasy-stone-cairn",
+  "name": "Fantasy Stone Cairn",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein handbemalter Steinhaufen (Cairn) als Wegmarkierung, aus unregelmäßig gestapelten Felsblöcken mit Moosbewuchs.",
+  "tags": [
+    "cairn",
+    "landmark",
+    "stacked-stones",
+    "moss",
+    "trail-marker"
+  ],
+  "size_m": [
+    1.0,
+    1.0,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#B0A898",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stylized stone texture, flat colors, visible brush strokes, grey-brown tones, top-down"
+    },
+    {
+      "name": "green_moss",
+      "color": "#80A040",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted moss texture, clumpy tufts, vibrant green and yellow-green patches, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:16:10Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9283,
+  "dims": [
+    3.251,
+    2.211,
+    1.8
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein zu regelmäßig gestapelter, quaderförmiger Steinhaufen mit kaum sichtbarem Moos und nicht handbemalter Steinoptik.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blockiger Steinhaufen auf runder Platte mit zu regelmäßigen Schichten und kaum Moos, der nur grob an den Fantasy Cairn erinnert.",
+      "geometry_problems": [
+        "Basis: Runde Grundplatte entfernen und durch 8-10 unregelmäßige Felsblöcke im Kreis ersetzen, Breite ca. 1.0 m.",
+        "Schichten: Gestapelte rechteckige Platten durch unregelmäßige, stufenweise verjüngte Felsblöcke ersetzen, Gesamthöhe ca. 1.8 m.",
+        "Spitze: Oben flachen unregelmäßigen Deckstein statt stumpfer Platte setzen.",
+        "Moos: Moosflecken auf allen Oberseiten und Fugen hinzufügen, aktuell kaum sichtbar."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein paar grobe Felsblöcke auf einer runden Moosplatte statt eines pyramidenförmigen, mehrschichtigen Steinhaufens.",
+      "geometry_problems": [
+        "Basis: Runde Moosplatte entfernen und durch 8–10 unregelmäßige Basissteine rundum ersetzen, quadratischer Grundriss ca. 1.0 x 1.0 m.",
+        "Schichten: Nur 3–4 große Blöcke vorhanden; 4 stufenförmige Schichten mit ca. 20 Blöcken aufbauen, nach oben verjüngend auf 1.8 m Höhe.",
+        "Spitze: Oberer Block zu groß und klobig; durch flachen unregelmäßigen Deckstein ca. 0.3 m breit ersetzen.",
+        "Seitliche Steine: Fehlende Steine in Schicht 2 und 3 hinzufügen, damit von allen vier Seiten eine Pyramide sichtbar ist."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein kurzer, zylindrischer Steinturm auf einer platten Basis statt eines pyramidenförmigen, stufenförmigen Fantasy Stone Cairn.",
+      "geometry_problems": [
+        "Silhouette umformen: Ersetzen Sie den zylindrischen Aufsatz auf der Platte durch einen pyramidenförmigen, stufenförmigen Steinhaufen mit ca. 1,0 m Breite und 1,8 m Höhe.",
+        "Einzelne Schichten erstellen: Bauen Sie 4-5 abnehmende Lagen unregelmäßiger Steinblöcke auf (Basis 8-10 Steine, dann 6, 4-5, 2-3, Spitze 1) statt des massiven Zylinders.",
+        "Basisplatte entfernen: Entfernen Sie die platte, flache Sockelplatte unter dem Turm, da sie in der Referenz nicht vorkommt.",
+        "Spitze hinzufügen: Setzen Sie einen einzelnen, flachen unregelmäßigen Deckstein auf die oberste Schicht des Cairn."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu breiter und zu kurzer Steinhaufen aus glatten, runden Steinplatten statt unregelmäßiger Felsblöcke mit unpassender, nicht handbemalter Textur.",
+      "geometry_problems": [
+        "Basis: Ersetze den durchgehenden runden Sockel durch 8–10 unregelmäßige, getrennt stehende Quaderblöcke mit runden Kanten, Breite ca. 1.0 m.",
+        "Gesamthöhe: Erhöhe die Höhe auf ca. 1.6 m und forme den Haufen stufenförmiger und schlanker (Verhältnis 1:1.6).",
+        "Schichten: Teile die glatten Steinringe in einzelne, unregelmäßig versetzte Blöcke pro Schicht auf (6, 4–5, 2–3 Blöcke).",
+        "Spitze: Setze oben einen einzelnen, flachen unregelmäßigen Deckstein statt der aktuellen flachen Platte."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein zu regelmäßig gestapelter, quaderförmiger Steinhaufen mit kaum sichtbarem Moos und nicht handbemalter Steinoptik.",
+      "geometry_problems": [
+        "Alle Steinblöcke: Ersetze die zu regelmäßigen Quader durch unregelmäßige Felsformen ohne glatte Kanten; Basissteine ca. 0.25 m groß, obere Steine kleiner.",
+        "Moos: Füge klumpende Moosflecken von ca. 0.05–0.1 m auf alle Oberseiten und Fugen zwischen den Schichten hinzu.",
+        "Stufen: Mache die Schichten unregelmäßiger in Höhe und Breite und versetze sie stärker; untere Schicht ca. 1.0 m breit, obere um je 0.15 m pro Seite verkleinert."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1174780,
+    "model.fbx": 2191228
+  }
+}
