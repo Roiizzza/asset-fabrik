@@ -44,6 +44,6 @@
   "trellis_prompt": "rusty post-apocalyptic deployable energy shield generator with glowing emitte",
   "build_notes": "The base is a flat box with three angled cylinder legs attached at the corners. A tall central cylinder forms the reactor core. Four rectangular emitter housings (boxes) are hinged to the core sides with thin cylinder axles. Conical antenna tops sit on the core. Thick torus cables run from core to emitters. Small box control panels and cylinder status lights detail the core.",
   "created": "2026-12-16T11:24:34Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }

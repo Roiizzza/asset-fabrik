@@ -45,6 +45,6 @@
   "trellis_prompt": "cute pastel tea trolley with porcelain teapot cups pastel painted wood",
   "build_notes": "Chassis is a long box. Four wheels: each a thin cylinder axle + torus tire + 6 thin box spokes. Vertical corner posts (cylinders) connect chassis to top shelf box. Curved handle: two vertical cylinders + one bent top cylinder (approximated by 3 boxes). Top shelf holds: teapot (box body + cylinder spout + cone lid + torus handle), two cups (cylinders + torus handles), sugar bowl (cylinder + box lid). Glass dome: flattened sphere (transparent). Bottom shelf: flat box cake.",
   "created": "2026-12-16T11:24:34Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
