@@ -1,0 +1,196 @@
+{
+  "id": "cartoon-chunky-vanity-table",
+  "name": "Cartoon Chunky Vanity Table",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Schminktisch mit ovalem Spiegel, drei Schubladen, gedrechselten Beinen und passendem Hocker im Chunky-Stil.",
+  "tags": [
+    "furniture",
+    "vanity",
+    "table",
+    "mirror",
+    "cartoon",
+    "chunky"
+  ],
+  "size_m": [
+    1.0,
+    0.5,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#C7CEEA",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized painted wood grain texture top-down"
+    },
+    {
+      "name": "mirrorglass",
+      "color": "#A8A8A8",
+      "roughness": 0,
+      "metallic": 0.9
+    },
+    {
+      "name": "hardware",
+      "color": "#F5CBA7",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable shiny brass hardware texture top-down"
+    }
+  ],
+  "created": "2026-12-16T21:49:43Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7462,
+  "dims": [
+    1.361,
+    0.487,
+    1.6
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein einfarbiger brauner Schminktisch mit Hocker, der die pastelligen Farben, die chunky Proportionen und die spezifischen Details der Referenz nicht aufweist.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbiger brauner Schminktisch mit Hocker, der die pastelligen Farben, die chunky Proportionen und die spezifischen Details der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Tischplatte: Rechteckige Platte mit abgerundeten Ecken herstellen statt aktueller ovaler Form, Breite ca. 1.0 m, Tiefe ca. 0.5 m.",
+        "Tischbeine: 4 gedrechselte Zylinder mit Kugeln an den Ecken ersetzen die aktuellen geschwungenen filigranen Beine, Höhe ca. 0.7 m, Durchmesser erhöhen.",
+        "Schubladen: Dritte Schublade hinzufügen und auf jede der 3 Schubladen einen runden Griffknopf (Ø ca. 0.05 m) mittig setzen.",
+        "Spiegelfuß: Zwei Keil-Prismen seitlich unter dem Spiegelrahmen hinzufügen, damit der Spiegel nicht schwebt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner Schminktisch ohne Hocker mit zu dünnen Beinen und fehlenden Pastell-Details, der nicht dem chunky Cartoon-Stil entspricht.",
+      "geometry_problems": [
+        "Hocker fehlt komplett; füge einen flachen Zylinder-Sitz mit 4 Beinen unten rechts hinzu, ca. 0.4m breit und 0.45m hoch.",
+        "Tischbeine sind zu dünn und spitz; ersetze sie durch 4 gedrechselte chunky Säulen mit Kugeln, ca. 0.1m Durchmesser, an den Ecken.",
+        "Spiegelrahmen ist zu dünn; mache ihn zu einem dicken Torus-Oval mit ca. 0.15m Rahmenstärke, oben zentral.",
+        "Schubladenknöpfe fehlen; füge auf jede der 3 Schubladen eine kleine runde Kugel als Griff mittig hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein graues Low-Poly-Modell eines Schminktischs mit rechteckigem statt ovalem Spiegel, fehlendem Hocker und nicht erkennbaren Schubladen.",
+      "geometry_problems": [
+        "Spiegel: Rechteckige Form in ein dickes Oval (Torus) mit flachem Ovalglas ändern, oben zentral platzieren.",
+        "Hocker: Fehlenden separaten Hocker mit flachem Zylindersitz und 4 Beinen unten rechts hinzufügen.",
+        "Schubladen: Drei Schubladenfronten (links klein, mitte breit, rechts klein) mit je einem runden Griffknopf mittig am Korpus vorne anbringen.",
+        "Spiegelfuß: Aktuelle Befestigung durch 2 Keil-Prismen seitlich unter dem Rahmen ersetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, untexturierter Kommoden-Korpus mit drei Schubladen und runden Knöpfen, jedoch ohne Spiegel und Hocker.",
+      "geometry_problems": [
+        "Spiegel: Füge einen ovalen Spiegelrahmen (ca. 0.4 m breit, 0.5 m hoch) mit Spiegelglas und zwei Keil-Prismen als Fuß zentral auf der Tischplatte hinzu.",
+        "Hocker: Füge einen flachen Zylindersitz (ca. 0.4 m Durchmesser) mit vier Zylinder-Beinen (ca. 0.4 m hoch) rechts neben dem Tisch hinzu.",
+        "Schubladen: Passe die drei Schubladenfronten an (links ca. 0.2 m breit, mitte ca. 0.6 m breit, rechts ca. 0.2 m breit).",
+        "Tischbeine: Ersetze die vier glatten Zylinderbeine an den Ecken durch gedrechselte Säulen aus gestapelten Zylindern und Kugeln (Gesamthöhe ca. 0.6 m)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine graue Kommode mit drei vertikal gestapelten Schubladen, ohne Spiegel, Hocker oder Tischbeine.",
+      "geometry_problems": [
+        "Spiegel: Fehlt komplett. Füge einen ovalen Spiegelrahmen mit Spiegelglas und Spiegelfuß oberhalb der Tischplatte hinzu, zentriert.",
+        "Hocker: Fehlt komplett. Füge einen flachen Zylinder als Sitz mit 4 Zylinder-Beinen unten rechts hinzu.",
+        "Tischbeine: Fehlen oder sind falsch ausgeführt. Ersetze den massiven Sockel durch 4 gedrechselte Säulenbeine (Zylinder mit Kugeln gestapelt) an den Ecken der Tischplatte.",
+        "Schubladen: Falsch angeordnet. Die 3 Schubladen müssen nebeneinander (links klein, mitte breit, rechts klein) statt vertikal untereinander angeordnet sein."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1110512,
+    "model.fbx": 1857100
+  }
+}
