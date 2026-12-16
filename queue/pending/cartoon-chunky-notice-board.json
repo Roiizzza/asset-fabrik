@@ -43,5 +43,6 @@
   "trellis_prompt": "cartoon chunky notice board wood frame cork red push pins notes",
   "build_notes": "Outer frame is a thick box with beveled edges (achieved by scaling inner box). Cork board is a thinner box inset. Four push pins: cylinder shafts with cone tips and sphere heads. Three paper notes are thin boxes slightly rotated. Sticky note is a thin box with a different color. String is a thin torus or cylinder connecting two pins. Small eraser tray is a box at bottom center.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

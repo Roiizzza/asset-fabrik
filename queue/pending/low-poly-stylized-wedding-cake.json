@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized three tier wedding cake white fondant gold accents",
   "build_notes": "Three tier cylinders of decreasing radius stacked vertically. Thin frosting cylinders sit on top of each cake tier. Four decorative pillars are cylinders between tiers. Central support is a thin cylinder through all tiers. Topper consists of two simplified human shapes (boxes for bodies, spheres for heads, cones for dresses). Ribbon is a torus around the base tier. Small flower cones on corners.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
