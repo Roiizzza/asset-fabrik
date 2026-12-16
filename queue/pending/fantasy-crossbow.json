@@ -44,6 +44,5 @@
   "trellis_prompt": "low-poly hand-painted fantasy crossbow, wood stock, steel limbs, leather grip",
   "build_notes": "The stock is a long box primitive tapering at the rear. The prod (bow) is two long, curved box primitives (simulated by bent boxes or angled boxes) attached to a central stirrup box. The trigger mechanism is a small box assembly under the stock. A sight bridge is two thin boxes forming a V-shape. The bowstring is implied by a thin scaled cylinder between prod tips. A quiver mount is a box on the side holding three bolt primitives (cylinders with cone tips). The grip is a cylinder with leather material.",
   "created": "2026-12-16T15:47:34Z",
-  "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 10 Versuchen kein Ergebnis: 200, aber kein Modell erkannt: ['artifacts']"
+  "attempts": 0
 }

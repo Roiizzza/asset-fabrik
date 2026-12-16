@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T18:49:08Z",
-  "count": 162,
+  "generated": "2026-12-16T18:52:51Z",
+  "count": 163,
   "categories": {
     "containers": 16,
+    "decoration": 15,
     "vehicles": 15,
     "architecture": 15,
-    "decoration": 14,
     "characters-accessories": 14,
     "tools": 14,
     "props": 13,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hex-wall-sconce",
+      "name": "Hex Wall Sconce",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine sechseckige Wandleuchte mit integriertem Lichtleiter-Ring und statusanzeigendem Kern. Modulares Beleuchtungselement für Korridore, Luftschleusen und Kontrollräume.",
+      "tags": [
+        "lighting",
+        "wall-mounted",
+        "modular",
+        "corridor"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.55,
+        0.09,
+        0.55
+      ],
+      "created": "2026-12-16T18:46:09Z",
+      "method": "trellis",
+      "materials": [
+        "housing_metal",
+        "diffuser",
+        "core_glow"
+      ],
+      "files": {
+        "glb": "assets/hex-wall-sconce/model.glb",
+        "preview": "assets/hex-wall-sconce/preview.webp",
+        "fbx": "assets/hex-wall-sconce/model.fbx",
+        "concept": "assets/hex-wall-sconce/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133332,
+        "model.fbx": 1914828
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine achteckige Wandleuchte mit cyanem Mittelring, aber das Gehäuse ist zu dunkel und hat zusätzliche Verstrebungsstreben statt eines sauberen Rings.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-golden-idol",
       "name": "Cartoon Chunky Golden Idol",

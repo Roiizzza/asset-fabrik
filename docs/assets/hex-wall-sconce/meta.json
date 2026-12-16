@@ -1,0 +1,192 @@
+{
+  "id": "hex-wall-sconce",
+  "name": "Hex Wall Sconce",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine sechseckige Wandleuchte mit integriertem Lichtleiter-Ring und statusanzeigendem Kern. Modulares Beleuchtungselement für Korridore, Luftschleusen und Kontrollräume.",
+  "tags": [
+    "lighting",
+    "wall-mounted",
+    "modular",
+    "corridor"
+  ],
+  "size_m": [
+    0.55,
+    0.12,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "housing_metal",
+      "color": "#A8B0B8",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed gunmetal texture with hexagonal perforations, top-down"
+    },
+    {
+      "name": "diffuser",
+      "color": "#40E0D0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted glass texture with subtle hexagonal grid lines, top-down"
+    },
+    {
+      "name": "core_glow",
+      "color": "#40E0D0",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T18:46:09Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7997,
+  "dims": [
+    0.55,
+    0.09,
+    0.55
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine achteckige Wandleuchte mit cyanem Mittelring, aber das Gehäuse ist zu dunkel und hat zusätzliche Verstrebungsstreben statt eines sauberen Rings.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine runde, orangefarbene Wandleuchte mit cyanem Zentrum statt einer achteckigen silbernen Sci-Fi-Leuchte.",
+      "geometry_problems": [
+        "Aussengehaeuse: Die Aussenkontur ist rund statt achteckig; in ein regelmässiges Achteck mit Aussenmass ca. 0.55 m umformen.",
+        "Aussengehaeuse: Fehlende abgeschraegte Kante (Fase) an Ober- und Unterkante; Fase von ca. 0.02 m hinzufuegen.",
+        "Kernscheibe: Zentrales Element ist zu klein und nicht als flache Metallscheibe erkennbar; flache silberne Scheibe hinzufuegen, leicht versenkt, Durchmesser ca. 0.25 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine achteckige Wandleuchte mit cyanem Mittelring, aber das Gehäuse ist zu dunkel und hat zusätzliche Verstrebungsstreben statt eines sauberen Rings.",
+      "geometry_problems": [
+        "housing_metal: Entferne die diagonalen Verstrebungsstreben, forme ein durchgehendes dickes achteckiges Außengehäuse und füge an Ober- und Unterkante eine leichte Abschrägung (Fase) hinzu.",
+        "core_glow: Setze die zentrale Kernscheibe leicht versenkt in die Mitte des Diffusors, statt bündig oder vorstehend.",
+        "diffuser: Modelliere den Diffusor als konzentrischen leuchtenden Ring mit Zylinder-Tiefe statt als flache Scheibe."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein rundes, kugelförmiges Objekt mit vertikalen Streben und zentraler Stange, das keinerlei Ähnlichkeit mit der achteckigen, flachen Wandleuchte hat.",
+      "geometry_problems": [
+        "Gesamtform: Ersetze die kugelförmige Form durch eine flache, achteckige Scheibe mit ca. 0.55 m Durchmesser und ca. 0.12 m Tiefe.",
+        "Aussenkontur: Ändere die runde Silhouette in ein achteckiges Außengehäuse mit abgeschrägtem Rand.",
+        "Diffusor: Ersetze die vertikalen Bänder durch einen konzentrischen, leuchtenden Cyan-Ring im Inneren des Gehäuses.",
+        "Kern: Füge eine zentrale, flache, leicht versenkte Metallkernscheibe hinzu und entferne die vertikale Stange."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu tiefer, achteckiger Metallbecher ohne leuchtenden Cyan-Ring und ohne die flache Wandleuchten-Silhouette der Referenz.",
+      "geometry_problems": [
+        "Gehäuse: Tiefe stark reduzieren von ca. 0,4 m auf 0,12 m, um die flache Scheiben-Silhouette der Referenz zu erreichen.",
+        "Diffusorring: Einen konzentrischen, cyan leuchtenden Ring im Innenbereich hinzufügen, der aktuell fehlt.",
+        "Aussenrand: Leichte Abschrägung (Fase) am oberen und unteren Aussenrand des Gehäuses anbringen.",
+        "Kernscheibe: Zentrales Element als flache, leicht versenkte Scheibe ausarbeiten statt als dunkle Vertiefung."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein zylindrisches, rohrartiges Sci-Fi-Gehäuse ohne achteckige Kontur, ohne cyanen Lichtring und mit völlig falschen Proportionen statt einer flachen Wandleuchte.",
+      "geometry_problems": [
+        "Außengehäuse: Von zylindrischer Rohrform in einen flachen achteckigen Ring ändern, Durchmesser ca. 0.55 m, Tiefe ca. 0.12 m, obere und untere Kante abgeschrägt (Fase).",
+        "Diffusorring: Einen konzentrischen cyan leuchtenden Ring innen im Gehäuse hinzufügen, leicht kleiner als der Außenring.",
+        "Kernscheibe: Eine zentrale flache Metallscheibe in der Mitte hinzufügen, leicht versenkt.",
+        "Gesamttiefe: Von einem dichten Rohr auf eine flache Wandplatte reduzieren, Tiefe auf ca. 0.12 m verringern."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1133332,
+    "model.fbx": 1914828
+  }
+}

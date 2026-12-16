@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T18:49:08Z",
-  "pending": 21,
-  "failed": 91,
-  "today": 132,
+  "updated": "2026-12-16T18:52:51Z",
+  "pending": 17,
+  "failed": 94,
+  "today": 133,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 5
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 132,
-    "trixie": 132,
-    "vera": 592,
-    "ida": 21
+    "flo": 133,
+    "trixie": 133,
+    "vera": 597,
+    "ida": 17
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 17,
-      "pending": 4
+      "assets": 18,
+      "pending": 0
     }
   ],
-  "total": 162,
+  "total": 163,
   "recent": [
+    {
+      "id": "hex-wall-sconce",
+      "name": "Hex Wall Sconce",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T18:46:09Z"
+    },
     {
       "id": "cartoon-chunky-golden-idol",
       "name": "Cartoon Chunky Golden Idol",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T17:19:02Z"
-    },
-    {
-      "id": "medieval-iron-cauldron",
-      "name": "Medieval Iron Cauldron",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T17:11:34Z"
     }
   ]
 }
