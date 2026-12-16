@@ -1,0 +1,193 @@
+{
+  "id": "low-poly-stylized-windmill",
+  "name": "Low-Poly Stylized Windmill",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein kleiner, vierflügeliger Holländerwindmühle mit konischem Turm, einer kastenförmigen Haube, die sich drehen kann, und vier rechteckigen Flügeln aus einem Rahmen mit Segeltuch. Eine Luke und Fenster unterbrechen die Turmwand.",
+  "tags": [
+    "windmill",
+    "mill",
+    "building",
+    "low-poly",
+    "rural"
+  ],
+  "size_m": [
+    4.0,
+    4.0,
+    7.0
+  ],
+  "materials": [
+    {
+      "name": "stone_base",
+      "color": "#8c949a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable low-poly stone block texture, flat shaded facets, top-down"
+    },
+    {
+      "name": "wood_structure",
+      "color": "#d2b48c",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood plank texture, horizontal bands, top-down"
+    },
+    {
+      "name": "thatch_roof",
+      "color": "#f0e68c",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thatch straw roof texture, layered clusters, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:01:16Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9147,
+  "dims": [
+    3.265,
+    5.721,
+    7.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine erkennbare Low-Poly-Windmühle mit kegelförmigem Turm und vier Flügeln, aber das Dach ist zu flach und braun statt strohgelb, und die Proportionen wirken stämmiger als in der Referenz.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine erkennbare Low-Poly-Windmühle mit klobigen Flügeln, zu kurzem Turm und fehlenden Kleindetails wie Gitterstreben und Dachkranz.",
+      "geometry_problems": [
+        "Flügel: Zu massive Platten statt dünner Gitter-Rahmen; Flügelrahmen auf ca. 0,15 m Dicke reduzieren und Diagonalstreben als Gitter hinzufügen.",
+        "Turm: Zu kurz und zu breit im Verhältnis; auf Breite:Höhe ca. 1:2,5 bringen, Turmhöhe um ca. 1,0 m erhöhen.",
+        "Dachkranz: Fehlender Holzgürtel unter dem Strohdach; dünnen Holzring mit ca. 0,1 m Höhe und passendem Überstand hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine erkennbare Low-Poly-Windmühle mit kegelförmigem Turm und vier Flügeln, aber das Dach ist zu flach und braun statt strohgelb, und die Proportionen wirken stämmiger als in der Referenz.",
+      "geometry_problems": [
+        "Turm (stone_base): Höhe um ca. 0.6 m erhöhen und Basis-Durchmesser um ca. 0.3 m verringern, um das Referenz-Verhältnis von 1:2.5 zu erreichen.",
+        "Dach (thatch_roof): Kegelhöhe um ca. 0.4 m erhöhen und spitzer ausformen, damit es wie ein Strohkegel und nicht wie ein flacher Hut wirkt.",
+        "Flügel (wood_structure): Flügel-Länge um ca. 0.4 m und Breite um ca. 0.2 m reduzieren, um die überproportionale Größe im Verhältnis zum Turm zu korrigieren.",
+        "Flügel (wood_structure): Als offene Gitter-Rahmen mit dünnen Streben statt als feste Segelplatten ausführen, um die Referenz-Gitterstruktur zu treffen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkelbraune, lattenartige Windmühle mit fehlender Tür und fehlendem Fenster sowie falschen Materialfarben.",
+      "geometry_problems": [
+        "Tür: Rechteckige Türöffnung unten mittig an der Turmvorderseite hinzufügen, ca. 1,0 m breit und 2,0 m hoch.",
+        "Fenster: Kleine rechteckige Fensteröffnung seitlich am Turm hinzufügen, ca. 0,5 m breit und 0,5 m hoch.",
+        "Turm: Lattenartige Gitteroberfläche durch glatte oktogonale Steinblock-Flächen mit sichtbaren Fugen ersetzen, Breite unten ca. 4,0 m, oben ca. 2,0 m.",
+        "Flügel: Gitterförmige Flügel in vier rechteckige Rahmenflügel mit ausgefüllter Segeltuch-Fläche umarbeiten, diagonal als Kreuz angeordnet."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkelbraune Windmühle mit strohfarbenem Dach und massiven Flügeln auf einer Felsenbasis, die der grauen Stein-Referenz nicht entspricht.",
+      "geometry_problems": [
+        "Ersetze die vier massiven dunkelbraunen Flügel durch helle Gitterflügel (#d2b48c) als diagonales Kreuz mit Streben und Segeltuch, Gesamtspannweite ca. 3.5 m.",
+        "Füge am Turm eine rechteckige Tür unten mittig vorne und ein kleines rechteckiges Fenster seitlich hinzu.",
+        "Füge unter dem Strohdach einen dünnen Holzgürtel (wood_structure) als Kranz hinzu.",
+        "Ersetze den dunkelbraunen Turm durch einen grauen oktogonalen Kegelstumpf (stone_base), unten ca. 4 m breit, oben schmaler, Höhe ca. 5 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kurzer, breiter Turm mit mehrstufigem Holzdach statt Strohkegel und Holzflügeln ohne Gitter, der nicht an die Referenz erinnert.",
+      "geometry_problems": [
+        "Turm: Der obere Turmteil ist braun und gestuft statt ein durchgängiger grauer oktogonaler Kegelstumpf aus Stein; den Turm als grauen Stein-Kegelstumpf neu modellieren, Gesamthöhe ca. 5.5 m, Unterbreite 4.0 m, Oberbreite 2.0 m.",
+        "Dach: Das mehrstufige Holzdach durch einen strohgelben Kegel ersetzen, der leicht über den Turm übersteht, Dachhöhe ca. 1.0 m.",
+        "Flügel: Die massiven Holzbalken durch vier Gitterflügel mit Segeltuch-Textur ersetzen, als diagonales Kreuz angeordnet, Flügelspannweite ca. 3.5 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1147836,
+    "model.fbx": 1906604
+  }
+}

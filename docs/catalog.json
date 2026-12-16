@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T07:20:15Z",
-  "count": 110,
+  "generated": "2026-12-16T07:22:41Z",
+  "count": 111,
   "categories": {
+    "architecture": 11,
     "characters-accessories": 10,
     "food": 10,
     "tools": 10,
     "props": 10,
     "nature": 10,
-    "architecture": 10,
     "vehicles": 10,
     "containers": 9,
     "furniture": 9,
@@ -182,6 +182,62 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-windmill",
+      "name": "Low-Poly Stylized Windmill",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein kleiner, vierflügeliger Holländerwindmühle mit konischem Turm, einer kastenförmigen Haube, die sich drehen kann, und vier rechteckigen Flügeln aus einem Rahmen mit Segeltuch. Eine Luke und Fenster unterbrechen die Turmwand.",
+      "tags": [
+        "windmill",
+        "mill",
+        "building",
+        "low-poly",
+        "rural"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.265,
+        5.721,
+        7.0
+      ],
+      "created": "2026-12-16T07:01:16Z",
+      "method": "trellis",
+      "materials": [
+        "stone_base",
+        "wood_structure",
+        "thatch_roof"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-windmill/model.glb",
+        "preview": "assets/low-poly-stylized-windmill/preview.webp",
+        "fbx": "assets/low-poly-stylized-windmill/model.fbx",
+        "concept": "assets/low-poly-stylized-windmill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147836,
+        "model.fbx": 1906604
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine erkennbare Low-Poly-Windmühle mit kegelförmigem Turm und vier Flügeln, aber das Dach ist zu flach und braun statt strohgelb, und die Proportionen wirken stämmiger als in der Referenz.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
       }
     },
     {

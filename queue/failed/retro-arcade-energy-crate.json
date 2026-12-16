@@ -44,6 +44,6 @@
   "trellis_prompt": "retro arcade energy crate glowing cyan core hazard stripes wireframe",
   "build_notes": "Outer frame consists of 12 thick boxes forming cube edges. 8 corner protectors are cylinders. Energy core is a glowing cylinder in center. Two handle loops are tori on top edges. Vent grilles are boxes with cylindrical holes (boolean or modeled as separate bars). Hazard stripes are thin boxes on corner protectors. Energy rings are two tori around core. Base plate is a thin box.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade cocktail table cabinet horizontal screen dual controls chrome tr",
   "build_notes": "A large flat box forms the main table body. A thinner box on top, inset, represents the screen bezel glass. A flat cylinder or flattened sphere on each front corner forms the player start buttons. Two box clusters on left and right front edges hold the joystick bases (box) and tops (sphere). Six small cylinders per side are the action buttons. A horizontal box on the front center is the coin door. A long thin box along the bottom front edge is the speaker grille. Four short cylinders at the bottom corners are the levelers/feet.",
   "created": "2026-12-16T06:32:24Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

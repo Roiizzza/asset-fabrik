@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T07:20:15Z",
-  "pending": 17,
-  "failed": 46,
-  "today": 80,
+  "updated": "2026-12-16T07:22:41Z",
+  "pending": 15,
+  "failed": 47,
+  "today": 81,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 80,
-    "trixie": 80,
-    "vera": 361,
-    "ida": 17
+    "flo": 81,
+    "trixie": 81,
+    "vera": 366,
+    "ida": 15
   },
-  "total": 110,
+  "total": 111,
   "recent": [
     {
       "id": "post-apocalyptic-scrap-gas-mask",
@@ -36,6 +36,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T07:02:36Z"
+    },
+    {
+      "id": "low-poly-stylized-windmill",
+      "name": "Low-Poly Stylized Windmill",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T07:01:16Z"
     },
     {
       "id": "sci-fi-hard-surface-sentry-turret",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:42:56Z"
-    },
-    {
-      "id": "fantasy-runestone",
-      "name": "Fantasy Runestone",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:42:40Z"
     }
   ]
 }
