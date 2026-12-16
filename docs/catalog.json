@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T01:02:11Z",
-  "count": 116,
+  "generated": "2026-12-16T01:06:25Z",
+  "count": 117,
   "categories": {
     "architecture": 11,
+    "vehicles": 11,
     "furniture": 11,
     "tools": 10,
-    "vehicles": 10,
     "food": 10,
     "containers": 10,
     "props": 10,
@@ -69,6 +69,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-siege-mantlet",
+      "name": "Medieval Siege Mantlet",
+      "category": "vehicles",
+      "style": "medieval",
+      "description": "Ein mobiler Schutzschild auf Rädern mit Seilbindung, Sichtschlitz und Schiebgriff, gebaut aus Brettern und Eisenbeschlägen.",
+      "tags": [
+        "siege",
+        "shield",
+        "wheels",
+        "medieval",
+        "mobile-cover"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.104,
+        1.784,
+        1.5
+      ],
+      "created": "2026-12-16T00:54:37Z",
+      "method": "trellis",
+      "materials": [
+        "rough_plank",
+        "iron_fitting",
+        "hemp_rope"
+      ],
+      "files": {
+        "glb": "assets/medieval-siege-mantlet/model.glb",
+        "preview": "assets/medieval-siege-mantlet/preview.webp",
+        "fbx": "assets/medieval-siege-mantlet/model.fbx",
+        "concept": "assets/medieval-siege-mantlet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164040,
+        "model.fbx": 2177180
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein breiter, niedriger hölzerner Wagen mit Satteldach und Seilen, der eher an eine Karre als an einen schmalen mittelalterlichen Schutzschild erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
           "details": 4
         },
         "draft": true

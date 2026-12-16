@@ -43,6 +43,6 @@
   "trellis_prompt": "low-poly post-apocalyptic rusted gas mask filter canister with hose connector",
   "build_notes": "The main body is a cylinder. Top and bottom caps are flattened cylinders with beveled rims. A threaded neck is a smaller cylinder on top. A hose barb is a tapered cylinder on the side. Two mounting clips are bent boxes on opposite sides. A rubber gasket is a thin torus inside the top cap. A label plate is a thin box on the side. Three indicator stripes are thin flattened boxes wrapped around the body.",
   "created": "2026-12-15T23:59:41Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

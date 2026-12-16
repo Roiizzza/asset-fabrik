@@ -1,0 +1,195 @@
+{
+  "id": "medieval-siege-mantlet",
+  "name": "Medieval Siege Mantlet",
+  "category": "vehicles",
+  "style": "medieval",
+  "description": "Ein mobiler Schutzschild auf Rädern mit Seilbindung, Sichtschlitz und Schiebgriff, gebaut aus Brettern und Eisenbeschlägen.",
+  "tags": [
+    "siege",
+    "shield",
+    "wheels",
+    "medieval",
+    "mobile-cover"
+  ],
+  "size_m": [
+    1.2,
+    0.6,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "rough_plank",
+      "color": "#7a7a70",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough wooden plank texture, vertical grain, knots, cracks, weathered"
+    },
+    {
+      "name": "iron_fitting",
+      "color": "#454540",
+      "roughness": 0.65,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark iron fitting texture, rivets, hammered surface"
+    },
+    {
+      "name": "hemp_rope",
+      "color": "#a8a088",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hemp rope texture, twisted fibers, natural beige-brown"
+    }
+  ],
+  "created": "2026-12-16T00:54:37Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12204,
+  "dims": [
+    1.104,
+    1.784,
+    1.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein breiter, niedriger hölzerner Wagen mit Satteldach und Seilen, der eher an eine Karre als an einen schmalen mittelalterlichen Schutzschild erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober hölzerner Kastenwagen auf Rädern mit Satteldach, dem die charakteristischen Seile, die Schießscharte und der Griff fehlen.",
+      "geometry_problems": [
+        "Hanfseile: Fehlende Seilspannung über Dach und Korpus hinzufügen, mit sichtbaren Knoten, bezogen auf Referenz.",
+        "Schießscharte: Vorne rechts viereckige Öffnung in die Frontplatte einsparen, ca. 0.3 x 0.4 m.",
+        "Räder: Vier Räder durch Holzspeichenräder ersetzen, Durchmesser auf ca. 0.5 m reduzieren, aktuelle kettenartige Form entfernen.",
+        "Griff: Horizontale Holzstange an der rechten Seite des Korpus anbringen, ca. 0.8 m lang."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell sieht aus wie ein hölzernes Fass mit Metallbändern und Seilen, nicht wie ein mittelalterlicher Belagerungsmantlet auf Rädern.",
+      "geometry_problems": [
+        "Vier Holzräder mit Speichen fehlen komplett an der Unterseite; Räder mit ca. 0.4 m Durchmesser anbringen, zwei vorne und zwei hinten.",
+        "Korpus ist zylindrisch/fassartig statt kastenartig mit Satteldach; in rechteckigen Kasten mit leicht nach oben verjüngtem Satteldach umbauen, ca. 1.2 m breit, 0.6 m tief, 1.5 m hoch.",
+        "Zwei viereckige Schießscharten an der Vorderseite fehlen; Öffnungen in die Frontplatte schneiden.",
+        "Horizontale Schiebestange/Griff an der rechten Seite fehlt; Holzgriffstange anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein runder, bauchiger Kessel oder Topf mit Henkel statt eines mobilen Schutzschilds auf Rädern.",
+      "geometry_problems": [
+        "Korpus: Von runder Topf-Form in kastenförmigen, nach oben verjüngten Schutzschild mit Satteldach ändern (ca. 1,2 m breit, 0,6 m tief, 1,5 m hoch).",
+        "Räder: Vier Holzräder mit Speichen an den Ecken hinzufügen, da im Modell keine Räder sichtbar sind.",
+        "Öffnungen: Zwei viereckige Schießscharten an der Vorderseite rechts aussparen.",
+        "Griff: Horizontale Holzstange als Schiebgriff an der rechten Seite anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das gebaute Modell ist eine offene Belagerungsmaschine mit Wurfarm und kein geschlossener Schutzschild auf Rädern.",
+      "geometry_problems": [
+        "Korpus: Geschlossener kastenartiger Korpus aus vertikalen Planken fehlt; aktuelles offenes Gerüst entfernen und durch geschlossenen Kasten (ca. 1.2 m breit, 1.5 m hoch) ersetzen.",
+        "Dach: Satteldach aus schrägen Platten fehlt; aktuellen großen Wurfarm/Katapultbalken entfernen und durch First-Dach ersetzen.",
+        "Oeffnungen: Zwei viereckige Schießscharten an der Vorderseite fehlen; in den vorderen Korpus einsetzen.",
+        "Griff: Horizontale Schiebstange an der rechten Seite fehlt; an der rechten Außenseite des Korpus anbringen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein breiter, niedriger hölzerner Wagen mit Satteldach und Seilen, der eher an eine Karre als an einen schmalen mittelalterlichen Schutzschild erinnert.",
+      "geometry_problems": [
+        "Korpus: Höhe auf ca. 1.5 m erhöhen und Breite auf ca. 1.0 m verringern, um das schmale, hohe Verhältnis der Referenz (1:1.5) zu erreichen.",
+        "Vorderseite: Runde Öffnung entfernen und zwei viereckige Schießscharten auf der rechten Vorderseite hinzufügen.",
+        "Rechte Seite: Horizontale Holzstange als Schiebgriff in Griffhöhe hinzufügen.",
+        "Dach: Aktuelle wellige Platten durch schräge Holzplatten mit sichtbarem First oben mittig ersetzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1164040,
+    "model.fbx": 2177180
+  }
+}
