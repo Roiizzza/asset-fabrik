@@ -41,6 +41,6 @@
   "trellis_prompt": "low-poly sci-fi wall terminal with screen buttons card reader",
   "build_notes": "Main housing is a deep box with beveled front edge. Screen face is an inset box with emissive plane. Keyboard area is a grid of 16 small cube buttons. Card reader is a thin horizontal box with glowing slot. Top status bar uses three thin cylinder lights. Side vents are arrays of thin box slats. Mounting bracket is a flat L-shaped box behind unit. Antenna is a thin cylinder on top corner.",
   "created": "2026-12-16T01:13:32Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
