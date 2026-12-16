@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T05:59:53Z",
-  "count": 90,
+  "generated": "2026-12-16T06:00:02Z",
+  "count": 92,
   "categories": {
+    "architecture": 9,
     "tools": 9,
+    "vehicles": 9,
     "furniture": 9,
     "nature": 9,
     "props": 8,
-    "vehicles": 8,
     "containers": 8,
     "food": 8,
-    "architecture": 8,
     "decoration": 7,
     "sci-fi": 6,
     "weapons": 5,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-stone-well",
+      "name": "Medieval Stone Well",
+      "category": "architecture",
+      "style": "medieval",
+      "description": "Ein runder Steinbrunnen mit Mauerring, Holzdeckel, Kurbelwinde und Holzeimer.",
+      "tags": [
+        "well",
+        "medieval",
+        "stone",
+        "wood",
+        "architecture"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.995,
+        1.991,
+        2.0
+      ],
+      "created": "2026-12-16T05:59:23Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "wood",
+        "metal_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-well/model.glb",
+        "preview": "assets/medieval-stone-well/preview.webp",
+        "fbx": "assets/medieval-stone-well/model.fbx",
+        "concept": "assets/medieval-stone-well/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1141212,
+        "model.fbx": 2047660
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein runder Steinbrunnen mit einem überdimensionierten hölzernen Überdachungsgerüst und seitlicher Kurbelwinde statt der Referenz mit zentralem Metallpfosten und einfacher Holzabdeckung.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "hand-painted-fantasy-runic-hammer",
       "name": "Hand-Painted Fantasy Runic Hammer",
@@ -128,6 +184,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "wasteland-sand-skiff",
+      "name": "Wasteland Sand Skiff",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein flaches Schwebefahrzeug aus Schrottmetall mit seitlichen Pontons, offener Kabine und nach hinten gerichteten Triebwerken.",
+      "tags": [
+        "skiff",
+        "hovercraft",
+        "post-apocalyptic",
+        "scrap",
+        "vehicle"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.865,
+        1.406,
+        0.8
+      ],
+      "created": "2026-12-16T05:55:55Z",
+      "method": "trellis",
+      "materials": [
+        "scrap_metal",
+        "glass_canopy",
+        "engine_glow"
+      ],
+      "files": {
+        "glb": "assets/wasteland-sand-skiff/model.glb",
+        "preview": "assets/wasteland-sand-skiff/preview.webp",
+        "fbx": "assets/wasteland-sand-skiff/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1131712,
+        "model.fbx": 1933564
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein post-apokalyptisches Schwebefahrzeug mit seitlichen Schwimmkörpern und Heckdüsen, das jedoch eher wie ein aufblasbares Schlauchboot denn wie kantiges Schrottmetall wirkt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
       }
     },
     {
@@ -2448,60 +2559,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -2553,6 +2610,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

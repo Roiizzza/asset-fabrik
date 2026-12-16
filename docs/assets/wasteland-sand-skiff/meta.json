@@ -1,0 +1,189 @@
+{
+  "id": "wasteland-sand-skiff",
+  "name": "Wasteland Sand Skiff",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein flaches Schwebefahrzeug aus Schrottmetall mit seitlichen Pontons, offener Kabine und nach hinten gerichteten Triebwerken.",
+  "tags": [
+    "skiff",
+    "hovercraft",
+    "post-apocalyptic",
+    "scrap",
+    "vehicle"
+  ],
+  "size_m": [
+    2.5,
+    1.2,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rusted scrap metal panels texture, top-down"
+    },
+    {
+      "name": "glass_canopy",
+      "color": "#1a3a4a",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tinted transparent canopy texture, top-down"
+    },
+    {
+      "name": "engine_glow",
+      "color": "#ff6600",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing orange engine exhaust texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:55:55Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11688,
+  "dims": [
+    0.865,
+    1.406,
+    0.8
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein post-apokalyptisches Schwebefahrzeug mit seitlichen Schwimmkörpern und Heckdüsen, das jedoch eher wie ein aufblasbares Schlauchboot denn wie kantiges Schrottmetall wirkt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein bootförmiges Schrottfahrzeug mit seitlichen Plattformen und losen Stangen darunter, das eher an ein altes Fischerboot als an ein flaches post-apokalyptisches Schwebefahrzeug erinnert.",
+      "geometry_problems": [
+        "Die langen Stangen unter dem Rumpf schweben lose daneben und sind nicht verbunden; entfernen oder fest am Rumpf verankern.",
+        "Am Heck fehlen nach hinten gerichtete Triebwerke; zwei Triebwerksgehäuse (je ca. 0.3 x 0.2 x 0.2 m) am Heck hinzufügen.",
+        "Der Rumpf ist bootförmig mit Kiel statt flach; Hauptkörper auf ca. 0.4 m Gesamthöhe flacher gestalten.",
+        "Seitliche Pontons fehlen als separate Schwimmer; zwei seitliche Pontons (je ca. 0.3 m breit, 0.2 m hoch) am Rumpf anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rostiges, bootähnliches Schwebefahrzeug mit seitlichen Pontons und Kabinenaufbau, das nur grob an einen Wasteland Sand Skiff erinnert.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein post-apokalyptisches Schwebefahrzeug mit seitlichen Schwimmkörpern und Heckdüsen, das jedoch eher wie ein aufblasbares Schlauchboot denn wie kantiges Schrottmetall wirkt.",
+      "geometry_problems": [
+        "seitliche_pontons: Zu zylindrisch und aufgeblasen; um ca. 0.15 m flacher und kantiger gestalten, um die Zielhoehe von 0.8 m einzuhalten.",
+        "heck_triebwerke: Die beiden Heckoeffnungen sind zu groß und perfekt kreisrund; Durchmesser um ca. 0.1 m reduzieren und unregelmaessiger gestalten.",
+        "heck_ruder: Das vertikale Staebchen unter dem Heck ist zu duenn und ragt ca. 0.1 m zu weit nach unten; kuerzer und stabiler ausfuehren.",
+        "oberer_rahmen: Der Rahmen ueber der Kabine ist zu symmetrisch und sauber; unregelmaessiger und asymmetrischer gestalten fuer Schrott-Look."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kleines bootähnliches Schrottfahrzeug mit Verdeck und Sitz, das eher einem Motorboot als einem post-apokalyptischen Schwebefahrzeug mit seitlichen Pontons und Hecktriebwerken ähnelt.",
+      "geometry_problems": [
+        "Rumpf: Ersetze den bootförmigen geschlossenen Rumpf durch eine flache Plattform und füge links und rechts separate seitliche Pontons aus Schrottmetall hinzu, jeweils ca. 0,3 m breit und flach unter der Plattform angebracht.",
+        "Heck: Füge am Heck zwei nach hinten gerichtete Triebwerksdüsen aus Schrottmetall hinzu, ca. 0,2 m Durchmesser und 0,3 m lang, statt des geschlossenen Bootspiegels.",
+        "Kabine: Öffne das feste Verdeck zur offenen Kabine, entferne das Dach vorne und lasse nur einen schmalen Überstand oder Rahmen übrig, ca. 1,0 m breit und 0,6 m hoch.",
+        "Seitliche Flossen: Entferne die kleinen seitlichen Flossen am Bug oder forme sie um zu echten tragenden Pontons, statt als Bootskiele zu wirken."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein bootähnliches Schrottfahrzeug ohne erkennbare Pontons, Triebwerke oder offene Kabine.",
+      "geometry_problems": [
+        "Rumpf: Seitliche Pontons links und rechts am Rumpf hinzufügen, ca. 0.3 m breit, flach, entlang der Fahrzeuglänge.",
+        "Heck: Nach hinten gerichtete Triebwerksdüsen am Heck anbringen, ca. 0.2 m Durchmesser.",
+        "Kabine: Geschlossene Kabine in offene Kabine umbauen, Dach entfernen, ca. 0.6 x 0.6 m.",
+        "Rumpf: Spitz zulaufende Boot-Enden in flache, abgestumpfte Schrottmetall-Enden umformen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1131712,
+    "model.fbx": 1933564
+  }
+}

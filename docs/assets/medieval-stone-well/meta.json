@@ -1,0 +1,173 @@
+{
+  "id": "medieval-stone-well",
+  "name": "Medieval Stone Well",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein runder Steinbrunnen mit Mauerring, Holzdeckel, Kurbelwinde und Holzeimer.",
+  "tags": [
+    "well",
+    "medieval",
+    "stone",
+    "wood",
+    "architecture"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#9AA0A0",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone wall texture, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#8B7355",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood texture, top-down"
+    },
+    {
+      "name": "metal_iron",
+      "color": "#3D2B1F",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:59:23Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10382,
+  "dims": [
+    1.995,
+    1.991,
+    2.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein runder Steinbrunnen mit einem überdimensionierten hölzernen Überdachungsgerüst und seitlicher Kurbelwinde statt der Referenz mit zentralem Metallpfosten und einfacher Holzabdeckung.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein runder Steinbrunnen mit einem schrägen Holzdach statt einer flachen Holzabdeckung, ohne sichtbare Kurbelwinde, Kette oder Eimer.",
+      "geometry_problems": [
+        "Holzabdeckung: Das vorhandene schräge Dach entfernen und durch eine flache, rechteckige Holzplatte ersetzen, die mittig auf dem Brunnen sitzt und leicht übersteht.",
+        "Metallpfosten: Einen zentralen, senkrechten Metallpfosten hinzufügen, der die Holzabdeckung mit dem Brunneninneren verbindet.",
+        "Kette und Eimer: Eine Gliederkette mit einem kleinen Holzeimer am Pfosten befestigen, sodass sie senkrecht in den Schacht hängt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grober Felshügel mit einem überdimensionierten Holzgestell statt eines zylindrischen Steinbrunnens mit Holzabdeckung und Metallpfosten.",
+      "geometry_problems": [
+        "Steinmauer: Modelliere einen zylindrischen Mauer-Ring aus einzelnen Steinquadern mit sichtbaren Fugen, ca. 1.2 m Durchmesser und 1.5 m Höhe, statt des aktuellen Felshügels.",
+        "Holzabdeckung: Platziere eine flache rechteckige Holzplatte mittig auf dem oberen Mauerrand, leicht überstehend, statt des vorhandenen Holzgestells.",
+        "Metallpfosten: Füge einen senkrechten zylindrischen Metallpfosten in der Brunnenmitte ein, der von der Abdeckung bis in den Schacht reicht, statt des hölzernen Pfostens.",
+        "Holzgestell: Entferne das große seitliche Holzrahmen-Gestell komplett, da es der Referenz nicht entspricht."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein runder Steinbrunnen mit einem hölzernen Zweipfosten-Gestell statt eines flachen Holzdachs auf zentralem Pfosten; Kette und Eimer fehlen oder sind nicht erkennbar.",
+      "geometry_problems": [
+        "Holzabdeckung: Ersetze das hölzerne Zweipfosten-Gestell oben durch eine flache rechteckige Holzplatte (ca. 1.4 x 0.8 m), die auf einem zentralen senkrechten Pfosten sitzt und ca. 0.2 m über dem Steinrand übersteht.",
+        "Kette und Eimer: Füge eine Gliederkette mit Metallhaken hinzu, die vom zentralen Pfosten senkrecht in den Brunnen schacht hinunterführt, und hänge einen kleinen Holzeimer daran ein.",
+        "Steinmauer: Erhöhe die Höhe des Steinzylinders auf ca. 1.6 m und entferne oder reduziere den breiten flachen Sockelring aus Steinplatten am Boden.",
+        "Zentraler Pfosten: Ersetze den massiven hölzernen Mittelpfosten durch einen schmalen Metallzylinder (ca. 0.15 m Durchmesser), der das Holzdach mit dem Brunneninneren verbindet."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein runder Steinbrunnen mit einem überdimensionierten hölzernen Überdachungsgerüst und seitlicher Kurbelwinde statt der Referenz mit zentralem Metallpfosten und einfacher Holzabdeckung.",
+      "geometry_problems": [
+        "Holzabdeckung: Das flache rechteckige Holzdach auf zentralem Pfosten fehlt; stattdessen ist ein komplettes hölzernes Gerüst mit vier Pfosten und Kurbelwinde modelliert. Ersetze das Gerüst durch eine einzelne flache Holzplatte (ca. 1.0 x 0.6 m) auf einem zentralen Pfosten, leicht überstehend.",
+        "Zentraler Pfosten: Statt eines schmalen senkrechten Metallzylinders ist ein dicker Holzpfosten Teil eines Gerüsts. Ersetze den zentralen Stützpfosten durch einen Metallzylinder (Durchmesser ca. 0.1 m), der vom Holzdach ins Brunneninnere reicht.",
+        "Kurbelwinde: Eine seitliche Kurbelwinde mit horizontalem Stab ist vorhanden, die in der Referenz nicht existiert. Entferne die seitliche Kurbelwinde und den zugehörigen Holzstab.",
+        "Kettenbefestigung: Die Kette hängt am Holzgerüst/Kurbel statt zentral am Dach/Pfosten. Befestige die Kette zentral am Holzdach bzw. Metallpfosten und führe sie senkrecht zum Eimer."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1141212,
+    "model.fbx": 2047660
+  }
+}
