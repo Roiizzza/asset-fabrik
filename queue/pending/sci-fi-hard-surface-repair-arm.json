@@ -41,7 +41,7 @@
   "trellis_prompt": "low-poly sci-fi repair arm with segmented metal joints and cyan lights",
   "build_notes": "A base mount box 0.3 m × 0.3 m × 0.2 m anchors the arm. The upper arm is a cylinder 0.15 m radius, 0.8 m long. A forearm box 0.2 m × 0.15 m × 0.7 m follows. A wrist joint cylinder 0.1 m radius, 0.15 m long connects to a two‑piece gripper made of thin boxes. Thin cable tubes run along the arm as small cylinders. Cyan light strips are narrow boxes along each joint.",
   "created": "2026-12-16T21:37:13Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "last_error": "AttributeError: 'list' object has no attribute 'get'"
 }

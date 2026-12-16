@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T22:25:02Z",
-  "pending": 29,
-  "failed": 106,
-  "today": 156,
+  "updated": "2026-12-16T22:29:13Z",
+  "pending": 27,
+  "failed": 107,
+  "today": 157,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 156,
-    "trixie": 156,
-    "vera": 707,
-    "ida": 29
+    "flo": 157,
+    "trixie": 157,
+    "vera": 712,
+    "ida": 27
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 25,
-      "pending": 3
+      "assets": 26,
+      "pending": 1
     }
   ],
-  "total": 186,
+  "total": 187,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-patrol-hovercraft",
+      "name": "Sci-Fi Hard Surface Patrol Hovercraft",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:27:32Z"
+    },
     {
       "id": "cartoon-chunky-vanity-table",
       "name": "Cartoon Chunky Vanity Table",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T21:02:17Z"
-    },
-    {
-      "id": "low-poly-stylized-palm-tree",
-      "name": "Low-Poly Stylized Palm Tree",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T20:47:02Z"
     }
   ]
 }

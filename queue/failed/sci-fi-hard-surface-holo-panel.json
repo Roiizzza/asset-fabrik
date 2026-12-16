@@ -41,7 +41,7 @@
   "trellis_prompt": "low-poly sci-fi holo panel with thin metal frame and glowing blue display",
   "build_notes": "The frame consists of four thin boxes forming a 1.2 m × 0.8 m rectangle, 0.02 m thick. The display is a flat box 1.15 m × 0.75 m × 0.01 m with emissive material. Two mounting brackets are small boxes 0.1 m × 0.05 m × 0.1 m at the top corners. A thin cylindrical conduit 0.02 m radius runs along the back edge. Corner reinforcers are tiny cubes at each frame joint.",
   "created": "2026-12-16T21:37:13Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

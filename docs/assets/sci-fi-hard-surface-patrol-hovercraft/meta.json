@@ -1,0 +1,193 @@
+{
+  "id": "sci-fi-hard-surface-patrol-hovercraft",
+  "name": "Sci-Fi Hard Surface Patrol Hovercraft",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein flacher, kantiger Schwebe‑Patrouillen‑Hovercraft mit leuchtenden Triebwerken und transparentem Cockpit.",
+  "tags": [
+    "hovercraft",
+    "patrol",
+    "hard-surface"
+  ],
+  "size_m": [
+    3.0,
+    1.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#8c8c8c",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed dark steel panel texture, top-down"
+    },
+    {
+      "name": "accent_glow",
+      "color": "#4da6ff",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "glass_cockpit",
+      "color": "#a0b0c0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless clear glass with subtle sci-fi grid pattern, top-down"
+    }
+  ],
+  "created": "2026-12-16T22:27:32Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8251,
+  "dims": [
+    3.774,
+    3.77,
+    1.2
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein abgerundeter Hovercraft mit kuppelförmigem Cockpit und grün leuchtenden Triebwerken, der die kantige Hard-Surface-Referenz nur grob andeutet.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein futuristischer Kampfjet mit großen vertikalen Heckflossen statt eines flachen, keilförmigen Hovercrafts mit vorderen Antriebsdüsen.",
+      "geometry_problems": [
+        "Rumpf: Zu hoch und nicht keilförmig; auf Zielhöhe 1.2 m reduzieren und nach hinten verjüngen.",
+        "Antriebsdüse links vorne: Fehlt als großer seitlicher Zylinder; vorne links einen Zylinder (Ø ca. 0.4 m, Länge ca. 0.6 m) mit blauer Innenbeleuchtung hinzufügen.",
+        "Antriebsdüse rechts vorne: Fehlt als großer seitlicher Zylinder; vorne rechts einen Zylinder (Ø ca. 0.4 m, Länge ca. 0.6 m) mit blauer Innenbeleuchtung hinzufügen.",
+        "Heckflossen: Zu groß und flügelartig; auf kleine rechteckige Platten am hinteren Ende oben und unten (ca. 0.2 m hoch) verkleinern."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches, bootförmiges Fahrzeug mit runder Oberkuppel und seitlichen runden Öffnungen, das nicht an das keilförmige Sci-Fi-Hovercraft erinnert.",
+      "geometry_problems": [
+        "Rumpf: Von flachem ovalem Bootskörper in keilförmigen Quader umformen, Länge ca. 3.0 m, Breite 1.5 m, Höhe 1.0 m, leicht nach hinten verjüngt.",
+        "Cockpit: Runde Kuppel oben entfernen und durch trapezförmiges, leicht geneigtes Glasdach mittig ersetzen.",
+        "Antriebsdüsen: Große runde seitliche Öffnungen in zwei zylindrische Düsen links und rechts vorne umformen, blaue Innenbeleuchtung hinzufügen.",
+        "Heck: Am hinteren Ende separate rechteckige Heckflossen oben und unten sowie Heckantrieb-Quader rechts hinten hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein abgerundeter Hovercraft mit kuppelförmigem Cockpit und grün leuchtenden Triebwerken, der die kantige Hard-Surface-Referenz nur grob andeutet.",
+      "geometry_problems": [
+        "Cockpit: Kuppelförmige Glasabdeckung in trapezförmiges Glasdach umformen, zentral oben, ca. 0.8 m breit und 0.3 m hoch, leicht nach vorne geneigt.",
+        "Antriebsdüsen links und rechts vorne: Runde Zylinder in kantige Zylinder umformen, ca. 0.4 m Durchmesser, blaue Innenbeleuchtung statt grüner.",
+        "Heckflossen: Zwei kleine rechteckige Platten am hinteren Ende oben und unten hinzufügen, ca. 0.2 m hoch.",
+        "Lufteinlass vorn: Rechteckigen Gitterschlitz zentral unter dem Cockpit hinzufügen, ca. 0.5 m breit und 0.1 m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches, bootähnliches Sci-Fi-Fahrzeug mit großen seitlichen Flanken und Heckdüsen, das nicht das keilförmige Referenz-Hovercraft mit vorderen Antriebszylindern und erhöhtem Cockpit wiedergibt.",
+      "geometry_problems": [
+        "Cockpit: Das trapezförmige Glasdach fehlt; ein zentrales, leicht erhöhtes, nach vorne verjüngtes Cockpit aus Glas hinzufügen (ca. 0,6 m breit, 0,4 m hoch, 0,3 m tief).",
+        "Antriebsdüsen vorne: Die beiden großen seitlichen Zylinder mit blauer Innenbeleuchtung fehlen; links und rechts vorne am Rumpf je einen Zylinder (Ø 0,4 m, Länge 0,5 m) anbringen.",
+        "Heckantrieb: Der rechteckige Heckantrieb mit blauer Austrittsöffnung rechts hinten fehlt; einen Quader (ca. 0,4 x 0,3 x 0,2 m) rechts hinten am Rumpf hinzufügen.",
+        "Seitenflanken: Die großen seitlichen Flanken sind zu hoch und breit; auf flache Platten unterhalb des Rumpfes reduzieren (max. 0,2 m hoch, bündig mit der Unterseite)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein keilförmiges Sci-Fi-Hovercraft mit erhöhtem Cockpit und blauen Akzenten, dem jedoch die beiden großen runden vorderen Antriebsdüsen fehlen und stattdessen breite seitliche Flossen vorhanden sind.",
+      "geometry_problems": [
+        "Füge links und rechts vorne zwei große zylindrische Antriebsdüsen hinzu (ca. 0,6 m Durchmesser, 0,8 m Länge) mit blauer Innenbeleuchtung, da diese als dominante vordere Breite fehlen.",
+        "Ändere die breiten seitlichen Flossen zu flachen Platten unterhalb des Rumpfes (max. 0,2 m dick), die nicht über die Rumpfbreite hinausragen.",
+        "Forme den Heckantrieb als rechteckigen Quader am Heck mit ca. 0,4 m x 0,4 m blauer Austrittsöffnung statt der aktuellen breiten flachen Öffnung.",
+        "Füge zentral unter dem Cockpit einen rechteckigen Lufteinlass mit Gitterstruktur (ca. 0,5 m x 0,2 m) hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1130352,
+    "model.fbx": 1922348
+  }
+}

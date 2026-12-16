@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T22:25:02Z",
-  "count": 186,
+  "generated": "2026-12-16T22:29:13Z",
+  "count": 187,
   "categories": {
     "props": 18,
     "tools": 18,
+    "vehicles": 17,
     "decoration": 17,
     "architecture": 17,
     "containers": 17,
-    "vehicles": 16,
     "furniture": 15,
     "weapons": 14,
     "food": 14,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-patrol-hovercraft",
+      "name": "Sci-Fi Hard Surface Patrol Hovercraft",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein flacher, kantiger Schwebe‑Patrouillen‑Hovercraft mit leuchtenden Triebwerken und transparentem Cockpit.",
+      "tags": [
+        "hovercraft",
+        "patrol",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.774,
+        3.77,
+        1.2
+      ],
+      "created": "2026-12-16T22:27:32Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_glow",
+        "glass_cockpit"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-patrol-hovercraft/model.glb",
+        "preview": "assets/sci-fi-hard-surface-patrol-hovercraft/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-patrol-hovercraft/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-patrol-hovercraft/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1130352,
+        "model.fbx": 1922348
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein abgerundeter Hovercraft mit kuppelförmigem Cockpit und grün leuchtenden Triebwerken, der die kantige Hard-Surface-Referenz nur grob andeutet.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-vanity-table",
       "name": "Cartoon Chunky Vanity Table",
