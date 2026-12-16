@@ -40,5 +40,6 @@
   "trellis_prompt": "sci-fi landing pad with grid and lights",
   "build_notes": "Lay a large flat box for the landing platform (6×6×0.5 m). Carve a grid by adding thin box lines across the surface. Erect four tall cylinders at the corners as support pylons (height 3 m). Attach a wedge‑shaped ramp box on one side. Add thin box light strips along the perimeter. Place a central cylinder beacon with a glass dome. Include a rectangular hatch box and a thin antenna cylinder.",
   "created": "2026-12-16T00:13:24Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
