@@ -1,0 +1,34 @@
+{
+  "id": "medieval-trestle-table",
+  "name": "Medieval Trestle Table",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein stabiler Truhen-Tisch mit dicker Bohlenplatte und zwei Bockgestellen, verbunden durch Holzkeile. Klassische Mittelalter-Möblierung für Tavernen oder Hallen.",
+  "tags": [
+    "medieval",
+    "table",
+    "trestle",
+    "furniture",
+    "wood"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    1.8,
+    0.8,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5e3c",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable European oak wood texture, prominent grain, medullary rays, slightly rough planed surface, top-down view"
+    }
+  ],
+  "image_prompt": "Medieval oak trestle table, thick plank tabletop, two A-frame trestles with cross braces, wooden peg joinery, isolated on neutral grey background, warm lighting, realistic game asset",
+  "trellis_prompt": "medieval oak trestle table thick planks wooden pegs low poly stylized",
+  "build_notes": "The tabletop consists of four long boxes side-by-side representing planks. Each trestle end has two angled leg boxes meeting at the top. A horizontal cross-brace box connects the legs mid-height. A central vertical post box connects the cross-brace to the tabletop. Wooden pegs are small cylinders at all joint intersections.",
+  "created": "2026-12-16T08:16:51Z",
+  "attempts": 0
+}

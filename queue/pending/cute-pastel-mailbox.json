@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-mailbox",
+  "name": "Cute Pastel Mailbox",
+  "category": "props",
+  "style": "cute pastel",
+  "description": "Ein niedlicher, runder Briefkasten in Pastellfarben auf einem Pfosten mit klappbarer Tür, roter Fähnchen-Klingel und kleinem Schloss. Freundliches Design für Cosy-Spiele.",
+  "tags": [
+    "cute",
+    "pastel",
+    "mailbox",
+    "prop",
+    "cosy"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.3,
+    0.35,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "pastel_body",
+      "color": "#a8d0e6",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable smooth matte pastel blue plastic texture, subtle subsurface scattering look, top-down view"
+    },
+    {
+      "name": "pastel_accent",
+      "color": "#ff6b6b",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte pastel red plastic texture, top-down view"
+    },
+    {
+      "name": "metal_post",
+      "color": "#b0bec5",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed aluminum texture, vertical brushing, top-down view"
+    }
+  ],
+  "image_prompt": "Cute pastel blue mailbox on silver post, rounded box shape, hinged front door, red flag indicator, small lock, soft studio lighting, isolated on neutral grey background, adorable game asset style",
+  "trellis_prompt": "cute pastel blue mailbox rounded shape red flag silver post low poly",
+  "build_notes": "The post is a tall cylinder. The mailbox body is a box with a half-cylinder on top (arched roof). The door is a box covering the front face. The flag is a thin box pivoting on a small cylinder. The flag pivot base is a box. A small lock box sits on the door. A base plate box sits at the bottom of the post. The roof overhang is a scaled box.",
+  "created": "2026-12-16T08:16:51Z",
+  "attempts": 0
+}
