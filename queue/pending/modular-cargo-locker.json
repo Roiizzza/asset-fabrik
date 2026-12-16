@@ -1,0 +1,49 @@
+{
+  "id": "modular-cargo-locker",
+  "name": "Modular Cargo Locker",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbarer Frachtcontainer mit versiegelter Druckluke, integrierter Kühlung und magnetischen Verriegelungen. Die Paneele zeigen deutliche Kanten, Griffmulden und Diagnose-Leuchten.",
+  "tags": [
+    "storage",
+    "modular",
+    "cargo",
+    "secure",
+    "hard-surface"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    1.0,
+    1.0,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#3b4a5c",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable sci-fi metal panel texture with recessed bolts, rivet rows, and faint scratches, PBR"
+    },
+    {
+      "name": "coolant_accent",
+      "color": "#ff6a00",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable orange warning stripe hazard texture with matte finish"
+    },
+    {
+      "name": "glass_lens",
+      "color": "#1a2a3a",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark tinted glass texture with subtle hexagonal wire mesh embed"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface modular cargo locker, cubic shape, dark blue-grey panels with orange hazard accents, sealed hatch door with magnetic locks, cooling vent grilles, status lights, corner reinforcement brackets, neutral background, product photography lighting",
+  "trellis_prompt": "sci-fi modular cargo locker cubic dark metal orange accents sealed hatch vent",
+  "build_notes": "The main body is a large cube with inset panel lines created by scaled boxes. The hatch door is a slightly smaller box flush with one face. Eight corner brackets are right-angled triangular prisms. Two handle recesses are subtracted boxes on sides. A grille of thin boxes forms the cooling vent on the back. Four locking bolts are cylinders on the door face. A status display is a flat box with a glass lens material. Conduit ports are small cylinders on the bottom.",
+  "created": "2026-12-16T20:21:24Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

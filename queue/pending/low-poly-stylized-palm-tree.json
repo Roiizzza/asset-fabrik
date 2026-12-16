@@ -1,0 +1,47 @@
+{
+  "id": "low-poly-stylized-palm-tree",
+  "name": "Low-Poly Stylized Palm Tree",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine stilisierte Palme mit segmentiertem Stamm, gefiederten Wedeln und Kokosnüssen, optimiert für Low-Poly-Umgebungen.",
+  "tags": [
+    "tree",
+    "tropical",
+    "vegetation",
+    "low-poly"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.6,
+    1.6,
+    4.2
+  ],
+  "materials": [
+    {
+      "name": "bark",
+      "color": "#7d5a3a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable palm tree bark texture with ring scars, top-down"
+    },
+    {
+      "name": "frond",
+      "color": "#2d7d2d",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized palm leaf texture with central rib, top-down"
+    },
+    {
+      "name": "coconut",
+      "color": "#4a3728",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coconut husk fiber texture, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized palm tree, segmented trunk, 7 large fronds made of flattened cones, 3 coconuts cluster, visible root base, flat shaded, vibrant greens and browns, isolated on neutral gray background",
+  "trellis_prompt": "low-poly stylized palm tree with coconuts",
+  "build_notes": "Trunk consists of 6 tapered cylinders stacked, each slightly rotated. Base roots are 4 flattened boxes splayed out. Fronds are 7 elongated cones flattened on Y axis, attached to top cylinder tip. Coconuts are 3 spheres clustered under frond bases. Trunk rings are thin toruses at segment joints. Pivot at base center.",
+  "created": "2026-12-16T20:17:41Z",
+  "attempts": 0
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ornate-fantasy-greatsword",
+  "name": "Ornate Fantasy Greatsword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein imposantes Zweihänder-Schwert mit breiter Klinge, Parierhaken (Ricasso), verziertem Parierstab und birnenförmigem Knauf. Die Hand-painted-Textur betont abgenutzten Stahl, dunkles Leder am Griff und messingfarbene Verzierungen.",
+  "tags": [
+    "greatsword",
+    "zweihander",
+    "fantasy",
+    "hand-painted",
+    "weapon"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.08,
+    0.06,
+    1.55
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#b0b8c0",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted worn steel texture, subtle scratches and hammer marks, dark edges, stylized fantasy look, top-down"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3b2a1f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, stitched binding pattern, dark brown, fantasy stylized, top-down"
+    },
+    {
+      "name": "brass_trim",
+      "color": "#c8a951",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, subtle engravings, warm gold tone, fantasy stylized, top-down"
+    }
+  ],
+  "image_prompt": "concept art of an ornate fantasy greatsword, hand-painted style, wide blade with fuller and parrying hooks, complex crossguard with brass accents, leather wrapped grip, pear-shaped pommel, isolated on neutral grey background, warm lighting, stylized textures",
+  "trellis_prompt": "hand-painted fantasy greatsword with leather grip and brass pommel, stylized ",
+  "build_notes": "The blade is a long tapered box with a central fuller box inset. Two parrying hook boxes sit at the base of the blade on the ricasso. The crossguard is a flattened cylinder with flared ends made from scaled boxes. The grip is a stack of cylinders for the leather wrap. The pommel is a scaled sphere (pear shape) with a brass cap cylinder. A rain guard box sits between crossguard and blade.",
+  "created": "2026-12-16T20:19:46Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

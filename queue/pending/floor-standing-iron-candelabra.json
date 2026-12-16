@@ -1,0 +1,50 @@
+{
+  "id": "floor-standing-iron-candelabra",
+  "name": "Floor Standing Iron Candelabra",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein dreifüßiger, schmiedeeiserner Leuchter mit zentralem Schaft, drei geschwungenen Armen, Tropfschalen und Kerzenhaltern. Ein Zierknauf krönt den Schaft. Dunkles, handbemaltes Eisen mit Messingakzenten an den Gelenken und Wachstropfen an den Kerzen.",
+  "tags": [
+    "candelabra",
+    "candle-stand",
+    "iron",
+    "lighting",
+    "decoration",
+    "medieval"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.45,
+    0.45,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#2c2c2e",
+      "roughness": 0.65,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, hammered finish, subtle rust in crevices, stylized fantasy, top-down"
+    },
+    {
+      "name": "brass_accents",
+      "color": "#b8963e",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm gold, clean edges, fantasy stylized, top-down"
+    },
+    {
+      "name": "wax",
+      "color": "#f0d8a0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted beeswax texture, dripped melted look, off-white yellow, matte, stylized, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a floor standing iron candelabra with three arms, hand-painted style, tripod base with lion paw feet, central twisted stem, three curved arms with drip pans and candle sockets, brass knuckle joints, three unlit candles with wax drips, isolated on neutral background, dramatic lighting",
+  "trellis_prompt": "hand-painted wrought iron floor candelabra three arms tripod base brass accen",
+  "build_notes": "The tripod base uses 3 flared cone primitives for feet connected by a central ring torus. The central stem is a tapered cylinder with a decorative brass sphere node at mid-height. Three arm assemblies attach via brass bracket boxes: each arm is a curved bent box (approximated by angled segments) ending in a drip pan cone and a socket cylinder. A finial cone tops the stem. Three candle cylinders sit in sockets with wax drip cones on top.",
+  "created": "2026-12-16T20:19:46Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

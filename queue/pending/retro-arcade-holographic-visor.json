@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-holographic-visor",
+  "name": "Retro Arcade Holographic Visor",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein futuristisches Kopf-Display im 80er-Jahre-Arcade-Look mit leuchtenden Zierelementen und seitlichen Projektoren.",
+  "tags": [
+    "headgear",
+    "sci-fi",
+    "neon",
+    "accessory"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.22,
+    0.06,
+    0.16
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#1a1a2e",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark brushed plastic texture with subtle scratch marks, top-down"
+    },
+    {
+      "name": "neon_lens",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic glass texture with cyan grid lines, top-down"
+    },
+    {
+      "name": "chrome_trim",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Retro arcade style holographic visor, neon cyan lens, dark plastic frame, chrome accents, floating on white background, isometric view, vibrant 80s aesthetic",
+  "trellis_prompt": "retro arcade holographic visor with neon accents",
+  "build_notes": "Main frame built from a flattened torus for the brow and two boxes for side arms. Lens is a thin flattened cylinder. Projector pods are cylinders on temples. Antenna is a thin cylinder on top. Battery pack is a box at rear. Buttons are small cylinders. Ear hooks are bent from cylinders and boxes. All parts align to a head width of 22cm.",
+  "created": "2026-12-16T20:17:41Z",
+  "attempts": 0
+}

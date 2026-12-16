@@ -1,0 +1,49 @@
+{
+  "id": "mobile-barrier-projector",
+  "name": "Mobile Barrier Projector",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer Hartlicht-Barrieren-Projektor auf Dreibein-Stativ mit rotierendem Emitter-Kranz und modularem Energiekern. Für schnelle Deckung oder Containment.",
+  "tags": [
+    "barrier",
+    "shield",
+    "deployable",
+    "tripod",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.7,
+    0.7,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#2c3e50",
+      "roughness": 0.25,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark titanium alloy texture with hexagonal micro-pattern and wear edges, PBR"
+    },
+    {
+      "name": "energy_core",
+      "color": "#bc00ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable magenta energy core texture with pulsing vein pattern, emissive style"
+    },
+    {
+      "name": "joint_rubber",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carbon fiber reinforced rubber texture matte"
+    }
+  ],
+  "image_prompt": "Deployable sci-fi hard-light barrier projector, tripod legs with hydraulic cylinders, central magenta energy core, rotating emitter ring with lens facets, control panel, battery packs, tactical matte dark metal with magenta glow, neutral background, high detail render",
+  "trellis_prompt": "tripod hardlight barrier projector magenta core rotating emitter ring dark me",
+  "build_notes": "Three legs each consist of two tapered boxes (thigh/shin) connected by a cylinder joint. Feet are flat boxes with rubber pads. The central column is a cylinder housing the power core (glowing box). The emitter head is a short cylinder with a torus emitter ring on top. Six lens facets are flat cones around the ring. A control module box sits on the column. Two battery packs are boxes on opposite legs. An antenna array uses three thin cylinders on top.",
+  "created": "2026-12-16T20:21:24Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
