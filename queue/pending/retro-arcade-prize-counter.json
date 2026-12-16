@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-prize-counter",
+  "name": "Retro Arcade Prize Counter",
+  "category": "architecture",
+  "style": "retro arcade",
+  "description": "Ein bunter Tresen mit Glasvitrine, Neonröhren und Ticketausgabe für Arcade-Hallen. Typische 80er-Jahre-Ästhetik mit kräftigen Farben.",
+  "tags": [
+    "arcade",
+    "counter",
+    "neon",
+    "ticket",
+    "retro"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.5,
+    0.8,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#e83e8c",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable painted metal sheet texture with subtle scratches and glossy finish, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#ffffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture with faint smudges and reflection, top-down"
+    },
+    {
+      "name": "neon_plastic",
+      "color": "#00ffff",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon tube plastic texture, emissive cyan, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade prize counter, low poly, vibrant pink and cyan neon lights, glass display case with plush toys, ticket dispenser slot, pixel art style, isolated on neutral grey background",
+  "trellis_prompt": "low-poly retro arcade prize counter with neon tubes and glass display",
+  "build_notes": "Main cabinet is a large box. Upper display case uses a box frame with thin scaled boxes for glass panes. Neon sign uses bent torus segments or thick cylinders. Ticket dispenser is a box with a horizontal cylinder slot. Shelves are flattened boxes. Control panel is a box with small cylinder buttons. Speaker grills are boxes with inset cylinder arrays. Coin slot is a vertical cylinder.",
+  "created": "2026-12-16T16:38:31Z",
+  "attempts": 0
+}

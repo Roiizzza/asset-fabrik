@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-scrap-rivet-gun",
+  "name": "Post-Apocalyptic Scrap Rivet Gun",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Eine schwerfällige, improvisierte Nietenzange aus Rohren, Blechen und einem Drucklufttank. Robustes Wasteland-Design mit sichtbaren Schweißnähten.",
+  "tags": [
+    "rivet-gun",
+    "scrap",
+    "tool",
+    "wasteland",
+    "industrial"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.12,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#4a3b32",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted weathered steel texture with pitting and orange-brown streaks, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn rubber texture with diamond plate pattern, top-down"
+    },
+    {
+      "name": "brass_fitting",
+      "color": "#b5a642",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture with subtle patina, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap rivet gun, heavy improvised tool, rusted steel pipes and plates, pressure gauge, air tank, rubber grip, brutalist industrial design, isolated on neutral grey background",
+  "trellis_prompt": "low-poly post-apocalyptic scrap rivet gun with rusted steel and air tank",
+  "build_notes": "Main body is a rectangular box. Barrel is a cylinder. Magazine is a box attached below. Handle is a box with a cylinder grip. Trigger is a small box. Air tank is a large cylinder at the rear. Pressure gauge is a cylinder with a flat box face. Rivet feeder tube is a thin cylinder along the top. Mounting bracket is a flat box.",
+  "created": "2026-12-16T16:38:31Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-bundt-cake",
+  "name": "Hand-Painted Fantasy Bundt Cake",
+  "category": "food",
+  "style": "hand-painted fantasy",
+  "description": "Ein dekorativer Gugelhupf auf einem Teller mit Zuckerguss, Kerzen und einer Schleife. Handbemalte Texturen betonen die Backstruktur.",
+  "tags": [
+    "cake",
+    "bundt",
+    "fantasy",
+    "food",
+    "celebration"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.3,
+    0.3,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "cake_crumb",
+      "color": "#c19a6b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked cake crumb texture with porous surface and golden brown crust, top-down"
+    },
+    {
+      "name": "icing_sugar",
+      "color": "#ffffff",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick white icing texture with drips and peaks, top-down"
+    },
+    {
+      "name": "wax_candle",
+      "color": "#ffcc00",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wax candle texture with vertical drips, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy bundt cake, stylized low poly, golden baked torus shape, white icing drizzle, three candles with flames, decorative ribbon, wooden base plate, painterly textures, isolated on neutral grey background",
+  "trellis_prompt": "hand-painted fantasy bundt cake with icing candles and ribbon on plate",
+  "build_notes": "Cake body is a torus. Icing layer is a slightly larger torus with displaced vertices for drips. Base plate is a flat cylinder. Center pillar is a cylinder. Three candles are cylinders with cone tips. Flame tips are small cones. Ribbon bow is constructed from flattened boxes. Sprinkles are tiny flattened spheres on icing.",
+  "created": "2026-12-16T16:38:31Z",
+  "attempts": 0
+}

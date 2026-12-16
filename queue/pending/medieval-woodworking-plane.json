@@ -1,0 +1,48 @@
+{
+  "id": "medieval-woodworking-plane",
+  "name": "Medieval Woodworking Plane",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "A compact hand plane with a wooden body, iron blade, brass depth knob, and leather tote for shavings.",
+  "tags": [
+    "plane",
+    "woodworking",
+    "tool",
+    "hand-painted"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.3,
+    0.15,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "beech_wood",
+      "color": "#a67c52",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood grain texture, top-down"
+    },
+    {
+      "name": "steel_blade",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel surface with fine scratches"
+    },
+    {
+      "name": "brass_knob",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed brass texture"
+    }
+  ],
+  "image_prompt": "Medieval hand-painted woodworking plane with wooden body, steel blade, brass knob, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval woodworking plane wood steel brass",
+  "build_notes": "Model the plane body as a long box (0.28 × 0.13 × 0.07 m). Add a thin sole plate box flush on the bottom. Insert a narrow iron blade box (0.25 × 0.02 × 0.005 m) protruding from the sole. Attach a wedge box behind the blade for tightening. Create a cylindrical handle (0.03 m radius, 0.12 m length) on the rear. Add a brass adjustment knob cylinder (0.015 m radius, 0.02 m height) on the side. Include a small tote box (0.08 × 0.06 × 0.04 m) at the rear for shavings. Detail with rivet cylinders on the body.",
+  "created": "2026-12-16T16:41:56Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

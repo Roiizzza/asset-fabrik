@@ -1,0 +1,48 @@
+{
+  "id": "coolant-monitor-array",
+  "name": "Coolant Monitor Array",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine wandmontierte Überwachungseinheit mit drei runden Anzeigen, Rohrverbindungen und Leuchtstreifen für Kühlmitteldruck und -temperatur.",
+  "tags": [
+    "wall-mounted",
+    "gauges",
+    "pipes",
+    "status-lights",
+    "industrial"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2a2e35",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "gauge_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sci-fi holographic gauge face texture with circular grid lines and numbers, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#00ff88",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface coolant monitor array, wall mounted, three circular pressure gauges with glowing cyan faces, dark brushed metal panel, exposed pipe manifold with valve handles, neon green and cyan LED light strips, technical clean look, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "sci-fi hard surface wall coolant monitor array with gauges and pipes",
+  "build_notes": "Create a rectangular backplate box. Add three cylindrical gauge housings evenly spaced. Place flat cylinder glass faces on each housing. Build a central pipe manifold from boxes and cylinders connecting gauges. Add valve handle boxes on pipes. Attach thin box LED strips along panel edges. Add mounting bracket boxes at corners. Detail with small cylinder cable runs.",
+  "created": "2026-12-16T16:44:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

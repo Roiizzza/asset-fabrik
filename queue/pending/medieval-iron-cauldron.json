@@ -1,0 +1,48 @@
+{
+  "id": "medieval-iron-cauldron",
+  "name": "Medieval Iron Cauldron",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "A cast‑iron cauldron on three stubby legs with a bail handle, a domed lid, and decorative riveted band.",
+  "tags": [
+    "cauldron",
+    "iron",
+    "cooking",
+    "hand-painted"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#2b2b2b",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron surface with subtle pitting"
+    },
+    {
+      "name": "bronze_handle",
+      "color": "#cd7f32",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable polished bronze texture"
+    },
+    {
+      "name": "leather_lid_grip",
+      "color": "#4a312b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture"
+    }
+  ],
+  "image_prompt": "Medieval hand-painted cast iron cauldron with three legs, bail handle, domed lid and riveted band, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval cast iron cauldron three legs bail handle",
+  "build_notes": "Form the cauldron body as a vertical cylinder (0.7 m diameter, 0.45 m height) with a slight flare. Add three short leg cylinders (0.07 m radius, 0.12 m height) evenly spaced at the base. Create a torus bail handle (0.35 m major radius, 0.02 m minor radius) attached to opposite rim points. Model a domed lid as a half‑sphere (0.35 m radius) with a small cylindrical grip (0.02 m radius, 0.04 m height) on top. Add a thin torus band around the mid‑section for rivets. Scatter small cylinder rivets (0.008 m radius, 0.01 m height) along the band. Detail the interior with a shallow concave cylinder.",
+  "created": "2026-12-16T16:41:56Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

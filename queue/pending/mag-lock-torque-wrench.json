@@ -1,0 +1,48 @@
+{
+  "id": "mag-lock-torque-wrench",
+  "name": "Mag-Lock Torque Wrench",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwerer industrieller Drehmomentschlüssel mit magnetischem Schlosskopf, Akkupack, Digitalanzeige und integrierter Kühlung.",
+  "tags": [
+    "wrench",
+    "magnetic",
+    "digital-display",
+    "battery",
+    "heavy-duty"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.55,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "tool_steel",
+      "color": "#3a3f47",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark brushed gunmetal texture with fine machining marks, top-down"
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#1a1c1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carbon fiber or textured rubber grip pattern, top-down"
+    },
+    {
+      "name": "ui_accent",
+      "color": "#ffaa00",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface magnetic torque wrench, heavy industrial design, boxy ratchet head with glowing magnetic coil ring, cylindrical handle with textured rubber grip, rectangular battery pack on side, small digital display screen, trigger guard, heat vent slots, orange and cyan accent lights, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "sci-fi hard surface magnetic torque wrench with display and battery",
+  "build_notes": "Form handle from a long cylinder with a box grip section. Build head as a large box with a cylindrical ratchet mechanism. Add a torus around head for magnetic coil. Attach box battery pack on handle side. Place flat box display screen near head. Add box trigger and guard. Create heat vents from thin boxes on head. Detail with cylinder hose connection at base.",
+  "created": "2026-12-16T16:44:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

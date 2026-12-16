@@ -1,0 +1,50 @@
+{
+  "id": "portable-shield-generator",
+  "name": "Portable Shield Generator",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer Schildprojektor auf Dreibeinstativ mit Emitterschale, Kondensatorbank, Steuermodul und Kühlrippen.",
+  "tags": [
+    "shield",
+    "generator",
+    "tripod",
+    "emitter",
+    "capacitors",
+    "deployable"
+  ],
+  "poly_budget": 6800,
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#2d333b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark sci-fi panel metal with hexagonal bolt pattern, top-down"
+    },
+    {
+      "name": "emitter_core",
+      "color": "#ffffff",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glowing energy core texture with concentric rings, top-down"
+    },
+    {
+      "name": "capacitor_casing",
+      "color": "#4a5568",
+      "roughness": 0.3,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed metal cylinder texture with warning stripes, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface portable shield generator, deployed tripod stance, three tubular legs with adjustable feet, central cylindrical column, large conical emitter dish with torus rim, three tall capacitor cylinders on sides, boxy control unit with screen, cooling fin arrays, antenna stalks, cyan and white glow accents, clean technical aesthetic, isolated on neutral grey background, orthographic vie",
+  "trellis_prompt": "sci-fi hard surface portable shield generator tripod with emitter dish",
+  "build_notes": "Construct three leg assemblies from tapered boxes with cylinder feet. Connect legs to a central base plate cylinder. Build center column cylinder. Top with a cone emitter dish and a torus rim. Attach three tall capacitor cylinders radially around column. Add a box control unit on column side. Create cooling fins from thin boxes on capacitors. Place cylinder antennas on top. Add small box status lights.",
+  "created": "2026-12-16T16:44:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

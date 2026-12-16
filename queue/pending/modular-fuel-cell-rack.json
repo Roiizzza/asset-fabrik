@@ -1,0 +1,49 @@
+{
+  "id": "modular-fuel-cell-rack",
+  "name": "Modular Fuel Cell Rack",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbares Rack mit vier zylindrischen Brennstoffzellen, Anschlussdüsen, Druckanzeigen, Verriegelungshebeln und Status-LEDs.",
+  "tags": [
+    "fuel-cell",
+    "rack",
+    "modular",
+    "connectors",
+    "storage",
+    "energy"
+  ],
+  "poly_budget": 5800,
+  "size_m": [
+    0.5,
+    0.4,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "rack_frame",
+      "color": "#1e242b",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark slate metal panel texture with recessed lines, top-down"
+    },
+    {
+      "name": "cell_body",
+      "color": "#cbd5e0",
+      "roughness": 0.25,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable clean white brushed metal cylinder texture with subtle panel seams, top-down"
+    },
+    {
+      "name": "indicator_glass",
+      "color": "#00ff99",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface modular fuel cell rack, rectangular frame with four vertical slots, four tall cylindrical fuel cells with conical connector nozzles on top, boxy pipe manifold on side, small cylindrical pressure gauges, box locking levers on front, thin horizontal LED status strip glowing green, heavy duty base feet, clean industrial look, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "sci-fi hard surface modular fuel cell rack with four cylinders",
+  "build_notes": "Build frame from four corner boxes and four horizontal rail boxes. Insert four tall cylinder cell bodies into slots. Top each cell with a cone nozzle. Construct side pipe manifold from boxes and cylinders. Add small cylinder gauges on manifold. Attach box locking levers on frame front. Place thin box LED strip across front. Add four box base feet. Detail with cylinder hose connections on manifold.",
+  "created": "2026-12-16T16:44:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

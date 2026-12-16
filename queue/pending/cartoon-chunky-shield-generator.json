@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-shield-generator",
+  "name": "Cartoon Chunky Shield Generator",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Ein kompakter, bunter Schild-Generator mit großem Emissionsring, Kühlrippen und Kapazitätsbatterien. Klare Formen, übertriebene Proportionen.",
+  "tags": [
+    "shield",
+    "generator",
+    "sci-fi",
+    "cartoon",
+    "energy"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "bright_plastic",
+      "color": "#ff6b35",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy plastic texture, vibrant orange, top-down"
+    },
+    {
+      "name": "glowing_energy",
+      "color": "#00ffcc",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive energy field texture, animated cyan glow, top-down"
+    },
+    {
+      "name": "metal_accent",
+      "color": "#cccccc",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky sci-fi shield generator, low poly, bright orange and cyan, large torus emitter ring, boxy capacitor banks, cooling fins, antenna, glowing core, stylized game asset, isolated on neutral grey background",
+  "trellis_prompt": "cartoon chunky sci-fi shield generator with torus emitter and glowing core",
+  "build_notes": "Base platform is a flat cylinder. Core column is a tall cylinder. Emitter ring is a large torus around the column. Three capacitor banks are boxes attached radially. Four cooling fins are thin boxes radiating outward. Control panel is a small box on the side. Antenna is a thin cylinder topped with a cone. Status lights are small spheres on the panel.",
+  "created": "2026-12-16T16:38:31Z",
+  "attempts": 0
+}
