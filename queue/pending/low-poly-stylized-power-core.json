@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized sci-fi power core with glowing panels",
   "build_notes": "Start with a tall central cylinder (height 1.8m, radius 0.25m). Attach four rectangular prisms around the midsection as side modules (0.4x0.3x0.6m). Add a torus ring at the top and bottom of the cylinder (radius 0.35m, tube 0.05m). Place four conical caps on the outer corners of the side modules. Insert two thin box connectors between side modules and central cylinder. Finish with small cylindrical bolts on each joint.",
   "created": "2026-12-16T04:29:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
