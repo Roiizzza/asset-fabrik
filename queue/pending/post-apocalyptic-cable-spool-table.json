@@ -44,5 +44,6 @@
   "trellis_prompt": "post apocalyptic cable spool table rusty legs straps wood",
   "build_notes": "Two large flat cylinders form the top and bottom flanges of the spool. A thinner cylinder connects them as the drum. Four angled boxes act as welded metal legs attached to the bottom flange. A flat box on top serves as the tabletop surface. Two long thin boxes wrap around the drum as ratchet straps. Small cylinders represent bolts securing the legs. A small box on the side acts as a cable end cap.",
   "created": "2026-12-16T17:10:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

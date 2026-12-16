@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly retro arcade power glove, chunky dark plastic, chrome joints, red bu",
   "build_notes": "The forearm cuff is a hollow box primitive. The back-of-hand plate is a flattened box. Four finger tubes are long cylinders capped with spheres. The thumb is a shorter cylinder. Knuckle joints are torus primitives connecting finger segments. A control panel box sits on the wrist with cylindrical buttons. A coiled cable is a thick torus spring shape exiting the cuff. A sensor array uses small boxes on the fingertips.",
   "created": "2026-12-16T15:47:34Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
