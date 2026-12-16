@@ -1,0 +1,40 @@
+{
+  "id": "sci-fi-hard-surface-shield-generator",
+  "name": "Sci-Fi Hard Surface Shield Generator",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "A compact shield generator with a hexagonal base, glowing emitter core, and angular cooling fins.",
+  "tags": [
+    "sci-fi",
+    "shield",
+    "generator",
+    "hard-surface"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#2b2b2b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed gunmetal texture, top-down"
+    },
+    {
+      "name": "energy_core",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing plasma texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized sci-fi shield generator, hexagonal base with glowing cyan core and angular cooling fins, isolated on neutral gray background, crisp hard-surface edges",
+  "trellis_prompt": "low-poly stylized sci-fi shield generator hexagonal base glowing core",
+  "build_notes": "Create a hexagonal prism for the base using six tapered boxes. Add a central cylinder for the emitter core. Attach four thin box fins around the core for cooling. Place a torus ring at the top as a mounting bracket. Use small boxes for bolt details on the base. Keep all parts aligned to the center axis.",
+  "created": "2026-12-16T01:05:46Z",
+  "attempts": 0
+}

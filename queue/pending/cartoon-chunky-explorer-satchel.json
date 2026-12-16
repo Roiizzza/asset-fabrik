@@ -1,0 +1,40 @@
+{
+  "id": "cartoon-chunky-explorer-satchel",
+  "name": "Cartoon Chunky Explorer Satchel",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "A boxy satchel with a flap, shoulder strap, and multiple external pockets, all in bold colors.",
+  "tags": [
+    "accessory",
+    "satchel",
+    "explorer",
+    "cartoon"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.4,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "canvas_body",
+      "color": "#6b8e23",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable canvas fabric texture, top-down"
+    },
+    {
+      "name": "leather_trim",
+      "color": "#4b2e1e",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable leather grain texture, top-down"
+    }
+  ],
+  "image_prompt": "cartoon chunky explorer satchel with flap, shoulder strap and side pockets, olive canvas and brown leather trim, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky explorer satchel with flap and shoulder strap",
+  "build_notes": "Start with a rectangular box for the main compartment. Add a thinner box on top as the flap, overlapping the front. Create a long thin cylinder for the shoulder strap, attached with two small box buckles. Attach three smaller boxes on the front and sides as external pockets. Use a torus for each buckle clasp. Keep edges slightly beveled for a chunky feel.",
+  "created": "2026-12-16T01:05:46Z",
+  "attempts": 0
+}

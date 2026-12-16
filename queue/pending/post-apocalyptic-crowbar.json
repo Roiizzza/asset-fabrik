@@ -1,0 +1,40 @@
+{
+  "id": "post-apocalyptic-crowbar",
+  "name": "Post-Apocalyptic Crowbar",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "A rusted, heavy crowbar with a curved pry end, reinforced grip, and chipped paint.",
+  "tags": [
+    "tool",
+    "crowbar",
+    "post-apocalyptic",
+    "rust"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.05,
+    0.05,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8b3e2f",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted iron texture, top-down"
+    },
+    {
+      "name": "grip_tape",
+      "color": "#1a1a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn rubber tape texture, top-down"
+    }
+  ],
+  "image_prompt": "post-apocalyptic crowbar, long rusted metal shaft with curved pry end and black grip tape, isolated on gritty background",
+  "trellis_prompt": "post-apocalyptic rusted crowbar curved pry end black grip",
+  "build_notes": "Model the shaft as a long thin box. Create the pry end by tapering a second box and bending it with a 30-degree angle using two joined boxes. Wrap a short cylinder around the middle for the grip tape. Add three small cylinders along the shaft as rivet heads. Attach a thin box at the very tip for a chipped paint detail. Keep all geometry low-poly with sharp edges.",
+  "created": "2026-12-16T01:05:46Z",
+  "attempts": 0
+}

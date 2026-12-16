@@ -1,0 +1,40 @@
+{
+  "id": "sci-fi-hard-surface-data-vault",
+  "name": "Sci-Fi Hard Surface Data Vault",
+  "category": "containers",
+  "style": "low-poly stylized",
+  "description": "A secure data vault with a hexagonal door, recessed keypad, and glowing status strips.",
+  "tags": [
+    "container",
+    "data",
+    "vault",
+    "sci-fi"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.0,
+    1.0,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "vault_metal",
+      "color": "#1a1a2e",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark steel texture, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#00bfff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable neon glow texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized sci-fi data vault, hexagonal door with keypad and blue status lights, dark steel body, isolated on dark gray background",
+  "trellis_prompt": "low-poly stylized sci-fi data vault hexagonal door keypad lights",
+  "build_notes": "Build the main body from a large box. Carve a hexagonal door by extruding a hexagonal prism from the front face. Add a thin box recessed into the door for the keypad. Place three thin horizontal boxes along the side as glowing status strips. Use small cylinders as hinge pivots on the door edge. Add a torus ring around the door perimeter for a seal detail.",
+  "created": "2026-12-16T01:05:46Z",
+  "attempts": 0
+}
