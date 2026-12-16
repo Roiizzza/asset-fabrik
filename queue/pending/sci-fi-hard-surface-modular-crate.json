@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hard-surface-modular-crate",
+  "name": "Sci-Fi Hard Surface Modular Crate",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbarer Frachtcontainer mit verstärkten Kanten, integrierten Verriegelungen und einem seitlichen Statusdisplay. Griffe und Stapelzapfen ermöglichen modulare Lagerung.",
+  "tags": [
+    "crate",
+    "storage",
+    "modular",
+    "logistics",
+    "hard-surface",
+    "container"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    1.0,
+    0.8,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "crate_metal",
+      "color": "#3a3f47",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi cargo container metal texture with panel lines, rivets, and subtle scratches, top-down"
+    },
+    {
+      "name": "lock_metal",
+      "color": "#5a5f66",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed gunmetal texture with sharp machined edges"
+    },
+    {
+      "name": "display_glass",
+      "color": "#00ffaa",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic display texture with faint grid lines, emissive green"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface modular storage crate, rectangular, metal panels with green accent lights, corner reinforcements, locking latches, carry handles, stacking pegs, side status screen, clean technical aesthetic, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface modular cargo crate with locking latches and status displ",
+  "build_notes": "Build the main hull from a large box. Add a thinner box on top as a removable lid. Place four vertical cylinders at corners for reinforcement. Add two box-shaped latches on the front face. Create handle bars using horizontal cylinders on sides. Add small cylinders on top and bottom for stacking pegs. Attach a thin box on the side for a status display. Bevel edges slightly via extra edge loops on boxes.",
+  "created": "2026-12-16T15:49:45Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

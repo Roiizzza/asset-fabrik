@@ -1,0 +1,41 @@
+{
+  "id": "fantasy-stone-cairn",
+  "name": "Fantasy Stone Cairn",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein handbemalter Steinhaufen (Cairn) als Wegmarkierung, aus unregelmäßig gestapelten Felsblöcken mit Moosbewuchs.",
+  "tags": [
+    "cairn",
+    "landmark",
+    "stacked-stones",
+    "moss",
+    "trail-marker"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    1.0,
+    1.0,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#6d6d6d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stylized stone texture, flat colors, visible brush strokes, grey-brown tones, top-down"
+    },
+    {
+      "name": "green_moss",
+      "color": "#3a5a2a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted moss texture, clumpy tufts, vibrant green and yellow-green patches, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a hand-painted fantasy stone cairn, irregular stacked rocks, moss growing in crevices, stylized brush stroke textures, neutral background, 3d game asset",
+  "trellis_prompt": "low-poly hand-painted fantasy stone cairn, stacked rocks with moss, stylized ",
+  "build_notes": "The cairn consists of 6-7 flattened sphere and box primitives scaled unevenly to represent rocks. They are stacked vertically with slight random rotation and offset. The topmost stone is a cone primitive acting as a cap. Moss is represented by thin, scaled box primitives conforming to the top surfaces of lower rocks. Small pebble spheres scatter around the base. A thin torus primitive sits atop as a ceremonial ring.",
+  "created": "2026-12-16T15:47:34Z",
+  "attempts": 0
+}

@@ -1,0 +1,49 @@
+{
+  "id": "blacksmith-bellows",
+  "name": "Blacksmith Bellows",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Großer Doppelmantel-Bläsebalg aus Holz und Leder mit Eisendüse und Handhebel. Unverzichtbares Werkzeug für jede Schmiede, zeigt starke Gebrauchsspuren.",
+  "tags": [
+    "forge",
+    "tool",
+    "leather",
+    "air",
+    "crafting"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.7,
+    0.45,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "pine_rough",
+      "color": "#6d563a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough pine wood texture, knots, planing marks, pale warm yellow-brown, hand-painted style"
+    },
+    {
+      "name": "leather_tough",
+      "color": "#3d2314",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick tough leather texture, visible pores, heavy creases, stitching lines, dark reddish brown, hand-painted style"
+    },
+    {
+      "name": "iron_forge",
+      "color": "#2e2e2e",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forge iron texture, soot stains, hammered finish, heat discoloration near nozzle, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval blacksmith double-chamber bellows, isolated on neutral grey background, hand-painted fantasy style, rough pine wood frame, thick dark leather chamber, conical iron nozzle, wooden handle lever, leather intake valve flap, worn and sooty, warm earth tones, orthographic view",
+  "trellis_prompt": "hand-painted medieval blacksmith bellows wood leather iron nozzle lever",
+  "build_notes": "The base and top frames are flat boxes with rounded corners. Four vertical corner posts (cylinders) connect them. The side panels are thin boxes. The leather chamber is a large scaled box with a displaced center creating the accordion fold illusion via texture. The nozzle is a cone tapering from the front center. The handle is a long cylinder pivoting on a box hinge at the back top. The intake valve is a flat box flap on the bottom rear with a cylinder hinge pin. Iron corner straps (thin boxes) reinforce the wooden frame joints.",
+  "created": "2026-12-16T15:48:37Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

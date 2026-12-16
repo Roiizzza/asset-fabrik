@@ -1,0 +1,49 @@
+{
+  "id": "heavy-arbalest",
+  "name": "Heavy Arbalest",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere, stählerne Armbrust mit hölzernem Schaft, Kranichseilwinde und Stahlbogen. Wirkt massiv, funktional und kampferprobt.",
+  "tags": [
+    "crossbow",
+    "ranged",
+    "steel",
+    "wood",
+    "warfare"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.85,
+    0.18,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "wood_stained",
+      "color": "#4a2f1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark stained oak wood grain texture, worn edges, hand-painted style, top-down"
+    },
+    {
+      "name": "steel_dark",
+      "color": "#3a3a3e",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged steel texture, subtle hammer marks, rust spots near edges, hand-painted style"
+    },
+    {
+      "name": "leather_worn",
+      "color": "#2b1b0e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, cracked surface, stitching holes, dark brown, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a heavy medieval arbalest crossbow, isolated on neutral grey background, hand-painted fantasy style, dark wood stock, dark steel prod and cranequin, worn leather straps, warm earth tones, high detail, orthographic view",
+  "trellis_prompt": "hand-painted medieval heavy arbalest crossbow dark wood steel prod cranequin",
+  "build_notes": "The stock is a long tapered box with a recessed bolt groove. The steel prod is a flattened curved cylinder pair forming a recurve bow. The stirrup is a bent torus at the front. The cranequin winding mechanism uses nested cylinders and a box housing on the side. The trigger mechanism is a small box assembly under the stock. The string is a thin cylinder connecting prod tips. Iron bands are thin flattened tori reinforcing the stock. A simple sight bridge sits atop the stock near the trigger.",
+  "created": "2026-12-16T15:48:37Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

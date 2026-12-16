@@ -1,0 +1,42 @@
+{
+  "id": "iron-bound-strongbox",
+  "name": "Iron-Bound Strongbox",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine kleine, schwere Truhe aus Eichenholz mit dicken Eisenbändern, komplexem Schlossblech und zwei Traggriffen. Strahlt Sicherheit und Alter aus.",
+  "tags": [
+    "chest",
+    "storage",
+    "secure",
+    "ironwood",
+    "valuables"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.55,
+    0.35,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "oak_aged",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak planks texture, visible grain, nail holes, subtle cracks, warm brown, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_black",
+      "color": "#1c1c1c",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable blackened iron texture, hammered surface, subtle rust streaks, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a small medieval iron-bound strongbox, isolated on neutral grey background, hand-painted fantasy style, thick oak planks, heavy black iron bands, complex lock plate on front, two heavy side handles, worn edges, warm earth tones, orthographic view",
+  "trellis_prompt": "hand-painted medieval small strongbox oak iron bands lock plate handles",
+  "build_notes": "The main body consists of six plank boxes forming a cube with a separate lid box. Four vertical iron bands (flattened tori) wrap the corners. Two horizontal bands wrap the circumference. The lock plate is a detailed box on the lid front with a cylinder keyhole. The hasp is a bent box attached to the body, locking over a staple on the lid. Two heavy handles are bent tori on the sides, mounted on box brackets. Four conical feet protect the bottom corners. Hinges are three flat boxes on the back.",
+  "created": "2026-12-16T15:48:37Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

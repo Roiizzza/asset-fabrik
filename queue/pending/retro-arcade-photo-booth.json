@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-photo-booth",
+  "name": "Retro Arcade Photo Booth",
+  "category": "props",
+  "style": "retro arcade",
+  "description": "Eine klassische Retro-Arcade-Fotokabine mit Vorhang, Sitzbank, Blitz, Münzeinwurf und Druckerschlitz.",
+  "tags": [
+    "photo-booth",
+    "arcade-cabinet",
+    "camera",
+    "nostalgia",
+    "interactive-prop"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.5,
+    1.2,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#e84d4d",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glossy red painted metal cabinet texture, coin slot decals, slight scratches, retro arcade style, top-down"
+    },
+    {
+      "name": "plastic_screen",
+      "color": "#000000",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black CRT monitor screen texture, curved glass reflection, scanline hint, top-down"
+    },
+    {
+      "name": "velvet_curtain",
+      "color": "#4b0082",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable deep purple velvet fabric texture, soft folds, subtle sheen, theater curtain style, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a retro arcade photo booth, red glossy metal cabinet, purple velvet curtain rod, bench seat, camera lens housing, flash cube, coin slot, photo print slot, start button panel, roof light, neutral background, 3d render",
+  "trellis_prompt": "low-poly retro arcade photo booth, red cabinet, purple curtain, camera, flash",
+  "build_notes": "The main cabinet is a large hollow box. A seat bench is a long box inside. A curtain rod is a horizontal cylinder across the front opening. The curtain is a thin scaled box with velvet material. The camera housing is a box on a short cylinder stalk on the roof interior. A flash unit is a cube on top. A coin slot is a thin cylinder on the exterior. A print slot is a thin horizontal box at waist height. A control panel with cylindrical buttons sits beside the screen. A roof light is a sphere on a short cylinder.",
+  "created": "2026-12-16T15:47:34Z",
+  "attempts": 0
+}

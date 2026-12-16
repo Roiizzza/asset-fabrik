@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hard-surface-shield-emitter",
+  "name": "Sci-Fi Hard Surface Shield Emitter",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein stationärer Schildprojektor mit quadratischem Sockel, zentralem Emissionskern und vier ringförmigen Spulen. Kühlrippen, Statusleuchten und Kabelkanäle verstärken den technischen Look.",
+  "tags": [
+    "shield",
+    "emitter",
+    "defense",
+    "stationary",
+    "hard-surface",
+    "glow"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.5,
+    1.5,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2a2e35",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi metal panel texture with subtle brushed lines and recessed bolts, top-down"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy field texture with hexagon grid pattern, emissive cyan"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#ffffff",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel trim texture with sharp beveled edges"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface shield emitter device, freestanding, metal panels with cyan glow strips, four toroidal coils, central core, cooling fins, technical clean look, neutral grey background, 8k render",
+  "trellis_prompt": "sci-fi hard surface shield emitter with four glowing coils and metal panels",
+  "build_notes": "Create a square base platform from a scaled box. Add a tall central cylinder for the core. Place four large torus shapes around the core as emitter coils. Attach four rectangular box struts connecting base to core. Add thin box fins on the core for cooling. Place small cylinders on the base as status lights. Run thin cylinders along struts as cable conduits. Top the core with a cone shape as a protective cap.",
+  "created": "2026-12-16T15:49:45Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

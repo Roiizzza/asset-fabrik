@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hard-surface-wall-terminal",
+  "name": "Sci-Fi Hard Surface Wall Terminal",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontiertes Bedienterminal mit abgeschrägtem Gehäuse, integriertem Touchscreen, physischen Tastenclustern und seitlichen Kabelanschlüssen. Status-LEDs und Montagebügel vervollständigen das Gerät.",
+  "tags": [
+    "terminal",
+    "console",
+    "interface",
+    "wall-mounted",
+    "hard-surface",
+    "prop"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.6,
+    0.2,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#1e2228",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi wall panel texture with subtle carbon fiber weave and mounting holes, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ddff",
+      "roughness": 0.02,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable transparent touchscreen texture with faint capacitive grid, emissive cyan"
+    },
+    {
+      "name": "key_plastic",
+      "color": "#444850",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte technical plastic texture with slight grain for grip"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface wall terminal, angled chassis, large glowing touchscreen, physical keyboard deck with chunky keys, side cable ports, status LEDs, mounting brackets, clean technical style, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface wall terminal with touchscreen and chunky keyboard",
+  "build_notes": "Create a wedge-shaped backplate using a tapered box. Attach a flat box on the front face for the screen bezel. Place a thin plane/box inside for the glass screen. Build a lower deck box for the keyboard area. Populate keyboard with a grid of small boxes as key clusters. Add cylinders on the sides for cable ports. Place small spheres along the top edge as status LEDs. Add two L-shaped boxes on the back for wall mounting brackets.",
+  "created": "2026-12-16T15:49:45Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

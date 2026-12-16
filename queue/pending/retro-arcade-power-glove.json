@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-power-glove",
+  "name": "Retro Arcade Power Glove",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger Retro-Arcade Power-Handschuh mit sichtbaren Gelenken, Knöpfen und Kabelansatz für Highscore-Action.",
+  "tags": [
+    "power-glove",
+    "controller",
+    "retro-gaming",
+    "wearable",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.2,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#1a1a2e",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte dark plastic texture, subtle injection molding marks, dark navy blue, top-down"
+    },
+    {
+      "name": "chrome_accents",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome metal texture, mirror reflection, clean edges, top-down"
+    },
+    {
+      "name": "red_buttons",
+      "color": "#ff0000",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red plastic button texture, raised center, slight wear, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a retro arcade power glove, chunky dark plastic forearm cuff, articulated finger cylinders, chrome knuckle joints, red buttons on back of hand, coiled cable, neutral background, 3d render",
+  "trellis_prompt": "low-poly retro arcade power glove, chunky dark plastic, chrome joints, red bu",
+  "build_notes": "The forearm cuff is a hollow box primitive. The back-of-hand plate is a flattened box. Four finger tubes are long cylinders capped with spheres. The thumb is a shorter cylinder. Knuckle joints are torus primitives connecting finger segments. A control panel box sits on the wrist with cylindrical buttons. A coiled cable is a thick torus spring shape exiting the cuff. A sensor array uses small boxes on the fingertips.",
+  "created": "2026-12-16T15:47:34Z",
+  "attempts": 0
+}
