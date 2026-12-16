@@ -1,0 +1,174 @@
+{
+  "id": "hand-painted-fantasy-spellbook",
+  "name": "Hand-Painted Fantasy Spellbook",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Ein dickes Zauberbuch mit Ledereinband, Metallbeschlägen, Edelsteinverschluss und leuchtenden Runen.",
+  "tags": [
+    "spellbook",
+    "magic",
+    "fantasy",
+    "book",
+    "accessory"
+  ],
+  "size_m": [
+    0.22,
+    0.06,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "leather_cover",
+      "color": "#3d2b1f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture with embossed pattern, top-down"
+    },
+    {
+      "name": "metal_fittings",
+      "color": "#c5a055",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged brass metal texture with engravings, top-down"
+    },
+    {
+      "name": "magic_gem",
+      "color": "#5a5a9e",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable faceted gemstone texture with internal glow, top-down"
+    }
+  ],
+  "created": "2026-12-16T18:20:23Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9497,
+  "dims": [
+    0.957,
+    1.378,
+    0.3
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob ähnliches Zauberbuch, aber mit falschen Proportionen und vereinfachten Eckbeschlägen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein flaches, breitformatiges Zauberbuch mit Messing-Eckbeschlägen und zentralem Edelstein, das jedoch die hohen Proportionen, die drei Rückenbänder und die magischen Runen der Referenz vermissen lässt",
+      "geometry_problems": [
+        "Füge drei horizontale Lederbänder am Buchrücken hinzu, jeweils ca. 0.004 m dick, gleichmäßig über die Rückenhöhe verteilt.",
+        "Skaliere den Buchkorpus auf Breite 0.22 m, Höhe 0.3 m, Tiefe 0.06 m, da das Modell aktuell zu breit und zu flach ist.",
+        "Füge sichtbare Messing-Nieten an den vier Eckbeschlägen hinzu, ca. 0.002 m Durchmesser pro Niete."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein breit-flaches Buch im Querformat mit Messing-Eckbeschlägen, das den Hochformat-Charakter, den zentralen Edelsteinverschluss und die magischen Runen der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Buchkorpus: Das Modell liegt im Querformat statt im Hochformat; auf Zielmaße Breite 0.22 m, Tiefe 0.06 m, Höhe 0.3 m bringen und so ausrichten, dass die Höhe deutlich größer als die Breite ist.",
+        "Rücken: Drei horizontale Lederbänder am Buchrücken hinzufügen, gleichmäßig über die Höhe verteilt.",
+        "Vorderseite: Zentralen Messing-Ring mit blauem facettiertem Edelstein als Verschluss in der Mitte der Vorderseite hinzufügen.",
+        "Eckbeschläge: Vier eckige Messingplatten mit Nieten an allen vier Ecken verkleinern und als flache Beschläge ausführen, aktuell zu groß und klobig."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob ähnliches Zauberbuch, aber mit falschen Proportionen und vereinfachten Eckbeschlägen.",
+      "geometry_problems": [
+        "Buchkorpus: Breite verringern und Höhe erhöhen, um Referenz-Verhältnis ca. 1.4:1 (Höhe:Breite) zu erreichen; aktuell zu breit und zu flach.",
+        "Eckbeschläge: Auf einfache eckige Messingplatten mit Nieten vereinfachen und verkleinern; aktuell zu groß und zu ornamentiert.",
+        "Rücken: Drei deutliche horizontale Lederbänder hinzufügen; aktuell nur gerippte Struktur ohne klare Bänder.",
+        "Buchschnitt: Auf dünne obere und untere Seitenkanten reduzieren; aktuell zu dick und unregelmäßig."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu flaches und breites Buch mit groben Metallplatten statt eines hohen Zauberbuchs mit leuchtenden Runen und blauem Edelstein.",
+      "geometry_problems": [
+        "Buchkorpus: Höhe auf 0.3 m und Breite auf 0.22 m anpassen, um das schmale, hohe Referenz-Format (Höhe:Breite ca. 1.4:1) statt des aktuellen flachen Quaders zu erreichen.",
+        "Rücken: Drei horizontale, erhabene Lederbänder am Buchrücken hinzufügen.",
+        "Zentralverschluss: Die zentrale goldene Platte durch einen Messing-Ring mit blauem facettiertem Edelstein in der Mitte der Vorderseite ersetzen.",
+        "Eckbeschläge: Die vier abgerundeten Platten durch eckige Messing-Platten mit Nieten an allen vier Ecken ersetzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1130324,
+    "model.fbx": 1947868
+  }
+}

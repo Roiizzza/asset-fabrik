@@ -1,0 +1,196 @@
+{
+  "id": "retro-arcade-hover-cart",
+  "name": "Retro Arcade Hover Cart",
+  "category": "vehicles",
+  "style": "retro arcade",
+  "description": "Ein schwebender Einkaufswagen im 80er-Jahre-Arcade-Look mit Neon-Akzenten und kantigem Cockpit.",
+  "tags": [
+    "hover",
+    "cart",
+    "neon",
+    "retro",
+    "vehicle"
+  ],
+  "size_m": [
+    1.5,
+    0.8,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#D946EF",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed metal texture with subtle scratches, top-down"
+    },
+    {
+      "name": "neon_glass",
+      "color": "#22D3EE",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon tube texture, emissive map, top-down"
+    },
+    {
+      "name": "plastic_seat",
+      "color": "#D946EF",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth colored plastic texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T18:33:57Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11914,
+  "dims": [
+    0.614,
+    0.708,
+    1.0
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein pinker Gitter-Einkaufswagen mit cyan Innenflächen und großen Speichenrädern, der grob an den Retro Arcade Hover Cart erinnert, aber in Kabine, Griff und Sitz stark abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein pinker, geschlossener Kasten mit Rädern, der keinen erkennbaren Einkaufswagen-Korb, keine Kabine, keinen Griff und keine cyan Akzente aufweist.",
+      "geometry_problems": [
+        "Kabine: Fehlenden trapezförmigen Quader oben auf dem Korb hinzufügen, ca. 0.4 m hoch, hellblau/cyan, leicht nach hinten geneigt.",
+        "Griff: Pinken Rohrbogen hinten über der Kabine anbringen, Endkappen pink, Bogenhöhe ca. 0.3 m über der Kabine.",
+        "Korb: Geschlossenes pinkes Volumen in offenen Korb mit vertikalen Gitterstäben und cyan Einsätzen umbauen, offene Oberseite.",
+        "Bildschirm: Leuchtende cyan Fläche an der Front der Kabine einfügen, ca. 0.3 x 0.2 m, neon_glas Material."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein pinker offener Karren mit Speichenrädern und Griff, der keinen Einkaufswagen mit Arcade-Kabine und Gitterkorb darstellt.",
+      "geometry_problems": [
+        "Kabine: Fehlende trapezförmige Kabine (ca. 0.6 m breit, 0.4 m tief, 0.5 m hoch) oben auf dem Korb hinzufügen, hellblau/cyan, leicht nach hinten geneigt.",
+        "Korb: Offene pink Mulde in geschlossenen Gitterkorb (ca. 0.8 m breit, 0.5 m tief, 0.4 m hoch) mit vertikalen Stäben und cyan Einsätzen umgestalten.",
+        "Räder: Vier große Speichenräder durch kleine Räder (Durchmesser ca. 0.15 m) mit schwarzen Reifen, grauen Naben und pinker Mitte ersetzen, an den vier Ecken des Untergestells platzieren.",
+        "Untergestell: Breite auf 1.5 m und Gesamthöhe auf ca. 1.0 m anpassen, damit Breite:Höhe ca. 1:1.3 entspricht."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, cyanfarbenes Fahrgestell mit vier Rädern ohne Kabine, Griff oder Gitter, das nicht an einen Retro Arcade Hover Cart erinnert.",
+      "geometry_problems": [
+        "Kabine fehlt: Trapezförmigen cyanen Quader oben auf dem Korb platzieren, ca. 0,5 m hoch und 0,4 m breit.",
+        "Griff fehlt: Pinken Rohrbogen hinter der Kabine als Bogen anbringen, Endkappen pink.",
+        "Korb-Gitter fehlt: Pinkes Gitter mit vertikalen Stäben und cyanen Einsätzen in die Mitte des Untergestells setzen.",
+        "Untergestell falsch ausgeführt: Pinkes Rechteck-Profil statt cyanfarbenem Rahmen unter den vier Rädern anordnen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein lila Einkaufswagen mit zu flacher Kabine, übergroßen Rädern und fehlenden cyan Neon-Akzenten, der die Referenz nur grob andeutet.",
+      "geometry_problems": [
+        "Kabine: Zu flach und breit; Höhe um ca. 0.4 m erhöhen, Breite um ca. 0.3 m verringern, trapezförmig und leicht nach hinten geneigt ausrichten.",
+        "Räder: Zu groß; Durchmesser um ca. 0.15 m reduzieren und an den vier Ecken des flachen Untergestells platzieren.",
+        "Untergestell: Zu hoch; auf ca. 0.15 m Höhe als flaches pinkes Rechteck-Profil reduzieren.",
+        "Neon-Glas-Einsätze: Fehlen als separate Flächen; cyan leuchtende Gitterfüllung im Korb und Frontbildschirm an der Kabine hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein pinker Gitter-Einkaufswagen mit cyan Innenflächen und großen Speichenrädern, der grob an den Retro Arcade Hover Cart erinnert, aber in Kabine, Griff und Sitz stark abweicht.",
+      "geometry_problems": [
+        "Kabine: Als kompaktes, leicht nach hinten geneigtes Trapez oben auf dem Korb ausführen (aktuell flacher waagerechter Quader).",
+        "Griff: Als pinken Rohrbogen nur hinten über der Kabine ausführen, nicht als kompletter Bogen über die gesamte Oberbreite.",
+        "Untergestell: Als solides pinkes Rechteck-Profil unter dem Korb ausführen, nicht als offenes Gitter bis zum Boden.",
+        "Räder: Verkleinern und als Zylinder mit schwarzem Reifen, grauer Nabe und pinker Mitte ausführen (aktuell zu große Speichenräder)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1171968,
+    "model.fbx": 2165804
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "cartoon-chunky-golden-idol",
+  "name": "Cartoon Chunky Golden Idol",
+  "category": "decoration",
+  "style": "cartoon chunky",
+  "description": "Eine kleine, dicke Goldstatuette auf Sockel mit übergroßem Kopf, Headdress und Stab. Komisch-heroisch, klare Kanten, leuchtendes Gold.",
+  "tags": [
+    "idol",
+    "statue",
+    "gold",
+    "treasure",
+    "cartoon"
+  ],
+  "size_m": [
+    0.25,
+    0.2,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "gold_metal",
+      "color": "#E6C85A",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished gold metal texture with subtle brushed lines, top-down"
+    },
+    {
+      "name": "gemstone",
+      "color": "#1E90FF",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faceted ruby gemstone texture, deep red, top-down"
+    },
+    {
+      "name": "painted_wood",
+      "color": "#B8860B",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark stained wood plank texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T18:37:58Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9188,
+  "dims": [
+    0.37,
+    0.388,
+    0.5
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein einfarbiges, untexturiertes Low-Poly-Modell einer dicken Statuette, das grob an ein Goldenes Idol erinnert, aber ohne blaue Augen, ohne spitze Krone und ohne getrennten übergroßen Kopf.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 2
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine bullige, goldfarbene Figur ohne Sockel, mit zu niedriger Krone und fehlenden Stäben sowie blauen Augen.",
+      "geometry_problems": [
+        "Krone: Zu niedrig und nicht spitz, als hohe spitze Pyramide ca. 0.1 m über dem Kopf modellieren.",
+        "Basis: Fehlender rechteckiger Sockel unter den Füßen als flacher Quader hinzufügen.",
+        "Stäbe: Fehlende Zylinder in den Händen hinzufügen, rechts waagerecht und links senkrecht.",
+        "Kragen: Fehlender Torus/Ring um den Hals hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dicker, goldener Buddha-ähnlicher Figur mit Ohren, kleiner Krone und runder Basis, der kaum Ähnlichkeit mit der Referenz hat.",
+      "geometry_problems": [
+        "Basis: Rechteckige flache Basis fehlt; runde Basis durch rechteckige Basis ca. 0.25x0.2x0.05 m ersetzen.",
+        "Krone: Krone zu klein und nicht spitz; durch hohen spitzen Quader/Pyramide ca. 0.1 m hoch ersetzen.",
+        "Arme: Arme mit Stäben fehlen komplett; rechten Arm waagerecht mit Stab und linken Arm senkrecht mit Stab am Torso anbringen.",
+        "Beine und Füße: Kurze Zylinder-Beine und abgerundete Quader-Füße fehlen; unter dem Torso hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbiges, untexturiertes Low-Poly-Modell einer dicken Statuette, das grob an ein Goldenes Idol erinnert, aber ohne blaue Augen, ohne spitze Krone und ohne getrennten übergroßen Kopf.",
+      "geometry_problems": [
+        "Kopf: Als übergroße separate Kugel über dem Torso ausbilden, Durchmesser ca. 0.15 m, nach oben versetzt, damit er vom Rumpf abhebt.",
+        "Krone: Als hoher spitzer Quader/Pyramide auf dem Kopf modellieren, Höhe ca. 0.1 m, spitz zulaufend nach oben, damit sie der höchste Punkt ist.",
+        "Rechter Stab: Waagerecht in der rechten Hand platzieren, Länge ca. 0.15 m, nicht neben der Figur schweben lassen.",
+        "Linker Stab: Senkrecht in der linken Hand platzieren, Länge ca. 0.2 m, nicht neben der Figur stehen lassen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine sitzende, goldene Figur mit Stab und Krone, die keinerlei Ähnlichkeit mit der stehenden, chunky Referenzfigur hat und wichtige Teile wie Basis, Beine, Bauch und blaue Augen vermissen lässt.",
+      "geometry_problems": [
+        "Korperhaltung: Figur ist sitzend statt stehend; in aufrechte stehende Pose aendern, Hohe ca. 0.5 m, Breite ca. 0.25 m.",
+        "Basis: Fehlender rechteckiger Sockel; flachen Quader als Basis unter die Figur setzen, ca. 0.25 x 0.2 x 0.05 m.",
+        "Beine und Fuesse: Fehlende kurze Zylinder als Beine und abgerundete Quader als Fuesse; unter den Torso setzen.",
+        "Torso: Fehlender grosser kugeliger Bauch und Brustpanzer; als getrennte Teile modellieren und ueber den Beinen anordnen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Eine hochschlanke Figur mit breitem Hut und gerocktem Unterkörper statt einer kompakten, bulligen Goldstatuette mit spitzer Krone und kugeligem Bauch.",
+      "geometry_problems": [
+        "Basis: Fehlender rechteckiger Sockel; flachen Quader ca. 0.25m breit x 0.2m tief x 0.05m hoch unter die Figur setzen.",
+        "Torso: Langer gerippter Rock statt kugeligem Bauch mit Brustpanzer; zu großem kugelförmigen Bauch mit oberem Panzer umformen.",
+        "Krone: Breiter flacher Hut statt hoher spitzer Pyramide; zu hoher spitzer Quader/Pyramide ca. 0.1m hoch auf dem Kopf umformen.",
+        "Fuesse: Fehlende abgerundete Fuesse; zwei abgerundete Quader ca. 0.05m hoch unten links und rechts an der Basis ansetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1139036,
+    "model.fbx": 1904252
+  }
+}

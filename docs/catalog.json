@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T18:30:39Z",
-  "count": 159,
+  "generated": "2026-12-16T18:43:21Z",
+  "count": 162,
   "categories": {
     "containers": 16,
+    "vehicles": 15,
     "architecture": 15,
+    "decoration": 14,
+    "characters-accessories": 14,
     "tools": 14,
-    "vehicles": 14,
-    "decoration": 13,
     "props": 13,
     "furniture": 13,
-    "characters-accessories": 13,
     "nature": 13,
     "food": 13,
     "weapons": 11,
@@ -20,6 +20,177 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-golden-idol",
+      "name": "Cartoon Chunky Golden Idol",
+      "category": "decoration",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Eine kleine, dicke Goldstatuette auf Sockel mit übergroßem Kopf, Headdress und Stab. Komisch-heroisch, klare Kanten, leuchtendes Gold.",
+      "tags": [
+        "idol",
+        "statue",
+        "gold",
+        "treasure",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.37,
+        0.388,
+        0.5
+      ],
+      "created": "2026-12-16T18:37:58Z",
+      "method": "trellis",
+      "materials": [
+        "gold_metal",
+        "gemstone",
+        "painted_wood"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-golden-idol/model.glb",
+        "preview": "assets/cartoon-chunky-golden-idol/preview.webp",
+        "fbx": "assets/cartoon-chunky-golden-idol/model.fbx",
+        "concept": "assets/cartoon-chunky-golden-idol/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139036,
+        "model.fbx": 1904252
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein einfarbiges, untexturiertes Low-Poly-Modell einer dicken Statuette, das grob an ein Goldenes Idol erinnert, aber ohne blaue Augen, ohne spitze Krone und ohne getrennten übergroßen Kopf.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 2
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-hover-cart",
+      "name": "Retro Arcade Hover Cart",
+      "category": "vehicles",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein schwebender Einkaufswagen im 80er-Jahre-Arcade-Look mit Neon-Akzenten und kantigem Cockpit.",
+      "tags": [
+        "hover",
+        "cart",
+        "neon",
+        "retro",
+        "vehicle"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.614,
+        0.708,
+        1.0
+      ],
+      "created": "2026-12-16T18:33:57Z",
+      "method": "trellis",
+      "materials": [
+        "painted_metal",
+        "neon_glass",
+        "plastic_seat"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-hover-cart/model.glb",
+        "preview": "assets/retro-arcade-hover-cart/preview.webp",
+        "fbx": "assets/retro-arcade-hover-cart/model.fbx",
+        "concept": "assets/retro-arcade-hover-cart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1171968,
+        "model.fbx": 2165804
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein pinker Gitter-Einkaufswagen mit cyan Innenflächen und großen Speichenrädern, der grob an den Retro Arcade Hover Cart erinnert, aber in Kabine, Griff und Sitz stark abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-spellbook",
+      "name": "Hand-Painted Fantasy Spellbook",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein dickes Zauberbuch mit Ledereinband, Metallbeschlägen, Edelsteinverschluss und leuchtenden Runen.",
+      "tags": [
+        "spellbook",
+        "magic",
+        "fantasy",
+        "book",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.957,
+        1.378,
+        0.3
+      ],
+      "created": "2026-12-16T18:20:23Z",
+      "method": "trellis",
+      "materials": [
+        "leather_cover",
+        "metal_fittings",
+        "magic_gem"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-spellbook/model.glb",
+        "preview": "assets/hand-painted-fantasy-spellbook/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-spellbook/model.fbx",
+        "concept": "assets/hand-painted-fantasy-spellbook/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1130324,
+        "model.fbx": 1947868
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob ähnliches Zauberbuch, aber mit falschen Proportionen und vereinfachten Eckbeschlägen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "reinforced-scroll-coffer",
       "name": "Reinforced Scroll Coffer",
