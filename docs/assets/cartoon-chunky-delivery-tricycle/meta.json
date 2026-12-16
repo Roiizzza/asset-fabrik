@@ -1,0 +1,173 @@
+{
+  "id": "cartoon-chunky-delivery-tricycle",
+  "name": "Cartoon Chunky Delivery Tricycle",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein buntes Lieferdreirad mit kastenförmigem Rahmen, drei dicken Rädern, Laderaum, Lenker, Sitz, Pedalen, Glocke und Korb.",
+  "tags": [
+    "tricycle",
+    "delivery",
+    "cartoon",
+    "vehicle"
+  ],
+  "size_m": [
+    1.2,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "metal_bright",
+      "color": "#C0C0C0",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable bright painted metal with subtle gloss, top-down view"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1A1A1A",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tire tread pattern, top-down view"
+    },
+    {
+      "name": "wood_cargo",
+      "color": "#D2B48C",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wood plank texture, top-down view"
+    }
+  ],
+  "created": "2026-12-16T00:05:24Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10285,
+  "dims": [
+    0.711,
+    1.248,
+    1.0
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein blaues Lieferdreirad mit schwarzer runder Ladebox statt rechteckiger Holzkiste, fehlenden Holzstreben und dunklen Felgen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blaues Lieferdreirad mit schwarzer runder Ladebox statt rechteckiger Holzkiste, fehlenden Holzstreben und dunklen Felgen.",
+      "geometry_problems": [
+        "Ladebox: Von rundem schwarzem Behälter in rechteckige offene Holzkiste umformen, über rechtem Hinterrad platzieren, ca. 0.4 x 0.3 x 0.3 m (BxTxH).",
+        "Strebeträger: Schräge Holzleiste unter der Ladebox hinzufügen, verbindet Box mit Rahmen, ca. 0.2 m lang.",
+        "Felgen: Vorder- und Hinterradfelgen auf silberne Metallfelgen ändern, Vorderrad ca. 0.35 m, Hinterrad ca. 0.2 m Durchmesser.",
+        "Pedale: Pedale unten mittig nahe Hinterrad auf schwarz ändern, ca. 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein rotes Fahrrad-ähnliches Modell ohne Ladebox, mit falscher Radanzahl und fehlenden Hauptteilen wie Holzbox, Strebeträgern und Pedalen.",
+      "geometry_problems": [
+        "Ladebox fehlt komplett: Füge einen rechteckigen, oben offenen Holzquader rechts hinten über dem Hinterrad hinzu (ca. 0,4 x 0,3 x 0,3 m) und verbinde ihn mit Rahmen und Strebeträger.",
+        "Rahmen falsch: Der Rahmen ist rot und gerade; ändere ihn zu blauem, gebogenem Metallrohr wie in der Referenz, das Gabel und Hinterachse verbindet.",
+        "Vorderrad/Gabel fehlt oder falsch: Füge eine blaue Metallgabel oben am Rahmen hinzu und platziere ein dickes Vorderrad mit silberner Felge links vorne.",
+        "Pedale fehlen: Füge schwarze Pedale unten mittig nahe dem Hinterrad hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das gebaute Modell ist ein abstraktes, graues Fahrzeug mit blauen Akzenten und einer zentralen Kabine, das keinerlei Ähnlichkeit mit dem blauen Holz-Lieferdreirad der Referenz aufweist.",
+      "geometry_problems": [
+        "Rahmen: Ein gebogenes blaues Metallrohr als zentralen Rahmen hinzufügen, der die Vordergabel mit der Hinterachse verbindet (ca. 1.0 m hoch, zentral).",
+        "Ladebox: Einen offenen hellbraunen Holzquader rechts hinten über dem Hinterrad hinzufügen (ca. 0.4 x 0.4 x 0.4 m).",
+        "Lenker: Einen silbernen gebogenen Lenker mit schwarzen Griffen oben am Lenkrohr positionieren (ca. 1.0 m hoch).",
+        "Vorderrad/Gabel: Ein schwarzes Gummirad mit silberner Felge und einer blauen Gabel links vorne am Rahmen hinzufügen (Rad ca. 0.4 m Durchmesser)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein blaues Dreirad mit großer grauer Vorderabdeckung und Sitz, das kaum Ähnlichkeit mit dem Referenz-Lieferdreirad hat.",
+      "geometry_problems": [
+        "Ladebox: Die offene Holzkiste rechts hinten fehlt komplett; füge eine rechteckige offene Holzkiste (ca. 0.4 x 0.3 x 0.3 m) rechts hinten über dem Hinterrad hinzu.",
+        "Vorderrad: Das Vorderrad sitzt zentral statt links vorne; versetze es ca. 0.3 m nach links vorne und verlängere die Gabel entsprechend.",
+        "Lenker: Der Lenker ist falsch geformt und positioniert; forme ihn als gebogenes silbernes Rohr mit schwarzen Griffen und setze ihn oben am Steuerrohr an.",
+        "Rahmen: Der blaue Rahmen verläuft falsch; forme ihn als zentrales gebogenes Rohr von der Vordergabel zur Hinterachse neu (Länge ca. 0.8 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132128,
+    "model.fbx": 2012124
+  }
+}

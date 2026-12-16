@@ -1,25 +1,80 @@
 {
-  "generated": "2026-12-16T00:02:59Z",
-  "count": 110,
+  "generated": "2026-12-16T00:05:51Z",
+  "count": 112,
   "categories": {
+    "vehicles": 10,
     "food": 10,
     "containers": 10,
     "props": 10,
     "architecture": 10,
     "nature": 10,
+    "furniture": 9,
     "characters-accessories": 9,
-    "vehicles": 9,
     "decoration": 9,
     "tools": 9,
     "sci-fi": 8,
-    "weapons": 8,
-    "furniture": 8
+    "weapons": 8
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-delivery-tricycle",
+      "name": "Cartoon Chunky Delivery Tricycle",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein buntes Lieferdreirad mit kastenförmigem Rahmen, drei dicken Rädern, Laderaum, Lenker, Sitz, Pedalen, Glocke und Korb.",
+      "tags": [
+        "tricycle",
+        "delivery",
+        "cartoon",
+        "vehicle"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.711,
+        1.248,
+        1.0
+      ],
+      "created": "2026-12-16T00:05:24Z",
+      "method": "trellis",
+      "materials": [
+        "metal_bright",
+        "rubber_tire",
+        "wood_cargo"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-delivery-tricycle/model.glb",
+        "preview": "assets/cartoon-chunky-delivery-tricycle/preview.webp",
+        "fbx": "assets/cartoon-chunky-delivery-tricycle/model.fbx",
+        "concept": "assets/cartoon-chunky-delivery-tricycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132128,
+        "model.fbx": 2012124
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blaues Lieferdreirad mit schwarzer runder Ladebox statt rechteckiger Holzkiste, fehlenden Holzstreben und dunklen Felgen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-cheese-wheel",
       "name": "Low-Poly Stylized Cheese Wheel",
@@ -67,6 +122,60 @@
           "teile": 5,
           "proportionen": 5,
           "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-desk",
+      "name": "Retro Arcade Pixel Desk",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Ein pixeliger Schreibtisch mit eingebautem Monitor, Tastatur und Joystick, im Arcade-Look.",
+      "tags": [
+        "desk",
+        "arcade",
+        "retro"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.396,
+        0.39,
+        0.75
+      ],
+      "created": "2026-12-15T23:59:59Z",
+      "method": "trellis",
+      "materials": [
+        "plastic",
+        "neon",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-desk/model.glb",
+        "preview": "assets/retro-arcade-pixel-desk/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-desk/model.fbx",
+        "concept": "assets/retro-arcade-pixel-desk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114520,
+        "model.fbx": 1756076
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob erkennbare Arcade-Konsole mit abgeschrägter Oberkante und cyan Akzenten, aber fehlendem Joystick, fehlenden Vorderfüßen, falschen bunten Tasten und Camo-Muster statt dunklem Kunststoff.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
         },
         "draft": true
       }

@@ -1,0 +1,193 @@
+{
+  "id": "retro-arcade-pixel-desk",
+  "name": "Retro Arcade Pixel Desk",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein pixeliger Schreibtisch mit eingebautem Monitor, Tastatur und Joystick, im Arcade-Look.",
+  "tags": [
+    "desk",
+    "arcade",
+    "retro"
+  ],
+  "size_m": [
+    1.2,
+    0.7,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "plastic",
+      "color": "#2b2d30",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable dark plastic panel texture, top-down"
+    },
+    {
+      "name": "neon",
+      "color": "#00f0ff",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glowing neon cyan texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#1a1b1e",
+      "roughness": 0.5,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
+    }
+  ],
+  "created": "2026-12-15T23:59:59Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7539,
+  "dims": [
+    0.396,
+    0.39,
+    0.75
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob erkennbare Arcade-Konsole mit abgeschrägter Oberkante und cyan Akzenten, aber fehlendem Joystick, fehlenden Vorderfüßen, falschen bunten Tasten und Camo-Muster statt dunklem Kunststoff.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher Arcade-Schrank, dem jedoch fast alle charakteristischen Teile und Details fehlen.",
+      "geometry_problems": [
+        "Bildschirm: Fehlendes eingelassenes Display mittig oben hinzufügen (Rechteck, schwarz, pixeles Spielbild), ca. 0.4m breit x 0.3m hoch.",
+        "Tastatur: Fehlende Tastatur links vorne hinzufügen (rechteckige Tasten, schwarz mit cyan Beleuchtung), ca. 0.3m breit x 0.15m tief.",
+        "Joystick: Fehlenden Joystick links auf Tastenfeld hinzufügen (Kugel auf Stiel, rot-schwarz), Höhe ca. 0.15m.",
+        "Füße: Fehlende Füße vorne links und rechts hinzufügen (Quader, dunkelgrau), je ca. 0.05m x 0.05m x 0.03m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Arcade-Konsole mit abgeschrägter Oberkante und cyan Akzenten, aber fehlendem Joystick, fehlenden Vorderfüßen, falschen bunten Tasten und Camo-Muster statt dunklem Kunststoff.",
+      "geometry_problems": [
+        "Joystick links auf dem Tastenfeld hinzufügen (Kugel auf Stiel, rot-schwarz, ca. 0.15 m hoch).",
+        "Zwei dunkle Füße an der Vorderseite links und rechts hinzufügen (Quader, ca. 0.05 m hoch).",
+        "Große cyan Taste (Zylinder) rechts vorne auf dem Tastenfeld hinzufügen (Durchmesser ca. 0.1 m).",
+        "Obere Ecken des Korpuss stärker nach hinten abschrägen, um die Referenzsilhouette zu treffen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stehender Arcade-Automat in Lila und Schwarz statt eines flachen Retro-Schreibtischs mit Cyan-Akzenten.",
+      "geometry_problems": [
+        "Korpus: Vom stehenden Arcade-Cabinet in einen flachen Schreibtisch-Korpus umformen, Breite ca. 1.2 m, Tiefe ca. 0.7 m, Höhe ca. 0.75 m, mit abgeschrägten oberen Ecken nach hinten.",
+        "Füße: Unter der Vorderkante dunkle Quader-Füße hinzufügen, ca. 0.04 m hoch, vorne links und rechts wie in der Referenz.",
+        "Arbeitsfläche: Eine flache horizontale Oberfläche vorne für Tastatur und Joystick erstellen, statt der aktuellen vertikalen Bedienkonsole.",
+        "Monitor: Bildschirm in die flache Arbeitsfläche integrieren mit schwarzem Rahmen, nicht als aufrechtes Arcade-Cabinet."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein breiter schwarzer Schreibtisch mit Monitor und seitlichen Blenden, keine kompakte Arcade-Konsole mit abgeschrägten Ecken und Bedienelementen.",
+      "geometry_problems": [
+        "Hauptkorpus: Obere hintere Ecken müssen um ca. 0.15 m nach hinten abgeschrägt werden, um die kompakte Arcade-Silhouette zu erzeugen (aktuell zu breit und flach).",
+        "Bildschirm: Monitor muss ca. 0.1 m in den Korpus eingelassen werden und ein pixeles Display zeigen, statt als flacher Aufbau auf der Oberfläche zu stehen.",
+        "Bedienfeld: Auf der Vorderplatte müssen Tastatur, rot-schwarzer Joystick, cyan Tasten und ein cyan Neonstreifen hinzugefügt werden, aktuell fehlen sie komplett.",
+        "Seitenteile: Offene Schreibtischbeine müssen durch geschlossene seitliche Paneele mit Lautsprechergittern ersetzt werden, die bis zum Boden reichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein offener Schreibtisch mit daraufgestelltem Monitor statt einer geschlossenen Arcade-Konsole mit eingebautem Display und Bedienelementen.",
+      "geometry_problems": [
+        "Hauptkorpus: Geschlossene Arcade-Konsole statt offener Schreibtisch-Platte bauen, obere hintere Ecken um ca. 0.1 m abschraegen, Gesamthoehe auf 0.75 m anpassen.",
+        "Bildschirm: In den oberen Korpus einlassen statt auf der Platte platzieren, mittig positionieren, Rahmen schwarz.",
+        "Tastenfeld: Vorne am Korpus hinzufuegen mit rotem Joystick links, großer cyan Taste rechts, cyan Neonstreifen an Vorderkante.",
+        "Fuesse: Vorne links und rechts als dunkle Quader hinzufuegen, aktuelle offene Seitenverkleidung schliessen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1114520,
+    "model.fbx": 1756076
+  }
+}
