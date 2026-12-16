@@ -42,5 +42,6 @@
   "trellis_prompt": "hand-painted fantasy leather spellbook case brass",
   "build_notes": "Main box and lid are two boxes hinged together. Three hinge knuckles are cylinders on the spine. Lock body is a box on front lid. Lock shackle is a thick torus. Eight corner brackets are bent boxes or quarter-cylinders. Four strap loops are flat tori on edges. Gem setting is an octahedron on lid center. Carrying handle is a torus attached to two small boxes on lid top.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -42,5 +42,6 @@
   "trellis_prompt": "retro arcade cybernetic visor headset glowing lenses",
   "build_notes": "Frame front is a curved wide box. Two lens housings are cylinders cut into frame. Lenses are flat cylinders inside housings. Nose bridge is a small box center. Temple arms are two long bent boxes extending back. Ear hooks are cones at arm ends. Side pod is a box on right temple. Antenna is a thin cylinder with cone tip on pod. Cable conduit is a torus section connecting pod to frame.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
