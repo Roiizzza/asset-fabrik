@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T08:29:59Z",
-  "pending": 14,
+  "updated": "2026-12-16T08:35:24Z",
+  "pending": 13,
   "failed": 56,
-  "today": 84,
+  "today": 85,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 84,
-    "trixie": 84,
-    "vera": 381,
-    "ida": 14
+    "flo": 85,
+    "trixie": 85,
+    "vera": 386,
+    "ida": 13
   },
-  "total": 114,
+  "total": 115,
   "recent": [
+    {
+      "id": "cute-pastel-royal-crown",
+      "name": "Cute Pastel Royal Crown",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T08:33:28Z"
+    },
     {
       "id": "post-apocalyptic-scrap-shovel",
       "name": "Post-Apocalyptic Scrap Shovel",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T07:01:16Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-sentry-turret",
-      "name": "Sci-Fi Hard Surface Sentry Turret",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:51:34Z"
     }
   ]
 }

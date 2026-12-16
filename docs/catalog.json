@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T08:29:59Z",
-  "count": 114,
+  "generated": "2026-12-16T08:35:24Z",
+  "count": 115,
   "categories": {
+    "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
-    "characters-accessories": 10,
     "food": 10,
     "props": 10,
     "nature": 10,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-royal-crown",
+      "name": "Cute Pastel Royal Crown",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "Eine kleine Krone aus Gold mit rotem Samteinlag, Hermelinrand, fünf Zinken mit Kugeln, Kreuz-Orb und bunten Edelsteinen. Für Cosplay oder Haustier-Accessoires.",
+      "tags": [
+        "crown",
+        "tiara",
+        "royal",
+        "gold",
+        "gemstone",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.693,
+        0.695,
+        0.3
+      ],
+      "created": "2026-12-16T08:33:28Z",
+      "method": "trellis",
+      "materials": [
+        "gold_metal",
+        "red_velvet",
+        "white_fur_ermine"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-royal-crown/model.glb",
+        "preview": "assets/cute-pastel-royal-crown/preview.webp",
+        "fbx": "assets/cute-pastel-royal-crown/model.fbx",
+        "concept": "assets/cute-pastel-royal-crown/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1181168,
+        "model.fbx": 2194524
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine niedliche Krone in Low-Poly mit erkennbaren Bögen und Kugeln, aber der Pelzrand ist nicht voluminös, der Reif ist lila statt pastellblau und die Materialien wirken flach ohne echte Gold-, Samt- o",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-shovel",
       "name": "Post-Apocalyptic Scrap Shovel",

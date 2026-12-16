@@ -1,0 +1,196 @@
+{
+  "id": "cute-pastel-royal-crown",
+  "name": "Cute Pastel Royal Crown",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Eine kleine Krone aus Gold mit rotem Samteinlag, Hermelinrand, fünf Zinken mit Kugeln, Kreuz-Orb und bunten Edelsteinen. Für Cosplay oder Haustier-Accessoires.",
+  "tags": [
+    "crown",
+    "tiara",
+    "royal",
+    "gold",
+    "gemstone",
+    "accessory"
+  ],
+  "size_m": [
+    0.25,
+    0.25,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "gold_metal",
+      "color": "#E6C87A",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished gold metal texture, bright yellow, mirror reflection, top-down"
+    },
+    {
+      "name": "red_velvet",
+      "color": "#800000",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable crushed velvet fabric texture, deep red, soft pile direction, top-down"
+    },
+    {
+      "name": "white_fur_ermine",
+      "color": "#FFFFFF",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable short white fur texture with black tail tips spots, ermine pattern, top-down"
+    }
+  ],
+  "created": "2026-12-16T08:33:28Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12382,
+  "dims": [
+    0.693,
+    0.695,
+    0.3
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine niedliche Krone in Low-Poly mit erkennbaren Bögen und Kugeln, aber der Pelzrand ist nicht voluminös, der Reif ist lila statt pastellblau und die Materialien wirken flach ohne echte Gold-, Samt- o",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine flache, beige-goldene Low-Poly-Krone mit Zackenrand und weißem Basis-Saum, die die pastellblaue Reifung, roten Samtpolster, bunten Edelsteine und hohen Bögen mit Finials der Referenz nicht aufwei",
+      "geometry_problems": [
+        "Reif: Modelliere einen pastellblauen Zylinder mit goldenen Ober- und Unterrändern um die Basis, aktuell fehlt oder ist farblich nicht erkennbar.",
+        "Boegen: Ersetze die flachen Zacken durch drei goldene Staebe vom Reif nach oben, zentraler Bogen hoechster, aktuell nur niedrige Wande.",
+        "Finials: Setze eine grosse goldene Kugel auf den zentralen Bogen und kleinere auf die Seitenboegen, aktuell fehlen.",
+        "Pelzsaum: Modelliere einen voluminösen, umlaufenden weissen Pelzsaum unter dem Reif, aktuell flach und zackig."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine generische Krone mit vielen spitzen Bögen und blauem gemustertem Reif, die die spezifische Silhouette, Materialien und Details der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Unterer Saum: Volumösen weißen Pelzrand umlaufend unter dem Reif hinzufügen, ca. 0.03 m dick, aktuell fast vollständig fehlend.",
+        "Bögen: Anzahl auf 3 reduzieren, mittleren Bogen auf ca. 0.15 m Höhe bringen (2x Basisbreite), seitliche Bögen niedriger und nach außen gebogen.",
+        "Reif: Dreieckige rote/braune Segmente entfernen und runde mehrfarbige Juwelen (grün, blau, rot, lila) abwechselnd mit kleinen goldenen Kugeln anordnen.",
+        "Innenpolster: Rosa/weißes Polster durch 3 rote Samt-Dreiecke zwischen den Bögen ersetzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine niedliche Krone in Low-Poly mit erkennbaren Bögen und Kugeln, aber der Pelzrand ist nicht voluminös, der Reif ist lila statt pastellblau und die Materialien wirken flach ohne echte Gold-, Samt- o",
+      "geometry_problems": [
+        "unterer_saum: Der weiße Pelzrand ist nicht voluminös und wirkt wie ein flacher unebener Rand; er sollte als dicker, umlaufender weißer Pelz um die Basis modelliert werden (ca. 0.04 m stärker).",
+        "reif: Der Reif ist zu hoch und dick und sollte schmaler sowie flacher als Zylinder ausgeführt werden.",
+        "boegen: Die goldenen Bögen sind zu kurz und der zentrale Turm erreicht nicht die doppelte Basisbreite in der Höhe; sie sollten höher und stärker nach außen gebogen werden.",
+        "finials: Die großen Kugeln auf den Bögen sind zu klein und unauffällig; sie sollten als größere Goldkugeln ausgeführt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine flache, cremefarbene Basis mit einem rosa Polster und winziger Spitze, die keinerlei Aehnlichkeit mit der Referenzkrone aufweist.",
+      "geometry_problems": [
+        "Boegen: Fehlende 3 goldene Staebe vom Reif nach oben hinzufuegen, zentraler Bogen ca. 0.15 m hoch, ausgehend vom Reifrand.",
+        "Finials: Grosse goldene Kugeln auf den Bogenenden hinzufuegen, Durchmesser ca. 0.03 m, flankiert von kleineren Kugeln.",
+        "Weisser Pelzrand: Umlaufenden weissen Pelzsaum unter dem Reif hinzufuegen, Hoehe ca. 0.04 m, voluminoes.",
+        "Roter Samt und Juwelen: Rote Samt-Dreiecke zwischen den Boegen und runde Edelsteine am Reif hinzufuegen, Steine ca. 0.02 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine flache, zackige Krone ohne hohe Bögen, Finials, rotes Samtpolster oder farbige Edelsteine, die nur grob an eine Krone erinnert.",
+      "geometry_problems": [
+        "Boegen: Füge 3 goldene Metallbögen hinzu, die vom Reif nach oben verlaufen und im Mittelpunkt ca. 0.15 m über der Reifoberkante enden.",
+        "Finials: Setze auf die Bogenenden große goldene Kugeln (ca. 0.02 m Durchmesser) mit kleineren flankierenden Kugeln.",
+        "Innenpolster: Füge 3 rote Samt-Dreiecke zwischen den Bögen als sichtbares Innenpolster ein.",
+        "Juwelen: Bringe runde farbige Kugeln (grün, blau, rot, lila) auf dem Reif an, abwechselnd mit kleinen goldenen Kugeln als Nieten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1181168,
+    "model.fbx": 2194524
+  }
+}
