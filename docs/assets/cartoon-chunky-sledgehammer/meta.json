@@ -1,0 +1,189 @@
+{
+  "id": "cartoon-chunky-sledgehammer",
+  "name": "Cartoon Chunky Sledgehammer",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, bunter Vorschlaghammer mit dickem Holzstiel, massivem Metallkopf und dekorativen Ringen.",
+  "tags": [
+    "hammer",
+    "sledgehammer",
+    "cartoon",
+    "tool"
+  ],
+  "size_m": [
+    0.35,
+    0.35,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "bright_wood",
+      "color": "#A67C52",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bright cartoon wood texture, top-down, smooth grain"
+    },
+    {
+      "name": "shiny_metal",
+      "color": "#A8B2BD",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished steel texture, top-down, reflective"
+    },
+    {
+      "name": "accent_paint",
+      "color": "#E63946",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:29:07Z",
+  "method": "trellis",
+  "tris": 4308,
+  "verts": 3290,
+  "dims": [
+    0.363,
+    0.634,
+    1.2
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein aufrecht stehender, dunkelgrauer Vorschlaghammer mit rotem Stiel und roten Gurten, der der Referenz in Silhouette und Proportionen nur teilweise entspricht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 8,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, stumpfer Vorschlaghammer mit braunem Stiel, dem die roten Gurte, Nieten, der Knopf und die Abnutzungsdetails der Referenz fehlen.",
+      "geometry_problems": [
+        "Stiel: Vom Kopf lösen und seitlich am Kopfansatz anbringen, nach unten-rechts geneigt ausrichten (Referenz: Stiel läuft diagonal nach unten-rechts, nicht senkrecht mittig unter dem Kopf).",
+        "Kopf: Kanten stark abrunden und Form in abgerundeten Box-Quader überführen (Referenz: Breite:Höhe ca. 1.3:1, stark abgerundete Kanten).",
+        "Gurte: Zwei dicke rote Gurte (waagerecht und senkrecht gekreuzt) um die Kopfmitte hinzufügen.",
+        "Befestigung: Kleine silberne Niete an der Gurtkreuzung und roten Knopf in grauer Zylinderfassung auf der Kopf-Seite hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer, senkrecht stehender Vorschlaghammer ohne die charakteristischen roten Gurte und den roten Knopf, mit falscher Kopfform und blauen Akzenten statt der Referenzfarben.",
+      "geometry_problems": [
+        "Kopf: Zu abgerundetem Box-Quader umformen (Breite:Höhe ca. 1.3:1), dicke rote waagerechte und senkrechte Gurte um Kopfmitte hinzufügen sowie roten Knopf in grauer Zylinderfassung auf Kopf-Seite setzen.",
+        "Stiel: Konisch verjüngen und auf Länge ca. 1.5x Kopfbreite kürzen, aktuell zu lang und gleichmäßig dick."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein vertikal stehender Zylinder mit dünnem Stiel und roten Endringen, der keinem Vorschlaghammer ähnelt.",
+      "geometry_problems": [
+        "Kopf: Von Zylinder zu abgerundetem Quader umformen, Breite:Höhe ca. 1.3:1, Kanten stark abrunden.",
+        "Stiel: Konisch verjüngen, nach unten-rechts neigen und deutlich dicker machen.",
+        "Gurte: Rote Endringe entfernen, stattdessen zwei dicke rote Gurte um Kopfmitte kreuzend hinzufügen (waagerecht und senkrecht).",
+        "Kopf-Seite: Rote Kugel in grauer Zylinderfassung als Knopf hinzufügen sowie silberne Niete an Riemenkreuzung."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein aufrecht stehender, dunkelgrauer Vorschlaghammer mit rotem Stiel und roten Gurten, der der Referenz in Silhouette und Proportionen nur teilweise entspricht.",
+      "geometry_problems": [
+        "Kopf nach unten-rechts um ca. 40 Grad neigen, Kanten stark abrunden (Radius ca. 0.05 m) und auf Breite ca. 0.35 m / Höhe ca. 0.27 m (Verhältnis 1.3:1) skalieren.",
+        "Stiel konisch verjüngen, nach unten-rechts ausrichten und Länge auf ca. 0.50 m (1,5x Kopfbreite) anpassen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 8,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein kantiger grauer Block auf einem vertikalen braunen Stiel mit einem zusätzlichen grauen Fußteil, der kaum an einen Cartoon-Vorschlaghammer erinnert.",
+      "geometry_problems": [
+        "Stiel: Ausrichten auf schräg nach unten-rechts und konisch verjüngen (Länge ca. 1.5x Kopfbreite).",
+        "Unteres Fußteil: Entfernen, da in der Referenz nicht vorhanden.",
+        "Kopf: Kanten stark abrunden zu abgerundetem Box-Quader (Breite:Höhe ca. 1.3:1).",
+        "Gurte: Dicke rote Gurte in Kreuzform um Kopfmitte hinzufügen (waagerecht und senkrecht)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 533924,
+    "model.fbx": 1528908
+  }
+}

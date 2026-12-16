@@ -1,0 +1,193 @@
+{
+  "id": "post-apocalyptic-scrap-kart",
+  "name": "Post-Apocalyptic Scrap Kart",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig zusammengeschweißtes Go-Kart aus Metallrohren, Holzbrettern und einem exponierten Motorblock ohne Karosserie.",
+  "tags": [
+    "kart",
+    "scrap",
+    "vehicle",
+    "wasteland"
+  ],
+  "size_m": [
+    1.2,
+    1.8,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#A0522D",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted iron texture, orange/brown flakes, pitted surface, top-down"
+    },
+    {
+      "name": "weathered_wood",
+      "color": "#D2B48C",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable old weathered wood planks, cracks, grayed tone, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#36454F",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:27:51Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10150,
+  "dims": [
+    1.27,
+    2.096,
+    0.9
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Schrott-Go-Kart, dem jedoch die niedrige Silhouette, der exponierte Motorblock und feine Oberflächendetails fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein glattes, graues Low-Poly Go-Kart ohne Texturen, Rost oder Holzdetails, das eher einem sauberen Rennwagen als einem Schrottkart ähnelt.",
+      "geometry_problems": [
+        "Rahmen: Geschlossene graue Karosserie entfernen und durch offenen rostigen Metallrohrrahmen nach Referenz ersetzen.",
+        "Sitz: Geformten Schalensitz durch einfache Holzbohlen-Sitzfläche und nach hinten geneigte Rückenlehne ersetzen.",
+        "Motorblock: Exponierten grauen Motorblock als separates Teil unter dem Sitz sichtbar machen.",
+        "Reifen: Reifenprofil vertiefen und grober gestalten, um tiefes Offroad-Profil zu erzeugen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein oranges Go-Kart mit geschlossener Karosserie und schwarzem Sitz statt eines rostigen Schrott-Rohrrahmen-Karts mit Holzsitz und freiliegendem Motor.",
+      "geometry_problems": [
+        "Rohrrahmen: Fehlt komplett; ersetze die geschlossene Karosserie durch ein offenes, rostiges Metallrohr-Gestell, das alle Komponenten verbindet, wie in der Referenz.",
+        "Motorblock: Fehlt; füge unter dem Sitz einen exponierten grauen Metall-Motorblock hinzu, ca. 0.3 x 0.2 x 0.2 m.",
+        "Sitz: Falsche Form und Material; ersetze den schwarzen Sitz durch eine Holzbohlen-Sitzfläche mit nach hinten geneigter Rückenlehne, ca. 0.5 x 0.4 x 0.5 m.",
+        "Karosserie: Entferne die orange geschlossene Kunststoffkarosserie; das Referenzobjekt hat keine Karosserie."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu rundliches, aufgeblähtes Kart ohne erkennbaren Rohrrahmen, mit fehlender Stoßstange und unklaren Motordetails.",
+      "geometry_problems": [
+        "Rohrrahmen: Als massive, aufgeblähte Form modelliert statt als dünne tragende Metallrohre; auf Rohrrahmen-Struktur umbauen, Breite ca. 1.2 m, Höhe ca. 0.9 m.",
+        "Stoßstange: Fehlt komplett vorne unten; rostige Rohr-Stoßstange hinzufügen, ca. 0.2 m hoch.",
+        "Motorblock: Nicht als separater, exponierter Block unter dem Sitz erkennbar; grauen Motorblock unter dem Sitz platzieren, ca. 0.3 x 0.3 x 0.2 m.",
+        "Federung: Keine sichtbaren Metallfedern an den Radaufhängungen; sichtbare Federn an den Radaufhängungen hinzufügen, ca. 0.1 m lang."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Schrott-Go-Kart, dem jedoch die niedrige Silhouette, der exponierte Motorblock und feine Oberflächendetails fehlen.",
+      "geometry_problems": [
+        "Motorblock unter dem Sitz hinzufügen (graues Metall, Mitte, ca. 0.3 x 0.2 x 0.2 m, exponiert).",
+        "Vordere Stoßstange aus rostigem Rohr unten vorne hinzufügen (ca. 0.8 m breit, 0.1 m hoch).",
+        "Sitzlehne um ca. 20 Grad nach hinten neigen, um der Referenz zu entsprechen.",
+        "Sichtbare Metallfedern an allen vier Radaufhängungen ergänzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob kart-ähnliches Fahrzeug mit falsch platziertem Motorblock vorne, zusätzlichen runden Bauteilen an Front und Heck sowie einem nicht geneigten Sitz, das der Referenz nur entfernt ähnelt.",
+      "geometry_problems": [
+        "Motorblock: Von der Fahrzeugfront unter den Sitz versetzen (Referenz: mittig unter Sitz, ca. 0,4 m nach hinten und 0,3 m nach unten verschieben).",
+        "Frontpartie: Zwei runde Seitenteile entfernen und durch offenen Rohrrahmen mit Stoßstange ersetzen (Breite ca. 0,8 m, Höhe 0,2 m).",
+        "Heckpartie: Zwei runde Auspuffrohre entfernen und offenen Rohrrahmen hinten herstellen (Höhe ca. 0,3 m).",
+        "Sitz: Sitzlehne um ca. 25 Grad nach hinten neigen und als Holzbohlen-Struktur ausbilden (Breite 0,5 m, Höhe 0,4 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1130680,
+    "model.fbx": 1968028
+  }
+}

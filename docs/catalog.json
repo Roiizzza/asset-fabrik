@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-16T04:42:59Z",
-  "count": 72,
+  "generated": "2026-12-16T04:45:21Z",
+  "count": 74,
   "categories": {
     "architecture": 7,
     "containers": 7,
     "nature": 7,
     "food": 7,
+    "tools": 7,
     "props": 6,
+    "vehicles": 6,
     "furniture": 6,
     "decoration": 6,
-    "tools": 6,
     "sci-fi": 5,
     "weapons": 5,
-    "characters-accessories": 5,
-    "vehicles": 5
+    "characters-accessories": 5
   },
   "license": {
     "assets": "CC0-1.0",
@@ -352,6 +352,116 @@
           "details": 6
         },
         "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-sledgehammer",
+      "name": "Cartoon Chunky Sledgehammer",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter, bunter Vorschlaghammer mit dickem Holzstiel, massivem Metallkopf und dekorativen Ringen.",
+      "tags": [
+        "hammer",
+        "sledgehammer",
+        "cartoon",
+        "tool"
+      ],
+      "tris": 4308,
+      "dims": [
+        0.363,
+        0.634,
+        1.2
+      ],
+      "created": "2026-12-16T04:29:07Z",
+      "method": "trellis",
+      "materials": [
+        "bright_wood",
+        "shiny_metal",
+        "accent_paint"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-sledgehammer/model.glb",
+        "preview": "assets/cartoon-chunky-sledgehammer/preview.webp",
+        "fbx": "assets/cartoon-chunky-sledgehammer/model.fbx",
+        "concept": "assets/cartoon-chunky-sledgehammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 533924,
+        "model.fbx": 1528908
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein aufrecht stehender, dunkelgrauer Vorschlaghammer mit rotem Stiel und roten Gurten, der der Referenz in Silhouette und Proportionen nur teilweise entspricht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 8,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-kart",
+      "name": "Post-Apocalyptic Scrap Kart",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein notdürftig zusammengeschweißtes Go-Kart aus Metallrohren, Holzbrettern und einem exponierten Motorblock ohne Karosserie.",
+      "tags": [
+        "kart",
+        "scrap",
+        "vehicle",
+        "wasteland"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.27,
+        2.096,
+        0.9
+      ],
+      "created": "2026-12-16T04:27:51Z",
+      "method": "trellis",
+      "materials": [
+        "rusty_metal",
+        "weathered_wood",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-kart/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-kart/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-kart/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-kart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1130680,
+        "model.fbx": 1968028
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Schrott-Go-Kart, dem jedoch die niedrige Silhouette, der exponierte Motorblock und feine Oberflächendetails fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
@@ -1449,60 +1559,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -1554,6 +1610,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {
