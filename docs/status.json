@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T12:53:33Z",
-  "pending": 7,
-  "failed": 66,
+  "updated": "2026-12-16T12:55:14Z",
+  "pending": 6,
+  "failed": 67,
   "today": 102,
   "cap": 192,
   "trellis": {
@@ -12,7 +12,7 @@
     "flo": 102,
     "trixie": 102,
     "vera": 455,
-    "ida": 7
+    "ida": 6
   },
   "total": 132,
   "recent": [

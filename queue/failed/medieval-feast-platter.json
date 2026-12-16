@@ -44,6 +44,6 @@
   "trellis_prompt": "medieval feast platter with roast boar apple garnish wooden plate",
   "build_notes": "Base is a flat cylinder (platter) with torus rim. Pig body: large horizontal capsule (cylinder + 2 spheres). Head: box tapering to snout. Four legs: vertical cylinders with box hooves. Apple: sphere on cylinder stem inserted in mouth. Garnish: 4-5 thin cone sprigs (rosemary) and small sphere clusters (berries) scattered. Knife: long thin box blade + box handle + cylinder rivets.",
   "created": "2026-12-16T11:24:34Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
