@@ -1,0 +1,191 @@
+{
+  "id": "sci-fi-landing-pad",
+  "name": "Sci-Fi Landing Pad",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "A modular landing platform with a grid surface, perimeter lights, ramp, support pylons and a central beacon.",
+  "tags": [
+    "landing-pad",
+    "platform",
+    "sci-fi"
+  ],
+  "size_m": [
+    6.0,
+    6.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "platform",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless heavy duty metal plating texture, rivets, top-down"
+    },
+    {
+      "name": "lights",
+      "color": "#e0e0ff",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "beacon_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T00:57:39Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11573,
+  "dims": [
+    5.934,
+    5.743,
+    3.0
+  ],
+  "poly_budget": 8000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein achteckiges Sci-Fi-Landing-Pad mit zentralem Turm, aber die Rampe ist als zentrale Treppe statt einseitig schräg ausgeführt und es fehlen weiße Markierungen, Nieten sowie die korrekten Beleuchtung",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein achteckiges Sci-Fi-Landing-Pad mit zentralem Turm, aber die Rampe ist als zentrale Treppe statt einseitig schräg ausgeführt und es fehlen weiße Markierungen, Nieten sowie die korrekten Beleuchtung",
+      "geometry_problems": [
+        "Rampe: Ersetze die zentrale Treppe vorne durch eine einseitige, schräg abfallende Rampe als Quader unten rechts (Referenzsicht), Länge ca. 3.0 m, Breite 1.5 m, Neigung ca. 30 Grad.",
+        "Plattform: Reduziere die Plattformdicke auf ca. 0.5 m, um das Breite-zu-Höhe-Verhältnis von ca. 4:1 zur Referenz zu erreichen.",
+        "Lüftung: Füge rechteckige Lüftungsgitter an den Seitenwänden unter der Plattformkante hinzu, ca. 0.4 x 0.2 m groß.",
+        "Randlichter: Füge kleine leuchtende Quader gleichmäßig am Plattformrand hinzu, ca. 0.2 x 0.2 x 0.1 m, statt der aktuellen orangefarbenen Akzente."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine flache, achteckige Plattform mit Kantenabschlüssen und leuchtendem Bodenmuster, aber ohne Rampe, zentralen Turm, Beacon und Antennen.",
+      "geometry_problems": [
+        "Rampe fehlt: rechteckigen Quader als schräge Rampe unten rechts an der Plattformkante hinzufügen, ca. 2.0 m lang, 1.0 m breit, 0.5 m hoch.",
+        "Zentraler Turm fehlt: Zylinder mittig auf der Plattform hinzufügen, Höhe ca. 1.0 m, Durchmesser ca. 0.8 m.",
+        "Beacon fehlt: auf der Turmmitte einen kleinen Zylinder/Kegel als Beacon hinzufügen, ca. 0.3 m hoch.",
+        "Antennen fehlen: an den Ecken der Plattform dünne Zylinder als Antennen hinzufügen, ca. 0.4 m hoch."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine achteckige, flache Plattform mit zentralem Turm, aber ohne die charakteristische einseitige Rampe, Antennen, Bodenmarkierungen und Randlichter der Referenz.",
+      "geometry_problems": [
+        "Rampe fehlt komplett: einseitige, schräge Rampe unten rechts als rechteckigen Quader hinzufügen (ca. 2,0 m breit, 3,0 m lang, 1,0 m hoch).",
+        "Antennen fehlen: dünne Zylinder an den Ecken der Plattform oben hinzufügen (ca. 0,2 m Durchmesser, 0,5 m hoch).",
+        "Randlichter fehlen: kleine Quader am Plattformrand verteilt hinzufügen (ca. 0,3 m Kantenlänge).",
+        "Lüftungsgitter fehlen: rechteckige Gitter an der Seitenwand unten anbringen (ca. 1,0 m x 0,5 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine untexturierte, graue achteckige Plattform mit zentralem Turm, die jedoch die Rampe, Antennen, Randlichter, Lüftungsgitter und Bodenmarkierungen der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Rampe: Füge einen rechteckigen Quader als schräge Rampe an der rechten Plattformseite hinzu, von Boden (0 m) bis Plattformkante (ca. 0.5 m), ca. 2.0 m breit und 3.0 m lang.",
+        "Antennen: Füge an jeder der 8 Plattform-Ecken oben einen dünnen Zylinder (Ø ca. 0.05 m, Höhe ca. 0.3 m) hinzu.",
+        "Lüftung: Füge an der unteren Seitenwand rechteckige Lüftungsgitter (ca. 0.5 m x 0.3 m) an den Seitenflächen hinzu.",
+        "Randlichter: Platziere kleine Quader (ca. 0.1 m x 0.1 m x 0.05 m) gleichmäßig am äußeren Plattformrand."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, beiger Turm mit mehreren symmetrischen Treppen statt einer achteckigen Plattform mit einseitiger Rampe und fehlenden Details.",
+      "geometry_problems": [
+        "Plattform: Aktuelle runde/weiche Form in achteckige Grundrissform ändern, Kanten schärfen, Seitenlänge ca. 6 m einhalten.",
+        "Rampe: Mehrere symmetrische Treppen entfernen und durch eine einzelne, einseitige Rampe (rechteckiger Quader, schräg abfallend, ca. 2 m breit, 3 m lang) an einer Plattformseite ersetzen.",
+        "Zentraler Turm: Blockigen Aufbau durch zylindrischen Turm ersetzen, mittig auf Plattform, Höhe ca. 1–1,5 m.",
+        "Beacon: Fehlenden Beacon (Zylinder/Kegel-Kombination mit cyanem Glas) auf Turmmitte hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1169728,
+    "model.fbx": 2145260
+  }
+}

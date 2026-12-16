@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T00:48:22Z",
-  "count": 115,
+  "generated": "2026-12-16T00:58:06Z",
+  "count": 116,
   "categories": {
+    "architecture": 11,
     "furniture": 11,
     "tools": 10,
     "vehicles": 10,
     "food": 10,
     "containers": 10,
     "props": 10,
-    "architecture": 10,
     "nature": 10,
     "characters-accessories": 9,
     "decoration": 9,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-landing-pad",
+      "name": "Sci-Fi Landing Pad",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "A modular landing platform with a grid surface, perimeter lights, ramp, support pylons and a central beacon.",
+      "tags": [
+        "landing-pad",
+        "platform",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        5.934,
+        5.743,
+        3.0
+      ],
+      "created": "2026-12-16T00:57:39Z",
+      "method": "trellis",
+      "materials": [
+        "platform",
+        "lights",
+        "beacon_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-landing-pad/model.glb",
+        "preview": "assets/sci-fi-landing-pad/preview.webp",
+        "fbx": "assets/sci-fi-landing-pad/model.fbx",
+        "concept": "assets/sci-fi-landing-pad/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1169728,
+        "model.fbx": 2145260
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein achteckiges Sci-Fi-Landing-Pad mit zentralem Turm, aber die Rampe ist als zentrale Treppe statt einseitig schräg ausgeführt und es fehlen weiße Markierungen, Nieten sowie die korrekten Beleuchtung",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-high-score-pedestal",
       "name": "Retro Arcade High Score Pedestal",
