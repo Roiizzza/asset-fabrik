@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T09:50:13Z",
-  "count": 126,
+  "generated": "2026-12-16T09:53:56Z",
+  "count": 128,
   "categories": {
     "nature": 12,
+    "props": 11,
     "furniture": 11,
+    "decoration": 11,
     "containers": 11,
     "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
-    "decoration": 10,
     "weapons": 10,
     "food": 10,
-    "props": 10,
     "vehicles": 10,
     "sci-fi": 9
   },
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-brass-telescope",
+      "name": "Cute Pastel Brass Telescope",
+      "category": "props",
+      "style": "cute pastel",
+      "description": "Ein verspieltes Messingteleskop auf Dreibeinstativ mit pastellblauen Akzenten. Ein charmantes Requisit für Entdecker oder Astronomen in einer bunten Welt.",
+      "tags": [
+        "telescope",
+        "brass",
+        "pastel",
+        "tripod",
+        "explorer",
+        "cute"
+      ],
+      "tris": 9812,
+      "dims": [
+        0.991,
+        0.987,
+        1.4
+      ],
+      "created": "2026-12-16T09:51:02Z",
+      "method": "trellis",
+      "materials": [
+        "brass_gold",
+        "pastel_blue",
+        "lens_glass"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-brass-telescope/model.glb",
+        "preview": "assets/cute-pastel-brass-telescope/preview.webp",
+        "fbx": "assets/cute-pastel-brass-telescope/model.fbx",
+        "concept": "assets/cute-pastel-brass-telescope/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1118796,
+        "model.fbx": 1907292
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Teleskop auf Stativ mit runder Basis und goldenen Beinen statt pastellblauer, spreizender Beine ohne lens_glass Öffnung.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-trestle-table",
       "name": "Medieval Trestle Table",
@@ -128,6 +185,62 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "medieval-wall-sconce",
+      "name": "Medieval Wall Sconce",
+      "category": "decoration",
+      "style": "medieval",
+      "description": "Eine schmiedeeiserne Wandleuchte mit Tropfschale und Kerzenhalter, typisch für Burggänge und Tavernen. Das Design nutzt klare geometrische Formen für einen robusten Low-Poly-Look.",
+      "tags": [
+        "medieval",
+        "lighting",
+        "wall-mounted",
+        "iron",
+        "low-poly"
+      ],
+      "tris": 9494,
+      "dims": [
+        0.265,
+        0.343,
+        0.45
+      ],
+      "created": "2026-12-16T09:48:22Z",
+      "method": "trellis",
+      "materials": [
+        "dark_iron",
+        "candle_wax",
+        "flame_emissive"
+      ],
+      "files": {
+        "glb": "assets/medieval-wall-sconce/model.glb",
+        "preview": "assets/medieval-wall-sconce/preview.webp",
+        "fbx": "assets/medieval-wall-sconce/model.fbx",
+        "concept": "assets/medieval-wall-sconce/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1058776,
+        "model.fbx": 1754524
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob erkennbare mittelalterliche Wandleuchte mit zu symmetrischer Zahnrad-Rückenplatte und geradem Arm statt geschwungenem Scroll.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          1
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
       }
     },
     {

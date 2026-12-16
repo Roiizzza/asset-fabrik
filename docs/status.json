@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T09:50:13Z",
-  "pending": 8,
+  "updated": "2026-12-16T09:53:56Z",
+  "pending": 6,
   "failed": 59,
-  "today": 96,
+  "today": 98,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 96,
-    "trixie": 96,
-    "vera": 430,
-    "ida": 8
+    "flo": 98,
+    "trixie": 98,
+    "vera": 439,
+    "ida": 6
   },
-  "total": 126,
+  "total": 128,
   "recent": [
+    {
+      "id": "cute-pastel-brass-telescope",
+      "name": "Cute Pastel Brass Telescope",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:51:02Z"
+    },
     {
       "id": "medieval-trestle-table",
       "name": "Medieval Trestle Table",
@@ -29,6 +36,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:49:36Z"
+    },
+    {
+      "id": "medieval-wall-sconce",
+      "name": "Medieval Wall Sconce",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T09:48:22Z"
     },
     {
       "id": "medieval-standing-stone",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:29:48Z"
-    },
-    {
-      "id": "post-apocalyptic-ration-crate",
-      "name": "Post-Apocalyptic Ration Crate",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T09:09:23Z"
-    },
-    {
-      "id": "medieval-heraldic-wall-banner",
-      "name": "Medieval Heraldic Wall Banner",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T08:58:06Z"
     }
   ]
 }

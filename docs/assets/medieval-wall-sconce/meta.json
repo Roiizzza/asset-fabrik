@@ -1,0 +1,193 @@
+{
+  "id": "medieval-wall-sconce",
+  "name": "Medieval Wall Sconce",
+  "category": "decoration",
+  "style": "medieval",
+  "description": "Eine schmiedeeiserne Wandleuchte mit Tropfschale und Kerzenhalter, typisch für Burggänge und Tavernen. Das Design nutzt klare geometrische Formen für einen robusten Low-Poly-Look.",
+  "tags": [
+    "medieval",
+    "lighting",
+    "wall-mounted",
+    "iron",
+    "low-poly"
+  ],
+  "size_m": [
+    0.25,
+    0.18,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#2b2b2b",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged iron texture with hammer marks and subtle rust streaks, top-down view"
+    },
+    {
+      "name": "candle_wax",
+      "color": "#f0ebe0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable off-white candle wax texture with subtle vertical drip lines, top-down view"
+    },
+    {
+      "name": "flame_emissive",
+      "color": "#000000",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T09:48:22Z",
+  "method": "trellis",
+  "tris": 9494,
+  "verts": 6893,
+  "dims": [
+    0.265,
+    0.343,
+    0.45
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob erkennbare mittelalterliche Wandleuchte mit zu symmetrischer Zahnrad-Rückenplatte und geradem Arm statt geschwungenem Scroll.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      1
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein brauner, hölzerner Behälter mit Deckel statt einer schmiedeeisernen Wandleuchte.",
+      "geometry_problems": [
+        "Gesamtmodell: Ersetze das aktuelle Fass-ähnliche Objekt durch eine schmiedeeiserne Wandleuchte mit Rückplatte, Arm und Kerzenfassung gemäß Referenz.",
+        "Kerze: Füge eine weiße Kerzenzylinder mit geschmolzener Spitze und Docht oben rechts hinzu.",
+        "Arm: Füge einen geschmiedeten Eisenarm mit Scroll-Design zwischen Rückplatte und Kerzenfassung hinzu.",
+        "Rückplatte: Ersetze die linke Seite durch eine facettierte, senkrechte Eisen-Rückplatte mit Nieten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare mittelalterliche Wandleuchte mit zu symmetrischer Zahnrad-Rückenplatte und geradem Arm statt geschwungenem Scroll.",
+      "geometry_problems": [
+        "Rückenplatte: Die symmetrischen Zahnrad-Zacken entfernen und die Platte unregelmäßiger, organischer und weniger zackig gestalten wie in der Referenz, ca. 0.12 m dick.",
+        "Arm: Den geraden, flachen Quader durch einen geschwungenen schmiedeeisernen Scroll-Arm ersetzen, der nach rechts unten abbiegt und ca. 0.15 m lang ist.",
+        "Kerzenfassung: Den gezackten Halter zu einem kurzen Zylinder mit einfachem, leicht aufgeweitetem facettiertem oberen Rand vereinfachen, ca. 0.04 m hoch."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein horizontaler, brauner Stab mit runden Enden, der wie eine Kanone oder ein Rohr aussieht und keinerlei Ähnlichkeit mit einer mittelalterlichen Wandleuchte aufweist.",
+      "geometry_problems": [
+        "Rueckenplatte fehlt komplett: facettierte Platte links hinzufuegen, ca. 0.12 x 0.12 x 0.02 m, dark_iron",
+        "Arm falsch geformt: aktueller langer horizontaler Stab muss zu kurzem geschwungenem Arm werden, der von der Platte nach rechts-unten fuehrt, ca. 0.15 m lang",
+        "Kerzenfassung fehlt: kurzer Zylinder mit aufgeweitetem facettiertem Rand oben rechts am Arm hinzufuegen",
+        "Kerze fehlt komplett: weißer Zylinder mit abgeschmolzener Spitze oben rechts hinzufuegen, ca. 0.12 m hoch, 0.04 m Durchmesser"
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein dunkles, fassähnliches Zylinderobjekt mit Metallbändern statt einer mittelalterlichen Wandleuchte mit Kerze.",
+      "geometry_problems": [
+        "Gesamtes Modell: Ersetze das fassähnliche Zylinderobjekt durch eine wandmontierte Wandleuchte mit linker Rückenplatte, rechtem Arm und oberer Kerzenfassung gemäß Referenz.",
+        "Rueckenplatte: Füge links eine facettierte, senkrechte Rückenplatte hinzu, die derzeit vollständig fehlt.",
+        "Arm: Füge einen geschmiedeten Arm mit Scroll-Design von der Platte nach rechts-unten hinzu, der derzeit fehlt.",
+        "Kerzenfassung und Kerze: Füge oben rechts eine Kerzenfassung mit weißer Kerze und Docht hinzu, die derzeit fehlen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein rundes, filigranes schmiedeeisernes Gitter ohne erkennbare Backplatte, Arm, Kerzenhalter oder Kerze.",
+      "geometry_problems": [
+        "Gesamtes Modell: Ersetze das runde Gitter durch eine schmiedeeiserne Wandleuchte mit facettierter Backplatte links, waagerechtem Arm nach rechts und Kerzenhalter oben rechts, wie in der Referenz.",
+        "Kerze: Füge einen vertikalen weißen Kerzenzylinder mit abgeschmolzener kegelförmiger Spitze und dunklem Docht oben am Arm hinzu.",
+        "Arm: Modelliere den geschmiedeten Scroll-Arm von der Backplatte nach rechts-unten mit kleinerem Quader-Fuß, statt des aktuellen Gitters.",
+        "Backplatte: Ändere die runde Gitterplatte in eine ca. 1:1 facettierte Backplatte mit kleinen Nieten, statt des aktuellen Ornament-Gitters."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1058776,
+    "model.fbx": 1754524
+  }
+}
