@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T20:51:17Z",
-  "pending": 30,
+  "updated": "2026-12-16T21:03:36Z",
+  "pending": 28,
   "failed": 102,
-  "today": 148,
+  "today": 150,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 148,
-    "trixie": 148,
-    "vera": 671,
-    "ida": 30
+    "flo": 150,
+    "trixie": 150,
+    "vera": 679,
+    "ida": 28
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 4
     }
   ],
-  "total": 178,
+  "total": 180,
   "recent": [
+    {
+      "id": "cartoon-chunky-club-sandwich",
+      "name": "Cartoon Chunky Club Sandwich",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T21:03:05Z"
+    },
+    {
+      "id": "low-poly-stylized-palm-tree",
+      "name": "Low-Poly Stylized Palm Tree",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T20:47:02Z"
+    },
     {
       "id": "medieval-halberd",
       "name": "Medieval Halberd",
@@ -73,20 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T19:51:37Z"
-    },
-    {
-      "id": "hand-painted-fantasy-hourglass",
-      "name": "Hand-Painted Fantasy Hourglass",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:38:51Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-plasma-torch",
-      "name": "Sci-Fi Hard Surface Plasma Torch",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T19:35:13Z"
     }
   ]
 }

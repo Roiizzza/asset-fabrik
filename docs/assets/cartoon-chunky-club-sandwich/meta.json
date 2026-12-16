@@ -1,0 +1,149 @@
+{
+  "id": "cartoon-chunky-club-sandwich",
+  "name": "Cartoon Chunky Club Sandwich",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensioniertes Club-Sandwich mit dicken Brotscheiben, Salat, Tomate, Käse, Schinken, Speck und einem Zahnstocher-Fähnchen. Alles in kräftigen Farben und weichen Kanten.",
+  "tags": [
+    "food",
+    "sandwich",
+    "cartoon"
+  ],
+  "size_m": [
+    0.15,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "bread",
+      "color": "#d9a86a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable toasted bread texture, subtle pores, top-down"
+    },
+    {
+      "name": "lettuce",
+      "color": "#4ca64c",
+      "roughness": 0.95,
+      "metallic": 0
+    },
+    {
+      "name": "tomato",
+      "color": "#e84d4d",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T21:03:05Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11698,
+  "dims": [
+    0.43,
+    0.429,
+    0.25
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rundliches, etwas flaches Sandwich mit Zahnstocher-Fahne, das grob an ein Club-Sandwich erinnert, aber die blockige Silhouette und klare Schichtenteilung der Referenz vermissen lässt.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein voxelartiger, blockiger Turm mit Zinnen, der keinerlei Ähnlichkeit mit einem Club-Sandwich hat.",
+      "geometry_problems": [
+        "Gesamtes Modell: Ersetze den voxeligen Turm durch ein gestapeltes Club-Sandwich aus Brot, Salat, Tomate, Käse, Schinken und Speck (ca. 0.15 x 0.15 x 0.25 m).",
+        "Oberes Brot: Fehlt völlig; füge eine große, flache Brotscheibe oben auf den Stapel hinzu (ca. 0.14 x 0.14 x 0.03 m).",
+        "Zahnstocher mit Fahne: Fehlt völlig; füge einen dünnen Zylinder mit rotem Fähnchen mittig auf dem oberen Brot hinzu.",
+        "Füllungsschichten: Die aktuellen unscharfen Voxel-Schichten sind keine erkennbaren Zutaten; forme sie zu klaren, getrennten Schichten aus Salat, Tomate, Käse, Schinken und Speck."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein rundes, oktogonales Sandwich ohne Zahnstocher-Fähnchen und mit falschen Proportionen statt eines blockigen Club-Sandwichs.",
+      "geometry_problems": [
+        "Zahnstocher mit roter Fahne fehlt komplett; muss mittig auf dem oberen Brot hinzugefügt werden.",
+        "Oberes Brot ist rund/oktogonal statt blockiger Quader; in Quader mit geraden Seiten und leicht abgerundeten Kanten umformen.",
+        "Gesamtsilhouette ist zu breit und zu niedrig; Höhe auf ca. 0.25 m und Breite auf 0.15 m anpassen.",
+        "Seitenflächen sind abgerundet statt gerade; Kanten des Brotes gerade ausrichten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rundliches, etwas flaches Sandwich mit Zahnstocher-Fahne, das grob an ein Club-Sandwich erinnert, aber die blockige Silhouette und klare Schichtenteilung der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Oberes Brot: Von aktuell kuppelförmig zu einem Quader mit leicht abgerundeten Kanten umformen, obere Fläche flach machen, Seitenwände vertikal ausrichten, Breite ca. 0.15 m, Höhe ca. 0.05 m.",
+        "Gesamthöhe: Das komplette Sandwich um ca. 0.07 m in Z-Richtung hochskalieren, um Zielhöhe 0.25 m zu erreichen.",
+        "Zahnstocher mit Fahne: Fahnenbreite von aktuell ca. 0.01 m auf ca. 0.03 m erhöhen und Zahnstocher exakt mittig auf dem oberen Brot platzieren.",
+        "Füllungsschichten: Salat- und Tomatenschichten an den Außenseiten bündig mit den Brotscheiben ausrichten, überstehende Teile um ca. 0.01 m zurückstutzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1117932,
+    "model.fbx": 1782988
+  }
+}

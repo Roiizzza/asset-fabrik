@@ -1,0 +1,189 @@
+{
+  "id": "low-poly-stylized-palm-tree",
+  "name": "Low-Poly Stylized Palm Tree",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine stilisierte Palme mit segmentiertem Stamm, gefiederten Wedeln und Kokosnüssen, optimiert für Low-Poly-Umgebungen.",
+  "tags": [
+    "tree",
+    "tropical",
+    "vegetation",
+    "low-poly"
+  ],
+  "size_m": [
+    1.6,
+    1.6,
+    4.2
+  ],
+  "materials": [
+    {
+      "name": "bark",
+      "color": "#A67C52",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable palm tree bark texture with ring scars, top-down"
+    },
+    {
+      "name": "frond",
+      "color": "#6BBF50",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized palm leaf texture with central rib, top-down"
+    },
+    {
+      "name": "coconut",
+      "color": "#C9A86B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coconut husk fiber texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T20:47:02Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8939,
+  "dims": [
+    3.495,
+    3.466,
+    4.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine stilisierte Low-Poly-Palme mit segmentiertem Stamm, Wedelkrone und Kokosnüssen, die der Referenz grob entspricht.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 7,
+      "details": 7
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine niedrigpolygone stilisierte Palme mit segmentiertem Stamm, Wurzeln, Wedeln und Kokosnüssen, die der Referenz grob entspricht, aber Abweichungen bei Wedel-Form und Stammprofil zeigt.",
+      "geometry_problems": [
+        "Stamm: Oberes Segment direkt unter der Krone verbreitern und die Mitte des Stamms leicht verjüngen, um das konische Profil der Referenz zu treffen (ca. 0.15 m Breiteunterschied).",
+        "Wedel: Flacher und spitzer zulaufend gestalten, weniger voluminös, und auf eine Länge von ca. 1.0 m an die Referenz anpassen.",
+        "Wurzeln: Länger und stärker nach außen und unten spreizend ausformen (ca. 0.3 m Länge pro Wurzel)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine stilisierte Low-Poly-Palme mit segmentiertem Stamm, Wedelkrone und Kokosnüssen, die der Referenz grob entspricht.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 7
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine stilisierte Low-Poly-Palme mit erkennbarer Silhouette, aber zu schlankem Stamm, kaum sichtbaren Wurzeln und fehlenden Kokosnüssen.",
+      "geometry_problems": [
+        "Stamm: Breite im unteren und mittleren Bereich um ca. 0.15 m erhöhen und Kronenansatz auf ca. 0.5 m verbreitern, um die Referenzproportionen zu erreichen.",
+        "Wurzeln: 5-6 spreizende Quader am Stammfuß hinzufügen, nach außen und unten geneigt, Länge ca. 0.3 m, statt aktueller kurzer Stümpfe.",
+        "Kokosnüsse: 3-4 beige Kugeln mit Durchmesser ca. 0.15 m am Stammkopf zwischen den Wedeln platzieren.",
+        "Wedel: Anzahl auf ca. 10 erhöhen und als flache, niedrig-polygonale Polygone mit unterschiedlichen Längen und Neigungen ausformen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine stilisierte Palme mit segmentiertem Stamm und grünen Wedeln, aber ohne Wurzeln und Kokosnüsse, mit zu langem, dünnem Stamm und falsch geformten Wedeln.",
+      "geometry_problems": [
+        "Wurzeln am Stammfuß fehlen: 5–6 spreizende Quader-Wurzeln hinzufügen, nach außen und unten geneigt, ca. 0.3 m lang.",
+        "Kokosnüsse fehlen: 3–4 kleine, rundliche Low-Poly-Kugeln am Stammkopf zwischen den Wedeln platzieren, ca. 0.15 m Durchmesser.",
+        "Wedel falsch geformt: Wedel zu gefiederte, schlanke Low-Poly-Polygone mit inneren Faltkanten überarbeiten, ca. 10 Stück strahlenförmig angeordnet.",
+        "Stamm-Proportionen falsch: Stamm verkürzen und verbreitern, sodass Stammhöhe ca. 2x Kronenbreite beträgt und unterer Bereich verbreitert ist (aktuell zu lang und dünn)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine stilisierte Palme mit spiralgeripptem Stamm und Wedeln, aber ohne Wurzeln, Kokosnüsse und segmentierten Stamm.",
+      "geometry_problems": [
+        "Stamm: Ersetze die spiralgerippte Säule durch ca. 6 gestapelte Quader mit horizontalen Segmentkanten, Breite unten ca. 0.35 m verjüngend auf ca. 0.25 m am Kronenansatz.",
+        "Wurzeln: Füge 5–6 spreizende Quader am Stammfuß hinzu, nach außen und unten geneigt, Länge ca. 0.4 m.",
+        "Kokosnüsse: Füge 3–4 kleine Kugeln am Stammkopf zwischen den Wedeln ein, Durchmesser ca. 0.15 m.",
+        "Wedel: Überarbeite die Wedel zu gefiederten Low-Poly-Polygonen mit inneren Faltkanten, Länge ca. 1.0 m, strahlenförmig angeordnet."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1143156,
+    "model.fbx": 1980268
+  }
+}

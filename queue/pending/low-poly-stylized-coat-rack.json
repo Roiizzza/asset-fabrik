@@ -42,5 +42,6 @@
   "trellis_prompt": "low-poly stylized wooden coat rack with metal hooks",
   "build_notes": "Base is a flat cylinder. Central pole is a cylinder. Top cap is a sphere. Four hooks are toruses rotated 90 deg on X, attached to pole via small cylinders. Four pegs (for hats) are short cylinders radial around pole. Shoe shelf is a flattened box between base and pole. Umbrella ring is a large torus at base. Weight ring is a torus inside base cylinder. All parts aligned to center axis.",
   "created": "2026-12-16T20:17:41Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

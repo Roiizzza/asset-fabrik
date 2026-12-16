@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:51:17Z",
-  "count": 178,
+  "generated": "2026-12-16T21:03:36Z",
+  "count": 180,
   "categories": {
     "tools": 18,
     "architecture": 17,
@@ -8,11 +8,11 @@
     "containers": 17,
     "decoration": 15,
     "vehicles": 15,
+    "food": 14,
+    "nature": 14,
     "furniture": 14,
     "characters-accessories": 14,
     "weapons": 13,
-    "nature": 13,
-    "food": 13,
     "sci-fi": 12
   },
   "license": {
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-club-sandwich",
+      "name": "Cartoon Chunky Club Sandwich",
+      "category": "food",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein überdimensioniertes Club-Sandwich mit dicken Brotscheiben, Salat, Tomate, Käse, Schinken, Speck und einem Zahnstocher-Fähnchen. Alles in kräftigen Farben und weichen Kanten.",
+      "tags": [
+        "food",
+        "sandwich",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.43,
+        0.429,
+        0.25
+      ],
+      "created": "2026-12-16T21:03:05Z",
+      "method": "trellis",
+      "materials": [
+        "bread",
+        "lettuce",
+        "tomato"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-club-sandwich/model.glb",
+        "preview": "assets/cartoon-chunky-club-sandwich/preview.webp",
+        "fbx": "assets/cartoon-chunky-club-sandwich/model.fbx",
+        "concept": "assets/cartoon-chunky-club-sandwich/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117932,
+        "model.fbx": 1782988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rundliches, etwas flaches Sandwich mit Zahnstocher-Fahne, das grob an ein Club-Sandwich erinnert, aber die blockige Silhouette und klare Schichtenteilung der Referenz vermissen lässt.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-palm-tree",
+      "name": "Low-Poly Stylized Palm Tree",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Eine stilisierte Palme mit segmentiertem Stamm, gefiederten Wedeln und Kokosnüssen, optimiert für Low-Poly-Umgebungen.",
+      "tags": [
+        "tree",
+        "tropical",
+        "vegetation",
+        "low-poly"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.495,
+        3.466,
+        4.2
+      ],
+      "created": "2026-12-16T20:47:02Z",
+      "method": "trellis",
+      "materials": [
+        "bark",
+        "frond",
+        "coconut"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-palm-tree/model.glb",
+        "preview": "assets/low-poly-stylized-palm-tree/preview.webp",
+        "fbx": "assets/low-poly-stylized-palm-tree/model.fbx",
+        "concept": "assets/low-poly-stylized-palm-tree/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143156,
+        "model.fbx": 1980268
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine stilisierte Low-Poly-Palme mit segmentiertem Stamm, Wedelkrone und Kokosnüssen, die der Referenz grob entspricht.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 7,
+          "details": 7
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-halberd",
       "name": "Medieval Halberd",
@@ -7461,61 +7571,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -7568,6 +7623,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
