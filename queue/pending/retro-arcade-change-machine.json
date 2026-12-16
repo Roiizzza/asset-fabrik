@@ -40,5 +40,6 @@
   "trellis_prompt": "retro arcade change machine beige cabinet bill validator coin hopper buttons",
   "build_notes": "The main cabinet is a tall box primitive. A thinner box on the front upper half represents the bill validator slot. A hinged door box at mid-height forms the coin hopper. A flat box panel holds an array of small cylinder buttons. A recessed box frame with a front-facing plane acts as the CRT screen. Vertical rows of thin cylinders along the sides create the vent grating. A small cylinder on the door serves as the lock. All parts share the cabinet's pivot origin at bottom center.",
   "created": "2026-12-16T18:58:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

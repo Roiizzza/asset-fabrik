@@ -1,0 +1,192 @@
+{
+  "id": "medieval-hand-plane",
+  "name": "Medieval Hand Plane",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein traditioneller hölzerner Hobel mit Buchenkörper, Stahlhobelblatt, Keil, Doppelgriff (Tote) und Messing-Einstellknopf. Funktionale Hard-Surface-Formensprache.",
+  "tags": [
+    "medieval",
+    "tool",
+    "woodworking"
+  ],
+  "size_m": [
+    0.35,
+    0.07,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "beech_wood",
+      "color": "#C19A6B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood grain texture, warm pale brown, straight grain"
+    },
+    {
+      "name": "tool_steel",
+      "color": "#A9A9A9",
+      "roughness": 0.3,
+      "metallic": 0.9
+    },
+    {
+      "name": "brass",
+      "color": "#D4AF37",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T19:34:10Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 6998,
+  "verts": 5433,
+  "dims": [
+    0.618,
+    0.452,
+    0.15
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob gearbeiteter, zu kurzer Holz-Hobel mit schwarzem Eisen und offener Bügelform, der nur entfernt an eine Medieval Hand Plane erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell sieht aus wie eine Laute oder Gitarre mit Hals, Kopfstock und Schallloch, nicht wie ein mittelalterlicher Holzhobel.",
+      "geometry_problems": [
+        "Korpus: komplett neu modellieren als langrechteckiger Holzkörper mit flacher Sohle und abgerundeten Kanten, statt runder Lauten-Korpus mit Schallloch.",
+        "Griff: gebogener Bügelgriff oben rechts über dem Korpus hinzufügen, statt Hals mit Kopfstock.",
+        "Eisen: rechteckige Stahlplatte schräg in den Korpus einbauen, sodass sie unten mittig herausragt.",
+        "Vorderknauf: kleinen Holzkubus vorne links unten mit Messingschraube oben hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob gearbeiteter, zu kurzer Holz-Hobel mit schwarzem Eisen und offener Bügelform, der nur entfernt an eine Medieval Hand Plane erinnert.",
+      "geometry_problems": [
+        "Korpus: Strecken Sie den Korpus in Längsrichtung auf ca. 0.35 m und reduzieren Sie die Höhe auf ca. 0.15 m, um das 3:1 Längen-Höhen-Verhältnis der Referenz zu erreichen.",
+        "Griff: Formen Sie den Bügelgriff schmaler und biegen Sie ihn höher über den Korpus, damit er die geschlossene Bügelform der Referenz annimmt.",
+        "Eisen: Ersetzen Sie das schwarze Eisen durch eine schmale, stahlgraue Platte, die schräg eingebaut ist und nur leicht unter der Sohle herausragt.",
+        "Vorderknauf: Senken Sie den Vorderknauf auf die vordere Sohle ab und reduzieren Sie seine Höhe auf ca. 0.03 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell sieht aus wie ein langer Holzgriff mit Metallband, nicht wie ein mittelalterlicher Handhobel.",
+      "geometry_problems": [
+        "Korpus: Ersetze den aktuellen zylindrischen Holzkörper durch einen langrechteckigen hölzernen Korpus mit abgerundeten Kanten und flacher Sohle, ca. 0.35 m lang, 0.07 m tief und 0.15 m hoch.",
+        "Eisen: Füge ein schräg eingebautes, rechteckiges Stahlhobelblatt hinzu, das mittig im Korpus sitzt und ca. 0.02 m aus der Sohle herausragt.",
+        "Vorderknauf: Setze vorne links unten einen kleinen hölzernen Vorderknauf mit einer darauf sitzenden Messingschraube ein.",
+        "Griff: Ersetze den aktuellen Bügel durch einen gebogenen Holzgriff (Tote), der über der Rückseite des Korpus verläuft."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober hölzerner Hobelkörper mit Griff, dem jedoch das Stahl-Eisen, der Vorderknauf und die Messingschraube fehlen.",
+      "geometry_problems": [
+        "Eisen (tool_steel) fehlt komplett: Rechteckige Stahlplatte schräg in den Korpus einbauen, mittig positioniert, sodass sie ca. 0.02 m unter der flachen Sohle herausragt.",
+        "Vorderknauf (Holz) fehlt: Kleinen hölzernen Quader vorne links unten am Korpus anbringen, ca. 0.05 m breit, 0.04 m tief und 0.03 m hoch.",
+        "Messingschraube fehlt: Zylinder oben auf dem Vorderknauf platzieren, ca. 0.015 m Durchmesser und 0.01 m hoch.",
+        "Korpus-Proportionen: Gesamtlänge auf 0.35 m und Höhe auf 0.15 m anpassen, Sohle flacher ausformen, um der Referenz zu entsprechen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grober, abstrakter Holzklumpen mit metallischer Platte, der nur sehr entfernt an einen Hobel erinnert.",
+      "geometry_problems": [
+        "Korpus: Zu kurz und zu breit, muss auf Zielgröße 0.35 x 0.07 x 0.15 m gebracht und länglich geformt werden.",
+        "Griff: Fehlender gebogener Bügel, muss als hoher Holzgriff über dem Korpus nach hinten oben geformt werden.",
+        "Vorderknauf: Fehlender kleiner Quader vorne links unten mit Messingschraube, muss hinzugefügt werden.",
+        "Eisen: Falsche Position und Form, muss als rechteckige Stahlplatte schräg in den Korpus eingesetzt und unten herausragend werden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 823808,
+    "model.fbx": 1790988
+  }
+}

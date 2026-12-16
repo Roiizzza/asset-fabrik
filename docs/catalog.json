@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T19:41:38Z",
-  "count": 169,
+  "generated": "2026-12-16T19:43:25Z",
+  "count": 170,
   "categories": {
     "containers": 17,
     "props": 16,
-    "tools": 15,
+    "tools": 16,
     "decoration": 15,
     "vehicles": 15,
     "architecture": 15,
@@ -73,6 +73,61 @@
           "teile": 6,
           "proportionen": 6,
           "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-hand-plane",
+      "name": "Medieval Hand Plane",
+      "category": "tools",
+      "style": "medieval",
+      "theme": null,
+      "description": "Ein traditioneller hölzerner Hobel mit Buchenkörper, Stahlhobelblatt, Keil, Doppelgriff (Tote) und Messing-Einstellknopf. Funktionale Hard-Surface-Formensprache.",
+      "tags": [
+        "medieval",
+        "tool",
+        "woodworking"
+      ],
+      "tris": 6998,
+      "dims": [
+        0.618,
+        0.452,
+        0.15
+      ],
+      "created": "2026-12-16T19:34:10Z",
+      "method": "trellis",
+      "materials": [
+        "beech_wood",
+        "tool_steel",
+        "brass"
+      ],
+      "files": {
+        "glb": "assets/medieval-hand-plane/model.glb",
+        "preview": "assets/medieval-hand-plane/preview.webp",
+        "fbx": "assets/medieval-hand-plane/model.fbx",
+        "concept": "assets/medieval-hand-plane/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 823808,
+        "model.fbx": 1790988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob gearbeiteter, zu kurzer Holz-Hobel mit schwarzem Eisen und offener Bügelform, der nur entfernt an eine Medieval Hand Plane erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
         },
         "draft": true
       }
@@ -6949,61 +7004,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -7056,6 +7056,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

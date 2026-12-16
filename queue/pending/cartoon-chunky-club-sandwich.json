@@ -40,5 +40,6 @@
   "trellis_prompt": "cartoon chunky club sandwich with bread lettuce tomato cheese bacon toothpick",
   "build_notes": "The sandwich is stacked vertically from bottom to top. Two thick box primitives form the bottom and top bread slices with rounded edges. Four thin box layers represent lettuce, tomato slice, cheese slice, and ham slice with slight random rotation for natural look. Two wavy box strips form the bacon strips. A long thin cylinder with a small cone tip acts as the toothpick, topped by a tiny flattened box flag. All parts are centered on the same vertical axis with small gaps for visibility.",
   "created": "2026-12-16T18:58:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
