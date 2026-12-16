@@ -42,5 +42,6 @@
   "trellis_prompt": "medieval wooden shave horse woodworking tool",
   "build_notes": "Base beam is a long horizontal box. Front legs are two angled boxes splayed forward. Rear leg is a vertical box at seat end. Seat plank is a flat box on top rear. Workpiece clamp jaw is a vertical box at front. Clamp lever is a long angled box pivoting on a cylinder pin. Foot pedal is a flat box connected to lever bottom. Support braces are two boxes connecting legs to beam.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
