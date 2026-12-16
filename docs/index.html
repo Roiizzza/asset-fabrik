@@ -5,12 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Asset-Fabrik · KI-generierte 3D-Modelle für Spiele</title>
   <meta name="description" content="Frei downloadbare, automatisch von KI erzeugte 3D-Assets (GLB/FBX) für Godot und Unity.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0f1117">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Asset-Fabrik">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="office.css">
   <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
   <script src="app.js" defer></script>
   <script type="module" src="office3d.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    // "App installieren"-Knopf (Chrome/Android/Desktop); iOS: Teilen > Zum Home-Bildschirm
+    let _ip; addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); _ip = e; const b = document.getElementById("installbtn"); if (b) b.hidden = false; });
+    addEventListener("DOMContentLoaded", () => { const b = document.getElementById("installbtn"); if (b) b.addEventListener("click", async () => { if (!_ip) return; _ip.prompt(); await _ip.userChoice; _ip = null; b.hidden = true; }); });
+    addEventListener("appinstalled", () => { const b = document.getElementById("installbtn"); if (b) b.hidden = true; });
+  </script>
 </head>
 <body>
   <header class="top">
@@ -20,6 +35,7 @@
         <p class="sub">3D-Modelle für Spiele, dauerhaft von KI erzeugt. Gratis für <strong>Godot</strong> &amp; <strong>Unity</strong>.</p>
       </div>
       <div class="stats" id="stats" aria-live="polite"></div>
+      <button id="installbtn" class="installbtn" hidden>📲 App installieren</button>
     </div>
   </header>
 

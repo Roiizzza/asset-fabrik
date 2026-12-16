@@ -124,3 +124,5 @@
 .o3-order input[type=number] { width: 64px; }
 .o3-order button { margin-left: auto; padding: 7px 14px; border: 0; border-radius: 8px; background: var(--accent); color: #062; font-weight: 700; cursor: pointer; }
 .o3-order small { color: var(--muted); }
+
+.installbtn { padding: 8px 14px; border: 1px solid var(--accent); border-radius: 999px; background: transparent; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
