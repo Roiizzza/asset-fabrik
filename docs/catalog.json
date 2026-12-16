@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T08:11:10Z",
-  "count": 113,
+  "generated": "2026-12-16T08:12:21Z",
+  "count": 114,
   "categories": {
+    "tools": 11,
     "architecture": 11,
     "characters-accessories": 10,
     "food": 10,
-    "tools": 10,
     "props": 10,
     "nature": 10,
     "vehicles": 10,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-scrap-shovel",
+      "name": "Post-Apocalyptic Scrap Shovel",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "description": "Ein notdürftig reparierter Spaten aus rostigem Blech, gesplittertem Holzgriff, Klebebandwickeln und Nietverstärkungen. Zeigt harten Überlebensalltag.",
+      "tags": [
+        "shovel",
+        "spade",
+        "scrap",
+        "rusted",
+        "wasteland",
+        "survival"
+      ],
+      "tris": 2652,
+      "dims": [
+        0.891,
+        0.116,
+        1.8
+      ],
+      "created": "2026-12-16T08:11:48Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "weathered_wood",
+        "duct_tape"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-shovel/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-shovel/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-shovel/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 355952,
+        "model.fbx": 1119660
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein rostiger Spaten mit langem Stiel und Schaufelblatt oben, der jedoch kaum post-apokalyptische Details wie Klebeband oder Nieten zeigt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-ceramic-vase",
       "name": "Cute Pastel Ceramic Vase",

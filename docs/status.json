@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T08:11:10Z",
-  "pending": 12,
+  "updated": "2026-12-16T08:12:21Z",
+  "pending": 11,
   "failed": 53,
-  "today": 83,
+  "today": 84,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 83,
-    "trixie": 83,
-    "vera": 376,
-    "ida": 12
+    "flo": 84,
+    "trixie": 84,
+    "vera": 381,
+    "ida": 11
   },
-  "total": 113,
+  "total": 114,
   "recent": [
+    {
+      "id": "post-apocalyptic-scrap-shovel",
+      "name": "Post-Apocalyptic Scrap Shovel",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T08:11:48Z"
+    },
     {
       "id": "cute-pastel-ceramic-vase",
       "name": "Cute Pastel Ceramic Vase",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:51:34Z"
-    },
-    {
-      "id": "cartoon-chunky-double-axe",
-      "name": "Cartoon Chunky Double Axe",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:43:43Z"
     }
   ]
 }

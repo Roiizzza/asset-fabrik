@@ -1,0 +1,194 @@
+{
+  "id": "post-apocalyptic-scrap-shovel",
+  "name": "Post-Apocalyptic Scrap Shovel",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig reparierter Spaten aus rostigem Blech, gesplittertem Holzgriff, Klebebandwickeln und Nietverstärkungen. Zeigt harten Überlebensalltag.",
+  "tags": [
+    "shovel",
+    "spade",
+    "scrap",
+    "rusted",
+    "wasteland",
+    "survival"
+  ],
+  "size_m": [
+    0.3,
+    0.1,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture, orange brown dark red flaking paint, top-down"
+    },
+    {
+      "name": "weathered_wood",
+      "color": "#3d2b1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked dry old wood texture, dark brown grey, splintered grain, top-down"
+    },
+    {
+      "name": "duct_tape",
+      "color": "#7a7a7a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty silver duct tape texture, fabric mesh visible, wrinkled edges, top-down"
+    }
+  ],
+  "created": "2026-12-16T08:11:48Z",
+  "method": "trellis",
+  "tris": 2652,
+  "verts": 2077,
+  "dims": [
+    0.891,
+    0.116,
+    1.8
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rostiger Spaten mit langem Stiel und Schaufelblatt oben, der jedoch kaum post-apokalyptische Details wie Klebeband oder Nieten zeigt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rostiger Spaten mit geteiltem Blatt und sehr dünnem Stiel, der die beschriebenen Reparaturdetails wie Klebeband, Nieten und Holzgriff vermissen lässt.",
+      "geometry_problems": [
+        "Schaufelblatt: Die mittlere Spalte schließen und zu einem durchgehenden Blatt vereinen, Breite ca. 0.3 m.",
+        "Griff: Oben am Stiel einen T-förmigen Holzgriff hinzufügen statt des aktuellen kleinen Metallstücks, Länge ca. 0.25 m.",
+        "Stiel: Den Stiel etwas verstärken, er wirkt zu dünn im Verhältnis zum Blatt, Durchmesser ca. 0.03 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein langstieliges Low-Poly-Werkzeug mit rundem Metallkopf und rotem Griffende, das eher einem improvisierten Hammer als einem Spaten ähnelt.",
+      "geometry_problems": [
+        "Schaufelblatt: zu klein und zu rundlich, auf ca. 0.25 m Breite vergrößern und flacher sowie schaufelförmig ausarbeiten.",
+        "Stiel: Durchmesser auf ca. 0.04-0.05 m erhöhen, aktuell zu dünn und stabähnlich.",
+        "Verbindung Stiel-Blatt: eine Metallfassung oder Öse zwischen Stiel und Blatt hinzufügen, aktuell unsauber verschmolzen.",
+        "Oberer Griff: senkrechten D-Griff oder T-Griff am Stielende hinzufügen, aktuell nur kleiner roter Ring."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein langstieliges improvisiertes Werkzeug mit rundem Kopf oben, das eher einer Keule als einer Schaufel ähnelt und keine klare Materialunterscheidung zwischen Metall, Holz und Klebeband zeigt.",
+      "geometry_problems": [
+        "Schaufelblatt am unteren Ende des Stiels hinzufügen, derzeit fehlt es, Breite ca. 0.25 m, aus rostigem Blech.",
+        "Griff oben verbreitern zu einem D- oder T-Griff, aktuell zu schmal und rund, ca. 0.15 m breit.",
+        "Stiel-Durchmesser gleichmäßig, Übergang zum Griff oben fehlt, Verstärkung oder Kragen hinzufügen.",
+        "Diagonale Strebe am Stiel befestigen, wirkt lose und schwebend, mit Nietverstärkung verbinden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmaler, hochformatiger Stiel mit einem unregelmäßigen, plattenartigen Kopf oben, der eher an eine grobe Axt oder einen Keil erinnert als an einen erkennbaren Schaufel.",
+      "geometry_problems": [
+        "Schaufelblatt: Verbreitern auf ca. 0.3 m und eine konkave Schaufelform mit vorderer Schneide modellieren, statt aktueller schmaler, platter Kopf.",
+        "Oberes Stielende: T-Griff oder D-Griff hinzufügen, ca. 0.15 m breit und senkrecht zum Stiel, da aktuell nur eine unklare abgerundete Form vorhanden ist.",
+        "Stiel-Blatt-Verbindung: Als sichtbare Niet- oder Klebeband-Verbindung ausarbeiten, statt nahtlosem Verschmelzen der Geometrien.",
+        "Vorderansicht: Gesamte Objektbreite erhöhen, da es von vorne fast als Linie erscheint und das Zielmaß 0.3 m Breite nicht erreicht."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiger Spaten mit langem Stiel und Schaufelblatt oben, der jedoch kaum post-apokalyptische Details wie Klebeband oder Nieten zeigt.",
+      "geometry_problems": [
+        "Stiel: Durchmesser deutlich zu dünn, auf ca. 0.05 m vergrößern und über die gesamte Länge gleichmäßig ausführen.",
+        "Unteres Ende: Breite Abschlussplatte am Stielende sitzt schief, auf rechtwinklig zum Stiel ausrichten und auf ca. 0.12 m Breite reduzieren.",
+        "Oberer Griff: Seitlicher Stachel zu lang und filigran, auf ca. 0.06 m Länge kürzen und als stabilen Griff ausformen.",
+        "Schaufelblatt: Oberseite stark uneben und asymmetrisch, auf eine funktionale Schaufelkontur mit ca. 0.25 m Breite glätten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 355952,
+    "model.fbx": 1119660
+  }
+}
