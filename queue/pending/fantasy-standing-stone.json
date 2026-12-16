@@ -1,0 +1,48 @@
+{
+  "id": "fantasy-standing-stone",
+  "name": "Fantasy Standing Stone",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein großer, aufrechter Menhir mit Runenverzierungen und Moosbewuchs.",
+  "tags": [
+    "fantasy",
+    "standing-stone",
+    "menhir",
+    "runes",
+    "nature"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.8,
+    0.5,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#6d6d6d",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough weathered stone texture with cracks and lichen spots, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#3a5a2a",
+      "roughness": 0.98,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fluffy moss texture with color variation, top-down"
+    },
+    {
+      "name": "rune_metal",
+      "color": "#c0b080",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable ancient engraved metal texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a hand-painted fantasy standing stone menhir, tall rectangular monolith with tapered top, carved runic plates attached, patches of green moss at base and crevices, grey stone with bronze runes, painterly style, studio lighting, neutral background",
+  "trellis_prompt": "low-poly hand-painted fantasy standing stone with runes and moss",
+  "build_notes": "Base is a wide flat box for stability. Main shaft is a tall box tapered towards the top. Cap is a smaller box at the top. Three rune plates are thin boxes protruding slightly from the shaft faces. Moss clumps are scaled boxes clustered at base and near runes. Crack details are very thin boxes recessed into the shaft. All parts centered vertically.",
+  "created": "2026-12-16T07:18:49Z",
+  "attempts": 0
+}

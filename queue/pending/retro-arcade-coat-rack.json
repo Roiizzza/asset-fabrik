@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-coat-rack",
+  "name": "Retro Arcade Coat Rack",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Eine freistehende Garderobe im Arcade-Stil mit chromstangen und Kunststoffhaken.",
+  "tags": [
+    "retro",
+    "arcade",
+    "coat-rack",
+    "furniture",
+    "hallway"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.4,
+    0.4,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "chrome_steel",
+      "color": "#d0d8e0",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome steel texture, top-down"
+    },
+    {
+      "name": "abs_plastic",
+      "color": "#ffffff",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth white plastic texture, top-down"
+    },
+    {
+      "name": "rubber_base",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber mat texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a retro arcade coat rack, heavy square base, central chrome pole, four curved hook arms radiating from top cap, each ending in a white plastic hook tip, chrome and white color scheme, clean geometric shapes, studio lighting, neutral grey background",
+  "trellis_prompt": "low-poly retro arcade coat rack chrome pole four hooks white tips",
+  "build_notes": "Base is a flat box with four small cylinder feet. Center pole is a tall cylinder. Top cap is a sphere. Four hook arms are thick torus segments (quarter tori) attached to cap. Hook tips are cones at end of arms. Weight ring is a cylinder near base of pole. Drip tray is a flat box on base. Screw caps are small cylinders at arm joints. All parts symmetric around vertical axis.",
+  "created": "2026-12-16T07:18:49Z",
+  "attempts": 0
+}

@@ -1,0 +1,49 @@
+{
+  "id": "retro-arcade-comms-badge",
+  "name": "Retro Arcade Comms Badge",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein futuristisches Kommunikationsabzeichen im Retro-Arcade-Look mit Antenne und Display.",
+  "tags": [
+    "retro",
+    "arcade",
+    "badge",
+    "comms",
+    "accessory",
+    "sci-fi"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.08,
+    0.05,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "abs_plastic",
+      "color": "#e8e8e8",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic texture with faint injection molding marks, top-down"
+    },
+    {
+      "name": "chrome_metal",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome metal texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean glass texture with scanline pattern, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a retro arcade sci-fi comms badge, rectangular plastic body with rounded corners, small antenna cylinder on top, pixel screen face, three clicky buttons on side, belt clip on back, white grey and cyan colors, crisp pixel art aesthetic, studio lighting, neutral background",
+  "trellis_prompt": "low-poly retro arcade comms badge with antenna screen and clip",
+  "build_notes": "Main body is a rounded box (box with beveled edges simulated by scaling). Screen is a thin box on front face. Antenna is a thin tall cylinder on top center. Belt clip is a box on back with a gap. Three buttons are small cylinders on side. Status light is a small sphere on front. Speaker grill is a box with texture. Battery cover is a box on bottom. All parts share center planes.",
+  "created": "2026-12-16T07:18:49Z",
+  "attempts": 0
+}

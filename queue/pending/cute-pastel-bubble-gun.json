@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-bubble-gun",
+  "name": "Cute Pastel Bubble Gun",
+  "category": "weapons",
+  "style": "cute pastel",
+  "description": "Eine Spielzeug-Seifenblasenpistole in Pastellfarben mit Tank und Pumpenhebel.",
+  "tags": [
+    "cute",
+    "pastel",
+    "toy",
+    "bubble-gun",
+    "weapon"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.2,
+    0.06,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#a8d0e6",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic texture, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#ffb3d9",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft rubber texture with dimples, top-down"
+    },
+    {
+      "name": "metal_nozzle",
+      "color": "#b0c4de",
+      "roughness": 0.2,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a cute pastel bubble gun toy, chunky pistol shape with spherical fluid tank on top, pump action slide on front, trigger and guard, circular bubble wand nozzle, soft blue and pink colors, glossy plastic finish, studio lighting, neutral pastel background",
+  "trellis_prompt": "low-poly cute pastel bubble gun with tank pump and round nozzle",
+  "build_notes": "Grip is a box with angled bottom. Trigger guard is a torus. Trigger is a small box inside guard. Barrel is a short cylinder. Nozzle is a cone at barrel end. Fluid tank is a sphere on top rear. Pump handle is a box sliding on a cylinder rail under barrel. Sight is a tiny box on tank. Battery compartment is a box on grip bottom. All parts align to grip axis.",
+  "created": "2026-12-16T07:18:49Z",
+  "attempts": 0
+}

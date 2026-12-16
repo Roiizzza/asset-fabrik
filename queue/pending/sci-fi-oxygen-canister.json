@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-oxygen-canister",
+  "name": "Sci-Fi Oxygen Canister",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein druckfester Sauerstofftank mit Ventil, Manometer und Tragegriff für Sci-Fi-Szenarien.",
+  "tags": [
+    "sci-fi",
+    "hard-surface",
+    "prop",
+    "equipment",
+    "oxygen"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.3,
+    0.3,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#a0a8b0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "glass_gauge",
+      "color": "#88ccee",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean glass texture with faint grid lines, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#222222",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ribbed rubber texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface oxygen canister, cylindrical tank with rounded caps, pressure gauge, valve assembly, carry handle and mounting brackets, metallic grey and blue colors, clean lines, studio lighting, neutral grey background",
+  "trellis_prompt": "low-poly sci-fi hard surface oxygen canister with gauge valve and handle",
+  "build_notes": "Main tank is a cylinder with hemispherical end caps (two spheres scaled). Valve assembly uses a small cylinder topped with a cone. Pressure gauge is a flattened cylinder with a glass disk. Carry handle is a thick torus. Two mounting brackets are boxes on the sides. Safety pin is a thin cylinder. Hose connector is a short cylinder at the valve base. All parts align to a central vertical axis.",
+  "created": "2026-12-16T07:18:49Z",
+  "attempts": 0
+}
