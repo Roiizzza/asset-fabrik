@@ -42,6 +42,6 @@
   "trellis_prompt": "sci-fi hard surface data terminal with screen keyboard antenna",
   "build_notes": "The base is a rectangular box 0.6×0.4×0.2 m. A thinner box on top forms the screen housing 0.55×0.35×0.4 m. A flat cylinder serves as the antenna on the rear top. A grid of small cubes creates the keyboard on the front lower face. Thin rectangular prisms run along the sides as cable channels.",
   "created": "2026-12-16T02:29:13Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
