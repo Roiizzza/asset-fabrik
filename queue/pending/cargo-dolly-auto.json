@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi autonomous cargo dolly low chassis four wheels hazard yellow lights",
   "build_notes": "Chassis is a long flat box with cutouts for wheels. Four wheel assemblies: each a wide cylinder (tire) + thin box (motor housing) bolted to chassis sides. Battery block is a heavy box centered atop chassis. Control console is a slanted box at front. Coupling pin is a cylinder at rear. Sensor mast is a thin tall cylinder on console. Warning beacons are flat cylinders with sphere lenses on front/rear corners. Cable tracks are thin boxes along chassis sides.",
   "created": "2026-12-16T19:02:40Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

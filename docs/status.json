@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T19:43:25Z",
-  "pending": 34,
+  "updated": "2026-12-16T19:45:17Z",
+  "pending": 33,
   "failed": 97,
-  "today": 140,
+  "today": 141,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 140,
-    "trixie": 140,
-    "vera": 631,
-    "ida": 34
+    "flo": 141,
+    "trixie": 141,
+    "vera": 636,
+    "ida": 33
   },
   "themes": [
     {
@@ -26,11 +26,11 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 21,
-      "pending": 5
+      "assets": 22,
+      "pending": 4
     }
   ],
-  "total": 170,
+  "total": 171,
   "recent": [
     {
       "id": "hand-painted-fantasy-hourglass",
@@ -38,6 +38,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T19:38:51Z"
+    },
+    {
+      "id": "sci-fi-hard-surface-plasma-torch",
+      "name": "Sci-Fi Hard Surface Plasma Torch",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T19:35:13Z"
     },
     {
       "id": "medieval-hand-plane",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T19:02:03Z"
-    },
-    {
-      "id": "hex-wall-sconce",
-      "name": "Hex Wall Sconce",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T18:46:09Z"
     }
   ]
 }

@@ -1,0 +1,190 @@
+{
+  "id": "sci-fi-hard-surface-plasma-torch",
+  "name": "Sci-Fi Hard Surface Plasma Torch",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Industrieller Plasmaschneider mit isoliertem Griff, austauschbarer Düse, Magnetfeld-Spulen, Druckknopf-Zündung und integriertem Kühlkörper. Robustes Hartmetall-Design.",
+  "tags": [
+    "plasma",
+    "cutter",
+    "torch",
+    "welding",
+    "industrial"
+  ],
+  "size_m": [
+    0.18,
+    0.12,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "body_metal",
+      "color": "#2d333d",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hardened tool steel texture, fine machined finish, subtle knurling pattern on grip areas, top-down orthographic"
+    },
+    {
+      "name": "heat_shield",
+      "color": "#8b3a1a",
+      "roughness": 0.6,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heat resistant ceramic coating texture, matte dark rust red, slight carbon scoring marks, top-down orthographic"
+    },
+    {
+      "name": "coil_accent",
+      "color": "#e8c840",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable copper winding wire texture, tight parallel lines, highly conductive shine, top-down orthographic"
+    }
+  ],
+  "created": "2026-12-16T19:35:13Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 7233,
+  "verts": 5924,
+  "dims": [
+    0.393,
+    0.126,
+    0.55
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein T-förmiger, rostfarbener industrieller Plasmaschneider mit langem Griff, der die geforderten Sci-Fi-Materialien und Farbakzente nicht aufweist.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      5
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein T-förmiger, rostfarbener industrieller Plasmaschneider mit langem Griff, der die geforderten Sci-Fi-Materialien und Farbakzente nicht aufweist.",
+      "geometry_problems": [
+        "griff: Füge einen sichtbaren Druckknopf zur Zündung auf der Griffvorderseite hinzu (zylindrisch, ca. 0,02 m Durchmesser, 0,01 m hervorstehend).",
+        "düse: Trenne die vordere Düse durch eine sichtbare Fuge oder einen Flansch vom Hauptkörper, um sie als austauschbares Teil kenntlich zu machen.",
+        "kühlkörper: Füge am oberen Griffbereich Kühlrippen oder eine gerippte Struktur hinzu, um den integrierten Kühlkörper darzustellen.",
+        "spulen: Füge am Querbalken sichtbare Magnetfeld-Spulen als separate, gewickelte Ringe hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein langer, geriffelter Industriestab mit Kopf und seitlichem Hebel in einheitlichem Rostbraun, der wie ein alter Plasmaschneider wirkt.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, brauner industrieller Handgriff mit zylindrischer Düse und kupferfarbenen Akzenten, der eher an einen alten Bohrer als an einen schlanken Sci-Fi Plasmaschneider erinnert.",
+      "geometry_problems": [
+        "Griff (body_metal): Zu kurz und zu dick; verlängern und schlanker ausformen, Richtung Höhe, auf ca. 0.55 m Gesamtlänge.",
+        "Vordere Düse: Zu stumpf und kurz; spitzer und länger gestalten, Richtung Vorne, ca. 0.08 m länger.",
+        "Hinterer Kühlkörper: Zu kugelig und überdimensioniert; zylindrischer und flacher machen, Richtung Hinten, Durchmesser um ca. 0.04 m reduzieren.",
+        "Kupfer-Spulen (coil_accent): Wirken wie lose Ringe statt wie gewickelte Drähte; als enge parallele Wicklungen um den Körper modellieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stationäres sci-fi-Gerät auf runder Basis mit zwei vertikalen Spulen und einem seitlichen Arm, kein typischer handgehaltener Plasma Torch.",
+      "geometry_problems": [
+        "Basisplatte: Durchmesser zu groß und zu flach; auf Zielgröße 0.18 x 0.12 x 0.55 m strecken und schmaler machen.",
+        "Griffarm: In Seitenansicht lose oder schwebend wirkend; fest mit dem Hauptkörper verbinden und auf 0.12 m Tiefe ausrichten.",
+        "Zentrale Düse: Zu unspezifische Öffnung; als hervortretende, austauschbare Düse mit ca. 0.03 m Durchmesser ausformen.",
+        "Spulen: Zu glatte Zylinder ohne Wicklungsstruktur; als Spulen mit Kühlrippen und ca. 0.08 m Durchmesser modellieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stationäres, dampfmaschinenartiges Gerät auf rundem Sockel mit zwei vertikalen Stangen und kupferfarbenen Rohrenden, kein handgeführter Sci-Fi Plasmaschneider.",
+      "geometry_problems": [
+        "Basis: Die runde Sockelplatte ist zu groß und klobig; durch eine kompakte Griffbasis von ca. 0.10 x 0.08 m ersetzen.",
+        "Vertikale Stangen: Die beiden dünnen Stangen wirken wie externes Gestell; entfernen und durch einen geschlossenen, zylindrischen Körper von ca. 0.06 m Durchmesser ersetzen.",
+        "Griff: Kein isolierter Griff vorhanden; einen handgeführten Griff von ca. 0.12 m Länge am Körper hinzufügen.",
+        "Düse und Kühlkörper: Keine austauschbare Düse und kein Kühlkörper erkennbar; eine konische Düse (ca. 0.04 m) vorne und einen rippenförmigen Kühlkörper (ca. 0.08 m) hinten am Körper anbringen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 846284,
+    "model.fbx": 1760204
+  }
+}

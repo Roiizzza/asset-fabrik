@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface airlock frame metal panels gold trim cyan lights modular",
   "build_notes": "Main structure uses two tall vertical boxes for side jambs and one horizontal box for the header. Cylindrical pistons run along inner edges of jambs. Flat boxes form recessed panel inserts on each face. Thin elongated boxes create gold accent ridges along panel seams. Emissive strips are thin boxes with emissive material placed in horizontal recesses across header and vertical recesses on jambs. A flat cylinder at base center acts as floor threshold plate.",
   "created": "2026-12-16T19:11:28Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
