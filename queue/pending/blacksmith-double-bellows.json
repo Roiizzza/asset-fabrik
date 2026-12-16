@@ -44,7 +44,7 @@
   "trellis_prompt": "low-poly hand-painted double bellows wood leather iron nozzle",
   "build_notes": "Two rectangular boxes form the top and bottom boards. Four side frame pieces are long boxes connecting them. The leather bag is a scaled box with a center crease edge loop. The nozzle is a cone attached to the front board center. The intake valve on the back is a small box with a cylinder hinge. The handle is a torus on top. Decorative nails are small cylinders along the frame. Hinge pins are cylinders at the board corners.",
   "created": "2026-12-16T17:12:35Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
