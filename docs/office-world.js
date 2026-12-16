@@ -133,7 +133,7 @@ export function initWorld(c) {
   bossLab.position.set(0, 3.3, 0); boss.add(bossLab); scene.add(boss);
 
   /* ---------- First Person ---------- */
-  const fp = { on: false, x: GX / 2 - 0.5, z: -9.5, yaw: Math.PI, pitch: 0, keys: new Set(), mx: 0, mz: 0, lookX: 0, lookY: 0, look: null, locked: false };
+  const fp = { on: false, x: GX / 2 - 0.5, z: -8.1, yaw: Math.PI, pitch: 0, keys: new Set(), mx: 0, mz: 0, lookX: 0, lookY: 0, look: null, locked: false };
   const coarse = matchMedia("(pointer: coarse)").matches;
   wrap.insertAdjacentHTML("beforeend", `
     <div class="fp-hud" id="fp-hud" hidden>
@@ -144,11 +144,12 @@ export function initWorld(c) {
       <div class="fp-look" id="fp-look" ${coarse ? "" : "hidden"}></div>
       <div class="fp-card" id="fp-card" hidden></div>
     </div>`);
-  const hud = $("fp-hud");
+  const hud = $("fp-hud"); let hintT = 0;
   function setFP(on) {
     fp.on = on; hud.hidden = !on; boss.visible = !on; $("fp-card").hidden = true;
     if (on) { camera.rotation.order = "YXZ"; camera.fov = 70; camera.updateProjectionMatrix(); cam.goal = null; if (!coarse) canvas.requestPointerLock?.(); }
-    else { camera.fov = 38; camera.updateProjectionMatrix(); camera.rotation.order = "XYZ"; document.exitPointerLock?.(); fp.keys.clear(); fp.mx = fp.mz = 0; }
+    if (on) { clearTimeout(hintT); $("fp-hint").style.opacity = 1; hintT = setTimeout(() => ($("fp-hint").style.opacity = 0), 9000); }
+    else { unfade([scene]); camera.fov = 38; camera.updateProjectionMatrix(); camera.rotation.order = "XYZ"; document.exitPointerLock?.(); fp.keys.clear(); fp.mx = fp.mz = 0; }
     document.dispatchEvent(new CustomEvent("o3-fp", { detail: on }));
   }
   $("fp-exit").addEventListener("click", () => setFP(false));
@@ -184,10 +185,14 @@ export function initWorld(c) {
     let mf = f - fp.mz, mr = r + fp.mx; const len = Math.hypot(mf, mr); if (len > 1) { mf /= len; mr /= len; }
     const sp = (fp.keys.has("shift") ? 7 : 3.8) * dt, sy = Math.sin(fp.yaw), cy = Math.cos(fp.yaw);
     const dx = (-sy * mf + cy * mr) * sp, dz = (-cy * mf - sy * mr) * sp;
-    if (!hit(fp.x + dx, fp.z, 0.4)) fp.x += dx; if (!hit(fp.x, fp.z + dz, 0.4)) fp.z += dz;
+    const stuck = hit(fp.x, fp.z, 0.4);   // steckt man (noch) in einem Hindernis, darf man sich frei bewegen
+    if (stuck || !hit(fp.x + dx, fp.z, 0.4)) fp.x += dx; if (stuck || !hit(fp.x, fp.z + dz, 0.4)) fp.z += dz;
     camera.position.set(fp.x, 1.7 + Math.sin(performance.now() / 160) * 0.025 * Math.min(1, Math.hypot(mf, mr)), fp.z); camera.rotation.set(fp.pitch, fp.yaw, 0);
     updateLook(dt, roots);
+    fade += dt; if (fade > 0.3) { fade = 0; for (const r of roots) r.traverse((o) => { if (o.isSprite && o.renderOrder === 20) { const d = Math.hypot(o.getWorldPosition(tmp).x - fp.x, tmp.z - fp.z); o.material.opacity = d < 13 ? 1 : 0; } }); }
   }
+  let fade = 0; const tmp = new THREE.Vector3();
+  function unfade(roots) { for (const r of roots) r.traverse((o) => { if (o.isSprite && o.renderOrder === 20) o.material.opacity = 1; }); }
 
   return {
     acquire, release, placed, fp, setFP, addCol, resetCols() { colsMain = []; },

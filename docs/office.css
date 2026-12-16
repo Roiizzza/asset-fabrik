@@ -134,8 +134,8 @@
 .fp-cross::before, .fp-cross::after { content: ""; position: absolute; background: rgba(255,255,255,.85); }
 .fp-cross::before { left: 6px; top: 0; width: 2px; height: 14px; } .fp-cross::after { top: 6px; left: 0; height: 2px; width: 14px; }
 .fp-name { position: absolute; left: 50%; top: calc(50% + 24px); transform: translateX(-50%); padding: 4px 12px; border-radius: 999px; background: rgba(15,23,42,.85); color: #fff; font-size: 14px; pointer-events: none !important; white-space: nowrap; }
-.fp-exit { position: absolute; right: 10px; top: 10px; padding: 6px 12px; border: 0; border-radius: 8px; background: #dc2626; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
-.fp-hint { position: absolute; left: 10px; top: 10px; max-width: 60%; padding: 4px 10px; border-radius: 8px; background: rgba(15,23,42,.7); color: #cbd5e1; font-size: 12px; pointer-events: none !important; }
+.fp-exit { position: absolute; right: 10px; top: 10px; padding: 6px 10px; font-size: 13px; border: 0; border-radius: 8px; background: #dc2626; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.fp-hint { position: absolute; left: 10px; top: 52px; max-width: 80%; transition: opacity 1s; padding: 4px 10px; border-radius: 8px; background: rgba(15,23,42,.7); color: #cbd5e1; font-size: 12px; pointer-events: none !important; }
 .fp-joy { position: absolute; left: 18px; bottom: 22px; width: 130px; height: 130px; border-radius: 50%; background: rgba(255,255,255,.12); border: 2px solid rgba(255,255,255,.3); touch-action: none; }
 .fp-joy i { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px; border-radius: 50%; background: rgba(255,255,255,.45); }
 .fp-look { position: absolute; right: 0; top: 56px; bottom: 0; width: 55%; touch-action: none; }
