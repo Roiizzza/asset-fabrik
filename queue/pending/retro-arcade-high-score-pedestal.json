@@ -44,5 +44,6 @@
   "trellis_prompt": "low-poly retro arcade high score pedestal with neon trim and chrome accents",
   "build_notes": "The base is a large box with a recessed bottom. A central column is a cylinder connecting to the top plate. The top plate is a thick cylinder holding the display. A neon trim is a torus around the top plate edge. The screen frame is a box with a cutout. The control panel is an angled box on the front. Buttons are small cylinders in a grid array. A coin slot is a thin box with a cylinder hole. Speaker grills are boxes with repeated cylinder holes.",
   "created": "2026-12-15T23:59:41Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 6 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
