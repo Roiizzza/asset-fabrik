@@ -1,0 +1,195 @@
+{
+  "id": "cute-pastel-hot-air-balloon",
+  "name": "Cute Pastel Hot Air Balloon",
+  "category": "vehicles",
+  "style": "cute pastel",
+  "description": "Ein pastellfarbener Heißluftballon mit gestreifter Hülle, Weidenkorb, Brenner und Sandsäcken im niedlichen Low-Poly-Look.",
+  "tags": [
+    "vehicle",
+    "balloon",
+    "pastel",
+    "cute",
+    "flying"
+  ],
+  "size_m": [
+    2.5,
+    2.5,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "envelope",
+      "color": "#FFB6C1",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel vertical striped fabric texture top-down"
+    },
+    {
+      "name": "basket",
+      "color": "#DEB887",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable woven wicker texture top-down"
+    },
+    {
+      "name": "metalparts",
+      "color": "#C0C0C0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable shiny steel texture top-down"
+    }
+  ],
+  "created": "2026-12-16T22:13:54Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9208,
+  "dims": [
+    3.049,
+    3.051,
+    4.0
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rundlicher, pastellfarbener Heißluftballon mit zu kugelförmiger Hülle, fehlender Außentasche und Flasche sowie falschen Materialfarben.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein viel zu flacher, scheibenartiger Ballon mit winzigem Korb und fehlenden Details wie Aufhängung, Brenner, Flasche und Außentasche.",
+      "geometry_problems": [
+        "Hülle: Auf ca. 4.0 m Höhe strecken und auf 2.5 m Breite reduzieren, um die eiförmige Silhouette der Referenz zu erreichen.",
+        "Korb: Auf ca. 0.6 m Höhe und 0.8 m Breite vergrößern, damit er im unteren Viertel der Hülle sitzt.",
+        "Aufhängung: Vier schmale Stangen von der Hülle zu den vier Korb-Ecken hinzufügen, ca. 0.5 m lang.",
+        "Brenner: Zylindrisches Metallteil mittig über dem Korb hinzufügen, ca. 0.3 m hoch und 0.2 m breit."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stark abgeplatteter, zu breiter Ballon mit winzigem Korb, fehlendem Brenner und fehlenden Außendetails wie Tasche oder Flasche.",
+      "geometry_problems": [
+        "Hülle: Zu flach und zu breit; in kugelig-eiförmige Form bringen, Höhe auf ca. 3.5 m bei 2.5 m Breite erhöhen (Verhältnis 1:1.4).",
+        "Korb: Zu klein und hängt zu tief; kompakter und größer gestalten, im unteren Viertel der Hülle positionieren.",
+        "Brenner: Fehlt komplett; zylindrisches Metallteil mittig über dem Korb hinzufügen.",
+        "Außentasche und Flasche: Fehlen; Außentasche vorn rechts am Korb mit Henkel und kleine Flasche links im Korb anbringen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Heißluftballon mit gestreifter Hülle und Korb, dem jedoch Brenner, Flasche, Außentasche und Aufhängung fehlen oder kaum sichtbar sind.",
+      "geometry_problems": [
+        "Brenner: Fehlendes zylindrisches Metallteil mittig über dem Korb hinzufügen, ca. 0.3 m hoch und 0.2 m im Durchmesser, vertikal ausgerichtet.",
+        "Flasche: Kleine zylindrische Flasche links im Korb hinzufügen, ca. 0.15 m hoch und 0.08 m im Durchmesser.",
+        "Außentasche: Rechteckige Stofftasche außen am Korb vorn rechts mit Henkel hinzufügen, ca. 0.3 m breit, 0.2 m hoch und 0.1 m tief.",
+        "Aufhängung: Vier schmale Stangen/Seile von Hülle zu den Korb-Ecken hinzufügen, Länge ca. 0.5 m, damit Korb und Hülle getrennt erkennbar sind."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rundlicher, pastellfarbener Heißluftballon mit zu kugelförmiger Hülle, fehlender Außentasche und Flasche sowie falschen Materialfarben.",
+      "geometry_problems": [
+        "Hülle: Vertikal strecken und nach unten leicht verjüngen, damit Breite:Höhe ca. 1:1.4 beträgt (aktuell zu kugelig, ca. 1:1).",
+        "Korb: Vergrößern und als kompakter Rechteckkorb im unteren Viertel der Hülle ausformen (aktuell zu klein und kubisch).",
+        "Außentasche: Rechteckige Stofftasche mit Henkel an der Vorderseite rechts am Korb hinzufügen (fehlt komplett).",
+        "Flasche: Kleine zylindrische Flasche links im Korb hinzufügen (fehlt komplett)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein pastellblau-lila Heißluftballon mit kugelförmiger Hülle und einfachem Korb, der die vertikalen Pastellstreifen, die Außentasche und die Flasche der Referenz nicht zeigt.",
+      "geometry_problems": [
+        "Hülle: Von kugelförmig zu eiförmig verjüngt nach unten ändern, Breite:Höhe auf ca. 1:1.4 bringen (aktuell ca. 1:1), Gesamthöhe 4.0 m einhalten.",
+        "Aufhängung: Auf vier schmale Seile/Stangen zu den Korb-Ecken reduzieren, aktuell zu viele lose Seile wie ein Netz.",
+        "Korb: Rechteckige Außentasche mit Henkel vorn rechts und kleine Flasche links hinzufügen, Tasche ca. 0.4 x 0.3 x 0.2 m, Flasche ca. 0.15 m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1114780,
+    "model.fbx": 1778684
+  }
+}

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T22:30:22Z",
-  "count": 190,
+  "generated": "2026-12-16T22:38:06Z",
+  "count": 192,
   "categories": {
     "decoration": 18,
     "containers": 18,
+    "vehicles": 18,
     "props": 18,
     "tools": 18,
-    "vehicles": 17,
     "architecture": 17,
     "furniture": 16,
+    "nature": 15,
     "weapons": 14,
     "food": 14,
-    "nature": 14,
     "characters-accessories": 14,
     "sci-fi": 12
   },
@@ -240,6 +240,121 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-water-trough",
+      "name": "Medieval Stone Water Trough",
+      "category": "nature",
+      "style": "medieval",
+      "theme": null,
+      "description": "Ein grob gehauener Steintrog auf vier klobigen Beinen, verstärkt mit Eisenbändern, gefüllt mit klarem Wasser.",
+      "tags": [
+        "nature",
+        "water",
+        "trough",
+        "stone",
+        "medieval",
+        "prop"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.05,
+        0.685,
+        0.7
+      ],
+      "created": "2026-12-16T22:20:06Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "ironbands",
+        "water"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-water-trough/model.glb",
+        "preview": "assets/medieval-stone-water-trough/preview.webp",
+        "fbx": "assets/medieval-stone-water-trough/model.fbx",
+        "concept": "assets/medieval-stone-water-trough/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1100348,
+        "model.fbx": 1710444
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler Steintrog auf vier dünnen, geschwungenen Beinen ohne Eisenbänder, Moos oder sichtbare Wasseroberfläche.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-hot-air-balloon",
+      "name": "Cute Pastel Hot Air Balloon",
+      "category": "vehicles",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein pastellfarbener Heißluftballon mit gestreifter Hülle, Weidenkorb, Brenner und Sandsäcken im niedlichen Low-Poly-Look.",
+      "tags": [
+        "vehicle",
+        "balloon",
+        "pastel",
+        "cute",
+        "flying"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.049,
+        3.051,
+        4.0
+      ],
+      "created": "2026-12-16T22:13:54Z",
+      "method": "trellis",
+      "materials": [
+        "envelope",
+        "basket",
+        "metalparts"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-hot-air-balloon/model.glb",
+        "preview": "assets/cute-pastel-hot-air-balloon/preview.webp",
+        "fbx": "assets/cute-pastel-hot-air-balloon/model.fbx",
+        "concept": "assets/cute-pastel-hot-air-balloon/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114780,
+        "model.fbx": 1778684
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rundlicher, pastellfarbener Heißluftballon mit zu kugelförmiger Hülle, fehlender Außentasche und Flasche sowie falschen Materialfarben.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true
@@ -8136,61 +8251,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -8243,6 +8303,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

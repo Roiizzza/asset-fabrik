@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T22:30:22Z",
-  "pending": 24,
+  "updated": "2026-12-16T22:38:06Z",
+  "pending": 22,
   "failed": 107,
-  "today": 160,
+  "today": 162,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 160,
-    "trixie": 160,
-    "vera": 727,
-    "ida": 24
+    "flo": 162,
+    "trixie": 162,
+    "vera": 736,
+    "ida": 22
   },
   "themes": [
     {
@@ -30,7 +30,7 @@
       "pending": 1
     }
   ],
-  "total": 190,
+  "total": 192,
   "recent": [
     {
       "id": "medieval-armor-stand",
@@ -61,6 +61,20 @@
       "created": "2026-12-16T22:27:32Z"
     },
     {
+      "id": "medieval-stone-water-trough",
+      "name": "Medieval Stone Water Trough",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:20:06Z"
+    },
+    {
+      "id": "cute-pastel-hot-air-balloon",
+      "name": "Cute Pastel Hot Air Balloon",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:13:54Z"
+    },
+    {
       "id": "cartoon-chunky-vanity-table",
       "name": "Cartoon Chunky Vanity Table",
       "score": 5,
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T21:32:59Z"
-    },
-    {
-      "id": "hover-pallet-jack",
-      "name": "Hover Pallet Jack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T21:26:48Z"
-    },
-    {
-      "id": "wall-holo-projector",
-      "name": "Wall Holo Projector",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T21:15:36Z"
     }
   ]
 }

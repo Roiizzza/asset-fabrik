@@ -1,0 +1,176 @@
+{
+  "id": "medieval-stone-water-trough",
+  "name": "Medieval Stone Water Trough",
+  "category": "nature",
+  "style": "medieval",
+  "description": "Ein grob gehauener Steintrog auf vier klobigen Beinen, verstärkt mit Eisenbändern, gefüllt mit klarem Wasser.",
+  "tags": [
+    "nature",
+    "water",
+    "trough",
+    "stone",
+    "medieval",
+    "prop"
+  ],
+  "size_m": [
+    1.2,
+    0.6,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#8a9399",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone block texture top-down"
+    },
+    {
+      "name": "ironbands",
+      "color": "#4a3a2e",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark rusted iron band texture top-down"
+    },
+    {
+      "name": "water",
+      "color": "#162d2d",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable calm water surface texture top-down"
+    }
+  ],
+  "created": "2026-12-16T22:20:06Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7792,
+  "dims": [
+    1.05,
+    0.685,
+    0.7
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler Steintrog auf vier dünnen, geschwungenen Beinen ohne Eisenbänder, Moos oder sichtbare Wasseroberfläche.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Steintrog auf vier dünnen, gebogenen Beinen ohne Eisenbänder, Moos oder überstehenden Rand, mit blauem Wasser statt dunkelgrünem.",
+      "geometry_problems": [
+        "Fuesse: Ersetze die vier dünnen, gebogenen Beine durch massive, quaderförmige Steinsockel an den vier Ecken, ca. 0.15 m breit, 0.15 m tief und 0.2 m hoch.",
+        "Oberer Rand: Erzeuge einen umlaufend überstehenden oberen Rand mit ca. 0.05 m Überstand nach außen und oben, mit abgerundeten Ecken.",
+        "Eisenbaender: Füge zwei horizontale, gebogene Bänder um den Korpus hinzu, eines direkt unter dem oberen Rand und eines am unteren Sockel, Breite ca. 0.05 m, mit sichtbaren Nieten.",
+        "Moos: Füge grüne Moosbewachsung auf der oberen Kante des Randes und an den unteren Außenwänden hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder Steintrog auf zentralem Sockel statt eines rechteckigen Trogs auf vier Eckfüßen.",
+      "geometry_problems": [
+        "Grundform: Das Modell ist rund statt rechteckig; auf rechteckigen Trog mit Breite ca. 1.2 m und Tiefe ca. 0.4 m umbauen.",
+        "Fuesse: Vier klobige Steinsockel an den Ecken fehlen; vier quaderförmige Füße ca. 0.2 m hoch und 0.2 m breit an den Ecken hinzufügen.",
+        "Eisenbaender: Zwei horizontale Eisenbänder mit Nieten fehlen; ein Band oben und eines unten um den Korpus anbringen.",
+        "Moos: Moos auf der oberen Steinrandkante fehlt; Moos auf die Oberkante auftragen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hoher, runder Steinkonstrukt auf Säulen, das eher wie ein mittelalterlicher Brunnen als wie ein niedriger, rechteckiger Steintrog aussieht.",
+      "geometry_problems": [
+        "Oberer Rand: Rechteckigen, überstehenden Steinrand mit abgerundeten Ecken statt der aktuellen runden/ovalen Form erstellen.",
+        "Korpus: Rechteckige Außenwände aus gestapelten Steinblöcken statt der aktuellen runden Säulenstruktur modellieren, Zielmaße ca. 1.2 m Breite x 0.6 m Tiefe.",
+        "Füße: Vier massive, quaderförmige Steinsockel an den Ecken statt der aktuellen zentralen Stützen anbringen, Höhe ca. 0.2 m.",
+        "Eisenbänder: Zwei horizontale, gebogene Eisenbänder um den Korpus (oben und unten) mit sichtbaren Nieten hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Steintrog auf vier dünnen, geschwungenen Beinen ohne Eisenbänder, Moos oder sichtbare Wasseroberfläche.",
+      "geometry_problems": [
+        "Fuesse: Ersetze die vier dünnen, geschwungenen Beine durch massive, quaderförmige Steinsockel an den Ecken, ca. 0.15 m x 0.15 m x 0.2 m (BxTxH).",
+        "Eisenbaender: Füge zwei horizontale, gebogene Eisenbänder um den Korpus hinzu, eines direkt unter dem oberen Rand und eines am unteren Abschluss, jedes ca. 0.05 m breit.",
+        "Aussenwaende: Gestalte die Aussenwaende unter dem Rand als gestapelte rechteckige Steinblöcke statt als glatte Flachen.",
+        "Wasser: Füge im Innenbecken eine dunkle, ruhige Wasseroberfläche hinzu, ca. 0.05 m unter dem oberen Rand."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1100348,
+    "model.fbx": 1710444
+  }
+}
