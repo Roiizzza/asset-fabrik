@@ -1,0 +1,46 @@
+{
+  "id": "low-poly-stylized-water-barrel",
+  "name": "Low-Poly Stylized Water Barrel",
+  "category": "containers",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+  "tags": [
+    "barrel",
+    "water",
+    "lowpoly"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.6,
+    0.6,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "weathered_metal",
+      "color": "#7a7a7a",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable weathered galvanized metal texture, top-down"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#333333",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber seal texture, top-down"
+    },
+    {
+      "name": "painted_label",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white painted label with blue text texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized water barrel, gray metal body with two torus handles, top lid with rubber seal, metal bands, white label, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized water barrel with metal bands and handles",
+  "build_notes": "Form the barrel body from a tall cylinder. Add a slightly larger cylinder on top as the lid. Place a torus at the bottom as a base rim. Attach two torus handles on opposite sides mid-height. Wrap three thin box bands around the body. Add a small cylinder for the bung hole on the lid. Put a flat box label on the front. Include small cylinders as rivets on bands.",
+  "created": "2026-12-16T01:46:00Z",
+  "attempts": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-holo-badge",
+  "name": "Retro Arcade Holo Badge",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein leuchtendes Abzeichen im Retro-Arcade-Look mit Pixel-Display und Neon-Rahmen.",
+  "tags": [
+    "badge",
+    "holo",
+    "arcade"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.15,
+    0.05,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "chrome_frame",
+      "color": "#cccccc",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome texture, top-down"
+    },
+    {
+      "name": "neon_pink_plastic",
+      "color": "#ff1493",
+      "roughness": 0.3,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable neon pink translucent plastic texture, top-down"
+    },
+    {
+      "name": "black_rubber",
+      "color": "#0a0a0a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber grip texture, top-down"
+    }
+  ],
+  "image_prompt": "retro arcade holo badge, chrome rectangular frame with neon pink glowing screen, pixel art icon, small antenna, clip on back, isolated on dark gray background",
+  "trellis_prompt": "retro arcade holo badge with neon pink display",
+  "build_notes": "Make a thin box for the badge base. Add a slightly larger box as a frame around it. Insert a flat box for the holographic screen. Attach four small cylinders as corner bolts. Add thin box strips along edges for neon glow. Place a tiny cone antenna on top center. Add a small box clip on the back. Include a tiny sphere as a decorative gem on the frame.",
+  "created": "2026-12-16T01:46:00Z",
+  "attempts": 0
+}

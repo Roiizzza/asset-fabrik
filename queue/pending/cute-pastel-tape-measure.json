@@ -1,0 +1,46 @@
+{
+  "id": "cute-pastel-tape-measure",
+  "name": "Cute Pastel Tape Measure",
+  "category": "tools",
+  "style": "cute pastel",
+  "description": "Ein handliches Maßband in Pastellfarben mit abgerundetem Gehäuse und einziehbarem Band.",
+  "tags": [
+    "tape",
+    "measure",
+    "pastel"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.08,
+    0.05,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "mint_plastic",
+      "color": "#a8e6cf",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel mint plastic texture, top-down"
+    },
+    {
+      "name": "pink_rubber",
+      "color": "#ffb6c1",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft pink rubber grip texture, top-down"
+    },
+    {
+      "name": "silver_metal",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed silver metal texture, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel tape measure, rounded mint green case with pink rubber grip, silver metal tape visible, small button and clip, isolated on light pastel background",
+  "trellis_prompt": "cute pastel tape measure with mint case and pink grip",
+  "build_notes": "Create a rounded box for the case using a box with beveled edges (approximated by a box and a cylinder). Add a cylinder on each side as the rounded ends. Insert a thin long box for the tape strip, coiled inside a central cylinder spool. Add a small box button on the front. Attach a thin box clip on the back. Place a tiny cylinder as the tape hook at the strip end. Add a small sphere as a decorative knob on the case.",
+  "created": "2026-12-16T01:46:00Z",
+  "attempts": 0
+}
