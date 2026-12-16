@@ -1,0 +1,174 @@
+{
+  "id": "cute-pastel-piggy-bank",
+  "name": "Cute Pastel Piggy Bank",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Ein rundliches Sparschwein in Mintgrün mit Rosé-Akzenten, Münzschlitz und Gummistopfen. Ein charmantes Accessoire für Kinderzimmer-Szenen.",
+  "tags": [
+    "piggy-bank",
+    "coin-bank",
+    "savings",
+    "ceramic",
+    "cute"
+  ],
+  "size_m": [
+    0.15,
+    0.1,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "mint_ceramic",
+      "color": "#A8E6CF",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glazed ceramic texture, pastel mint green, subtle speckles, top-down"
+    },
+    {
+      "name": "rose_ceramic",
+      "color": "#F8BBD0",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glazed ceramic texture, pastel rose pink, subtle speckles, top-down"
+    },
+    {
+      "name": "rubber_plug",
+      "color": "#000000",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte rubber texture, dark grey, top-down"
+    }
+  ],
+  "created": "2026-12-16T08:44:42Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 6117,
+  "dims": [
+    0.145,
+    0.195,
+    0.15
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rundliches mintgrünes Sparschwein mit rosa Ohren und Schnauze, dem jedoch die Augen, der Münzschlitz und der Mund fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einheitlich rosa, kugeliges Schwein ohne mintgrüne Körperfarbe, ohne sichtbaren Münzschlitz und ohne Gummistopfen.",
+      "geometry_problems": [
+        "Schnauze vorne um ca. 0.02 m vorstehen lassen und Durchmesser um ca. 0.01 m vergrößern.",
+        "Ohren oben um ca. 0.01 m verlängern und als abgerundete Kegel formen.",
+        "Rücken: Münzschlitz als schmalen schwarzen Spalt (ca. 0.005 m breit) im oberen Bereich hinzufügen.",
+        "Unterseite hinten: Gummistopfen als kleinen dunklen Zylinder (ca. 0.01 m hoch) hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein graues, rundliches Schweinchen mit kleinen Ohren und rohrförmiger Schnauze, ohne Münzschlitz oder Stopfen, in mattem Grau statt Mint und Rosa.",
+      "geometry_problems": [
+        "Schnauze: Ersetze das rohrförmige Vorderteil durch eine runde, vorstehende rosa Schnauze (Kugel/Zylinder, ca. 0.04 m Durchmesser) an der Front.",
+        "Ohren: Vergrößere die beiden Ohren zu aufrechten, abgerundeten Kegeln in Rosa (ca. 0.03 m hoch) an der Oberseite des Kopfes.",
+        "Rücken: Füge einen schwarzen Münzschlitz als Spalt im oberen Rückenbereich hinzu.",
+        "Unterseite: Füge einen schwarzen runden Gummistopfen als Bodenöffnung hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rundliches mintgrünes Sparschwein mit rosa Ohren und Schnauze, dem jedoch die Augen, der Münzschlitz und der Mund fehlen.",
+      "geometry_problems": [
+        "Schnauze: Vergrößere die rosa Schnauze und lasse sie ca. 0.02 m weiter vorne herausragen, um der Referenz zu entsprechen.",
+        "Augen: Füge zwei kleine schwarze Kugeln als Augen oberhalb der Schnauze im oberen Gesichtsfeld hinzu.",
+        "Münzschlitz: Füge einen schmalen schwarzen Spalt als Münzöffnung im oberen Rückenbereich hinzu.",
+        "Mund: Füge ein schwarzes Oval als Mundöffnung unter der rosa Schnauze hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob vereinfachtes mintgrünes Sparschwein mit zu kleinen runden Ohren, stumpfer Schnauze, fehlendem Münzschlitz und fehlendem Gummistopfen; die Augen wirken aufgemalt und die Oberfläche ist nicht ",
+      "geometry_problems": [
+        "Münzschlitz: Als schmalen schwarzen Spalt auf dem oberen Rückenbereich hinzufügen, Breite ca. 0.02 m, Tiefe ca. 0.005 m.",
+        "Ohren: Als längliche abgerundete Kegel modellieren statt runder Knöpfe, Höhe ca. 0.03 m, Breite ca. 0.02 m, nach oben gerichtet.",
+        "Schnauze: Vorne stärker hervorstehen lassen als rosa Kugel/Zylinder, Länge ca. 0.04 m vor dem Körper.",
+        "Gummistopfen: An der Unterseite des Körpers als dunklen runden Stopfen hinzufügen, Durchmesser ca. 0.02 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1072720,
+    "model.fbx": 1530508
+  }
+}

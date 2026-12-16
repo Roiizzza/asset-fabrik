@@ -1,27 +1,48 @@
 {
-  "updated": "2026-12-16T09:07:14Z",
-  "pending": 9,
-  "failed": 58,
-  "today": 87,
+  "updated": "2026-12-16T09:18:32Z",
+  "pending": 14,
+  "failed": 59,
+  "today": 90,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 87,
-    "trixie": 87,
-    "vera": 395,
-    "ida": 9
+    "flo": 90,
+    "trixie": 90,
+    "vera": 408,
+    "ida": 14
   },
-  "total": 117,
+  "total": 120,
   "recent": [
+    {
+      "id": "post-apocalyptic-ration-crate",
+      "name": "Post-Apocalyptic Ration Crate",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T09:09:23Z"
+    },
+    {
+      "id": "medieval-heraldic-wall-banner",
+      "name": "Medieval Heraldic Wall Banner",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T08:58:06Z"
+    },
     {
       "id": "low-poly-stylized-poleaxe",
       "name": "Low-Poly Stylized Poleaxe",
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T08:47:13Z"
+    },
+    {
+      "id": "cute-pastel-piggy-bank",
+      "name": "Cute Pastel Piggy Bank",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T08:44:42Z"
     },
     {
       "id": "low-poly-stylized-power-cell-charger",
@@ -50,27 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T07:46:35Z"
-    },
-    {
-      "id": "cute-pastel-bubble-gun",
-      "name": "Cute Pastel Bubble Gun",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T07:39:35Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-gas-mask",
-      "name": "Post-Apocalyptic Scrap Gas Mask",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T07:14:09Z"
-    },
-    {
-      "id": "cartoon-chunky-donut-tower",
-      "name": "Cartoon Chunky Donut Tower",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T07:09:05Z"
     }
   ]
 }

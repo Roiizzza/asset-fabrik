@@ -1,0 +1,169 @@
+{
+  "id": "post-apocalyptic-ration-crate",
+  "name": "Post-Apocalyptic Ration Crate",
+  "category": "containers",
+  "style": "post-apocalyptic",
+  "description": "Eine robuste, verrostete Metallkiste für Notfallrationen mit Deckel, Scharnieren, Spannverschluss, Tragegriff und Verstärkungsecken. Wirkt schwer und gebraucht.",
+  "tags": [
+    "post-apocalyptic",
+    "crate",
+    "rations",
+    "rusted",
+    "storage"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#6b4423",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated steel texture, flaking paint, orange and brown rust streaks, dents, top-down view"
+    },
+    {
+      "name": "steel_fittings",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable scratched brushed steel texture, worn edges, top-down view"
+    },
+    {
+      "name": "paper_label",
+      "color": "#e8dcc8",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged paper texture, faded typewriter text 'EMERGENCY RATIONS', torn edges, stains, top-down view"
+    }
+  ],
+  "created": "2026-12-16T09:09:23Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8630,
+  "dims": [
+    0.274,
+    0.168,
+    0.35
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine rostige Metallkiste mit Tragegriff und gelbem Dreieckslabel, die jedoch deutlich zu hoch und zu schmal im Vergleich zur geplanten Größe von 0.6 x 0.4 x 0.35 m wirkt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      7,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkelgrüne, verrostete Metallkiste mit Deckel und zwei vertikalen Bändern, aber ohne sichtbaren Tragegriff, Scharniere oder Verstärkungsecken.",
+      "geometry_problems": [
+        "Tragegriff auf der Deckelmitte hinzufügen, ca. 0.05 m hoch und 0.15 m breit.",
+        "Scharniere an der Rückseite des Deckels hinzufügen, je ca. 0.04 x 0.02 m groß.",
+        "Verstärkungsecken an den acht senkrechten Kanten der Kiste hinzufügen, ca. 0.03 m groß."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine rostige Metallkiste mit Tragegriff und gelbem Dreieckslabel, die jedoch deutlich zu hoch und zu schmal im Vergleich zur geplanten Größe von 0.6 x 0.4 x 0.35 m wirkt.",
+      "geometry_problems": [
+        "Korpus: Breite auf 0.60 m erhöhen und Höhe auf 0.35 m verringern, damit das Seitenverhältnis Breite x Tiefe x Hoehe = 0.6 x 0.4 x 0.35 m eingehalten wird (aktuell zu hoch und zu schmal)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine dunkle, verrostete Metallkiste, deren Seitenansicht jedoch nur einen dünnen Griffstiel statt der Kistenseite zeigt und bei der Scharniere, Verschluss und Verstärkungsecken fehlen.",
+      "geometry_problems": [
+        "Seitenansicht: Die Kistenseite fehlt komplett; stattdessen wird nur ein dünner vertikaler Griffstiel gezeigt. Die gesamte Seitengeometrie (0,4 m Tiefe) muss modelliert und korrekt ausgerichtet werden.",
+        "Korpus: Die Kiste wirkt extrem dünn und flach; die tatsächliche Tiefe von 0,4 m ist in der 3/4-Ansicht kaum erkennbar und muss hergestellt werden.",
+        "Beschläge: Scharniere, Spannverschluss und Verstärkungsecken sind nicht sichtbar oder fehlen vollständig und müssen am Korpus angebracht werden.",
+        "Tragegriff: Ein erkennbarer Tragegriff auf dem Deckel fehlt; der in der Seitenansicht gezeigte Stiel ist falsch und muss durch einen korrekten Griff ersetzt werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle, fast schwarze Metallkiste mit Gittertür und Verschlüssen, die eher wie ein kleiner Ofen oder Käfig denn wie eine rostige Rationskiste wirkt.",
+      "geometry_problems": [
+        "Gitter/Fenster an Vorderseite und Seite entfernen und durch massive Metallplatte ersetzen, da nicht im Asset-Beschreibung enthalten und wirkt wie Ofentür.",
+        "Tragegriff auf der Deckeloberseite hinzufügen, zentriert, ca. 0.15 m lang und 0.02 m dick.",
+        "Gesamtproportionen anpassen auf 0.6 m Breite x 0.4 m Tiefe x 0.35 m Höhe, aktuell zu würfelig und zu hoch.",
+        "Scharniere an den Längsseiten als bewegliche Elemente ausarbeiten, nicht nur als starre Verstärkungsplatten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1138068,
+    "model.fbx": 1895564
+  }
+}

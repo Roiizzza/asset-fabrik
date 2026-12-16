@@ -30,5 +30,6 @@
   "trellis_prompt": "medieval oak trestle table thick planks wooden pegs low poly stylized",
   "build_notes": "The tabletop consists of four long boxes side-by-side representing planks. Each trestle end has two angled leg boxes meeting at the top. A horizontal cross-brace box connects the legs mid-height. A central vertical post box connects the cross-brace to the tabletop. Wooden pegs are small cylinders at all joint intersections.",
   "created": "2026-12-16T08:16:51Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,0 +1,195 @@
+{
+  "id": "medieval-heraldic-wall-banner",
+  "name": "Medieval Heraldic Wall Banner",
+  "category": "decoration",
+  "style": "medieval",
+  "description": "Ein an der Wand montierter Bannerhalter mit Querstab, Stoffbanner, Quasten und verzierten Halterungen. Typisch für Burghöfe oder Turnierplätze.",
+  "tags": [
+    "medieval",
+    "heraldry",
+    "wall-mounted",
+    "banner",
+    "decoration"
+  ],
+  "size_m": [
+    0.8,
+    0.15,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "wood_pole",
+      "color": "#5D4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged oak wood texture, vertical grain, rough sawn surface, top-down view"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#3E3E3E",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron metal texture, hammered surface, dark rust patches, top-down view"
+    },
+    {
+      "name": "banner_cloth",
+      "color": "#8B1A1A",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy linen fabric texture, coarse weave, faded dye, top-down view"
+    }
+  ],
+  "created": "2026-12-16T08:58:06Z",
+  "method": "trellis",
+  "tris": 6304,
+  "verts": 4820,
+  "dims": [
+    0.999,
+    0.135,
+    1.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelbrauner vertikaler Stab mit einem dunklen Tuch und welligem oberen Rand, das eher an ein Schild oder eine dunkle Fahne erinnert als an ein rotes heraldisches Banner mit goldenen Quasten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein breites mittelalterliches Tor oder Geländer mit zwei Pfosten und einem zentralen Schild, nicht ein schmales an der Wand montiertes Heraldik-Banner mit einem einzelnen vertikalen Stab.",
+      "geometry_problems": [
+        "Ersetze die beiden seitlichen Pfosten durch einen einzelnen zentralen vertikalen Holzstab (Breite ca. 0.1 m, Höhe 1.5 m, zentriert).",
+        "Forme das Banner um von einer breiten Platte zu einem spitz zulaufenden hängenden Tuch (Breite ca. 0.6 m, Höhe ca. 1.0 m), befestigt am Querbalken.",
+        "Füge vier goldene Quasten an den Ecken des Banners und Fransen am unteren Saum hinzu.",
+        "Ersetze die Geländer-Zinnen durch eine schmiedeeiserne Halterung mit Schnörkeln, die Querbalken und Stab verbindet."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelbrauner vertikaler Stab mit einem dunklen Tuch und welligem oberen Rand, das eher an ein Schild oder eine dunkle Fahne erinnert als an ein rotes heraldisches Banner mit goldenen Quasten.",
+      "geometry_problems": [
+        "Bannerstoff: Oberer Rand ist wellig/geschwungen statt gerade und am Querbalken befestigt; oberen Rand gerade ausführen und am Querbalken anbringen.",
+        "Quasten/Fransen: Fehlen komplett an den vier Ecken und dem unteren Rand; vier goldene Quasten an den Ecken und Fransen am Saum hinzufügen.",
+        "Eisenhalterung: Schmiedeeiserne Verzierung zwischen Querbalken und Stab fehlt oder ist nicht erkennbar; eiserne Halterung mit Schnörkeln hinzufügen.",
+        "Stab: In Seitenansicht zu dünn und ohne klare Verbindung zum Querbalken; Stabdurchmesser auf Referenzproportion anpassen und Querbalken fest verbinden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein doppellaternenartiger Wandhalter mit schwarzem Tuch statt eines roten Heraldik-Banners mit zentralem Holzstab.",
+      "geometry_problems": [
+        "vertikaler_stab: Einen einzelnen zentralen vertikalen Holzstab (Zylinder, ca. 0.1 m Durchmesser, 1.5 m hoch) hinzufügen; die beiden aktuellen seitlichen Stäbe entfernen oder als Halterung umfunktionieren.",
+        "quercbalken: Einen waagerechten Holzquerbalken (Zylinder, ca. 0.1 m Durchmesser, 0.8 m breit) oben am zentralen Stab anbringen; die aktuellen Laternen entfernen.",
+        "banner_stoff: Ein rotes rechteckiges Tuch mit spitzem unteren Ende (ca. 0.6 x 1.0 m) am Querbalken befestigen; das aktuelle schwarze Tuch entfernen.",
+        "quasten: Vier goldene Quasten (Kegel/Zylinder, ca. 0.05 m lang) an den Ecken des Banners hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein waagerechter Holzbalken mit vielen dunklen herabhängenden Streifen und goldenen Spitzen, ohne zusammenhängendes rotes Banner und ohne korrekten vertikalen Stab.",
+      "geometry_problems": [
+        "Bannerstoff: Ersetze die vielen einzelnen dunklen Streifen durch ein einzelnes zusammenhängendes rotes Tuchbanner mit rechteckiger Form und spitz zulaufendem unterem Ende, befestigt am Querbalken.",
+        "Quasten: Füge vier separate goldene Quasten (Zylinder/Kegel) an den vier Ecken und am unteren Saum des Banners hinzu.",
+        "Eisenhalterung: Modelle die schmiedeeiserne Halterung mit Schnorkeln und Verzierungen zwischen Querbalken und vertikalem Stab nach.",
+        "Vertikaler Stab: Erhöhe die Stabbreite auf ca. 0.1 m und stelle sicher, dass er durchgehend vom Boden bis zum Querbalken reicht und fest mit diesem verbunden ist."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt viele hängende, spitze Klingen an einem horizontalen Stab statt eines roten Stoffbanners mit Quasten an einem vertikalen Holzstab.",
+      "geometry_problems": [
+        "Vertikaler Holzstab fehlt: Füge einen zentralen Zylinder (ca. 0.05 m Durchmesser, 1.5 m Höhe) als Hauptstab hinzu.",
+        "Horizontaler Querstab fehlt: Platziere einen waagerechten Zylinder (ca. 0.8 m Breite) oben am vertikalen Stab.",
+        "Rotes Stoffbanner fehlt: Hänge ein rechteckiges Tuch mit spitzem unteren Ende (ca. 0.6 m breit, 1.3 m hoch) unter dem Querstab auf.",
+        "Goldene Quasten fehlen: Füge Quasten an den vier Ecken und dem unteren Rand des Banners hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 735216,
+    "model.fbx": 1583484
+  }
+}

@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T09:07:14Z",
-  "count": 117,
+  "generated": "2026-12-16T09:18:32Z",
+  "count": 120,
   "categories": {
+    "containers": 11,
     "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
@@ -10,16 +11,126 @@
     "props": 10,
     "nature": 10,
     "vehicles": 10,
-    "containers": 9,
+    "decoration": 9,
     "furniture": 9,
-    "sci-fi": 8,
-    "decoration": 8
+    "sci-fi": 8
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-ration-crate",
+      "name": "Post-Apocalyptic Ration Crate",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "description": "Eine robuste, verrostete Metallkiste für Notfallrationen mit Deckel, Scharnieren, Spannverschluss, Tragegriff und Verstärkungsecken. Wirkt schwer und gebraucht.",
+      "tags": [
+        "post-apocalyptic",
+        "crate",
+        "rations",
+        "rusted",
+        "storage"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.274,
+        0.168,
+        0.35
+      ],
+      "created": "2026-12-16T09:09:23Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "steel_fittings",
+        "paper_label"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-ration-crate/model.glb",
+        "preview": "assets/post-apocalyptic-ration-crate/preview.webp",
+        "fbx": "assets/post-apocalyptic-ration-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138068,
+        "model.fbx": 1895564
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine rostige Metallkiste mit Tragegriff und gelbem Dreieckslabel, die jedoch deutlich zu hoch und zu schmal im Vergleich zur geplanten Größe von 0.6 x 0.4 x 0.35 m wirkt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          7,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-heraldic-wall-banner",
+      "name": "Medieval Heraldic Wall Banner",
+      "category": "decoration",
+      "style": "medieval",
+      "description": "Ein an der Wand montierter Bannerhalter mit Querstab, Stoffbanner, Quasten und verzierten Halterungen. Typisch für Burghöfe oder Turnierplätze.",
+      "tags": [
+        "medieval",
+        "heraldry",
+        "wall-mounted",
+        "banner",
+        "decoration"
+      ],
+      "tris": 6304,
+      "dims": [
+        0.999,
+        0.135,
+        1.5
+      ],
+      "created": "2026-12-16T08:58:06Z",
+      "method": "trellis",
+      "materials": [
+        "wood_pole",
+        "iron_fittings",
+        "banner_cloth"
+      ],
+      "files": {
+        "glb": "assets/medieval-heraldic-wall-banner/model.glb",
+        "preview": "assets/medieval-heraldic-wall-banner/preview.webp",
+        "fbx": "assets/medieval-heraldic-wall-banner/model.fbx",
+        "concept": "assets/medieval-heraldic-wall-banner/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 735216,
+        "model.fbx": 1583484
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelbrauner vertikaler Stab mit einem dunklen Tuch und welligem oberen Rand, das eher an ein Schild oder eine dunkle Fahne erinnert als an ein rotes heraldisches Banner mit goldenen Quasten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-poleaxe",
       "name": "Low-Poly Stylized Poleaxe",
@@ -72,6 +183,62 @@
           "teile": 8,
           "proportionen": 6,
           "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cute-pastel-piggy-bank",
+      "name": "Cute Pastel Piggy Bank",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Ein rundliches Sparschwein in Mintgrün mit Rosé-Akzenten, Münzschlitz und Gummistopfen. Ein charmantes Accessoire für Kinderzimmer-Szenen.",
+      "tags": [
+        "piggy-bank",
+        "coin-bank",
+        "savings",
+        "ceramic",
+        "cute"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.145,
+        0.195,
+        0.15
+      ],
+      "created": "2026-12-16T08:44:42Z",
+      "method": "trellis",
+      "materials": [
+        "mint_ceramic",
+        "rose_ceramic",
+        "rubber_plug"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-piggy-bank/model.glb",
+        "preview": "assets/cute-pastel-piggy-bank/preview.webp",
+        "fbx": "assets/cute-pastel-piggy-bank/model.fbx",
+        "concept": "assets/cute-pastel-piggy-bank/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1072720,
+        "model.fbx": 1530508
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein rundliches mintgrünes Sparschwein mit rosa Ohren und Schnauze, dem jedoch die Augen, der Münzschlitz und der Mund fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
         },
         "draft": false
       }
@@ -3946,60 +4113,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -4051,6 +4164,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {
