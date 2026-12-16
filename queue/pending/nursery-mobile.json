@@ -44,6 +44,6 @@
   "trellis_prompt": "cute pastel nursery mobile with cloud star moon shapes wooden ring",
   "build_notes": "A large flat torus forms the main cloud-shaped ring. Five distinct shapes hang below: a star (two intersecting flat boxes), a crescent moon (curved box/booleans), a cloud (cluster of 3 spheres), a teardrop (cone + sphere), and a heart (two boxes + triangle). Thin long cylinders represent strings connecting shapes to ring. A small cylinder hook tops the ring.",
   "created": "2026-12-16T11:24:34Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
