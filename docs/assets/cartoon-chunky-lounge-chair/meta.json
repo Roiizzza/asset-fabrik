@@ -1,0 +1,194 @@
+{
+  "id": "cartoon-chunky-lounge-chair",
+  "name": "Cartoon Chunky Lounge Chair",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, gemütlicher Sessel mit dicken Polstern und massiven Beinen im Cartoon-Look.",
+  "tags": [
+    "lounge-chair",
+    "furniture",
+    "cartoon",
+    "chunky"
+  ],
+  "size_m": [
+    0.9,
+    0.9,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#D2A679",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless light brown wood grain texture, top-down"
+    },
+    {
+      "name": "fabric_cushion",
+      "color": "#4CC9C0",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless teal fabric weave texture"
+    },
+    {
+      "name": "metal_leg",
+      "color": "#D2A679",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed steel texture"
+    }
+  ],
+  "created": "2026-12-16T04:48:45Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9377,
+  "dims": [
+    0.917,
+    0.959,
+    1.1
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein aufrechter, schmaler Sessel mit hohen Armlehnen und kleinen Füßen, der nicht die niedrige, breite und blockige Silhouette des Referenz-Chairs trifft.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, nicht chunky Sessel mit dunklen Beinen statt türkiser Polster und hellen Holzbeinen.",
+      "geometry_problems": [
+        "Armlehnen als separate dicke Blöcke mit seitlichen Holzplatten modellieren, aktuell wirken sie wie integriertes Polster ohne Holzseiten, ca. 0.2m dick.",
+        "Vier kurze dicke Zylinderbeine in hellbraun an den Ecken ersetzen, aktuell dunkel und zu klein, Höhe ca. 0.15m.",
+        "Sichtbare gebogene Holzrahmenplatten zwischen Armlehnen und Beinen hinzufügen, hellbraun, aktuell nicht vorhanden.",
+        "Gesamtform auf Zielgroesse 0.9x0.9x1.1m skalieren, breiter und niedriger machen (Breite:Hoehe 1.5:1), aktuell zu hoch und schmal."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein türkiser Sessel mit Holzarmlehnen, der die grobe Form trifft, aber die vier kurzen Holzbeine und den gebogenen Holzrahmen vermissen lässt und keine Oberflächendetails zeigt.",
+      "geometry_problems": [
+        "Beine: Ersetze die durchgehende untere Basisplatte durch vier separate dicke Holzzylinder an den Ecken (Höhe ca. 0.15 m, Durchmesser ca. 0.12 m).",
+        "Holzrahmen: Modelle die Seitenwände als dünne gebogene Holzplatten zwischen Armlehnen und Beinen statt als massive Blöcke.",
+        "Armlehnen: Reduziere die Dicke der Holzseiten der Armlehnen und runde die Kanten stärker ab.",
+        "Sitzfläche und Rückenlehne: Runde alle Kanten stärker ab, um den chunky Cartoon-Look zu treffen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, klobiger Sessel ohne Armlehnen und Beine, mit rundem Sockel, der nicht an die Referenz erinnert.",
+      "geometry_problems": [
+        "Armlehnen links und rechts fehlen komplett; füge dicke, abgerundete Blocke mit Stoff oben und Holz seitlich an beiden Seiten hinzu.",
+        "Vier kurze, dicke Holzbeine fehlen an den Ecken; füge vier Zylinder (ca. 0.1 m Durchmesser, 0.15 m Höhe) statt der runden Basis hinzu.",
+        "Holzrahmen zwischen Armlehnen und Beinen fehlt; füge gebogene Holzplatten beidseitig hinzu.",
+        "Kanten von Rückenlehne und Sitzfläche sind nicht stark genug abgerundet; runde alle Kanten ab für den chunky Look."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein aufrechter, schmaler Sessel mit hohen Armlehnen und kleinen Füßen, der nicht die niedrige, breite und blockige Silhouette des Referenz-Chairs trifft.",
+      "geometry_problems": [
+        "Rueckenlehne: Senke die Oberkante um ca. 0.3 m und forme sie blockiger mit stark abgerundeten Ecken, um die niedrige Lounge-Silhouette der Referenz zu erzeugen.",
+        "Armlehnen: Verkuerze die Armlehnen auf ca. 0.4 m Hoehe und forme sie zu dicken, niedrigen abgerundeten Blöcken statt hoher, in die Rueckenlehne übergehender Lehnen.",
+        "Beine: Ersetze die kleinen filigranen Fuße durch vier kurze, dicke Zylinder (Durchmesser ca. 0.1 m, Hoehe ca. 0.15 m) an den Ecken.",
+        "Sitzflaeche: Erhoehe die Polsterdicke auf ca. 0.25 m und verbreitere die Sitzflaeche, um den chunky Look zu erzeugen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu hoher und schmaler Sessel mit hohen Armlehnen und dunklen Beinen, der den niedrigen, breiten, blockigen Cartoon-Look der Referenz nicht trifft.",
+      "geometry_problems": [
+        "Rueckenlehne: Um 0.3 m absenken und 0.2 m verbreitern, obere Kante stark abrunden.",
+        "Armlehnen: Zu massiven, niedrigen abgerundeten Blöcken umformen (max. Hoehe 0.5 m), seitlich Holzflaeche, oben Stoffpolster.",
+        "Sitzflaeche: Polsterdicke um 0.15 m erhoehen und Sitzhoehe um 0.2 m absenken.",
+        "Beine: Durchmesser auf 0.1 m und Hoehe auf 0.1 m festlegen, hellbraun, an den vier Ecken unter dem Sitz platzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1113940,
+    "model.fbx": 1887660
+  }
+}

@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-16T04:49:22Z",
-  "pending": 16,
+  "updated": "2026-12-16T04:49:32Z",
+  "pending": 14,
   "failed": 36,
-  "today": 44,
+  "today": 46,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 44,
-    "trixie": 44,
-    "vera": 189,
-    "ida": 16
+    "flo": 46,
+    "trixie": 46,
+    "vera": 199,
+    "ida": 14
   },
-  "total": 74,
+  "total": 76,
   "recent": [
+    {
+      "id": "cartoon-chunky-lounge-chair",
+      "name": "Cartoon Chunky Lounge Chair",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:48:45Z"
+    },
     {
       "id": "cartoon-chunky-watchtower",
       "name": "Cartoon Chunky Watchtower",
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T04:42:40Z"
+    },
+    {
+      "id": "sci-fi-hard-surface-habitat-module",
+      "name": "Sci-Fi Hard Surface Habitat Module",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:42:11Z"
     },
     {
       "id": "hand-painted-fantasy-alchemist-distillery",
@@ -57,20 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T04:31:34Z"
-    },
-    {
-      "id": "cartoon-chunky-sledgehammer",
-      "name": "Cartoon Chunky Sledgehammer",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T04:29:07Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-kart",
-      "name": "Post-Apocalyptic Scrap Kart",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:27:51Z"
     }
   ]
 }

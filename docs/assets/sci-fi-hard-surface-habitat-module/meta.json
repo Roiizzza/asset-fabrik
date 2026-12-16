@@ -1,0 +1,194 @@
+{
+  "id": "sci-fi-hard-surface-habitat-module",
+  "name": "Sci-Fi Hard Surface Habitat Module",
+  "category": "architecture",
+  "style": "sci-fi",
+  "description": "Ein zylindrisches Wohnmodul mit Airlock, Fenstern und Antenne für Sci-Fi-Basen.",
+  "tags": [
+    "habitat",
+    "module",
+    "sci-fi",
+    "architecture"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    6.0
+  ],
+  "materials": [
+    {
+      "name": "metal_hull",
+      "color": "#f2f2f2",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless white brushed metal panel texture with subtle panel lines"
+    },
+    {
+      "name": "glass_window",
+      "color": "#1a1a1a",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless transparent blue-tinted glass texture with grid"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#4a4a4a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless matte black rubber texture"
+    }
+  ],
+  "created": "2026-12-16T04:42:11Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10677,
+  "dims": [
+    5.431,
+    5.747,
+    6.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kugelförmiges Sci-Fi-Habitat mit Landebäen, dem jedoch der obere Kegelstumpf, die Oberlichter und die meisten Oberflächendetails fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein beiges, kugelförmiges Modul mit Antenne und vier Landebeinchen, das jedoch die falsche Farbe, fehlende Details und ungenaue Proportionen gegenüber der Referenz aufweist.",
+      "geometry_problems": [
+        "Hauptkorpus: Ändere die Form von einer flachen Kugel zu einem zylindrisch-kugelförmigen Aufbau, passe Höhe auf 6.0 m und Breite auf 3.0 m gemäß Referenz an.",
+        "Aussenklappe: Füge eine rechteckige Metallplatte mit Schrauben auf der rechten Seite hinzu, statt des aktuellen blauen Rechtecks.",
+        "Grossfenster: Ersetze die aktuelle Öffnung durch eine runde Kreisöffnung links-vorne mit Metallring, Durchmesser ca. 0.8 m.",
+        "Dichtungen: Füge dünne Gummiringe um alle Fensteröffnungen und die Aussenklappe hinzu, Breite ca. 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das gebaute Modell sieht aus wie ein Boot mit Deck und Kabine, nicht wie das kugelförmige Sci-Fi-Habitat-Modul der Referenz.",
+      "geometry_problems": [
+        "Hauptkorpus: Bootförmigen Rumpf durch kugelförmigen Hauptkorpus ersetzen, Durchmesser ca. 3.0 m, Höhe ca. 3.0 m.",
+        "Kegelaufsatz: Oben mittig Kegelstumpf hinzufügen, Höhe ca. 2.0 m, unterer Durchmesser ca. 2.0 m.",
+        "Antenne: Dünnen Zylinder auf Kegelspitze setzen, Höhe ca. 0.5 m.",
+        "Landebeine: Vier spreizende Zylinder an den unteren Ecken hinzufügen, Länge ca. 1.0 m, Winkel ca. 45 Grad nach außen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zylindrisches Sci-Fi-Modul ohne Landebeine und mit falscher Fensteranordnung, das nicht an die kugelförmige Referenz erinnert.",
+      "geometry_problems": [
+        "Landebeine: Fehlen komplett; vier Zylinder als spreizende Landebeine an den unteren Ecken des Korpus hinzufügen, Länge ca. 0.6 m, nach außen geneigt, metal_hull.",
+        "Hauptkorpus: Falsche Grundform; aktuell zylindrisch/kapselförmig, soll eine große, leicht abgeplattete Kugel sein, Durchmesser ca. 3.0 m, Gesamthöhe inkl. Kegel ca. 3.3 m (Breite:Höhe 1:1.1).",
+        "Grossfenster: Falsche Position; soll als Kreisöffnung links-vorne mit Metallring sitzen, Durchmesser ca. 0.9 m, statt aktueller Platzierung.",
+        "Aussenklappe: Fehlt; rechteckige Platte mit Schrauben auf der rechten Rumpfseite hinzufügen, ca. 1.0 m x 0.6 m, metal_hull."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flaches, verschmutztes Kugelmodul mit vier klobigen Stützen und lila leuchtenden Fensteröffnungen, dem der Kegelstumpf und die meisten Oberflächendetails fehlen.",
+      "geometry_problems": [
+        "Kegelaufsatz: Ersetzen Sie die aktuelle Plattform durch einen Kegelstumpf mit ca. 1/3 Korpushöhe, zentriert auf dem Hauptkorpus, und setzen Sie eine senkrechte Antenne auf die Spitze.",
+        "Landebeine: Ersetzen Sie die vier massiven Stützen durch schlanke Zylinder an den unteren Ecken, die nach außen spreizen und ca. 0.8 m lang sind.",
+        "Aussenklappe: Fügen Sie auf der rechten Rumpfseite eine rechteckige Platte mit Schraubenköpfen und Gummidichtung hinzu.",
+        "Oberlichter: Fügen Sie drei schmale Schlitzfenster oberhalb des Grossfensters auf dem Hauptkorpus hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein kugelförmiges Sci-Fi-Habitat mit Landebäen, dem jedoch der obere Kegelstumpf, die Oberlichter und die meisten Oberflächendetails fehlen.",
+      "geometry_problems": [
+        "Hauptkorpus: Oben fehlenden Kegelstumpf (Höhe ca. 2.0 m, Durchmesser unten ca. 2.0 m, oben ca. 1.0 m) mit senkrechter Antenne (Höhe ca. 0.5 m) hinzufügen.",
+        "Hauptkorpus: 3 schmale Schlitze (Oberlichter) oberhalb des Grossfensters hinzufügen.",
+        "Hauptkorpus: Rechteckige Aussenklappe mit Schrauben auf der rechten Seite hinzufügen.",
+        "Hauptkorpus: Grossfenster nach links-vorne versetzen (Referenzposition)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1144696,
+    "model.fbx": 2017260
+  }
+}

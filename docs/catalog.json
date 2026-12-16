@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T04:49:22Z",
-  "count": 74,
+  "generated": "2026-12-16T04:49:32Z",
+  "count": 76,
   "categories": {
-    "architecture": 7,
+    "architecture": 8,
+    "furniture": 7,
     "containers": 7,
     "nature": 7,
     "food": 7,
     "tools": 7,
     "props": 6,
     "vehicles": 6,
-    "furniture": 6,
     "decoration": 6,
     "sci-fi": 5,
     "weapons": 5,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-lounge-chair",
+      "name": "Cartoon Chunky Lounge Chair",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter, gemütlicher Sessel mit dicken Polstern und massiven Beinen im Cartoon-Look.",
+      "tags": [
+        "lounge-chair",
+        "furniture",
+        "cartoon",
+        "chunky"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.917,
+        0.959,
+        1.1
+      ],
+      "created": "2026-12-16T04:48:45Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "fabric_cushion",
+        "metal_leg"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-lounge-chair/model.glb",
+        "preview": "assets/cartoon-chunky-lounge-chair/preview.webp",
+        "fbx": "assets/cartoon-chunky-lounge-chair/model.fbx",
+        "concept": "assets/cartoon-chunky-lounge-chair/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113940,
+        "model.fbx": 1887660
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein aufrechter, schmaler Sessel mit hohen Armlehnen und kleinen Füßen, der nicht die niedrige, breite und blockige Silhouette des Referenz-Chairs trifft.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-watchtower",
       "name": "Cartoon Chunky Watchtower",
@@ -74,6 +129,61 @@
           "details": 5
         },
         "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-habitat-module",
+      "name": "Sci-Fi Hard Surface Habitat Module",
+      "category": "architecture",
+      "style": "sci-fi",
+      "description": "Ein zylindrisches Wohnmodul mit Airlock, Fenstern und Antenne für Sci-Fi-Basen.",
+      "tags": [
+        "habitat",
+        "module",
+        "sci-fi",
+        "architecture"
+      ],
+      "tris": 9999,
+      "dims": [
+        5.431,
+        5.747,
+        6.0
+      ],
+      "created": "2026-12-16T04:42:11Z",
+      "method": "trellis",
+      "materials": [
+        "metal_hull",
+        "glass_window",
+        "rubber_seal"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-habitat-module/model.glb",
+        "preview": "assets/sci-fi-hard-surface-habitat-module/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-habitat-module/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-habitat-module/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144696,
+        "model.fbx": 2017260
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kugelförmiges Sci-Fi-Habitat mit Landebäen, dem jedoch der obere Kegelstumpf, die Oberlichter und die meisten Oberflächendetails fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
