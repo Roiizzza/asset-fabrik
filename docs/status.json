@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T04:58:42Z",
-  "pending": 14,
+  "updated": "2026-12-16T05:10:15Z",
+  "pending": 13,
   "failed": 36,
-  "today": 46,
+  "today": 47,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 46,
-    "trixie": 46,
-    "vera": 199,
-    "ida": 14
+    "flo": 47,
+    "trixie": 47,
+    "vera": 204,
+    "ida": 13
   },
-  "total": 76,
+  "total": 77,
   "recent": [
+    {
+      "id": "low-poly-stylized-power-core",
+      "name": "Low-Poly Stylized Power Core",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:09:55Z"
+    },
     {
       "id": "cartoon-chunky-lounge-chair",
       "name": "Cartoon Chunky Lounge Chair",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:32:43Z"
-    },
-    {
-      "id": "cartoon-chunky-ice-cream-sundae",
-      "name": "Cartoon Chunky Ice Cream Sundae",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T04:31:34Z"
     }
   ]
 }

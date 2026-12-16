@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T04:58:42Z",
-  "count": 76,
+  "generated": "2026-12-16T05:10:15Z",
+  "count": 77,
   "categories": {
     "architecture": 8,
     "furniture": 7,
@@ -8,10 +8,10 @@
     "nature": 7,
     "food": 7,
     "tools": 7,
+    "sci-fi": 6,
     "props": 6,
     "vehicles": 6,
     "decoration": 6,
-    "sci-fi": 5,
     "weapons": 5,
     "characters-accessories": 5
   },
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-power-core",
+      "name": "Low-Poly Stylized Power Core",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Ein modularer Energiekern mit leuchtenden Panels und Verbindungsringen, ideal für Sci-Fi-Innenräume.",
+      "tags": [
+        "power-core",
+        "energy",
+        "modular",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.556,
+        1.558,
+        2.0
+      ],
+      "created": "2026-12-16T05:09:55Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "glass_panel",
+        "rubber_seal"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-power-core/model.glb",
+        "preview": "assets/low-poly-stylized-power-core/preview.webp",
+        "fbx": "assets/low-poly-stylized-power-core/model.fbx",
+        "concept": "assets/low-poly-stylized-power-core/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133840,
+        "model.fbx": 1900652
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zylindrischer Low-Poly-Energiekern mit achteckigem Ober- und Unterteil sowie cyanem Glasgitter, aber ohne die charakteristischen seitlichen Metallbügel und mit falscher Glasaufteilung.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-lounge-chair",
       "name": "Cartoon Chunky Lounge Chair",

@@ -1,0 +1,194 @@
+{
+  "id": "low-poly-stylized-power-core",
+  "name": "Low-Poly Stylized Power Core",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein modularer Energiekern mit leuchtenden Panels und Verbindungsringen, ideal für Sci-Fi-Innenräume.",
+  "tags": [
+    "power-core",
+    "energy",
+    "modular",
+    "sci-fi"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#7F7F7F",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed dark metal texture, top-down"
+    },
+    {
+      "name": "glass_panel",
+      "color": "#00E5FF",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless transparent blue glass texture with subtle grid lines"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#3D3D3D",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless matte black rubber texture"
+    }
+  ],
+  "created": "2026-12-16T05:09:55Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13377,
+  "dims": [
+    1.556,
+    1.558,
+    2.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein zylindrischer Low-Poly-Energiekern mit achteckigem Ober- und Unterteil sowie cyanem Glasgitter, aber ohne die charakteristischen seitlichen Metallbügel und mit falscher Glasaufteilung.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein graues, achteckiges Sci-Fi-Gehäuse mit Dachlüftung und Seitengittern, das die charakteristischen gebogenen Bügel, Glasscheiben und leuchtenden Elemente des Power Cores nicht aufweist.",
+      "geometry_problems": [
+        "Fehlende Seitenbügel: Füge zwei gebogene Metallbügel links und rechts hinzu, die den Mittelteil umfassen, Abstand zur Mitte ca. 0.3 m.",
+        "Fehlende Glasscheiben: Ersetze das vordere Gitter durch drei gestapelte rechteckige Glasscheiben, je ca. 0.3 m hoch, im Mittelteil.",
+        "Falsches Oberteil: Flache das Oberteil zu einer achteckigen Platte ab und füge eine zentral vertiefte Kreisöffnung hinzu, Durchmesser ca. 0.4 m.",
+        "Falsches Unterteil: Gestalte die Basis als segmentierten Ring aus rechteckigen Blöcken mit vertikalen Lichtstreifen, Höhe ca. 0.2 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zylindrischer Low-Poly-Energiekern mit achteckigem Ober- und Unterteil sowie cyanem Glasgitter, aber ohne die charakteristischen seitlichen Metallbügel und mit falscher Glasaufteilung.",
+      "geometry_problems": [
+        "Seitliche Metallbügel: Füge zwei gebogene Metallbügel links und rechts hinzu, die den Mittelteil umfassen (ca. 0.8 m hoch, 0.3 m dick), und entferne das durchgehende Seiten-Gitter.",
+        "Mittelteil Glas: Ersetze das durchgehende Gitter vorn durch 3 gestapelte rechteckige Glasscheiben (je ca. 0.3 m hoch, 0.5 m breit, zentral angeordnet).",
+        "Oberteil: Vertiefe die zentrale Kreisöffnung im achteckigen Oberteil um ca. 0.1 m nach innen und flache den oberen Rand ab (Höhe ca. 0.2 m).",
+        "Unterteil: Segmentiere den unteren Ring in ca. 8 deutlichere rechteckige Blöcke mit vertikalen Lichtstreifen (Höhe ca. 0.3 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein kurzes, fassförmiges Modell ohne achteckiges Oberteil, ohne seitliche Bügel und ohne Glasscheiben, das kaum an den Power Core erinnert.",
+      "geometry_problems": [
+        "Oberteil: Runde Oberseite durch achteckiges Prisma ersetzen, obere Kante achteckig ausbilden, zentral vertiefte Kreisöffnung beibehalten.",
+        "Seiten: Zwei gebogene Metallbügel links und rechts um den Mittelteil hinzufügen, wie in der Referenz.",
+        "Mittelteil: Drei gestapelte rechteckige Glasscheiben auf der Vorderseite einfügen, leuchtend cyan.",
+        "Unterteil: Glatten blauen Bereich durch segmentierten Ring aus rechteckigen Blöcken mit kleinen vertikalen Lichtstreifen ersetzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein kurzer, breiter dunkler Behälter mit einem einzelnen zentralen cyanen Fenster und vertikalen Streben, der dem hohen, achteckigen Power Core mit drei Glasscheiben und Seitenbügeln nicht ähnelt.",
+      "geometry_problems": [
+        "Gesamtes Objekt: Erhöhe die Höhe von aktuell ca. 0,8 m auf 2,0 m und reduziere die Breite von ca. 1,4 m auf 1,2 m, um das Referenzverhältnis 1,2 x 1,2 x 2,0 m zu erreichen.",
+        "Mittelteil: Ersetze das einzelne zentrale cyan-Quadrat vorn durch drei gestapelte rechteckige Glasscheiben, jeweils ca. 0,3 m hoch und 0,5 m breit, vertikal angeordnet.",
+        "Seiten: Füge zwei gebogene Metallbügel links und rechts hinzu, die den Mittelteil umfassen, mit einem Radius von ca. 0,6 m und einer Dicke von 0,1 m.",
+        "Oberteil: Fräse in das obere achteckige Prisma eine zentral vertiefte Kreisöffnung mit einem Durchmesser von ca. 0,4 m und einer Tiefe von 0,1 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein achteckiger Metallkäfig mit blauen Glasplatten, der die charakteristischen seitlichen Bügel, die zentrale Öffnung oben und die gestapelten Glasscheiben der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Füge zwei gebogene seitliche Metallbügel hinzu, die den Mittelteil links und rechts umfassen (wie in der Referenz), ca. 0.2 m tief und 0.6 m hoch.",
+        "Gestalte das Oberteil als flaches achteckiges Prisma mit zentraler, vertiefter kreisförmiger Öffnung (Durchmesser ca. 0.4 m) statt des aktuellen flachen Gitters.",
+        "Ersetze die vertikalen Käfig-Streifen vorn durch 3 horizontal gestapelte rechteckige Glasscheiben im Zentrum des Mittelteils.",
+        "Füge dem segmentierten Unterteil kleine vertikale leuchtende Lichtstreifen (je ca. 0.05 m breit) hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1133840,
+    "model.fbx": 1900652
+  }
+}
