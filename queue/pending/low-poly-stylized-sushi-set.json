@@ -45,5 +45,6 @@
   "trellis_prompt": "low-poly stylized sushi platter nigiri maki rolls wood tray",
   "build_notes": "Tray is a flat box with chamfered bottom edge. Two nigiri bases are boxes. Fish toppings are scaled boxes on top. Four maki rolls are cylinders sliced visually by texture. Shrimp is three boxes bent in an arc. Wasabi is a cone. Ginger is a cluster of three small spheres. Soy dish is a short cylinder. Chopsticks are two long thin boxes.",
   "created": "2026-12-16T08:02:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
