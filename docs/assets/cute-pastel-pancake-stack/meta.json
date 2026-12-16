@@ -1,0 +1,195 @@
+{
+  "id": "cute-pastel-pancake-stack",
+  "name": "Cute Pastel Pancake Stack",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein fröhlicher Stapel fluffiger Pfannkuchen mit Butterstück, Sirup und Beeren auf einem Teller. Perfekt für ein gemütliches Frühstücks-Setting in Pastellfarben.",
+  "tags": [
+    "food",
+    "breakfast",
+    "cute",
+    "pastel",
+    "stack"
+  ],
+  "size_m": [
+    0.2,
+    0.2,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "pancake_dough",
+      "color": "#FFF59D",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fluffy pancake surface texture with tiny air bubbles and slight browning spots, top-down view"
+    },
+    {
+      "name": "syrup",
+      "color": "#FDE68A",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick amber maple syrup texture, glossy and viscous, top-down view"
+    },
+    {
+      "name": "berry_red",
+      "color": "#C62828",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable strawberry skin texture with tiny seeds, top-down view"
+    }
+  ],
+  "created": "2026-12-16T10:43:30Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7950,
+  "dims": [
+    0.382,
+    0.382,
+    0.15
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein pastellfarbener Pfannkuchenstapel auf Teller mit Sirup und Butter, aber ohne Beeren und Sirup-Tropfen und mit flacher statt würfelförmiger Butter.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, einfarbiger Pfannkuchenstapel auf einem Teller ohne pastelle Farben, Beeren oder tropfenden Sirup.",
+      "geometry_problems": [
+        "Pfannkuchen: Modelliere den Stapel in pastellfarbenen Schichten (gelb, rosa, blau, mint) statt einfarbig grau, mit abgerundeten Kanten.",
+        "Beeren: Füge 3 Beeren-Kugeln (rosa, dunkelblau, rot) rechts vorne auf den Teller hinzu.",
+        "Sirup: Modelliere Sirup als unregelmäßige zähflüssige Masse, die über alle Pfannkuchen-Ränder tropft, statt nur als flache Scheibe oben.",
+        "Butter: Modelliere die Butter als Würfel (hellgelb/creme) mittig auf dem obersten Pfannkuchen statt als flache Scheibe."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein pastellfarbener Pfannkuchenstapel auf Teller mit Sirup und Butter, aber ohne Beeren und Sirup-Tropfen und mit flacher statt würfelförmiger Butter.",
+      "geometry_problems": [
+        "Füge 3 Beerenkugeln (rosa, dunkelblau, rot) rechts vorne auf den Teller hinzu, Durchmesser ca. 0.02 m, am Vorderrand platziert.",
+        "Füge einen kleinen rosa Sirup-Tropfen links unten auf dem Teller hinzu, Position linker Vorderrand, Größe ca. 0.015 m.",
+        "Modelliere die Butter oben als Würfel mit Kantenlänge ca. 0.03 m statt als flache Scheibe, zentriert auf dem obersten Pfannkuchen.",
+        "Verjünge den Pfannkuchenstapel leicht nach oben, damit das Breite-Höhe-Verhältnis ca. 1:1.4 entspricht statt zu zylindrisch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, mehrschichtiger Pfannkuchenstapel auf einem Teller ohne Pastellfarben, Butter, Sirup oder Beeren.",
+      "geometry_problems": [
+        "Pfannkuchen: Reduziere die Anzahl auf 6-7 dünne Zylinder mit abgerundeten Kanten und verringere die Gesamthöhe auf ca. 0.12 m über dem Teller.",
+        "Butter: Füge einen cremefarbenen Würfel mit ca. 0.02 m Kantenlänge mittig auf den obersten Pfannkuchen hinzu.",
+        "Sirup: Füge zähflüssige Sirupmasse hinzu, die unregelmäßig über alle Pfannkuchen-Ränder nach unten tropft.",
+        "Beeren: Platziere 3 Beerenkugeln (rosa, dunkelblau, rot) rechts vorne auf dem Teller."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grauer, untexturierter Stufenstapel mit einem rosa Objekt oben, der keinerlei Ähnlichkeit mit dem bunten Pfannkuchenstapel hat.",
+      "geometry_problems": [
+        "Teller: Ersetze die graue Basis durch einen flachen weißen Zylinder (Durchmesser ca. 0.2 m, Höhe ca. 0.02 m), platziert als unterste Ebene unter dem Stapel.",
+        "Pfannkuchen: Ersetze die grauen Stufen durch 6-7 dünne pastellfarbene Zylinder (gelb, rosa, blau, mint) mit abgerundeten Kanten, mittig gestapelt, Gesamthöhe ca. 0.13 m.",
+        "Butter: Füge einen hellgelben Würfel (Kante ca. 0.03 m) mittig auf den obersten Pfannkuchen hinzu.",
+        "Beeren: Platziere 3 Kugeln (rosa, dunkelblau, rot, Durchmesser ca. 0.02 m) rechts vorne auf dem Teller."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Stapel gedämpfter runder Scheiben auf einem braunen Sockel mit rosa Spitzen oben, ohne Sirup, Beeren oder Butterwürfel.",
+      "geometry_problems": [
+        "Sirup: Fehlenden Sirup als unregelmäßige zähflüssige Masse über alle Pfannkuchen-Ränder tropfend hinzufügen, gelblich, über alle Seiten laufend.",
+        "Beeren: Drei Kugeln (rosa, dunkelblau, rot) rechts vorne auf dem Teller hinzufügen, Durchmesser ca. 0.015m.",
+        "Butter: Rosa spitze Formen oben entfernen und durch einen einzelnen hellgelben/cremefarbenen Würfel (ca. 0.02m Kantenlänge) mittig auf dem obersten Pfannkuchen ersetzen.",
+        "Teller: Von dickem braunem Zylinder zu flacher weißer runder Platte umformen, Höhe ca. 0.02m, Durchmesser ca. 0.2m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1094216,
+    "model.fbx": 1741836
+  }
+}

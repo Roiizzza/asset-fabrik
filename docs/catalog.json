@@ -1,8 +1,9 @@
 {
-  "generated": "2026-12-16T10:36:36Z",
-  "count": 128,
+  "generated": "2026-12-16T10:44:04Z",
+  "count": 129,
   "categories": {
     "nature": 12,
+    "food": 11,
     "props": 11,
     "furniture": 11,
     "decoration": 11,
@@ -11,7 +12,6 @@
     "tools": 11,
     "architecture": 11,
     "weapons": 10,
-    "food": 10,
     "vehicles": 10,
     "sci-fi": 9
   },
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-pancake-stack",
+      "name": "Cute Pastel Pancake Stack",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein fröhlicher Stapel fluffiger Pfannkuchen mit Butterstück, Sirup und Beeren auf einem Teller. Perfekt für ein gemütliches Frühstücks-Setting in Pastellfarben.",
+      "tags": [
+        "food",
+        "breakfast",
+        "cute",
+        "pastel",
+        "stack"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.382,
+        0.382,
+        0.15
+      ],
+      "created": "2026-12-16T10:43:30Z",
+      "method": "trellis",
+      "materials": [
+        "pancake_dough",
+        "syrup",
+        "berry_red"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-pancake-stack/model.glb",
+        "preview": "assets/cute-pastel-pancake-stack/preview.webp",
+        "fbx": "assets/cute-pastel-pancake-stack/model.fbx",
+        "concept": "assets/cute-pastel-pancake-stack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094216,
+        "model.fbx": 1741836
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein pastellfarbener Pfannkuchenstapel auf Teller mit Sirup und Butter, aber ohne Beeren und Sirup-Tropfen und mit flacher statt würfelförmiger Butter.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-brass-telescope",
       "name": "Cute Pastel Brass Telescope",

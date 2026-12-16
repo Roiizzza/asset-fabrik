@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T10:36:36Z",
-  "pending": 9,
+  "updated": "2026-12-16T10:44:04Z",
+  "pending": 8,
   "failed": 62,
-  "today": 98,
+  "today": 99,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 98,
-    "trixie": 98,
-    "vera": 439,
-    "ida": 9
+    "flo": 99,
+    "trixie": 99,
+    "vera": 444,
+    "ida": 8
   },
-  "total": 128,
+  "total": 129,
   "recent": [
+    {
+      "id": "cute-pastel-pancake-stack",
+      "name": "Cute Pastel Pancake Stack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T10:43:30Z"
+    },
     {
       "id": "cute-pastel-brass-telescope",
       "name": "Cute Pastel Brass Telescope",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:29:50Z"
-    },
-    {
-      "id": "post-apocalyptic-geometric-succulent",
-      "name": "Post-Apocalyptic Geometric Succulent",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:29:48Z"
     }
   ]
 }

@@ -43,5 +43,6 @@
   "trellis_prompt": "medieval iron portcullis gate vertical bars spikes",
   "build_notes": "Two tall upright frame boxes form the sides. Header frame box connects tops. Six vertical bar boxes span height with cone tips at bottom. Four horizontal bar boxes connect verticals. Two roller housing boxes sit atop uprights. Two roller wheel cylinders inside housings. Chain links simulated as offset boxes on sides. Winch box with cylinder handle at side.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
