@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T02:09:34Z",
-  "pending": 10,
-  "failed": 25,
-  "today": 15,
+  "updated": "2026-12-16T02:12:33Z",
+  "pending": 7,
+  "failed": 26,
+  "today": 17,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 15,
-    "trixie": 15,
-    "vera": 66,
-    "ida": 10
+    "flo": 17,
+    "trixie": 17,
+    "vera": 76,
+    "ida": 7
   },
-  "total": 45,
+  "total": 47,
   "recent": [
+    {
+      "id": "cartoon-chunky-trash-can",
+      "name": "Cartoon Chunky Trash Can",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T02:12:16Z"
+    },
     {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
@@ -29,6 +36,13 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T02:03:28Z"
+    },
+    {
+      "id": "sci-fi-power-relay",
+      "name": "Sci-Fi Power Relay",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T01:57:21Z"
     },
     {
       "id": "cute-pastel-tea-chest",
@@ -57,20 +71,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T01:21:09Z"
-    },
-    {
-      "id": "sci-fi-ion-blade",
-      "name": "Sci-Fi Ion Blade",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T01:11:20Z"
-    },
-    {
-      "id": "retro-arcade-soda-can",
-      "name": "Retro Arcade Soda Can",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T00:59:30Z"
     }
   ]
 }

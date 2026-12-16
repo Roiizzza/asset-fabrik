@@ -1,0 +1,187 @@
+{
+  "id": "cartoon-chunky-trash-can",
+  "name": "Cartoon Chunky Trash Can",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "A bulky, rounded trash can with a flip lid, reinforced rim, and sturdy base wheels.",
+  "tags": [
+    "props",
+    "trash",
+    "can",
+    "cartoon"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "plastic_body",
+      "color": "#8BC34A",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth plastic texture, top-down"
+    },
+    {
+      "name": "metal_rim",
+      "color": "#8BC34A",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:12:16Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9040,
+  "dims": [
+    0.543,
+    0.702,
+    1.0
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein dunkelgrüner Mülleimer mit übergroßen grünen Rädern statt schwarzer Rollen und fehlender kleiner Deckellasche hinten.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelblauer, vertikal gerippter Mülleimer ohne Rollen und ohne dicken oberen Rand, der farblich und strukturell stark von der grünen Referenz abweicht.",
+      "geometry_problems": [
+        "Rollen: Fehlende schwarze Räder unter dem Korpus hinzufügen, vorstehend, ca. 0.08 m Durchmesser.",
+        "Rand: Dickes Ringprofil am oberen Korpusrand hinzufügen, umschließt die Öffnung, ca. 0.05 m hoch.",
+        "Griff: Kleine Lasche auf der Deckeloberseite hinten hinzufügen.",
+        "Korpus: Vertikale Rippungen entfernen, Oberfläche glatt gestalten wie nahtloser Kunststoff."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grüner klobiger Mülleimer mit Deckel und Rädern, der grob an die Referenz erinnert, aber eine gerippte statt glatte Oberfläche und ungenaue Proportionen hat.",
+      "geometry_problems": [
+        "Korpus: Entferne die vertikale Riffelung und mache die Oberfläche glatt smooth, wie im Referenzbild.",
+        "Deckel: Füge hinten eine kleine Lasche/Griff hinzu, die in der Referenz sichtbar ist.",
+        "Rand: Mache den oberen Rand dicker und deutlicher als separates Ringprofil, ca. 0.04 m stärker.",
+        "Rollen: Setze die 3 Räder gleichmäßiger unter den Korpus und vergrößere sie leicht auf ca. 0.1 m Durchmesser."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwarzer, etwas zu schlanker Mülleimer mit Deckel und Rollen, der die chunkige grüne Form der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Rand am oberen Korpusrand zu dünn; ca. 0.05 m nach außen und 0.03 m nach oben verbreitern, um das dicke Ringprofil der Referenz zu treffen.",
+        "Rollen zu klein und zu weit hinten; Durchmesser auf ca. 0.08 m erhöhen und weiter an die vorderen Ecken des Korpus versetzen.",
+        "Deckel zu flach und zentraler Ausschnitt zu klein; Deckelhöhe um ca. 0.04 m erhöhen und Ausschnitt vergrößern.",
+        "Korpus zu zylindrisch und nicht chunky genug; oberen Rand leicht nach außen gewölbt formen, Breite am Deckelansatz ca. 0.65 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrüner, eckiger Müllcontainer mit Seitenverschlüssen und Rollen an den Ecken, der nicht dem hellgrünen, runden Cartoon-Stil der Referenz entspricht.",
+      "geometry_problems": [
+        "Korpus: Aktuelle quaderförmige Form in runden, klobigen Zylinder umformen; Breite 0.6 m, Höhe 1.0 m (Verhältnis 1:2) einhalten.",
+        "Deckel: Vorhandenen kantigen Deckel durch flachen runden Deckel mit zentralem Ausschnitt und kleiner Lasche hinten ersetzen.",
+        "Rollen: Vier Eckenrollen entfernen und drei Rollen an unterer Front- und Seitenseite positionieren, leicht vorstehend.",
+        "Seitenverschlüsse: Die beiden seitlichen Klammern an Vorder- und Rückseite entfernen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkelgrüner Mülleimer mit übergroßen grünen Rädern statt schwarzer Rollen und fehlender kleiner Deckellasche hinten.",
+      "geometry_problems": [
+        "Rollen: Durchmesser auf ca. 0.08 m reduzieren, schwarz färben und untere Front- sowie Seitenseite des Korpus positionieren, keine Achse hinten.",
+        "Deckel: Kleine Lasche/Griff auf der Oberseite hinten hinzufügen.",
+        "Rand: Oberen Ring am Korpus als dickes Profil ausformen, ca. 0.04-0.05 m breiter und deutlicher hervortretend.",
+        "Korpus: Breite auf 0.6 m und Höhe auf 1.0 m anpassen, aktuell zu schmal und gestreckt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1102660,
+    "model.fbx": 1695868
+  }
+}

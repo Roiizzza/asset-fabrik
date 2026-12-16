@@ -1,0 +1,193 @@
+{
+  "id": "sci-fi-power-relay",
+  "name": "Sci-Fi Power Relay",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter Energieverteiler mit zentralem Mast und vier ausstrahlenden Armen, typisch für Sci-Fi-Stationen.",
+  "tags": [
+    "power",
+    "relay",
+    "station"
+  ],
+  "size_m": [
+    1.5,
+    1.5,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "dark_metal",
+      "color": "#505050",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark metal texture, top-down"
+    },
+    {
+      "name": "neon_accent",
+      "color": "#00e5e5",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glowing neon cyan emission texture, top-down"
+    },
+    {
+      "name": "rubber_base",
+      "color": "#2a2a2a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber mat texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T01:57:21Z",
+  "method": "trellis",
+  "tris": 8756,
+  "verts": 7215,
+  "dims": [
+    2.559,
+    1.366,
+    2.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Das Modell erahnt grob einen vertikalen Mast mit waagerechten Armen und Endkapseln, aber die Endkapseln sind zylindrisch statt achteckig, die Arme zu kurz und die Basis fehlt die geriffelten Ringe.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Sci-Fi-Tor mit vier vertikalen Säulen und rundem Sockel statt eines zentralen Mastes mit waagerechten Armen.",
+      "geometry_problems": [
+        "Zentraler Mast: Ersetze die aktuelle Portal-Struktur mit vier vertikalen Säulen durch einen einzelnen zentralen vertikalen Zylinder-Mast in der Mitte, der durchgehend ist und nach oben leicht verjüngt (Höhe ca. 2.5 m, Durchmesser ca. 0.2 m).",
+        "Waagerechte Arme: Füge zwei flache waagerechte Quader-Arme links und rechts am zentralen Mast hinzu (jeweils Länge ca. 0.7 m, Breite ca. 0.3 m, Höhe ca. 0.1 m), statt der aktuellen vertikalen Querstreben.",
+        "Endkapseln: Setze achteckige Endkapselrahmen an die äußeren Enden der waagerechten Arme, nicht an die Ecken eines Portals (Außenmaß ca. 0.4 m).",
+        "Unterer Abschluss: Ersetze die runde Portal-Basis durch einen verbreiterten Zylinder mit geriffelten Ringen direkt unten am zentralen Mast (Durchmesser ca. 0.6 m, Höhe ca. 0.3 m)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein blockiger, doppelkörperiger Sci-Fi-Bauteil mit seitlichen Aufsätzen und Vorderkreisen, der keinerlei Ähnlichkeit mit dem referenzierten vertikalen Mast-Relais mit Kreuzarmen aufweist.",
+      "geometry_problems": [
+        "Zentraler Mast fehlt komplett; einen einzelnen vertikalen Zylinder in der Mitte hinzufügen, Höhe ca. 2.0 m, Durchmesser ca. 0.3 m.",
+        "Ausstrahlende Arme fehlen; zwei waagerechte Quader links und rechts am Mast anbringen, je ca. 0.6 m lang, 0.2 m breit.",
+        "Endkapseln mit Leuchteinsätzen fehlen; an den Armenden achteckige Rahmen mit ovalen cyan Leuchteinsätzen hinzufügen.",
+        "Unterer Abschluss fehlt; am Mastfuß einen verbreiterten Zylinder mit geriffelten Ringen hinzufügen, Durchmesser ca. 0.6 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, rundes Sci-Fi-Modul mit zentralem Turm und vielen Segmenten statt eines vertikalen Mastes mit Querbalken.",
+      "geometry_problems": [
+        "Zentraler Mast: Fehlt als durchgehender vertikaler Zylinder; stattdessen ist die Mitte ein kurzer Turm auf einer runden Plattform. Einen vertikalen Mast (Zylinder, ca. 2.0 m hoch, 0.3 m Durchmesser) in der Mitte einfügen.",
+        "Arme: Vier waagerechte Arme in Kreuzform fehlen komplett; stattdessen sind runde Segmentstrukturen um die Basis angeordnet. Vier flache Quaderarme (je ca. 0.7 m lang, 0.2 m breit) links, rechts, vorne und hinten am Mast anbringen.",
+        "Endkapseln: Achteckige Rahmen an den Armenden fehlen; es gibt keine Arme, daher auch keine Kapseln. Achteckige Rahmen mit schrägen Kanten an den Enden der vier Arme hinzufügen.",
+        "Unterer Abschluss: Verbreiterter Zylinder mit geriffelten Ringen am Mastfuß fehlt; stattdessen eine flache runde Basis. Einen verbreiterten unteren Abschluss mit geriffelten Ringen (ca. 0.6 m Durchmesser, 0.3 m hoch) unter den Mast setzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer Sci-Fi-Mast mit waagerechtem Querbalken und zylindrischen Endstücken, der die leuchtenden Cyan-Einsätze, achteckigen Endkapseln und Nieten der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Endkapseln am Querbalken umformen von zylindrischen Rohren zu achteckigen Rahmen mit schrägen Kanten, Durchmesser ca. 0.3 m.",
+        "Ovale leuchtende Cyan-Einsätze in die Endkapseln einfügen, Größe ca. 0.15 m, Material neon_accent.",
+        "Nieten am Zentrum-Hub hinzufügen, kleine Zylinder ca. 0.05 m Durchmesser.",
+        "Oberen Aufsatz am Mast verkleinern auf ca. 0.2 m Höhe und Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Das Modell erahnt grob einen vertikalen Mast mit waagerechten Armen und Endkapseln, aber die Endkapseln sind zylindrisch statt achteckig, die Arme zu kurz und die Basis fehlt die geriffelten Ringe.",
+      "geometry_problems": [
+        "Endkapseln: Ersetze die zylindrischen Endkapseln durch achteckige Rahmen mit schrägen Kanten, ca. 0.3 m Durchmesser, an den Enden der waagerechten Arme.",
+        "Arme: Verlängere die waagerechten Arme zu flachen Quadern um ca. 0.4 m pro Seite, damit sie mittig vom Mast ausstrahlen.",
+        "Unterer Abschluss: Ersetze die flache Basis durch einen verbreiterten Zylinder mit geriffelten Ringen, ca. 0.5 m Durchmesser und 0.2 m Höhe, am unteren Mast.",
+        "Leuchteinsätze: Ersetze die kleinen cyan Ringe durch ovale leuchtende Einsätze, ca. 0.15 m lang, innen in den Endkapseln."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 993420,
+    "model.fbx": 1818860
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T02:09:34Z",
-  "count": 45,
+  "generated": "2026-12-16T02:12:33Z",
+  "count": 47,
   "categories": {
     "architecture": 6,
     "food": 6,
@@ -8,18 +8,72 @@
     "containers": 5,
     "weapons": 4,
     "furniture": 4,
+    "props": 3,
     "tools": 3,
     "characters-accessories": 3,
     "decoration": 3,
     "nature": 3,
-    "props": 2,
-    "sci-fi": 1
+    "sci-fi": 2
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-trash-can",
+      "name": "Cartoon Chunky Trash Can",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "A bulky, rounded trash can with a flip lid, reinforced rim, and sturdy base wheels.",
+      "tags": [
+        "props",
+        "trash",
+        "can",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.543,
+        0.702,
+        1.0
+      ],
+      "created": "2026-12-16T02:12:16Z",
+      "method": "trellis",
+      "materials": [
+        "plastic_body",
+        "metal_rim"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-trash-can/model.glb",
+        "preview": "assets/cartoon-chunky-trash-can/preview.webp",
+        "fbx": "assets/cartoon-chunky-trash-can/model.fbx",
+        "concept": "assets/cartoon-chunky-trash-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102660,
+        "model.fbx": 1695868
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkelgrüner Mülleimer mit übergroßen grünen Rädern statt schwarzer Rollen und fehlender kleiner Deckellasche hinten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
@@ -122,6 +176,60 @@
         "criteria": {
           "silhouette": 5,
           "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-power-relay",
+      "name": "Sci-Fi Power Relay",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Ein kompakter Energieverteiler mit zentralem Mast und vier ausstrahlenden Armen, typisch für Sci-Fi-Stationen.",
+      "tags": [
+        "power",
+        "relay",
+        "station"
+      ],
+      "tris": 8756,
+      "dims": [
+        2.559,
+        1.366,
+        2.5
+      ],
+      "created": "2026-12-16T01:57:21Z",
+      "method": "trellis",
+      "materials": [
+        "dark_metal",
+        "neon_accent",
+        "rubber_base"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-power-relay/model.glb",
+        "preview": "assets/sci-fi-power-relay/preview.webp",
+        "fbx": "assets/sci-fi-power-relay/model.fbx",
+        "concept": "assets/sci-fi-power-relay/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 993420,
+        "model.fbx": 1818860
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Das Modell erahnt grob einen vertikalen Mast mit waagerechten Armen und Endkapseln, aber die Endkapseln sind zylindrisch statt achteckig, die Arme zu kurz und die Basis fehlt die geriffelten Ringe.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
           "proportionen": 5,
           "details": 4
         },
