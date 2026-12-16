@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:24:28Z",
-  "pending": 12,
+  "updated": "2026-12-16T14:27:05Z",
+  "pending": 11,
   "failed": 71,
-  "today": 103,
+  "today": 104,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 103,
-    "trixie": 103,
-    "vera": 460,
-    "ida": 12
+    "flo": 104,
+    "trixie": 104,
+    "vera": 464,
+    "ida": 11
   },
-  "total": 133,
+  "total": 134,
   "recent": [
+    {
+      "id": "cartoon-chunky-potion-belt",
+      "name": "Cartoon Chunky Potion Belt",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T14:26:43Z"
+    },
     {
       "id": "post-apocalyptic-scrap-buggy",
       "name": "Post-Apocalyptic Scrap Buggy",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:49:45Z"
-    },
-    {
-      "id": "sci-fi-oxygen-canister",
-      "name": "Sci-Fi Oxygen Canister",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:49:36Z"
     }
   ]
 }

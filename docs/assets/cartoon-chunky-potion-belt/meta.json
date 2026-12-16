@@ -1,0 +1,173 @@
+{
+  "id": "cartoon-chunky-potion-belt",
+  "name": "Cartoon Chunky Potion Belt",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "Ein breiter, komischer Gürtel mit vier dicken Tränkefläschchen, zwei Beuteln, einer großen Schnalle und einem Dolchscheide. Die Formen sind übertrieben rund und massiv, typisch für Cartoon-Chunky-Stil.",
+  "tags": [
+    "belt",
+    "potions",
+    "pouches",
+    "cartoon",
+    "accessory"
+  ],
+  "size_m": [
+    0.75,
+    0.12,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#7B4B2E",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized leather texture with exaggerated stitching and pores, top-down"
+    },
+    {
+      "name": "glass_liquid",
+      "color": "#E6FF5A",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon glowing liquid texture with simple highlight, top-down"
+    },
+    {
+      "name": "metal_buckle",
+      "color": "#9E9E9E",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny stylized metal texture with bevel edges, top-down"
+    }
+  ],
+  "created": "2026-12-16T14:26:43Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9309,
+  "dims": [
+    0.338,
+    0.252,
+    0.22
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein breiter brauner Ledergürtel mit Schnalle und Seitentaschen, aber die vier Glasflaschen mit farbiger Flüssigkeit fehlen und werden durch lederne runde Behälter ersetzt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      2,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das gebaute Modell sieht aus wie ein kleines Holzfass mit Metallbändern und nicht wie ein breiter Cartoon-Chunky-Gürtel mit Tränkefläschchen und Taschen.",
+      "geometry_problems": [
+        "Gürtelring: Ersetze das zylindrische Fass durch einen breiten, flachen Ledergürtelring (ca. 0.75 m breit, 0.12 m tief, 0.22 m hoch) mit leichter Vorwölbung nach vorne.",
+        "Flaschen: Füge vier Glasflaschen mit farbiger Flüssigkeit und Deckeln am oberen Rand des Gürtelrings hinzu (Positionen: vorne links, Mitte, vorne rechts, hinten links).",
+        "Seitentaschen: Füge zwei ledere Seitentaschen mit Klappen und Riemen links und rechts am Gürtelring an.",
+        "Dolchscheide: Füge einen zylindrischen Aufsatz als Dolchscheide links außen am Gürtel hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder, topfartiger Behälter mit Deckel und Seitentasche, der keinerlei Ähnlichkeit mit einem breiten Potion-Gürtel hat.",
+      "geometry_problems": [
+        "Gesamtform: Modell ist ein runder Topf statt breitem Gürtelring; umbauen auf rechteckigen, leicht gewölbten Gürtelring mit Breite ca. 0.75 m, Höhe ca. 0.22 m, Tiefe ca. 0.12 m.",
+        "Flaschen: Vier Glasflaschen mit farbigen Flüssigkeiten und Deckeln am Gürtelring fehlen komplett; vorne links, mitte, vorne rechts und hinten links hinzufügen.",
+        "Schnalle und Taschen: Große eckige Metallschnalle mittig vorne und zwei ledere Seitentaschen fehlen oder sind falsch platziert; mittig vorne am Gürtel positionieren.",
+        "Aufsatz: Zylindrischer lederner Aufsatz links außen am Gürtel fehlt; links außen am Gürtelring hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein dunkelblau-grauer, panserartiger Behälter mit seitlichen Flügeln und ohne erkennbare Flaschen, Taschen oder Schnalle, der keinerlei Ähnlichkeit mit dem Referenzgürtel aufweist.",
+      "geometry_problems": [
+        "Zentraler Ledergürtel: Form komplett falsch, aktuell zu hoch und dunkel, muss auf Breite 0.75m, Tiefe 0.12m, Höhe 0.22m gebracht und als breiter flacher Gürtelring neu modelliert werden.",
+        "Große Metallschnalle: Fehlt mittig vorne am Gürtel, muss als große eckige Schnalle hinzugefügt werden.",
+        "4 Glasflaschen: Fehlen komplett oben am Gürtel, müssen als dicke Tränkefläschchen mit Deckeln hinzugefügt werden.",
+        "Zwei Seitentaschen: Fehlen links und rechts, müssen als klappbare ledere Beutel mit Riemen hinzugefügt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein breiter brauner Ledergürtel mit Schnalle und Seitentaschen, aber die vier Glasflaschen mit farbiger Flüssigkeit fehlen und werden durch lederne runde Behälter ersetzt.",
+      "geometry_problems": [
+        "Flaschen: Ersetze die beiden ledernen runden Behälter oben durch vier zylindrische Glasflaschen mit Deckeln und farbiger Flüssigkeit, platziert auf dem oberen Lederring gemäß Referenz (vorne links gelb, mitte grün, vorne rechts orange, hinten links verdeckt), ca. 0.08 m hoch und 0.04 m Durchmesser.",
+        "Seitentaschen: Reduziere die Höhe der beiden ledere Seitentaschen links und rechts auf ca. 0.08 m und verbreitere sie auf ca. 0.15 m, damit sie flacher und breiter wie in der Referenz wirken.",
+        "Dolchscheide: Ersetze den runden ledernen Behälter links außen durch einen zylindrischen Dolchscheide-Aufsatz, ca. 0.1 m hoch und 0.05 m Durchmesser, ausgerichtet vertikal am Gürtelrand."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1128728,
+    "model.fbx": 1875036
+  }
+}
