@@ -1,0 +1,193 @@
+{
+  "id": "post-apocalyptic-scrap-buggy",
+  "name": "Post-Apocalyptic Scrap Buggy",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein offenes, zusammengewürfeltes Buggy-Fahrzeug aus Schrottmetall mit freiliegendem Motorblock, Rollkäfig, vier groben Geländerädern und einem Benzinkanister. Rost und Dellen erzählen Geschichten vom Überleben.",
+  "tags": [
+    "buggy",
+    "scrap",
+    "wasteland",
+    "vehicle",
+    "rusty"
+  ],
+  "size_m": [
+    3.2,
+    1.8,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#5d3a2b",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavy rusted scrap metal texture with flaking paint and pitting, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn tire tread texture with cracks and dirt, top-down"
+    },
+    {
+      "name": "leather_seat",
+      "color": "#2b1a0f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked leather texture with stitching, top-down"
+    }
+  ],
+  "created": "2026-12-16T13:44:07Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11708,
+  "dims": [
+    2.179,
+    3.738,
+    1.6
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer Schrott-Buggy mit allen Hauptteilen, aber zu sauber, symmetrisch und ohne die verwitterte Silhouette der Referenz.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein glatter, einfarbiger Buggy-Grundkörper mit Rollkäfig und Rädern, der jedoch den offenen Motor, den Benzinkanister und die schrottige Oberflächengestaltung der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Frontpartie: Geschlossene Haube öffnen und Motorblock sichtbar machen, Aussparung ca. 0,4 m tief und 0,6 m breit an der Fahrzeugfront.",
+        "Heck: Benzinkanister am rechten Heck des Chassis hinzufügen, ca. 0,3 m x 0,2 m x 0,4 m groß.",
+        "Karosserie: Glatte Oberflächen mit unregelmäßigen Dellen und scharfen Schrott-Kanten versehen, Abweichungen bis 0,1 m von der aktuellen Form."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grobes, drahtartiges Gittermodell ohne erkennbare Karosserie, Motor, Sitz oder Benzinkanister, das nur entfernt an ein Fahrzeug erinnert.",
+      "geometry_problems": [
+        "Rollkäfig: Das wirre Drahtgitter zu sauberen, runden Metallrohren überarbeiten, die den Fahrgastraum umschließen (Höhe ca. 1,2 m über Sitz).",
+        "Motorblock: Fehlenden freiliegenden Motorblock vorne am Chassis hinzufügen (ca. 0,6 m breit, 0,4 m hoch, 0,4 m tief).",
+        "Sitz: Fehlenden Ledersitz im Cockpit zwischen Rollkäfig hinzufügen (ca. 0,5 m breit).",
+        "Benzinkanister: Fehlenden Benzinkanister am Heck des Fahrzeugs hinzufügen (ca. 0,3 m hoch, 0,2 m breit)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober Schrott-Buggy mit erkennbarem Rollkäfig und Motor, aber die Reifen sind zu klein und die Proportionen wirken zu hoch und kompakt im Vergleich zur Referenz.",
+      "geometry_problems": [
+        "Reifen: Durchmesser um ca. 0,2 m vergrößern und Breite um ca. 0,1 m erhöhen, damit sie die Silhouette dominieren wie in der Referenz.",
+        "Rollkäfig: Vertikale und diagonale Streben an den Seiten und am Dach hinzufügen, um die Referenz-Rohrstruktur zu treffen.",
+        "Felgen: Als runde Metallringe ausformen und ca. 0,05 m in die Reifen versenken.",
+        "Chassis: Oberkante der Karosserie um ca. 0,15 m absenken, um die niedrige Bauweise der Referenz zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer, aber zu hoher und klobiger Schrott-Buggy mit fehlenden Kotflügeln und ungenügenden Rost-Details.",
+      "geometry_problems": [
+        "Rollkäfig: Oberkante zu hoch, Rohre zu filigran und komplex; auf Referenzhöhe ca. 1,8x Reifenradius reduzieren und Rohre verdicken.",
+        "Motorblock vorne: Bereich zu geschlossen und blockig; offenen Motorblock mit sichtbaren Komponenten nach Referenz ausformen.",
+        "Kotflügel: Fehlen fast vollständig; grobe Kotflügel über allen vier Reifen hinzufügen.",
+        "Chassis: Bodenplatte und Seiten zu hoch und klobig; auf niedrige, rechteckige Scrap-Bauweise flacher ausführen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Schrott-Buggy mit allen Hauptteilen, aber zu sauber, symmetrisch und ohne die verwitterte Silhouette der Referenz.",
+      "geometry_problems": [
+        "Rollkaegel: Rohre zu dünn, Durchmesser um 0.04 m vergrößern, um die massive Rohrkonstruktion der Referenz zu treffen.",
+        "Motorblock: Vorne zu kompakt, um 0.1 m nach vorne verlängern, um die offene Motorhaube der Referenz abzubilden.",
+        "Reifen: Durchmesser zu klein im Verhältnis zur Karosserie, um 0.15 m vergrößern."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1172048,
+    "model.fbx": 2208204
+  }
+}

@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:19:07Z",
-  "pending": 13,
+  "updated": "2026-12-16T14:24:28Z",
+  "pending": 12,
   "failed": 71,
-  "today": 102,
+  "today": 103,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 102,
-    "trixie": 102,
-    "vera": 455,
-    "ida": 13
+    "flo": 103,
+    "trixie": 103,
+    "vera": 460,
+    "ida": 12
   },
-  "total": 132,
+  "total": 133,
   "recent": [
+    {
+      "id": "post-apocalyptic-scrap-buggy",
+      "name": "Post-Apocalyptic Scrap Buggy",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T13:44:07Z"
+    },
     {
       "id": "fantasy-spellbook-case",
       "name": "Fantasy Spellbook Case",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T09:49:36Z"
-    },
-    {
-      "id": "medieval-wall-sconce",
-      "name": "Medieval Wall Sconce",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T09:48:22Z"
     }
   ]
 }

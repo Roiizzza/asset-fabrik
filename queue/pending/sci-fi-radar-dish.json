@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized sci-fi radar dish with parabolic antenna and base",
   "build_notes": "Base is a large flattened box. Central mast is a tall cylinder. Azimuth rotator is a short cylinder on top. Elevation motor housing is a box on the mast side. Parabolic dish is a scaled cone with flattened tip. Feed horn is a small cylinder + cone at dish center. Support struts are 4 thin boxes connecting dish rim to motor housing. Control cabinet is a box at mast base. Cooling vents are thin boxes on cabinet. Status lights are small spheres on cabinet front.",
   "created": "2026-12-16T13:07:49Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
