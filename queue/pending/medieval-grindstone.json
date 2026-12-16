@@ -1,0 +1,47 @@
+{
+  "id": "medieval-grindstone",
+  "name": "Medieval Grindstone",
+  "category": "props",
+  "style": "medieval",
+  "description": "Eine funktionale mittelalterliche Schleifsteins mit Holzrahmen, Sandsteinscheibe, Kurbel, Wassertrog und Werkzeugauflage. Detailliertes Handwerks-Requisit.",
+  "tags": [
+    "blacksmith",
+    "tool",
+    "sharpening",
+    "workshop"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.0,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5e3c",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable medieval oak wood texture, visible grain, knots, weathered"
+    },
+    {
+      "name": "grindstone_stone",
+      "color": "#4a4a4a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sandstone grindstone texture, rough gritty surface, circular grooves"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2b2b2b",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron texture, dark, hammered finish, rust spots"
+    }
+  ],
+  "image_prompt": "medieval grindstone, low poly, freestanding, neutral background, wood frame stone wheel iron crank, 3d render",
+  "trellis_prompt": "medieval grindstone wood frame stone wheel iron",
+  "build_notes": "Frame consists of four vertical boxes (legs) connected by horizontal boxes (beams). Grindstone wheel is a wide cylinder centered on axle. Axle is a long cylinder through frame. Crank handle is a cylinder with a perpendicular box handle. Water trough is a long open box under wheel. Tool rest is a horizontal box in front of wheel. Pedal is a wide flat box connected to axle via cylinder rod. Support braces are angled boxes on legs. Mounting bolts are small cylinders on joints.",
+  "created": "2026-12-16T14:46:38Z",
+  "attempts": 0
+}

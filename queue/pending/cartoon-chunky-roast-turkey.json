@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-roast-turkey",
+  "name": "Cartoon Chunky Roast Turkey",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein massiver, blockiger Brathahn auf einer Platte mit Keulen, Flügeln, Schwanzfeder und Garnitur. Alles aus groben Primitiven für einen humorvollen Cartoon-Look.",
+  "tags": [
+    "thanksgiving",
+    "dinner",
+    "meal",
+    "comical"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.55,
+    0.45,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "roasted_skin",
+      "color": "#c4762e",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon roasted turkey skin texture, crispy brown, hand-painted style"
+    },
+    {
+      "name": "meat_pink",
+      "color": "#e8a8a8",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cooked meat texture, pale pink, subtle grain"
+    },
+    {
+      "name": "ceramic_platter",
+      "color": "#f5f5f0",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white ceramic plate texture, glossy, subtle rim shadow"
+    }
+  ],
+  "image_prompt": "cartoon chunky roast turkey on platter, low poly, blocky primitives, freestanding, neutral background, bright appetizing colors, 3d render",
+  "trellis_prompt": "cartoon chunky roast turkey platter blocky brown",
+  "build_notes": "Main body is a large flattened sphere. Two drumsticks are cylinders with thicker ends attached to bottom. Two wings are flattened boxes on sides. Tail fan is a wide flat cone at rear. Head is a small sphere on a short cylinder neck. Garnish sprigs are small thin boxes scattered on platter. Platter is a flat wide cylinder. Steam puffs are three small spheres rising.",
+  "created": "2026-12-16T14:46:38Z",
+  "attempts": 0
+}

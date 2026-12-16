@@ -1,0 +1,47 @@
+{
+  "id": "medieval-stone-birdbath",
+  "name": "Medieval Stone Birdbath",
+  "category": "nature",
+  "style": "medieval",
+  "description": "Ein klassisches steinernes Vogelbad mit achteckigem Becken, gedrehtem Säulenfuß, quadratischem Sockel und Moosbewuchs. Ein ruhiges Natur-Deko-Element.",
+  "tags": [
+    "garden",
+    "stone",
+    "water",
+    "outdoor"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.85,
+    0.85,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#7d7d7d",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered medieval stone texture, grey, mossy cracks, lichen spots"
+    },
+    {
+      "name": "water_clear",
+      "color": "#4a90d9",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear water texture, subtle ripple normal map, transparent blue"
+    },
+    {
+      "name": "moss_green",
+      "color": "#3a5a2a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable moist moss texture, dark green, fuzzy organic surface"
+    }
+  ],
+  "image_prompt": "medieval stone birdbath, low poly, freestanding, neutral background, grey stone with green moss and blue water, 3d render",
+  "trellis_prompt": "medieval stone birdbath octagonal basin moss",
+  "build_notes": "Basin is a large flattened sphere with center Booleaned out (modeled as ring of boxes/torus). Pedestal is a tall cylinder with three decorative torus rings. Base is a large square box. Central support column is a cylinder inside pedestal. Water is a flat cylinder inside basin. Bird perch is a horizontal cylinder on rim. Four step boxes surround base. Moss patches are flattened spheres on basin rim and base.",
+  "created": "2026-12-16T14:46:38Z",
+  "attempts": 0
+}
