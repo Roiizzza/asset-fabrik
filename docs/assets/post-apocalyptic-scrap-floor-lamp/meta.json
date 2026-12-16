@@ -1,0 +1,147 @@
+{
+  "id": "post-apocalyptic-scrap-floor-lamp",
+  "name": "Post-Apocalyptic Scrap Floor Lamp",
+  "category": "decoration",
+  "style": "post-apocalyptic",
+  "description": "A tall floor lamp assembled from scrap metal pipes, a salvaged car headlight as the shade, a rusted base plate, and a flickering LED bulb. Built from cylinders, boxes, and a cone for the shade.",
+  "tags": [
+    "floor-lamp",
+    "scrap",
+    "post-apocalyptic",
+    "lighting"
+  ],
+  "size_m": [
+    0.4,
+    0.4,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#4a3b2a",
+      "roughness": 0.85,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted steel texture with pitting, top-down"
+    },
+    {
+      "name": "glass_headlight",
+      "color": "#ffcc00",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear automotive headlight glass texture, top-down"
+    },
+    {
+      "name": "led_emitter",
+      "color": "#ffffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bright LED glow texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T23:37:55Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 2647,
+  "verts": 2249,
+  "dims": [
+    0.358,
+    0.362,
+    1.8
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine dunkle, generische Stehlampe mit konischem Schirm, dünnem Stab und rundem Fuß, ohne erkennbare post-apokalyptische Schrottdetails.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine rostige Stehleuchte mit kuppelförmigem Schirm, dünnem Rohr, rundem Fuß und einer zusätzlichen kleinen Zylinderlampe am Arm, die nicht zur Beschreibung passt.",
+      "geometry_problems": [
+        "Schirm: Von Halbkugel/Schüssel in kegelförmigen oder scheinwerferartigen Schirm umformen, nach vorne unten gerichtet, ca. 0.2 m Durchmesser.",
+        "Zusatzlampe: Zusätzliche zylindrische Lampe am Arm entfernen, da nicht in Beschreibung vorgesehen.",
+        "Fuß: Kleinen runden Stumpf zu flacher Base Plate (ca. 0.4 x 0.4 m, 0.05 m hoch) umgestalten.",
+        "Hauptrohr: Durchmesser auf ca. 0.08 m verstärken, um zur geplanten Breite von 0.4 m zu passen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein inkonsistenter Pfosten mit Laterne und zusätzlichem Zylinderschirm, der in den vier Ansichten nicht zusammenpasst und keine klaren Schrott-Details zeigt.",
+      "geometry_problems": [
+        "Basisplatte: Im Vorderansicht fehlt die rostete Basisplatte; füge eine runde Basisplatte mit ca. 0.4 m Durchmesser am unteren Ende der Stange hinzu.",
+        "Zylindrischer Schirm: Ein zusätzlicher zylindrischer Schirm ist in 3/4- und Seitenansicht sichtbar, passt aber nicht zur Beschreibung; ersetze ihn durch einen kegelförmigen Schirm aus Schrottmetall.",
+        "Stange: Die Stange ist zu dünn und gleichmäßig; modelliere sie aus unregelmäßigen Schrottrohren mit variierenden Durchmessern zwischen 0.05 m und 0.1 m.",
+        "Scheinwerfer-Arm: Der Arm zum Scheinwerfer wirkt in der Frontansicht lose und schwebend; verbinde den Scheinwerfer starr mit dem Arm ohne sichtbare Lücken."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle, generische Stehlampe mit konischem Schirm, dünnem Stab und rundem Fuß, ohne erkennbare post-apokalyptische Schrottdetails.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 346240,
+    "model.fbx": 1079596
+  }
+}

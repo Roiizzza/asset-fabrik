@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T23:29:16Z",
-  "pending": 42,
+  "updated": "2026-12-16T23:38:28Z",
+  "pending": 41,
   "failed": 110,
-  "today": 163,
+  "today": 164,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 163,
-    "trixie": 163,
-    "vera": 739,
-    "ida": 42
+    "flo": 164,
+    "trixie": 164,
+    "vera": 742,
+    "ida": 41
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 193,
+  "total": 194,
   "recent": [
+    {
+      "id": "post-apocalyptic-scrap-floor-lamp",
+      "name": "Post-Apocalyptic Scrap Floor Lamp",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:37:55Z"
+    },
     {
       "id": "low-poly-stylized-coat-rack",
       "name": "Low-Poly Stylized Coat Rack",
@@ -47,15 +54,15 @@
       "created": "2026-12-16T22:29:36Z"
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
+      "id": "medieval-craftsman-chest",
+      "name": "Medieval Craftsman Chest",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:28:35Z"
     },
     {
-      "id": "medieval-craftsman-chest",
-      "name": "Medieval Craftsman Chest",
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:28:35Z"
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:13:54Z"
-    },
-    {
-      "id": "cartoon-chunky-vanity-table",
-      "name": "Cartoon Chunky Vanity Table",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T21:49:43Z"
     }
   ]
 }

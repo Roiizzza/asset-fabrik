@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T23:29:16Z",
-  "count": 193,
+  "generated": "2026-12-16T23:38:28Z",
+  "count": 194,
   "usable": 27,
-  "triangles": 1688181,
+  "triangles": 1690828,
   "by_pack": {
     "Allrounder": {
-      "count": 121,
+      "count": 122,
       "categories": {
         "vehicles": 15,
         "characters-accessories": 14,
@@ -13,8 +13,8 @@
         "furniture": 12,
         "nature": 12,
         "containers": 11,
+        "decoration": 10,
         "props": 10,
-        "decoration": 9,
         "weapons": 9,
         "tools": 8,
         "architecture": 6,
@@ -1382,6 +1382,39 @@
       "bytes": {
         "model.glb": 1095448,
         "model.fbx": 1700444
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-floor-lamp",
+      "name": "Post-Apocalyptic Scrap Floor Lamp",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "tris": 2647,
+      "dims": [
+        0.358,
+        0.362,
+        1.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T23:37:55Z",
+      "method": "trellis",
+      "tags": [
+        "floor-lamp",
+        "scrap",
+        "post-apocalyptic",
+        "lighting"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-floor-lamp/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-floor-lamp/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-floor-lamp/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 346240,
+        "model.fbx": 1079596
       }
     },
     {
