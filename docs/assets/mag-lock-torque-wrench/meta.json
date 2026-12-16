@@ -1,0 +1,194 @@
+{
+  "id": "mag-lock-torque-wrench",
+  "name": "Mag-Lock Torque Wrench",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwerer industrieller Drehmomentschlüssel mit magnetischem Schlosskopf, Akkupack, Digitalanzeige und integrierter Kühlung.",
+  "tags": [
+    "wrench",
+    "magnetic",
+    "digital-display",
+    "battery",
+    "heavy-duty"
+  ],
+  "size_m": [
+    0.55,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "tool_steel",
+      "color": "#3a3f47",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark brushed gunmetal texture with fine machining marks, top-down"
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#1a1c1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carbon fiber or textured rubber grip pattern, top-down"
+    },
+    {
+      "name": "ui_accent",
+      "color": "#ffaa00",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T16:51:15Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 6280,
+  "verts": 5238,
+  "dims": [
+    0.04,
+    0.18,
+    0.18
+  ],
+  "poly_budget": 5200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grober low-poly industrieller Drehmomentschlüssel mit langem Griff, Kopf und seitlichem Ausleger, dessen Oberflächen jedoch uneben und nicht nach spezifiziertem Metall oder Gummi wirken.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein generischer, rot-schwarzer industrieller Drehmomentschlüssel ohne sichtbare Sci-Fi-Details wie Digitalanzeige, Akkupack oder Magnetschloss-Kopf.",
+      "geometry_problems": [
+        "griff: Der Griff ist deutlich zu lang und zu dünn; verkürze ihn auf ca. 0.30 m und erhöhe den Durchmesser auf ca. 0.04 m, um dem schweren Industrie-Stil zu entsprechen.",
+        "kopf: Der Kopf fehlt an Magnetschloss- und Kühlstrukturen; füge am Kopfende sichtbare Kühlrippen und ein magnetisches Schlosselement hinzu.",
+        "akku: Am Griff fehlt der beschriebene Akkupack vollständig; füge einen rechteckigen Akkublock am Griffende hinzu.",
+        "anzeige: Es ist keine Digitalanzeige sichtbar; füge ein kleines Display-Panel am Griff oder Kopf hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein Kameraobjektiv oder Projektor auf einem Ständer mit Sockel, kein Drehmomentschlüssel.",
+      "geometry_problems": [
+        "Kopf: Ersetze das zylindrische Objektiv-Element durch einen magnetischen Schlosskopf für Drehmomentschlüssel, ca. 0.18 m hoch und 0.12 m breit, ausgerichtet nach vorne.",
+        "Griff: Entferne den vertikalen Ständer und modeliere einen handlichen Pistolengriff unterhalb des Kopfes, ca. 0.15 m lang und 0.04 m dick.",
+        "Akkupack: Füge einen rechteckigen Akkupack am Griffende hinzu, ca. 0.1 m x 0.05 m x 0.05 m.",
+        "Basis: Entferne den flachen Sockelständer vollständig, da das Asset ein handgeführtes Werkzeug ohne Ständer sein soll."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grober low-poly industrieller Drehmomentschlüssel mit langem Griff, Kopf und seitlichem Ausleger, dessen Oberflächen jedoch uneben und nicht nach spezifiziertem Metall oder Gummi wirken.",
+      "geometry_problems": [
+        "kopf: Die obere Halterung mit Display sitzt leicht schief und nicht zentriert auf dem Griff; sollte um ca. 0.01 m nach rechts (aus Sicht von vorne) verschoben werden.",
+        "ausleger: Der lange dünne Stift ragt in der Seitenansicht übermäßig lang und filigran hervor (ca. 0.15 m Länge, 0.005 m Dicke); sollte auf ca. 0.10 m Länge und 0.01 m Dicke reduziert werden.",
+        "griff: Der zylindrische Griff wirkt in der 3/4-Ansicht leicht geneigt und nicht starr mit dem Kopf verbunden; sollte um ca. 0.02 m nach unten justiert werden.",
+        "basis: Der untere geriffelte Abschnitt ist zu kurz und bricht abrupt ab; sollte um ca. 0.03 m verlängert werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klassischer Rohrschlüssel mit Holzgriff und verstellbarem Backenkopf, kein sci-fi Mag-Lock Drehmomentschlüssel.",
+      "geometry_problems": [
+        "kopf: Ersetze den verstellbaren Rohrschlüsselkopf durch einen magnetischen Schlosskopf im Sci-Fi Stil, ca. 0.18 m breit und 0.08 m hoch, am vorderen Ende zentriert.",
+        "griff: Ersetze den braunen Holzgriff durch einen zylindrischen schwarzen Gummigriff, ca. 0.25 m lang und 0.04 m Durchmesser.",
+        "akku: Füge einen rechteckigen Akkupack an der Unterseite des Griffs hinzu, ca. 0.12 x 0.06 x 0.04 m.",
+        "anzeige: Füge eine kleine rechteckige Digitalanzeige auf der Oberseite des Werkzeugkopfs hinzu, ca. 0.03 x 0.02 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein klassischer verstellbarer Schraubenschlüssel mit Holzgriff statt eines sci-fi Mag-Lock Drehmomentschlüssels.",
+      "geometry_problems": [
+        "schlosskopf: ersetze den verstellbaren schraubenschluesselkopf durch einen massiven magnetischen schlosskopf im sci-fi stil, ca. 0.18 m hoch und 0.12 m breit",
+        "griff: ersetze den langen holzgriff durch einen kurzen zylindrischen gummigriff, ca. 0.25 m lang und 0.04 m im durchmesser",
+        "akku_pack: fuege einen rechteckigen akkupack am griffende hinzu, ca. 0.15 m lang, 0.08 m breit und 0.04 m dick",
+        "digitalanzeige: fuege eine rechteckige digitalanzeige am griff oder kopf hinzu, ca. 0.04 m breit und 0.02 m hoch"
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 765784,
+    "model.fbx": 1838044
+  }
+}

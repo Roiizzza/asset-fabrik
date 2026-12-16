@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T16:57:04Z",
-  "pending": 26,
+  "updated": "2026-12-16T17:03:38Z",
+  "pending": 25,
   "failed": 84,
-  "today": 122,
+  "today": 123,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 122,
-    "trixie": 122,
-    "vera": 548,
-    "ida": 26
+    "flo": 123,
+    "trixie": 123,
+    "vera": 553,
+    "ida": 25
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 16,
-      "pending": 4
+      "assets": 17,
+      "pending": 3
     }
   ],
-  "total": 152,
+  "total": 153,
   "recent": [
+    {
+      "id": "mag-lock-torque-wrench",
+      "name": "Mag-Lock Torque Wrench",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T16:51:15Z"
+    },
     {
       "id": "retro-arcade-data-kiosk",
       "name": "Retro Arcade Data Kiosk",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T16:05:50Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-sample-case",
-      "name": "Sci-Fi Hard Surface Sample Case",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T16:03:12Z"
     }
   ]
 }

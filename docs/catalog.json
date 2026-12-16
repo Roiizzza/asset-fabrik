@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T16:57:04Z",
-  "count": 152,
+  "generated": "2026-12-16T17:03:38Z",
+  "count": 153,
   "categories": {
     "containers": 15,
     "vehicles": 14,
     "architecture": 14,
+    "tools": 13,
     "furniture": 13,
     "characters-accessories": 13,
     "nature": 13,
     "food": 13,
     "decoration": 12,
     "props": 12,
-    "tools": 12,
     "sci-fi": 11,
     "weapons": 10
   },
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "mag-lock-torque-wrench",
+      "name": "Mag-Lock Torque Wrench",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein schwerer industrieller Drehmomentschlüssel mit magnetischem Schlosskopf, Akkupack, Digitalanzeige und integrierter Kühlung.",
+      "tags": [
+        "wrench",
+        "magnetic",
+        "digital-display",
+        "battery",
+        "heavy-duty"
+      ],
+      "tris": 6280,
+      "dims": [
+        0.04,
+        0.18,
+        0.18
+      ],
+      "created": "2026-12-16T16:51:15Z",
+      "method": "trellis",
+      "materials": [
+        "tool_steel",
+        "grip_rubber",
+        "ui_accent"
+      ],
+      "files": {
+        "glb": "assets/mag-lock-torque-wrench/model.glb",
+        "preview": "assets/mag-lock-torque-wrench/preview.webp",
+        "fbx": "assets/mag-lock-torque-wrench/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 765784,
+        "model.fbx": 1838044
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grober low-poly industrieller Drehmomentschlüssel mit langem Griff, Kopf und seitlichem Ausleger, dessen Oberflächen jedoch uneben und nicht nach spezifiziertem Metall oder Gummi wirken.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "retro-arcade-data-kiosk",
       "name": "Retro Arcade Data Kiosk",

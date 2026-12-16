@@ -43,6 +43,7 @@
   "trellis_prompt": "sci-fi hard surface wall coolant monitor array with gauges and pipes",
   "build_notes": "Create a rectangular backplate box. Add three cylindrical gauge housings evenly spaced. Place flat cylinder glass faces on each housing. Build a central pipe manifold from boxes and cylinders connecting gauges. Add valve handle boxes on pipes. Attach thin box LED strips along panel edges. Add mounting bracket boxes at corners. Detail with small cylinder cable runs.",
   "created": "2026-12-16T16:44:13Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
