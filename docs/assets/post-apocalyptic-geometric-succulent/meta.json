@@ -1,0 +1,174 @@
+{
+  "id": "post-apocalyptic-geometric-succulent",
+  "name": "Post-Apocalyptic Geometric Succulent",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Eine geometrische Sukkulente in einem rostigen Blechtopf, die im Wasteland überlebt. Low-Poly-Pflanzenstil mit harten Kanten und gedämpften Farben.",
+  "tags": [
+    "nature",
+    "plant",
+    "succulent",
+    "pot",
+    "wasteland",
+    "low-poly"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "rusted_tin",
+      "color": "#8B5A4B",
+      "roughness": 0.8,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable rusted tin can metal texture with dents and peeling label remnants, top-down view"
+    },
+    {
+      "name": "dry_soil",
+      "color": "#453C38",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry cracked desert soil texture, coarse granular, top-down view"
+    },
+    {
+      "name": "succulent_green",
+      "color": "#9CA89C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable waxy succulent leaf texture with subtle vertical striations, top-down view"
+    }
+  ],
+  "created": "2026-12-16T09:29:48Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10633,
+  "dims": [
+    0.464,
+    0.463,
+    0.4
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rostiger Topf mit einer salbeigrünen Sukkulente, die grob die Referenzform trifft, aber mit abgerundeten Blättern, fehlender Erde und ohne Patina-Flecken.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rostiger Topf mit einer salbeigrünen Sukkulente, die grob die Referenzform trifft, aber mit abgerundeten Blättern, fehlender Erde und ohne Patina-Flecken.",
+      "geometry_problems": [
+        "Blätter: Spitzen zu abgerundet, sollten scharfe dreieckige Pyramiden sein; Blattform spitzer und geometrischer gestalten.",
+        "Erde/Steine: Fehlen fast vollständig am Topfrand zwischen den Blättern; kleine unregelmäßige Kugeln als Erde hinzufügen.",
+        "Pflanzenmitte: Kein zentraler geschlossener Kegel oben sichtbar; kleinen Kegel in der Rosettenmitte hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine isolierte, hellgrüne Low-Poly-Sukkulenten-Rosette ohne Topf, Erde oder rostige Metallbänder.",
+      "geometry_problems": [
+        "Topf-Körper fehlt komplett. Füge einen zylindrischen Topf hinzu, leicht nach unten verjüngt, ca. 0.3 m breit und 0.39 m hoch, direkt unter die Pflanzenrosette.",
+        "Topf-Rand fehlt. Füge einen verstärkten Ring am oberen Rand des Topfes hinzu.",
+        "Topf-Bänder fehlen. Füge zwei horizontale Ringe am Topfkörper an (einer mittig, einer im unteren Drittel).",
+        "Erde/Steine fehlen. Füge kleine unregelmäßige Kugeln zwischen den Blättern und am Topfrand hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher, aber stark vereinfachter Topf mit Pflanze, dem es an zylindrischer Form, Bändern, Rostdetails und Erde fehlt.",
+      "geometry_problems": [
+        "Topf-Körper: Von facettiertem Sechseck auf zylindrische Form mit leichter Verjüngung nach unten ändern, Durchmesser ca. 0.3 m, Höhe ca. 0.39 m.",
+        "Topf-Rand: Verstärkten Ring am oberen Rand hinzufügen.",
+        "Topf-Bänder: Zwei horizontale Ringe mittig und im unteren Drittel am Topf hinzufügen.",
+        "Erde/Steine: Kleine unregelmäßige Kugeln zwischen Blättern am Topfrand hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner Topf mit einer dunkelgrünen, rundlichen Sukkulente ohne rostige Metalloberfläche, Topfbänder oder scharfe geometrische Blattkanten.",
+      "geometry_problems": [
+        "Blätter: Zu rund und weich geformt, müssen spitzere dreieckige Pyramiden mit harten Kanten und stärkerer radialer Überlappung sein.",
+        "Topf-Bänder: Fehlen komplett, zwei horizontale Ringe im mittleren und unteren Drittel des Topfes hinzufügen.",
+        "Pflanzenmitte: Fehlender kleiner geschlossener Kegel zentral in der Rosettenmitte hinzufügen.",
+        "Erde/Steine: Fehlende kleine unregelmäßige Kugeln zwischen Blättern und Topfrand hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1123380,
+    "model.fbx": 1917500
+  }
+}

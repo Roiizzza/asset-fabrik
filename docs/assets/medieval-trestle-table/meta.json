@@ -1,0 +1,118 @@
+{
+  "id": "medieval-trestle-table",
+  "name": "Medieval Trestle Table",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein stabiler Truhen-Tisch mit dicker Bohlenplatte und zwei Bockgestellen, verbunden durch Holzkeile. Klassische Mittelalter-Möblierung für Tavernen oder Hallen.",
+  "tags": [
+    "medieval",
+    "table",
+    "trestle",
+    "furniture",
+    "wood"
+  ],
+  "size_m": [
+    1.8,
+    0.8,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8B7D6B",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable European oak wood texture, prominent grain, medullary rays, slightly rough planed surface, top-down view"
+    }
+  ],
+  "created": "2026-12-16T09:49:45Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7853,
+  "dims": [
+    0.905,
+    1.417,
+    0.75
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedriger Esstisch mit vier gedrechselten Beinen und Streben, der nur entfernt an einen mittelalterlichen Trestle Table mit A-Böcken erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedriger Esstisch mit vier gedrechselten Beinen und Streben, der nur entfernt an einen mittelalterlichen Trestle Table mit A-Böcken erinnert.",
+      "geometry_problems": [
+        "Beine: Ersetze die gedrechselten Rundsäulen durch vier Rechteckprismen, die stark nach außen geneigt sind (A-Rahmen), ca. 0,7 m hoch, obere Breite 0,15 m, untere Breite 0,30 m.",
+        "Tischplatte: Erhöhe die Stärke der Platte auf ca. 0,1 m (dicke Bohlenplatte) und füge eine Fase an allen oberen Kanten hinzu.",
+        "Gestell: Forme die beiden A-Rahmen korrekt, sodass die Beine paarweise an den Ecken stehen und durch horizontale Querstreben verbunden sind, nicht als vier einzelne gerade Beine.",
+        "Längsstrebe: Positioniere die waagerechte Strebe unter der Plattenmitte und verbinde sie fest mit beiden A-Rahmen, ohne dass Teile schwebend oder ineinanderstecken."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Tisch mit vier geraden, nicht gespreizten Beinen und geschwungener Unterstrebe statt zwei A-förmigen Bockgestellen, ohne die typischen Quer- und Längsstreben.",
+      "geometry_problems": [
+        "Beine: von vertikal zu nach außen gespreizten A-Rahmen umbauen, Spreizung ca. 0.4 m pro Seite Richtung außen.",
+        "Querstrebe: waagerechte Strebe zwischen den Beinen jedes A-Rahmens unten hinzufügen, ca. 0.15 m über Boden.",
+        "Laengsstrebe: waagerechte Strebe unter der Platte mittig zwischen den beiden A-Rahmen hinzufügen, ca. 0.65 m Höhe.",
+        "Tischplatte: von schmalen Bohlen mit Fugen zu massiver dicker Platte mit Fase an den Kanten ändern, Dicke ca. 0.08 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1101064,
+    "model.fbx": 1680156
+  }
+}

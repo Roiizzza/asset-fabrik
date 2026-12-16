@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T09:47:03Z",
-  "pending": 11,
+  "updated": "2026-12-16T09:50:13Z",
+  "pending": 8,
   "failed": 59,
-  "today": 93,
+  "today": 96,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 93,
-    "trixie": 93,
-    "vera": 419,
-    "ida": 11
+    "flo": 96,
+    "trixie": 96,
+    "vera": 430,
+    "ida": 8
   },
-  "total": 123,
+  "total": 126,
   "recent": [
+    {
+      "id": "medieval-trestle-table",
+      "name": "Medieval Trestle Table",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:49:45Z"
+    },
+    {
+      "id": "sci-fi-oxygen-canister",
+      "name": "Sci-Fi Oxygen Canister",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:49:36Z"
+    },
     {
       "id": "medieval-standing-stone",
       "name": "Medieval Standing Stone",
@@ -38,6 +52,13 @@
       "created": "2026-12-16T09:29:50Z"
     },
     {
+      "id": "post-apocalyptic-geometric-succulent",
+      "name": "Post-Apocalyptic Geometric Succulent",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:29:48Z"
+    },
+    {
       "id": "post-apocalyptic-ration-crate",
       "name": "Post-Apocalyptic Ration Crate",
       "score": 7,
@@ -50,27 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T08:58:06Z"
-    },
-    {
-      "id": "low-poly-stylized-poleaxe",
-      "name": "Low-Poly Stylized Poleaxe",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T08:47:13Z"
-    },
-    {
-      "id": "cute-pastel-piggy-bank",
-      "name": "Cute Pastel Piggy Bank",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T08:44:42Z"
-    },
-    {
-      "id": "low-poly-stylized-power-cell-charger",
-      "name": "Low-Poly Stylized Power Cell Charger",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T08:43:25Z"
     }
   ]
 }

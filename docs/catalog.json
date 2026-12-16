@@ -1,25 +1,135 @@
 {
-  "generated": "2026-12-16T09:47:03Z",
-  "count": 123,
+  "generated": "2026-12-16T09:50:13Z",
+  "count": 126,
   "categories": {
-    "nature": 11,
+    "nature": 12,
+    "furniture": 11,
     "containers": 11,
     "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
-    "furniture": 10,
     "decoration": 10,
     "weapons": 10,
     "food": 10,
     "props": 10,
     "vehicles": 10,
-    "sci-fi": 8
+    "sci-fi": 9
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-trestle-table",
+      "name": "Medieval Trestle Table",
+      "category": "furniture",
+      "style": "medieval",
+      "description": "Ein stabiler Truhen-Tisch mit dicker Bohlenplatte und zwei Bockgestellen, verbunden durch Holzkeile. Klassische Mittelalter-Möblierung für Tavernen oder Hallen.",
+      "tags": [
+        "medieval",
+        "table",
+        "trestle",
+        "furniture",
+        "wood"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.905,
+        1.417,
+        0.75
+      ],
+      "created": "2026-12-16T09:49:45Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood"
+      ],
+      "files": {
+        "glb": "assets/medieval-trestle-table/model.glb",
+        "preview": "assets/medieval-trestle-table/preview.webp",
+        "fbx": "assets/medieval-trestle-table/model.fbx",
+        "concept": "assets/medieval-trestle-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1101064,
+        "model.fbx": 1680156
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedriger Esstisch mit vier gedrechselten Beinen und Streben, der nur entfernt an einen mittelalterlichen Trestle Table mit A-Böcken erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-oxygen-canister",
+      "name": "Sci-Fi Oxygen Canister",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein druckfester Sauerstofftank mit Ventil, Manometer und Tragegriff für Sci-Fi-Szenarien.",
+      "tags": [
+        "sci-fi",
+        "hard-surface",
+        "prop",
+        "equipment",
+        "oxygen"
+      ],
+      "tris": 9042,
+      "dims": [
+        0.483,
+        0.483,
+        1.0
+      ],
+      "created": "2026-12-16T09:49:36Z",
+      "method": "trellis",
+      "materials": [
+        "painted_metal",
+        "glass_gauge",
+        "rubber_grip"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-oxygen-canister/model.glb",
+        "preview": "assets/sci-fi-oxygen-canister/preview.webp",
+        "fbx": "assets/sci-fi-oxygen-canister/model.fbx",
+        "concept": "assets/sci-fi-oxygen-canister/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1009680,
+        "model.fbx": 1654604
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein silber-blauer Zylindertank mit Ventil und Füßen, dem jedoch das Manometer, die Seitengriffe und der korrekte Tragebügel fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-standing-stone",
       "name": "Medieval Standing Stone",
@@ -177,6 +287,63 @@
           "teile": 7,
           "proportionen": 5,
           "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-geometric-succulent",
+      "name": "Post-Apocalyptic Geometric Succulent",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "description": "Eine geometrische Sukkulente in einem rostigen Blechtopf, die im Wasteland überlebt. Low-Poly-Pflanzenstil mit harten Kanten und gedämpften Farben.",
+      "tags": [
+        "nature",
+        "plant",
+        "succulent",
+        "pot",
+        "wasteland",
+        "low-poly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.464,
+        0.463,
+        0.4
+      ],
+      "created": "2026-12-16T09:29:48Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_tin",
+        "dry_soil",
+        "succulent_green"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-geometric-succulent/model.glb",
+        "preview": "assets/post-apocalyptic-geometric-succulent/preview.webp",
+        "fbx": "assets/post-apocalyptic-geometric-succulent/model.fbx",
+        "concept": "assets/post-apocalyptic-geometric-succulent/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1123380,
+        "model.fbx": 1917500
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rostiger Topf mit einer salbeigrünen Sukkulente, die grob die Referenzform trifft, aber mit abgerundeten Blättern, fehlender Erde und ohne Patina-Flecken.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
         },
         "draft": true
       }

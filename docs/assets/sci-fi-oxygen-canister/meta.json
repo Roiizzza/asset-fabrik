@@ -1,0 +1,195 @@
+{
+  "id": "sci-fi-oxygen-canister",
+  "name": "Sci-Fi Oxygen Canister",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein druckfester Sauerstofftank mit Ventil, Manometer und Tragegriff für Sci-Fi-Szenarien.",
+  "tags": [
+    "sci-fi",
+    "hard-surface",
+    "prop",
+    "equipment",
+    "oxygen"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#B8C0C8",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "glass_gauge",
+      "color": "#E8EEF2",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean glass texture with faint grid lines, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#5A86B0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ribbed rubber texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T09:49:36Z",
+  "method": "trellis",
+  "tris": 9042,
+  "verts": 6312,
+  "dims": [
+    0.483,
+    0.483,
+    1.0
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein silber-blauer Zylindertank mit Ventil und Füßen, dem jedoch das Manometer, die Seitengriffe und der korrekte Tragebügel fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein brauner, zylindrischer Behälter mit falsch platzierten und farblich unpassenden Griffen, fehlendem Manometer und abweichenden Proportionen statt eines silber-blauen Sci-Fi-Sauerstofftanks.",
+      "geometry_problems": [
+        "Seitengriff: Zu lang und dünn, hinten statt rechtsseitig angebracht, schwarz statt blau; auf rechte Seite versetzen, verkürzen und verdicken (ca. 0.2 m hoch, 0.02 m Durchmesser).",
+        "Tragegriff: Fehlt oder als schwarzer klobiger Bügel ausgeführt statt gebogener blauer Bügel über Oberseite; als gebogener Bügel über der Oberseite hinzufügen (Breite ca. 0.25 m).",
+        "Manometer: Fehlt linksseitig am oberen Körper; rundes Manometer mit Zifferblatt linksseitig am oberen Zylinder hinzufügen (Durchmesser ca. 0.08 m).",
+        "Oberer Ventilbereich: Zu klobig und falsch proportioniert im Vergleich zur Referenz; Sechskantventil mit Hebel verkleinern und zentrieren (Höhe ca. 0.1 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein silber-blauer Zylindertank mit Ventil und Füßen, dem jedoch das Manometer, die Seitengriffe und der korrekte Tragebügel fehlen.",
+      "geometry_problems": [
+        "Manometer hinzufügen: rundes Glas mit Zifferblatt linksseitig am oberen Körper, ca. 0.08 m Durchmesser, aus glass_gauge.",
+        "Tragegriff ändern: von einfachem Ring zu gebogenem Bügel über der Oberseite, blau, ca. 0.15 m über Oberkante.",
+        "Seitenklammern links/rechts und Seitengriff rechts hinzufügen: blaue Halterungen und vertikale Stange mit Quergriff, aus rubber_grip.",
+        "Blaue Pfeil-Grafiken auf dem Zylinderkörper entfernen: nicht Teil der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell ist ein kurzer, eckiger Behälter mit falschem Ventil und Schlauchgriffen, der kaum Ähnlichkeit mit dem zylindrischen Sci-Fi-Sauerstofftank hat.",
+      "geometry_problems": [
+        "Hauptzylinder: Von aktueller eckiger, abgeflachter Form zu einem zylindrischen Körper umformen, Durchmesser ca. 0.3 m und Höhe ca. 1.0 m.",
+        "Ventilkopf: Bestehende Konstruktion durch ein Sechskantventil mit seitlichem Betätigungshebel ersetzen, mittig auf dem Oberflansch platzieren.",
+        "Tragegriff: Den blauen Schlauchgriff durch einen gebogenen Bügel über der Oberseite ersetzen, der am Oberflansch befestigt ist.",
+        "Seitenkomponenten: Zwei seitliche Halterungen, einen vertikalen Seitengriff mit Quergriff rechts, einen unteren blauen Bund und kleine Standfüße am Boden hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein silberner Zylinder mit blauem Unterring und seitlichen Anbauten, der dem Sci-Fi Oxygen Canister nur entfernt ähnelt.",
+      "geometry_problems": [
+        "Tragegriff: Der gebogene Bügel über der Oberseite fehlt; einen über die Oberseite gespannten blauen Bügel gemäß Referenz hinzufügen (ca. 0,25 m breit, 0,1 m hoch über der Oberkante).",
+        "Manometer: Das runde Manometer mit Zifferblatt fehlt linksseitig am oberen Körper; ein rundes Manometer (Ø ca. 0,08 m) links am Oberkörper hinzufügen.",
+        "Seitengriff: Der rechte seitliche Anbau ist ein separater Zylinder statt eines vertikalen Griffs mit Quergriff; in einen vertikalen Griff mit Quergriff rechtsseitig umarbeiten (ca. 0,2 m hoch, 0,05 m breit).",
+        "Standfüße: Kleine blaue Füße an der Basis fehlen; vier kleine Standfüße am unteren Rand hinzufügen (je ca. 0,02 m hoch)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu kurzer, dunkelblauer Zylinder mit Ventil und unterem Ring, dem fast alle charakteristischen Aufbauten wie Manometer, Griffe und Klammern fehlen.",
+      "geometry_problems": [
+        "Hauptzylinder: Höhe auf 1.0 m und Durchmesser auf 0.3 m anpassen, aktuell zu kurz und zu breit (Referenz ca. 1:2.2).",
+        "Manometer: Rundes Manometer mit Zifferblatt linksseitig am oberen Zylinderkörper hinzufügen.",
+        "Tragegriff: Gebogenen blauen Bügel über der Oberseite hinzufügen.",
+        "Seitenkomponenten: Zwei blaue Seitenklammern links/rechts, vertikalen Seitengriff mit Quergriff rechts und kleine blaue Standfüße unten hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1009680,
+    "model.fbx": 1654604
+  }
+}

@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly stylized sci-fi comm beacon with solar panels and dish antenna",
   "build_notes": "Base is a flattened box with four corner cylinder mounting feet. Central mast is a tall cylinder tapering via a cone. Four solar panels are thin boxes rotated outward on cylinder hinges. Dish antenna is a shallow cone inverted on a cylinder swivel. Sensor cluster uses three small boxes stacked on cylinders. Status lights are small spheres on the cluster. Cable runs are thin cylinders connecting base to dish. Eight bolts are cylinders on the base corners.",
   "created": "2026-12-16T08:02:05Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
