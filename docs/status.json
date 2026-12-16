@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T04:23:45Z",
-  "pending": 8,
+  "updated": "2026-12-16T04:33:04Z",
+  "pending": 17,
   "failed": 35,
-  "today": 36,
+  "today": 38,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 36,
-    "trixie": 36,
-    "vera": 151,
-    "ida": 8
+    "flo": 38,
+    "trixie": 38,
+    "vera": 161,
+    "ida": 17
   },
-  "total": 66,
+  "total": 68,
   "recent": [
+    {
+      "id": "post-apocalyptic-metal-footlocker",
+      "name": "Post-Apocalyptic Metal Footlocker",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:32:51Z"
+    },
+    {
+      "id": "low-poly-stylized-sandstone-arch",
+      "name": "Low-Poly Stylized Sandstone Arch",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:32:43Z"
+    },
     {
       "id": "retro-arcade-laser-pistol",
       "name": "Retro Arcade Laser Pistol",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:54:11Z"
-    },
-    {
-      "id": "cartoon-chunky-workbench",
-      "name": "Cartoon Chunky Workbench",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:43:44Z"
-    },
-    {
-      "id": "hand-painted-fantasy-alchemist-mortar",
-      "name": "Hand-painted Fantasy Alchemist Mortar",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:38:10Z"
     }
   ]
 }

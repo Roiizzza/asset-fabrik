@@ -1,0 +1,191 @@
+{
+  "id": "post-apocalyptic-metal-footlocker",
+  "name": "Post-Apocalyptic Metal Footlocker",
+  "category": "containers",
+  "style": "post-apocalyptic",
+  "description": "Eine schwere, verrostete Metalltruhe mit verstärkten Ecken, Riemenverschlüssen, Vorhängeschloss und Tragegriffen, typisch für Wasteland-Ausrüstung.",
+  "tags": [
+    "postapoc",
+    "storage",
+    "loot",
+    "rusted",
+    "metal"
+  ],
+  "size_m": [
+    0.85,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture with pitting and orange streaks, top-down"
+    },
+    {
+      "name": "painted_metal",
+      "color": "#4a5d3a",
+      "roughness": 0.6,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable chipped olive drab paint on metal, scratches revealing primer"
+    },
+    {
+      "name": "leather_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.8,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:32:51Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10775,
+  "dims": [
+    0.943,
+    0.632,
+    0.5
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine klobige, rostige Metalltruhe mit Griffen und Verschlüssen, die jedoch zu würfelförmig wirkt und deren Vorhängeschloss lose daneben liegt statt befestigt zu sein.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob modellierte, dunkelgrüne Metalltruhe mit angedeuteten Tragegriffen und Riemen, die jedoch keine klaren post-apokalyptischen Details oder Materialunterschiede zeigt.",
+      "geometry_problems": [
+        "Korpus: Fehlende verstärkte Ecken hinzufügen, je ca. 0.05m x 0.05m x 0.05m an allen vier senkrechten Kanten.",
+        "Verschluss: Fehlendes Vorhängeschloss am Riemenverschluss hinzufügen, ca. 0.08m hoch und 0.05m breit.",
+        "Riemen: Riemen vorne trennen und als eigene Bauteile am Korpus befestigen, nicht in den Korpus verschmelzen lassen.",
+        "Deckel: Deckeloberfläche glätten und kastenförmiger ausbilden, aktuell zu wellenförmig und unregelmäßig."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine hohe, schmale rostige Metalltruhe im Wasteland-Stil, die eher an einen stehenden Safe oder Schrank als an einen breiten Footlocker erinnert.",
+      "geometry_problems": [
+        "Gesamtobjekt: Breite auf ca. 0.85 m und Höhe auf ca. 0.5 m anpassen, da das Modell aktuell deutlich höher als breit ist und nicht den Footlocker-Proportionen entspricht.",
+        "Vorderseite: Geschlossene Metallplatte modellieren, da die Seitenansicht eine offene oder rahmenartige Vorderseite zeigt, die nicht zu einer geschlossenen Truhe passt.",
+        "Oberseite: Abgerundeten Deckel als separate, leicht überstehende Komponente ausarbeiten, typisch für Footlocker."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine klobige, rostige Metalltruhe mit Griffen und Verschlüssen, die jedoch zu würfelförmig wirkt und deren Vorhängeschloss lose daneben liegt statt befestigt zu sein.",
+      "geometry_problems": [
+        "Vorhängeschloss liegt lose am Boden statt an den vorderen Riemenverschlüssen befestigt; Schloss an die Verschlüsse hängen, ca. 0.05 m über der Unterkante der Vorderseite.",
+        "Proportionen falsch: Objekt wirkt zu tief und zu würfelförmig statt 0.85 m breit x 0.5 m tief x 0.5 m hoch; Tiefe auf 0.5 m reduzieren und Breite auf 0.85 m sicherstellen.",
+        "Eckenverstärkungen kaum als separate Teile erkennbar; an allen 8 Ecken verstärkte Eckprofile ca. 0.04 m x 0.04 m hinzufügen.",
+        "Tragegriff oben zu dünn und kurz; Griff oben verbreitern auf ca. 0.15 m Länge und 0.03 m Dicke."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine schmale, hohe, graue Stein- oder Betontruhe auf Sockel, die eher an einen Grabstein als an eine breite Metall-Footlocker erinnert.",
+      "geometry_problems": [
+        "Korpus: Breite auf 0.85m und Tiefe auf 0.5m erhöhen, Höhe auf 0.5m reduzieren, um die Footlocker-Proportionen zu erreichen.",
+        "Oberseite: Zwei Tragegriffe an den Längsseiten hinzufügen, jeweils ca. 0.15m breit und 0.05m hoch.",
+        "Vorderseite: Zwei Riemenverschlüsse mit zentralem Vorhängeschloss hinzufügen, Position mittig auf der Front, ca. 0.1m breit.",
+        "Ecken: Vier Eckverstärkungen an den vertikalen Kanten hinzufügen, ca. 0.05m x 0.05m groß."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine schmale, hohe rostige Metallkiste mit einem Tragegriff oben, die eher an einen kleinen Safe als an eine breite Footlocker erinnert.",
+      "geometry_problems": [
+        "Korpus: Auf Zielmaße 0.85 m Breite und 0.5 m Höhe bringen und verstärkte Ecken an den vier vertikalen Kanten hinzufügen, ca. 0.02 m überstehend.",
+        "Vorderseite: Vorhängeschloss am Verschluss und zwei Riemenverschlüsse unter dem Griff hinzufügen, Schloss ca. 0.1 m hoch, Riemen je 0.15 m breit.",
+        "Seiten: Seitliche Tragegriffe hinzufügen, ca. 0.1 m breit, zusätzlich zum oberen Griff."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1139556,
+    "model.fbx": 2010780
+  }
+}

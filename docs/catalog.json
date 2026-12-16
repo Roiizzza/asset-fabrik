@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T04:23:45Z",
-  "count": 66,
+  "generated": "2026-12-16T04:33:04Z",
+  "count": 68,
   "categories": {
+    "containers": 7,
+    "nature": 7,
     "furniture": 6,
     "decoration": 6,
-    "nature": 6,
     "tools": 6,
-    "containers": 6,
     "architecture": 6,
     "food": 6,
     "weapons": 5,
@@ -20,6 +20,118 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-metal-footlocker",
+      "name": "Post-Apocalyptic Metal Footlocker",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "description": "Eine schwere, verrostete Metalltruhe mit verstärkten Ecken, Riemenverschlüssen, Vorhängeschloss und Tragegriffen, typisch für Wasteland-Ausrüstung.",
+      "tags": [
+        "postapoc",
+        "storage",
+        "loot",
+        "rusted",
+        "metal"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.943,
+        0.632,
+        0.5
+      ],
+      "created": "2026-12-16T04:32:51Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "painted_metal",
+        "leather_rubber"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-metal-footlocker/model.glb",
+        "preview": "assets/post-apocalyptic-metal-footlocker/preview.webp",
+        "fbx": "assets/post-apocalyptic-metal-footlocker/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139556,
+        "model.fbx": 2010780
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine klobige, rostige Metalltruhe mit Griffen und Verschlüssen, die jedoch zu würfelförmig wirkt und deren Vorhängeschloss lose daneben liegt statt befestigt zu sein.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-sandstone-arch",
+      "name": "Low-Poly Stylized Sandstone Arch",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein natürlicher Sandsteinbogen aus verwitterten Blöcken, Keilsteinen und Felstrümmern, ideal als Wahrzeichen in Wüsten- oder Canyonszenen.",
+      "tags": [
+        "nature",
+        "rock",
+        "arch",
+        "landmark",
+        "lowpoly",
+        "desert"
+      ],
+      "tris": 10000,
+      "dims": [
+        5.157,
+        3.534,
+        5.5
+      ],
+      "created": "2026-12-16T04:32:43Z",
+      "method": "trellis",
+      "materials": [
+        "sandstone_light",
+        "sandstone_dark",
+        "moss"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-sandstone-arch/model.glb",
+        "preview": "assets/low-poly-stylized-sandstone-arch/preview.webp",
+        "fbx": "assets/low-poly-stylized-sandstone-arch/model.fbx",
+        "concept": "assets/low-poly-stylized-sandstone-arch/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113704,
+        "model.fbx": 1842284
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grober Sandsteinbogen mit Pfeilern und Bogen, aber die Pfeiler fehlen die trapezförmige Verjüngung, der Bogen besteht aus zu vielen kleinen Blöcken statt wenigen Segmenten, und es fehlen Moos sowi",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-laser-pistol",
       "name": "Retro Arcade Laser Pistol",

@@ -1,0 +1,194 @@
+{
+  "id": "low-poly-stylized-sandstone-arch",
+  "name": "Low-Poly Stylized Sandstone Arch",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein natürlicher Sandsteinbogen aus verwitterten Blöcken, Keilsteinen und Felstrümmern, ideal als Wahrzeichen in Wüsten- oder Canyonszenen.",
+  "tags": [
+    "nature",
+    "rock",
+    "arch",
+    "landmark",
+    "lowpoly",
+    "desert"
+  ],
+  "size_m": [
+    4.5,
+    1.2,
+    5.5
+  ],
+  "materials": [
+    {
+      "name": "sandstone_light",
+      "color": "#DBC9AE",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pale sandstone texture with subtle horizontal layering and wind erosion pits, top-down"
+    },
+    {
+      "name": "sandstone_dark",
+      "color": "#C4B090",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable darker sandstone texture for crevices and undersides, high contrast"
+    },
+    {
+      "name": "moss",
+      "color": "#7FA34C",
+      "roughness": 0.98,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:32:43Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8094,
+  "dims": [
+    5.157,
+    3.534,
+    5.5
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grober Sandsteinbogen mit Pfeilern und Bogen, aber die Pfeiler fehlen die trapezförmige Verjüngung, der Bogen besteht aus zu vielen kleinen Blöcken statt wenigen Segmenten, und es fehlen Moos sowi",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger Sandsteinbogen ohne Schutt und Moos, mit rechteckigen statt verjüngten Pfeilern und einfarbiger brauner Oberfläche.",
+      "geometry_problems": [
+        "Schutt: Füge zahlreiche unregelmäßige Low-Poly-Steine am Boden unter und zwischen den Pfeilern hinzu, verteilt über ca. 4,5 m Breite und bis ca. 1 m Höhe.",
+        "Pfeiler: Verjünge beide Pfeiler trapezförmig von unten nach oben, sodass sie am oberen Bogenansatz ca. 0,3 m schmaler sind als am Sockel.",
+        "Bogen: Forme den Bogen aus 2-3 Blocksegmenten pro Seite mit einem deutlichen mittigen Keilstein und füge sichtbare Risse zwischen den Segmenten hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu hoher und schmaler grauer Bogen auf einer Platte mit Würfeln, ohne Moos und mit falschen Pfeilerproportionen.",
+      "geometry_problems": [
+        "Pfeiler: Von zylindrischen Säulen zu trapezförmigen, nach oben verjüngten Blöcken ändern; Breite unten ca. 0.9 m, oben ca. 0.5 m, Höhe ca. 3.5 m.",
+        "Basis: Durchgehende rechteckige Platte entfernen und durch separate flache Sockelblöcke unter jedem Pfeiler ersetzen, ca. 0.3 m hoch.",
+        "Bogen: In 2-3 Blocksegmente pro Seite unterteilen mit sichtbaren Rissen dazwischen; aktuell zu spitz und durchgängig, Gesamthöhe ca. 5.5 m.",
+        "Schutt: Reguläre Würfel durch unregelmäßige Low-Poly-Steine ersetzen und auf dem Boden verteilen, nicht auf einer Platte."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober Sandsteinbogen mit Pfeilern und Bogen, aber die Pfeiler fehlen die trapezförmige Verjüngung, der Bogen besteht aus zu vielen kleinen Blöcken statt wenigen Segmenten, und es fehlen Moos sowi",
+      "geometry_problems": [
+        "Pfeiler links und rechts: Trapezförmig verjüngen, sodass sie unten breiter sind als oben (ca. 0.3 m Differenz), und auf einen Sockelblock setzen.",
+        "Bogen links und rechts: Auf 2-3 große gewölbte Blocksegmente pro Seite reduzieren, mit sichtbaren Rissen zwischen den Segmenten statt vieler kleiner Quader.",
+        "Gesamttiefe: In der Seitenansicht ist das Modell zu flach; Tiefe der Pfeiler und des Bogens auf ca. 1.2 m erhöhen.",
+        "Schutt: Zahlreiche unregelmäßige Low-Poly-Steine am Boden unter und zwischen den Pfeilern hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein glattes, säulenartiges Steinportal mit gemeinsamer Sockelplatte und ohne Schutt oder Moos, das eher einem klassischen Architektur-Bogen als einem verwitterten Sandstein-Felsbogen ähnelt.",
+      "geometry_problems": [
+        "Pfeiler: Zylindrische geriffelte Säulen durch trapezförmige Blöcke ersetzen, die unten breiter sind und nach oben leicht verjüngen (ca. 0,4 m Differenz Breite).",
+        "Sockel: Gemeinsame Sockelplatte durch zwei separate flache Sockelblöcke unter jedem Pfeiler ersetzen (je ca. 0,3 m hoch, 1,0 m breit).",
+        "Bogen: Glatten Architektur-Bogen durch 2-3 facettierte Blocksegmente pro Seite mit sichtbaren Rissen und mittigem Keilstein ersetzen.",
+        "Boden: Fehlenden unregelmäßigen Low-Poly-Schutt um die Pfeiler herum hinzufügen (Steine ca. 0,2-0,6 m groß)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedriger, zu breiter Bogen mit zu kurzen Pfeilern und mehreren übereinander gestapelten Bogenschichten, ohne Schutt und Moos.",
+      "geometry_problems": [
+        "Bogen: Mehrere übereinander gestapelte Bogenschichten entfernen und durch einzelne Blocksegmente mit mittigem Keilstein ersetzen, wie in der Referenz.",
+        "Pfeiler: Höhe deutlich erhöhen und nach oben leicht verjüngen (Trapezform), Breite an Referenz anpassen.",
+        "Boden: Fehlenden Schutt aus unregelmäßigen Low-Poly-Steinen unter den Pfeilern hinzufügen.",
+        "Oberfläche: Facettierte Low-Poly-Struktur statt glatter gerundeter Bögen herstellen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1113704,
+    "model.fbx": 1842284
+  }
+}
