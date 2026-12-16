@@ -1,0 +1,196 @@
+{
+  "id": "medieval-writing-desk",
+  "name": "Medieval Writing Desk",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein massiver Schreibtisch mit Schublade, Tintenfass und Gänsekiel. Die grobe Handwerkskunst zeigt sich in sichtbaren Zapfenverbindungen und dunklem Holz.",
+  "tags": [
+    "medieval",
+    "furniture",
+    "desk",
+    "writing",
+    "study",
+    "oak"
+  ],
+  "size_m": [
+    1.2,
+    0.7,
+    0.78
+  ],
+  "materials": [
+    {
+      "name": "dark_oak",
+      "color": "#3d2b1f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood texture, prominent grain, medullary rays, slightly polished, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#a67c52",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture, warm golden metal, subtle scratches, top-down"
+    },
+    {
+      "name": "ink_black",
+      "color": "#1a1110",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dried ink texture, matte black with subtle sheen, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:47:24Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9946,
+  "dims": [
+    0.715,
+    0.497,
+    0.78
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein mittelalterlicher Schreibtisch mit gedrechselten Beinen und Schublade, dem jedoch Tintenfass, Feder, Papier und der Messingringgriff fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein mittelalterlicher Schreibtisch mit gedrechselten Beinen und Schublade, dem jedoch Tintenfass, Feder, Papier und der Messingringgriff fehlen.",
+      "geometry_problems": [
+        "Füge ein Tintenfass (Zylinder, ca. 0.08 m Durchmesser, 0.1 m Höhe) oben links auf die Tischplatte hinzu.",
+        "Füge eine Feder (Zylinder/Kegel, ca. 0.02 m breit, 0.15 m hoch) in das Tintenfass hinein.",
+        "Füge ein Papier (dünner Quader, ca. 0.25 m x 0.18 m x 0.005 m) mittig auf die Tischplatte.",
+        "Füge einen Messing-Ringgriff (ca. 0.04 m Durchmesser) mittig auf die Schubladenfront."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Schreibtisch ohne gedrechselte Beine, Streben, Schubladengriff oder Schreibutensilien.",
+      "geometry_problems": [
+        "Beine: Ersetze die aktuellen einfachen Zylinder durch gedrechselte Beine mit Ringen und Knopfen, Höhe ca. 0.6 m, Durchmesser oben 0.08 m, unten 0.04 m, an den vier Ecken.",
+        "Streben: Füge gebogene Streben zwischen den Beinenpaaren unten hinzu, um Vorder- und Hinterbeine sowie die linken und rechten Beinpaare zu verbinden.",
+        "Tintenfass: Füge einen kleinen Zylinder oben links auf der Tischplatte hinzu, Höhe 0.08 m, Durchmesser 0.06 m.",
+        "Feder: Platziere einen weißen-grauen Zylinder oder Kegel im Tintenfass, Höhe ca. 0.15 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein massiver dunkler Schreibtisch mit kurzen gedrechselten Beinen und Schubladen, dem jedoch die Schreibutensilien, die zentrale Schublade und die korrekten Beinstreben der Referenz fehlen.",
+      "geometry_problems": [
+        "Tintenfass, Gänsekiel und Papier fehlen auf der Tischplatte; platziere diese Kleinteile oben links und mittig auf der Platte.",
+        "Schubladenanordnung ist falsch: statt einer zentralen Schublade sind zwei Fronten oder eine offene Nische sichtbar; ersetze dies durch eine einzelne zentrale Schubladenfront vorne bündig.",
+        "Streben zwischen den Beinen fehlen oder sind nicht gebogen paarweise; füge gebogene Streben zwischen den Beinpaaren unterhalb der Platte hinzu.",
+        "Beine sind zu kurz und zu dick mit übergroßen Kugeln; passe Beinlänge und -durchmesser an die Referenz an."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Schreibtisch mit Schublade und geraden Beinen, der Tintenfass, Feder, Papier und gedrechselte Beine vermissen lässt.",
+      "geometry_problems": [
+        "Beine: Ersetze die vier geraden, klobigen Beine durch gedrechselte Zylinder an den vier Ecken; Höhe ca. 0.55 m, tapernd wie in der Referenz.",
+        "Streben: Ersetze die gerade untere Strebe durch gebogene Zylinder/Prismen zwischen den Beinpaaren, leicht nach oben gewölbt, ca. 0.1 m dick.",
+        "Tischplatte: Platziere oben links ein kleines Zylinder-Tintenfass (Höhe ca. 0.08 m, Durchmesser ca. 0.06 m), einen darin stehenden Gänsekiel und einen dünnen beigen Papier-Quader oben mitte (ca. 0.3 x 0.2 x 0.01 m).",
+        "Schubladenfront: Ändere die Front zu einer einzelnen zentralen Schublade mit einem Messing-Ringgriff in der Mitte; entferne die zusätzlichen Griffe."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hellgrauer, untexturierter Schreibtisch, der der dunklen mittelalterlichen Referenz grob an Form ähnelt, aber Tintenfass, Feder, Papier und den korrekten Messingringgriff vermissen lässt.",
+      "geometry_problems": [
+        "Tintenfass hinzufügen: Zylinder oben links auf der Tischplatte platzieren, Höhe ca. 0.1 m, Durchmesser ca. 0.08 m, dunkelbraun.",
+        "Feder hinzufügen: Zylinder/Kegel im Tintenfass platzieren, Höhe ca. 0.15 m, weiss-grau.",
+        "Papier hinzufügen: Dünnen Quader auf der Tischplatte mitte platzieren, ca. 0.3 x 0.2 x 0.01 m, beige.",
+        "Schubladengriff korrigieren: Runden Knopf durch einen Messing-Ringgriff an der Schubladenfront ersetzen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1117228,
+    "model.fbx": 1808316
+  }
+}
