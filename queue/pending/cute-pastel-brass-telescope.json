@@ -44,5 +44,6 @@
   "trellis_prompt": "cute pastel brass telescope on tripod with blue accents",
   "build_notes": "The main tube is a long cylinder tapered slightly (two cylinders scaled). The eyepiece is a shorter, wider cylinder at the near end. The objective housing is a flared cylinder (cone frustum) at the far end. Lens elements are thin cylinders inside both ends. The focuser knob is a cylinder perpendicular to the tube. The mount head is a sphere (ball joint) connecting tube to tripod. Three legs are long boxes with cylindrical feet. Decorative bands are thin torus rings around the tube. A small finderscope cylinder sits atop the main tube.",
   "created": "2026-12-16T09:18:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
