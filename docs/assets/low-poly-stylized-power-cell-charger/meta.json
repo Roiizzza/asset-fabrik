@@ -1,0 +1,195 @@
+{
+  "id": "low-poly-stylized-power-cell-charger",
+  "name": "Low-Poly Stylized Power Cell Charger",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Eine kompakte Ladestation für Energiezellen mit vier Schächten, Statusanzeigen, Lüftungsschlitzen und Tragegriff. Klare Hard-Surface-Formen im Low-Poly-Look.",
+  "tags": [
+    "sci-fi",
+    "charger",
+    "power-cell",
+    "hard-surface",
+    "low-poly"
+  ],
+  "size_m": [
+    0.5,
+    0.4,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "casing_plastic",
+      "color": "#4A5A6E",
+      "roughness": 0.4,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte dark blue sci-fi plastic panel texture, subtle hexagonal grid pattern, top-down view"
+    },
+    {
+      "name": "glowing_leds",
+      "color": "#00E5FF",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive cyan energy grid texture, glowing lines, dark background, top-down view"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#3A4A5C",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber texture, small diamond plate pattern, top-down view"
+    }
+  ],
+  "created": "2026-12-16T08:43:25Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7359,
+  "dims": [
+    0.354,
+    0.259,
+    0.6
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler, kastenförmiger Sci-Fi-Koffer mit Tragegriff, dem aber die drei horizontalen Front-LEDs, die Oberlüftung und die Eckennieten fehlen; stattdessen zeigt die Front eine große dunkle Fläche mi",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler, kastenförmiger Sci-Fi-Koffer mit Tragegriff, dem aber die drei horizontalen Front-LEDs, die Oberlüftung und die Eckennieten fehlen; stattdessen zeigt die Front eine große dunkle Fläche mi",
+      "geometry_problems": [
+        "Front-LEDs: Die drei horizontalen cyan-Leuchtstreifen auf der Frontseite fehlen komplett. Füge drei vertikal gestapelte, gleichmäßig verteilte cyan-Rechtecke auf die Front hinzu (je ca. 0.3 m breit, 0.05 m hoch, Abstand 0.08 m).",
+        "Oberlüftung: Auf der Oberseite hinter dem Tragegriff fehlen die schmalen horizontalen Lüftungsschlitze. Füge dort eine Reihe schmaler horizontaler Schlitze hinzu (Länge ca. 0.2 m, Tiefe ca. 0.02 m).",
+        "Seitenlüftung: Die rechte Seite zeigt leuchtende vertikale cyan-Streifen statt der Referenz-entsprechenden vertikalen Reihe kleiner dunkler Rechteckschlitze. Ersetze die Streifen durch ca. 5 dunkle Rechteckschlitze (je 0.03 m breit, 0.1 m hoch).",
+        "Nieten: An den sichtbaren Gehäuse-Ecken fehlen die kleinen dunklen Nieten. Füge an den Ecken kleine dunkle Kreise hinzu (Durchmesser ca. 0.02 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, klobiger Quader ohne Tragegriff, ohne drei horizontale Front-LEDs und ohne Lüftungsschlitze, der nur sehr grob an den Power Cell Charger erinnert.",
+      "geometry_problems": [
+        "Tragegriff: Bügelförmigen Griff auf der Oberseite mittig hinzufügen, ca. 0.2 m breit, 0.1 m hoch, 0.05 m tief, dunkelblaugrau.",
+        "Front-LEDs: Drei horizontale cyan-Rechtecke auf der Vorderseite hinzufügen, vertikal gestapelt, jeweils ca. 0.3 m breit und 0.04 m hoch, gleichmäßig verteilt.",
+        "Seitenlüftung: Auf der rechten Gehäuseseite eine vertikale Reihe kleiner dunkler Rechteckschlitze hinzufügen, ca. 0.3 m hoch und 0.02 m breit pro Schlitz.",
+        "Eckennieten: Kleine dunkle Kreise an den sichtbaren Gehäuse-Ecken hinzufügen, Durchmesser ca. 0.02 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu hoher, hellgrauer Koffer mit falscher Front-LED-Anordnung, fehlenden Lüftungsschlitzen und einer nicht passenden Rückseite.",
+      "geometry_problems": [
+        "Frontplatte: Ersetze das einzelne große zentrale cyan-Rechteck durch drei horizontal gestapelte, gleichmäßig verteilte cyan Rechtecke (Status-LEDs) auf der Vorderseite.",
+        "Gehäuse: Passe die Proportionen an die Referenz an; verbreitere den Korpus auf ca. 0.5 m Breite und senke ihn auf ca. 0.6 m Höhe (aktuell zu hoch und schmal).",
+        "Rechte Gehäuseseite: Füge eine vertikale Reihe kleiner dunkler Rechteckschlitze als Seitenlüftung hinzu.",
+        "Rückseite: Entferne das falsche zentrale cyan Display mit Symbol und Jahreszahl; gestalte die Rückseite schlicht ohne große Leuchtelemente."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein rundes, okzidentales Objekt mit einem dicken, texturierten Rahmen und einer zentralen leuchtenden Fläche, das keinerlei Ähnlichkeit mit dem kastenförmigen Referenz-Ladegerät hat.",
+      "geometry_problems": [
+        "Hauptgehäuse: Von der aktuellen runden/ovalen Form zu einem kastenförmigen Quader umbauen, Breite 0.5 m, Tiefe 0.4 m, Höhe 0.6 m, leicht nach oben verjüngt.",
+        "Tragegriff: Oberseite mittig einen bügelförmigen Tragegriff hinzufügen, dunkelblaugrau.",
+        "Leucht-LEDs: Die zentrale runde Leuchtfläche vorne durch drei horizontale cyan-Rechtecke ersetzen, vertikal gestapelt und gleichmäßig verteilt.",
+        "Lüftungsschlitze: Schmale horizontale Schlitze oberhalb und vertikale Schlitze an der rechten Seite hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer, stark abgerundeter Block mit diagonalen Cyan-Leuchten und fehlenden Lüftungsschlitzen, der nur grob an den Power Cell Charger erinnert.",
+      "geometry_problems": [
+        "Hauptgehäuse: Stark abgerundete Ecken entfernen und in Quader mit harten Kanten umformen, Maße ca. 0.5m x 0.4m x 0.6m.",
+        "Front-LEDs: Diagonale Cyan-Streifen in drei horizontale Rechtecke ändern, vertikal gestapelt und gleichmäßig verteilt.",
+        "Tragegriff: Oben mittig als breiter bügelförmiger Griff neu modellieren, ca. 0.1m hoch und 0.2m breit.",
+        "Lüftungsschlitze: Oberlüftung hinter Griff mit schmalen horizontalen Schlitzen und Seitenlüftung rechts mit vertikalen Schlitzen hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1094580,
+    "model.fbx": 1615740
+  }
+}

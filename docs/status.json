@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T08:35:24Z",
-  "pending": 13,
+  "updated": "2026-12-16T08:48:35Z",
+  "pending": 11,
   "failed": 56,
-  "today": 85,
+  "today": 87,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 85,
-    "trixie": 85,
-    "vera": 386,
-    "ida": 13
+    "flo": 87,
+    "trixie": 87,
+    "vera": 395,
+    "ida": 11
   },
-  "total": 115,
+  "total": 117,
   "recent": [
+    {
+      "id": "low-poly-stylized-poleaxe",
+      "name": "Low-Poly Stylized Poleaxe",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T08:47:13Z"
+    },
+    {
+      "id": "low-poly-stylized-power-cell-charger",
+      "name": "Low-Poly Stylized Power Cell Charger",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T08:43:25Z"
+    },
     {
       "id": "cute-pastel-royal-crown",
       "name": "Cute Pastel Royal Crown",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T07:09:05Z"
-    },
-    {
-      "id": "low-poly-stylized-brace-drill",
-      "name": "Low-Poly Stylized Brace Drill",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T07:02:36Z"
-    },
-    {
-      "id": "low-poly-stylized-windmill",
-      "name": "Low-Poly Stylized Windmill",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T07:01:16Z"
     }
   ]
 }

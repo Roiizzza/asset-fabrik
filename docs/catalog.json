@@ -1,25 +1,137 @@
 {
-  "generated": "2026-12-16T08:35:24Z",
-  "count": 115,
+  "generated": "2026-12-16T08:48:35Z",
+  "count": 117,
   "categories": {
     "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
+    "weapons": 10,
     "food": 10,
     "props": 10,
     "nature": 10,
     "vehicles": 10,
-    "weapons": 9,
     "containers": 9,
     "furniture": 9,
-    "decoration": 8,
-    "sci-fi": 7
+    "sci-fi": 8,
+    "decoration": 8
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-poleaxe",
+      "name": "Low-Poly Stylized Poleaxe",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "description": "Eine zweihändige Hellebarde mit Axtblatt, Hammerkopf, Spitzendraufsatz, seitlichen Langetten und Metallbeschlag am Stielende. Klare Kanten, gut lesbare Silhouette.",
+      "tags": [
+        "weapon",
+        "poleaxe",
+        "halberd",
+        "low-poly",
+        "medieval-weapon"
+      ],
+      "tris": 2344,
+      "dims": [
+        0.651,
+        0.186,
+        2.0
+      ],
+      "created": "2026-12-16T08:47:13Z",
+      "method": "trellis",
+      "materials": [
+        "steel_head",
+        "ash_wood_shaft",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-poleaxe/model.glb",
+        "preview": "assets/low-poly-stylized-poleaxe/preview.webp",
+        "fbx": "assets/low-poly-stylized-poleaxe/model.fbx",
+        "concept": "assets/low-poly-stylized-poleaxe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 313508,
+        "model.fbx": 1012972
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine niedrigpolygonale Stangenwaffe mit Axtkopf, Spitze, langem Stiel und Ledergriff, die insgesamt erkennbar ist, aber bei Proportionen und Oberflächen deutlich von der Referenz abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-power-cell-charger",
+      "name": "Low-Poly Stylized Power Cell Charger",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Eine kompakte Ladestation für Energiezellen mit vier Schächten, Statusanzeigen, Lüftungsschlitzen und Tragegriff. Klare Hard-Surface-Formen im Low-Poly-Look.",
+      "tags": [
+        "sci-fi",
+        "charger",
+        "power-cell",
+        "hard-surface",
+        "low-poly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.354,
+        0.259,
+        0.6
+      ],
+      "created": "2026-12-16T08:43:25Z",
+      "method": "trellis",
+      "materials": [
+        "casing_plastic",
+        "glowing_leds",
+        "rubber_grip"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-power-cell-charger/model.glb",
+        "preview": "assets/low-poly-stylized-power-cell-charger/preview.webp",
+        "fbx": "assets/low-poly-stylized-power-cell-charger/model.fbx",
+        "concept": "assets/low-poly-stylized-power-cell-charger/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094580,
+        "model.fbx": 1615740
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler, kastenförmiger Sci-Fi-Koffer mit Tragegriff, dem aber die drei horizontalen Front-LEDs, die Oberlüftung und die Eckennieten fehlen; stattdessen zeigt die Front eine große dunkle Fläche mi",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-royal-crown",
       "name": "Cute Pastel Royal Crown",

@@ -1,0 +1,172 @@
+{
+  "id": "low-poly-stylized-poleaxe",
+  "name": "Low-Poly Stylized Poleaxe",
+  "category": "weapons",
+  "style": "low-poly stylized",
+  "description": "Eine zweihändige Hellebarde mit Axtblatt, Hammerkopf, Spitzendraufsatz, seitlichen Langetten und Metallbeschlag am Stielende. Klare Kanten, gut lesbare Silhouette.",
+  "tags": [
+    "weapon",
+    "poleaxe",
+    "halberd",
+    "low-poly",
+    "medieval-weapon"
+  ],
+  "size_m": [
+    0.25,
+    0.1,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "steel_head",
+      "color": "#999999",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches, clean metal, top-down view"
+    },
+    {
+      "name": "ash_wood_shaft",
+      "color": "#CFAE7D",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ash wood texture, straight grain, light color, top-down view"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#7B4B2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather texture, diamond stitching pattern, worn dark brown, top-down view"
+    }
+  ],
+  "created": "2026-12-16T08:47:13Z",
+  "method": "trellis",
+  "tris": 2344,
+  "verts": 1741,
+  "dims": [
+    0.651,
+    0.186,
+    2.0
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine niedrigpolygonale Stangenwaffe mit Axtkopf, Spitze, langem Stiel und Ledergriff, die insgesamt erkennbar ist, aber bei Proportionen und Oberflächen deutlich von der Referenz abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine stubbige, zu breit geratene Doppelaxt mit kurzen Klingen und fehlender langer Spitze, die nicht die diagonale Silhouette der Referenz trifft.",
+      "geometry_problems": [
+        "Kopf: Gesamtbreite reduzieren auf ca. 0.25 m, linke Klinge flach und dreieckig nach oben links ausrichten, rechte Klinge keilförmig und schmaler nach unten rechts formen, aktuell zu breit und symmetrisch.",
+        "Spitze: Oben verlängern zu einem langen spitzen vierseitigen Pyramiden-Aufsatz (ca. 0.15-0.2 m), aktuell zu kurz und stumpf.",
+        "Schaft: Verlängern auf Gesamtlänge 2.0 m und schlanker machen (Durchmesser reduzieren), aktuell zu kurz und zu dick, Verhältnis nicht 1:6.",
+        "Lederwicklung: In 3-4 gestufte Zylindersegmente unterteilen und Niete am unteren Ende hinzufügen, aktuell glatt und ohne Stufen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Low-Poly Axt mit Holzstiel und Lederwicklung, die jedoch den langen oberen Spike und die korrekte zweiseitige Kopfgeometrie der Referenz-Poleaxe vermissen lässt.",
+      "geometry_problems": [
+        "Stahlkopf: Füge oben einen langen, spitzen vierseitigen Pyramiden-Aufsatz hinzu (ca. 0.3 m hoch, senkrecht nach oben), wie in der Referenz.",
+        "Stahlkopf rechts: Ersetze die stumpfe Fläche durch eine breitere, keilförmige Axtklinge, die nach unten rechts zeigt (ca. 0.15 m lang).",
+        "Stielende: Ersetze die aktuelle Kappe durch einen kurzen, breiteren Metallzylinder (ca. 0.05 m hoch, 0.08 m Durchmesser) als Abschluss.",
+        "Lederwicklung unten: Füge kleine zylindrische Niete am unteren Ende der Lederwicklung hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine kurze, einhändige Stylized-Axt mit übergroßem Kopf und viel zu kurzem Schaft, ohne die lange diagonale Poleaxe-Silhouette der Referenz.",
+      "geometry_problems": [
+        "Schaft: Länge von geschätzten 0,4 m auf ca. 1,4 m erhöhen und diagonal ausrichten, damit Gesamtlänge ca. 2,0 m und Verhältnis 1:6 zur Referenz erreicht wird.",
+        "Kopf: Linke Klinge flacher und dreieckiger nach oben links formen, rechte Klinge keilförmiger nach unten rechts, statt aktuell symmetrischer geschwungener Klingen.",
+        "Kopfspitze: Längeren, spitzeren vierseitigen Pyramiden-Aufsatz oben am Kopf hinzufügen, aktuell zu kurz und stumpf."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 3,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine niedrigpolygonale Stangenwaffe mit Axtkopf, Spitze, langem Stiel und Ledergriff, die insgesamt erkennbar ist, aber bei Proportionen und Oberflächen deutlich von der Referenz abweicht.",
+      "geometry_problems": [
+        "Griffwicklung: In mehrere gestufte Zylindersegmente unterteilen, statt als durchgehende Wicklung mit Ringen (je Segment ca. 0.15 m lang).",
+        "Kopf-Schaft-Übergang: Einen kurzen zylindrischen Metallzapfen (ca. 0.03 m lang, 0.04 m Durchmesser) zwischen Stahlkopf und Holzschaft einfügen.",
+        "Stahlkopf: Die Axtklinge rechts ist zu massiv und zu breit; auf die Referenzproportionen reduzieren (ca. 0.05 m schmaler und flacher)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 313508,
+    "model.fbx": 1012972
+  }
+}
