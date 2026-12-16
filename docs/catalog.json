@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-16T05:47:49Z",
-  "count": 88,
+  "generated": "2026-12-16T05:59:53Z",
+  "count": 90,
   "categories": {
+    "tools": 9,
     "furniture": 9,
     "nature": 9,
+    "props": 8,
     "vehicles": 8,
     "containers": 8,
     "food": 8,
-    "tools": 8,
     "architecture": 8,
     "decoration": 7,
-    "props": 7,
     "sci-fi": 6,
     "weapons": 5,
     "characters-accessories": 5
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-runic-hammer",
+      "name": "Hand-Painted Fantasy Runic Hammer",
+      "category": "tools",
+      "style": "hand-painted fantasy",
+      "description": "Ein schwerer Schmiedehammer mit Runenverzierungen am Kopf und Lederwicklung am Stiel. Wirkt magisch und handwerklich zugleich.",
+      "tags": [
+        "fantasy",
+        "hammer",
+        "runic",
+        "magic",
+        "blacksmith"
+      ],
+      "tris": 3558,
+      "dims": [
+        1.751,
+        0.214,
+        0.95
+      ],
+      "created": "2026-12-16T05:59:09Z",
+      "method": "trellis",
+      "materials": [
+        "dark_wood_handle",
+        "runic_steel",
+        "leather_wrap"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-runic-hammer/model.glb",
+        "preview": "assets/hand-painted-fantasy-runic-hammer/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-runic-hammer/model.fbx",
+        "concept": "assets/hand-painted-fantasy-runic-hammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 464560,
+        "model.fbx": 1517164
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein blockiger Fantasy-Hammer mit gelben Runen, aber die Lederbänder und der Metallkragen sind fälschlich gelb statt braun/grau, und der Griff wirkt im Verhältnis zum Kopf zu lang und nicht konisch.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-weapon-rack",
+      "name": "Medieval Weapon Rack",
+      "category": "props",
+      "style": "medieval",
+      "description": "Ein stabiler Holzständer mit Eisenbeschlägen zur Aufbewahrung von Schwertern, Äxten und Speeren. Geeignet für Burghöfe oder Waffenkammern.",
+      "tags": [
+        "medieval",
+        "storage",
+        "weaponry",
+        "castle"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.642,
+        1.629,
+        2.1
+      ],
+      "created": "2026-12-16T05:58:13Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-weapon-rack/model.glb",
+        "preview": "assets/medieval-weapon-rack/preview.webp",
+        "fbx": "assets/medieval-weapon-rack/model.fbx",
+        "concept": "assets/medieval-weapon-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1148980,
+        "model.fbx": 2018348
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rechteckiges Holz-Waffenregal mit vertikalen Stäben und Waffen, das jedoch die charakteristischen schrägen A-Frame-Stützen, breiten Fußplatten und diagonalen Streben der Referenz nicht aufweist.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-writing-desk",
       "name": "Medieval Writing Desk",
@@ -2338,60 +2448,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -2443,6 +2499,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

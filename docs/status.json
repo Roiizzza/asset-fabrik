@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T05:47:49Z",
-  "pending": 16,
+  "updated": "2026-12-16T05:59:53Z",
+  "pending": 26,
   "failed": 39,
-  "today": 58,
+  "today": 60,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 58,
-    "trixie": 58,
-    "vera": 256,
-    "ida": 16
+    "flo": 60,
+    "trixie": 60,
+    "vera": 265,
+    "ida": 26
   },
-  "total": 88,
+  "total": 90,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-runic-hammer",
+      "name": "Hand-Painted Fantasy Runic Hammer",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T05:59:09Z"
+    },
+    {
+      "id": "medieval-weapon-rack",
+      "name": "Medieval Weapon Rack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:58:13Z"
+    },
     {
       "id": "medieval-writing-desk",
       "name": "Medieval Writing Desk",
@@ -57,20 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T05:33:22Z"
-    },
-    {
-      "id": "cartoon-chunky-flatbed-truck",
-      "name": "Cartoon Chunky Flatbed Truck",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T05:28:31Z"
-    },
-    {
-      "id": "medieval-armoire",
-      "name": "Medieval Armoire",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:23:23Z"
     }
   ]
 }

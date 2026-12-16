@@ -1,0 +1,187 @@
+{
+  "id": "medieval-weapon-rack",
+  "name": "Medieval Weapon Rack",
+  "category": "props",
+  "style": "medieval",
+  "description": "Ein stabiler Holzständer mit Eisenbeschlägen zur Aufbewahrung von Schwertern, Äxten und Speeren. Geeignet für Burghöfe oder Waffenkammern.",
+  "tags": [
+    "medieval",
+    "storage",
+    "weaponry",
+    "castle"
+  ],
+  "size_m": [
+    1.5,
+    0.45,
+    2.1
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#9C836B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood planks texture, visible grain and knots, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#5A5A5A",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, subtle hammer marks and rust spots, top-down view"
+    }
+  ],
+  "created": "2026-12-16T05:58:13Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9078,
+  "dims": [
+    2.642,
+    1.629,
+    2.1
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rechteckiges Holz-Waffenregal mit vertikalen Stäben und Waffen, das jedoch die charakteristischen schrägen A-Frame-Stützen, breiten Fußplatten und diagonalen Streben der Referenz nicht aufweist.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein leeres hölzernes Waffenregal-Gestell ohne die in der Referenz gezeigten Waffen und mit vereinfachten Eisenbeschlägen.",
+      "geometry_problems": [
+        "Füge die fehlenden mittelalterlichen Waffen (Axt, Schwerter, Speer) an den in der Referenz gezeigten Positionen ins Gestell ein.",
+        "Füge Eisenringe an den vier Außenecken des Holzgestells hinzu.",
+        "Füge sichtbare Niete und Eisenbänder an den Verbindungen von Querbalken und Pfosten hinzu.",
+        "Verjünge das Gestell leicht nach oben durch stärkere schräge Standfüße, um die Referenz-Proportionen von Breite:Höhe ca. 1.5:1.2 zu treffen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkles hölzernes Gestell mit Eisenbeschlägen, das kein A-Frame-Waffenregal ist und keinerlei Waffen enthält.",
+      "geometry_problems": [
+        "Seitliche Stützen müssen schräg nach außen (A-Frame) mit breiten Fußplatten stehen, aktuell fast vertikal und ohne ausreichende Standbreite.",
+        "Fehlende Waffen (Axt, Schwerter, Speer) müssen in die Halterungen eingefügt werden, wie in der Referenz positioniert.",
+        "Diagonale Streben in den seitlichen Rahmen fehlen und müssen zwischen den Pfosten hinzugefügt werden.",
+        "Gesamtmaße anpassen: Höhe auf 2.1 m und Breite auf 1.5 m, aktuell zu niedrig und zu breit im Verhältnis."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rechteckiges Holz-Waffenregal mit vertikalen Stäben und Waffen, das jedoch die charakteristischen schrägen A-Frame-Stützen, breiten Fußplatten und diagonalen Streben der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Seitliche Stützen: Die A-Frame-Stützen mit nach außen schrägen Pfosten und breiten Fußplatten fehlen; stattdessen bilden die Pfosten einen senkrechten rechteckigen Rahmen. Ersetzen Sie den seitlichen Rahmen durch ein A-Frame mit schrägen Außenpfosten und breiten Fußplatten (ca. 0,2 m breit), sodass ",
+        "Diagonale Streben: Fehlen in den seitlichen Rahmen. Fügen Sie in beiden Seitenrahmen diagonale Holzstreben zwischen oberem und unterem Querbalken hinzu.",
+        "Eisenringe und Bänder: Fehlen an den Außenecken und Holzverbindungen. Fügen Sie Eisenringe an den vier Außenecken sowie Nietbänder an den Verbindungen von Querbalken und Pfosten hinzu.",
+        "Waffen: Die Waffen im Gestell stimmen nicht mit der Referenz überein (z. B. Axt oben statt Speer hinten-links senkrecht). Passen Sie die Waffenarten und -positionen an die Referenz an (Speer hinten-links senkrecht, Säbel rechts senkrecht, Schwerter mit korrekten Griffen und Pariern)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein leerer, hoch-schmaler Holzrahmen ohne Waffen, der nicht wie ein mittelalterliches Waffenregal erkennbar ist.",
+      "geometry_problems": [
+        "Füge alle fehlenden Waffen hinzu (Äxte, Schwerter, Speere) an den Positionen der Referenz.",
+        "Ändere die seitlichen Stützen zu schrägen A-Frame-Stützen mit breiten Fußplatten, die ca. 0.3 m nach außen stehen.",
+        "Passe die Proportionen an: breiter und niedriger, Breite ca. 1.5 m, Höhe ca. 2.1 m, Referenz ist breiter als hoch.",
+        "Füge diagonale Streben in den Seitenrahmen hinzu und entferne die zusätzlichen waagerechten Latten in der Mitte."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkles, massives Holzgatter ohne Waffen, das eher einem Käfig als einem offenen mittelalterlichen Waffenregal ähnelt.",
+      "geometry_problems": [
+        "Waffen fehlen komplett: Platziere Axt, Schwerter und Speer in den Halterungen, wie in der Referenz gezeigt.",
+        "Zu massiv und geschlossen: Öffne die seitlichen Rahmen und entferne geschlossene Füllungen, sodass Querbalken und diagonale Streben sichtbar sind.",
+        "Gesamtmaße anpassen: Setze Breite auf 1.5 m, Tiefe auf 0.45 m und Höhe auf 2.1 m gemäß Referenz.",
+        "Standfüße anpassen: Mache die Standfüße schräger nach außen und breitere Fußplatten, wie in der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1148980,
+    "model.fbx": 2018348
+  }
+}
