@@ -45,7 +45,7 @@
   "trellis_prompt": "sci-fi hard surface portable shield generator tripod with emitter dish",
   "build_notes": "Construct three leg assemblies from tapered boxes with cylinder feet. Connect legs to a central base plate cylinder. Build center column cylinder. Top with a cone emitter dish and a torus rim. Attach three tall capacitor cylinders radially around column. Add a box control unit on column side. Create cooling fins from thin boxes on capacitors. Place cylinder antennas on top. Add small box status lights.",
   "created": "2026-12-16T16:44:13Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -43,6 +43,7 @@
   "trellis_prompt": "low poly sci-fi ammo energy cell magazine box metal",
   "build_notes": "Outer shell is a box with chamfered corners (beveled box). Inner divider walls are thin boxes creating a 3x4 grid. Twelve cell slots are cylinders passing through dividers. A locking latch is a box with a curved tongue (torus segment) on the side. A carry handle is a large torus on top. Data port is a recessed cylinder on the front. Status display is a thin box on the side. Vent grilles are boxes with extruded slit patterns on the rear. Corner guards are quarter-cylinders on vertical edges.",
   "created": "2026-12-16T17:16:07Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
