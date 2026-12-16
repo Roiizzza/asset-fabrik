@@ -44,6 +44,6 @@
   "trellis_prompt": "retro arcade chunky railgun with neon cyan glowing accents",
   "build_notes": "Build the main receiver from a large box and attach a long square barrel using a stretched box. Add a boxy stock at rear and a pistol grip from a vertical box. Form trigger guard from a torus and add a top sight box. Place cooling fin boxes along barrel sides, insert a cylindrical power cell near rear, and add a conical muzzle brake at barrel end.",
   "created": "2026-12-16T05:49:38Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
