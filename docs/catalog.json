@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T00:48:01Z",
-  "count": 114,
+  "generated": "2026-12-16T00:48:22Z",
+  "count": 115,
   "categories": {
-    "furniture": 10,
+    "furniture": 11,
     "tools": 10,
     "vehicles": 10,
     "food": 10,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-high-score-pedestal",
+      "name": "Retro Arcade High Score Pedestal",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Ein futuristisches Sockel-Display mit Neon-Rand, Bildschirmrahmen und Bedienfeld im 80er-Jahre-Arcade-Stil.",
+      "tags": [
+        "arcade",
+        "pedestal",
+        "neon",
+        "display",
+        "retro"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.457,
+        0.499,
+        1.2
+      ],
+      "created": "2026-12-16T00:48:05Z",
+      "method": "trellis",
+      "materials": [
+        "dark_plastic",
+        "neon_pink",
+        "chrome_trim"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-high-score-pedestal/model.glb",
+        "preview": "assets/retro-arcade-high-score-pedestal/preview.webp",
+        "fbx": "assets/retro-arcade-high-score-pedestal/model.fbx",
+        "concept": "assets/retro-arcade-high-score-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1105748,
+        "model.fbx": 1690332
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher Arcade-Automat mit gebogener Kopfpartie und Neon-Akzenten, dem jedoch der Lüfterausschnitt, getrennte Dual-Monitore, Münzschlitze und Chrom-Eckenschutz fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-bar-stool",
       "name": "Retro Arcade Bar Stool",

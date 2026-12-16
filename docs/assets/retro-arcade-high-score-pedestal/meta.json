@@ -1,0 +1,195 @@
+{
+  "id": "retro-arcade-high-score-pedestal",
+  "name": "Retro Arcade High Score Pedestal",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein futuristisches Sockel-Display mit Neon-Rand, Bildschirmrahmen und Bedienfeld im 80er-Jahre-Arcade-Stil.",
+  "tags": [
+    "arcade",
+    "pedestal",
+    "neon",
+    "display",
+    "retro"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#222222",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark ABS plastic texture, subtle injection molding marks"
+    },
+    {
+      "name": "neon_pink",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon tube texture, hot pink, emissive"
+    },
+    {
+      "name": "chrome_trim",
+      "color": "#c0c0c0",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome texture, mirror finish"
+    }
+  ],
+  "created": "2026-12-16T00:48:05Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 6890,
+  "dims": [
+    0.457,
+    0.499,
+    1.2
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher Arcade-Automat mit gebogener Kopfpartie und Neon-Akzenten, dem jedoch der Lüfterausschnitt, getrennte Dual-Monitore, Münzschlitze und Chrom-Eckenschutz fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grün-oranges Arcade-Gehäuse mit tropischem Blattmuster statt des geplanten dunkelgrauen Neon-Chrom-Pedestals.",
+      "geometry_problems": [
+        "Obergehäuse: Abgerundete Oberkante fehlt, stattdessen eckiger Überhang; Kanten abrufen, Radius ca. 0.05 m.",
+        "Frontseite: Fehlende Bedienfeld-Details wie Joystick, Tasten, Münzschlitze und Schlüsselloch; entsprechend der Referenz hinzufügen.",
+        "Seitenwand links: Blattmuster entfernen und rechteckigen Lüfterausschnitt einfügen, ca. 0.2 m hoch und 0.1 m breit.",
+        "Rückseite: Leere Rückwand ohne Details; schließen und an Referenz anpassen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Arcade-Automat mit gebogener Kopfpartie und Neon-Akzenten, dem jedoch der Lüfterausschnitt, getrennte Dual-Monitore, Münzschlitze und Chrom-Eckenschutz fehlen.",
+      "geometry_problems": [
+        "Seitenwand links: Rechteckigen Lüfterausschnitt der Referenz hinzufügen, ca. 0.15 m hoch und 0.08 m breit, mittig auf der linken Seite.",
+        "Obergehäuse: Einzelnen großen Bildschirm in zwei getrennte rechteckige Dual-Monitore aufteilen, getrennt durch schmalen Rahmen.",
+        "Frontseite rechts: Vertikal angeordnete Münzschlitze, Tasten und Schlüsselloch unter dem Bedienfeld hinzufügen, ca. 0.05 m voneinander entfernt.",
+        "Kanten: Neonrosa Umrandung an Oberkante und Bodenrand durch polierten Chrom-Eckenschutz ersetzen, ca. 0.02 m breit."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schwarzer Arcade-Automat mit gelben Akzenten, der grob die Form eines Retro-Automaten hat, aber weder die richtigen Proportionen noch die charakteristischen Details oder Farben aufweist.",
+      "geometry_problems": [
+        "Obergehäuse: Nach oben hin schmaler machen (ca. 20 % weniger Breite an der Oberkante) und obere Kante sanft abrunden, um die verjüngte Silhouette der Referenz zu treffen.",
+        "Bedienfeld: Auf der schrägen Fläche Erhebungen für Joystick und Tasten hinzufügen (ca. 0.05 m hoch), da aktuell glatt und leer.",
+        "Frontseite rechts: Vertikal Münzschlitz, Tasten und Schlüsselloch als Vertiefungen hinzufügen, da diese komplett fehlen.",
+        "Seitenwand links: Einen rechteckigen Lüfterausschnitt (ca. 0.15 x 0.25 m) in die linke Seitenwand fräsen, da aktuell glatt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blockiger, schwarzer Arcade-Automat ohne abgerundete Oberkante, ohne Neonbeleuchtung und ohne die meisten charakteristischen Frontdetails wie Münzschlitze oder Lüfter.",
+      "geometry_problems": [
+        "Obergehäuse: Oberkante abrunden (Radius ca. 0.05 m), um die verjüngte, gebogene Kopfpartie der Referenz zu erzeugen.",
+        "Frontseite rechts: Drei vertikal angeordnete Elemente (Münzschlitz, Tasten, Schlüsselloch) im unteren rechten Bereich hinzufügen, jeweils ca. 0.02 m breit.",
+        "Seitenwand links: Rechteckigen Lüfterausschnitt (ca. 0.15 x 0.1 m) in die linke Seitenwand einfügen statt der aktuellen Streifenmuster.",
+        "Bildschirmrand und Bodenrand: Neonrosa emissive Leisten (Breite ca. 0.02 m) entlang des Bildschirmrahmens und der Unterkante hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kastenförmiger Arcade-Automat ohne abgerundete Oberkante, Neonbeleuchtung oder korrekte Bedienelemente, mit einem unerwarteten Flammenrelief an der Seite.",
+      "geometry_problems": [
+        "Obergehäuse: Die Oberkante ist nicht abgerundet und das Gehäuse verjüngt sich nicht nach oben; die Kante ist flach und rechteckig statt gebogen, ca. 0.1 m zu breit am oberen Rand.",
+        "Seitenwand links: Der rechteckige Lüfterausschnitt fehlt; stattdessen ist ein erhabenes Flammen-/Wellenrelief modelliert, das entfernt werden muss.",
+        "Bedienfeld: Joystick und Tasten fehlen komplett; die schräge Fläche ist glatt und ohne erkennbare Bedienelemente.",
+        "Frontseite rechts: Münzschlitze, Tasten und Schlüsselloch fehlen oder sind nicht als solche erkennbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1105748,
+    "model.fbx": 1690332
+  }
+}

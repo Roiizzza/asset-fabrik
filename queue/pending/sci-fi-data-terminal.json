@@ -40,6 +40,6 @@
   "trellis_prompt": "low-poly sci-fi data terminal with screen and antenna",
   "build_notes": "Start with a rectangular box for the main chassis (0.6x0.3x0.9 m). Attach a thinner box on the front for the screen panel. Add a flat box on the lower front for the keyboard. Place a vertical cylinder on top for the antenna. Add four thin box vents on the sides. Include two side panel boxes flanking the chassis. Finish with a cylindrical cable conduit at the rear.",
   "created": "2026-12-16T00:13:24Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
