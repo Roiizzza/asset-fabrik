@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T16:50:47Z",
-  "pending": 29,
-  "failed": 83,
+  "updated": "2026-12-16T16:56:55Z",
+  "pending": 28,
+  "failed": 84,
   "today": 120,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 2
   },
   "ai_today": {
     "flo": 120,
     "trixie": 120,
     "vera": 538,
-    "ida": 29
+    "ida": 28
   },
   "themes": [
     {
@@ -20,7 +20,7 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 30,
-      "pending": 7
+      "pending": 6
     },
     {
       "slot": "B",
