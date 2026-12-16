@@ -1,0 +1,46 @@
+{
+  "id": "medieval-standing-stone",
+  "name": "Medieval Standing Stone",
+  "category": "nature",
+  "style": "medieval",
+  "description": "A tall weathered standing stone with carved runes and moss patches, typical of ancient ritual sites.",
+  "tags": [
+    "nature",
+    "standing-stone",
+    "medieval"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.4,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#7a7a7a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered stone texture, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#3a5a2a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable moss texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#ffd700",
+      "roughness": 0.5,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable gold pigment texture, top-down"
+    }
+  ],
+  "image_prompt": "medieval standing stone with runes and moss, isolated, overcast lighting",
+  "trellis_prompt": "medieval standing stone with carved runes and moss patches",
+  "build_notes": "Start with a tall rectangular box for the stone shaft. Add a broader box at the base for the foundation. Place a pyramid on top as a capstone. Attach four thin boxes vertically as carved rune grooves. Scatter small flattened spheres on the surface for moss patches. Add a thin torus around the middle as a decorative band. Include a small box at the front for an offering ledge.",
+  "created": "2026-12-16T09:13:00Z",
+  "attempts": 0
+}

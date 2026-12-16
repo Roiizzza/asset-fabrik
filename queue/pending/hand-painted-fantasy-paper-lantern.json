@@ -1,0 +1,46 @@
+{
+  "id": "hand-painted-fantasy-paper-lantern",
+  "name": "Hand-Painted Fantasy Paper Lantern",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "A decorative paper lantern with a wooden frame and glowing interior, suited for fantasy taverns.",
+  "tags": [
+    "lantern",
+    "fantasy",
+    "decoration"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood grain texture, top-down"
+    },
+    {
+      "name": "paper_shade",
+      "color": "#f5e6c8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rice paper texture, top-down"
+    },
+    {
+      "name": "metal_band",
+      "color": "#b87333",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged brass texture, top-down"
+    }
+  ],
+  "image_prompt": "hand-painted fantasy paper lantern, isolated on neutral background, stylized, vibrant colors",
+  "trellis_prompt": "hand-painted fantasy paper lantern with wooden frame and glowing paper",
+  "build_notes": "Create a central vertical cylinder for the lantern core. Add top and bottom torus rings for the metal bands. Attach four vertical box struts connecting the rings. Build a hexagonal frame from six thin boxes around the core. Place a scaled sphere inside for the light source. Add a small cone on top as a decorative finial.",
+  "created": "2026-12-16T09:13:00Z",
+  "attempts": 0
+}
