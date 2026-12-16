@@ -1,0 +1,193 @@
+{
+  "id": "post-apocalyptic-scrap-motorcycle",
+  "name": "Post-Apocalyptic Scrap Motorcycle",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+  "tags": [
+    "motorcycle",
+    "scrap",
+    "postapoc"
+  ],
+  "size_m": [
+    2.2,
+    0.9,
+    1.3
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#7A3B1A",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted iron texture, top-down"
+    },
+    {
+      "name": "scratched_paint",
+      "color": "#2B2B2B",
+      "roughness": 0.7,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable scratched brown paint texture, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1A1A1A",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tire tread rubber texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:03:28Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 11725,
+  "dims": [
+    0.827,
+    2.329,
+    1.3
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob modelliertes Motorrad mit erkennbaren Hauptteilen, aber zu hohem Lenker, zu kleinen Rädern und fehlenden Oberflächendetails wie Rost und Dellen.",
+      "geometry_problems": [
+        "Lenker: Um ca. 0.25 m absenken und Griffe schmaler ausführen, um das niedrige Schrott-Profil der Referenz zu treffen.",
+        "Tank: Form unregelmäßiger mit Dellen gestalten und Höhe um ca. 0.1 m reduzieren, statt aktuell zu rund und glatt.",
+        "Beide Räder: Durchmesser um ca. 0.15 m erhöhen und Breite an Referenz anpassen, aktuell zu klein und schmal.",
+        "Motor: Kühlrippen deutlicher herausarbeiten, ca. 0.02 m tief, damit der Motorblock nicht glatt wirkt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein erkennbares Schrott-Motorrad, das jedoch kompakter und höher als die Referenz wirkt, mit fehlenden Details wie Motorrippen und Reifenprofil.",
+      "geometry_problems": [
+        "Rahmen: Verlängere den Radstand um ca. 0.4 m nach hinten, um das langgestreckte Profil der Referenz (Länge:Höhe ca. 4:1) zu erreichen.",
+        "Tank: Flache den Tank um ca. 0.15 m und verlängere ihn um ca. 0.25 m, damit er flacher und länger wie in der Referenz wirkt.",
+        "Federbein: Füge hinten links ein spiralförmiges Federbein hinzu, das zwischen Rahmen und Schwinge verbindet.",
+        "Motor: Füge am Motorblock unten Mitte Kühlrippen hinzu, die etwa 0.05 m tief aus dem Block treten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein erkennbares Schrott-Motorrad, das jedoch kompakter und höher als die Referenz wirkt und der charakteristischen langgestreckten Silhouette sowie vieler Oberflächendetails fehlt.",
+      "geometry_problems": [
+        "Tank: Von kastenförmig zu gerundetem, verbeultem Behälter umformen, Breite ca. 0.3 m, Höhe ca. 0.25 m, an Sitzhöhe anpassen.",
+        "Rahmen/Radstand: Motorrad um ca. 0.4 m verlängern, um langgestrecktes Profil mit Länge:Höhe ca. 4:1 zu erreichen.",
+        "Sitz: Sitzfläche flacher und schmaler gestalten, um ca. 0.05 m absenken, damit unter Tank integriert wirkt.",
+        "Kotflügel vorne: Als flaches Schrottstück über dem Vorderrad positionieren, aktuell kaum als separates Teil erkennbar."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob modelliertes Motorrad mit erkennbaren Hauptteilen, aber zu sauber, zu kompakt und mit falsch blauem Tank statt rostigem Schrottlook.",
+      "geometry_problems": [
+        "Tank: Zu glatt und rund, sollte verbeulter Schrotttank sein, ca. 0.5 m lang, 0.2 m hoch, Mitte oben.",
+        "Radstand: Zu kurz, Referenz hat langen Radstand, sollte um ca. 0.4 m verlängert werden.",
+        "Sitz: Zu hoch und gepolstert, sollte flache schmale Platte sein, ca. 0.4 m lang, 0.05 m hoch, hinten Mitte.",
+        "Motor: Zu glatt, sollte kastenförmig mit Kühlrippen sein, ca. 0.4 x 0.3 x 0.3 m, unten Mitte."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Rahmen: Den Radstand um etwa 0.3 m verlängern und den Rahmen tiefer legen, um das langgestreckte, tiefe Profil (Länge:Höhe ca. 4:1) der Referenz zu erreichen.",
+        "Tank: Den zu eckigen Tank durch einen gerundeten, verbeulten Behälter oben Mitte ersetzen, wie in der Referenz.",
+        "Federbein: Das spiralförmige Federbein hinten links fehlt; ein spiralförmiges Federbein an der Hinterradschwinge hinzufügen.",
+        "Kotflügel: Flache Schrott-Kotflügel über Vorder- und Hinterrad fehlen; einfache flache Kotflügel über den Rädern hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1144844,
+    "model.fbx": 2066636
+  }
+}

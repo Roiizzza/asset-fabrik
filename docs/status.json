@@ -1,25 +1,32 @@
 {
-  "updated": "2026-12-16T02:03:49Z",
-  "pending": 12,
-  "failed": 24,
-  "today": 14,
+  "updated": "2026-12-16T02:09:34Z",
+  "pending": 10,
+  "failed": 25,
+  "today": 15,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 14,
-    "trixie": 14,
-    "vera": 61,
-    "ida": 12
+    "flo": 15,
+    "trixie": 15,
+    "vera": 66,
+    "ida": 10
   },
-  "total": 124,
+  "total": 45,
   "recent": [
     {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:03:28Z"
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "score": 6,
       "method": "trellis",
       "created": "2026-12-16T02:03:28Z"
     },
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T00:59:30Z"
-    },
-    {
-      "id": "sci-fi-landing-pad",
-      "name": "Sci-Fi Landing Pad",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:57:39Z"
     }
   ]
 }

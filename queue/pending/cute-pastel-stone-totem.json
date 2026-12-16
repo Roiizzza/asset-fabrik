@@ -42,5 +42,6 @@
   "trellis_prompt": "cute pastel stone totem with moss and gold accents",
   "build_notes": "Start with a wide flat box as the base. Stack four decreasing cubes centered on top. Add a slender cylinder as a decorative ring around each cube joint. Place a small sphere on each ring. Top the stack with a cone. Attach four thin torus rings around the middle cubes. Add a small box plaque on the front face.",
   "created": "2026-12-16T01:46:00Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
