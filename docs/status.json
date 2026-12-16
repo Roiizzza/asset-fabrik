@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T04:33:04Z",
-  "pending": 17,
+  "updated": "2026-12-16T04:33:46Z",
+  "pending": 15,
   "failed": 35,
-  "today": 38,
+  "today": 40,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 38,
-    "trixie": 38,
-    "vera": 161,
-    "ida": 17
+    "flo": 40,
+    "trixie": 40,
+    "vera": 171,
+    "ida": 15
   },
-  "total": 68,
+  "total": 70,
   "recent": [
+    {
+      "id": "cartoon-chunky-watchtower",
+      "name": "Cartoon Chunky Watchtower",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:33:15Z"
+    },
     {
       "id": "post-apocalyptic-metal-footlocker",
       "name": "Post-Apocalyptic Metal Footlocker",
@@ -29,6 +36,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:32:43Z"
+    },
+    {
+      "id": "cartoon-chunky-ice-cream-sundae",
+      "name": "Cartoon Chunky Ice Cream Sundae",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T04:31:34Z"
     },
     {
       "id": "retro-arcade-laser-pistol",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:09:37Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-plasma-conduit",
-      "name": "Sci-Fi Hard Surface Plasma Conduit",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:54:56Z"
-    },
-    {
-      "id": "low-poly-stylized-basalt-column-cluster",
-      "name": "Low-Poly Stylized Basalt Column Cluster",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:54:11Z"
     }
   ]
 }

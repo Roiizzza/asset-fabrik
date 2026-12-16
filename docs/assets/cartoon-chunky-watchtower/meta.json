@@ -1,0 +1,194 @@
+{
+  "id": "cartoon-chunky-watchtower",
+  "name": "Cartoon Chunky Watchtower",
+  "category": "architecture",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, freundlicher Wachturm mit Plattform, Zinnen, Leiter, Fahne und Fenstern, gebaut aus dicken Holzbohlen und Schindeldach.",
+  "tags": [
+    "architecture",
+    "tower",
+    "defense",
+    "cartoon",
+    "fantasy"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    7.0
+  ],
+  "materials": [
+    {
+      "name": "wood_plank",
+      "color": "#C19A6B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wooden planks texture, thick grain, warm brown, hand-painted feel"
+    },
+    {
+      "name": "roof_shingle",
+      "color": "#C62828",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon roof shingles texture, overlapping red tiles, simplified"
+    },
+    {
+      "name": "metal_band",
+      "color": "#5D4037",
+      "roughness": 0.5,
+      "metallic": 0.8
+    }
+  ],
+  "created": "2026-12-16T04:33:15Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10678,
+  "dims": [
+    3.07,
+    2.917,
+    7.0
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher Wachturm in Holzoptik, dem jedoch die Flagge, die Stange, die Metallbänder und die Fensterläden fehlen und dessen Dach grau statt rot ist.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkles, offenes Holzgerüst ohne Dach, Turmkörper, Leiter oder Flagge, das nicht an den kompakten Cartoon-Wachturm erinnert.",
+      "geometry_problems": [
+        "Dach: Setze ein spitzes Pyramidendach aus roten Schindeln auf den zentrierten Turmkörper (Referenzhöhe ca. 1,5 m).",
+        "Turmkörper: Ersetze die offenen Diagonalstreben durch einen massiven, zentrierten Holzquader auf der Plattform (ca. 1,5 m x 1,5 m x 2,5 m).",
+        "Plattform: Ersetze das offene Gerüst durch eine geschlossene Holzplattform mit umlaufenden rechteckigen Zinnen.",
+        "Leiter: Füge eine lehnende Leiter an der linken Vorderkante der Plattform hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schlanker Holz-Gerüstturm mit Pyramidendach, dem die klobigen Stützen, Zinnen, Leiter, Flagge und Fensterläden der Referenz fehlen.",
+      "geometry_problems": [
+        "Stützen: Ersetze das dünne Kreuzstreben-Gerüst an den vier Ecken durch dicke, massive Zylinder auf quadratischen Fußplatten (Durchmesser ca. 0.4 m, klobig wie Referenz).",
+        "Plattform: Ersetze das einfache Geländer durch umlaufende rechteckige Zinnen als klobige Brüstungsmauer mit Lücken.",
+        "Turmkörper: Füge den geschlossenen Quader mit zwei Fensterläden (Vorder- und Seitenwand) und Scharnieren hinzu, statt nur eines offenen Aufsatzes.",
+        "Zusatzteile: Füge die lehnende Leiter an der linken Vorderkante und die Flaggenstange mit Flagge und Kugel hinten links hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein mehrstöckiger hölzerner Wachturm mit mehreren überstehenden Dächern und Turmöffnungen, der nicht der kompakten Referenzsilhouette entspricht.",
+      "geometry_problems": [
+        "Dach: Entferne die mehrstöckigen Dächer und setze ein einzelnes spitzes Pyramidendach (ca. 1.0 m hoch) auf den zentrierten Turmkörper.",
+        "Unterbau: Ersetze die massive untere Konstruktion durch vier dicke Zylinder-Stützen (ca. 0.4 m Durchmesser) auf quadratischen Fußplatten, die eine Plattform tragen.",
+        "Zinnen: Füge umlaufende rechteckige Zinnen auf der Plattformkante hinzu, statt Öffnungen im Turmkörper.",
+        "Leiter und Flagge: Platziere die Leiter lehnend an der linken Vorderkante der Plattform und setze die Flaggenstange hinten links mit einer Kugel auf der Spitze."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schlankes, hohes Holzgerüst mit gekreuzten Stützen und spitzem Dach, das nicht den klobigen Wachturm der Referenz wiedergibt.",
+      "geometry_problems": [
+        "Stützen: Die vier unteren Stützen sind schräg gestellt und kreuzförmig verbaut statt als vier dicke vertikale Zylinder auf quadratischen Fußplatten; sie sollen senkrecht stehen und ca. 0,5 m Durchmesser haben.",
+        "Plattform: Es fehlt eine geschlossene quadratische Plattform mit umlaufenden rechteckigen Zinnen auf den Stützen; aktuell ist nur ein offenes Gerüst sichtbar.",
+        "Turmkörper: Der zentrierte quaderförmige Turmkörper zwischen Plattform und Dach fehlt; ein massiver Holzquader muss eingefügt werden.",
+        "Anbauteile: Leiter an linker Vorderkante, Flaggenstange mit Kugel und Flagge hinten links sowie Fensterläden fehlen komplett und müssen gemäß Referenz angebracht werden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Wachturm in Holzoptik, dem jedoch die Flagge, die Stange, die Metallbänder und die Fensterläden fehlen und dessen Dach grau statt rot ist.",
+      "geometry_problems": [
+        "Flaggenstange hinten links hinzufügen: Zylinder 0.12m Durchmesser, 2.2m hoch, mit Kugel (0.15m) oben und blauem Flaggentuch.",
+        "Metallbänder an den vier Plattform-Ecken und Stützenansätzen hinzufügen: flache Streifen 0.15m breit, dunkelbraun.",
+        "Fensterläden an Vorder- und Seitenwand hinzufügen: rechteckige Platten 0.3m breit x 0.6m hoch mit sichtbaren Scharnieren.",
+        "Stützen vergrößern: Durchmesser von ca. 0.2m auf 0.5m erhöhen, um klobigen Cartoon-Look zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1153144,
+    "model.fbx": 2021452
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "cartoon-chunky-ice-cream-sundae",
+  "name": "Cartoon Chunky Ice Cream Sundae",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensioniertes, stilisiertes Eisbecher-Dessert mit drei Kugeln, Sahnehaube, Kirsche, Waffelrolle und Schokosoße in knalligen Farben.",
+  "tags": [
+    "food",
+    "dessert",
+    "icecream",
+    "cartoon",
+    "stylized"
+  ],
+  "size_m": [
+    0.22,
+    0.22,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "ceramic",
+      "color": "#E6C288",
+      "roughness": 0.2,
+      "metallic": 0
+    },
+    {
+      "name": "icecream",
+      "color": "#FF69B4",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "toppings",
+      "color": "#FF0000",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable chocolate sauce drizzle texture, glossy brown"
+    }
+  ],
+  "created": "2026-12-16T04:31:34Z",
+  "method": "trellis",
+  "tris": 8078,
+  "verts": 5339,
+  "dims": [
+    0.19,
+    0.193,
+    0.35
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein schlanker Eisbecher mit zwei Kugeln, Sahne und Kirsche, der der Referenz grob ähnelt, aber in Proportionen und Teilen abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein roter Becher mit weißer Sahnehaube, ohne Eiskugeln, Kirsche, Waffelrolle oder Schokosoße.",
+      "geometry_problems": [
+        "Behaelter: Roter Zylinder durch umgekehrten Kegelstumpf aus hellbraunem Waffelmaterial mit Gitter ersetzen, Breite ca. 0.22 m, Hoehe ca. 0.15 m.",
+        "Eiskugeln: Zwei fehlende Spheren (rosa und dunkelbraun) zwischen Behälter und Sahne einfügen, Durchmesser je ca. 0.12 m.",
+        "Kirsche: Rote Kugel mit braunem Stiel oben auf der Sahne hinzufügen, Kugel ca. 0.04 m, Stiel ca. 0.03 m.",
+        "Waffelstiel: Schräg stehendes rechteckiges Prisma mit Waffelgitter rechts hinzufügen, Masse ca. 0.02 x 0.02 x 0.10 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein rosa Becher mit einer braunen Kugel und flacher weißer Sahne, ohne Waffelstruktur, zweite Kugel, Kirsche, Waffelrolle oder Streusel.",
+      "geometry_problems": [
+        "Behälter: Umformen von zylindrischem rosa Becher zu umgekehrtem Kegelstumpf mit Waffelgitter, Breite ca. 0.22 m, Höhe ca. 0.18 m, Position unten zentriert.",
+        "Eiskugeln: Fehlende zweite große rosa Sphäre links neben der bestehenden braunen Kugel hinzufügen, Durchmesser ca. 0.12 m, beide auf Behälterrand platziert.",
+        "Sahne: Weiße Haube zu geschwungener mehrlobiger Form vergrößern, Höhe ca. 0.08 m über den Kugeln, Breite ca. 0.20 m.",
+        "Kirsche: Fehlende rote Kugel mit braunem Stiel oben auf der Sahne platzieren, Kugel-Durchmesser ca. 0.03 m, Stiel-Länge ca. 0.04 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flacher, gestapelter Kuchen-ähnlicher Stapel auf einem Teller mit Kirsche, kein erkennbarer Eisbecher mit Waffelbecher und Kugeln.",
+      "geometry_problems": [
+        "Behälter: Fehlender Waffelbecher (umgekehrter Kegelstumpf mit Gitter) ersetzt durch flachen Teller, stattdessen umgekehrten Kegelstumpf mit Waffelgitter modellieren, Höhe ca. 0.15 m, Durchmesser oben ca. 0.18 m.",
+        "Kugeln: Zwei große getrennte Kugeln (rosa und dunkelbraun) fehlen, stattdessen flache Schichten, zwei Sphären mit Durchmesser ca. 0.12 m über dem Behälter platzieren.",
+        "Sahne: Große weiße geschwungene Sahnehaube mit Loben fehlt, weiße Sahneform oben auf den Kugeln modellieren, Höhe ca. 0.1 m.",
+        "Waffelstiel: Schräger Waffelstiel mit Gitter rechts fehlt, rechteckiges Prisma mit Gitter schräg am Behälter anbringen, Länge ca. 0.12 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schlanker Eisbecher mit zwei Kugeln, Sahne und Kirsche, der der Referenz grob ähnelt, aber in Proportionen und Teilen abweicht.",
+      "geometry_problems": [
+        "Behälter: Zu spitz und zu hoch; verbreitern auf ca. 0.22 m Durchmesser oben und Höhe auf ca. 0.12 m reduzieren, um den umgekehrten Kegelstumpf der Referenz zu treffen.",
+        "Fehlende dritte Eiskugel: Eine weitere Sphäre zwischen den vorhandenen Kugeln hinzufügen, Durchmesser ca. 0.08 m.",
+        "Waffelstiel: Grünes Spitzen-Element entfernen, Stiel komplett hellbraun gestalten, Länge ca. 0.1 m.",
+        "Sahne: Zu flach; mehr Loben modellieren und Höhe um ca. 0.03 m erhöhen, um die ausladendere Form der Referenz zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Cupcake mit braunem Frosting in einer gestreiften Papierbackform statt eines Eisbechers in Waffelbecher.",
+      "geometry_problems": [
+        "Behälter: Gestreifte Papierbackform durch umgekehrten Kegelstumpf (Waffelbecher) mit Gitter ersetzen, hellbraun, ca. 0.12 m hoch, oben breiter als unten.",
+        "Kugeln: Einzelnes großes Frosting-Wirbel in zwei getrennte Kugeln (rosa und dunkelbraun) aufteilen, je ca. 0.08 m Durchmesser, auf dem Behälter platzieren.",
+        "Sahne: Brauen Wirbel zu geschwungener weißer Form mit mehreren Loben umformen und oben auf die Kugeln setzen.",
+        "Kirsche und Waffelstiel: Rote Kugel mit braunem Stiel oben auf der Sahne anbringen und schräg stehendes Waffelprisma mit Gitter rechts daneben platzieren."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 905760,
+    "model.fbx": 1633148
+  }
+}
