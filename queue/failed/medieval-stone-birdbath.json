@@ -43,6 +43,6 @@
   "trellis_prompt": "medieval stone birdbath octagonal basin moss",
   "build_notes": "Basin is a large flattened sphere with center Booleaned out (modeled as ring of boxes/torus). Pedestal is a tall cylinder with three decorative torus rings. Base is a large square box. Central support column is a cylinder inside pedestal. Water is a flat cylinder inside basin. Bird perch is a horizontal cylinder on rim. Four step boxes surround base. Moss patches are flattened spheres on basin rim and base.",
   "created": "2026-12-16T14:46:38Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
