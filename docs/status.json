@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T01:19:54Z",
-  "pending": 15,
-  "failed": 20,
-  "today": 9,
+  "updated": "2026-12-16T01:22:06Z",
+  "pending": 12,
+  "failed": 22,
+  "today": 10,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 9,
-    "trixie": 9,
-    "vera": 40,
-    "ida": 15
+    "flo": 10,
+    "trixie": 10,
+    "vera": 43,
+    "ida": 12
   },
-  "total": 119,
+  "total": 120,
   "recent": [
+    {
+      "id": "post-apocalyptic-crowbar",
+      "name": "Post-Apocalyptic Crowbar",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T01:21:09Z"
+    },
     {
       "id": "sci-fi-ion-blade",
       "name": "Sci-Fi Ion Blade",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:09:47Z"
-    },
-    {
-      "id": "cartoon-chunky-delivery-tricycle",
-      "name": "Cartoon Chunky Delivery Tricycle",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:05:24Z"
     }
   ]
 }

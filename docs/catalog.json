@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T01:19:54Z",
-  "count": 119,
+  "generated": "2026-12-16T01:22:06Z",
+  "count": 120,
   "categories": {
+    "tools": 11,
     "food": 11,
     "architecture": 11,
     "vehicles": 11,
     "furniture": 11,
-    "tools": 10,
     "containers": 10,
     "props": 10,
     "nature": 10,
@@ -20,6 +20,58 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-crowbar",
+      "name": "Post-Apocalyptic Crowbar",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "description": "A rusted, heavy crowbar with a curved pry end, reinforced grip, and chipped paint.",
+      "tags": [
+        "tool",
+        "crowbar",
+        "post-apocalyptic",
+        "rust"
+      ],
+      "tris": 2612,
+      "dims": [
+        0.409,
+        0.1,
+        0.9
+      ],
+      "created": "2026-12-16T01:21:09Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "grip_tape"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-crowbar/model.glb",
+        "preview": "assets/post-apocalyptic-crowbar/preview.webp",
+        "fbx": "assets/post-apocalyptic-crowbar/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 357448,
+        "model.fbx": 1223212
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein rostiges, niedrigpolygonales Brecheisen mit gebogenem Kopf und umwickeltem Griff, gezeigt in vier Ortho-Ansichten.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "sci-fi-ion-blade",
       "name": "Sci-Fi Ion Blade",

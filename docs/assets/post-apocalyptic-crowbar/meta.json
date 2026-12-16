@@ -1,0 +1,135 @@
+{
+  "id": "post-apocalyptic-crowbar",
+  "name": "Post-Apocalyptic Crowbar",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "A rusted, heavy crowbar with a curved pry end, reinforced grip, and chipped paint.",
+  "tags": [
+    "tool",
+    "crowbar",
+    "post-apocalyptic",
+    "rust"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8b3e2f",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted iron texture, top-down"
+    },
+    {
+      "name": "grip_tape",
+      "color": "#1a1a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn rubber tape texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T01:21:09Z",
+  "method": "trellis",
+  "tris": 2612,
+  "verts": 2175,
+  "dims": [
+    0.409,
+    0.1,
+    0.9
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein rostiges, niedrigpolygonales Brecheisen mit gebogenem Kopf und umwickeltem Griff, gezeigt in vier Ortho-Ansichten.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein niedrigpolygones Brecheisen mit gebogenem Hebelende und umwickeltem Griff, gezeigt in vier Ortho-Ansichten.",
+      "geometry_problems": [
+        "Schaft: In der Seitenansicht zu dünn und stäbchenartig, Durchmesser auf einheitlich ca. 0.045 m erhöhen, um Zielproportionen 0.05 x 0.05 m einzuhalten.",
+        "Kopf: Gebogenes Hebelende zu kurz und stumpf, Länge um ca. 0.05 m verlängern und Spitze verjüngen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Objekt sieht aus wie eine rostige Fantasy-Axt mit langem Stiel und breiter Klinge, nicht wie ein Post-Apokalyptic Crowbar mit gebogener Hebelspitze.",
+      "geometry_problems": [
+        "Kopf umformen: Die breite Axtschneide entfernen und stattdessen eine gebogene, spitze Hebelspitze sowie ein flaches Schlagende am gegenüberliegenden Ende modellieren, Gesamtlänge des Kopfes ca. 0.25m.",
+        "Stiel im unteren Drittel verdicken: Einen verstärkten Griffbereich mit ca. 0.03m Durchmesser modellieren, der sich zum Kopf hin verjüngt.",
+        "Griffband hinzufügen: Im unteren Stielbereich eine zylindrische Ummantelung für das Grip Tape modellieren, Länge ca. 0.2m, leicht überstehend gegenüber dem blanken Metall."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein rostiges, niedrigpolygonales Brecheisen mit gebogenem Kopf und umwickeltem Griff, gezeigt in vier Ortho-Ansichten.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 357448,
+    "model.fbx": 1223212
+  }
+}

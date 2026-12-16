@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly retro arcade sci-fi power core with cyan glow and rotating rings",
   "build_notes": "The base is a hexagonal prism. A central column is a cylinder. The core is a sphere at the center. Three rings are tori of varying diameters oriented XY, XZ, YZ around the core. Four coolant pipes are cylinders connecting base to column. Cooling fins are thin boxes radiating from the column. Mounting brackets are L-shaped boxes at the base corners. Indicator lights are small cones on the base faces. A containment field is a scaled icosphere (subdivided) around the rings.",
   "created": "2026-12-15T23:59:41Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
