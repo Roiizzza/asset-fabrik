@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T03:51:42Z",
-  "pending": 12,
+  "updated": "2026-12-16T03:55:22Z",
+  "pending": 10,
   "failed": 32,
-  "today": 29,
+  "today": 31,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 29,
-    "trixie": 29,
-    "vera": 120,
-    "ida": 12
+    "flo": 31,
+    "trixie": 31,
+    "vera": 129,
+    "ida": 10
   },
-  "total": 59,
+  "total": 61,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-plasma-conduit",
+      "name": "Sci-Fi Hard Surface Plasma Conduit",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:54:56Z"
+    },
+    {
+      "id": "low-poly-stylized-basalt-column-cluster",
+      "name": "Low-Poly Stylized Basalt Column Cluster",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:54:11Z"
+    },
     {
       "id": "hand-painted-fantasy-alchemist-mortar",
       "name": "Hand-painted Fantasy Alchemist Mortar",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:17:47Z"
-    },
-    {
-      "id": "cartoon-chunky-pipe-wrench",
-      "name": "Cartoon Chunky Pipe Wrench",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T03:12:15Z"
-    },
-    {
-      "id": "low-poly-stylized-mineral-vein",
-      "name": "Low-Poly Stylized Mineral Vein",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T02:58:56Z"
     }
   ]
 }

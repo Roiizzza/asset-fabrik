@@ -1,0 +1,193 @@
+{
+  "id": "sci-fi-hard-surface-plasma-conduit",
+  "name": "Sci-Fi Hard Surface Plasma Conduit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein modularer Plasmaleitungsabschnitt mit Flanschen, Halterungen und leuchtendem Kern für Raumschiff‑Innenräume.",
+  "tags": [
+    "plasma",
+    "conduit",
+    "pipe",
+    "hard-surface"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#3d3d3d",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable gunmetal alloy texture, top-down, subtle scratches"
+    },
+    {
+      "name": "plasma_core",
+      "color": "#ff00ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bright magenta plasma glow texture, top-down, emissive"
+    },
+    {
+      "name": "insulation",
+      "color": "#eeeeee",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white ceramic insulation texture, top-down, matte"
+    }
+  ],
+  "created": "2026-12-16T03:54:56Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 15412,
+  "dims": [
+    2.464,
+    3.629,
+    2.5
+  ],
+  "poly_budget": 5600,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein langgestrecktes graues Rohr mit Flanschen, das die kompakte, zweiflanschige Silhouette und die farbigen Details der Referenz nicht wiedergibt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      1
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein langgestrecktes graues Rohr mit Flanschen, das die kompakte, zweiflanschige Silhouette und die farbigen Details der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Gesamtobjekt: Länge auf ca. 0.6 m reduzieren und Durchmesser auf ca. 0.4 m erhöhen, um die kompakte 1:1-Silhouette der Referenz zu erreichen (aktuell zu langgestreckt).",
+        "Plasma-Kern: Magenta leuchtenden Zylinder/Kugel tief im Inneren des Vorderflanschs platzieren, aktuell fehlt oder nicht sichtbar.",
+        "Mittlere Hülse: Weißen Zylinder (ca. 0.3 m Durchmesser) zwischen den beiden Flanschen als separates Teil einfügen, aktuell nicht vorhanden.",
+        "Vorderflansch: Massive Scheibe mit 6 Bohrungen am Außenrand und Schraubenköpfen ausbilden, aktuell zu dünn und ohne klare Bohrungen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Das Modell zeigt einen sci-fi Conduit mit zwei Flanschen und leuchtender Mitte, aber die weisse Isolationshülse und der einzelne magenta-Plasmakern fehlen, und die Proportionen wirken gestreckt.",
+      "geometry_problems": [
+        "Mittlere Hülse: Farbe auf weiss (insulation) ändern und Länge auf ca. 0.4 m verkürzen; zentralen Plasma-Kern als separates leuchtendes Element (Durchmesser ca. 0.15 m) tief im Inneren hinzufügen.",
+        "Vorderflansch: Sechs Bohrungen mit Schraubenköpfen am Aussenrand hinzufügen (Abstand ca. 0.05 m vom Rand).",
+        "Hinterflansch: Aussenrand-Kerben tiefer ausarbeiten (Tiefe ca. 0.02 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein kugelförmiges Objekt mit violetten Ringen und schwarzen Segmenten, das keinerlei Ähnlichkeit mit einem zylindrischen Plasma-Conduit hat.",
+      "geometry_problems": [
+        "Gesamte Form ist eine Kugel statt eines kurzen Zylinders; in einen zylindrischen Leitungsabschnitt ummodellieren mit ca. 0.6 m Breite, 0.4 m Tiefe und 2.5 m Höhe.",
+        "Vorderflansch fehlt; grossen gunmetal-Flansch mit 6 Bohrungen und Schrauben an der Vorderseite hinzufügen, Durchmesser ca. 0.6 m.",
+        "Mittlere Hülse fehlt; weissen Zylinder (insulation) zwischen den Flanschen einfügen, Länge ca. 1.5 m.",
+        "Hinterflansch fehlt; gunmetal-Flansch mit Randkerben an der Rückseite hinzufügen, Durchmesser ca. 0.6 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein langes, graues Sci-Fi-Rohr mit roten Halterungen und offenem Ende, das keinerlei Ähnlichkeit mit dem kurzen, leuchtenden Plasma-Conduit-Referenzmodell hat.",
+      "geometry_problems": [
+        "Körper: Verkürze das lange Rohr auf ein kurzes Segment mit zwei massiven Endflanschen, Breite ca. gleich Höhe wie in der Referenz.",
+        "Plasma-Kern: Füge einen leuchtenden magenta Zylinder in die Mitte ein, tief im Inneren sichtbar.",
+        "Mittlere Hülse: Füge einen weißen Zylinder zwischen den Flanschen als Isolierung hinzu.",
+        "Rote Halterungen: Entferne die roten Klammern an der Seite, sie sind nicht in der Referenz vorhanden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein klobiger, roter Maschinenteil mit vielen Aufbauten, der keinerlei Ähnlichkeit mit dem zylindrischen Plasma-Conduit hat.",
+      "geometry_problems": [
+        "Ersetze den blockigen Körper durch einen langen Zylinder mit den Maßen ca. 0.6 m Breite, 0.4 m Tiefe und 2.5 m Höhe, ausgerichtet wie in der Referenz.",
+        "Füge am vorderen Ende einen gunmetal-Flansch als große Scheibe mit 6 Bohrungen am Außenrand hinzu.",
+        "Füge zwischen den Endflanschen einen weißen Zylinder als mittlere Hülse (Isolation) ein.",
+        "Platziere einen leuchtenden magenta Plasma-Kern tief im Inneren des Zylinders."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1126724,
+    "model.fbx": 2028348
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "low-poly-stylized-basalt-column-cluster",
+  "name": "Low-Poly Stylized Basalt Column Cluster",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine Gruppe hexagonaler Basaltsäulen unterschiedlicher Höhe, typisch für vulkanische Formationen, stilisiert und low‑poly.",
+  "tags": [
+    "basalt",
+    "column",
+    "volcanic",
+    "low-poly"
+  ],
+  "size_m": [
+    3.0,
+    2.5,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "basalt_rock",
+      "color": "#5A5A5A",
+      "roughness": 0.9,
+      "metallic": 0.05,
+      "texture_prompt": "seamless tileable dark basalt rock texture, top-down, fine granular detail"
+    },
+    {
+      "name": "moss_accent",
+      "color": "#7CB342",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable green moss patches texture, top-down, soft edges"
+    }
+  ],
+  "created": "2026-12-16T03:54:11Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11254,
+  "dims": [
+    1.84,
+    1.84,
+    2.2
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein massiver, dunkelgrauer Block mit vertikalen Rillen und grünen Moosflecken auf den Oberseiten, der nur grob an einen Basaltsäulen-Cluster erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein massiver, dunkelgrauer Block mit vertikalen Rillen und grünen Moosflecken auf den Oberseiten, der nur grob an einen Basaltsäulen-Cluster erinnert.",
+      "geometry_problems": [
+        "Säulen in 9 separate hexagonale Prismen aufteilen und individuell in der Höhe staffeln (hinten bis 2.2 m, vorne bis 0.6 m), statt als verschmolzener Block.",
+        "Basisplatte deutlich dünner ausführen oder entfernen, damit die Säulen nicht unsinnig miteinander verbunden sind.",
+        "Säulendurchmesser reduzieren und individuell skalieren, damit sie nicht zu dick und gleichmäßig wirken.",
+        "Hintere Säulen (besonders Säule 1) höher ausrichten und vordere Säulen kürzer, um die Referenz-Staffelung nachzubilden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, massiver Felsblock mit grünen Rissen statt eines gestaffelten Clusters aus neun separaten sechseckigen Basaltsäulen mit Moos auf den Oberseiten.",
+      "geometry_problems": [
+        "Säule 1 (hinten mittig): Ersetze die unregelmäßige Form durch einen sauberen sechseckigen Prism und platziere ihn als höchsten Punkt zentral im Hintergrund.",
+        "Säulen 2-9: Trenne alle Säulen deutlich voneinander mit sichtbaren Zwischenräumen und forme sie als sechseckige Prismen mit flachen Oberseiten.",
+        "Moosakzente: Entferne das Moos von den Seitenflächen und belasse es ausschließlich auf den flachen Tops der Säulen.",
+        "Gesamtform: Reduziere den massigen, zusammengewachsenen Sockel, um die abgestufte, rundliche Silhouette der Referenz zu erreichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell zeigt eine einzelne zentrale Basaltsäule auf einem Ring aus losen Felsen statt eines Clusters aus mehreren sechseckigen Säulen.",
+      "geometry_problems": [
+        "Ersetze die einzelne zentrale Säule durch einen Cluster aus 9 sechseckigen Basaltsäulen in den Positionen der Referenz (hinten mittig höchste, danach abgestuft nach vorne und außen), mit Gesamtabmessungen ca. 3.0m x 2.5m x 2.2m.",
+        "Entferne die Ring-Anordnung aus losen Basis-Felsen unter der zentralen Säule, da die Referenz einen geschlossenen Cluster aus bündelnden Säulen ohne schwebende Basissteine zeigt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flacher Haufen unregelmäßiger grauer Blöcke auf einem mehrstufigen Sockel, der kaum an einen Cluster aus senkrechten, sechseckigen Basaltsäulen mit grünen Moosakzenten erinnert.",
+      "geometry_problems": [
+        "Alle Säulenteile in echte, hartkantige sechseckige Prismen umformen; aktuell wirken sie wie abgerundete, unregelmäßige Felsbrocken.",
+        "Auf allen Säulenoberseiten grüne Moosakzente hinzufügen; aktuell fehlen die grünen Tops vollständig.",
+        "Den überdimensionierten mehrstufigen Sockel (braun/schwarz) entfernen oder auf eine schmale Basis reduzieren, da er in der Referenz nicht vorkommt und die Silhouette verfälscht.",
+        "Säulenhöhen an die Referenz anpassen: höchste Säule hinten mittig, danach abgestuft nach vorne und außen; aktuell sind die Höhen zu gleichmäßig und zu niedrig."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1095876,
+    "model.fbx": 1670940
+  }
+}
