@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T21:14:42Z",
-  "count": 182,
+  "generated": "2026-12-16T21:16:09Z",
+  "count": 183,
   "categories": {
     "tools": 18,
+    "decoration": 17,
     "architecture": 17,
     "props": 17,
     "containers": 17,
-    "decoration": 16,
     "vehicles": 15,
     "weapons": 14,
     "food": 14,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "wall-holo-projector",
+      "name": "Wall Holo Projector",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine wandmontierte Hologramm-Projektions-Einheit mit ausklappbarer Linse, Kühlrippen und Datenanschluss. Dient als taktische Kartenanzeige oder Wegweiser in Korridoren.",
+      "tags": [
+        "hologram",
+        "projector",
+        "wall-mounted",
+        "tactical",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.563,
+        0.204,
+        0.5
+      ],
+      "created": "2026-12-16T21:15:36Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "emitter_glass",
+        "heat_sink_fin"
+      ],
+      "files": {
+        "glb": "assets/wall-holo-projector/model.glb",
+        "preview": "assets/wall-holo-projector/preview.webp",
+        "fbx": "assets/wall-holo-projector/model.fbx",
+        "concept": "assets/wall-holo-projector/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124476,
+        "model.fbx": 1845388
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zylindrischer Projektor mit cyanem Objektiv, dem jedoch die Wandhalterung, der Haltearm, Schrauben und die meisten Oberflächendetails fehlen; die Rückseite ist komplett leer und undetailliert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "ornate-fantasy-greatsword",
       "name": "Ornate Fantasy Greatsword",

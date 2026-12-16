@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T21:14:42Z",
-  "pending": 24,
+  "updated": "2026-12-16T21:16:09Z",
+  "pending": 23,
   "failed": 104,
-  "today": 152,
+  "today": 153,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 152,
-    "trixie": 152,
-    "vera": 687,
-    "ida": 24
+    "flo": 153,
+    "trixie": 153,
+    "vera": 692,
+    "ida": 23
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 23,
-      "pending": 4
+      "assets": 24,
+      "pending": 3
     }
   ],
-  "total": 182,
+  "total": 183,
   "recent": [
+    {
+      "id": "wall-holo-projector",
+      "name": "Wall Holo Projector",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T21:15:36Z"
+    },
     {
       "id": "ornate-fantasy-greatsword",
       "name": "Ornate Fantasy Greatsword",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T20:20:00Z"
-    },
-    {
-      "id": "medieval-postern-gate",
-      "name": "Medieval Postern Gate",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T20:18:45Z"
     }
   ]
 }

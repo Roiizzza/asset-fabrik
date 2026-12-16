@@ -1,0 +1,196 @@
+{
+  "id": "wall-holo-projector",
+  "name": "Wall Holo Projector",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine wandmontierte Hologramm-Projektions-Einheit mit ausklappbarer Linse, Kühlrippen und Datenanschluss. Dient als taktische Kartenanzeige oder Wegweiser in Korridoren.",
+  "tags": [
+    "hologram",
+    "projector",
+    "wall-mounted",
+    "tactical",
+    "hard-surface"
+  ],
+  "size_m": [
+    0.45,
+    0.18,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#3d3d3d",
+      "roughness": 0.2,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable gunmetal grey brushed texture with fine anisotropic highlights, PBR"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00e5ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cyan holographic emitter lens texture with concentric ring pattern"
+    },
+    {
+      "name": "heat_sink_fin",
+      "color": "#333333",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable aluminum fin stack texture with micro grooves"
+    }
+  ],
+  "created": "2026-12-16T21:15:36Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9154,
+  "dims": [
+    0.563,
+    0.204,
+    0.5
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein zylindrischer Projektor mit cyanem Objektiv, dem jedoch die Wandhalterung, der Haltearm, Schrauben und die meisten Oberflächendetails fehlen; die Rückseite ist komplett leer und undetailliert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zylindrischer grauer Behälter mit seitlicher Platte, der kaum an einen Wand-Holo-Projektor erinnert und zentrale Teile wie Objektivring, Emittierglas und Haltearm vermissen lässt.",
+      "geometry_problems": [
+        "Objektivring: Fehlender großer geriffelter Zylinder muss vorne am Korpus als vorstehender Ring mit ca. 0.1 m Durchmesser und 0.05 m Tiefe hinzugefügt werden.",
+        "Emittierglas: Zentral im Objektivring muss ein leuchtendes cyanfarbenes Glas mit konzentrischen Ringen eingefügt werden.",
+        "Haltearm: Die untere Basis muss durch ein keilförmiges Prisma mit angeschlossener flacher Wandplatte und zentraler Bohrung ersetzt werden.",
+        "Seitenbedienfeld: Die rechte Platte muss als flaches Bedienfeld mit erhabener \"NUBEO\"-Beschriftung und seitlichem runden Taster ausgearbeitet werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine boxige, rechteckige Konsole mit spitzen Ecken oben und einer runden Platte unten, die kaum an den zylindrischen Wandprojektor erinnert.",
+      "geometry_problems": [
+        "Hauptgehäuse: Die aktuelle rechteckige Box mit spitzen Ecken muss in einen zylindrischen Projektorkorpus mit vorne stehendem Objektiv geändert werden, Breite ca. 0.45 m, Höhe 0.5 m, Tiefe 0.18 m.",
+        "Objektivring: Ein großer geriffelter Zylinder muss vorne am Gehäuse hinzugefügt werden, Durchmesser ca. 0.2 m.",
+        "Lüftungsschlitze: Oben am Gehäuse müssen rechteckige Belüftungsnuten statt der aktuellen spitzen Ohren angebracht werden.",
+        "Haltearm und Wandplatte: Unten muss ein keilförmiges Prisma mit flacher Wandplatte und Bohrung statt der aktuellen runden Platte angebracht werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zylindrischer Projektor mit cyanem Objektiv, dem jedoch die Wandhalterung, der Haltearm, Schrauben und die meisten Oberflächendetails fehlen; die Rückseite ist komplett leer und undetailliert.",
+      "geometry_problems": [
+        "Wandplatte und Haltearm fehlen hinten/unten komplett; füge eine flache Wandplatte mit keilförmigem Haltearm und zentraler Bohrung hinzu (ca. 0.15 m breit, 0.08 m tief, 0.02 m stark).",
+        "Sichtbare Schraubenköpfe an den Gehäuse-Ecken fehlen; setze kleine Zylinder (Ø ca. 0.02 m, Höhe 0.005 m) an den vier Ecken des Hauptgehäuses.",
+        "Seitenbedienfeld mit Taster fehlt rechts; füge eine flache Platte mit einem kleinen Zylinder als Taster hinzu (ca. 0.08 x 0.05 x 0.01 m).",
+        "Lüftungsschlitze oben sind nicht erkennbar; fräse rechteckige Nuten in die Oberseite des Gehäuses (ca. 0.05 m tief, 0.02 m breit)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Eine flache, grünliche achteckige Platte mit blauer Mitte, die keinerlei Ähnlichkeit mit einem wandmontierten Holo-Projektor hat.",
+      "geometry_problems": [
+        "Hauptgehäuse: Ersetze die flache Platte durch einen zylindrischen Korpus (ca. 0.45 m breit, 0.5 m hoch, 0.18 m tief), der leicht nach vorne verjüngt ist.",
+        "Objektivring: Modelliere vorne am Korpus einen geriffelten Zylinder mit zentralem Emittierglas, der vorne aus dem Gehäuse heraussteht.",
+        "Haltearm/Wandplatte: Füge unten seitlich ein keilförmiges Prisma als Haltearm mit angeschlossener flacher Wandplatte und Bohrung hinzu.",
+        "Lüftungsschlitze/Bedienfeld: Füge oben rechteckige Nuten und rechts ein flaches Bedienfeld mit Taster und Schraubenköpfen am Gehäuse an."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grober grauer Quader mit einer vorderen Öffnung und cyanem Kreis, dem fast alle charakteristischen Projektor-Teile und Details fehlen.",
+      "geometry_problems": [
+        "Objektivring: Füge vorn einen geriffelten, vorstehenden Zylinder als Objektivring hinzu, Durchmesser ca. 0.14 m, Ausladung ca. 0.03 m nach vorne.",
+        "Lüftungsschlitze: Fräse oben rechteckige Nuten ins Gehäuse, je ca. 0.06 m breit und 0.01 m tief, verteilt über die Oberseite.",
+        "Seitenbedienfeld: Füge rechts eine flache Platte mit kleinerem Zylinder als Taster an, Platte ca. 0.09 m x 0.05 m, Taster ca. 0.015 m Durchmesser.",
+        "Haltearm/Wandplatte: Füge unten einen keilförmigen Haltearm mit flacher Wandplatte und zentraler Bohrung an, Armbreite ca. 0.10 m, Plattenhöhe ca. 0.04 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1124476,
+    "model.fbx": 1845388
+  }
+}
