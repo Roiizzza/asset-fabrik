@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T16:03:47Z",
-  "pending": 24,
+  "updated": "2026-12-16T16:17:32Z",
+  "pending": 23,
   "failed": 80,
-  "today": 115,
+  "today": 116,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 115,
-    "trixie": 115,
-    "vera": 513,
-    "ida": 24
+    "flo": 116,
+    "trixie": 116,
+    "vera": 518,
+    "ida": 23
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 29,
-      "pending": 4
+      "assets": 30,
+      "pending": 3
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 2
     }
   ],
-  "total": 145,
+  "total": 146,
   "recent": [
+    {
+      "id": "iron-bound-strongbox",
+      "name": "Iron-Bound Strongbox",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T16:05:50Z"
+    },
     {
       "id": "sci-fi-hard-surface-sample-case",
       "name": "Sci-Fi Hard Surface Sample Case",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:56:19Z"
-    },
-    {
-      "id": "sci-fi-radar-dish",
-      "name": "Sci-Fi Radar Dish",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T14:50:10Z"
     }
   ]
 }

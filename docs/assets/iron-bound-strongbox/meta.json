@@ -1,0 +1,188 @@
+{
+  "id": "iron-bound-strongbox",
+  "name": "Iron-Bound Strongbox",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine kleine, schwere Truhe aus Eichenholz mit dicken Eisenbändern, komplexem Schlossblech und zwei Traggriffen. Strahlt Sicherheit und Alter aus.",
+  "tags": [
+    "chest",
+    "storage",
+    "secure",
+    "ironwood",
+    "valuables"
+  ],
+  "size_m": [
+    0.55,
+    0.35,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "oak_aged",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak planks texture, visible grain, nail holes, subtle cracks, warm brown, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_black",
+      "color": "#1c1c1c",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable blackened iron texture, hammered surface, subtle rust streaks, hand-painted style"
+    }
+  ],
+  "created": "2026-12-16T16:05:50Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7578,
+  "dims": [
+    0.304,
+    0.261,
+    0.3
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob proportionierte Holzkiste mit vereinfachten Eckbeschlägen, die jedoch die charakteristischen Griffe, das Schloss und die dicken Eisenbänder der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob ähnliche Holzkiste, die jedoch die charakteristischen Eisen-Eckbeschläge, die runden Frontgriffe und die verwitterte Holztextur der Referenz vermisst.",
+      "geometry_problems": [
+        "Füge an allen 8 vertikalen Ecken des Korpus L-förmige Eisenbänder hinzu, die ca. 0.05 m breit sind und die Kanten umschließen.",
+        "Ersetze die beiden zentralen rechteckigen Griffe durch zwei große runde Griffe/Ringe, positioniert links und rechts der Frontmitte in ca. 0.15 m Höhe über dem Boden.",
+        "Mache den Deckel leicht überstehend (ca. 0.02 m über den Korpusrand) und forme die Oberfläche mit waagerechten Dielen statt der aktuellen glatten Platte.",
+        "Füge ein großes vertikales Schlossblech mit Nieten in der Frontmitte hinzu, das aktuell fehlt oder zu klein ist."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob proportionierte Holzkiste mit vereinfachten Eckbeschlägen, die jedoch die charakteristischen Griffe, das Schloss und die dicken Eisenbänder der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Front: Füge zwei Traggriffe (Ringe) hinzu, Position mittig links und rechts auf der Front, Größe ca. 0.08 m Durchmesser.",
+        "Front: Füge ein zentrales Schlossblech hinzu, Position zwischen den Griften, Größe ca. 0.12 x 0.08 m.",
+        "Eckbeschläge: Ersetze die kleinen schwarzen Quadrate an allen 8 Ecken durch L-förmige Eisenbeschläge, Größe ca. 0.06 m pro Schenkel.",
+        "Kanten: Füge dicke Eisenbänder an den Kanten von Korpus und Deckel hinzu, Dicke ca. 0.02 m, entlang aller senkrechten und waagerechten Kanten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine zu lang gestreckte, einfache Holzkiste ohne die charakteristischen Eisenbänder und Griffe der Referenz.",
+      "geometry_problems": [
+        "Füge an allen 8 Ecken L-förmige Eisen-Eckbeschläge hinzu, die auf die Referenz abgestimmt sind.",
+        "Passe die Proportionen an ein würfelförmiges Verhältnis von ca. 1:1:1 an (aktuell zu lang), Zielmaße 0.55 x 0.35 x 0.3 m.",
+        "Ersetze die aktuellen einfachen Griffe vorne durch die schweren, ringförmigen Traggriffe der Referenz.",
+        "Füge ein zentrales Schlossblech auf der Frontseite hinzu, wie in der Referenz dargestellt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob ähnliche Holztruhe mit falschen Proportionen und veränderten bzw. fehlenden Eisenbeschlägen im Vergleich zur Referenz.",
+      "geometry_problems": [
+        "Korpus: Von aktuell breiter/flacher Form zu würfelförmigem Block mit Kantenverhältnis ca. 1:1:1 umformen (Breite und Höhe angleichen, Ziel ca. 0.55 m Kantenlänge).",
+        "Front: Zwei horizontale Schließriemen entfernen und durch zentrales Schlossblech mit Ringgriff in der Mitte ersetzen.",
+        "Eckbeschläge: Bestehende vertikale Eckstreifen entfernen und durch 8 L-förmige Eisenbeschläge an den vier vertikalen Ecken ersetzen (um die Ecken herum, nicht nur frontal).",
+        "Deckelgriffe: Die vier kleinen Erhebungen an den Deckel-Ecken entfernen und durch zwei Traggriffe an den kurzen Seiten des Deckels ersetzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine zu langgestreckte Holzkiste mit Eisenbeschlägen, die den würfelförmigen Charakter und die Traggriffe der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Korpus: Ändere die Proportionen auf würfelförmig ca. 0.55 m Breite x 0.35 m Tiefe x 0.3 m Höhe (aktuell zu langgestreckt und zu flach).",
+        "Front: Füge zwei Ring-Traggriffe hinzu, positioniert links und rechts des zentralen Schlosses, wie in der Referenz.",
+        "Front: Ersetze die beiden seitlichen Schlossplatten durch das zentrale Schlossblech der Referenz mit passender Positionierung."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1113748,
+    "model.fbx": 1692796
+  }
+}

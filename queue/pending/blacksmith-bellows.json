@@ -44,6 +44,7 @@
   "trellis_prompt": "hand-painted medieval blacksmith bellows wood leather iron nozzle lever",
   "build_notes": "The base and top frames are flat boxes with rounded corners. Four vertical corner posts (cylinders) connect them. The side panels are thin boxes. The leather chamber is a large scaled box with a displaced center creating the accordion fold illusion via texture. The nozzle is a cone tapering from the front center. The handle is a long cylinder pivoting on a box hinge at the back top. The intake valve is a flat box flap on the bottom rear with a cylinder hinge pin. Iron corner straps (thin boxes) reinforce the wooden frame joints.",
   "created": "2026-12-16T15:48:37Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
