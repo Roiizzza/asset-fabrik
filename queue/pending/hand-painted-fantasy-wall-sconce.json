@@ -43,6 +43,6 @@
   "trellis_prompt": "low-poly hand-painted fantasy iron wall sconce with bronze accents and styliz",
   "build_notes": "The backplate is a flattened box with beveled edges. A curved arm extends from the center, built from a bent cylinder or torus segment. A ring-shaped flame holder sits at the arm's end. The flame is a cone with a scaled sphere tip. Decorative bolts are cylinders on the backplate. A small drip pan is a flattened cone under the holder. Two mounting brackets are boxes on the rear. A bronze decorative band wraps the arm base as a thin torus.",
   "created": "2026-12-15T23:59:41Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
