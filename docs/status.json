@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T23:24:51Z",
+  "updated": "2026-12-16T23:29:16Z",
   "pending": 42,
   "failed": 110,
   "today": 163,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 0
+    "affected": 1
   },
   "ai_today": {
     "flo": 163,
@@ -47,15 +47,15 @@
       "created": "2026-12-16T22:29:36Z"
     },
     {
-      "id": "medieval-craftsman-chest",
-      "name": "Medieval Craftsman Chest",
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:28:35Z"
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
+      "id": "medieval-craftsman-chest",
+      "name": "Medieval Craftsman Chest",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:28:35Z"
