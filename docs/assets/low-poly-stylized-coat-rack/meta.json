@@ -1,0 +1,151 @@
+{
+  "id": "low-poly-stylized-coat-rack",
+  "name": "Low-Poly Stylized Coat Rack",
+  "category": "furniture",
+  "style": "low-poly stylized",
+  "description": "Eine freistehende Garderobe mit Holzsockel, Mittelstange, Metallhaken, Hutablage und Regal für Schuhe, schlicht und funktional.",
+  "tags": [
+    "furniture",
+    "hallway",
+    "storage",
+    "wood"
+  ],
+  "size_m": [
+    0.45,
+    0.45,
+    1.85
+  ],
+  "materials": [
+    {
+      "name": "light_wood",
+      "color": "#E6CCB2",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light oak wood grain texture, top-down"
+    },
+    {
+      "name": "black_metal",
+      "color": "#1A1A1A",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable matte black powder coated metal texture, top-down"
+    },
+    {
+      "name": "plastic_hook",
+      "color": "#1A1A1A",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T23:09:32Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 2280,
+  "verts": 1896,
+  "dims": [
+    0.476,
+    0.478,
+    1.85
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grauer, untexturierter Garderobenständer mit hohlem Sockelrahmen, fehlendem unteren Stiel und flachen Haken, der grob an die Referenz erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, untexturierter Garderobenständer mit hohlem Sockelrahmen, fehlendem unteren Stiel und flachen Haken, der grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Basis: Massiver flacher Quader aus light_wood statt aktuellem offenen Hohlrahmen, ca. 0.45 x 0.45 x 0.05 m.",
+        "Haken: 4 gebogene Stangen paarweise am oberen Stiel befestigt (oben und darunter) statt aktueller flacher rechteckiger Bügel.",
+        "Unterer Stiel: Kurzer Quader zwischen Basis und Ablageplatte einfügen, damit die Ablage nicht direkt auf der Basis sitzt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkelbraune Garderobe mit runder Basis, runder Ablage und vielen Haken statt der hellen, quadratischen Referenz.",
+      "geometry_problems": [
+        "Basis: Runde Basis durch quadratischen Quader (light_wood) ersetzen, ca. 0.45 x 0.45 m, flach, mittig unter Stiel.",
+        "Stiel: Dunkle Stange in helles Holz (light_wood) ändern, Quaderform beibehalten, Höhe ca. 1.85 m.",
+        "Ablage: Runde Ablage durch flachen quadratischen Quader (light_wood) ersetzen, mittig auf Stiel, ca. 0.3 x 0.3 m.",
+        "Haken: Viele Haken durch 4 schwarze Haken (black_metal) ersetzen, paarweise am oberen Stiel befestigt (zwei oben, zwei darunter), gebogene Enden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein breiter Kleiderständer mit oberer Querstange, Eckstützen und unterem Regal statt des schmalen zentralen Holzstiels der Referenz.",
+      "geometry_problems": [
+        "Zentralen Stiel hinzufügen: Einen schmalen zentralen Holzstiel (light_wood, ca. 0.05 m breit, ca. 1.6 m hoch) von der Basis bis knapp unter die Hakenhöhe modellieren.",
+        "Basis vergrößern: Die untere Holzplatte zu einer quadratischen Basis von ca. 0.45 x 0.45 m und ca. 0.05 m hoch umarbeiten.",
+        "Haken umplatzieren: Vier gebogene schwarze Haken (black_metal, ca. 0.15 m lang) paarweise am oberen Ende des zentralen Stiels befestigen.",
+        "Fremde Teile entfernen: Den oberen Querbalken und die vier vertikalen Eckstützen entfernen, da sie in der Referenz nicht vorkommen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 324608,
+    "model.fbx": 1031468
+  }
+}

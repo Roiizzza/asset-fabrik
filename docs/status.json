@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T23:24:41Z",
-  "pending": 44,
-  "failed": 109,
-  "today": 162,
+  "updated": "2026-12-16T23:24:51Z",
+  "pending": 42,
+  "failed": 110,
+  "today": 163,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 162,
-    "trixie": 162,
-    "vera": 736,
-    "ida": 44
+    "flo": 163,
+    "trixie": 163,
+    "vera": 739,
+    "ida": 42
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 192,
+  "total": 193,
   "recent": [
+    {
+      "id": "low-poly-stylized-coat-rack",
+      "name": "Low-Poly Stylized Coat Rack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:09:32Z"
+    },
     {
       "id": "medieval-armor-stand",
       "name": "Medieval Armor Stand",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T21:49:43Z"
-    },
-    {
-      "id": "retro-arcade-change-machine",
-      "name": "Retro Arcade Change Machine",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T21:32:59Z"
     }
   ]
 }

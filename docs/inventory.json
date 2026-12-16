@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T23:24:41Z",
-  "count": 192,
+  "generated": "2026-12-16T23:24:51Z",
+  "count": 193,
   "usable": 27,
-  "triangles": 1685901,
+  "triangles": 1688181,
   "by_pack": {
     "Allrounder": {
-      "count": 120,
+      "count": 121,
       "categories": {
         "vehicles": 15,
         "characters-accessories": 14,
         "food": 14,
+        "furniture": 12,
         "nature": 12,
         "containers": 11,
-        "furniture": 11,
         "props": 10,
         "decoration": 9,
         "weapons": 9,
@@ -2068,6 +2068,40 @@
       "bytes": {
         "model.glb": 1085984,
         "model.fbx": 1669116
+      }
+    },
+    {
+      "id": "low-poly-stylized-coat-rack",
+      "name": "Low-Poly Stylized Coat Rack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "tris": 2280,
+      "dims": [
+        0.476,
+        0.478,
+        1.85
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T23:09:32Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "hallway",
+        "storage",
+        "wood"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-coat-rack/model.glb",
+        "preview": "assets/low-poly-stylized-coat-rack/preview.webp",
+        "fbx": "assets/low-poly-stylized-coat-rack/model.fbx",
+        "concept": "assets/low-poly-stylized-coat-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 324608,
+        "model.fbx": 1031468
       }
     },
     {
