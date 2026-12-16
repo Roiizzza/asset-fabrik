@@ -1,0 +1,195 @@
+{
+  "id": "post-apocalyptic-cable-spool-table",
+  "name": "Post-Apocalyptic Cable Spool Table",
+  "category": "furniture",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisierter Tisch aus einer riesigen Kabeltrommel mit Metallbeinen und Spanngurten.",
+  "tags": [
+    "table",
+    "cable",
+    "spool",
+    "scrap",
+    "furniture"
+  ],
+  "size_m": [
+    1.0,
+    1.0,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "weathered_wood",
+      "color": "#5d4e37",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wood plank texture with cracks and nail holes, top-down"
+    },
+    {
+      "name": "rusty_metal",
+      "color": "#8b4513",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted corroded metal texture, top-down"
+    },
+    {
+      "name": "nylon_strap",
+      "color": "#1a1a1a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable woven nylon strap texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T20:22:09Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9798,
+  "dims": [
+    0.812,
+    0.813,
+    0.75
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein runder, klobiger Holztisch mit vertikalen Streben und vier kurzen schrägen Metallbeinen, der keinerlei post-apokalyptische Kabeltrommel-Merkmale wie Gurte oder Rost zeigt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein improvisierter Beistelltisch mit rechteckiger Lattenplatte und vier Rohrbeinen, keine Kabeltrommel erkennbar.",
+      "geometry_problems": [
+        "Ersetze die rechteckige Lattenplatte durch eine runde Kabeltrommel-Oberseite (Durchmesser ca. 1.0 m) mit seitlichem Flansch.",
+        "Ersetze die vier Rohrbeine durch stabile Metallbeine einer Kabeltrommel (Höhe ca. 0.75 m, am Rand angebracht).",
+        "Füge um die Trommel 2-3 umlaufende Nylon-Spanngurte hinzu.",
+        "Füge in der Mitte der Trommel eine runde Metallnabe/Achse hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein einfacher hölzerner Werkbock-Tisch mit rechteckiger Platte und blauer Farbe, keine Kabeltrommel.",
+      "geometry_problems": [
+        "Tischplatte: Ersetze die rechteckige Holzplatte durch eine große runde Kabeltrommel mit ca. 1.0 m Durchmesser und ca. 0.3 m Breite.",
+        "Beine: Ersetze die vier hölzernen Sägebock-Beine durch Metallbeine, die an der Unterseite der Trommel befestigt sind.",
+        "Spanngurte: Füge zwei schwarze Nylon-Spanngurte horizontal um die Kabeltrommel hinzu.",
+        "Höhe: Passe die Gesamthöhe der Konstruktion auf ca. 0.75 m inklusive Beine an."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein rustikaler Holztisch mit vier Beinen, der nicht wie eine Kabeltrommel aussieht.",
+      "geometry_problems": [
+        "Ersetze die rechteckige Tischplatte durch eine große zylindrische Kabeltrommel mit sichtbaren Flanschen (ca. 1.0 m Durchmesser).",
+        "Ersetze die hölzernen Stützbeine durch rostige Metallbeine, die an der Trommel befestigt sind.",
+        "Füge sichtbare Nylon-Spanngurte um die Trommel hinzu.",
+        "Stelle sicher, dass die Trommelform von allen vier Seiten (vorne, hinten, seitlich, 3/4) erkennbar ist."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein runder, niedriger Beistelltisch mit vier geschwungenen Metallbeinen und einem unteren Ring, der keinerlei Kabeltrommel- oder Gurtdetails zeigt.",
+      "geometry_problems": [
+        "tabletop: Dicke von ca. 0.02 m auf mind. 0.15 m erhöhen und oberen Kabeltrommel-Flansch mit geriffeltem Rand modellieren.",
+        "legs: Vier Metallbeine von aktuell ca. 0.6 m Länge und 0.03 m Dicke auf ca. 0.4 m Länge und 0.08 m Dicke verkürzen und verstärken.",
+        "lower_ring: Unteren Ring als massiven, runden Stahlring mit ca. 0.05 m Durchmesser ausführen, nicht als filigranes Drahtgeflecht.",
+        "straps: Zwei horizontale Spanngurte um die Tischmitte hinzufügen, jeweils ca. 0.05 m breit."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein runder, klobiger Holztisch mit vertikalen Streben und vier kurzen schrägen Metallbeinen, der keinerlei post-apokalyptische Kabeltrommel-Merkmale wie Gurte oder Rost zeigt.",
+      "geometry_problems": [
+        "metallbeine: Verlängere die vier schrägen Metallbeine um ca. 0.12 m nach unten und reduziere deren Durchmesser auf ca. 0.04 m, um die Zielhöhe von 0.75 m zu erreichen und eine filigranere Optik zu erzeugen.",
+        "holzstreben: Reduziere die vertikalen Holzstreben zwischen Ober- und Unterplatte auf 4-6 Stück und verbreitere jede auf ca. 0.1 m, damit sie wie breite Kabeltrommel-Flansche wirken.",
+        "oberplatte: Vergrößere den überstehenden Rand der oberen Holzplatte um ca. 0.06 m nach außen, um die typische Kabeltrommel-Silhouette mit breitem Flansch zu erzeugen.",
+        "spanngurte: Füge zwei straffe Nylon-Spanngurte um die Mitte der Holzplatten hinzu, jeweils ca. 0.05 m breit und leicht in das Holz eingesunken."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1116380,
+    "model.fbx": 1829468
+  }
+}

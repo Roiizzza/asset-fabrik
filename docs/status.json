@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T20:21:37Z",
-  "pending": 34,
+  "updated": "2026-12-16T20:25:29Z",
+  "pending": 33,
   "failed": 102,
-  "today": 144,
+  "today": 145,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 144,
-    "trixie": 144,
-    "vera": 651,
-    "ida": 34
+    "flo": 145,
+    "trixie": 145,
+    "vera": 656,
+    "ida": 33
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 4
     }
   ],
-  "total": 174,
+  "total": 175,
   "recent": [
+    {
+      "id": "post-apocalyptic-cable-spool-table",
+      "name": "Post-Apocalyptic Cable Spool Table",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T20:22:09Z"
+    },
     {
       "id": "sci-fi-hard-surface-airlock-frame",
       "name": "Sci-Fi Hard Surface Airlock Frame",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T19:23:18Z"
-    },
-    {
-      "id": "sci-fi-wall-locker",
-      "name": "Sci-Fi Wall Locker",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:23:17Z"
     }
   ]
 }

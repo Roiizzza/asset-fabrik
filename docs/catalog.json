@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:21:37Z",
-  "count": 174,
+  "generated": "2026-12-16T20:25:29Z",
+  "count": 175,
   "categories": {
     "props": 17,
     "tools": 17,
@@ -8,8 +8,8 @@
     "architecture": 16,
     "decoration": 15,
     "vehicles": 15,
+    "furniture": 14,
     "characters-accessories": 14,
-    "furniture": 13,
     "nature": 13,
     "food": 13,
     "weapons": 12,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-cable-spool-table",
+      "name": "Post-Apocalyptic Cable Spool Table",
+      "category": "furniture",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein improvisierter Tisch aus einer riesigen Kabeltrommel mit Metallbeinen und Spanngurten.",
+      "tags": [
+        "table",
+        "cable",
+        "spool",
+        "scrap",
+        "furniture"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.812,
+        0.813,
+        0.75
+      ],
+      "created": "2026-12-16T20:22:09Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_wood",
+        "rusty_metal",
+        "nylon_strap"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-cable-spool-table/model.glb",
+        "preview": "assets/post-apocalyptic-cable-spool-table/preview.webp",
+        "fbx": "assets/post-apocalyptic-cable-spool-table/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1116380,
+        "model.fbx": 1829468
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein runder, klobiger Holztisch mit vertikalen Streben und vier kurzen schrägen Metallbeinen, der keinerlei post-apokalyptische Kabeltrommel-Merkmale wie Gurte oder Rost zeigt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-airlock-frame",
       "name": "Sci-Fi Hard Surface Airlock Frame",
@@ -7232,61 +7288,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -7339,6 +7340,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

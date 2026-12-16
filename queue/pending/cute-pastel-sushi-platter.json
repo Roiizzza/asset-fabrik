@@ -44,5 +44,6 @@
   "trellis_prompt": "cute pastel sushi platter with salmon nigiri soy dish chopsticks",
   "build_notes": "The platter is a flattened box with rounded corners via bevel. Six nigiri pieces are stacked boxes: white rice box topped with colored fish slice box, wrapped by a thin nori box. The soy sauce dish is a shallow cylinder. Wasabi is a small green cone. Pickled ginger slices are thin flattened boxes. Two chopsticks are long thin boxes with tapered ends. All parts aligned neatly on the platter.",
   "created": "2026-12-16T19:07:07Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
