@@ -1,0 +1,194 @@
+{
+  "id": "medieval-wooden-signpost",
+  "name": "Medieval Wooden Signpost",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "A weathered wooden signpost with iron brackets, a hanging sign board, and a decorative finial, typical for village roads.",
+  "tags": [
+    "signpost",
+    "wood",
+    "iron",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.5,
+    0.3,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood grain texture, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3D3D3D",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron surface with subtle hammer marks"
+    },
+    {
+      "name": "hemp_rope",
+      "color": "#C2B280",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable twisted hemp rope texture"
+    }
+  ],
+  "created": "2026-12-16T17:19:11Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8958,
+  "dims": [
+    2.309,
+    0.583,
+    2.5
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein mittelalterliches Holzschild-Modell mit den Hauptteilen, aber die linke Schildseite fehlt die ausgefranste Zerklüftung, der Pfosten ist zu kurz und die charakteristische Bemalung fehlt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grobes Holzkreuz mit schmalem Schild und fehlenden Details wie Quaste, Haken, Eisenbändern und Bemalung.",
+      "geometry_problems": [
+        "Schild: Breite und Dicke stark erhöhen auf ca. 0.4 m Breite und sichtbare Plattenstärke, linke Kante ausgefranst modellieren wie in der Referenz.",
+        "Quaste links: Hanfseil-Quaste mit Fransen am linken Schildrand hinzufügen, ca. 0.15 m lang.",
+        "Haken rechts: Schmiedeeisernen Haken mit Diamantform und Loch am rechten Schildrand anbringen, ca. 0.1 m groß.",
+        "Eisenplatte unten: Rechteckige Metallplatte mit Befestigung am unteren Vorderbereich des Pfostens hinzufügen, ca. 0.2 x 0.1 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein mittelalterliches Holzschild-Modell mit den Hauptteilen, aber die linke Schildseite fehlt die ausgefranste Zerklüftung, der Pfosten ist zu kurz und die charakteristische Bemalung fehlt.",
+      "geometry_problems": [
+        "Schild: Linkes Ende ist zu gerade und symmetrisch; muss unregelmäßig ausgefranst und zerklüftet werden, ca. 0.15 m kürzer als die rechte Seite, um der Referenzsilhouette zu entsprechen.",
+        "Pfosten: Ragt oben und unten zu wenig über das Schild hinaus; um ca. 0.2 m verlängern, um das vertikale Breite-Höhe-Verhältnis der Referenz zu erreichen.",
+        "Seil oben: Wird nicht korrekt um beide Schildenden und den Pfosten geschlungen; muss neu positioniert werden, sodass es straff um die Enden liegt und durchhängt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein sternenförmiges, gezacktes Schild-Objekt auf einem dünnen Pfosten, das keinerlei Ähnlichkeit mit dem einfachen Kreuz aus Pfosten und waagerechtem Schild der Referenz aufweist.",
+      "geometry_problems": [
+        "Schild: Die sternenförmige, gezackte Platte um den Pfosten entfernen und durch eine horizontale Holzplatte ersetzen, die mittig auf dem Pfosten sitzt, ca. 0.4 m breit, 0.1 m dick und links ausgefranst ist.",
+        "Eisenbänder links: Zwei schmale Metallbänder mit Nieten am linken Schild-Pfosten-Knoten hinzufügen, ca. 0.05 m breit und 0.15 m lang.",
+        "Seil oben und Befestigungen: Hanfseil oben um Pfosten und Schildenden binden (durchhängend), Quaste links am Schildrand und Haken rechts am Schildrand anbringen.",
+        "Eisenplatte unten und Seil unten: Rechteckige Metallplatte am unteren Vorderbereich des Pfostens und Hanfseilwicklung um den unteren Pfosten hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grob verzerrtes, schmelziges T-Objekt ohne klare Trennung von Pfosten, Schild und Beschlägen, das kaum an das Referenzmodell erinnert.",
+      "geometry_problems": [
+        "Pfosten: Modelliere einen zentralen, durchgehenden rechteckigen Holzquader (ca. 0.12 m breit, 0.12 m tief, 2.5 m hoch) statt der aktuellen unregelmäßigen, verdrehten Form.",
+        "Schild: Ersetze die verzerrte Form durch eine lange horizontale Holzplatte (ca. 0.5 m breit, 0.1 m hoch, 0.03 m tief), links ausgefranst und rechts gerade, mittig auf dem Pfosten platziert.",
+        "Eisenbänder links: Füge zwei schmale Metallbänder mit Nieten am linken Verbindungspunkt von Schild und Pfosten hinzu.",
+        "Fehlende Anbauteile: Ergänze den schmiedeeisernen Haken rechts, die Hanfquaste links, die untere Eisenplatte und das untere Seil am Pfosten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein T-förmiger Pfosten mit rundem oberen Balken und Basisplatte, der kaum Ähnlichkeit mit dem referenzierten Schildpfosten aufweist.",
+      "geometry_problems": [
+        "Das waagerechte Schild ist ein runder Balken statt einer flachen, länglichen Holzplatte aus Dielen; ersetze es durch eine rechteckige Platte (ca. 0.4 x 0.1 x 0.03 m) mit ausgefranster linker Kante.",
+        "Fehlende zwei schmale Eisenbänder mit Nieten am linken Schild-Pfosten-Knoten; füge sie hinzu.",
+        "Fehlender schmiedeeiserner Haken mit Diamantform und Loch am rechten Schildrand; füge ihn hinzu.",
+        "Fehlende Hanfseil-Quaste mit Fransen am linken Schildrand und fehlendes Seil einmal um den unteren Pfosten; füge beide hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1158720,
+    "model.fbx": 2077484
+  }
+}

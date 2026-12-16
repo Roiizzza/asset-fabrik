@@ -1,0 +1,196 @@
+{
+  "id": "medieval-timber-frame-stable",
+  "name": "Medieval Timber Frame Stable",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "A modest stable with stone foundations, exposed timber framing, a thatched roof, and a sliding wooden door.",
+  "tags": [
+    "stable",
+    "timber-frame",
+    "stone",
+    "thatch",
+    "architecture"
+  ],
+  "size_m": [
+    4.0,
+    6.0,
+    5.0
+  ],
+  "materials": [
+    {
+      "name": "fieldstone",
+      "color": "#7A7A7A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough fieldstone wall texture, top-down"
+    },
+    {
+      "name": "oak_timber",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak timber beam texture with visible grain"
+    },
+    {
+      "name": "thatch_roof",
+      "color": "#C2B280",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry straw thatch roof texture"
+    }
+  ],
+  "created": "2026-12-16T17:09:52Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 12241,
+  "dims": [
+    5.33,
+    6.551,
+    5.0
+  ],
+  "poly_budget": 8000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein niedriges Fachwerkhaus mit Steinfundament und Satteldach, dessen Dach jedoch aus Platten statt Stroh besteht und dessen Fenster rote Bögen statt dunkler Rechtecke sind.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein offenes Holzgerüst mit Dach ohne Steinfundament, Wandausfachung oder Fenster, das nicht wie ein mittelalterlicher Stall wirkt.",
+      "geometry_problems": [
+        "Sockel: Füge fieldstone-Steinsockel hinzu, ca. 1,25 m hoch (25 % der Gesamthöhe), unter die Holzkonstruktion, unregelmäßige Steine.",
+        "Wandausfachung: Füge rechteckige Putzflächen zwischen die Holzpfosten und -riegel in allen Wandfeldern, rosa-beige, geschlossen.",
+        "Fenster: Füge zwei dunkle Rechtecke als Fensteröffnungen in die Vorderwand hinzu, eine oben und eine unten.",
+        "Dach: Ersetze die Ziegel-ähnliche Dachdeckung durch thatch_roof (Stroh) mit Überstand über die Wände und Strohfasern am Dachrand."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Fachwerkhaus mit falschem Ziegeldach und aufgebogenen asiatischen Dachenden statt dem geforderten einfachen Strohdach und europäischem Fachwerk.",
+      "geometry_problems": [
+        "Dach: Ersetze das Ziegeldach durch ein einfaches Satteldach aus Stroh mit ca. 0.3 m Überstand und entferne die aufgebogenen Giebelenden.",
+        "Sockel: Erhöhe den steinernen Sockel auf ca. 25% der Gesamthöhe und forme ihn aus unregelmäßigen Feldsteinen statt einer glatten Platte.",
+        "Wandfelder: Füge in die Fachwerk-Felder X-förmige diagonale Streben aus Eichenholz hinzu.",
+        "Vorderseite: Setze vorne mittig einen vertikalen Mittelpfosten ein und passe die Öffnung entsprechend an."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob erkennbarer Fachwerkstall mit stark gestörter Silhouette durch ein zerfetztes Dach, fehlender Wandausfachung und nicht passenden Materialien.",
+      "geometry_problems": [
+        "Dach: Ersetze das zerfetzte, plattenartige Dach durch ein durchgehendes, leicht überstehendes Satteldach aus Stroh mit ca. 0.3m Überstand.",
+        "Wandfelder: Füge rechteckige rosa-beige Putzflächen zwischen die Holzbalken ein, wie in der Referenz.",
+        "Fachwerk-Gerüst: Ordne die horizontalen Riegel in zwei gleichmäßigen Höhen an und forme saubere X-Streben in den Wandfeldern.",
+        "Sockel: Erhöhe den steinernen Sockel auf ca. 25% der Gesamthöhe (ca. 1.25m) und forme ihn aus unregelmäßigen Feldsteinen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein offener Holzrahmen mit rosa Dach und hölzernem Sockel, der eher an einen Brunnen oder Pavillon denn an einen geschlossenen Fachwerkstall erinnert.",
+      "geometry_problems": [
+        "Sockel: Ersetze das hölzerne Podest durch einen fieldstone-Sockel aus unregelmäßigen Steinen, Höhe ca. 1.25 m (25% der Gesamthöhe), an der Basis des Modells.",
+        "Wandfelder: Füge zwischen den Holzrahmen rosa-beige Putzflächen und diagonale X-Streben aus oak_timber hinzu, vorne und seitlich.",
+        "Fenster: Schneide zwei dunkle Rechtecke als Fensteröffnungen in die Vorderwand, eine oben und eine unten.",
+        "Dach: Ersetze die rosa Ziegeloberfläche durch thatch_roof mit überstehendem Strohrand und Schichten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein niedriges Fachwerkhaus mit Steinfundament und Satteldach, dessen Dach jedoch aus Platten statt Stroh besteht und dessen Fenster rote Bögen statt dunkler Rechtecke sind.",
+      "geometry_problems": [
+        "Dach: Ersetze die braunen Dachplatten durch Stroh (thatch) mit überstehendem Dachrand von ca. 0.3 m und sichtbarer Strohfaser-Optik.",
+        "Fenster: Ersetze die roten, bogenförmigen Öffnungen vorne durch dunkle, rechteckige Fensterausschnitte in oberer und unterer Wandhälfte.",
+        "Gesamtmaßstab: Erhöhe die Gebäudehöhe um ca. 1.0 m auf 5.0 m und verringere die Breite um ca. 0.5 m auf 4.0 m, um das Referenzverhältnis Höhe:Breite 1:1.3 zu erreichen.",
+        "Wandstreben: Füge in den Fachwerk-Feldern fehlende diagonale Streben hinzu, sodass X-Formen entstehen, wie in der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1138284,
+    "model.fbx": 1909580
+  }
+}

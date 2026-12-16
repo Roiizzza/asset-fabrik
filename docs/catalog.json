@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T17:26:50Z",
-  "count": 154,
+  "generated": "2026-12-16T17:28:17Z",
+  "count": 158,
   "categories": {
+    "architecture": 15,
     "containers": 15,
+    "tools": 14,
     "vehicles": 14,
-    "architecture": 14,
-    "tools": 13,
+    "decoration": 13,
+    "props": 13,
     "furniture": 13,
     "characters-accessories": 13,
     "nature": 13,
     "food": 13,
-    "decoration": 12,
-    "props": 12,
     "weapons": 11,
     "sci-fi": 11
   },
@@ -73,6 +73,231 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "medieval-wooden-signpost",
+      "name": "Medieval Wooden Signpost",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "A weathered wooden signpost with iron brackets, a hanging sign board, and a decorative finial, typical for village roads.",
+      "tags": [
+        "signpost",
+        "wood",
+        "iron",
+        "hand-painted"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.309,
+        0.583,
+        2.5
+      ],
+      "created": "2026-12-16T17:19:11Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron",
+        "hemp_rope"
+      ],
+      "files": {
+        "glb": "assets/medieval-wooden-signpost/model.glb",
+        "preview": "assets/medieval-wooden-signpost/preview.webp",
+        "fbx": "assets/medieval-wooden-signpost/model.fbx",
+        "concept": "assets/medieval-wooden-signpost/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1158720,
+        "model.fbx": 2077484
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein mittelalterliches Holzschild-Modell mit den Hauptteilen, aber die linke Schildseite fehlt die ausgefranste Zerklüftung, der Pfosten ist zu kurz und die charakteristische Bemalung fehlt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-woodworking-plane",
+      "name": "Medieval Woodworking Plane",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "A compact hand plane with a wooden body, iron blade, brass depth knob, and leather tote for shavings.",
+      "tags": [
+        "plane",
+        "woodworking",
+        "tool",
+        "hand-painted"
+      ],
+      "tris": 4909,
+      "dims": [
+        0.246,
+        0.069,
+        0.1
+      ],
+      "created": "2026-12-16T17:19:02Z",
+      "method": "trellis",
+      "materials": [
+        "beech_wood",
+        "steel_blade",
+        "brass_knob"
+      ],
+      "files": {
+        "glb": "assets/medieval-woodworking-plane/model.glb",
+        "preview": "assets/medieval-woodworking-plane/preview.webp",
+        "fbx": "assets/medieval-woodworking-plane/model.fbx",
+        "concept": "assets/medieval-woodworking-plane/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 574496,
+        "model.fbx": 1528268
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedrigpolydes Holz-Hobelmodell mit Messingknopf und Hebelkappe, das grob an eine mittelalterliche Holzformhobel erinnert, aber zu rundlich und ohne klare Sohlenabgrenzung ist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          1,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-iron-cauldron",
+      "name": "Medieval Iron Cauldron",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "A cast‑iron cauldron on three stubby legs with a bail handle, a domed lid, and decorative riveted band.",
+      "tags": [
+        "cauldron",
+        "iron",
+        "cooking",
+        "hand-painted"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.653,
+        0.653,
+        0.6
+      ],
+      "created": "2026-12-16T17:11:34Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "bronze_handle",
+        "leather_lid_grip"
+      ],
+      "files": {
+        "glb": "assets/medieval-iron-cauldron/model.glb",
+        "preview": "assets/medieval-iron-cauldron/preview.webp",
+        "fbx": "assets/medieval-iron-cauldron/model.fbx",
+        "concept": "assets/medieval-iron-cauldron/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127076,
+        "model.fbx": 1889132
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler Kessel mit Deckel und Henkeln, dem jedoch die drei spreizenden Beine fehlen und dessen Körper zu zylindrisch statt kugelbauchig ist.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-timber-frame-stable",
+      "name": "Medieval Timber Frame Stable",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "A modest stable with stone foundations, exposed timber framing, a thatched roof, and a sliding wooden door.",
+      "tags": [
+        "stable",
+        "timber-frame",
+        "stone",
+        "thatch",
+        "architecture"
+      ],
+      "tris": 9999,
+      "dims": [
+        5.33,
+        6.551,
+        5.0
+      ],
+      "created": "2026-12-16T17:09:52Z",
+      "method": "trellis",
+      "materials": [
+        "fieldstone",
+        "oak_timber",
+        "thatch_roof"
+      ],
+      "files": {
+        "glb": "assets/medieval-timber-frame-stable/model.glb",
+        "preview": "assets/medieval-timber-frame-stable/preview.webp",
+        "fbx": "assets/medieval-timber-frame-stable/model.fbx",
+        "concept": "assets/medieval-timber-frame-stable/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138284,
+        "model.fbx": 1909580
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedriges Fachwerkhaus mit Steinfundament und Satteldach, dessen Dach jedoch aus Platten statt Stroh besteht und dessen Fenster rote Bögen statt dunkler Rechtecke sind.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

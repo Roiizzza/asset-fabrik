@@ -1,0 +1,174 @@
+{
+  "id": "medieval-woodworking-plane",
+  "name": "Medieval Woodworking Plane",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "A compact hand plane with a wooden body, iron blade, brass depth knob, and leather tote for shavings.",
+  "tags": [
+    "plane",
+    "woodworking",
+    "tool",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.3,
+    0.15,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "beech_wood",
+      "color": "#8B4513",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood grain texture, top-down"
+    },
+    {
+      "name": "steel_blade",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel surface with fine scratches"
+    },
+    {
+      "name": "brass_knob",
+      "color": "#B8860B",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed brass texture"
+    }
+  ],
+  "created": "2026-12-16T17:19:02Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 4909,
+  "verts": 3064,
+  "dims": [
+    0.246,
+    0.069,
+    0.1
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein niedrigpolydes Holz-Hobelmodell mit Messingknopf und Hebelkappe, das grob an eine mittelalterliche Holzformhobel erinnert, aber zu rundlich und ohne klare Sohlenabgrenzung ist.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      1,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das gebaute Modell ist ein hölzernes Fass mit Metallbändern und hat keinerlei Ähnlichkeit mit einer mittelalterlichen Holzhobel.",
+      "geometry_problems": [
+        "Ersetze das tonnenförmige Fass-Modell durch einen rechteckigen, flachen Hobel-Korpus mit flacher Sohle (ca. 0,3 m breit, 0,15 m tief, 0,1 m hoch).",
+        "Füge eine breite, flache rechteckige Sohle mit zentralem offenem Schlitz unter den Korpus hinzu.",
+        "Bringe einen gebogenen Holzgriff hinten rechts senkrecht am Korpus an.",
+        "Platziere einen runden Messingzylinder als Knopf vorne auf dem Korpus."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt einen dunklen Holztuch mit Riemen und Deckel statt eines mittelalterlichen Holzhobels.",
+      "geometry_problems": [
+        "Das gesamte Objekt ist ein Truch statt eines Hobels; remodeliere die Geometrie zu einem flachen Holzhobel mit Sohle und Korpus gemäß Referenz (ca. 0.3 x 0.15 x 0.1 m).",
+        "Fehlende Sohle mit zentralem Mund-Schlitz; füge eine breite, flache Holzsohle mit Öffnung in der Unterseite hinzu.",
+        "Fehlender gebogener hinterer Holzgriff (Tote); füge einen senkrechten Holzgriff am hinteren Ende des Korpus hinzu.",
+        "Fehlender vorderer Messingknopf und schräges Eisen; füge einen Messingzylinder vorne auf den Korpus und eine Keilstahlplatte in den Schlitz ein."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein niedrigpolydes Holz-Hobelmodell mit Messingknopf und Hebelkappe, das grob an eine mittelalterliche Holzformhobel erinnert, aber zu rundlich und ohne klare Sohlenabgrenzung ist.",
+      "geometry_problems": [
+        "Sohle: Die Unterseite ist zu dick (ca. 0.05 m) und abgerundet; auf ca. 0.02 m flach abflachen und rechteckige Kanten herstellen.",
+        "Mund-Schlitz: Der offene Schlitz in der Sohle vorn fehlt; einen rechteckigen Schlitz von ca. 0.04 m Breite x 0.02 m Tiefe in die Sohle fräsen.",
+        "Hinterer Griff: Der Griff hinten rechts ist zu klein und verschmilzt mit dem Korpus; als separaten senkrechten gebogenen Holzgriff ca. 0.08 m hoch herausarbeiten.",
+        "Korpus: Die Vorderseite ist zu stumpf und rundlich; vorne spitzer zulaufen lassen und die obere Kante flacher gestalten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches, langes Holzbrett ohne erkennbare Hobel-Teile wie gebogenen Griff, Messingknopf oder Eisenblatt.",
+      "geometry_problems": [
+        "Hinterer Griff: Gebogener Holzgriff hinten rechts als senkrechte, gebogene Form hinzufügen (Referenzhöhe ca. 0.05 m).",
+        "Messingknopf: Runden Zylinder vorne auf dem Korpus platzieren (Durchmesser ca. 0.03 m, Höhe ca. 0.02 m).",
+        "Eisen und Hebelkappe: Schräge Stahlplatte im zentralen Schlitz mit flacher Hebelkappe darüber einfügen.",
+        "Sohle: Zentralen offenen Schlitz (Mund) in die Sohle fräsen/schneiden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 574496,
+    "model.fbx": 1528268
+  }
+}

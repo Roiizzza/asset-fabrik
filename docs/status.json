@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T17:26:50Z",
-  "pending": 35,
+  "updated": "2026-12-16T17:28:17Z",
+  "pending": 31,
   "failed": 85,
-  "today": 124,
+  "today": 128,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 124,
-    "trixie": 124,
-    "vera": 554,
-    "ida": 35
+    "flo": 128,
+    "trixie": 128,
+    "vera": 573,
+    "ida": 31
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 30,
-      "pending": 10
+      "assets": 34,
+      "pending": 6
     },
     {
       "slot": "B",
@@ -30,7 +30,7 @@
       "pending": 7
     }
   ],
-  "total": 154,
+  "total": 158,
   "recent": [
     {
       "id": "medieval-crossbow",
@@ -38,6 +38,34 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T17:26:19Z"
+    },
+    {
+      "id": "medieval-wooden-signpost",
+      "name": "Medieval Wooden Signpost",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T17:19:11Z"
+    },
+    {
+      "id": "medieval-woodworking-plane",
+      "name": "Medieval Woodworking Plane",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T17:19:02Z"
+    },
+    {
+      "id": "medieval-iron-cauldron",
+      "name": "Medieval Iron Cauldron",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T17:11:34Z"
+    },
+    {
+      "id": "medieval-timber-frame-stable",
+      "name": "Medieval Timber Frame Stable",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T17:09:52Z"
     },
     {
       "id": "mag-lock-torque-wrench",
@@ -59,34 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T16:45:27Z"
-    },
-    {
-      "id": "cartoon-chunky-lunar-rover",
-      "name": "Cartoon Chunky Lunar Rover",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T16:21:13Z"
-    },
-    {
-      "id": "hand-painted-fantasy-rune-pendant",
-      "name": "Hand-Painted Fantasy Rune Pendant",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T16:19:55Z"
-    },
-    {
-      "id": "fantasy-stone-cairn",
-      "name": "Fantasy Stone Cairn",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T16:16:10Z"
-    },
-    {
-      "id": "scrap-tow-sled",
-      "name": "Scrap Tow Sled",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T16:09:17Z"
     }
   ]
 }

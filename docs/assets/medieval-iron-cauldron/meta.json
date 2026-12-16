@@ -1,0 +1,194 @@
+{
+  "id": "medieval-iron-cauldron",
+  "name": "Medieval Iron Cauldron",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "A cast‑iron cauldron on three stubby legs with a bail handle, a domed lid, and decorative riveted band.",
+  "tags": [
+    "cauldron",
+    "iron",
+    "cooking",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#1E1510",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron surface with subtle pitting"
+    },
+    {
+      "name": "bronze_handle",
+      "color": "#8B5A2B",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable polished bronze texture"
+    },
+    {
+      "name": "leather_lid_grip",
+      "color": "#3E2A1E",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture"
+    }
+  ],
+  "created": "2026-12-16T17:11:34Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9531,
+  "dims": [
+    0.653,
+    0.653,
+    0.6
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler Kessel mit Deckel und Henkeln, dem jedoch die drei spreizenden Beine fehlen und dessen Körper zu zylindrisch statt kugelbauchig ist.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein offener, dunkel gefärbter Kessel mit drei dünnen Beinen und breitem Rand, dem jedoch Deckel, Henkel und Verzierungen fehlen.",
+      "geometry_problems": [
+        "Deckel fehlt komplett: Füge eine kuppelförmige Abdeckung auf den Körper, Durchmesser leicht kleiner als Körpermaximum, Höhe ca. 0.15 m.",
+        "Deckelknopf fehlt: Setze einen Zylinder mit abgerundeter Spitze mittig auf den Deckel, ca. 0.05 m hoch.",
+        "Seitenhenkel fehlen: Füge links und rechts am oberen Randband Metallschlaufen als Henkel hinzu.",
+        "Beine zu dünn und zu lang: Ändere die drei Beine zu kurzen, stubby Prismen, nach außen gespreizt, Länge ca. 0.1 m, Dicke ca. 0.08 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein offener, dunkelbrauner Kessel mit drei Beinen und Henkeln, dem jedoch Deckel, Deckelknopf und Blattverzierungen fehlen.",
+      "geometry_problems": [
+        "deckel: Fehlt komplett; als Kuppel auf den oberen Körperrand setzen, Durchmesser leicht kleiner als Körpermaximum, Höhe ca. 0.1 m.",
+        "deckelknopf: Fehlt komplett; als Zylinder mit abgerundeter Spitze mittig auf den Deckel setzen, Höhe ca. 0.05 m.",
+        "koerper: Zu zylindrisch; in kugelbauchige Form überarbeiten, unterer Bereich runder ausformen, Breite:Höhe-Verhältnis ca. 1:1.2 einhalten.",
+        "blattmuster: Fehlen; erhabene Blattmuster als Geometrie auf Körper und Deckel hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Kessel mit Deckel und Henkeln, dem jedoch die drei spreizenden Beine fehlen und dessen Körper zu zylindrisch statt kugelbauchig ist.",
+      "geometry_problems": [
+        "Füge drei kurze, nach außen gespreizte Beine am unteren Körper hinzu (je ca. 0.05 m hoch, 0.04 m breit), damit der Kessel steht wie in der Referenz.",
+        "Mache den Körper kugelbauchiger und weniger zylindrisch, mit maximalem Durchmesser in der Mitte und leichter Verjüngung nach oben (Referenz: Breite:Höhe ca. 1:1.2).",
+        "Ersetze die gezackten Zinnen am oberen Randband durch runde, erhabene Nieten in gleichmäßigem Abstand."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein offener, zylindrischer Kessel mit klauenartigen Henkeln und fehlendem Deckel, der nicht an den mittelalterlichen Kessel mit Kuppel erinnert.",
+      "geometry_problems": [
+        "deckel: Fehlt komplett. Setze einen kuppelförmigen Deckel (Durchmesser leicht kleiner als Körpermaximum) mittig auf den Körper.",
+        "deckelknopf: Fehlt. Setze einen Zylinder mit abgerundeter Spitze mittig auf den Deckel.",
+        "seitenhenkel: Ersetze die aktuellen klauenartigen Henkel durch einfache Metallschlaufen, links und rechts am oberen Körperrand.",
+        "randband: Fehlt. Füge ein dickes Torus/Zylinder umlaufend am oberen Körperrand hinzu, mit Nieten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkler, kugeliger Kessel mit drei kurzen Beinen und seitlichen Henkeln, dem jedoch der kuppelförmige Deckel mit Knopf, Nieten und Blattmuster fehlen.",
+      "geometry_problems": [
+        "Deckel: Fehlender kuppelförmiger Deckel; aktuell nur flacher Ring am oberen Rand. Einen kuppelförmigen Deckel mit Durchmesser leicht kleiner als Körpermax und Höhe ca. 0.1 m aufsetzen.",
+        "Deckelknopf: Fehlender Zylinder mit abgerundeter Spitze mittig auf dem Deckel; hinzufügen, Höhe ca. 0.05 m, Durchmesser ca. 0.08 m.",
+        "Nieten: Fehlende Nieten am Randband; als kleine Zylinder umlaufend am oberen Körperrand anbringen, Abstand ca. 0.05 m.",
+        "Blattmuster: Fehlende erhabene Blattmuster auf Körper und Deckel; als Relief oder Displacement auf die Oberflächen aufbringen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1127076,
+    "model.fbx": 1889132
+  }
+}
