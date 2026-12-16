@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-honey-jar",
+  "name": "Cute Pastel Honey Jar",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein rundes Honigglas mit Holzdeckel, Etikett und einem darin liegenden Honiglöffel in sanften Pastelltönen.",
+  "tags": [
+    "honey",
+    "jar",
+    "dipper",
+    "sweet",
+    "kitchen"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "glass",
+      "color": "#fefae0",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture with subtle refraction noise, top-down"
+    },
+    {
+      "name": "wood_lid",
+      "color": "#d4a373",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light wood grain texture, top-down"
+    },
+    {
+      "name": "honey",
+      "color": "#f4c430",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable viscous amber liquid texture with bubble clusters, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel low poly honey jar with wooden lid and dipper, isolated on neutral background, soft studio lighting, 3d render",
+  "trellis_prompt": "low poly cute pastel honey jar wooden lid dipper",
+  "build_notes": "The jar body is a tapered cylinder. The lid is a flat cylinder with a thin torus rim. The label is a thin scaled box wrapped around the upper body. The dipper stick is a long thin cylinder. The dipper head is a sphere flattened on top with a torus groove. A small tag hangs from the lid via a thin cylinder string. Tiny air bubbles are small spheres inside the honey volume.",
+  "created": "2026-12-16T22:52:51Z",
+  "attempts": 0
+}

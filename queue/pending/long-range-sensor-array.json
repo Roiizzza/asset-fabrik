@@ -1,0 +1,49 @@
+{
+  "id": "long-range-sensor-array",
+  "name": "Long-Range Sensor Array",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine schwenkbare Sensoranlage mit Haupt- und Sekundärspiegel, Wellenleiterhörnern und Kühlrippen für orbitalen oder bodenbasierten Einsatz.",
+  "tags": [
+    "sensor",
+    "array",
+    "communication",
+    "dish",
+    "hard-surface"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    2.5,
+    2.5,
+    3.2
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#3b4d5e",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed titanium alloy texture with fine machining marks and subtle dirt in recesses"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#1a2a3a",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark tinted glass texture with subtle hexagonal grid pattern for sensor surface"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#ff8800",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing indicator light texture, sharp square shape, warm orange emission"
+    }
+  ],
+  "image_prompt": "Sci-fi long range sensor array, large parabolic main dish, secondary convex dish, waveguide horns, cooling fins, azimuth/elevation mount, brushed metal and dark glass, glowing orange accents, studio lighting, neutral background",
+  "trellis_prompt": "sci-fi sensor array, dual dishes, waveguide horns, brushed metal, hard surfac",
+  "build_notes": "Build a sturdy base box with a vertical azimuth cylinder. Mount an elevation housing box on top. Construct the main dish from a large flattened cone or stacked rings. Add a smaller secondary dish cone near the focal point. Attach three waveguide horn cones around the center. Create cooling fin boxes radiating from the rear housing. Add cable cylinders and status light spheres.",
+  "created": "2026-12-16T22:55:43Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

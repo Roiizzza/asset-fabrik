@@ -1,0 +1,42 @@
+{
+  "id": "medieval-stone-staircase",
+  "name": "Medieval Stone Staircase",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine abgenutzte Steinstiege mit schmiedeeisernem Geländer, die zu einem Turmaufgang führt.",
+  "tags": [
+    "architecture",
+    "stairs",
+    "stone",
+    "iron",
+    "hand-painted"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    2.5,
+    3.0,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7a7a7a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered medieval stone texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#3b3b3b",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark wrought iron texture, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a medieval stone staircase with iron railing, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval stone staircase with iron railing",
+  "build_notes": "The staircase is built from a series of box primitives for each step, tapered slightly upward. A long vertical box forms the central stringer, with smaller boxes attached as risers. Cylinder primitives create the iron balusters spaced evenly along the sides. A thin torus forms the handrail running along the top of the balusters. All parts are scaled to match a 2.5 m wide, 3 m deep, 4 m high stairwell.",
+  "created": "2026-12-16T22:54:26Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

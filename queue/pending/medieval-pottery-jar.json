@@ -1,0 +1,50 @@
+{
+  "id": "medieval-pottery-jar",
+  "name": "Medieval Pottery Jar",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer glasierter Tonkrug mit Deckel, Seilhenkeln und abgenutzter Oberfläche.",
+  "tags": [
+    "containers",
+    "pottery",
+    "jar",
+    "ceramic",
+    "rope",
+    "hand-painted"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.5,
+    0.5,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "ceramic",
+      "color": "#c19a6b",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed medieval pottery texture, top-down"
+    },
+    {
+      "name": "rope",
+      "color": "#5d4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable natural hemp rope texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron texture, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a medieval glazed pottery jar with rope handles, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval glazed pottery jar with rope handles",
+  "build_notes": "The jar body is a large tapered cylinder capped with a shallow cone for the neck. A smaller cylinder forms the lid, attached with a thin torus as a hinge. Two rope handles are created from bent tube primitives (approximated by a series of small cylinders) arching from neck to shoulder. A thin box forms a decorative band around the midsection. Dimensions are 0.5 m diameter, 0.7 m height.",
+  "created": "2026-12-16T22:54:26Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

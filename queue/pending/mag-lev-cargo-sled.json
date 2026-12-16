@@ -1,0 +1,49 @@
+{
+  "id": "mag-lev-cargo-sled",
+  "name": "Mag-Lev Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender Lastenschlitten mit vier Maglev-Pods, Frachtgurtschienen, Steuerkonsole und nach hinten versetzten Triebwerken.",
+  "tags": [
+    "vehicle",
+    "hover",
+    "cargo",
+    "maglev",
+    "hard-surface"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    3.0,
+    2.0,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "deck_plating",
+      "color": "#1e2a35",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal deck plate texture with raised diamond pattern and oil stains"
+    },
+    {
+      "name": "pod_housing",
+      "color": "#4a5a6a",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable medium grey sci-fi panel texture with recessed screw heads and cooling slots"
+    },
+    {
+      "name": "thruster_glow",
+      "color": "#00aaff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable intense blue plasma emission texture with radial gradient and particle streaks"
+    }
+  ],
+  "image_prompt": "Sci-fi maglev cargo sled, flat rectangular deck, four cylindrical levitation pods at corners, rear thruster block, cargo locking rails, minimal control console, dark gunmetal and blue glow, studio lighting, neutral background",
+  "trellis_prompt": "sci-fi maglev cargo sled, 4 levitation pods, rear thrusters, cargo rails, har",
+  "build_notes": "Create a long flat deck box with raised edge boxes for cargo rails. Build a tapered front cowl box. Construct four mag-lev pod housings using vertical cylinders with flattened bottom boxes. Detail pods with intake slit boxes. Add a rear thruster housing box with an emissive rear face. Place a small control console box near the front. Add landing skid boxes underneath the deck. Finish with antenna mast cylinder and cooling vent boxes.",
+  "created": "2026-12-16T22:55:43Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

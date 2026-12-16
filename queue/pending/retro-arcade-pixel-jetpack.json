@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-pixel-jetpack",
+  "name": "Retro Arcade Pixel Jetpack",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein blockiger Jetpack im 80er-Jahre-Arcade-Look mit zwei Treibstofftanks, Düsen und Pixel-Display.",
+  "tags": [
+    "jetpack",
+    "retro",
+    "arcade",
+    "sci-fi",
+    "accessory"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.45,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#e8e8e8",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth white plastic texture with subtle injection molding marks, top-down"
+    },
+    {
+      "name": "red_accent",
+      "color": "#ff3b30",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red plastic texture, top-down"
+    },
+    {
+      "name": "dark_screen",
+      "color": "#1c1c1c",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable black glass screen texture with pixel grid, top-down"
+    }
+  ],
+  "image_prompt": "retro arcade style low poly pixel jetpack white red, isolated on neutral background, orthographic view, 3d render",
+  "trellis_prompt": "low poly retro arcade pixel jetpack white red tanks",
+  "build_notes": "Main chassis is a large rounded box. Two fuel tanks are vertical cylinders attached to the sides. Two engine nozzles are cones pointing downward at the bottom. A control box sits on top front with a flat cylinder display. Shoulder straps are flattened boxes curving over the tanks. An antenna is a thin cylinder on top. Thruster flames are elongated cones with a torus base. Mounting clips are small boxes on the back.",
+  "created": "2026-12-16T22:52:51Z",
+  "attempts": 0
+}

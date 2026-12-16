@@ -1,0 +1,42 @@
+{
+  "id": "modular-corridor-junction",
+  "name": "Modular Corridor Junction",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein quadratisches Korridormodul mit vier Anschlussflanschen, integrierter Beleuchtung und Kabelkanälen für den Bau verzweigter Stationsgänge.",
+  "tags": [
+    "corridor",
+    "modular",
+    "station",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    4.0,
+    4.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a3a4a",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi metal panel texture with rivets, subtle scratches and panel lines, top-down view"
+    },
+    {
+      "name": "emissive_trim",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing neon strip texture, sharp edges, cool cyan emission"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface corridor junction, 4-way connection, metal panels, glowing cyan light strips, clean technical look, neutral grey background, unreal engine 5 render",
+  "trellis_prompt": "sci-fi modular corridor junction, metal panels, glowing cyan strips, hard sur",
+  "build_notes": "Create a central cubic hub. Extrude four large flange boxes on each side for door connections. Add a thin ceiling box with an emissive face for the light strip. Build floor grating from thin crossed boxes. Attach vertical pipe cylinders in corners. Add horizontal cable tray boxes along walls. Detail with small bolt cylinders and panel line insets.",
+  "created": "2026-12-16T22:55:43Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

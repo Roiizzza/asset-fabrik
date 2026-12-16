@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-cloud-car",
+  "name": "Cute Pastel Cloud Car",
+  "category": "vehicles",
+  "style": "cute pastel",
+  "description": "Ein kleines, wolkenförmiges Auto mit runden Rädern, Lenkrad und Pastell-Lackierung im Cartoon-Look.",
+  "tags": [
+    "car",
+    "cloud",
+    "cute",
+    "vehicle",
+    "pastel"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    1.2,
+    0.7,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "pastel_blue",
+      "color": "#a8d0e6",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel blue car paint texture with subtle orange peel, top-down"
+    },
+    {
+      "name": "pastel_pink",
+      "color": "#f8b8c8",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel pink plastic texture, top-down"
+    },
+    {
+      "name": "white_tire",
+      "color": "#ffffff",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white rubber tire texture with shallow tread pattern, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel low poly cloud shaped car round wheels, isolated on neutral background, soft shadows, 3d render",
+  "trellis_prompt": "low poly cute pastel cloud car round wheels",
+  "build_notes": "Main body is a union of 3-4 overlapping spheres and boxes creating a cloud silhouette. Four wheels are wide cylinders with torus rims. Axles are cylinders passing through the body. Steering wheel is a torus on a cylinder column. Seats are rounded boxes. Headlights are small spheres at front. Exhaust puff is a small sphere at rear. Antenna is a thin cylinder with a sphere tip.",
+  "created": "2026-12-16T22:52:51Z",
+  "attempts": 0
+}

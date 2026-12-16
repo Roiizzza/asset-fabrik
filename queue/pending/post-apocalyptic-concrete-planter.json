@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-concrete-planter",
+  "name": "Post-Apocalyptic Concrete Planter",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Ein schwerer, rissiger Betonpflanzer mit vertrocknetem Busch, freiliegender Bewehrung und Graffiti.",
+  "tags": [
+    "planter",
+    "concrete",
+    "dead-plant",
+    "wasteland",
+    "ruin"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.6,
+    0.6,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "concrete",
+      "color": "#7d7d7d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered concrete texture with cracks, stains and aggregate exposure, top-down"
+    },
+    {
+      "name": "rebar_rust",
+      "color": "#8b3e2f",
+      "roughness": 0.6,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusty corroded steel rebar texture, top-down"
+    },
+    {
+      "name": "dead_wood",
+      "color": "#3d2b1f",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry cracked dark bark texture, top-down"
+    }
+  ],
+  "image_prompt": "post-apocalyptic low poly concrete planter cracked rebar dead bush, isolated on neutral background, harsh sunlight, 3d render",
+  "trellis_prompt": "low poly post-apocalyptic concrete planter dead bush rebar",
+  "build_notes": "The planter base is a large truncated pyramid box. Vertical wall segments are boxes with boolean-subtracted crack grooves. Exposed rebar rods are cylinders protruding from the top rim and cracks. The dead bush is a cluster of thin cones and cylinders branching upward. Soil fill is a flat box at the top interior. Graffiti is a thin box floating on one side. Drainage hole is a cylinder boolean at the bottom. Moss patches are small flattened spheres on the rim.",
+  "created": "2026-12-16T22:52:51Z",
+  "attempts": 0
+}
