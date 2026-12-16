@@ -42,6 +42,6 @@
   "trellis_prompt": "retro arcade pixel wrench blocky handle adjustable jaw neon",
   "build_notes": "A long rectangular box 0.35×0.04×0.04 m forms the handle. A larger box at the end creates the adjustable jaw, split into two halves by a thin gap. A small cylinder acts as the pivot bolt. Neon tubes are modeled as thin glowing cylinders along the handle edges. Additional small boxes on the handle serve as grip ridges.",
   "created": "2026-12-16T02:29:13Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

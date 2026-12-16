@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T02:55:34Z",
-  "pending": 13,
+  "updated": "2026-12-16T02:59:12Z",
+  "pending": 11,
   "failed": 29,
-  "today": 20,
+  "today": 22,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 20,
-    "trixie": 20,
-    "vera": 89,
-    "ida": 13
+    "flo": 22,
+    "trixie": 22,
+    "vera": 95,
+    "ida": 11
   },
-  "total": 50,
+  "total": 52,
   "recent": [
+    {
+      "id": "low-poly-stylized-mineral-vein",
+      "name": "Low-Poly Stylized Mineral Vein",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T02:58:56Z"
+    },
+    {
+      "id": "cartoon-chunky-street-lamp",
+      "name": "Cartoon Chunky Street Lamp",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:57:33Z"
+    },
     {
       "id": "cartoon-chunky-wall-clock",
       "name": "Cartoon Chunky Wall Clock",
@@ -57,20 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T02:03:28Z"
-    },
-    {
-      "id": "sci-fi-power-relay",
-      "name": "Sci-Fi Power Relay",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T01:57:21Z"
-    },
-    {
-      "id": "cute-pastel-tea-chest",
-      "name": "Cute Pastel Tea Chest",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T01:46:40Z"
     }
   ]
 }

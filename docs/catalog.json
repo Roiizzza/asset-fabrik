@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T02:55:34Z",
-  "count": 50,
+  "generated": "2026-12-16T02:59:12Z",
+  "count": 52,
   "categories": {
     "architecture": 6,
     "food": 6,
+    "nature": 5,
     "vehicles": 5,
     "containers": 5,
+    "props": 4,
     "decoration": 4,
-    "nature": 4,
     "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
-    "props": 3,
     "tools": 3,
     "sci-fi": 2
   },
@@ -20,6 +20,113 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-mineral-vein",
+      "name": "Low-Poly Stylized Mineral Vein",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Eine Gruppe kantiger Erzbrocken, die als Mineralader aus dem Boden ragen, bestehend aus mehreren prismatischen Blöcken.",
+      "tags": [
+        "mineral",
+        "ore",
+        "low-poly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.517,
+        0.6
+      ],
+      "created": "2026-12-16T02:58:56Z",
+      "method": "trellis",
+      "materials": [
+        "rock_base",
+        "ore_highlight",
+        "crystal_accent"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-mineral-vein/model.glb",
+        "preview": "assets/low-poly-stylized-mineral-vein/preview.webp",
+        "fbx": "assets/low-poly-stylized-mineral-vein/model.fbx",
+        "concept": "assets/low-poly-stylized-mineral-vein/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111452,
+        "model.fbx": 1813324
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedrig polygonierter Kristallcluster auf flacher Basis, der grob einer Mineralader ähnelt, aber durch überzählige kleine Spitzen, fehlende Höhe der zentralen Spitze und fehlende Texturen von der ",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-street-lamp",
+      "name": "Cartoon Chunky Street Lamp",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "Eine überdimensionale Laterne mit massivem Sockel, dickem Mast, Laternenkopf und dekorativen Streben im Cartoon-Look.",
+      "tags": [
+        "street-lamp",
+        "lamp",
+        "cartoon"
+      ],
+      "tris": 2951,
+      "dims": [
+        0.565,
+        0.564,
+        4.0
+      ],
+      "created": "2026-12-16T02:57:33Z",
+      "method": "trellis",
+      "materials": [
+        "metal_base",
+        "glass_lens",
+        "decorative_band"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-street-lamp/model.glb",
+        "preview": "assets/cartoon-chunky-street-lamp/preview.webp",
+        "fbx": "assets/cartoon-chunky-street-lamp/model.fbx",
+        "concept": "assets/cartoon-chunky-street-lamp/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 374076,
+        "model.fbx": 1168268
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine graue, untexturierte Straßenlaterne ohne die charakteristischen grünen Akzente, den beigen Sockel und die farbigen Glasflächen der Referenz.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-wall-clock",
       "name": "Cartoon Chunky Wall Clock",

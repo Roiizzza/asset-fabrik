@@ -1,0 +1,144 @@
+{
+  "id": "low-poly-stylized-mineral-vein",
+  "name": "Low-Poly Stylized Mineral Vein",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine Gruppe kantiger Erzbrocken, die als Mineralader aus dem Boden ragen, bestehend aus mehreren prismatischen Blöcken.",
+  "tags": [
+    "mineral",
+    "ore",
+    "low-poly"
+  ],
+  "size_m": [
+    1.2,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "rock_base",
+      "color": "#B2AFA5",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rough stone texture, top-down"
+    },
+    {
+      "name": "ore_highlight",
+      "color": "#9E9E9E",
+      "roughness": 0.6,
+      "metallic": 0.7,
+      "texture_prompt": "seamless rusted iron ore texture, top-down"
+    },
+    {
+      "name": "crystal_accent",
+      "color": "#808080",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless faceted teal crystal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:58:56Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8126,
+  "dims": [
+    0.579,
+    0.517,
+    0.6
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein niedrig polygonierter Kristallcluster auf flacher Basis, der grob einer Mineralader ähnelt, aber durch überzählige kleine Spitzen, fehlende Höhe der zentralen Spitze und fehlende Texturen von der ",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein bräunlich-oranger Kristallcluster mit ähnlicher Silhouette wie die Referenz, aber völlig falschen Grautönen und Materialien.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein niedrig polygonierter Kristallcluster auf flacher Basis, der grob einer Mineralader ähnelt, aber durch überzählige kleine Spitzen, fehlende Höhe der zentralen Spitze und fehlende Texturen von der ",
+      "geometry_problems": [
+        "Entferne die zusätzlichen kleinen Kristallspitzen an den Außenseiten des Clusters, sodass nur die fünf Hauptteile (Basis, zentraler, linker, rechter vorderer, rechter hinterer Kristall) deutlich getrennt erkennbar bleiben.",
+        "Verlängere den zentralen Kristall um ca. 0.15 m nach oben, sodass er deutlich höher als die seitlichen Kristalle ragt und die Referenzsilhouette mit dominanter zentraler Spitze trifft.",
+        "Reduziere die Gesamtbreite um ca. 0.2 m oder erhöhe die Gesamthöhe um ca. 0.15 m, um das Breite:Höhe-Verhältnis von ca. 1:1.5 der Referenz zu erreichen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, einfarbiger Blockhaufen mit sichtbaren Geometrielücken, der nicht an einen kompakten Kristallcluster auf flachem Felsboden erinnert.",
+      "geometry_problems": [
+        "Basis: Ersetzen Sie den massiven Unterbau durch ein flaches, unregelmäßiges Polygon-Prisma als Fundament, ca. 0,2 m hoch und ca. 1,0 m breit, unter den Kristallen.",
+        "Geometrie: Schließen Sie die sichtbaren schwarzen Löcher und fehlenden Faces an der Vorder- und rechten Seite, sodass keine Hohlräume mehr vorhanden sind.",
+        "Zentraler Kristall: Fügen Sie hinten-mittig einen eigenständigen, hohen spitzen Polyeder hinzu, der ca. 0,5 m ragt und sich nach oben verjüngt.",
+        "Seitliche Kristalle: Modellieren Sie linken und rechten Kristall als separate, mittelgroße spitze Polyeder, die an die Basis angelehnt sind, statt als Teil eines zusammengewürfelten Blockhaufens."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1111452,
+    "model.fbx": 1813324
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "cartoon-chunky-street-lamp",
+  "name": "Cartoon Chunky Street Lamp",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine überdimensionale Laterne mit massivem Sockel, dickem Mast, Laternenkopf und dekorativen Streben im Cartoon-Look.",
+  "tags": [
+    "street-lamp",
+    "lamp",
+    "cartoon"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "metal_base",
+      "color": "#3a3a3a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless painted dark metal texture, top-down"
+    },
+    {
+      "name": "glass_lens",
+      "color": "#ffcc00",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless clear yellow glass texture, top-down"
+    },
+    {
+      "name": "decorative_band",
+      "color": "#d4a017",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless shiny gold metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:57:33Z",
+  "method": "trellis",
+  "tris": 2951,
+  "verts": 2337,
+  "dims": [
+    0.565,
+    0.564,
+    4.0
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine graue, untexturierte Straßenlaterne ohne die charakteristischen grünen Akzente, den beigen Sockel und die farbigen Glasflächen der Referenz.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine graue, untexturierte Straßenlaterne ohne die charakteristischen grünen Akzente, den beigen Sockel und die farbigen Glasflächen der Referenz.",
+      "geometry_problems": [
+        "Grüner Ring 1 fehlt: Füge einen kurzen hellgrünen Zylinder zwischen Sockel und Mast ein (ca. 0.15 m hoch, etwas breiter als der Mast).",
+        "Grüner Ring 2 fehlt: Füge einen kurzen hellgrünen Zylinder direkt unter den Laternenkopf ein.",
+        "Sockel nicht geteilt: Teile den Sockel in einen unteren beige abgerundeten Quader und einen oberen dunkelgrauen abgerundeten Zylinder.",
+        "Glasflächen nicht separat: Trenne die vier Glasflächen vom Laternenrahmen und forme sie als helle Trapeze."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine zu schlanke Laterne mit grünem Sockel statt beigem Unterbau und falscher Kopfspitze.",
+      "geometry_problems": [
+        "Füge ganz unten einen breiten, flachen, abgerundeten Quader in Beige hinzu (ca. 0.5 x 0.5 x 0.3 m), da der untere Sockel fehlt oder durch den grünen Sockel ersetzt wurde.",
+        "Erhöhe den Mast-Durchmesser auf ca. 0.85 m bei einer Mast-Höhe von ca. 3.0 m (Verhältnis 1:3.5), aktuell ist der Mast viel zu schlank und nicht chunky.",
+        "Vergrößere die Breite des Laternenrahmens auf ca. 0.7 m, sodass der Kopf deutlich breiter als der Mast ist.",
+        "Ersetze die aktuelle graue Spitze durch eine kleine grüne Kugel (ca. 0.1 m Durchmesser) ganz oben."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmaler Mast mit einem großen grünen Ring und hängenden Elementen statt einer klobigen Cartoon-Laterne mit Rahmen, Glas und Pyramide.",
+      "geometry_problems": [
+        "Laternenrahmen: Ersetze den großen grünen Ring um den Mast durch einen offenen trapezförmigen Rahmen aus hellgrüner Geometrie, wie in der Referenz.",
+        "Glasflächen: Füge vier helle trapezförmige Glasflächen in den Laternenrahmen ein.",
+        "Dach: Setze eine graue Pyramide als Dach auf den Laternenrahmen.",
+        "Spitze: Ersetze die aktuelle graue Spitze durch eine kleine grüne Kugel."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 374076,
+    "model.fbx": 1168268
+  }
+}
