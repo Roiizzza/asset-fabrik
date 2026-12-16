@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade teleport pad neon rings console low poly",
   "build_notes": "The base is a large flat box. Four corner pillars are tall cylinders. Two concentric torus rings sit atop the pillars for the teleport effect. A side console is a box with a slanted cylinder top. Buttons are small cylinders on the console face. Cable conduits are thin cylinders running along the base edges. A central emitter is a short cylinder in the pad center. All parts align to a 2x2 meter grid.",
   "created": "2026-12-16T13:00:43Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
