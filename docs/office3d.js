@@ -1,5 +1,6 @@
 /* Asset-Fabrik: Büro in 3D (three.js). Live-Daten: live.json (Branch "live") + status.json. */
-import * as THREE from "./vendor/three.module.min.js";
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
 const $ = (id) => document.getElementById(id);
 const root = $("office");
@@ -92,7 +93,7 @@ function boot() {
   /* ---------- Figur ---------- */
   const zzzTex = canvasTex(128, 128, (g) => { g.font = "800 70px system-ui"; g.fillStyle = "#e2e8f0"; g.strokeStyle = "#1e293b"; g.lineWidth = 8; g.strokeText("Z", 20, 100); g.fillText("Z", 20, 100); }).t;
   function makeBot(def) {
-    const col = def.color, g = new THREE.Group(), mat = M(col), dark = M(0x10141f, { roughness: 0.4 });
+    const swap = [], col = def.color, g = new THREE.Group(), mat = M(col), dark = M(0x10141f, { roughness: 0.4 });
     const body = box(0.9, 0.95, 0.6, mat, 0, 1.0, 0); body.add(box(0.5, 0.25, 0.04, M(0x000000, { transparent: true, opacity: 0.25 }), 0, 0.1, 0.31, false));
     const head = new THREE.Group(); head.position.set(0, 1.95, 0);
     head.add(box(1.05, 0.8, 0.8, mat, 0, 0, 0)); head.add(box(0.85, 0.55, 0.05, dark, 0, 0.02, 0.4, false));
@@ -103,8 +104,8 @@ function boot() {
     const tip = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 12), new THREE.MeshStandardMaterial({ color: 0xfde047, emissive: 0xfde047, emissiveIntensity: 0.6 })); tip.position.set(0, 0.72, 0); head.add(tip);
     // Zubehör je Rolle
     if (def.id === "trixie") { const h = new THREE.Mesh(new THREE.SphereGeometry(0.58, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), M(0xfacc15)); h.position.y = 0.38; head.add(h, box(1.3, 0.07, 0.95, M(0xeab308), 0, 0.38, 0.05, false)); }
-    if (def.id === "flo") { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.13, 24), M(0x9d174d)); b.position.set(-0.1, 0.46, 0); b.rotation.z = 0.12; head.add(b); const k = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 8), M(0x9d174d)); k.position.set(-0.12, 0.56, 0); head.add(k); }
-    if (def.id === "vera") for (const sx of [-0.22, 0.22]) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.03, 8, 20), M(0xe2e8f0)); r.position.set(sx, 0.08, 0.45); head.add(r); }
+    if (def.id === "flo") { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.13, 24), M(0x9d174d)); b.position.set(-0.1, 0.46, 0); b.rotation.z = 0.12; head.add(b); const k = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 8), M(0x9d174d)); k.position.set(-0.12, 0.56, 0); head.add(k); swap.push(b, k); }
+    if (def.id === "vera") for (const sx of [-0.22, 0.22]) { const r = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.03, 8, 20), M(0xe2e8f0)); r.position.set(sx, 0.08, 0.45); head.add(r); swap.push(r); }
     if (def.id === "ida") { const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 16), new THREE.MeshStandardMaterial({ color: 0xfde047, emissive: 0xfacc15, emissiveIntensity: 0.3, transparent: true, opacity: 0.95 })); bulb.position.set(0, 0.98, 0); head.add(bulb); g.userData.bulb = bulb; head.remove(tip); }
     if (def.id === "kimi") { const c1 = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.05, 8, 16, Math.PI * 1.4), M(0xe2e8f0)); c1.position.set(0.15, 0.78, 0); head.add(c1); }
     const mkArm = (sx) => { const p = new THREE.Group(); p.position.set(sx * 0.58, 1.38, 0.05); p.add(box(0.22, 0.75, 0.22, mat, 0, -0.34, 0)); p.add(box(0.26, 0.2, 0.26, M(0xe2e8f0), 0, -0.76, 0, false)); p.rotation.x = -1.15; return p; };
@@ -112,7 +113,7 @@ function boot() {
     const zzz = new THREE.Group(); for (let i = 0; i < 2; i++) { const z = sprite(0.5 + i * 0.25, 0.5 + i * 0.25, zzzTex); z.position.set(0.7 + i * 0.35, 2.65 + i * 0.5, 0.2); zzz.add(z); }
     const sweat = new THREE.Mesh(new THREE.SphereGeometry(0.1, 10, 10), new THREE.MeshStandardMaterial({ color: 0x7dd3fc, emissive: 0x38bdf8, emissiveIntensity: 0.5 })); sweat.scale.set(0.8, 1.2, 0.8); sweat.visible = false;
     g.add(body, head, armL, armR, zzz, sweat);
-    g.userData = { ...g.userData, head, armL, armR, eyeL, eyeR, mouth, zzz, sweat, eyeMat, tip, body, seed: Math.random() * 10 };
+    g.userData = { ...g.userData, swap, head, armL, armR, eyeL, eyeR, mouth, zzz, sweat, eyeMat, tip, body, seed: Math.random() * 10 };
     return g;
   }
 
@@ -252,13 +253,68 @@ function boot() {
     const rowsN = Math.ceil(rooms.length / COLS); state.rowsN = rowsN;
     roomsGroup.add(buildLobby(new THREE.Vector3(GX / 2 - 0.5, 0, -GZ + 1.4), 32));
     state.cx = GX / 2; state.cz = ((rowsN - 1) * GZ) / 2 - 2;
-    buildBar(); lastBoard = ""; beltSig = ""; applyCamTarget(true);
+    buildBar(); lastBoard = ""; beltSig = ""; applyCamTarget(true); dress();
   }
   function buildBar() {
     const bar = $("o3-bar"), btns = [["all", "Übersicht"], ["lobby", "Eingangshalle"], ...rooms.map((r) => [r.slot, r.title])];
     bar.innerHTML = btns.map(([k, l]) => `<button data-focus="${k}" class="${state.focus === k ? "on" : ""}">${esc(l)}</button>`).join("") +
       `<span class="o3-sp"></span><button data-zoom="0.75" title="Hineinzoomen" aria-label="Hineinzoomen">＋</button><button data-zoom="1.33" title="Herauszoomen" aria-label="Herauszoomen">−</button><button data-order="1" class="order">📝 Auftrag ans Ideenlabor</button>`;
   }
+
+
+  /* ---------- Objekte aus eigener Produktion (GLB aus dem Katalog) ---------- */
+  const gltf = new GLTFLoader(), modelCache = new Map(); let catalog = null; const byId = () => new Map((catalog?.assets || []).map((a) => [a.id, a]));
+  const popIns = [];
+  function loadModel(id) {
+    if (!modelCache.has(id)) modelCache.set(id, new Promise((res) => gltf.load(`assets/${id}/model.glb?o=1`, (g) => {
+      g.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; if (o.material) { o.material.metalness = Math.min(o.material.metalness ?? 0, 0.3); } } }); res(g.scene);
+    }, undefined, () => res(null))));
+    return modelCache.get(id);
+  }
+  /** Klon, Boden-Mitte im Ursprung, Hoehe (oder Breite bei fitW) auf Zielwert skaliert. */
+  function placed(tpl, { h, w, rot = 0 }) {
+    const m = tpl.clone(true), box0 = new THREE.Box3().setFromObject(m), size = box0.getSize(new THREE.Vector3()), c = box0.getCenter(new THREE.Vector3());
+    const s = w ? w / Math.max(size.x, size.z, 0.001) : h / Math.max(size.y, 0.001);
+    m.position.set(-c.x, -box0.min.y, -c.z); const pivot = new THREE.Group(); pivot.add(m); const outer = new THREE.Group(); outer.add(pivot); pivot.scale.setScalar(s); outer.rotation.y = rot; return outer;
+  }
+  // [Asset-ID, Ort, x, z, Hoehe, Drehung, y]
+  const ROOM_PROPS = [
+    ["low-poly-stylized-water-barrel", -6.1, -3.9, 0.95, 0.4], ["cartoon-chunky-treasure-chest", -5.2, -4.1, 0.55, 0.2], ["rusted-jerrycan", -6.2, -2.9, 0.5, 0.9],
+    ["cartoon-chunky-trash-can", 6.3, -2.4, 0.85, 0], ["fantasy-prism-crystal-cluster", 6.1, 3.7, 1.3, 0.5], ["medieval-iron-brazier", -6.0, 2.3, 0.9, 0.3],
+    ["cute-pastel-tea-chest", 2.9, 3.6, 0.45, -0.3], ["retro-arcade-bar-stool", 0.0, 3.6, 0.9, 0],
+  ];
+  const DESK_PROPS = { ida: ["glowing-crystal-geode", 0.3], flo: ["cute-pastel-treasure-box", 0.3], vera: ["arcade-token-dispenser", 0.42], trixie: ["medieval-carpenter-mallet", 0.4] };
+  const LOBBY_PROPS = [["low-poly-stylized-award-pedestal", -0.6, -2.6, 1.9, 0], ["retro-arcade-high-score-pedestal", 3.2, -2.6, 1.2, 0], ["sci-fi-power-relay", 9.6, -2.4, 1.6, 0.3], ["sci-fi-hard-surface-ion-thruster", -12.2, -2.4, 1.5, 0.3], ["low-poly-stylized-cheese-wheel", 5.6, 1.6, 0.3, 0, 0.73]];
+  const IDEA_PROPS = [["fantasy-prism-crystal-cluster", 2.6, -3.6, 1.3, 0.4], ["cute-pastel-tea-chest", -2.6, 2.6, 0.5, 0.4], ["pastel-magic-staff", 2.8, 0.2, 1.9, 0.5]];
+  let dressGen = 0, propCount = 0;
+  function place(grp, id, spec, node) {
+    const a = byId().get(id); if (!a) return; const gen = dressGen;
+    loadModel(id).then((tpl) => {
+      if (!tpl || gen !== dressGen) return; const o = placed(tpl, spec); o.position.set(spec.x ?? 0, spec.y ?? 0, spec.z ?? 0);
+      o.traverse((q) => { q.userData.asset = a; }); o.userData.asset = a; o.scale.setScalar(0.01); grp.add(o); popIns.push({ o, t: -Math.random() * 0.5 }); propCount++; (node ? node : grp).userData.dressed = true;
+    });
+  }
+  function dress() {
+    if (!catalog) return; const gen = ++dressGen; propCount = 0;
+    const have = byId();
+    for (const r of rooms) {
+      if (r.small) { IDEA_PROPS.forEach(([id, x, z, h, rot]) => place(r.group, id, { x, z, h, rot })); }
+      else ROOM_PROPS.forEach(([id, x, z, h, rot]) => place(r.group, id, { x, z, h, rot }));
+      // auf den Schreibtischen
+      for (const k in r.nodes) { const n = r.nodes[k]; if (n.guest) continue; const dp = DESK_PROPS[n.def.id]; if (dp) place(r.group, dp[0], { x: n.x - 0.8, z: n.z + 0.9, y: 1.02, h: dp[1], rot: 0.3 }); }
+      // Charakter-Zubehoer
+      for (const k in r.nodes) {
+        const n = r.nodes[k], u = n.bot.userData, id = n.def.id;
+        const acc = (aid, head, pos, spec, rot) => { if (!have.has(aid)) return; loadModel(aid).then((tpl) => { if (!tpl || gen !== dressGen) return; const o = placed(tpl, spec); o.position.copy(pos); o.rotation.y += rot || 0; o.traverse((q) => { q.userData.asset = have.get(aid); q.userData.key = n.def.key; }); (head ? u.head : n.bot).add(o); u.swap.forEach((s) => (s.visible = false)); }); };
+        if (id === "flo") acc("cute-pastel-cat-ear-headband", true, new THREE.Vector3(0, 0.4, -0.02), { w: 0.66 });
+        if (id === "vera") acc("cute-pastel-steampunk-goggles", true, new THREE.Vector3(-0.02, 0.1, 0.44), { w: 0.78 }, 0);
+        if (id === "trixie") acc("post-apocalyptic-utility-belt", false, new THREE.Vector3(0, 0.62, 0), { w: 1.05 });
+        if (id === "ida") acc("cartoon-chunky-explorer-satchel", false, new THREE.Vector3(0.62, 0.55, 0.05), { h: 0.5 }, -0.4);
+      }
+    }
+    if (lobby.group) LOBBY_PROPS.forEach(([id, x, z, h, rot, y]) => place(lobby.group, id, { x, z, h, rot, y }));
+  }
+  fetch("catalog.json", { cache: "no-cache" }).then((r) => r.json()).then((c) => { catalog = c; dress(); }).catch(() => {});
 
   /* ---------- Kamera ---------- */
   const cam = { az: 0.0, pol: 1.0, dist: 40, tx: 0, ty: 0, tz: 0, goal: null };
@@ -300,8 +356,8 @@ function boot() {
     if (hit) { cam.goal = { tx: hit.point.x, ty: Math.max(0.5, hit.point.y), tz: hit.point.z, dist: clampD(cam.dist * 0.5), pol: cam.pol, az: cam.az }; }
   }
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
-  function hitAt(e) { const b = canvas.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(roomsGroup.children, true); const h = hits.find((x) => x.object.userData.key); return h ? { ...h, userData: h.object.userData } : hits[0] ? { ...hits[0], userData: {} } : null; }
-  function pick(h) { const k = h?.userData?.key; state.sel = k ? (state.sel === k ? null : k) : null; render(); }
+  function hitAt(e) { const b = canvas.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(roomsGroup.children, true); const h = hits.find((x) => x.object.userData.key) || hits.find((x) => x.object.userData.asset); return h ? { ...h, userData: h.object.userData } : hits[0] ? { ...hits[0], userData: {} } : null; }
+  function pick(h) { state.selAsset = h?.userData?.key ? null : (h?.userData?.asset || null); if (state.selAsset) { state.sel = null; render(); return; } const k = h?.userData?.key; state.sel = k ? (state.sel === k ? null : k) : null; render(); }
   $("o3-bar").addEventListener("click", (e) => {
     const z = e.target.closest("[data-zoom]"); if (z) return zoomBy(+z.dataset.zoom);
     if (e.target.closest("[data-order]")) { state.sel = "ideas:ida"; state.focus = "ideas"; cam.goal = { ...focusTarget("ideas"), az: 0 }; buildBar(); render(); $("of-info").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
@@ -350,6 +406,7 @@ function boot() {
   }
   function renderInfo() {
     const box = $("of-info"), s = state.sel && allStaff().find((x) => x.key === state.sel);
+    if (state.selAsset && !s) { const a = state.selAsset; box.hidden = false; box.dataset.sig = ""; box.innerHTML = `<div class="inf-top"><b>${esc(a.name)}</b> <i>${esc(a.category)}</i><button class="inf-x" aria-label="Schließen">×</button></div><p>Dieses Objekt hat die Agentur selbst erzeugt (${esc(a.method || "trellis")}${a.score ? `, Note ★${esc(a.score)}` : ""}) und steht jetzt im Büro.</p><p><a href="./#${esc(a.id)}">In der Galerie ansehen</a></p>`; return; }
     if (!s) { box.hidden = true; return; }
     const { jobs } = actorState(s, s.room); box.hidden = false;
     const ae = document.activeElement; if (s.room.slot === "ideas" && ae && box.contains(ae) && /^(oo-|o3-)/.test(ae.id)) return;   // nicht waehrend des Tippens neu zeichnen
@@ -376,7 +433,7 @@ function boot() {
     const m = REPO.split("/"); const body = "```json\n" + JSON.stringify({ order: { text, count: Math.max(1, Math.min(12, orderDraft.count)), category: orderDraft.category } }) + "\n```";
     window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("order: " + text.slice(0, 50))}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
   });
-  root.addEventListener("click", (e) => { if (e.target.closest(".inf-x")) { state.sel = null; render(); } });
+  root.addEventListener("click", (e) => { if (e.target.closest(".inf-x")) { state.sel = null; state.selAsset = null; render(); } });
 
   /* ---------- Animation ---------- */
   const clock = new THREE.Clock(); const confetti = [];
@@ -410,6 +467,7 @@ function boot() {
     if (lobby.leds) lobby.leds.forEach((l, i) => { const bad = lobby.down, busy = lobby.busyT; const on = bad ? Math.sin(T * 5) > 0 : busy ? Math.sin(T * 9 + i * 2) > -0.3 : true; const c = bad ? 0xef4444 : busy && i % 2 ? 0xfacc15 : 0x22c55e; l.material.color.set(c); l.material.emissive.set(c); l.material.emissiveIntensity = on ? 1.4 : 0.1; });
     if (lobby.items) { const span = lobby.itemsSpan || lobby.beltW; lobby.items.children.forEach((m) => { let x = m.userData.x0 + T * 0.6; const a = -lobby.beltW / 2, w = Math.max(span, lobby.beltW); x = a + (((x - a) % w) + w) % w; m.position.x = x; m.visible = x < lobby.beltW / 2 - 0.5; }); }
     for (let i = confetti.length - 1; i >= 0; i--) { const c = confetti[i]; c.life -= dt; c.v.y -= 6 * dt; c.m.position.addScaledVector(c.v, dt); c.m.rotation.x += dt * 6; c.m.rotation.z += dt * 4; if (c.life <= 0) { c.m.parent?.remove(c.m); c.m.geometry.dispose(); c.m.material.dispose(); confetti.splice(i, 1); } }
+    for (let i = popIns.length - 1; i >= 0; i--) { const q = popIns[i]; q.t += dt; if (q.t < 0) continue; const k = Math.min(1, q.t / 0.5), e = 1 - Math.pow(1 - k, 3) * (1 - 0.0) ; q.o.scale.setScalar(Math.max(0.01, e * (1 + Math.sin(k * Math.PI) * 0.12))); if (k >= 1) { q.o.scale.setScalar(1); popIns.splice(i, 1); } }
     if (cam.goal) { const g = cam.goal, k = 1 - Math.pow(0.0015, dt); for (const p of ["tx", "ty", "tz", "dist", "pol", "az"]) cam[p] += (g[p] - cam[p]) * k; }
     placeCam(); renderer.render(scene, camera);
   }
@@ -455,6 +513,6 @@ function boot() {
   buildAll(MIN_ROOMS); resize(); updateDaylight();
   (async () => { await Promise.all([pollStatus(), pollLive()]); render(); })();
   setInterval(render, 1000); setInterval(updateDaylight, 1000); setInterval(pollLive, 75000); setInterval(pollStatus, 120000);
-  window.__office = { state, cam, THREE };
+  window.__office = { state, cam, THREE, dress: () => propCount };
   loop();
 }
