@@ -44,6 +44,6 @@
   "trellis_prompt": "sci-fi hard surface drone charging dock with glowing coils arms",
   "build_notes": "The base is a large flattened box with beveled edges (chamfered box). Four folding arms are articulated from boxes and cylinders (hinges) at the corners. The inductive coil is a large flat torus in the center, glowing. A rectangular box at the rear houses the data port (thin cylinders) and status display (thin box with emissive face). Cooling vents are arrays of thin rectangular boxes on the sides. Antenna is a thin cylinder on a small box base. Cable conduits are cylinders running along the base edges. Panels are separate boxes for material separation.",
   "created": "2026-12-16T09:18:10Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
