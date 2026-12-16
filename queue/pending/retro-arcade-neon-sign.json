@@ -1,0 +1,47 @@
+{
+  "id": "retro-arcade-neon-sign",
+  "name": "Retro Arcade Neon Sign",
+  "category": "decoration",
+  "style": "retro arcade",
+  "description": "Ein klassischer Arcade‑Neonschriftzug im Pixel‑Style, montiert auf einer Metallrückwand mit Halterungen.",
+  "tags": [
+    "neon",
+    "sign",
+    "arcade",
+    "retro"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    1.2,
+    0.15,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "metal_backing",
+      "color": "#333333",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed dark aluminum texture, top-down, subtle directional grain"
+    },
+    {
+      "name": "neon_tube",
+      "color": "#ff00cc",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing pink neon tube texture, top-down, emissive"
+    },
+    {
+      "name": "mount_bracket",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable stainless steel bracket texture, top-down, polished"
+    }
+  ],
+  "image_prompt": "Retro arcade neon sign with pink glowing tubes forming pixel letters, mounted on dark brushed metal panel with steel brackets, isolated on neutral background, vibrant synthwave lighting",
+  "trellis_prompt": "retro arcade neon sign pink tubes pixel letters metal panel steel brackets",
+  "build_notes": "Create a flat box for the metal backing panel. Build each letter from a series of thin cylinder tubes bent into pixel shapes using multiple short cylinders. Attach the tubes to the panel with small box brackets at each end. Add four mounting bracket boxes at the panel corners. Place a thin rectangular box as a power supply housing at the bottom center. Include small bolt cylinders on brackets and housing for detail.",
+  "created": "2026-12-16T03:17:34Z",
+  "attempts": 0
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-hard-surface-data-gauntlet",
+  "name": "Sci-Fi Hard Surface Data Gauntlet",
+  "category": "characters-accessories",
+  "style": "sci-fi hard surface",
+  "description": "Ein modularer Daten-Handschuh aus gehärteten Platten, Gelenkkugeln und leuchtenden Datenleitungen für einen Cyber‑Agenten.",
+  "tags": [
+    "gauntlet",
+    "data",
+    "cybernetic",
+    "hard-surface"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.25,
+    0.15,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#a8b3bf",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed titanium texture, top-down, subtle anisotropy"
+    },
+    {
+      "name": "glow_conduit",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing cyan circuit line texture, top-down, emissive"
+    },
+    {
+      "name": "carbon_fiber",
+      "color": "#1a1a1a",
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable carbon fiber weave texture, top-down, matte"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface data gauntlet with articulated titanium plates, glowing cyan conduits, carbon fiber underlayer, isolated on dark neutral background, sharp rim lighting",
+  "trellis_prompt": "sci-fi hard surface data gauntlet titanium plates cyan conduits carbon fiber",
+  "build_notes": "Build forearm plate from a scaled box, split into three overlapping boxes for articulation. Add four finger segments using tapered cylinders, each capped with a small sphere joint. Insert a central spine box running along the back of the hand. Place glowing conduit cylinders along the spine and each finger. Add small box brackets at each joint for mechanical detail. Finish with a thin torus ring around the wrist as a locking collar.",
+  "created": "2026-12-16T03:17:34Z",
+  "attempts": 0
+}

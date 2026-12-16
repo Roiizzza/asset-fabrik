@@ -1,0 +1,47 @@
+{
+  "id": "post-apocalyptic-scrap-barricade",
+  "name": "Post-Apocalyptic Scrap Barricade",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Eine improvisierte Barrikade aus Metallplatten, Rohren, Holzbohlen und Sandsäcken, die als Deckung in einer verwüsteten Stadt dient.",
+  "tags": [
+    "barricade",
+    "scrap",
+    "cover",
+    "wasteland"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.5,
+    0.6,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5a4a3e",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted steel plate texture, top-down, high contrast"
+    },
+    {
+      "name": "weathered_wood",
+      "color": "#7b5e3a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wooden plank texture, top-down, visible grain"
+    },
+    {
+      "name": "sandbag_fabric",
+      "color": "#c2b280",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable burlap sandbag texture, top-down, coarse weave"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap barricade made of rusted metal plates, pipes, wooden planks and sandbags, isolated on neutral gray background, realistic lighting, high detail",
+  "trellis_prompt": "low-poly post-apocalyptic scrap barricade with metal plates, pipes, wood plan",
+  "build_notes": "Create a rectangular base from a scaled box. Add vertical metal plates as thin boxes along the front and back. Insert three horizontal pipe cylinders through the plates for reinforcement. Place wooden plank boxes between the pipes. Stack sandbag cylinders on top of the planks. Add small bolt cylinders at plate intersections. Finish with a few debris boxes scattered at the base.",
+  "created": "2026-12-16T03:17:34Z",
+  "attempts": 0
+}
