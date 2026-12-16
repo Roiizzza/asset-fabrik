@@ -43,6 +43,6 @@
   "trellis_prompt": "sci-fi hard surface sample case white orange trim",
   "build_notes": "Main case body is a flat box with beveled edges. Lid is a matching flat box on top. Hinges are three small cylinders on the back edge. Latches are two box mechanisms on front edge. Handle is a large torus standing upright on lid center. Corner protectors are eight small boxes on corners. Interior foam grid is an array of thin boxes. Status display is a thin box on lid surface. Strap loops are two flat tori on sides. Seal is a thin torus around lid rim.",
   "created": "2026-12-16T14:46:38Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T15:42:08Z",
-  "pending": 12,
-  "failed": 77,
+  "updated": "2026-12-16T15:43:17Z",
+  "pending": 10,
+  "failed": 78,
   "today": 113,
   "cap": 192,
   "trellis": {
@@ -12,7 +12,7 @@
     "flo": 113,
     "trixie": 113,
     "vera": 503,
-    "ida": 11
+    "ida": 10
   },
   "themes": [
     {
@@ -30,7 +30,7 @@
       "pending": 0
     }
   ],
-  "total": 142,
+  "total": 143,
   "recent": [
     {
       "id": "pastel-gazebo",

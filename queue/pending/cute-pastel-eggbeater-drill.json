@@ -45,6 +45,6 @@
   "trellis_prompt": "cute pastel blue eggbeater hand drill gold gears wood handle crank",
   "build_notes": "Main gearbox is a flattened box with a cylindrical protrusion for the chuck. The chuck is a short cylinder with three small box jaws. The main drive gear is a thick cylinder on the side. The pinion gear is a smaller cylinder meshing at 90 degrees. Crank arm is a bent box (L-shape) with a rotating handle (cylinder on a pin). The top handle is a vertical cylinder with a sphere knob. The side handle is a horizontal cylinder with sphere ends. A gear selector switch is a small box on top. The wood grip covers the main handle cylinder.",
   "created": "2026-12-16T14:28:42Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

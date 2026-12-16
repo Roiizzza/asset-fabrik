@@ -43,6 +43,6 @@
   "trellis_prompt": "medieval grindstone wood frame stone wheel iron",
   "build_notes": "Frame consists of four vertical boxes (legs) connected by horizontal boxes (beams). Grindstone wheel is a wide cylinder centered on axle. Axle is a long cylinder through frame. Crank handle is a cylinder with a perpendicular box handle. Water trough is a long open box under wheel. Tool rest is a horizontal box in front of wheel. Pedal is a wide flat box connected to axle via cylinder rod. Support braces are angled boxes on legs. Mounting bolts are small cylinders on joints.",
   "created": "2026-12-16T14:46:38Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
