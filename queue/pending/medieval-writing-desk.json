@@ -1,0 +1,49 @@
+{
+  "id": "medieval-writing-desk",
+  "name": "Medieval Writing Desk",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein massiver Schreibtisch mit Schublade, Tintenfass und Gänsekiel. Die grobe Handwerkskunst zeigt sich in sichtbaren Zapfenverbindungen und dunklem Holz.",
+  "tags": [
+    "medieval",
+    "furniture",
+    "desk",
+    "writing",
+    "study",
+    "oak"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    0.7,
+    0.78
+  ],
+  "materials": [
+    {
+      "name": "dark_oak",
+      "color": "#4a3728",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood texture, prominent grain, medullary rays, slightly polished, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture, warm golden metal, subtle scratches, top-down"
+    },
+    {
+      "name": "ink_black",
+      "color": "#0a0a0a",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dried ink texture, matte black with subtle sheen, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a medieval writing desk, dark heavy oak, four thick turned legs, single drawer with brass pull, inkwell and quill on top, stretcher beams, mortise and tenon joints visible, isolated on neutral background, orthographic view",
+  "trellis_prompt": "medieval dark oak writing desk with drawer inkwell and quill",
+  "build_notes": "The desktop is a thick box. Four legs are tapered boxes with a slight chamfer. Two side stretchers and one back stretcher are horizontal boxes connecting legs. The drawer front is a box; the drawer body is a recessed box behind it. The drawer pull is a torus. The inkwell is a cylinder on the desk. The quill is a thin cylinder with a cone tip. Decorative carved ends on stretchers are small cones.",
+  "created": "2026-12-16T05:25:05Z",
+  "attempts": 0
+}

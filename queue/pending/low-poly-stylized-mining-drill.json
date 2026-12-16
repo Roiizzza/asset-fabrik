@@ -1,0 +1,49 @@
+{
+  "id": "low-poly-stylized-mining-drill",
+  "name": "Low-Poly Stylized Mining Drill",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Eine autonome Bohreinheit auf vier Beinen mit rotierendem Bohrkopf und Rohranschlüssen. Klare Kanten und flache Polygone vermitteln einen technischen, effizienten Look.",
+  "tags": [
+    "sci-fi",
+    "mining",
+    "drill",
+    "automated",
+    "low-poly",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.8,
+    1.8,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#a0a8b0",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed titanium metal texture with faint anisotropic highlights, top-down"
+    },
+    {
+      "name": "warning_yellow",
+      "color": "#ffcc00",
+      "roughness": 0.2,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable painted hazard stripe metal texture, yellow and black diagonal bands, top-down"
+    },
+    {
+      "name": "dark_glass",
+      "color": "#101820",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark tinted glass texture with subtle reflections, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a low-poly stylized sci-fi mining drill, angular geometric shapes, titanium grey and hazard yellow accents, four stabilizing legs, large conical drill bit, cable hose, sensor array, isolated on neutral background, orthographic render",
+  "trellis_prompt": "low-poly stylized sci-fi mining drill with conical bit and four legs",
+  "build_notes": "The base is a flat hexagonal prism. Four legs are tapered boxes angled outward. The drill tower is a vertical box. The motor housing is a large cylinder on top. The drill bit is a long cone with a flattened tip. A debris extraction pipe is a bent cylinder (made from 3 cylinder segments). A control panel is a thin box on the side. An antenna is a thin cylinder with a small cone tip. A cable reel is a torus with a cylinder axle.",
+  "created": "2026-12-16T05:25:05Z",
+  "attempts": 0
+}
