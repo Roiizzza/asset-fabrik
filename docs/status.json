@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T03:22:29Z",
-  "pending": 19,
+  "updated": "2026-12-16T03:27:34Z",
+  "pending": 16,
   "failed": 30,
-  "today": 24,
+  "today": 27,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 24,
-    "trixie": 24,
-    "vera": 103,
-    "ida": 19
+    "flo": 27,
+    "trixie": 27,
+    "vera": 110,
+    "ida": 16
   },
-  "total": 54,
+  "total": 57,
   "recent": [
+    {
+      "id": "retro-arcade-ammo-crate",
+      "name": "Retro Arcade Ammo Crate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:27:15Z"
+    },
+    {
+      "id": "post-apocalyptic-scrap-wind-chime",
+      "name": "Post-Apocalyptic Scrap Wind Chime",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:23:13Z"
+    },
     {
       "id": "retro-arcade-pixel-wrench",
       "name": "Retro Arcade Pixel Wrench",
@@ -29,6 +43,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:17:47Z"
+    },
+    {
+      "id": "cartoon-chunky-pipe-wrench",
+      "name": "Cartoon Chunky Pipe Wrench",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T03:12:15Z"
     },
     {
       "id": "low-poly-stylized-mineral-vein",
@@ -50,27 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T02:39:35Z"
-    },
-    {
-      "id": "cute-pastel-stone-totem",
-      "name": "Cute Pastel Stone Totem",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T02:26:01Z"
-    },
-    {
-      "id": "cartoon-chunky-explorer-satchel",
-      "name": "Cartoon Chunky Explorer Satchel",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T02:24:47Z"
-    },
-    {
-      "id": "cartoon-chunky-trash-can",
-      "name": "Cartoon Chunky Trash Can",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T02:12:16Z"
     }
   ]
 }

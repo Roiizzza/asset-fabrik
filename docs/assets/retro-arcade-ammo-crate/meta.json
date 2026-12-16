@@ -1,0 +1,153 @@
+{
+  "id": "retro-arcade-ammo-crate",
+  "name": "Retro Arcade Ammo Crate",
+  "category": "props",
+  "style": "retro arcade",
+  "description": "Eine militärische Munitionskiste im Voxel-Look: Olive-lackiertes Metall, verstärkte Ecken, Gummidichtung, Klappdeckel und Tragegriffe. Perfekt stapelbar.",
+  "tags": [
+    "crate",
+    "ammo",
+    "storage",
+    "military",
+    "retro"
+  ],
+  "size_m": [
+    0.5,
+    0.3,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#6B725E",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable olive drab painted metal texture with chipped edges and wear, top-down"
+    },
+    {
+      "name": "steel_corners",
+      "color": "#2B2B2B",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark steel metal texture with bolt heads, top-down"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#1A1A1A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber gasket texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:27:15Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11820,
+  "dims": [
+    0.247,
+    0.249,
+    0.25
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine olivgrüne Munitionskiste mit schwarzen Ecken und Deckelgriff, aber ohne vorderen Bügelgriff, seitliche Griffmulde und korrekt platzierte Warnaufkleber.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine olivgrüne Munitionskiste mit schwarzen Ecken und Deckelgriff, aber ohne vorderen Bügelgriff, seitliche Griffmulde und korrekt platzierte Warnaufkleber.",
+      "geometry_problems": [
+        "Bügelgriff vorne links fehlt; füge einen schwarzen Bügelgriff an der linken Vorderseite des Hauptkörpers hinzu, ca. 0.08 m breit und 0.05 m hoch.",
+        "Seitliche Griffmulde fehlt; füge eine schwarze Griffmulde an der rechten Seite des Hauptkörpers hinzu, ca. 0.1 m breit und 0.04 m tief.",
+        "Zwei gelbe Warnaufkleber vorne fehlen; ersetze den einzelnen zentralen Aufkleber vorne durch zwei rechteckige gelbe Warnschilder links und rechts auf der Vorderseite, je ca. 0.12 x 0.08 m.",
+        "Eckschutz-Kappen zu rund und dick; forme die 8 schwarzen Eckkanten zu scharfkantigen Voxel-Brackets mit ca. 0.04 m Kantenlänge um."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schwarzer, stark gerippter Koffer mit oberem Griff, der kaum an die olivgrüne Munitionskiste mit Aufklebern erinnert.",
+      "geometry_problems": [
+        "Hauptkörper: Glatte olivgrüne Quaderform statt schwarzer gerippter Struktur, Breite ca. 0.5 m, Tiefe ca. 0.3 m, Höhe ca. 0.25 m.",
+        "Deckel: Flacher olivgrüner Deckel ohne oberen Griff, bündig auf den Körper aufsetzen.",
+        "Eckschutz: Acht separate schwarze Eckkappen an allen Ecken hinzufügen.",
+        "Griff vorne: Schwarzen Bügelgriff an der Vorderseite links hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein olivgrüner Kasten ohne die charakteristischen schwarzen Eckschutzkappen, gelben Warnaufkleber und Tragegriffe der Referenz.",
+      "geometry_problems": [
+        "Eckschutz: Füge an allen 8 Ecken des Hauptkörpers schwarze Stahl-Eckkappen hinzu, die ca. 0.02 m über die Kanten überstehen.",
+        "Griff vorne: Füge einen schwarzen Bügelgriff an der linken Vorderseite des Hauptkörpers hinzu.",
+        "Griff seitlich: Füge eine schwarze Griffmulde an der rechten Seite des Hauptkörpers hinzu.",
+        "Deckel: Entferne den falschen Griff auf der Vorderkante des Deckels, der in der Referenz nicht vorhanden ist."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 6,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1104708,
+    "model.fbx": 1728908
+  }
+}

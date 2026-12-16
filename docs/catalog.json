@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T03:22:29Z",
-  "count": 54,
+  "generated": "2026-12-16T03:27:34Z",
+  "count": 57,
   "categories": {
     "containers": 6,
     "architecture": 6,
     "food": 6,
+    "props": 5,
+    "decoration": 5,
+    "tools": 5,
     "nature": 5,
     "vehicles": 5,
-    "tools": 4,
-    "props": 4,
-    "decoration": 4,
     "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-ammo-crate",
+      "name": "Retro Arcade Ammo Crate",
+      "category": "props",
+      "style": "retro arcade",
+      "description": "Eine militärische Munitionskiste im Voxel-Look: Olive-lackiertes Metall, verstärkte Ecken, Gummidichtung, Klappdeckel und Tragegriffe. Perfekt stapelbar.",
+      "tags": [
+        "crate",
+        "ammo",
+        "storage",
+        "military",
+        "retro"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.247,
+        0.249,
+        0.25
+      ],
+      "created": "2026-12-16T03:27:15Z",
+      "method": "trellis",
+      "materials": [
+        "painted_metal",
+        "steel_corners",
+        "rubber_seal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-ammo-crate/model.glb",
+        "preview": "assets/retro-arcade-ammo-crate/preview.webp",
+        "fbx": "assets/retro-arcade-ammo-crate/model.fbx",
+        "concept": "assets/retro-arcade-ammo-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1104708,
+        "model.fbx": 1728908
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine olivgrüne Munitionskiste mit schwarzen Ecken und Deckelgriff, aber ohne vorderen Bügelgriff, seitliche Griffmulde und korrekt platzierte Warnaufkleber.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-wind-chime",
+      "name": "Post-Apocalyptic Scrap Wind Chime",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "description": "Ein Windspiel aus Schrottmetall: ungleich lange Rohre, ein zentraler Ring, ein Schlägel und Aufhängung. Rostige Patina und verbogene Teile erzählen Geschichte.",
+      "tags": [
+        "windchime",
+        "scrap",
+        "decoration",
+        "audio",
+        "hanging"
+      ],
+      "tris": 2154,
+      "dims": [
+        0.261,
+        0.051,
+        0.6
+      ],
+      "created": "2026-12-16T03:23:13Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_iron",
+        "copper_tube",
+        "string_fiber"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-wind-chime/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-wind-chime/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-wind-chime/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 339216,
+        "model.fbx": 1146716
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein schmales, vertikales Schrott-Gestell mit waagerechtem oberen Balken und einer langen, spiralförmig behängten Schnur mit Spitze, das eher an ein Galgen-Windspiel erinnert als an ein klassisches Win",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 1,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-pixel-wrench",
       "name": "Retro Arcade Pixel Wrench",
@@ -127,6 +237,62 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-pipe-wrench",
+      "name": "Cartoon Chunky Pipe Wrench",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensioniertes Rohrschraubwerkzeug mit stufenlos verstellbarem Maul, dickem Griff und markantem Gewinde. Komplett aus Boxen, Zylindern und Torus-Segmenten gebaut.",
+      "tags": [
+        "wrench",
+        "tool",
+        "adjustable",
+        "chunky",
+        "hard-surface"
+      ],
+      "tris": 3414,
+      "dims": [
+        1.149,
+        4.011,
+        0.45
+      ],
+      "created": "2026-12-16T03:12:15Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "rubber_grip",
+        "steel_jaw"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-pipe-wrench/model.glb",
+        "preview": "assets/cartoon-chunky-pipe-wrench/preview.webp",
+        "fbx": "assets/cartoon-chunky-pipe-wrench/model.fbx",
+        "concept": "assets/cartoon-chunky-pipe-wrench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 438772,
+        "model.fbx": 1382444
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein blockiger Rohrschlüssel mit braunem Holzgriff statt schwarzem Gummi und ohne sichtbare Zahnung an den Backen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

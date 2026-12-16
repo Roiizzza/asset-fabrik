@@ -1,0 +1,153 @@
+{
+  "id": "cartoon-chunky-pipe-wrench",
+  "name": "Cartoon Chunky Pipe Wrench",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensioniertes Rohrschraubwerkzeug mit stufenlos verstellbarem Maul, dickem Griff und markantem Gewinde. Komplett aus Boxen, Zylindern und Torus-Segmenten gebaut.",
+  "tags": [
+    "wrench",
+    "tool",
+    "adjustable",
+    "chunky",
+    "hard-surface"
+  ],
+  "size_m": [
+    0.06,
+    0.06,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#6B7073",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark cast iron metal texture with subtle pitting and grain, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#1A1A1A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber texture with diamond plate pattern, top-down"
+    },
+    {
+      "name": "steel_jaw",
+      "color": "#A8A8A8",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel texture with fine scratches, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:12:15Z",
+  "method": "trellis",
+  "tris": 3414,
+  "verts": 2754,
+  "dims": [
+    1.149,
+    4.011,
+    0.45
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein blockiger Rohrschlüssel mit braunem Holzgriff statt schwarzem Gummi und ohne sichtbare Zahnung an den Backen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein blockiger Rohrschlüssel mit braunem Holzgriff statt schwarzem Gummi und ohne sichtbare Zahnung an den Backen.",
+      "geometry_problems": [
+        "Oberer Backen: Fehlende Zahnung an der Innenfläche hinzufügen, ca. 0.004 m tief.",
+        "Unterer Backen: Fehlende Zahnung an der Innenfläche hinzufügen, passend zum oberen Backen.",
+        "Stellmutter: Fehlende Riffelung am Umfang hinzufügen, ca. 0.003 m tief.",
+        "Griffbezug: Länge auf untere 40% des Griffstiels reduzieren und als zylindrischer Gummi-Überzug ausführen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie ein stilisierter Hammer oder T-Griff mit rundem Kopf und dünnem Stiel, nicht wie ein Rohrschlüssel mit L-förmigem Maul.",
+      "geometry_problems": [
+        "Kopf: Das offene Maul mit oberen und unteren Backen fehlt komplett; aktuell ist der Kopf ein geschlossener runder Block. Muss als offenes, L-förmiges Maul mit zwei separaten Backen (oben fest, unten verstellbar) neu geformt werden, ca. 35% der Gesamtlänge und deutlich breiter/hoher als der Stiel.",
+        "Stellmutter: Fehlt oder ist nicht als geriffelter Zylinder seitlich am Kopf unten erkennbar; muss als zylindrisches, geriffeltes Teil am Kopf hinzugefügt werden.",
+        "Feder: Fehlt im Kopf zwischen den Backen; muss als Spirale eingefügt werden.",
+        "Backen: Oberer und unterer Backen sind nicht als separate, gezahnte Teile erkennbar; müssen als silbergraue, gezahnte Backen im Kopf ausgebildet werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein stilisierter, runder Keulen-ähnlicher Gegenstand mit rotem Stiel statt eines erkennbaren Rohrschlüssels.",
+      "geometry_problems": [
+        "Kopf: Flacher und breiter gestalten statt kugelförmig, mit seitlicher Öffnung für die Backen, Breite ca. 0.04 m, Höhe ca. 0.03 m.",
+        "Backen: Oberen und unteren Backen (steel_jaw) mit gezahnter Innenfläche im Kopf hinzufügen.",
+        "Stellmutter: Zylindrische, geriffelte Stellmutter seitlich am unteren Kopf hinzufügen (cast_iron).",
+        "Griffbezug: Untere 40% des Stiels als schwarzen Zylinder (rubber_grip) ausführen, aktuell rot."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 438772,
+    "model.fbx": 1382444
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "post-apocalyptic-scrap-wind-chime",
+  "name": "Post-Apocalyptic Scrap Wind Chime",
+  "category": "decoration",
+  "style": "post-apocalyptic",
+  "description": "Ein Windspiel aus Schrottmetall: ungleich lange Rohre, ein zentraler Ring, ein Schlägel und Aufhängung. Rostige Patina und verbogene Teile erzählen Geschichte.",
+  "tags": [
+    "windchime",
+    "scrap",
+    "decoration",
+    "audio",
+    "hanging"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "rusted_iron",
+      "color": "#8b4513",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted iron metal texture with flaking paint and orange brown patina, top-down"
+    },
+    {
+      "name": "copper_tube",
+      "color": "#b87333",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged copper pipe texture with green verdigris patches, top-down"
+    },
+    {
+      "name": "string_fiber",
+      "color": "#555555",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty worn nylon rope texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:23:13Z",
+  "method": "trellis",
+  "tris": 2154,
+  "verts": 1838,
+  "dims": [
+    0.261,
+    0.051,
+    0.6
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein schmales, vertikales Schrott-Gestell mit waagerechtem oberen Balken und einer langen, spiralförmig behängten Schnur mit Spitze, das eher an ein Galgen-Windspiel erinnert als an ein klassisches Win",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein schmales, vertikales Schrott-Gestell mit waagerechtem oberen Balken und einer langen, spiralförmig behängten Schnur mit Spitze, das eher an ein Galgen-Windspiel erinnert als an ein klassisches Win",
+      "geometry_problems": [
+        "zentraler_ring: Füge einen zentralen Metallring (Ø ca. 0.1 m) in die Mitte des oberen Querbalkens ein, von dem die Rohre hängen sollen.",
+        "rohre: Ersetze die einzelne lange Perlen-Schnur durch 3-4 ungleich lange Metallrohre (Längen ca. 0.15 m bis 0.35 m), die vom zentralen Ring herabhängen.",
+        "schlaegel: Füge einen zentralen Schlägel aus Schrottmetall hinzu, der zwischen den herabhängenden Rohren positioniert ist, Länge ca. 0.1 m.",
+        "gestell_breite: Erweitere den oberen waagerechten Balken und das Gestell auf ca. 0.3 m Breite und Tiefe, damit es zur Zielgröße passt und nicht zu schmal wirkt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 339216,
+    "model.fbx": 1146716
+  }
+}
