@@ -1,0 +1,47 @@
+{
+  "id": "fantasy-arrow-quiver",
+  "name": "Fantasy Arrow Quiver",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Ein handbemalter Lederköcher mit Holzverstärkungen, Messingbeschlägen und einem Bund gefiederter Pfeile, passend für einen Waldläufer oder Elfenbogenschützen.",
+  "tags": [
+    "archery",
+    "quiver",
+    "leather",
+    "fantasy",
+    "accessory"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.18,
+    0.12,
+    0.65
+  ],
+  "materials": [
+    {
+      "name": "brown_leather",
+      "color": "#5d3a1a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, visible grain and pores, dark brown, top-down"
+    },
+    {
+      "name": "wood_reinforcement",
+      "color": "#8b6b42",
+      "roughness": 0.65,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood plank texture, horizontal grain, weathered fantasy style, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#b8860b",
+      "roughness": 0.35,
+      "metallic": 0.95
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy arrow quiver, cylindrical leather body with wooden spine reinforcement, brass top and bottom rings, leather strap with brass buckle, cluster of arrows with distinct fletching colors, neutral background, stylized painterly texture look",
+  "trellis_prompt": "hand-painted fantasy leather arrow quiver with brass fittings and arrows",
+  "build_notes": "Main body is a tapered cylinder (wider at top). Wooden spine is a flattened box running vertically on back. Top ring is a torus. Bottom cap is a flattened cone. Strap is a long bent box. Buckle is a box with a cylindrical pin. Arrow shafts are 6 long thin cylinders. Arrowheads are small cones. Fletching are 3 flattened boxes per arrow angled 120 degrees. Decorative stitching implied by texture.",
+  "created": "2026-12-16T13:07:49Z",
+  "attempts": 0
+}

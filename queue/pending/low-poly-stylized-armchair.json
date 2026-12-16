@@ -1,0 +1,47 @@
+{
+  "id": "low-poly-stylized-armchair",
+  "name": "Low-Poly Stylized Armchair",
+  "category": "furniture",
+  "style": "low-poly stylized",
+  "description": "Ein gemütlicher Ohrensessel mit hohem Rücken, breiten Armlehnen und vier gedrechselten Beinen, reduziert auf klare geometrische Formen.",
+  "tags": [
+    "chair",
+    "armchair",
+    "furniture",
+    "interior",
+    "comfort"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.85,
+    0.9,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "fabric_blue",
+      "color": "#3a5ba0",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable woven fabric texture, medium blue, visible thread pattern, top-down"
+    },
+    {
+      "name": "wood_frame",
+      "color": "#6b4423",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth wood texture, walnut stain, subtle grain, top-down"
+    },
+    {
+      "name": "button_tuft",
+      "color": "#2d4273",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly stylized wingback armchair, distinct geometric blocks, blue fabric upholstery, dark walnut wooden legs and frame, deep button tufting on backrest, clean silhouette, neutral studio lighting, isometric view",
+  "trellis_prompt": "low-poly stylized wingback armchair blue fabric walnut wood legs",
+  "build_notes": "Seat cushion is a box with rounded top edges (beveled). Backrest is a taller box attached to seat rear. Wing sides are two angled boxes attached to backrest sides. Armrests are two boxes extending forward from wings. Front legs are 2 turned cylinders (tapered). Rear legs are 2 turned cylinders. Frame rails are 4 boxes connecting legs under seat. Tufting buttons are 6 small cylinders on backrest face. Seat front edge has a flared box skirt.",
+  "created": "2026-12-16T13:07:49Z",
+  "attempts": 0
+}

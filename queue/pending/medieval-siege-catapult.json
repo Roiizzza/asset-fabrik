@@ -1,0 +1,47 @@
+{
+  "id": "medieval-siege-catapult",
+  "name": "Medieval Siege Catapult",
+  "category": "vehicles",
+  "style": "medieval",
+  "description": "Eine schwere Torsionskatapult (Mangonel) auf hölzernem Fahrgestell mit Winde, Wurfarmen und Seilzug, beladen mit einem Steinprojektil.",
+  "tags": [
+    "siege",
+    "catapult",
+    "war",
+    "artillery",
+    "wood"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    2.5,
+    1.8,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#3d2314",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough hewn timber texture, dark oak, visible knots and cracks, top-down"
+    },
+    {
+      "name": "rope_fiber",
+      "color": "#8b7355",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick hemp rope texture, twisted fibers, natural color, top-down"
+    },
+    {
+      "name": "iron_bands",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.9
+    }
+  ],
+  "image_prompt": "Medieval torsion catapult mangonel, heavy timber frame, twisted rope skein, long throwing arm with bucket, winch mechanism, iron bands, stone projectile loaded, low-poly stylized, neutral ground, overcast lighting",
+  "trellis_prompt": "medieval torsion catapult mangonel wood rope iron low-poly",
+  "build_notes": "Base frame is 4 long boxes (2 side, 2 cross) + 4 wheel cylinders. Axle is a cylinder through wheels. Torsion bundle is 4 thick cylinders bound by torus rings. Throwing arm is a long box. Arm pivot is a horizontal cylinder through frame uprights. Winch drum is a cylinder with box handles. Ratchet pawl is a small box. Trigger catch is a box + cylinder. Projectile bucket is a scaled box on arm tip. Stone projectile is a low-poly icosphere. Rope is a cylinder from winch to arm. Support braces are angled boxes.",
+  "created": "2026-12-16T13:07:49Z",
+  "attempts": 0
+}
