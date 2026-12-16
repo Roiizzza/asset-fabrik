@@ -42,5 +42,6 @@
   "trellis_prompt": "sci-fi hard surface railgun rifle dark metal neon grip",
   "build_notes": "Barrel is a long cylinder. Receiver is a box surrounding barrel rear. Stock is a tapered box extending backward. Grip is a box with rubber material. Trigger guard is a torus. Cooling fins are thin boxes radiating from barrel. Power cell is a cylinder mounted under receiver. Sight is a small box on top. Muzzle brake is a short cone with radial slots.",
   "created": "2026-12-15T22:19:28Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
