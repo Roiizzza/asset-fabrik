@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T04:00:27Z",
-  "pending": 15,
+  "updated": "2026-12-16T04:04:33Z",
+  "pending": 14,
   "failed": 33,
-  "today": 31,
+  "today": 32,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 31,
-    "trixie": 31,
-    "vera": 129,
-    "ida": 15
+    "flo": 32,
+    "trixie": 32,
+    "vera": 133,
+    "ida": 14
   },
-  "total": 61,
+  "total": 62,
   "recent": [
     {
       "id": "sci-fi-hard-surface-plasma-conduit",
@@ -29,6 +29,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:54:11Z"
+    },
+    {
+      "id": "cartoon-chunky-workbench",
+      "name": "Cartoon Chunky Workbench",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:43:44Z"
     },
     {
       "id": "hand-painted-fantasy-alchemist-mortar",
@@ -64,13 +71,6 @@
       "score": 8,
       "method": "trellis",
       "created": "2026-12-16T03:22:11Z"
-    },
-    {
-      "id": "cute-pastel-toolbox",
-      "name": "Cute Pastel Toolbox",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:17:47Z"
     }
   ]
 }

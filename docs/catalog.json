@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T04:00:27Z",
-  "count": 61,
+  "generated": "2026-12-16T04:04:33Z",
+  "count": 62,
   "categories": {
     "nature": 6,
     "tools": 6,
     "containers": 6,
     "architecture": 6,
     "food": 6,
+    "furniture": 5,
     "props": 5,
     "decoration": 5,
     "characters-accessories": 5,
     "vehicles": 5,
     "weapons": 4,
-    "furniture": 4,
     "sci-fi": 3
   },
   "license": {
@@ -125,6 +125,62 @@
           "teile": 4,
           "proportionen": 4,
           "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-workbench",
+      "name": "Cartoon Chunky Workbench",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "description": "Eine massive, überdimensionierte Werkbank mit Schraubstock, Schublade und Lochwand. Dicke Holzbalken und rote Metallbeschläge dominieren den Look.",
+      "tags": [
+        "workbench",
+        "crafting",
+        "garage",
+        "heavy-duty",
+        "storage"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.726,
+        0.644,
+        0.9
+      ],
+      "created": "2026-12-16T03:43:44Z",
+      "method": "trellis",
+      "materials": [
+        "heavy_wood",
+        "cast_iron",
+        "paint_red"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-workbench/model.glb",
+        "preview": "assets/cartoon-chunky-workbench/preview.webp",
+        "fbx": "assets/cartoon-chunky-workbench/model.fbx",
+        "concept": "assets/cartoon-chunky-workbench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110508,
+        "model.fbx": 1764700
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob erkennbare Werkbank mit falsch gefärbten Beinen und Schublade, fehlender Lochwand und falsch texturierter Plattenoberfläche.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
         },
         "draft": true
       }
@@ -840,60 +896,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -945,6 +947,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

@@ -1,0 +1,174 @@
+{
+  "id": "cartoon-chunky-workbench",
+  "name": "Cartoon Chunky Workbench",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Eine massive, überdimensionierte Werkbank mit Schraubstock, Schublade und Lochwand. Dicke Holzbalken und rote Metallbeschläge dominieren den Look.",
+  "tags": [
+    "workbench",
+    "crafting",
+    "garage",
+    "heavy-duty",
+    "storage"
+  ],
+  "size_m": [
+    1.2,
+    0.6,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "heavy_wood",
+      "color": "#D9B38C",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy oak planks texture with visible grain, knots, and slight color variation, top-down"
+    },
+    {
+      "name": "cast_iron",
+      "color": "#B0B0B0",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable cast iron texture with subtle pitting and machining marks, dark grey, top-down"
+    },
+    {
+      "name": "paint_red",
+      "color": "#E76F51",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red enamel paint texture with subtle orange peel effect, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:43:44Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9110,
+  "dims": [
+    0.726,
+    0.644,
+    0.9
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob erkennbare Werkbank mit falsch gefärbten Beinen und Schublade, fehlender Lochwand und falsch texturierter Plattenoberfläche.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkler Holztisch mit unterer Ablage und vorderen Fächern, ohne rote Beine, Schraubstock, Lochwand oder Schubladenknopf.",
+      "geometry_problems": [
+        "Beine: Die vier roten, dicken Beine an den Plattenecken fehlen; ersetze den dunklen Rahmen durch vier separate dicke Quader (rot, ca. 0.15x0.15x0.5 m) an den unteren Ecken der Tischplatte.",
+        "Rückwand: Die senkrechte Lochwand hinten fehlt komplett; füge eine senkrechte Platte (helles Holz, ca. 1.2x0.4x0.05 m) mit vielen kleinen Bohrlöchern hinzu.",
+        "Schraubstock: Der Schraubstock fehlt komplett; montiere einen rot-silbergrauen Schraubstock auf Platte und Rückwand mit horizontalem Stab und rotem Griff links.",
+        "Schublade: Die vorderen dunklen Fächer sind falsch; ersetze sie durch eine einzelne rote Schublade rechts-vorne unter der Platte mit rundem Holzknopf."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Werkbank mit falsch gefärbten Beinen und Schublade, fehlender Lochwand und falsch texturierter Plattenoberfläche.",
+      "geometry_problems": [
+        "Rückwand: Bohrlöcher (Pegboard-Muster) über die gesamte Fläche verteilen, Lochdurchmesser ca. 0.01 m, Abstand ca. 0.03 m.",
+        "Schublade: Runden Holzknopf an der Vorderseite mittig hinzufügen, Durchmesser ca. 0.04 m, vorspringend ca. 0.02 m.",
+        "Schraubstock: Horizontalen Metallstab links am Korpus montieren, Länge ca. 0.15 m, mit rotem Griffende am linken Ende.",
+        "Tischplatte: Eckige Vertiefung mittig auf der Oberfläche einarbeiten, Kantenlänge ca. 0.05 m, Tiefe ca. 0.01 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, einfacher Vierfußtisch mit einem überdimensionalen schwarzen Bügel-Schraubstock, ohne rote Akzente, Lochwand oder Schublade.",
+      "geometry_problems": [
+        "Schraubstock: Komplett neu modellieren als roter Korpus mit silbernen Backen, Halteplatten und horizontaler Metallstange mit rotem Griffende links, montiert auf Tischplatte und Rückwand.",
+        "Rückwand: Senkrechte Lochwandplatte mit vielen kleinen Bohrlöchern hinten an der Tischplatte befestigen.",
+        "Schublade: Quader rechts-vorne unter der Tischplatte mit rundem Holzknopf hinzufügen.",
+        "Tischplatte: Eckige Vertiefung mittig auf der Oberfläche hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell ist eine rote Sitzbank mit Rückenlehne und sieht nicht wie eine Werkbank mit Schraubstock und Lochwand aus.",
+      "geometry_problems": [
+        "Schraubstock fehlt komplett; füge einen rot-silbernen Schraubstock mit horizontalem Stab und rotem Griffende auf der Plattenoberfläche und Rückwand hinzu.",
+        "Rückwand ist eine geschlossene Banklehne statt einer senkrechten Lochwand; ersetze sie durch eine Holzplatte mit vielen kleinen Bohrlöchern.",
+        "Schublade mit rundem Holzknopf fehlt unter der Platte rechts-vorne; füge einen roten Schubladen-Quader mit Knopf hinzu.",
+        "Eckige Vertiefung fehlt mittig auf der Plattenoberfläche; füge eine rechteckige Vertiefung in die Tischplatte ein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1110508,
+    "model.fbx": 1764700
+  }
+}

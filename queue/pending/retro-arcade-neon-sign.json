@@ -43,5 +43,6 @@
   "trellis_prompt": "retro arcade neon sign pink tubes pixel letters metal panel steel brackets",
   "build_notes": "Create a flat box for the metal backing panel. Build each letter from a series of thin cylinder tubes bent into pixel shapes using multiple short cylinders. Attach the tubes to the panel with small box brackets at each end. Add four mounting bracket boxes at the panel corners. Place a thin rectangular box as a power supply housing at the bottom center. Include small bolt cylinders on brackets and housing for detail.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }

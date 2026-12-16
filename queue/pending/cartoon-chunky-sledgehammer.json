@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky sledgehammer bright wood handle shiny metal head red rings",
   "build_notes": "Start with a long cylinder for the handle, taper slightly near the head. Add a large box for the hammer head, centered on the handle top. Attach two thinner boxes as side flanges on the head. Place three torus rings around the handle near the grip, middle, and base. Add a small cylinder as a pommel at the handle end. Include four bolt cylinders on the head faces. Finish with a thin box as a decorative stripe around the head.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

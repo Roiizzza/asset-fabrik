@@ -44,6 +44,6 @@
   "trellis_prompt": "post-apocalyptic supply sled wood runners metal frame tarp",
   "build_notes": "Bed is composed of 5 plank boxes side by side. Two runners are long boxes with front end tapered via cone. Cross braces are boxes between runners. Tow bar is a box with a torus ring at end. Side rails are boxes. Tarp is a large box covering top. Two lanterns are box+cylinder on front corners.",
   "created": "2026-12-16T02:46:46Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
