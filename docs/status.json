@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T05:10:30Z",
-  "pending": 13,
+  "updated": "2026-12-16T05:15:40Z",
+  "pending": 17,
   "failed": 36,
-  "today": 47,
+  "today": 48,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 47,
-    "trixie": 47,
-    "vera": 204,
-    "ida": 13
+    "flo": 48,
+    "trixie": 48,
+    "vera": 208,
+    "ida": 17
   },
-  "total": 77,
+  "total": 78,
   "recent": [
+    {
+      "id": "cartoon-chunky-notice-board",
+      "name": "Cartoon Chunky Notice Board",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:11:08Z"
+    },
     {
       "id": "low-poly-stylized-power-core",
       "name": "Low-Poly Stylized Power Core",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:32:51Z"
-    },
-    {
-      "id": "low-poly-stylized-sandstone-arch",
-      "name": "Low-Poly Stylized Sandstone Arch",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:32:43Z"
     }
   ]
 }

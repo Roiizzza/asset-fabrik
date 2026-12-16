@@ -1,0 +1,173 @@
+{
+  "id": "cartoon-chunky-notice-board",
+  "name": "Cartoon Chunky Notice Board",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine dicke, runde Korktafel mit breitem Holzrahmen, vier bunten Pinnnadeln, Zetteln und einem Faden. Fröhlicher Cartoon-Look mit dicken Outlines.",
+  "tags": [
+    "bulletin-board",
+    "cork",
+    "office",
+    "cartoon",
+    "props"
+  ],
+  "size_m": [
+    0.9,
+    0.08,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#C19A6B",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood plank texture, thick grain, warm brown, top-down"
+    },
+    {
+      "name": "cork_board",
+      "color": "#D29B6E",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cork board texture, granular porous surface, top-down"
+    },
+    {
+      "name": "plastic_pins",
+      "color": "#E63946",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T05:11:08Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 6840,
+  "dims": [
+    0.534,
+    0.084,
+    0.7
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein einfacher hölzerner Rahmen mit brauner Füllung ohne abgerundete Ecken, Pinnnadeln, Zettel oder Schnur, der nur sehr grob an eine Korktafel erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein mehrschichtiger, flacher Holzrahmen mit grauer Einlage und rechtwinkligen Ecken, ohne Pinnnadeln, Zettel oder Schnur.",
+      "geometry_problems": [
+        "Korktafel: Die seitlichen Überstände entfernen und die Platte auf ca. 0.02 m Dicke reduzieren, sodass sie bündig im Rahmen sitzt.",
+        "Holzrahmen: Alle vier Ecken stark abrunden (Radius ca. 0.1 m), um die chunkige Cartoon-Silhouette zu erzeugen.",
+        "Kunststoffnadeln: Drei rote Zylinder mit flachen Köpfen (Durchmesser ca. 0.02 m, Höhe ca. 0.04 m) auf der Korktafel hinzufügen.",
+        "Zettel und Schnur: Weiße und gelbe Zettelrechtecke sowie einen beige Faden an den Nadeln befestigen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein stehendes Holzregal mit Schubladen und Büchern statt einer flachen Korktafel mit Pinnnadeln.",
+      "geometry_problems": [
+        "Gesamtform: Ersetze das stehende Regal durch eine flache, rechteckige Tafel mit stark abgerundeten Ecken (Breite 0.9m, Tiefe 0.08m, Höhe 0.7m).",
+        "Rahmen: Entferne alle Regalböden und Schubladen und forme einen massiven, durchgehenden Holzrahmen um die Tafelmitte.",
+        "Korkfläche: Füge eine eingezogene, rechteckige Korktafel in die Rahmenmitte ein.",
+        "Befestigungsmaterial: Füge vier rote Pinnnadeln mit Zetteln und eine gespannte Schnur auf der Korkfläche hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfacher hölzerner Rahmen mit brauner Füllung ohne abgerundete Ecken, Pinnnadeln, Zettel oder Schnur, der nur sehr grob an eine Korktafel erinnert.",
+      "geometry_problems": [
+        "Holzrahmen: Alle vier Ecken stark abrunden (Außenradius ca. 0.15 m, Innenradius ca. 0.1 m), um den chunky Cartoon-Look der Referenz zu erreichen.",
+        "Korktafel: Vier rote Pinnnadeln (Zylinder mit flachem Kopf, Höhe ca. 0.03 m, Kopfdurchmesser ca. 0.02 m) auf der Korkfläche verteilt platzieren.",
+        "Zettel: Zwei weiße Rechtecke und ein gelbes Quadrat an den Nadeln befestigen, leicht überlappend und schräg ausgerichtet.",
+        "Schnur: Einen beigen Faden (Durchmesser ca. 0.002 m) über den oberen Rahmenrand und um die Nadeln gespannt hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu tiefer, rechteckiger Holzrahmen mit hellen vertikalen Latten in der Mitte, ohne rote Pinnnadeln, Zettel oder Faden, und mit geschlossener Holzrückseite statt offener Korktafel.",
+      "geometry_problems": [
+        "holzrahmen: Reduziere die Gesamttiefe des Rahmens auf ca. 0.08 m (Referenz: flache Tafel), aktuell ist das Modell viel tiefer (ca. 0.3 m).",
+        "holzrahmen: Runde alle vier Außenkanten des Rahmens stark ab (Radius ca. 0.1 m), aktuell sind sie rechtwinkelig und nicht chunky-abgerundet.",
+        "kork_board: Füge drei bis vier rote Zylinder mit flachem Kopf (Durchmesser ca. 0.02 m, Höhe ca. 0.03 m) als Pinnnadeln auf die Korkfläche hinzu.",
+        "kork_board: Befestige weiße und gelbe Zettel sowie einen beige Faden an den Pinnnadeln, aktuell fehlen diese komplett."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1096972,
+    "model.fbx": 1665244
+  }
+}

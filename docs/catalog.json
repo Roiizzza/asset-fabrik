@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T05:10:30Z",
-  "count": 77,
+  "generated": "2026-12-16T05:15:40Z",
+  "count": 78,
   "categories": {
     "architecture": 8,
+    "props": 7,
     "furniture": 7,
     "containers": 7,
     "nature": 7,
     "food": 7,
     "tools": 7,
     "sci-fi": 6,
-    "props": 6,
     "vehicles": 6,
     "decoration": 6,
     "weapons": 5,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-notice-board",
+      "name": "Cartoon Chunky Notice Board",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "Eine dicke, runde Korktafel mit breitem Holzrahmen, vier bunten Pinnnadeln, Zetteln und einem Faden. Fröhlicher Cartoon-Look mit dicken Outlines.",
+      "tags": [
+        "bulletin-board",
+        "cork",
+        "office",
+        "cartoon",
+        "props"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.534,
+        0.084,
+        0.7
+      ],
+      "created": "2026-12-16T05:11:08Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "cork_board",
+        "plastic_pins"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-notice-board/model.glb",
+        "preview": "assets/cartoon-chunky-notice-board/preview.webp",
+        "fbx": "assets/cartoon-chunky-notice-board/model.fbx",
+        "concept": "assets/cartoon-chunky-notice-board/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1096972,
+        "model.fbx": 1665244
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein einfacher hölzerner Rahmen mit brauner Füllung ohne abgerundete Ecken, Pinnnadeln, Zettel oder Schnur, der nur sehr grob an eine Korktafel erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-power-core",
       "name": "Low-Poly Stylized Power Core",
