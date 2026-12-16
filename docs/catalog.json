@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T06:42:27Z",
-  "count": 100,
+  "generated": "2026-12-16T06:50:24Z",
+  "count": 102,
   "categories": {
     "architecture": 10,
     "vehicles": 10,
@@ -10,9 +10,9 @@
     "tools": 9,
     "furniture": 9,
     "nature": 9,
+    "characters-accessories": 8,
     "weapons": 7,
     "decoration": 7,
-    "characters-accessories": 6,
     "sci-fi": 6
   },
   "license": {
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-robot-backpack",
+      "name": "Cute Pastel Robot Backpack",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "Ein kastenförmiger Rucksack im Roboter-Design mit Antennen, Knöpfen und verstellbaren Riemen in sanften Pastellfarben.",
+      "tags": [
+        "backpack",
+        "robot",
+        "pastel",
+        "accessory"
+      ],
+      "tris": 6875,
+      "dims": [
+        0.279,
+        0.335,
+        0.45
+      ],
+      "created": "2026-12-16T06:41:59Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_plastic",
+        "pastel_pink",
+        "strap_fabric"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-robot-backpack/model.glb",
+        "preview": "assets/cute-pastel-robot-backpack/preview.webp",
+        "fbx": "assets/cute-pastel-robot-backpack/model.fbx",
+        "concept": "assets/cute-pastel-robot-backpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 780628,
+        "model.fbx": 1481116
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blockiger, mintgrüner Roboter-Rucksack mit rosa Antennen und weißen Riemen, der der Referenz grob ähnelt, aber zu kantig ist und Details wie die Frontklappe fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cryo-pod-canister",
       "name": "Cryo-Pod Canister",
@@ -73,6 +128,61 @@
           "details": 5
         },
         "draft": true
+      }
+    },
+    {
+      "id": "wasteland-goggles",
+      "name": "Wasteland Goggles",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "description": "Robuste Schutzbrille aus Schrottmetall mit runden Gläsern, verstellbarem Nasensteg und breitem Lederriemen.",
+      "tags": [
+        "goggles",
+        "post-apocalyptic",
+        "scrap",
+        "metal",
+        "leather"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.206,
+        0.176,
+        0.06
+      ],
+      "created": "2026-12-16T06:22:57Z",
+      "method": "trellis",
+      "materials": [
+        "scrap_metal",
+        "lens_glass",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/wasteland-goggles/model.glb",
+        "preview": "assets/wasteland-goggles/preview.webp",
+        "fbx": "assets/wasteland-goggles/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139588,
+        "model.fbx": 1963324
+      },
+      "review": {
+        "score": 8,
+        "looks_like": "Eine post-apokalyptische Schutzbrille mit runden Gläsern, Metallrahmen und Lederbändern in vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          8,
+          8
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 8,
+          "proportionen": 7,
+          "details": 7
+        },
+        "draft": false
       }
     },
     {

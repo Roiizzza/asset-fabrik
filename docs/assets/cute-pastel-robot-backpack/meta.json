@@ -1,0 +1,192 @@
+{
+  "id": "cute-pastel-robot-backpack",
+  "name": "Cute Pastel Robot Backpack",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Ein kastenförmiger Rucksack im Roboter-Design mit Antennen, Knöpfen und verstellbaren Riemen in sanften Pastellfarben.",
+  "tags": [
+    "backpack",
+    "robot",
+    "pastel",
+    "accessory"
+  ],
+  "size_m": [
+    0.35,
+    0.15,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#A8E6CF",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth pastel blue plastic texture, subtle subsurface scattering, top-down"
+    },
+    {
+      "name": "pastel_pink",
+      "color": "#F9C6D3",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "strap_fabric",
+      "color": "#FFFFFF",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white nylon webbing texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:41:59Z",
+  "method": "trellis",
+  "tris": 6875,
+  "verts": 5299,
+  "dims": [
+    0.279,
+    0.335,
+    0.45
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein blockiger, mintgrüner Roboter-Rucksack mit rosa Antennen und weißen Riemen, der der Referenz grob ähnelt, aber zu kantig ist und Details wie die Frontklappe fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein pinker Rucksack mit übergroßem grünem Kopf und falschen Proportionen statt des mintgrünen kompakten Quaders aus der Referenz.",
+      "geometry_problems": [
+        "Hauptkörper: Zu kompaktem abgerundetem Quader umformen, Höhe ca. 0.45 m, Breite ca. 0.35 m, Tiefe ca. 0.15 m, leicht nach oben verjüngt.",
+        "Antennen: Großen grünen Kopf mit Öffnung entfernen und durch zwei kleine rosa Kugeln auf kurzen Zylindern oben links und rechts ersetzen.",
+        "Trägerriemen: Weiße Riemen vorne vertikal ausrichten und über die Oberseite führen, statt seitlich herabzulassen.",
+        "Frontklappe: Als weißes Plattenelement vorne links unten am Körper positionieren, aktuell falsch platziert und zu groß."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Rucksack mit Antennen in falschen Farben (grau/pink statt mint/rosa/weiß) und abweichender Riemenführung.",
+      "geometry_problems": [
+        "Trägerriemen: Verlaufen über die Seiten statt vertikal vorne links und rechts; auf schmale vertikale Bänder vorne korrigieren.",
+        "Frontklappe: Sitzt zentral vorne statt vorne links unten; nach links unten versetzen und verkleinern.",
+        "Antennen: Zylinder zu lang und Kugeln zu groß; auf kompakte Form mit ca. 0.04 m Kugeldurchmesser reduzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein rundes, graues Objekt mit dünnen Antennen und grünen Akzenten, das keinerlei Ähnlichkeit mit dem referenzierten pastellfarbenen Rucksack hat.",
+      "geometry_problems": [
+        "Hauptkörper: Von kugelförmig zu abgerundetem Quader ändern, Breite ca. 0.35 m, Tiefe ca. 0.15 m, Höhe ca. 0.45 m, leicht nach oben verjüngt.",
+        "Antennen: Dünne Stäbchen durch Kugel auf kurzem Zylinder ersetzen, oben links und rechts positionieren.",
+        "Trägerriemen: Fehlende weiße Stoffriemen vorne links und rechts hinzufügen, über Oberseite verlaufend, vertikal gebogen.",
+        "Frontklappe: Fehlendes weißes Plattenelement vorne links unten hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger, mintgrüner Roboter-Rucksack mit rosa Antennen und weißen Riemen, der der Referenz grob ähnelt, aber zu kantig ist und Details wie die Frontklappe fehlen.",
+      "geometry_problems": [
+        "Hauptkörper: Kanten abrunden, um einen kompakten, leicht nach oben verjüngten abgerundeten Quader zu bilden, statt des aktuellen harten Blocks.",
+        "Trägerriemen: Als gebogene weiße Stoffbänder modellieren, die vorne links und rechts beginnen und über die Oberseite verlaufen, statt als starre flache Platten.",
+        "Frontklappe: Weißes Plattenelement vorne links unten am Körper hinzufügen, wie in der Referenz.",
+        "Kreisförmiges Element vorne und Räder unten entfernen, da diese nicht in der Referenz vorkommen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein pastellfarbenes Spielzeugauto mit Rädern und vielen Kugeln auf dem Dach, kein Rucksack.",
+      "geometry_problems": [
+        "Hauptkörper: Ummodellieren von Auto-Form zu kompaktem abgerundeten Quader-Rucksack, ca. 0.35 m breit, 0.15 m tief, 0.45 m hoch, leicht nach oben verjüngt.",
+        "Antennen: Entferne alle zusätzlichen Kugeln, belasse genau zwei rosa Kugelantennen auf kurzen Zylindern oben links und oben rechts.",
+        "Räder: Entferne alle vier Räder an den Seiten, sie gehören nicht zum Rucksack.",
+        "Trägerriemen: Füge zwei weiße gebogene Stoffriemen hinzu, vorne links vertikal und vorne rechts über die Oberseite verlaufend."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 780628,
+    "model.fbx": 1481116
+  }
+}

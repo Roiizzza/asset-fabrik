@@ -36,6 +36,6 @@
   "trellis_prompt": "medieval stone gargoyle head with horns and open mouth",
   "build_notes": "Create a main head box (0.4x0.35x0.3m). Attach two cone horns on top sides (base radius 0.05m, height 0.15m). Add two cylindrical eye sockets (radius 0.03m, depth 0.05m). Form an open mouth with a shallow box (0.2x0.1x0.1m). Add two small boxes as ears on sides. Place a flat base plate box (0.45x0.4x0.05m) under the head. Apply stone material to all, moss accent on horn tips and eye rims.",
   "created": "2026-12-16T04:29:05Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

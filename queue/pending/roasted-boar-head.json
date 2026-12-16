@@ -43,5 +43,6 @@
   "trellis_prompt": "hand-painted fantasy roasted boar head wooden platter tusks stylized",
   "build_notes": "Block the main skull shape using a large box, scaled wider than tall. Attach a tapered cone for the snout. Add two long, curved cones for the tusks protruding from the jaw. Create ears from two flattened, rotated boxes on top sides. Place two small spheres for eye sockets. Mount the head on a thick rectangular box platter. Add decorative apple garnish using a sphere with a cylinder stem. Define the jaw separation with a thin box inset.",
   "created": "2026-12-16T05:55:17Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
