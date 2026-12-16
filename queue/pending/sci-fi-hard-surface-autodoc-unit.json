@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi medical autodoc unit white blue scanner arm injector magazine holograp",
   "build_notes": "Base cabinet is a large box with chamfered top edges. Scanner arm is two boxes connected by a cylindrical joint, folded flat on top. Injector magazine is a box with cylindrical holes arrayed on top face. Vital monitor is a thin vertical box on front face with emissive screen. Sterile tray is a shallow box on top side. Cooling vents are arrays of thin horizontal boxes on rear. Status lights are small cylinders on front corners. Cable port is a recessed cylinder at base rear.",
   "created": "2026-12-16T19:11:28Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

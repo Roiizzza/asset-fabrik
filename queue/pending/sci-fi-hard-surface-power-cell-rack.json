@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi wall rack four power cells gunmetal cyan displays cable conduits",
   "build_notes": "Backplate is a large flat box with rounded corner bevels. Four cell slots are created by horizontal box dividers spaced evenly. Each cell is a tall cylinder with a chamfered top cap. Locking levers are thin angled boxes pivoting from slot tops. Cable conduits are torus segments running along bottom edge. UI displays are thin boxes recessed into cell caps. Mounting brackets are L-shaped boxes at rear corners.",
   "created": "2026-12-16T19:11:28Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
