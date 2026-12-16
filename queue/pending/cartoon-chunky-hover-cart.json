@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky hover cart with four thrusters",
   "build_notes": "The cart chassis is a long box. Four cylindrical thrusters attach to the bottom corners. A flat box on top forms the cargo platform. A smaller box at the front houses the control console. Two thin boxes on the sides act as handrails. A torus around each thruster creates a glow ring. A short cylinder at the rear serves as a hitch. All components are blocky and aligned to a low profile.",
   "created": "2026-12-16T06:53:37Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
