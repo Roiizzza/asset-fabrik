@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T02:22:35Z",
-  "pending": 7,
+  "updated": "2026-12-16T02:26:15Z",
+  "pending": 6,
   "failed": 26,
-  "today": 17,
+  "today": 18,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 17,
-    "trixie": 17,
-    "vera": 76,
-    "ida": 7
+    "flo": 18,
+    "trixie": 18,
+    "vera": 79,
+    "ida": 6
   },
-  "total": 47,
+  "total": 48,
   "recent": [
+    {
+      "id": "cute-pastel-stone-totem",
+      "name": "Cute Pastel Stone Totem",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:26:01Z"
+    },
     {
       "id": "cartoon-chunky-trash-can",
       "name": "Cartoon Chunky Trash Can",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T01:27:19Z"
-    },
-    {
-      "id": "post-apocalyptic-crowbar",
-      "name": "Post-Apocalyptic Crowbar",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T01:21:09Z"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T02:22:35Z",
-  "count": 47,
+  "generated": "2026-12-16T02:26:15Z",
+  "count": 48,
   "categories": {
     "architecture": 6,
     "food": 6,
     "vehicles": 5,
     "containers": 5,
+    "nature": 4,
     "weapons": 4,
     "furniture": 4,
     "props": 3,
     "tools": 3,
     "characters-accessories": 3,
     "decoration": 3,
-    "nature": 3,
     "sci-fi": 2
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-stone-totem",
+      "name": "Cute Pastel Stone Totem",
+      "category": "nature",
+      "style": "cute pastel",
+      "description": "Ein pastellfarbener Steintotem aus gestapelten geometrischen Blöcken, gekrönt von einem sanften Kegel.",
+      "tags": [
+        "totem",
+        "stone",
+        "pastel"
+      ],
+      "tris": 6056,
+      "dims": [
+        0.832,
+        0.834,
+        2.5
+      ],
+      "created": "2026-12-16T02:26:01Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_stone",
+        "pastel_moss",
+        "gold_accent"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-stone-totem/model.glb",
+        "preview": "assets/cute-pastel-stone-totem/preview.webp",
+        "fbx": "assets/cute-pastel-stone-totem/model.fbx",
+        "concept": "assets/cute-pastel-stone-totem/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 691020,
+        "model.fbx": 1576412
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grauer, kissenartig gerundeter Stapel aus fünf Blöcken ohne Pastellfarben, Goldakzente oder erkennbares Moos.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 2
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-trash-can",
       "name": "Cartoon Chunky Trash Can",

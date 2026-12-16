@@ -1,0 +1,151 @@
+{
+  "id": "cute-pastel-stone-totem",
+  "name": "Cute Pastel Stone Totem",
+  "category": "nature",
+  "style": "cute pastel",
+  "description": "Ein pastellfarbener Steintotem aus gestapelten geometrischen Blöcken, gekrönt von einem sanften Kegel.",
+  "tags": [
+    "totem",
+    "stone",
+    "pastel"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "pastel_stone",
+      "color": "#ffb3b3",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel pink stone texture, top-down"
+    },
+    {
+      "name": "pastel_moss",
+      "color": "#a8d0a8",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft pastel green moss texture, top-down"
+    },
+    {
+      "name": "gold_accent",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable shiny gold foil texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:26:01Z",
+  "method": "trellis",
+  "tris": 6056,
+  "verts": 3995,
+  "dims": [
+    0.832,
+    0.834,
+    2.5
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grauer, kissenartig gerundeter Stapel aus fünf Blöcken ohne Pastellfarben, Goldakzente oder erkennbares Moos.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 2
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine graue Steinsäule mit goldenen Ringen und Moos am Sockel, die keinerlei Ähnlichkeit mit dem pastellfarbenen gestapelten Totem hat.",
+      "geometry_problems": [
+        "Gesamtes Modell: Ersetze die Säulenform durch 5 gestapelte, leicht nach oben verjüngte abgerundete Quader (Gesamtbreite 0.8 m, Gesamthöhe 2.5 m).",
+        "Block 2: Füge eine Goldkugel rechts vorne hinzu (ca. 0.04 m Durchmesser).",
+        "Basis: Füge einen Goldring rechts vorne hinzu (ca. 0.03 m Durchmesser, 0.01 m hoch).",
+        "Alle Blöcke: Füge Moosklumpen an den Oberkanten und an den in der Referenz beschriebenen Stellen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein Stapel grauer, runder Steinplatten auf einer runden Basis, der kaum Ähnlichkeit mit dem pastellfarbenen Quader-Totem hat.",
+      "geometry_problems": [
+        "Stapel: Fünf flache runde Scheiben in fünf abgerundete Quader umwandeln, vertikal stapeln, Breite 0.8m, Höhe 2.5m.",
+        "Basis: Runde Platte in abgerundeten Quader 0.8x0.8m ändern, Ecken abrunden.",
+        "Oberer Abschluss: Kugel oben durch abgerundeten Quader ersetzen, Moos auf Oberkante hinzufügen.",
+        "Block 2 rechts vorne: Fehlende Goldkugel hinzufügen, Durchmesser ca. 0.1m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, kissenartig gerundeter Stapel aus fünf Blöcken ohne Pastellfarben, Goldakzente oder erkennbares Moos.",
+      "geometry_problems": [
+        "Deckel: Zu rundlich und kissenartig, soll als abgerundeter Quader mit flacher Oberseite und sanften Kanten neu modelliert werden (Breite ca. 0.6 m).",
+        "Block 2: Fehlende Goldkugel rechts vorne hinzufügen (Durchmesser ca. 0.08 m).",
+        "Basis: Fehlender Goldring rechts vorne hinzufügen (Durchmesser ca. 0.15 m).",
+        "Block 3: Fehlendes Moos auf Oberkante und vorne als pastellgrüne Moosklumpen an den Kanten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 691020,
+    "model.fbx": 1576412
+  }
+}
