@@ -45,7 +45,7 @@
   "trellis_prompt": "sci-fi hard surface wall terminal with touchscreen and chunky keyboard",
   "build_notes": "Create a wedge-shaped backplate using a tapered box. Attach a flat box on the front face for the screen bezel. Place a thin plane/box inside for the glass screen. Build a lower deck box for the keyboard area. Populate keyboard with a grid of small boxes as key clusters. Add cylinders on the sides for cable ports. Place small spheres along the top edge as status LEDs. Add two L-shaped boxes on the back for wall mounting brackets.",
   "created": "2026-12-16T15:49:45Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

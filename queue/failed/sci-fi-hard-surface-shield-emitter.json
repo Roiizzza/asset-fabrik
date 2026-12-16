@@ -45,7 +45,7 @@
   "trellis_prompt": "sci-fi hard surface shield emitter with four glowing coils and metal panels",
   "build_notes": "Create a square base platform from a scaled box. Add a tall central cylinder for the core. Place four large torus shapes around the core as emitter coils. Attach four rectangular box struts connecting base to core. Add thin box fins on the core for cooling. Place small cylinders on the base as status lights. Run thin cylinders along struts as cable conduits. Top the core with a cone shape as a protective cap.",
   "created": "2026-12-16T15:49:45Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
