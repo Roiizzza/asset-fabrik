@@ -1,0 +1,194 @@
+{
+  "id": "cute-pastel-bubble-gun",
+  "name": "Cute Pastel Bubble Gun",
+  "category": "weapons",
+  "style": "cute pastel",
+  "description": "Eine Spielzeug-Seifenblasenpistole in Pastellfarben mit Tank und Pumpenhebel.",
+  "tags": [
+    "cute",
+    "pastel",
+    "toy",
+    "bubble-gun",
+    "weapon"
+  ],
+  "size_m": [
+    0.2,
+    0.06,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#a8d0e6",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic texture, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#ffb3d9",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft rubber texture with dimples, top-down"
+    },
+    {
+      "name": "metal_nozzle",
+      "color": "#b0c4de",
+      "roughness": 0.2,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable brushed aluminum texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:39:35Z",
+  "method": "trellis",
+  "tris": 3879,
+  "verts": 3050,
+  "dims": [
+    0.109,
+    0.458,
+    0.18
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine pastellfarbene Spielzeugpistole mit Lauf und Griff, aber ohne klar erkennbaren Pumpenhebel und ohne detaillierte Oberflächenstrukturen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine niedliche, rundliche Pastell-Pistole mit blauem Lauf, rosa Seitgriffen und Pumpenhebel oben, die wie eine Spielzeug-Seifenblasenpistole wirkt.",
+      "geometry_problems": [
+        "Körper/Tank: Zu rund und zu tief, auf Zielgröße 0.06 m Tiefe abflachen.",
+        "Lauf/Düse: Zu kurz und dick, verlängern und schmaler machen.",
+        "Seitliche Griffe: Zu groß und ragen zu weit hervor, verkleinern.",
+        "Pumpenhebel: Zu klein und unauffällig, vergrößern und deutlicher formen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grau-weiße, kugelförmige Low-Poly-Pistole mit grünem Pumpenhebel und rosa Düsenakzenten, die den geplanten Pastell-Look nicht trifft.",
+      "geometry_problems": [
+        "Hauptkörper: Flacher gestalten, Tiefe von aktuell ca. 0.12 m auf Zielgröße 0.06 m reduzieren, Breite und Höhe beibehalten.",
+        "Pistolengriff: Unterhalb des Hauptkörpers einen Griff hinzufügen, ca. 0.08 m hoch, 0.04 m tief und 0.05 m breit.",
+        "Düsenrohr: Vorne am Körper zentrieren und auf ca. 0.05 m Länge verlängern, aktuell zu kurz und seitlich versetzt.",
+        "Pumpenhebel: Kürzer und stabiler ausführen, Länge auf ca. 0.06 m reduzieren, am oberen Zentrum des Hauptkörpers ansetzen statt seitlich schwebend."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine niedrigpolygonale Spielzeugpistole in Lila und Mint mit Tank, Lauf und Pumpenhebel, die grob an eine Bubble Gun erinnert.",
+      "geometry_problems": [
+        "Lauf: Verlängere den Lauf um 0.04 m nach vorne und reduziere den Durchmesser um 0.02 m.",
+        "Pumpenhebel: Verkleinere den oberen Zylinder auf 0.03 m Höhe und forme ihn zu einem Pumpenhebel mit seitlichem Handgriff.",
+        "Abzug: Füge einen Abzug von 0.02 m Länge am Griff hinzu, der nach vorne unten zeigt.",
+        "Griff: Vergrößere den Griff um 0.02 m in der Höhe und 0.01 m in der Tiefe."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine pastellfarbene Spielzeugpistole mit Lauf und Griff, aber ohne klar erkennbaren Pumpenhebel und ohne detaillierte Oberflächenstrukturen.",
+      "geometry_problems": [
+        "Pumpenhebel: Füge einen Hebel am Tank oberhalb des Laufs hinzu, ca. 0.04 m lang, nach oben gerichtet.",
+        "Abzugsbügel: Modele einen durchgehenden Bügel unter dem Griff statt nur einer Aussparung, Höhe ca. 0.03 m.",
+        "Laufmündung: Füge eine zylindrische Nozzle-Spitze am vorderen Ende des Laufs hinzu, Durchmesser ca. 0.02 m, Länge ca. 0.03 m.",
+        "Tank: Setze eine sichtbare Trennkante zwischen Tank und Lauf, Tiefe ca. 0.01 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein pastellfarbener Leuchtturm mit Kuppel und langem Stiel, keine Seifenblasenpistole.",
+      "geometry_problems": [
+        "Korpus: Von einem turmartigen Stiel in eine Pistolenform umbauen, Breite 0.2m, Hoehe 0.18m, Tiefe 0.06m.",
+        "Tank: Seifenblasen-Tank am Oberteil hinzufügen, aktuell fehlt komplett.",
+        "Pumpenhebel: Pumpenhebel an der Seite des Tanks anbringen, aktuell fehlt komplett.",
+        "Duesenaufsatz: Große Kuppel durch kleine Metall-Düse am Laufvorderende ersetzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 486196,
+    "model.fbx": 1597372
+  }
+}

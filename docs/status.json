@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T07:43:08Z",
-  "pending": 15,
+  "updated": "2026-12-16T07:47:02Z",
+  "pending": 13,
   "failed": 47,
-  "today": 81,
+  "today": 83,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 81,
-    "trixie": 81,
-    "vera": 366,
-    "ida": 15
+    "flo": 83,
+    "trixie": 83,
+    "vera": 376,
+    "ida": 13
   },
-  "total": 111,
+  "total": 113,
   "recent": [
+    {
+      "id": "cute-pastel-ceramic-vase",
+      "name": "Cute Pastel Ceramic Vase",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T07:46:35Z"
+    },
+    {
+      "id": "cute-pastel-bubble-gun",
+      "name": "Cute Pastel Bubble Gun",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T07:39:35Z"
+    },
     {
       "id": "post-apocalyptic-scrap-gas-mask",
       "name": "Post-Apocalyptic Scrap Gas Mask",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:43:43Z"
-    },
-    {
-      "id": "arcane-lectern",
-      "name": "Arcane Lectern",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:43:17Z"
-    },
-    {
-      "id": "cartoon-chunky-jetpack",
-      "name": "Cartoon Chunky Jetpack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:42:56Z"
     }
   ]
 }

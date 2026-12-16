@@ -1,0 +1,188 @@
+{
+  "id": "cute-pastel-ceramic-vase",
+  "name": "Cute Pastel Ceramic Vase",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Eine bauchige Keramikvase in Pastellfarben mit zwei Henkeln und dekorativem Rand.",
+  "tags": [
+    "cute",
+    "pastel",
+    "ceramic",
+    "vase",
+    "decoration"
+  ],
+  "size_m": [
+    0.25,
+    0.25,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "glazed_ceramic",
+      "color": "#F8C8DC",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy ceramic texture with subtle speckles, top-down"
+    },
+    {
+      "name": "accent_paint",
+      "color": "#FFF9C4",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stripe pattern, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:46:35Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 6329,
+  "dims": [
+    0.27,
+    0.267,
+    0.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine stumpf lila-graue Vase mit zu dünnen Henkeln und zu langem Hals, die die pastelligen Farben und die rundliche Bauchform der Referenz nicht trifft.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwarzes, niedrig polygones Vasenmodell mit der groben Umrissform einer Henkelvase, aber ohne Farben, Textur oder Glanz.",
+      "geometry_problems": [
+        "Körper: Höhe von ca. 0.25 m auf ca. 0.35 m erhöhen, um das bauchige Verhältnis 1:1.6 zur Referenz zu erreichen.",
+        "Hals: Durchmesser von ca. 0.12 m auf ca. 0.08 m reduzieren und Höhe um ca. 0.05 m erhöhen, damit er schmaler und höher wirkt.",
+        "Henkel: Kantige Low-Poly-Form glätten und biegiger gestalten, Biegeradius ca. 0.03 m, damit sie wie gebogene Keramikhenkel wirken.",
+        "Rand: Ausladung um ca. 0.02 m nach außen erhöhen und Wandstärke auf ca. 0.01 m reduzieren, damit er ausladender und filigraner wirkt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine lila, matt wirkende Low-Poly-Vase mit kleinen ringförmigen Henkeln und fehlendem Pastell-Farbverlauf.",
+      "geometry_problems": [
+        "Henkel links und rechts: Ersetze die kleinen ringförmigen Henkel durch gebogene Zylinder, die nahtlos Körper und Hals verbinden, Bogenhöhe ca. 0.08 m, Durchmesser ca. 0.03 m.",
+        "Hals: Verlängere den Hals um ca. 0.05 m und verjringe ihn auf ca. 0.12 m Durchmesser, damit er schmaler als der Körper ist.",
+        "Körper: Verändere die fast kugelige Form zu einer bauchigen Silhouette mit breiterer Mitte und verjüngtem Übergang zum Hals, maximale Breite ca. 0.25 m.",
+        "Rand: Mache den oberen Rand ausladender und dünner, aktuell zu flach und breit, Randstärke ca. 0.01 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine bauchige pastellfarbene Vase mit zwei Henkeln, die grob an die Referenz erinnert, aber klobigere Proportionen und einen unregelmäßigen Farbverlauf statt klarer Farbbänder aufweist.",
+      "geometry_problems": [
+        "Henkel links und rechts: Verringere die Henkeldicke um etwa 0.02 m und forme den Bogen schlanker und länger, um die filigranen Henkel der Referenz zu treffen.",
+        "Hals: Verringere die Halsbreite um etwa 0.03 m und verlängere den Hals um etwa 0.04 m nach oben, um das Referenz-Verhältnis 1:1.6 zu erreichen.",
+        "Körper: Glätte die Low-Poly-Kanten am Bauch, um eine rundere, bauchigere Silhouette zu erhalten.",
+        "Rand: Dünne den oberen Rand um etwa 0.01 m ab und weite ihn leicht aus, um den ausladenden Keramikrand zu treffen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine stumpf lila-graue Vase mit zu dünnen Henkeln und zu langem Hals, die die pastelligen Farben und die rundliche Bauchform der Referenz nicht trifft.",
+      "geometry_problems": [
+        "Henkel: Zu dünn und hakenförmig; dicker und kürzer gestalten, sodass sie wie in der Referenz rundlich Körper und Hals verbinden.",
+        "Körper: Zu birnenförmig und nicht rundlich-bauchig; kugelförmiger bauchiger machen, Durchmesser im unteren Drittel vergrößern.",
+        "Hals: Zu lang und zu dünn; kürzer und breiter gestalten, um zur Referenz zu passen.",
+        "Rand: Zu schmal und nicht ausladend genug; breiter und stärker ausladend gestalten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine einfarbige, matte graubeige Vase mit zwei Henkeln, die die pastelligen Farben, die glänzende Glasur und den gelben Rand der Referenz komplett vermissen lässt.",
+      "geometry_problems": [
+        "Henkel links und rechts: Zu dünn und zu klein, auf mindestens doppelte Dicke und etwas größere Bogenform vergrößern, um der Referenz zu entsprechen.",
+        "Hals: Zu zylindrisch und gerade, leicht nach oben verjüngen und den ausladenden Rand stärker ausformen, ca. 0.02 m breiter am oberen Rand.",
+        "Körper: Zu eiförmig und zu schlank, bauchiger gestalten um Breite:Höhe-Verhältnis ca. 1:1.6 zu erreichen.",
+        "Öffnung: Als flacher Ring dargestellt, sollte als deutlicher ausladender Rand mit ca. 0.03 m Überstand modelliert werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1076932,
+    "model.fbx": 1677452
+  }
+}

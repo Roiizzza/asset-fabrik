@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:43:08Z",
-  "count": 111,
+  "generated": "2026-12-16T07:47:02Z",
+  "count": 113,
   "categories": {
     "architecture": 11,
     "characters-accessories": 10,
@@ -9,17 +9,127 @@
     "props": 10,
     "nature": 10,
     "vehicles": 10,
+    "weapons": 9,
     "containers": 9,
     "furniture": 9,
-    "weapons": 8,
-    "sci-fi": 7,
-    "decoration": 7
+    "decoration": 8,
+    "sci-fi": 7
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-ceramic-vase",
+      "name": "Cute Pastel Ceramic Vase",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Eine bauchige Keramikvase in Pastellfarben mit zwei Henkeln und dekorativem Rand.",
+      "tags": [
+        "cute",
+        "pastel",
+        "ceramic",
+        "vase",
+        "decoration"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.27,
+        0.267,
+        0.5
+      ],
+      "created": "2026-12-16T07:46:35Z",
+      "method": "trellis",
+      "materials": [
+        "glazed_ceramic",
+        "accent_paint"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-ceramic-vase/model.glb",
+        "preview": "assets/cute-pastel-ceramic-vase/preview.webp",
+        "fbx": "assets/cute-pastel-ceramic-vase/model.fbx",
+        "concept": "assets/cute-pastel-ceramic-vase/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1076932,
+        "model.fbx": 1677452
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine stumpf lila-graue Vase mit zu dünnen Henkeln und zu langem Hals, die die pastelligen Farben und die rundliche Bauchform der Referenz nicht trifft.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cute-pastel-bubble-gun",
+      "name": "Cute Pastel Bubble Gun",
+      "category": "weapons",
+      "style": "cute pastel",
+      "description": "Eine Spielzeug-Seifenblasenpistole in Pastellfarben mit Tank und Pumpenhebel.",
+      "tags": [
+        "cute",
+        "pastel",
+        "toy",
+        "bubble-gun",
+        "weapon"
+      ],
+      "tris": 3879,
+      "dims": [
+        0.109,
+        0.458,
+        0.18
+      ],
+      "created": "2026-12-16T07:39:35Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_plastic",
+        "rubber_grip",
+        "metal_nozzle"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-bubble-gun/model.glb",
+        "preview": "assets/cute-pastel-bubble-gun/preview.webp",
+        "fbx": "assets/cute-pastel-bubble-gun/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 486196,
+        "model.fbx": 1597372
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine pastellfarbene Spielzeugpistole mit Lauf und Griff, aber ohne klar erkennbaren Pumpenhebel und ohne detaillierte Oberflächenstrukturen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-gas-mask",
       "name": "Post-Apocalyptic Scrap Gas Mask",
