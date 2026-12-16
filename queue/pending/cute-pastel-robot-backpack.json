@@ -1,0 +1,46 @@
+{
+  "id": "cute-pastel-robot-backpack",
+  "name": "Cute Pastel Robot Backpack",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Ein kastenförmiger Rucksack im Roboter-Design mit Antennen, Knöpfen und verstellbaren Riemen in sanften Pastellfarben.",
+  "tags": [
+    "backpack",
+    "robot",
+    "pastel",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.15,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#a8d0e6",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth pastel blue plastic texture, subtle subsurface scattering, top-down"
+    },
+    {
+      "name": "pastel_pink",
+      "color": "#f8b8d0",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "strap_fabric",
+      "color": "#ffffff",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white nylon webbing texture, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a cute pastel low-poly robot backpack, mint green box body, pink antenna spheres, white straps, soft lighting, neutral background",
+  "trellis_prompt": "cute pastel low-poly robot backpack with antennas",
+  "build_notes": "Main compartment is a rounded box (beveled cube). Lid is a slightly smaller box on top attached via two cylinder hinges. Two antenna cones on top lid. Front face has 4 cylinder buttons. Two shoulder straps are long flat boxes with cylinder buckles. Bottom has 4 sphere feet. Side pockets are extruded boxes. Handle on top is a torus.",
+  "created": "2026-12-16T03:57:45Z",
+  "attempts": 0
+}

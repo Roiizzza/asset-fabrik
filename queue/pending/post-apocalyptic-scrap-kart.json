@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-scrap-kart",
+  "name": "Post-Apocalyptic Scrap Kart",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig zusammengeschweißtes Go-Kart aus Metallrohren, Holzbrettern und einem exponierten Motorblock ohne Karosserie.",
+  "tags": [
+    "kart",
+    "scrap",
+    "vehicle",
+    "wasteland"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.2,
+    1.8,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#5a4a3a",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted iron texture, orange/brown flakes, pitted surface, top-down"
+    },
+    {
+      "name": "weathered_wood",
+      "color": "#6b5540",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable old weathered wood planks, cracks, grayed tone, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1a1a1a",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isometric view of a low-poly post-apocalyptic scrap go-kart, rusty pipe frame, wooden seat, exposed engine block, chunky tires, harsh sunlight, neutral ground",
+  "trellis_prompt": "low-poly post-apoc scrap go-kart rusty pipes wood seat",
+  "build_notes": "Chassis is 4 long boxes welded as a space frame. Roll cage is 6 cylinders bent into arches (approximated by angled cylinders). Seat is a single wood box. Engine block is a large box with 4 cylinder exhaust pipes. Four wheels: tire torus + cylinder rim + box hub. Steering column is a cylinder with a torus wheel. Gas pedal is a small angled box. Fuel tank is a cylinder behind seat.",
+  "created": "2026-12-16T03:57:45Z",
+  "attempts": 0
+}

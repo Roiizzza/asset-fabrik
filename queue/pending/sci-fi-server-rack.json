@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-server-rack",
+  "name": "Sci-Fi Server Rack",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter Server-Rack mit blinkenden Status-Lichtern, Kühlrippen und Kabelanschlüssen für Sci-Fi-Innenräume.",
+  "tags": [
+    "server",
+    "rack",
+    "tech",
+    "props"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.8,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#3a3f4b",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark metal texture, subtle scratches, top-down"
+    },
+    {
+      "name": "plastic_panels",
+      "color": "#1a1d24",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte black plastic texture, faint grain, top-down"
+    },
+    {
+      "name": "led_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isometric view of a low-poly sci-fi hard surface server rack, dark metal frame, glowing cyan lights, clean geometry, neutral grey background",
+  "trellis_prompt": "low-poly sci-fi hard surface server rack with glowing vents",
+  "build_notes": "Main body is a tall box with beveled edges. Front face has 8 flat cylinder button arrays. Top and bottom have box-shaped vent grilles made from thin stretched cubes. Four corner cylinders act as structural bolts. Side panels are inset boxes. Rear has 3 cylinder cable ports. Cooling fins are thin boxes stacked on top. Base is a wider flat box.",
+  "created": "2026-12-16T03:57:45Z",
+  "attempts": 0
+}

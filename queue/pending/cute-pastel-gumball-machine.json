@@ -1,0 +1,45 @@
+{
+  "id": "cute-pastel-gumball-machine",
+  "name": "Cute Pastel Gumball Machine",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein runder Kaugummiautomat mit glasklarer Kugel, Münzeinwurf, Drehknauf und bunten Kugeln im Inneren als dekoratives Accessoire.",
+  "tags": [
+    "gumball",
+    "machine",
+    "candy",
+    "pastel"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "pastel_metal",
+      "color": "#ffb3de",
+      "roughness": 0.3,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable pastel pink painted metal, smooth finish, top-down"
+    },
+    {
+      "name": "glass_globe",
+      "color": "#ffffff",
+      "roughness": 0.02,
+      "metallic": 0
+    },
+    {
+      "name": "candy_colors",
+      "color": "#ff66aa",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isometric view of a cute pastel low-poly gumball machine, pink metal base and top, clear glass sphere filled with colorful balls, silver coin slot, soft studio lighting, neutral background",
+  "trellis_prompt": "cute pastel low-poly gumball machine pink glass globe",
+  "build_notes": "Base is a flat cylinder. Central column is a cylinder. Globe is a large sphere (glass). Top cap is a flat cylinder. Coin slot is a thin box on front. Turn knob is a cylinder on side with a torus grip. Dispenser chute is a cone at bottom front. Internal gumballs are ~20 small spheres. Base feet are 3 small spheres. Top finial is a small cone.",
+  "created": "2026-12-16T03:57:45Z",
+  "attempts": 0
+}

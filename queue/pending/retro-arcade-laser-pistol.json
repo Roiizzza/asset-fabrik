@@ -1,0 +1,45 @@
+{
+  "id": "retro-arcade-laser-pistol",
+  "name": "Retro Arcade Laser Pistol",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Eine klobige Laserpistole mit kantigem Griff, quadratischem Lauf, Energiezellen-Magazin und leuchtendem Mündungsbereich im 80er-Jahre-Arcade-Look.",
+  "tags": [
+    "laser",
+    "pistol",
+    "retro",
+    "sci-fi"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.18,
+    0.06,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#f0f0f0",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable smooth white abs plastic texture, subtle injection marks, top-down"
+    },
+    {
+      "name": "neon_trim",
+      "color": "#ff00ff",
+      "roughness": 0.1,
+      "metallic": 0.5
+    },
+    {
+      "name": "energy_cell",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isometric view of a low-poly retro arcade laser pistol, white chunky plastic, magenta neon lines, cyan glowing magazine, blocky silhouette, neutral background",
+  "trellis_prompt": "low-poly retro arcade laser pistol white neon accents",
+  "build_notes": "Grip is a tall box with beveled bottom. Barrel is a long box with a cone muzzle. Slide is a box covering top rear. Magazine is a box inserted into grip bottom with glowing face. Trigger guard is a torus. Sights are two small boxes on top. Side vents are 3 thin boxes. Charging handle is a small cylinder on rear. Power cell indicator is 4 flat cylinders on side.",
+  "created": "2026-12-16T03:57:45Z",
+  "attempts": 0
+}
