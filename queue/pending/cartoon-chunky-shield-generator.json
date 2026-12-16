@@ -44,5 +44,6 @@
   "trellis_prompt": "cartoon chunky sci-fi shield generator with torus emitter and glowing core",
   "build_notes": "Base platform is a flat cylinder. Core column is a tall cylinder. Emitter ring is a large torus around the column. Three capacitor banks are boxes attached radially. Four cooling fins are thin boxes radiating outward. Control panel is a small box on the side. Antenna is a thin cylinder topped with a cone. Status lights are small spheres on the panel.",
   "created": "2026-12-16T16:38:31Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
