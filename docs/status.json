@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T06:51:54Z",
-  "pending": 9,
+  "updated": "2026-12-16T07:00:48Z",
+  "pending": 15,
   "failed": 45,
   "today": 77,
   "cap": 192,
@@ -12,7 +12,7 @@
     "flo": 77,
     "trixie": 77,
     "vera": 347,
-    "ida": 9
+    "ida": 15
   },
   "total": 107,
   "recent": [
