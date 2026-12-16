@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy bundt cake with icing candles and ribbon on plate",
   "build_notes": "Cake body is a torus. Icing layer is a slightly larger torus with displaced vertices for drips. Base plate is a flat cylinder. Center pillar is a cylinder. Three candles are cylinders with cone tips. Flame tips are small cones. Ribbon bow is constructed from flattened boxes. Sprinkles are tiny flattened spheres on icing.",
   "created": "2026-12-16T16:38:31Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

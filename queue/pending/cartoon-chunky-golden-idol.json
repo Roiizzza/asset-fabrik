@@ -44,5 +44,6 @@
   "trellis_prompt": "cartoon chunky golden idol statue with gem eyes and staff on base",
   "build_notes": "Base pedestal is a box. Body is a wider box. Head is a sphere. Two arms are boxes attached to body sides. Two legs are boxes at bottom. Headdress is a cone on head. Two gem eyes are small spheres on face. Staff is a cylinder held in hand (box) with a box topper.",
   "created": "2026-12-16T16:38:31Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

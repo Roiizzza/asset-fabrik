@@ -44,5 +44,6 @@
   "trellis_prompt": "low-poly post-apocalyptic scrap rivet gun with rusted steel and air tank",
   "build_notes": "Main body is a rectangular box. Barrel is a cylinder. Magazine is a box attached below. Handle is a box with a cylinder grip. Trigger is a small box. Air tank is a large cylinder at the rear. Pressure gauge is a cylinder with a flat box face. Rivet feeder tube is a thin cylinder along the top. Mounting bracket is a flat box.",
   "created": "2026-12-16T16:38:31Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

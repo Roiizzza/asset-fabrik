@@ -1,0 +1,109 @@
+{
+  "id": "medieval-crossbow",
+  "name": "Medieval Crossbow",
+  "category": "weapons",
+  "style": "medieval",
+  "description": "A compact medieval crossbow with wooden stock, steel bow, trigger mechanism, and bolt groove, built from boxes, cylinders, and prisms.",
+  "tags": [
+    "weapon",
+    "medieval",
+    "crossbow",
+    "ranged"
+  ],
+  "size_m": [
+    0.6,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "wood_stock",
+      "color": "#8B5A2B",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood grain texture, top-down"
+    },
+    {
+      "name": "steel_bow",
+      "color": "#B0B0B0",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished steel texture, top-down"
+    },
+    {
+      "name": "trigger_metal",
+      "color": "#A8A8A8",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T17:26:19Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 3678,
+  "verts": 3300,
+  "dims": [
+    4.681,
+    4.981,
+    0.4
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob gearbeitete Low-Poly-Armbrust mit Holzschaft und Metallbogen, die die Grundsilhouette erahnen lässt, aber keine feinen Details, Nieten oder Texturen aufweist.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob gearbeitete Low-Poly-Armbrust mit Holzschaft und Metallbogen, die die Grundsilhouette erahnen lässt, aber keine feinen Details, Nieten oder Texturen aufweist.",
+      "geometry_problems": [
+        "trigger_metal: Abzughebel und Metallblock mittig am Schaft fehlen; als seitlich sichtbarer Block mit Hebel hinzufügen.",
+        "steel_bow: Bogen ist zu kurz und zu massiv; auf ca. 0.6 m Länge strecken und Durchmesser verringern.",
+        "wood_stock: Bolzenkanal/Groove oberhalb des Schafts fehlt; als längs verlaufende Nut einfügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 487392,
+    "model.fbx": 1614012
+  }
+}

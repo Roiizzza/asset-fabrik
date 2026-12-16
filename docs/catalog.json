@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T17:22:49Z",
-  "count": 153,
+  "generated": "2026-12-16T17:26:50Z",
+  "count": 154,
   "categories": {
     "containers": 15,
     "vehicles": 14,
@@ -12,14 +12,69 @@
     "food": 13,
     "decoration": 12,
     "props": 12,
-    "sci-fi": 11,
-    "weapons": 10
+    "weapons": 11,
+    "sci-fi": 11
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-crossbow",
+      "name": "Medieval Crossbow",
+      "category": "weapons",
+      "style": "medieval",
+      "theme": null,
+      "description": "A compact medieval crossbow with wooden stock, steel bow, trigger mechanism, and bolt groove, built from boxes, cylinders, and prisms.",
+      "tags": [
+        "weapon",
+        "medieval",
+        "crossbow",
+        "ranged"
+      ],
+      "tris": 3678,
+      "dims": [
+        4.681,
+        4.981,
+        0.4
+      ],
+      "created": "2026-12-16T17:26:19Z",
+      "method": "trellis",
+      "materials": [
+        "wood_stock",
+        "steel_bow",
+        "trigger_metal"
+      ],
+      "files": {
+        "glb": "assets/medieval-crossbow/model.glb",
+        "preview": "assets/medieval-crossbow/preview.webp",
+        "fbx": "assets/medieval-crossbow/model.fbx",
+        "concept": "assets/medieval-crossbow/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 487392,
+        "model.fbx": 1614012
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob gearbeitete Low-Poly-Armbrust mit Holzschaft und Metallbogen, die die Grundsilhouette erahnen lässt, aber keine feinen Details, Nieten oder Texturen aufweist.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 1,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "mag-lock-torque-wrench",
       "name": "Mag-Lock Torque Wrench",

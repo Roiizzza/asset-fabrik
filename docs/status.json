@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T17:22:49Z",
-  "pending": 37,
-  "failed": 84,
-  "today": 123,
+  "updated": "2026-12-16T17:26:50Z",
+  "pending": 35,
+  "failed": 85,
+  "today": 124,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 123,
-    "trixie": 123,
-    "vera": 553,
-    "ida": 37
+    "flo": 124,
+    "trixie": 124,
+    "vera": 554,
+    "ida": 35
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 7
     }
   ],
-  "total": 153,
+  "total": 154,
   "recent": [
+    {
+      "id": "medieval-crossbow",
+      "name": "Medieval Crossbow",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T17:26:19Z"
+    },
     {
       "id": "mag-lock-torque-wrench",
       "name": "Mag-Lock Torque Wrench",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T16:09:17Z"
-    },
-    {
-      "id": "iron-bound-strongbox",
-      "name": "Iron-Bound Strongbox",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T16:05:50Z"
     }
   ]
 }
