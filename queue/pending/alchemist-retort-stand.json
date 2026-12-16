@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy alchemist retort stand with glass flasks metal clamps",
   "build_notes": "A flat box base plate supports a central vertical cylinder rod. Three horizontal arm assemblies (box + cylinder clamp + cylinder thumbscrew) attach at different heights via box brackets. Three flasks: each a sphere bottom + cylinder neck + cone tip. A small box burner with cylinder fuel tank and cone nozzle sits centered under the lowest flask. Decorative brass spheres cap the rod top and arm ends.",
   "created": "2026-12-16T11:24:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
