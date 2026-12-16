@@ -36,5 +36,6 @@
   "trellis_prompt": "low-poly stylized basalt column cluster hexagonal prisms moss accents",
   "build_notes": "Create a hexagonal prism primitive for a single column, duplicate and vary height for 9 columns. Arrange them in a staggered grid using translation and slight rotation. Add a thin flattened box at the base of each column as a foundation stone. Place small scaled boxes on top of random columns as moss patches. Add a few tiny cylinder pebbles around the base for ground detail. Ensure all pieces share the same pivot for easy instancing.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

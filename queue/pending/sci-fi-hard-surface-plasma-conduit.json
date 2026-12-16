@@ -43,5 +43,6 @@
   "trellis_prompt": "sci-fi hard surface plasma conduit gunmetal flanges magenta core white insula",
   "build_notes": "Start with a long central cylinder for the plasma core. Surround it with a larger cylinder as insulation. Add two flange rings (torus) at each end of the assembly. Attach four bracket boxes evenly spaced along the length, connecting to the outer cylinder. Place small bolt cylinders on each flange and bracket. Add a thin rectangular box as a mounting rail along one side. Finish with a decorative ridge box circling the middle of the conduit.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
