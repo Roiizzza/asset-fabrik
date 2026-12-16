@@ -43,5 +43,6 @@
   "trellis_prompt": "cute pastel wooden tea chest brass hinges compartments floral",
   "build_notes": "Base box and lid box are separate cubes with chamfered edges. Four corner brackets are thin L-shaped boxes. Hinge is two flat boxes pinned with a cylinder. Lock plate is a flat box with a cylinder keyhole. Interior dividers are a 3x3 grid of thin wall boxes. Floral decal is a flat cylinder on lid. Feet are four small spheres. Handle on lid is a torus half.",
   "created": "2026-12-16T01:13:32Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
