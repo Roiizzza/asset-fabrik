@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T06:15:54Z",
-  "pending": 20,
+  "updated": "2026-12-16T06:16:57Z",
+  "pending": 19,
   "failed": 39,
-  "today": 66,
+  "today": 67,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 66,
-    "trixie": 66,
-    "vera": 294,
-    "ida": 20
+    "flo": 67,
+    "trixie": 67,
+    "vera": 299,
+    "ida": 19
   },
-  "total": 96,
+  "total": 97,
   "recent": [
+    {
+      "id": "jury-rigged-water-filter",
+      "name": "Jury-Rigged Water Filter",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T06:10:12Z"
+    },
     {
       "id": "retro-arcade-pixel-headset",
       "name": "Retro Arcade Pixel Headset",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T05:55:55Z"
-    },
-    {
-      "id": "cartoon-chunky-rocket-launcher",
-      "name": "Cartoon Chunky Rocket Launcher",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:53:57Z"
     }
   ]
 }

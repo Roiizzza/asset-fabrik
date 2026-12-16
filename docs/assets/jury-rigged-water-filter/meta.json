@@ -1,0 +1,182 @@
+{
+  "id": "jury-rigged-water-filter",
+  "name": "Jury-Rigged Water Filter",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig zusammengeschweißter Wasserfilter aus Ölfässern, Schläuchen und Handpumpe. Zeigt Rost, Dellen und Improvisation.",
+  "tags": [
+    "survival",
+    "scrap",
+    "utility",
+    "rusted"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#6b3b2a",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture with flaking paint and orange-brown stains, top-down"
+    },
+    {
+      "name": "rubber_plastic",
+      "color": "#222222",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn black rubber hose texture with ribbed rings, top-down"
+    },
+    {
+      "name": "glass_gauge",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked glass texture with subtle refraction lines, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:10:12Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9165,
+  "dims": [
+    0.38,
+    1.044,
+    1.2
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein rostiger zylindrischer Wasserfilter mit Handpumpe, seitlichem Auffangbehälter und vertikalem Auslassrohr.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 7
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein roter Zylinder mit Handpumpe, der wie ein Feuerlöscher aussieht und nicht wie ein improvisierter Wasserfilter aus Ölfässern.",
+      "geometry_problems": [
+        "Hauptkörper: Form von glattem Zylinder zu segmentiertem Ölfass-Körper mit Schweißnähten und Dellen ändern (Dellen 0.05m tief, Gesamtbreite 0.5m).",
+        "Schläuche: Fehlende Gummischläuche zwischen Pumpe und Behälter hinzufügen (Länge 0.25m, Durchmesser 0.02m, fest verbunden).",
+        "Pumpenhebel: Hebel asymmetrisch gestalten und mit improvisierter Halterung am Behälterrand verbinden (seitlicher Versatz 0.04m).",
+        "Befestigungsbänder: Zwei horizontale Metallbänder um den Behälterkörper hinzufügen (Breite 0.04m, vertikaler Abstand 0.2m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine schlanke, rostige Handwasserpumpe aus Metall mit Pumpenstange und seitlichem Hebel, die jedoch keine erkennbaren Oelfass-Elemente, Schlaeuche oder Glas-Messgeraete aufweist.",
+      "geometry_problems": [
+        "Hauptkoerper: Von glattem Zylinder zu bauchigem zugeschnittenen Oelfass mit Schweissbanden und Dellen umformen, Durchmesser ca. 0.45 m statt aktuell ca. 0.25 m.",
+        "Schlaeuche: Fehlende flexible Schlaeuche zwischen Pumpenkopf und Hauptkoerper hinzufuegen, Laenge ca. 0.2 m, Material rubber_plastic.",
+        "Messgeraet: Oben am Pumpenkopf ein rundes Glas-Messgeraet (glass_gauge) hinzufuegen, Durchmesser ca. 0.08 m, Material glass_gauge."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine schlanke, einteilige Handwasserpumpe auf einem schmalen zylindrischen Behälter ohne sichtbare Schläuche, Fassbänder oder starke Rostdetails.",
+      "geometry_problems": [
+        "Hauptkorpus: Durchmesser von geschätzt 0.2m auf 0.5m erhöhen und Ölfass-Form mit gerundeten Kanten geben, aktuell zu schlank für 0.5m Breite.",
+        "Schläuche: Flexible Verbindungsleitungen zwischen Pumpenkopf und Behälter hinzufügen, ca. 0.15m lang, aktuell fehlen völlig.",
+        "Fassbänder: Zwei horizontale Verstärkungsbänder um den Hauptkorpus in 0.4m und 0.8m Höhe hinzufügen, jeweils ca. 0.02m dick.",
+        "Pumpenanschluss: Trennenden Flansch zwischen Pumpengehäuse und Hauptkorpus einfügen, 0.05m hoch, aktuell nahtloser Übergang."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein gestapeltes, rostiges Metallfass mit seitlichen Rohren und Aufsatz, das wie ein improvisierter Wasserfilter wirkt.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein rostiger zylindrischer Wasserfilter mit Handpumpe, seitlichem Auffangbehälter und vertikalem Auslassrohr.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 7
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1127552,
+    "model.fbx": 1914252
+  }
+}

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T06:15:54Z",
-  "count": 96,
+  "generated": "2026-12-16T06:16:57Z",
+  "count": 97,
   "categories": {
     "vehicles": 10,
+    "props": 9,
     "food": 9,
     "architecture": 9,
     "tools": 9,
     "furniture": 9,
     "nature": 9,
-    "props": 8,
     "containers": 8,
     "decoration": 7,
     "characters-accessories": 6,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "jury-rigged-water-filter",
+      "name": "Jury-Rigged Water Filter",
+      "category": "props",
+      "style": "post-apocalyptic",
+      "description": "Ein notdürftig zusammengeschweißter Wasserfilter aus Ölfässern, Schläuchen und Handpumpe. Zeigt Rost, Dellen und Improvisation.",
+      "tags": [
+        "survival",
+        "scrap",
+        "utility",
+        "rusted"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.38,
+        1.044,
+        1.2
+      ],
+      "created": "2026-12-16T06:10:12Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rubber_plastic",
+        "glass_gauge"
+      ],
+      "files": {
+        "glb": "assets/jury-rigged-water-filter/model.glb",
+        "preview": "assets/jury-rigged-water-filter/preview.webp",
+        "fbx": "assets/jury-rigged-water-filter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1127552,
+        "model.fbx": 1914252
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein rostiger zylindrischer Wasserfilter mit Handpumpe, seitlichem Auffangbehälter und vertikalem Auslassrohr.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 7
+        },
+        "draft": false
+      }
+    },
     {
       "id": "retro-arcade-pixel-headset",
       "name": "Retro Arcade Pixel Headset",
