@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T02:26:15Z",
-  "pending": 6,
+  "updated": "2026-12-16T02:26:37Z",
+  "pending": 5,
   "failed": 26,
-  "today": 18,
+  "today": 19,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 18,
-    "trixie": 18,
-    "vera": 79,
-    "ida": 6
+    "flo": 19,
+    "trixie": 19,
+    "vera": 84,
+    "ida": 5
   },
-  "total": 48,
+  "total": 49,
   "recent": [
     {
       "id": "cute-pastel-stone-totem",
@@ -22,6 +22,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T02:26:01Z"
+    },
+    {
+      "id": "cartoon-chunky-explorer-satchel",
+      "name": "Cartoon Chunky Explorer Satchel",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:24:47Z"
     },
     {
       "id": "cartoon-chunky-trash-can",
@@ -64,13 +71,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T01:35:52Z"
-    },
-    {
-      "id": "cartoon-chunky-executioner-axe",
-      "name": "Cartoon Chunky Executioner Axe",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T01:27:19Z"
     }
   ]
 }

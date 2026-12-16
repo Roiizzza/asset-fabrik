@@ -1,0 +1,187 @@
+{
+  "id": "cartoon-chunky-explorer-satchel",
+  "name": "Cartoon Chunky Explorer Satchel",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "A boxy satchel with a flap, shoulder strap, and multiple external pockets, all in bold colors.",
+  "tags": [
+    "accessory",
+    "satchel",
+    "explorer",
+    "cartoon"
+  ],
+  "size_m": [
+    0.4,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "canvas_body",
+      "color": "#7A8B68",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable canvas fabric texture, top-down"
+    },
+    {
+      "name": "leather_trim",
+      "color": "#A67B5B",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable leather grain texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:24:47Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9600,
+  "dims": [
+    0.318,
+    0.149,
+    0.35
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein einfarbiger, beiger Satchel mit grober kastenförmiger Silhouette, der die Grundform andeutet, aber Farben, Details und Proportionen stark von der Referenz abweichen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein einfarbig brauner, klumpiger Taschenkörper mit grober Umrissform, der farblich und detaillich stark von der olivgrünen Referenz abweicht.",
+      "geometry_problems": [
+        "Tragegriff: Durchmesser auf ca. 0.05m reduzieren und glatten Bogen nach Referenz formen, aktuell zu dick und knotig.",
+        "Seitentasche: Tiefe auf ca. 0.1m reduzieren und flacher am Korpus befestigen, aktuell zu groß und klumpig.",
+        "Hauptklappe: Flacher und gleichmäßiger gebogen formen, obere Hälfte des Korpus überdecken, aktuell zu dick und unregelmäßig.",
+        "Boden: Fehlenden separaten flachen Lederrahmen untere Kante hinzufügen, ca. 0.02m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein aufgedunsener, braun-olivfarbener Klumpen mit unklaren Anhängseln, der nur entfernt an eine Cartoontasche erinnert.",
+      "geometry_problems": [
+        "Hauptkorpus: Von rundlicher, aufgedunsener Form zu kastenförmiger Box ändern, Breite 0.4 m, Tiefe 0.15 m, Höhe 0.35 m, leicht nach oben verjüngen.",
+        "Tragegriff: Einen einzelnen bogenförmigen Griff oben am Korpus befestigen statt aktueller kurzer doppelter Bügel, Bogenhöhe ca. 0.1 m.",
+        "Seitentasche: Größe stark reduzieren auf kleinen seitlichen Quader mit Klappe, am Korpus befestigen statt als riesiger herabhängender Anhängsel.",
+        "Fronttasche: Rechteckige vertikale Tasche mit eigener Klappe unter der Hauptklappe hinzufügen, proportional zum Korpus ausrichten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine braune, rundlich aufgerollte Tasche ohne klare kantige Silhouette und mit falschen Farben.",
+      "geometry_problems": [
+        "Hauptkorpus: Von runder, aufgerollter Form in einen kastenförmigen Quader ändern, Breite 0.4 m, Tiefe 0.15 m, Höhe 0.35 m, leicht nach oben verjüngt.",
+        "Hauptklappe: Als separate, flache Platte über der Front anbringen, die obere Hälfte des Korpus bedeckt.",
+        "Seitentasche links: Als separaten kleinen Quader mit eigener Klappe an der linken Seite befestigen.",
+        "Tragegriff: Als bogenförmigen Gurt separat oben am Korpus befestigen, nicht in den Korpus integriert."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, rucksackartiger Gegenstand mit Riemen, der nicht wie die grüne Canvas-Satchel mit Tragegriff aussieht.",
+      "geometry_problems": [
+        "Tragegriff: Bogenförmigen Tragegriff am oberen Rand des Hauptkorpus hinzufügen, Höhe ca. 0.1 m, Canvas-Material.",
+        "Seitentasche links: Kleinen Quader mit Klappe an der linken Seite des Korpus befestigen, ca. 0.1 m breit, 0.05 m tief, 0.15 m hoch.",
+        "Hauptklappe: Gebogene Lederplatte über die Front modellieren, die die obere Hälfte des Korpus bedeckt.",
+        "Fronttasche: Rechteckige Tasche mit vertikaler Klappe unter der Hauptklappe hinzufügen, ca. 0.2 m breit, 0.15 m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbiger, beiger Satchel mit grober kastenförmiger Silhouette, der die Grundform andeutet, aber Farben, Details und Proportionen stark von der Referenz abweichen.",
+      "geometry_problems": [
+        "Hauptkorpus: Zu rundlich und zu tief; flacher und kastenförmiger gestalten, Tiefe auf ca. 0.15 m reduzieren.",
+        "Seitentasche: Fehlende Seitentasche mit Klappe an der linken Seite hinzufügen.",
+        "Tragegriff: Zu kurz und steif; bogenförmiger, breiterer Griff oben am Korpus befestigen.",
+        "Fronttasche: Zu groß und ohne eigene Klappe; unter der Hauptklappe positionieren und mit kleiner Klappe versehen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1124548,
+    "model.fbx": 1893420
+  }
+}

@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T02:26:15Z",
-  "count": 48,
+  "generated": "2026-12-16T02:26:37Z",
+  "count": 49,
   "categories": {
     "architecture": 6,
     "food": 6,
     "vehicles": 5,
     "containers": 5,
     "nature": 4,
+    "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
     "props": 3,
     "tools": 3,
-    "characters-accessories": 3,
     "decoration": 3,
     "sci-fi": 2
   },
@@ -70,6 +70,60 @@
           "teile": 6,
           "proportionen": 6,
           "details": 2
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-explorer-satchel",
+      "name": "Cartoon Chunky Explorer Satchel",
+      "category": "characters-accessories",
+      "style": "cartoon chunky",
+      "description": "A boxy satchel with a flap, shoulder strap, and multiple external pockets, all in bold colors.",
+      "tags": [
+        "accessory",
+        "satchel",
+        "explorer",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.318,
+        0.149,
+        0.35
+      ],
+      "created": "2026-12-16T02:24:47Z",
+      "method": "trellis",
+      "materials": [
+        "canvas_body",
+        "leather_trim"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-explorer-satchel/model.glb",
+        "preview": "assets/cartoon-chunky-explorer-satchel/preview.webp",
+        "fbx": "assets/cartoon-chunky-explorer-satchel/model.fbx",
+        "concept": "assets/cartoon-chunky-explorer-satchel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124548,
+        "model.fbx": 1893420
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein einfarbiger, beiger Satchel mit grober kastenförmiger Silhouette, der die Grundform andeutet, aber Farben, Details und Proportionen stark von der Referenz abweichen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
         },
         "draft": true
       }
