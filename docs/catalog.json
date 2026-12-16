@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T19:23:51Z",
-  "count": 168,
+  "generated": "2026-12-16T19:41:38Z",
+  "count": 169,
   "categories": {
     "containers": 17,
-    "props": 15,
+    "props": 16,
     "tools": 15,
     "decoration": 15,
     "vehicles": 15,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-hourglass",
+      "name": "Hand-Painted Fantasy Hourglass",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Eine handbemalte Fantasy-Sanduhr mit verziertem Holzrahmen, Glaskolben und fließendem Sand, detailreich aber primitiv-basiert.",
+      "tags": [
+        "fantasy",
+        "hourglass",
+        "time",
+        "magic",
+        "prop"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.211,
+        0.212,
+        0.35
+      ],
+      "created": "2026-12-16T19:38:51Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "glass_bulbs",
+        "sand"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-hourglass/model.glb",
+        "preview": "assets/hand-painted-fantasy-hourglass/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-hourglass/model.fbx",
+        "concept": "assets/hand-painted-fantasy-hourglass/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111688,
+        "model.fbx": 1779148
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob umgesetzte Sanduhr mit hellem Holzrahmen, undurchsichtigen grauen Glaskolben und grauem Sand, der der dunklen, ornamentreichen Fantasy-Referenz in Material, Farbe und Detailgrad stark fehlt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "hand-painted-fantasy-scroll-case",
       "name": "Hand-Painted Fantasy Scroll Case",

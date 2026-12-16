@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T19:23:51Z",
-  "pending": 36,
+  "updated": "2026-12-16T19:41:38Z",
+  "pending": 35,
   "failed": 97,
-  "today": 138,
+  "today": 139,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 138,
-    "trixie": 138,
-    "vera": 621,
-    "ida": 36
+    "flo": 139,
+    "trixie": 139,
+    "vera": 626,
+    "ida": 35
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 5
     }
   ],
-  "total": 168,
+  "total": 169,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-hourglass",
+      "name": "Hand-Painted Fantasy Hourglass",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:38:51Z"
+    },
     {
       "id": "hand-painted-fantasy-scroll-case",
       "name": "Hand-Painted Fantasy Scroll Case",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T18:37:58Z"
-    },
-    {
-      "id": "retro-arcade-hover-cart",
-      "name": "Retro Arcade Hover Cart",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T18:33:57Z"
     }
   ]
 }

@@ -1,0 +1,194 @@
+{
+  "id": "hand-painted-fantasy-hourglass",
+  "name": "Hand-Painted Fantasy Hourglass",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Eine handbemalte Fantasy-Sanduhr mit verziertem Holzrahmen, Glaskolben und fließendem Sand, detailreich aber primitiv-basiert.",
+  "tags": [
+    "fantasy",
+    "hourglass",
+    "time",
+    "magic",
+    "prop"
+  ],
+  "size_m": [
+    0.15,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#3E2F23",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark fantasy wood texture, hand-painted grain, carved rune accents"
+    },
+    {
+      "name": "glass_bulbs",
+      "color": "#F0F8FF",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear fantasy glass texture, subtle magical swirl distortion"
+    },
+    {
+      "name": "sand",
+      "color": "#DAA520",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fine magical sand texture, golden shimmer particles, top-down"
+    }
+  ],
+  "created": "2026-12-16T19:38:51Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8846,
+  "dims": [
+    0.211,
+    0.212,
+    0.35
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob umgesetzte Sanduhr mit hellem Holzrahmen, undurchsichtigen grauen Glaskolben und grauem Sand, der der dunklen, ornamentreichen Fantasy-Referenz in Material, Farbe und Detailgrad stark fehlt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Sanduhr mit runden Rahmen, grauem Sand und fehlenden Holzschnitzereien statt der referenzkonformen quadratischen Rahmen und goldenen Details.",
+      "geometry_problems": [
+        "Oberer Rahmen: Von aktueller runder Platte zu quadratischer Platte (ca. 0.15 x 0.15 m) mit geschnitzten Ecken umformen, flach aufsetzen.",
+        "Unterer Rahmen: Von runder Basis zu quadratischer Basis (ca. 0.15 x 0.15 m) mit geschnitzten Ecken umformen.",
+        "Glaskolben: In zwei getrennte transparente Glaskugeln (obere und untere) mit schmaler Glas-Taille in der Mitte aufteilen, statt aktueller durchgehender undurchsichtiger Form.",
+        "Säulen: An den 4 vertikalen Holzsäulen gedrechselte Ringe und Kugeln hinzufügen, aktuell zu glatt und ohne Verzierung."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine runde, säulenartige Sanduhr mit undurchsichtigen grauen Glaskolben und grauem Sand statt der quadratischen, transparenten Fantasy-Sanduhr mit goldenem Sand.",
+      "geometry_problems": [
+        "Oberer Rahmen: Form von zylindrisch auf quadratisch ändern, Seitenlänge ca. 0.15 m, Ecken mit geschnitzten Ranken-Ornamenten versehen.",
+        "Unterer Rahmen/Basis: Form von zylindrisch auf quadratisch ändern, Seitenlänge ca. 0.15 m, Höhe ca. 0.03 m, geschnitzte Ecken.",
+        "Glaskolben: Von undurchsichtigem Grau auf transparentes Glas ändern, obere und untere Kugel zentriert, schmale Taille ca. 0.02 m breit.",
+        "Sand: Von grauem Festkörper auf goldgelben, glitzernden Sand ändern, unterer Kolben zu ca. 80% gefüllt, oberer zu ca. 30% gefüllt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Sanduhr mit runden statt quadratischen Rahmen, hellem Holz statt dunklem braunem Holz und grauem statt goldenem Sand.",
+      "geometry_problems": [
+        "Oberer Rahmen: Von rund auf quadratisch ändern, Kantenlänge ca. 0.15 m, Ecken mit geschnitzten Ornamenten gestalten.",
+        "Unterer Rahmen: Von rund auf quadratisch ändern, Kantenlänge ca. 0.15 m, als stabile Basis mit geschnitzten Ecken ausführen.",
+        "4 Säulen: An die vier Ecken des nun quadratischen Rahmens versetzen, aktuell kreisförmig angeordnet."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob modellierte Sanduhr mit undurchsichtigen dunklen Kolben, grauem Sand und einfachen unverzierten Holzsäulen ohne geschnitzte Ecken.",
+      "geometry_problems": [
+        "An den 4 Holzsäulen gedrechselte Ringe und Kugeln hinzufügen, Ring-Durchmesser 0.02 m, Kugel-Durchmesser 0.025 m, gleichmäßig über die Säulenlänge verteilt.",
+        "An den vier Ecken der oberen Holzplatte geschnitzte Ranken-Ornamente hinzufügen, Ornament-Höhe 0.02 m, Ornament-Breite 0.03 m.",
+        "Die 2 Glaskolben als transparente birnenförmige Glaskörper modellieren, nicht als undurchsichtige dunkle Massen, maximale Breite 0.08 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob umgesetzte Sanduhr mit hellem Holzrahmen, undurchsichtigen grauen Glaskolben und grauem Sand, der der dunklen, ornamentreichen Fantasy-Referenz in Material, Farbe und Detailgrad stark fehlt.",
+      "geometry_problems": [
+        "Oberer Rahmen: Geschnitzte Ranken-Ornamente an den vier Ecken fehlen; füge geschnitzte Ecken hinzu, ca. 0.02 m tief, passend zur Referenz.",
+        "Säulen: Gedrechselte Ringe und Kugeln fehlen; modelliere gedrechselte Ringe/Kugeln an den vier Säulen im Abstand von ca. 0.05 m.",
+        "Glaskolben: Undurchsichtig grau statt transparent; ersetze die grauen Kolben durch transparente Glaskugeln oben und unten.",
+        "Sand: Grau statt goldgelb glitzernd; forme den Sand im unteren Kolben und im Fluss als goldgelbe, glitzernde Masse."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1111688,
+    "model.fbx": 1779148
+  }
+}

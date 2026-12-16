@@ -45,5 +45,6 @@
   "trellis_prompt": "retro arcade ticket booth neon trim glass window pixel sign steps",
   "build_notes": "The main cabinet is a large box. The roof is a flattened box overhanging on all sides. The service window is a rectangular cutout framed by four thin boxes. Glass pane is a thin box in the frame. The ticket slot is a thin horizontal box at window base. A neon sign box sits on roof with two vertical cylinder supports. Steps are three stacked boxes increasing in depth. Corner pillars are cylinders. Neon trim are thin tori along roof edges and window frame. Light box on side is a box with emissive face.",
   "created": "2026-12-16T19:07:07Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

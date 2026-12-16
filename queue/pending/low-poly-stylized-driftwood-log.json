@@ -34,5 +34,6 @@
   "trellis_prompt": "low-poly stylized driftwood log weathered wood branch stubs root flares",
   "build_notes": "The main trunk is a tapered cylinder primitive (wider at root end). Three branch stubs are shorter cylinders intersecting the trunk at angled rotations. Two root flares are large flat cones at the base end. The hollow end is modeled as a short cylinder ring (tube) at the tip. Four bark knots are small spheres embedded along the trunk length. The whole assembly uses a single trunk axis with Boolean-like intersections simulated by overlapping primitives.",
   "created": "2026-12-16T18:58:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
