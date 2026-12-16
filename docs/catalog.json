@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T06:29:03Z",
-  "count": 98,
+  "generated": "2026-12-16T06:33:19Z",
+  "count": 100,
   "categories": {
+    "architecture": 10,
     "vehicles": 10,
+    "containers": 9,
     "props": 9,
     "food": 9,
-    "architecture": 9,
     "tools": 9,
     "furniture": 9,
     "nature": 9,
-    "containers": 8,
     "weapons": 7,
     "decoration": 7,
     "characters-accessories": 6,
@@ -20,6 +20,117 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cryo-pod-canister",
+      "name": "Cryo-Pod Canister",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "description": "Ein zylindrischer Kryo-Transportbehälter mit Kuppeln, Sichtfenster, Statusanzeigen und Anschlüssen. Für den Versand von Stasiskapseln.",
+      "tags": [
+        "cryo",
+        "transport",
+        "stasis",
+        "futuristic"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.572,
+        1.458,
+        2.2
+      ],
+      "created": "2026-12-16T06:32:46Z",
+      "method": "trellis",
+      "materials": [
+        "white_composite",
+        "dark_frame",
+        "viewport_glass"
+      ],
+      "files": {
+        "glb": "assets/cryo-pod-canister/model.glb",
+        "preview": "assets/cryo-pod-canister/preview.webp",
+        "fbx": "assets/cryo-pod-canister/model.fbx",
+        "concept": "assets/cryo-pod-canister/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142476,
+        "model.fbx": 1969436
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, breit gebauter Kryo-Transportbehälter mit seitlichen Flanken und blauen Akzenten statt des schlanken Referenz-Designs mit rundem Frontfenster.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-toll-booth",
+      "name": "Low-Poly Stylized Toll Booth",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein kleiner Holzpavillon mit Schieferdach, Schalterfenster und einer Schranke. Typisch für Brückenübergänge oder Stadtmauern.",
+      "tags": [
+        "low-poly",
+        "toll",
+        "booth",
+        "gatehouse",
+        "road"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.505,
+        1.703,
+        3.8
+      ],
+      "created": "2026-12-16T06:13:11Z",
+      "method": "trellis",
+      "materials": [
+        "timber_frame",
+        "slate_roof",
+        "glass_pane"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-toll-booth/model.glb",
+        "preview": "assets/low-poly-stylized-toll-booth/preview.webp",
+        "fbx": "assets/low-poly-stylized-toll-booth/model.fbx",
+        "concept": "assets/low-poly-stylized-toll-booth/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110840,
+        "model.fbx": 1746316
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein hölzerner Turm mit Pyramidendach, dem jedoch die Mautschranke, die untere Holzverkleidung und die richtige Schieferdachfarbe fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "scrap-machete",
       "name": "Scrap Machete",

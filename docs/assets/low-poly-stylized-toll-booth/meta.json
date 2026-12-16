@@ -1,0 +1,172 @@
+{
+  "id": "low-poly-stylized-toll-booth",
+  "name": "Low-Poly Stylized Toll Booth",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein kleiner Holzpavillon mit Schieferdach, Schalterfenster und einer Schranke. Typisch für Brückenübergänge oder Stadtmauern.",
+  "tags": [
+    "low-poly",
+    "toll",
+    "booth",
+    "gatehouse",
+    "road"
+  ],
+  "size_m": [
+    2.2,
+    2.2,
+    3.8
+  ],
+  "materials": [
+    {
+      "name": "timber_frame",
+      "color": "#C9AA7F",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable timber frame beams texture, dark oak, rough sawn, top-down view"
+    },
+    {
+      "name": "slate_roof",
+      "color": "#A4B2BB",
+      "roughness": 0.7,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable grey slate roof shingles texture, overlapping layers, top-down view"
+    },
+    {
+      "name": "glass_pane",
+      "color": "#2C3B43",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T06:13:11Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9288,
+  "dims": [
+    1.505,
+    1.703,
+    3.8
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein hölzerner Turm mit Pyramidendach, dem jedoch die Mautschranke, die untere Holzverkleidung und die richtige Schieferdachfarbe fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hoher, schmaler dunkler Wachturm ohne Schranke, mit falschen Proportionen und fehlenden Bauteilen.",
+      "geometry_problems": [
+        "Gesamtmodell: Skaliere das Objekt auf die Referenzmaße [2.2, 2.2, 3.8] m, sodass ein kompakter quadratischer Grundriss und eine Höhe von 3.8 m entsteht.",
+        "Schranke: Füge auf der rechten Seite einen horizontalen Holzbalken mit weißer Endkappe hinzu, der leicht abfallend aus der Wand ragt.",
+        "Dach: Baue das Dach um zu einer pyramidenförmigen Schieferkonstruktion mit deutlichem Überstand über die Wände.",
+        "Untere Wand: Ersetze die unteren Wandflächen durch vertikale Holztafeln/Paneele."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein langgestrecktes, offenes Holzgebäude mit Flachdach statt eines kompakten quadratischen Turms mit Pyramidendach und Schranke.",
+      "geometry_problems": [
+        "Dach: Ersetze das aktuelle langgestreckte Flachdach durch ein pyramidenförmiges Schieferdach mit zentraler Spitze und ca. 0,3 m Überstand auf allen vier Seiten.",
+        "Korpus: Baue den langgestreckten Offenbau zu einem quadratischen Turm um mit ca. 2,2 m Breite, 2,2 m Tiefe und 3,8 m Höhe.",
+        "Obere Wand: Schneide zwei Öffnungen mit vertikalen Gitterstäben links und rechts in die obere Wand ein, ca. 1,2 m hoch.",
+        "Schranke: Füge rechtsseitig einen horizontalen Holzbalken hinzu, der ca. 1,0 m aus der Wand ragt und leicht abfallend mit weißer Endkappe endet."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein flacher Gitterzaun auf runder grauer Basis ohne Dach, Turm oder Schranke, der keinerlei Ähnlichkeit mit einer Mautstelle aufweist.",
+      "geometry_problems": [
+        "Das Modell zeigt einen flachen Gitterzaun auf runder Basis statt eines quadratischen Turms; ersetze die gesamte Geometrie durch einen geschlossenen Holzpavillon mit 2.2 m Breite, 2.2 m Tiefe und 3.8 m Höhe.",
+        "Fehlendes pyramidenförmiges Schieferdach mit zentraler Spitze und Überstand; setze ein Dach auf die obere Kante der Wände mit ca. 0.3 m Überstand pro Seite.",
+        "Fehlende geschlossene Außenwände mit Eckpfeilern und unteren Holztafeln; modelliere vier Wände mit zwei seitlichen Öffnungen und vertikalen Gittern statt des aktuellen Seitengitters.",
+        "Fehlende horizontale Schranke mit weißer Endkappe; füge einen Balken rechtsseitig hinzu, der ca. 1.0 m aus der Wand ragt und leicht abfällt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein hölzerner Turm mit Pyramidendach, dem jedoch die Mautschranke, die untere Holzverkleidung und die richtige Schieferdachfarbe fehlen.",
+      "geometry_problems": [
+        "Schranke hinzufügen: Rechtsseitig horizontaler Holzbalken aus der Wand ragen lassen, leicht abfallend nach unten, mit weißer Endkappe.",
+        "Untere Wand verkleiden: Im unteren Bereich vertikale Holztafeln/Paneele hinzufügen, aktuell ist die Fläche zu offen.",
+        "Sockel austauschen: Grauen Steinsockel durch flachen Holzrahmen am Bodenabschluss ersetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1110840,
+    "model.fbx": 1746316
+  }
+}

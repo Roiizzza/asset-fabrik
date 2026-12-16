@@ -43,6 +43,6 @@
   "trellis_prompt": "sci-fi low-poly stylized sentry turret twin barrel glowing sensor",
   "build_notes": "The base mount is a flat box with four corner cylinder bolts. A central yaw cylinder allows rotation. The pitch housing is a box on top. Twin barrels are two long cylinders side-by-side with cone muzzle brakes. The sensor array is a flattened sphere or box with small cylinder lenses. An ammo hopper is a box at the rear with a cylinder feed tube. Cooling fins are thin boxes radiating from the barrel base. Armor plates are beveled boxes shielding the joints. A target laser is a thin long cylinder under the barrels.",
   "created": "2026-12-16T05:36:50Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

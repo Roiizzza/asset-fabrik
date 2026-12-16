@@ -1,0 +1,194 @@
+{
+  "id": "cryo-pod-canister",
+  "name": "Cryo-Pod Canister",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein zylindrischer Kryo-Transportbehälter mit Kuppeln, Sichtfenster, Statusanzeigen und Anschlüssen. Für den Versand von Stasiskapseln.",
+  "tags": [
+    "cryo",
+    "transport",
+    "stasis",
+    "futuristic"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "white_composite",
+      "color": "#f0f0f5",
+      "roughness": 0.25,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable sci-fi white composite hull texture with subtle panel lines and hazard stripe decals, top-down"
+    },
+    {
+      "name": "dark_frame",
+      "color": "#18181c",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark gunmetal grey machined metal texture with fine milling marks, top-down"
+    },
+    {
+      "name": "viewport_glass",
+      "color": "#00aaff",
+      "roughness": 0.02,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted sci-fi glass texture with embedded hex grid and faint blue glow, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:32:46Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11876,
+  "dims": [
+    1.572,
+    1.458,
+    2.2
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klobiger, breit gebauter Kryo-Transportbehälter mit seitlichen Flanken und blauen Akzenten statt des schlanken Referenz-Designs mit rundem Frontfenster.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu kurzer, grauer zylindrischer Behälter mit Kuppel und Stützfüßen, dem das große runde Sichtfenster und die gelb-schwarzen Warnstreifen fehlen.",
+      "geometry_problems": [
+        "Vorderseite: Das große runde Sichtfenster fehlt komplett; füge ein zentriertes kreisförmiges Fenster mit ca. 0.3 m Durchmesser hinzu.",
+        "Hauptkörper: Der Behälter ist deutlich zu kurz und zu breit; strecke den Zylinder in der Höhe auf ca. 2.2 m bei 0.8 m Breite und Tiefe.",
+        "Rumpfseite: Die gelb-schwarzen Warnstreifen fehlen; füge diagonale Streifen mit ca. 0.1 m Breite auf der Seite hinzu.",
+        "Seitenfläche: Kleine zylindrische Anschlüsse und Griffe fehlen; füge diese an den Referenzpositionen hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kantiger, zu niedriger Behälter mit flacher Kuppel und fehlendem runden Sichtfenster sowie fehlenden Warnstreifen, der nur grob an einen Kryo-Pod erinnert.",
+      "geometry_problems": [
+        "Oberteil/Kuppel: Erhöhe die Kuppel um ca. 0.3 m und forme sie stärker abgerundet (Halbkugel statt flacher Teller), damit sie der Referenzkuppel entspricht.",
+        "Vorderseite: Füge ein großes rundes Sichtfenster (Durchmesser ca. 0.35 m) mittig auf der Front hinzu, versenkt im Rumpf.",
+        "Rumpf: Füge gelb-schwarze diagonale Warnstreifen (Breite ca. 0.08 m) auf der weißen Hülle hinzu.",
+        "Gesamthöhe: Strecke das Modell von aktuell ca. 1.4 m auf 2.2 m, indem der zylindrische Mittelteil verlängert wird."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, breit gebauter Kryo-Transportbehälter mit seitlichen Flanken und blauen Akzenten statt des schlanken Referenz-Designs mit rundem Frontfenster.",
+      "geometry_problems": [
+        "Hauptzylinder zu breit und zu kurz; auf Zielmasse 0,8 x 0,8 x 2,2 m skalieren und seitliche vorstehende Flankenpanels entfernen oder stark reduzieren.",
+        "Vorne fehlt das große runde Sichtfenster; stattdessen eine rechteckige Tür eingebaut – rundes viewport_glass-Fenster in der Mitte der Vorderseite einsetzen.",
+        "Oberkuppel zu flach und falsch geformt; Kuppel runder und höher wölben, passend zur Referenz.",
+        "Basis/Sockel zu massiv und zu breit; unteren Rand schlanker gestalten und auf Zylinderdurchmesser abstimmen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein zylindrischer Säulen-Behälter mit dunklem Mittelteil und weißem Sockel, der kaum Ähnlichkeit mit dem runden Referenz-Kryo-Pod aufweist.",
+      "geometry_problems": [
+        "Rumpf: Zylindrische Säulenform in runden, kuppelförmigen Kryo-Pod-Rumpf umbauen, Durchmesser ca. 0.8 m, Höhe ca. 2.2 m, wie Referenz.",
+        "Vorderseite: Großes rundes Sichtfenster mittig im Rumpf hinzufügen, Durchmesser ca. 0.3 m, wie Referenz.",
+        "Rumpf: Gelb-schwarze Warnstreifen und seitliche Anschlüsse/Griffe an den Referenzpositionen anbringen, nicht entfernen.",
+        "Oberkuppe: Kleine flache Kuppel durch größere, halbkugelförmige Kuppel ersetzen, die den Rumpf abschließt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein glatter, zylindrischer Behälter mit Kuppeln und blauem Mittelstreifen, der dem runden, detailreichen Kryo-Pod der Referenz nicht ähnelt.",
+      "geometry_problems": [
+        "Rumpf: Von geradem Zylinder auf die breitere, kugelförmige Silhouette der Referenz ändern (Durchmesser ca. 0.8 m, Höhe des Hauptkörpers reduzieren).",
+        "Oberseite: Kuppel an die abgerundete Form der Referenz anpassen (Höhe der Kuppel um ca. 0.1 m erhöhen und abgerundet formen).",
+        "Vorderseite: Den durchgehenden blauen Streifen durch ein einzelnes rundes Sichtfenster (Durchmesser ca. 0.3 m) in der Mitte ersetzen.",
+        "Seiten: Fehlende Anschlüsse, Griffe und Halterungen an den Positionen der Referenz hinzufügen (ca. 0.1 m vorstehend)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1142476,
+    "model.fbx": 1969436
+  }
+}

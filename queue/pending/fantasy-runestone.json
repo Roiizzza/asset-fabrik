@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy runestone with glowing gold runes and moss",
   "build_notes": "Form the main slab from a tall box with slightly tapered top and create a base platform from a wider flat box. Add four rune plates as thin boxes embedded on the front face and place a decorative capstone as a small box on top. Include moss patches as small flattened spheres on base and crevices. Add a bottom ring of stones as flattened cylinders around the base.",
   "created": "2026-12-16T05:49:38Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

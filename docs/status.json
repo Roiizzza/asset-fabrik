@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T06:29:03Z",
-  "pending": 17,
-  "failed": 40,
-  "today": 68,
+  "updated": "2026-12-16T06:33:19Z",
+  "pending": 20,
+  "failed": 41,
+  "today": 70,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 68,
-    "trixie": 68,
-    "vera": 303,
-    "ida": 17
+    "flo": 70,
+    "trixie": 70,
+    "vera": 312,
+    "ida": 20
   },
-  "total": 98,
+  "total": 100,
   "recent": [
+    {
+      "id": "cryo-pod-canister",
+      "name": "Cryo-Pod Canister",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:32:46Z"
+    },
+    {
+      "id": "low-poly-stylized-toll-booth",
+      "name": "Low-Poly Stylized Toll Booth",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T06:13:11Z"
+    },
     {
       "id": "scrap-machete",
       "name": "Scrap Machete",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T05:59:23Z"
-    },
-    {
-      "id": "hand-painted-fantasy-runic-hammer",
-      "name": "Hand-Painted Fantasy Runic Hammer",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T05:59:09Z"
-    },
-    {
-      "id": "medieval-weapon-rack",
-      "name": "Medieval Weapon Rack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:58:13Z"
     }
   ]
 }
