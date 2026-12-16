@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T01:43:01Z",
-  "count": 122,
+  "generated": "2026-12-16T01:47:04Z",
+  "count": 123,
   "categories": {
     "architecture": 12,
+    "containers": 11,
     "tools": 11,
     "food": 11,
     "vehicles": 11,
     "furniture": 11,
     "weapons": 10,
-    "containers": 10,
     "props": 10,
     "nature": 10,
     "characters-accessories": 9,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-tea-chest",
+      "name": "Cute Pastel Tea Chest",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Eine kleine, quadratische Teekiste mit Scharnierdeckel, Metallbeschlägen, innenliegenden Fächern und einer zarten Blumenverzierung.",
+      "tags": [
+        "storage",
+        "tea",
+        "cute",
+        "pastel",
+        "domestic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.258,
+        0.182,
+        0.18
+      ],
+      "created": "2026-12-16T01:46:40Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "brass_hardware",
+        "fabric_lining"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-tea-chest/model.glb",
+        "preview": "assets/cute-pastel-tea-chest/preview.webp",
+        "fbx": "assets/cute-pastel-tea-chest/model.fbx",
+        "concept": "assets/cute-pastel-tea-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144724,
+        "model.fbx": 1853468
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein geschlossener, pastellfarbener Truhen-Kubus mit goldenen Bändern und einem großen zentralen Schloss, aber ohne offenen Deckel, Blumendekor oder sichtbare Innenfächer.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-drawbridge",
       "name": "Low-Poly Stylized Drawbridge",

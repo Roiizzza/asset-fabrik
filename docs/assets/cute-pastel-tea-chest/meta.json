@@ -1,0 +1,173 @@
+{
+  "id": "cute-pastel-tea-chest",
+  "name": "Cute Pastel Tea Chest",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Eine kleine, quadratische Teekiste mit Scharnierdeckel, Metallbeschlägen, innenliegenden Fächern und einer zarten Blumenverzierung.",
+  "tags": [
+    "storage",
+    "tea",
+    "cute",
+    "pastel",
+    "domestic"
+  ],
+  "size_m": [
+    0.25,
+    0.2,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#F4C2D7",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light painted wood texture with subtle grain and soft brush strokes, top-down"
+    },
+    {
+      "name": "brass_hardware",
+      "color": "#C5A059",
+      "roughness": 0.3,
+      "metallic": 0.85
+    },
+    {
+      "name": "fabric_lining",
+      "color": "#A8DADC",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft velvet fabric texture with subtle fiber direction, top-down"
+    }
+  ],
+  "created": "2026-12-16T01:46:40Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11230,
+  "dims": [
+    0.258,
+    0.182,
+    0.18
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein geschlossener, pastellfarbener Truhen-Kubus mit goldenen Bändern und einem großen zentralen Schloss, aber ohne offenen Deckel, Blumendekor oder sichtbare Innenfächer.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell ist eine pastellfarbene Teekanne mit Henkel und Ausguss, nicht die geplante quadratische Teekiste mit Deckel und Innenfächern.",
+      "geometry_problems": [
+        "Korpus: Der gesamte Körper ist als Teekanne geformt statt als quadratischer Quader; muss in einen Quader von ca. 0.25x0.2x0.18 m umgemodelt werden.",
+        "Deckel: Der Deckel ist als Teekannenabdeckung mit Knauf ausgeführt statt als flacher, leicht angehobener Schachteldeckel; muss als abgesetztes Quader-Element oben aufgesetzt werden.",
+        "Henkel und Ausguss: Seitlicher Henkel und Ausguss müssen entfernt werden, da sie nicht zur Referenz gehören.",
+        "Innenfächer: Keine Trennwände oder Fächer sichtbar; müssen als kreuzweise angeordnete Quader im Inneren hinzugefügt werden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein geschlossener, klobiger Koffer mit übergroßen dunklen Eckbeschlägen und rosa Streifen, ohne offenen Deckel, Blumendekor, mintgrüne Randleiste oder sichtbare Innenfächer.",
+      "geometry_problems": [
+        "Deckel: Leicht öffnen/anlegen wie in der Referenz (derzeit geschlossen).",
+        "Eckbeschläge: Von großen klobigen Platten zu kleinen Rechteckplatten verkleinern (ca. 0.02 m), 4x unten und 2x vorne oben positionieren.",
+        "Korpus: Dünne mintgrüne Randleiste (ca. 0.005 m dick) oben am Korpusrand hinzufügen.",
+        "Innenraum: Zwei mintgrüne Trennwände kreuzweise einfügen, um 4 Fächer zu bilden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine geschlossene pastellrosa Teekiste mit Blumen und goldenen Beschlägen, die jedoch keinen geöffneten Deckel, keine Innenfächer und keine Randleiste aufweist.",
+      "geometry_problems": [
+        "Deckel: Leicht geöffnet und angelenkt ausrichten wie in der Referenz, aktuell flach geschlossen (nach hinten kippen, ca. 30-45 Grad).",
+        "Korpus: Fehlende mintgrüne Randleiste oben am Korpusrand hinzufügen, dünn, ca. 0.01 m stark.",
+        "Innenraum: Zwei mintgrüne Trennwände kreuzweise für 4 Fächer im Korpusinneren einfügen.",
+        "Deckel: Roten Knauf auf der Deckeloberseite entfernen, da in der Referenz nicht vorhanden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein geschlossener, pastellfarbener Truhen-Kubus mit goldenen Bändern und einem großen zentralen Schloss, aber ohne offenen Deckel, Blumendekor oder sichtbare Innenfächer.",
+      "geometry_problems": [
+        "Deckel: Leicht nach hinten öffnen (ca. 0.04 m an der Vorderkante anheben), um den angelehnten Zustand der Referenz abzubilden.",
+        "Schloss: Das große zentrale Ornament-Schloss entfernen und durch einen kleinen, flachen Drehverschluss (ca. 0.02 m x 0.02 m) vorne mittig ersetzen.",
+        "Randleiste: Eine dünne mintgrüne Quader-Leiste (ca. 0.01 m hoch) oben am Korpusrand hinzufügen.",
+        "Innenfächer: Zwei kreuzweise mintgrüne Trennwände im Inneren hinzufügen, sichtbar durch den geöffneten Deckel."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1144724,
+    "model.fbx": 1853468
+  }
+}

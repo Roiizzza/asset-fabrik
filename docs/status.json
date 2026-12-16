@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T01:43:02Z",
-  "pending": 8,
+  "updated": "2026-12-16T01:47:04Z",
+  "pending": 13,
   "failed": 24,
-  "today": 12,
+  "today": 13,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 12,
-    "trixie": 12,
-    "vera": 53,
-    "ida": 8
+    "flo": 13,
+    "trixie": 13,
+    "vera": 57,
+    "ida": 13
   },
-  "total": 122,
+  "total": 123,
   "recent": [
+    {
+      "id": "cute-pastel-tea-chest",
+      "name": "Cute Pastel Tea Chest",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T01:46:40Z"
+    },
     {
       "id": "low-poly-stylized-drawbridge",
       "name": "Low-Poly Stylized Drawbridge",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:54:37Z"
-    },
-    {
-      "id": "retro-arcade-high-score-pedestal",
-      "name": "Retro Arcade High Score Pedestal",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:48:05Z"
     }
   ]
 }
