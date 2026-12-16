@@ -44,6 +44,6 @@
   "trellis_prompt": "retro arcade glowing crate powerup neon edges lid",
   "build_notes": "Crate base is a box with beveled edges (chamfered box). Lid is a matching box on top. Four corner brackets are small boxes at vertical edges. Two hinges are short cylinders on the back. Lock catch is a box with cone on front. Glowing trim is a thin torus around the base perimeter. Handles are horizontal tori on sides. Decal panel is a thin box on front face.",
   "created": "2026-12-16T13:00:43Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -43,6 +43,6 @@
   "trellis_prompt": "retro arcade red white striped popcorn bucket with wire handle",
   "build_notes": "Bucket body is a cylinder with 12 sides. Top rim is a thin torus. Bottom base is a flattened cylinder. Handle is a thick torus cut in half, attached to rim sides. Popcorn mass is 4-5 clusters of spheres and cones grouped inside. Stripe pattern is applied via UV on body cylinder. Rivets are tiny cylinders on rim. Label area is a flattened box on body front.",
   "created": "2026-12-16T13:07:49Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
