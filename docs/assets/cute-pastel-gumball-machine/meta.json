@@ -1,0 +1,187 @@
+{
+  "id": "cute-pastel-gumball-machine",
+  "name": "Cute Pastel Gumball Machine",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein runder Kaugummiautomat mit glasklarer Kugel, Münzeinwurf, Drehknauf und bunten Kugeln im Inneren als dekoratives Accessoire.",
+  "tags": [
+    "gumball",
+    "machine",
+    "candy",
+    "pastel"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "pastel_metal",
+      "color": "#F4C2D7",
+      "roughness": 0.3,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable pastel pink painted metal, smooth finish, top-down"
+    },
+    {
+      "name": "glass_globe",
+      "color": "#F0F8FF",
+      "roughness": 0.02,
+      "metallic": 0
+    },
+    {
+      "name": "candy_colors",
+      "color": "#B0E0E6",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:09:37Z",
+  "method": "trellis",
+  "tris": 8064,
+  "verts": 5996,
+  "dims": [
+    0.277,
+    0.278,
+    0.6
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer, undurchsichtiger Kaugummiautomat ohne pastelle Farben, Glastransparenz oder bunten Gumballs.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein pastellrosa Turm mit undurchsichtiger dunkelgrauer Kugel oben, ohne sichtbare Kurbel und ohne innere Gumballs, der eher an einen Steinbehälter als an einen Glasgumballautomaten erinnert.",
+      "geometry_problems": [
+        "Füge eine silberne Kurbel (Zylinder mit Hebel) seitlich an die Basis in Höhe von ca. 0,2 m über dem Boden hinzu, ca. 0,05 m groß.",
+        "Ersetze die undurchsichtige dunkelgraue Kugel durch eine transparente Glaskugel mit ca. 0,2 m Durchmesser, zentriert auf dem Hals.",
+        "Füge im Inneren der Glaskugel mehrere kleine pastellfarbene Kugeln (Gumballs) mit ca. 0,02 m Durchmesser hinzu.",
+        "Ändere den Mittelkörper (Hals) von fleckiger Textur zu glattem pastellrosa Metall, Höhe ca. 0,15 m, Durchmesser ca. 0,12 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein rosa-sockelartiges Objekt mit schwarzem Hals und einer bunten, marmorierten oberen Form, das keinen erkennbaren Kaugummiautomaten darstellt.",
+      "geometry_problems": [
+        "Glaskugel: Von der aktuellen kurzen, zylindrischen/ovalen Form zu einer großen, runden Kugel umformen (Durchmesser ca. 0.3 m), die zentral über dem Hals sitzt.",
+        "Hals: Den schwarzen Zylinder entfernen und durch einen kurzen, rosa Zylinder (pastel_metal, #F4C2D7) ersetzen, Höhe ca. 0.05 m, zwischen Basis und Kugel.",
+        "Basis: Die rosa Basis verbreitern und als trapezförmige Platte ausbilden (Breite/Tiefe ca. 0.3 m), statt der aktuellen kleinen Platte.",
+        "Kurbel: Eine silberne Kurbel (kleiner Zylinder mit Hebel) seitlich an Basis oder Hals hinzufügen, wie in der Referenz."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, undurchsichtiger Automat ohne Pastellfarben, Transparenz oder erkennbare Kurbel und Gumballs.",
+      "geometry_problems": [
+        "Basis: forme den unteren Korper zu einem trapezförmigen Sockel mit breiter Platte unten (Breite ca. 0.3 m, Hoehe ca. 0.15 m), statt eines grauen zylindrischen Stumpfs.",
+        "Kurbel: fuege seitlich an Hals/Basis einen silbernen Zylinder mit Hebel hinzu (Laenge ca. 0.05 m, Durchmesser ca. 0.02 m).",
+        "Glaskugel: mache die Kugel transparent (Durchmesser ca. 0.25 m) und platziere darin kleine pastellfarbene Kugeln als Innengeometrie.",
+        "Deckel: setze oben auf die Glaskugel einen flachen rosa Zylinder als separaten Deckel auf (Hoehe ca. 0.03 m, Durchmesser ca. 0.25 m)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer, undurchsichtiger Kaugummiautomat ohne pastelle Farben, Glastransparenz oder bunten Gumballs.",
+      "geometry_problems": [],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine rote Öllampe oder Laterne auf rundem Sockel mit grauem Glaskörper, kein pastellfarbener Kaugummiautomat mit bunten Kugeln.",
+      "geometry_problems": [
+        "Basis: Von rundem rotem Sockel zu quadratischem trapezförmigen pastellrosa Sockel ändern, Breite ca. 0.3 m.",
+        "Glaskugel: Von grau und undurchsichtig zu klar transparent ändern und mit bunten pastell Kugeln im Inneren füllen.",
+        "Hals: Von grauem Zylinder zu pastellrosa Zylinder ändern, passend zur Basis.",
+        "Kurbel: Von seitlichem Hebel zu silbernem Drehknauf mit Hebel an der Basis anbringen, ca. 0.05 m groß."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 922304,
+    "model.fbx": 1786572
+  }
+}

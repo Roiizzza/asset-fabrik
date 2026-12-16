@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T04:06:46Z",
-  "count": 62,
+  "generated": "2026-12-16T04:20:15Z",
+  "count": 64,
   "categories": {
+    "decoration": 6,
     "nature": 6,
     "tools": 6,
     "containers": 6,
@@ -9,17 +10,126 @@
     "food": 6,
     "furniture": 5,
     "props": 5,
-    "decoration": 5,
     "characters-accessories": 5,
     "vehicles": 5,
-    "weapons": 4,
-    "sci-fi": 3
+    "sci-fi": 4,
+    "weapons": 4
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-server-rack",
+      "name": "Sci-Fi Server Rack",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter Server-Rack mit blinkenden Status-Lichtern, Kühlrippen und Kabelanschlüssen für Sci-Fi-Innenräume.",
+      "tags": [
+        "server",
+        "rack",
+        "tech",
+        "props"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.501,
+        1.096,
+        1.8
+      ],
+      "created": "2026-12-16T04:19:53Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "plastic_panels",
+        "led_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-server-rack/model.glb",
+        "preview": "assets/sci-fi-server-rack/preview.webp",
+        "fbx": "assets/sci-fi-server-rack/model.fbx",
+        "concept": "assets/sci-fi-server-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1149788,
+        "model.fbx": 1982764
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnliches Sci-Fi Server Rack, dem jedoch die geschlossenen Front- und Seitenblenden fehlen und dessen Proportionen zu stämmig sind.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-gumball-machine",
+      "name": "Cute Pastel Gumball Machine",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Ein runder Kaugummiautomat mit glasklarer Kugel, Münzeinwurf, Drehknauf und bunten Kugeln im Inneren als dekoratives Accessoire.",
+      "tags": [
+        "gumball",
+        "machine",
+        "candy",
+        "pastel"
+      ],
+      "tris": 8064,
+      "dims": [
+        0.277,
+        0.278,
+        0.6
+      ],
+      "created": "2026-12-16T04:09:37Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_metal",
+        "glass_globe",
+        "candy_colors"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-gumball-machine/model.glb",
+        "preview": "assets/cute-pastel-gumball-machine/preview.webp",
+        "fbx": "assets/cute-pastel-gumball-machine/model.fbx",
+        "concept": "assets/cute-pastel-gumball-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 922304,
+        "model.fbx": 1786572
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer, undurchsichtiger Kaugummiautomat ohne pastelle Farben, Glastransparenz oder bunten Gumballs.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-plasma-conduit",
       "name": "Sci-Fi Hard Surface Plasma Conduit",

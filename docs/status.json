@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T04:06:46Z",
-  "pending": 13,
+  "updated": "2026-12-16T04:20:15Z",
+  "pending": 11,
   "failed": 34,
-  "today": 32,
+  "today": 34,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 32,
-    "trixie": 32,
-    "vera": 133,
-    "ida": 13
+    "flo": 34,
+    "trixie": 34,
+    "vera": 143,
+    "ida": 11
   },
-  "total": 62,
+  "total": 64,
   "recent": [
+    {
+      "id": "sci-fi-server-rack",
+      "name": "Sci-Fi Server Rack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:19:53Z"
+    },
+    {
+      "id": "cute-pastel-gumball-machine",
+      "name": "Cute Pastel Gumball Machine",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:09:37Z"
+    },
     {
       "id": "sci-fi-hard-surface-plasma-conduit",
       "name": "Sci-Fi Hard Surface Plasma Conduit",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:23:13Z"
-    },
-    {
-      "id": "cute-pastel-messenger-bag",
-      "name": "Cute Pastel Messenger Bag",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:22:51Z"
-    },
-    {
-      "id": "retro-arcade-pixel-wrench",
-      "name": "Retro Arcade Pixel Wrench",
-      "score": 8,
-      "method": "trellis",
-      "created": "2026-12-16T03:22:11Z"
     }
   ]
 }

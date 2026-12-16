@@ -1,0 +1,192 @@
+{
+  "id": "sci-fi-server-rack",
+  "name": "Sci-Fi Server Rack",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter Server-Rack mit blinkenden Status-Lichtern, Kühlrippen und Kabelanschlüssen für Sci-Fi-Innenräume.",
+  "tags": [
+    "server",
+    "rack",
+    "tech",
+    "props"
+  ],
+  "size_m": [
+    0.6,
+    0.8,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#4a4a4a",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark metal texture, subtle scratches, top-down"
+    },
+    {
+      "name": "plastic_panels",
+      "color": "#3d3d3d",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable matte black plastic texture, faint grain, top-down"
+    },
+    {
+      "name": "led_glass",
+      "color": "#00e5e5",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:19:53Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10846,
+  "dims": [
+    1.501,
+    1.096,
+    1.8
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnliches Sci-Fi Server Rack, dem jedoch die geschlossenen Front- und Seitenblenden fehlen und dessen Proportionen zu stämmig sind.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hölzerner Sideboard-Schrank mit Schubladen statt eines Sci-Fi Server Racks mit cyan LEDs.",
+      "geometry_problems": [
+        "Frontblenden: Ersetze die hölzernen Schubladen mit runden Griffknöpfen durch dunkle Server-Frontplatten mit rechteckigen Griffmulden und Belüftungsschlitzen.",
+        "Fach-Innenraum: Füge leuchtende cyan LED-Streifen im Inneren der 5 horizontalen Fächer hinzu.",
+        "Ecken: Füge an allen 8 Ecken (4 oben, 4 unten) klotzige dunkle Eckverstrebungen als Eckschutz hinzu.",
+        "Oberplatte: Fräse eine lange zentrale Griffnut in die obere flache Abdeckung ein."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Sci-Fi Server-Rack mit cyan LED-Akzenten, aber die Front zeigt zwei große vertikale Blenden statt fünf horizontaler Schubladen und die Proportionen sind zu stämmig.",
+      "geometry_problems": [
+        "Frontblenden: Ersetze die zwei großen vertikalen Blenden durch fünf gestapelte horizontale Schubladen-Einheiten mit einzelnen Frontplatten und Griffmulden, wie in der Referenz.",
+        "LED-Streifen: Vertiefe die cyan LED-Streifen ca. 0.05 m in das Innere der Fächer statt sie flach auf der Oberfläche zu platzieren.",
+        "Gesamtmodell: Strecke die Höhe auf das 1,4-fache der Breite (bzw. auf 1.8 m bei 0.6 m Breite), da das Modell aktuell zu stämmig wirkt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnliches Sci-Fi Server Rack, dem jedoch die geschlossenen Front- und Seitenblenden fehlen und dessen Proportionen zu stämmig sind.",
+      "geometry_problems": [
+        "Frontblenden: Geschlossene rechteckige Platten vor jedem der 5 Fächer hinzufügen mit kleinen Griffmulden, statt offener Fächer mit sichtbaren Innen-LEDs.",
+        "Seitenblenden: Geschlossene Platten links und rechts im Rahmen hinzufügen, statt offenem Gitter an der Seite.",
+        "Proportionen: Gesamthöhe im Verhältnis zur Breite vergrößern, damit das Rack schlanker wirkt wie die Referenz (ca. 1,8 m hoch bei 0,6 m breit).",
+        "Oberplatte: Eine längliche zentrale Griffnut auf der Oberplatte herausarbeiten, ca. 0,4 m lang und 0,03 m tief."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein massiver, dunkler Schrank ohne erkennbare Server-Rack-Merkmale wie LED-Streifen, Eckverstrebungen oder Schubladen-Fächer.",
+      "geometry_problems": [
+        "Oberplatte: Fehlende überstehende Abdeckung mit zentraler langer Griffnut hinzufügen, aktuell flach bündig mit dem Korpus.",
+        "Eckverstrebungen: 8 klotzige Verstrebungen (4 oben, 4 unten) an allen Ecken des Rahmens anbringen.",
+        "Fächer: 5 horizontale Schubladen-Einheiten mit leuchtenden Cyan-LED-Streifen im Inneren erstellen, aktuell massives Frontpaneel ohne Fächer.",
+        "Seitenblenden: Geschlossene Seitenplatten links und rechts im Rahmen sichtbar machen, aktuell seitlich und hinten ohne Rahmenstruktur."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hoher, schmaler Turm mit großer ovaler Frontöffnung und bedruckter Oberfläche, der kein Sci-Fi Server Rack darstellt.",
+      "geometry_problems": [
+        "Front: Große ovale Öffnung entfernen und durch 5 horizontale Schubladen-Frontblenden mit Griffmulden ersetzen, wie in der Referenz.",
+        "Gesamtabmessungen: Modell ist zu hoch und zu schmal; auf Referenz-Proportionen ca. 0.6 m Breite x 0.8 m Tiefe x 1.8 m Höhe mit annähernd quadratischem Grundriss anpassen.",
+        "Ecken: 8 klotzige Eckverstrebungen (4 oben, 4 unten) an allen 8 Ecken des Rahmens hinzufügen.",
+        "Oberseite: Überstehende Oberplatte mit langer zentraler Griffnut hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1149788,
+    "model.fbx": 1982764
+  }
+}
