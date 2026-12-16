@@ -1,8 +1,8 @@
 /* Service Worker: App-Huelle offline, Daten und Modelle immer frisch aus dem Netz. */
-const V = "v2";
+const V = "v4";
 const PROPS = "props-v1";
 const SHELL = `shell-${V}`, RUNTIME = `rt-${V}`;
-const FILES = ["./", "index.html", "style.css", "office.css", "app.js", "office3d.js", "vendor/three.module.min.js", "vendor/addons/loaders/GLTFLoader.js", "vendor/addons/utils/BufferGeometryUtils.js", "manifest.webmanifest", "icon-192.png"];
+const FILES = ["./", "index.html", "style.css", "office.css", "app.js", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {

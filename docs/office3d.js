@@ -1,6 +1,6 @@
 /* Asset-Fabrik: Büro in 3D (three.js). Live-Daten: live.json (Branch "live") + status.json. */
 import * as THREE from "three";
-import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { initWorld } from "./office-world.js";
 
 const $ = (id) => document.getElementById(id);
 const root = $("office");
@@ -39,7 +39,7 @@ function boot() {
   /* ---------- HTML-Gerüst ---------- */
   root.innerHTML = `
     <div class="of-head">
-      <div><h2>Das Büro</h2><p class="of-sub">Ein Raum pro Worker mit eigenem Team. Ziehen = drehen, Mausrad, Pinch oder ＋/− = zoomen, Doppelklick auf eine Figur = ranzoomen, Klick = Details.</p></div>
+      <div><h2>Das Büro <button id="of-leave" class="of-leave">✕ Büro verlassen</button></h2><p class="of-sub">Ein Raum pro Worker mit eigenem Team. Ziehen = drehen, Mausrad, Pinch oder ＋/− = zoomen, Doppelklick auf eine Figur = ranzoomen, Klick = Details.</p></div>
       <div class="of-hud" id="of-hud"></div>
     </div>
     <div class="o3-bar" id="o3-bar"></div>
@@ -47,6 +47,8 @@ function boot() {
     <div class="of-info" id="of-info" hidden></div>
     <p class="of-foot" id="of-foot"></p>`;
 
+  $("of-leave").addEventListener("click", () => { world?.fp?.on && world.setFP(false); document.dispatchEvent(new Event("office-leave")); });
+  document.addEventListener("o3-fp", (e) => root.classList.toggle("fpmode", e.detail));
   const wrap = $("o3-wrap"), canvas = $("o3-canvas");
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false }); } catch (e) { $("o3-nogl").hidden = false; return; }
@@ -246,37 +248,31 @@ function boot() {
   let roomsGroup = new THREE.Group(); scene.add(roomsGroup);
   function disposeGroup(grp) { grp.traverse((o) => { o.geometry?.dispose?.(); if (o.material) { (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => { m.map?.dispose?.(); m.dispose?.(); }); } }); }
   function buildAll(n) {
-    scene.remove(roomsGroup); disposeGroup(roomsGroup); roomsGroup = new THREE.Group(); scene.add(roomsGroup);
+    world.resetCols(); scene.remove(roomsGroup); disposeGroup(roomsGroup); roomsGroup = new THREE.Group(); scene.add(roomsGroup);
     rooms = Array.from({ length: n }, (_, i) => makeRoom(i)); rooms.push(IDEA_ROOM);
     const totalW = COLS * GX - 3;
     rooms.forEach((r, i) => { const col = i % COLS, row = Math.floor(i / COLS); roomsGroup.add(buildRoom(r, new THREE.Vector3(col * GX + (r.small ? -3.5 : 0), 0, row * GZ))); r.row = row; r.col = col; });
     const rowsN = Math.ceil(rooms.length / COLS); state.rowsN = rowsN;
     roomsGroup.add(buildLobby(new THREE.Vector3(GX / 2 - 0.5, 0, -GZ + 1.4), 32));
+    for (const r of rooms) { const c = r.center, w = r.w; world.addCol(c.x, c.z - RD / 2 + 0.15, w, 0.3); world.addCol(c.x - w / 2 + 0.15, c.z, 0.3, RD); if (!r.small) world.addCol(c.x + 4.6, c.z + 1.9, 2.6, 1.1);
+      for (const k in r.nodes) { const n = r.nodes[k]; if (!n.guest) world.addCol(c.x + n.x, c.z + n.z + 1.0, 2.3, 1.2); } }
+    { const lx = GX / 2 - 0.5, lz = -GZ + 1.4; world.addCol(lx, lz - 3.85, 32, 0.3); world.addCol(lx + 12.8, lz - 2.9, 2.2, 1.4); world.addCol(lx - 2, lz + 1.6, 16, 1.7); world.addCol(lx - 16, lz, 0.3, 8); world.addCol(lx + 16, lz, 0.3, 8); }
+    world.setLayout(rowsN);
     state.cx = GX / 2; state.cz = ((rowsN - 1) * GZ) / 2 - 2;
     buildBar(); lastBoard = ""; beltSig = ""; applyCamTarget(true); dress();
   }
   function buildBar() {
-    const bar = $("o3-bar"), btns = [["all", "Übersicht"], ["lobby", "Eingangshalle"], ...rooms.map((r) => [r.slot, r.title])];
+    const bar = $("o3-bar"), btns = [["all", "Übersicht"], ["lobby", "Eingangshalle"], ...rooms.map((r) => [r.slot, r.title]), ["lager", "Lager"], ["yard", "Draußen"]];
     bar.innerHTML = btns.map(([k, l]) => `<button data-focus="${k}" class="${state.focus === k ? "on" : ""}">${esc(l)}</button>`).join("") +
-      `<span class="o3-sp"></span><button data-zoom="0.75" title="Hineinzoomen" aria-label="Hineinzoomen">＋</button><button data-zoom="1.33" title="Herauszoomen" aria-label="Herauszoomen">−</button><button data-order="1" class="order">📝 Auftrag ans Ideenlabor</button>`;
+      `<span class="o3-sp"></span><button data-zoom="0.75" title="Hineinzoomen" aria-label="Hineinzoomen">＋</button><button data-zoom="1.33" title="Herauszoomen" aria-label="Herauszoomen">−</button><button data-boss="1" class="order">🚶 Boss-Modus</button><button data-order="1" class="order">📝 Auftrag ans Ideenlabor</button>`;
   }
 
 
   /* ---------- Objekte aus eigener Produktion (GLB aus dem Katalog) ---------- */
-  const gltf = new GLTFLoader(), modelCache = new Map(); let catalog = null; const byId = () => new Map((catalog?.assets || []).map((a) => [a.id, a]));
+  let catalog = null; const byId = () => new Map((catalog?.assets || []).map((a) => [a.id, a]));
   const popIns = [];
-  function loadModel(id) {
-    if (!modelCache.has(id)) modelCache.set(id, new Promise((res) => gltf.load(`assets/${id}/model.glb?o=1`, (g) => {
-      g.scene.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; if (o.material) { o.material.metalness = Math.min(o.material.metalness ?? 0, 0.3); } } }); res(g.scene);
-    }, undefined, () => res(null))));
-    return modelCache.get(id);
-  }
-  /** Klon, Boden-Mitte im Ursprung, Hoehe (oder Breite bei fitW) auf Zielwert skaliert. */
-  function placed(tpl, { h, w, rot = 0 }) {
-    const m = tpl.clone(true), box0 = new THREE.Box3().setFromObject(m), size = box0.getSize(new THREE.Vector3()), c = box0.getCenter(new THREE.Vector3());
-    const s = w ? w / Math.max(size.x, size.z, 0.001) : h / Math.max(size.y, 0.001);
-    m.position.set(-c.x, -box0.min.y, -c.z); const pivot = new THREE.Group(); pivot.add(m); const outer = new THREE.Group(); outer.add(pivot); pivot.scale.setScalar(s); outer.rotation.y = rot; return outer;
-  }
+  const loadModel = (id) => world.acquire(id);          // fest gehalten (Bueroprops)
+  const placed = (tpl, spec) => world.placed(tpl, spec);
   // [Asset-ID, Ort, x, z, Hoehe, Drehung, y]
   const ROOM_PROPS = [
     ["low-poly-stylized-water-barrel", -6.1, -3.9, 0.95, 0.4], ["cartoon-chunky-treasure-chest", -5.2, -4.1, 0.55, 0.2], ["rusted-jerrycan", -6.2, -2.9, 0.5, 0.9],
@@ -314,11 +310,13 @@ function boot() {
     }
     if (lobby.group) LOBBY_PROPS.forEach(([id, x, z, h, rot, y]) => place(lobby.group, id, { x, z, h, rot, y }));
   }
-  fetch("catalog.json", { cache: "no-cache" }).then((r) => r.json()).then((c) => { catalog = c; dress(); }).catch(() => {});
+  fetch("catalog.json", { cache: "no-cache" }).then((r) => r.json()).then((c) => { catalog = c; world.setCatalog(c); dress(); }).catch(() => {});
 
   /* ---------- Kamera ---------- */
   const cam = { az: 0.0, pol: 1.0, dist: 40, tx: 0, ty: 0, tz: 0, goal: null };
   function focusTarget(k) {
+    if (k === "lager") { const L = world.lager; return { tx: L.cx, ty: 1, tz: L.cz + 2, dist: 30, pol: 1.0 }; }
+    if (k === "yard") return { tx: 14, ty: 0, tz: -36, dist: 46, pol: 0.85 };
     if (k === "lobby") return { tx: GX / 2 - 0.5, ty: 1.5, tz: -GZ + 1.8, dist: 24, pol: 1.15 };
     const r = rooms.find((x) => x.slot === k);
     if (r) return { tx: r.center.x, ty: 1.2, tz: r.center.z + 0.5, dist: r.small ? 15 : 21, pol: 1.0 };
@@ -326,14 +324,17 @@ function boot() {
   }
   function applyCamTarget(snap) { const g = focusTarget(state.focus); cam.goal = { ...g, az: 0 }; if (snap) Object.assign(cam, g, { az: 0, goal: null }); }
   function placeCam() { const sp = Math.sin(cam.pol), x = cam.tx + cam.dist * sp * Math.sin(cam.az), y = cam.ty + cam.dist * Math.cos(cam.pol), z = cam.tz + cam.dist * sp * Math.cos(cam.az); camera.position.set(x, y, z); camera.lookAt(cam.tx, cam.ty, cam.tz); }
+  const world = initWorld({ scene, camera, canvas, wrap, M, box, canvasTex, rr, sprite, makeBot, esc, state, GX, GZ, cam });
   const ptrs = new Map(); let drag = null, moved = 0, pinch0 = null, lastTap = { t: 0, x: 0, y: 0 };
   const clampD = (d) => Math.max(5, Math.min(120, d));
   canvas.addEventListener("pointerdown", (e) => {
+    if (world.fp.on) return;
     ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY }); canvas.setPointerCapture(e.pointerId); cam.goal = null;
     if (ptrs.size === 1) { drag = { x: e.clientX, y: e.clientY, az: cam.az, pol: cam.pol }; moved = 0; }
     else if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch0 = { d: Math.hypot(a.x - b.x, a.y - b.y), dist: cam.dist }; drag = null; moved = 99; }
   });
   canvas.addEventListener("pointermove", (e) => {
+    if (world.fp.on) return;
     if (!ptrs.has(e.pointerId)) return; ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (ptrs.size === 2 && pinch0) { const [a, b] = [...ptrs.values()]; cam.dist = clampD(pinch0.dist * pinch0.d / Math.max(10, Math.hypot(a.x - b.x, a.y - b.y))); return; }
     if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy));
@@ -342,13 +343,14 @@ function boot() {
   const endPtr = (e) => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch0 = null; };
   canvas.addEventListener("pointercancel", endPtr);
   canvas.addEventListener("pointerup", (e) => {
+    if (world.fp.on) return;
     const was = drag; endPtr(e); drag = null;
     if (!was || moved >= 6) return;
     const now = Date.now(), dbl = now - lastTap.t < 350 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 24; lastTap = { t: now, x: e.clientX, y: e.clientY };
     const hit = hitAt(e); 
     if (dbl) zoomTo(hit); else pick(hit);
   });
-  canvas.addEventListener("wheel", (e) => { e.preventDefault(); cam.goal = null; cam.dist = clampD(cam.dist * (1 + Math.sign(e.deltaY) * 0.1)); }, { passive: false });
+  canvas.addEventListener("wheel", (e) => { if (world.fp.on) return; e.preventDefault(); cam.goal = null; cam.dist = clampD(cam.dist * (1 + Math.sign(e.deltaY) * 0.1)); }, { passive: false });
   function zoomBy(f) { const d = clampD((cam.goal?.dist ?? cam.dist) * f); cam.goal = { tx: cam.goal?.tx ?? cam.tx, ty: cam.goal?.ty ?? cam.ty, tz: cam.goal?.tz ?? cam.tz, pol: cam.goal?.pol ?? cam.pol, az: cam.goal?.az ?? cam.az, dist: d }; }
   function nodeWorld(key) { for (const r of rooms) { const n = r.nodes?.[key]; if (n) { const v = new THREE.Vector3(); n.bot.getWorldPosition(v); return v; } } return null; }
   function zoomTo(hit) {
@@ -359,6 +361,7 @@ function boot() {
   function hitAt(e) { const b = canvas.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(roomsGroup.children, true); const h = hits.find((x) => x.object.userData.key) || hits.find((x) => x.object.userData.asset); return h ? { ...h, userData: h.object.userData } : hits[0] ? { ...hits[0], userData: {} } : null; }
   function pick(h) { state.selAsset = h?.userData?.key ? null : (h?.userData?.asset || null); if (state.selAsset) { state.sel = null; render(); return; } const k = h?.userData?.key; state.sel = k ? (state.sel === k ? null : k) : null; render(); }
   $("o3-bar").addEventListener("click", (e) => {
+    if (e.target.closest("[data-boss]")) { wrap.scrollIntoView({ block: "center", behavior: "smooth" }); return world.setFP(true); }
     const z = e.target.closest("[data-zoom]"); if (z) return zoomBy(+z.dataset.zoom);
     if (e.target.closest("[data-order]")) { state.sel = "ideas:ida"; state.focus = "ideas"; cam.goal = { ...focusTarget("ideas"), az: 0 }; buildBar(); render(); $("of-info").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
     const b = e.target.closest("[data-focus]"); if (!b) return; state.focus = b.dataset.focus; cam.goal = { ...focusTarget(state.focus), az: 0 }; buildBar(); });
@@ -469,13 +472,13 @@ function boot() {
     for (let i = confetti.length - 1; i >= 0; i--) { const c = confetti[i]; c.life -= dt; c.v.y -= 6 * dt; c.m.position.addScaledVector(c.v, dt); c.m.rotation.x += dt * 6; c.m.rotation.z += dt * 4; if (c.life <= 0) { c.m.parent?.remove(c.m); c.m.geometry.dispose(); c.m.material.dispose(); confetti.splice(i, 1); } }
     for (let i = popIns.length - 1; i >= 0; i--) { const q = popIns[i]; q.t += dt; if (q.t < 0) continue; const k = Math.min(1, q.t / 0.5), e = 1 - Math.pow(1 - k, 3) * (1 - 0.0) ; q.o.scale.setScalar(Math.max(0.01, e * (1 + Math.sin(k * Math.PI) * 0.12))); if (k >= 1) { q.o.scale.setScalar(1); popIns.splice(i, 1); } }
     if (cam.goal) { const g = cam.goal, k = 1 - Math.pow(0.0015, dt); for (const p of ["tx", "ty", "tz", "dist", "pol", "az"]) cam[p] += (g[p] - cam[p]) * k; }
-    placeCam(); renderer.render(scene, camera);
+    const fpOn = world.update(dt, [roomsGroup, ...world.roots]); if (!fpOn) placeCam(); renderer.render(scene, camera);
   }
 
   let tick = 0, vis = true;
   new IntersectionObserver((en) => { vis = en[0].isIntersecting; }, { threshold: 0.01 }).observe(wrap);
   const details = root.closest("details");
-  function loop() { requestAnimationFrame(loop); if (document.hidden || !vis || (details && !details.open)) return; animate(); }
+  function loop() { requestAnimationFrame(loop); if (document.hidden || root.hidden || !vis || (details && !details.open)) return; animate(); }
   function resize() { const w = wrap.clientWidth, h = wrap.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
   new ResizeObserver(resize).observe(wrap); details?.addEventListener("toggle", resize);
 
@@ -483,7 +486,7 @@ function boot() {
   function updateDaylight() {
     const { h, m } = berlin(), t = h + m / 60, day = t >= 6.5 && t <= 19.5;
     const dusk = t < 6.5 ? Math.max(0, 1 - (6.5 - t) / 1.5) : t > 19.5 ? Math.max(0, 1 - (t - 19.5) / 1.5) : 1;
-    scene.background = new THREE.Color(mix(0x141a30, 0x2a3558, dusk)); amb.intensity = 1.5 + dusk * 0.4; sun.intensity = 1.1 + dusk * 1.0;
+    scene.background = new THREE.Color(mix(0x141a30, 0x2a3558, dusk)); scene.fog.color.copy(scene.background); amb.intensity = 1.5 + dusk * 0.4; sun.intensity = 1.1 + dusk * 1.0;
     if (lobby.skyTex) paintSky(dusk, day, t);
     if (lobby.clk) paintClock();
   }
@@ -491,7 +494,7 @@ function boot() {
   /* ---------- Daten ---------- */
   let etag = null, pauseUntil = 0;
   async function pollLive() {
-    if (document.hidden || Date.now() < pauseUntil) return;
+    if (document.hidden || root.hidden || Date.now() < pauseUntil) return;
     try {
       const r = await fetch(`https://api.github.com/repos/${REPO}/contents/live.json?ref=live`, { headers: { Accept: "application/vnd.github.raw+json", ...(etag ? { "If-None-Match": etag } : {}) } });
       if (r.status === 304) { state.liveNote = ""; return; }
@@ -502,7 +505,8 @@ function boot() {
       state.firstLog = false;
     } catch (e) { state.liveNote = "Live-Daten gerade nicht erreichbar."; }
   }
-  async function pollStatus() { try { const r = await fetch(`status.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-cache" }); if (r.ok) state.status = await r.json(); } catch (e) { /* egal */ } }
+  async function pollStatus() { try { const r = await fetch(`status.json?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-cache" }); if (r.ok) state.status = await r.json(); if (catalog && state.status && state.status.total !== catalog.assets.length) refreshCatalog(); } catch (e) { /* egal */ } }
+  async function refreshCatalog() { try { const c = await (await fetch("catalog.json", { cache: "no-cache" })).json(); catalog = c; world.setCatalog(c); dress(); } catch (e) { /* egal */ } }
   function celebrate(e) {
     const t = $("o3-toast"), d = document.createElement("div"); d.className = "pop"; d.textContent = `🎉 +1 ${e.asset}${e.score ? " ★" + e.score : ""}`; t.appendChild(d); setTimeout(() => d.remove(), 4200);
     if (lobby.group) for (let i = 0; i < 50; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.15, 0.04), new THREE.MeshBasicMaterial({ color: [0xf59e0b, 0xec4899, 0x14b8a6, 0x8b5cf6, 0x7cf0c9][i % 5] })); m.position.set(-2 + (Math.random() - 0.5) * 6, 2.5, 1.6); lobby.group.add(m); confetti.push({ m, life: 2.2, v: new THREE.Vector3((Math.random() - 0.5) * 6, 3 + Math.random() * 4, (Math.random() - 0.3) * 3) }); }
@@ -513,6 +517,6 @@ function boot() {
   buildAll(MIN_ROOMS); resize(); updateDaylight();
   (async () => { await Promise.all([pollStatus(), pollLive()]); render(); })();
   setInterval(render, 1000); setInterval(updateDaylight, 1000); setInterval(pollLive, 75000); setInterval(pollStatus, 120000);
-  window.__office = { state, cam, THREE, dress: () => propCount };
+  window.__office = { state, cam, THREE, world, dress: () => propCount };
   loop();
 }

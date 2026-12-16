@@ -19,7 +19,6 @@
   <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
   <script src="app.js" defer></script>
-  <script type="module" src="office3d.js"></script>
   <script>
     if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
     // "App installieren"-Knopf (Chrome/Android/Desktop); iOS: Teilen > Zum Home-Bildschirm
@@ -41,10 +40,11 @@
   </header>
 
   <main class="wrap">
-    <details class="of-wrap" id="of-details" open>
-      <summary>🏢 Das Büro: live, was die KIs gerade tun</summary>
-      <section id="office" class="office" aria-label="Büro-Ansicht"></section>
-    </details>
+    <section class="of-teaser" id="of-teaser" aria-label="Büro">
+      <div class="ot-text"><h2>🏢 Das Büro</h2><p>Die KI-Agenten bei der Arbeit: ein Raum pro Worker, Lager mit allen Modellen und du als Boss in der Ego-Perspektive.</p><p class="ot-live" id="ot-live"></p></div>
+      <button id="of-enter" class="ot-btn">Büro betreten</button>
+    </section>
+    <section id="office" class="office" aria-label="Büro-Ansicht" hidden></section>
 
     <section class="toolbar" aria-label="Filter">
       <input id="q" type="search" placeholder="Suchen: Name, Tag, Stil …" autocomplete="off">
@@ -129,5 +129,26 @@
       </div>
     </div>
   </dialog>
+  <script>
+    (() => {
+      const teaser = document.getElementById("of-teaser"), office = document.getElementById("office"), btn = document.getElementById("of-enter");
+      fetch("status.json", { cache: "no-cache" }).then((r) => r.json()).then((s) => { document.getElementById("ot-live").textContent = `Heute fertig: ${s.today}/${s.cap} · Warteschlange: ${s.pending} · TRELLIS: ${s.trellis.state === "ok" ? "läuft" : "gestört"}`; }).catch(() => {});
+      let loaded = null;
+      async function enter() {
+        btn.disabled = true; btn.textContent = "Lade …";
+        office.hidden = false; office.classList.add("fs"); teaser.hidden = true; document.documentElement.style.overflow = "hidden";
+        try { (office.requestFullscreen || office.webkitRequestFullscreen)?.call(office)?.catch?.(() => {}); } catch (e) { /* Overlay genuegt */ }
+        try { loaded = loaded || import("./office3d.js"); await loaded; } catch (e) { office.innerHTML = "<p style='padding:20px'>Das Büro konnte nicht geladen werden.</p>"; }
+        btn.disabled = false; btn.textContent = "Büro betreten";
+      }
+      function leave() {
+        office.classList.remove("fs"); office.hidden = true; teaser.hidden = false; document.documentElement.style.overflow = "";
+        if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+        window.dispatchEvent(new Event("resize"));
+      }
+      btn.addEventListener("click", enter);
+      document.addEventListener("office-leave", leave);
+    })();
+  </script>
 </body>
 </html>
