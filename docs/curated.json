@@ -1,1 +1,113 @@
-{"version": 1, "items": {}}
+{
+ "version": 1,
+ "items": {
+  "cartoon-chunky-burger-stack": {
+   "usable": true,
+   "category": "food"
+  },
+  "cartoon-chunky-delivery-tricycle": {
+   "usable": true,
+   "category": "vehicles"
+  },
+  "cartoon-chunky-handcart": {
+   "usable": true,
+   "category": "vehicles"
+  },
+  "cartoon-chunky-royal-throne": {
+   "usable": true,
+   "category": "furniture"
+  },
+  "cartoon-chunky-treasure-chest": {
+   "usable": true,
+   "category": "containers"
+  },
+  "cute-pastel-steampunk-goggles": {
+   "usable": true,
+   "category": "characters-accessories"
+  },
+  "cute-pastel-treasure-box": {
+   "usable": true,
+   "category": "containers"
+  },
+  "fantasy-bell-tower": {
+   "usable": true,
+   "category": "architecture"
+  },
+  "fantasy-prism-crystal-cluster": {
+   "usable": true,
+   "category": "nature"
+  },
+  "hand-painted-fantasy-candle-chandelier": {
+   "usable": true,
+   "category": "decoration"
+  },
+  "low-poly-stylized-award-pedestal": {
+   "usable": true,
+   "category": "decoration"
+  },
+  "low-poly-stylized-cheese-wheel": {
+   "usable": true,
+   "category": "food"
+  },
+  "low-poly-stylized-geothermal-vent": {
+   "usable": true,
+   "category": "nature"
+  },
+  "low-poly-stylized-market-stall": {
+   "usable": true,
+   "category": "architecture"
+  },
+  "medieval-blacksmith-anvil": {
+   "usable": true,
+   "category": "tools"
+  },
+  "medieval-carpenter-mallet": {
+   "usable": true,
+   "category": "tools"
+  },
+  "medieval-flanged-mace": {
+   "usable": true,
+   "category": "weapons"
+  },
+  "medieval-gatehouse": {
+   "usable": true,
+   "category": "architecture"
+  },
+  "medieval-iron-brazier": {
+   "usable": true,
+   "category": "props"
+  },
+  "pastel-bento-box": {
+   "usable": true,
+   "category": "food"
+  },
+  "post-apocalyptic-armored-tow-truck": {
+   "usable": true,
+   "category": "vehicles"
+  },
+  "retro-arcade-bar-stool": {
+   "usable": true,
+   "category": "furniture"
+  },
+  "retro-arcade-high-score-pedestal": {
+   "usable": true,
+   "category": "furniture"
+  },
+  "retro-arcade-pixel-desk": {
+   "usable": true,
+   "category": "furniture"
+  },
+  "sci-fi-hard-surface-cargo-bay-door": {
+   "usable": true,
+   "category": "architecture"
+  },
+  "sci-fi-hard-surface-ion-thruster": {
+   "usable": true,
+   "category": "sci-fi"
+  },
+  "sci-fi-landing-pad": {
+   "usable": true,
+   "category": "architecture"
+  }
+ }
+}
