@@ -1,0 +1,50 @@
+{
+  "id": "medieval-floor-candelabra",
+  "name": "Medieval Floor Candelabra",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer, schmiedeeiserner Standleuchter mit sechs Armen, Tropfschalen und dicken Wachskerzen. Reich verziert mit gedrehten Stäben.",
+  "tags": [
+    "candelabra",
+    "lighting",
+    "iron",
+    "candle",
+    "dungeon",
+    "atmosphere"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.65,
+    0.65,
+    1.85
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#2c2c2e",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, subtle hammer marks, dark grey almost black, stylized fantasy look"
+    },
+    {
+      "name": "brass_accent",
+      "color": "#c5a84a",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm golden yellow, slight patina in recesses, stylized"
+    },
+    {
+      "name": "wax_candle",
+      "color": "#f5e6cc",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wax texture, off-white cream color, vertical drip lines, stylized subtle noise"
+    }
+  ],
+  "image_prompt": "Isometric view of a medieval fantasy floor candelabra, tall twisted wrought iron central shaft, six curved arms with brass drip pans and thick white candles, heavy tripod base with lion paw feet, hand-painted stylized textures, warm candlelight glow, neutral background, game asset render",
+  "trellis_prompt": "low-poly hand-painted medieval floor candelabra wrought iron six arms brass d",
+  "build_notes": "A heavy tripod base made of three curved box primitives with cone feet. A central tapered cylinder shaft rises, decorated with torus collars. Six arm branches (bent cylinder approximations using angled boxes/cylinders) extend outwards at two heights. Each arm ends in a conical drip pan (cone primitive) and a candle cylinder. A brass sphere (sphere primitive) sits atop the central shaft as a finial. Small cylinder rivets dot the joints.",
+  "created": "2026-12-16T22:48:40Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

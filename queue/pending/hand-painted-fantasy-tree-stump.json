@@ -1,0 +1,47 @@
+{
+  "id": "hand-painted-fantasy-tree-stump",
+  "name": "Hand-Painted Fantasy Tree Stump",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "A stylized tree stump with visible growth rings, a few protruding roots, and a small mushroom cap on top, all built from cylinders, cones, and a torus for the ring detail. Hand‑painted textures give a storybook feel.",
+  "tags": [
+    "tree-stump",
+    "nature",
+    "fantasy",
+    "hand-painted"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.6,
+    0.6,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "bark_wood",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough bark texture with visible growth rings, top-down"
+    },
+    {
+      "name": "mushroom_cap",
+      "color": "#ff6b6b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red mushroom cap texture, top-down"
+    },
+    {
+      "name": "root_wood",
+      "color": "#4a2c1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark root wood texture, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy tree stump, detailed bark with growth rings, twisted roots, small red mushroom on top, isolated on soft forest floor background",
+  "trellis_prompt": "hand-painted fantasy tree stump bark growth rings roots mushroom cap",
+  "build_notes": "Start with a thick cylinder for the stump trunk (0.6 diameter, 0.4 height). Add a thin torus at the top to represent the growth ring. Model three smaller tapered cylinders around the base for exposed roots. Place a small cone on the top center for a mushroom stem. Cap the stem with a scaled sphere for the mushroom cap. Paint bark, ring, roots, and mushroom with hand‑painted textures.",
+  "created": "2026-12-16T22:46:28Z",
+  "attempts": 0
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cute-pastel-energy-cell-rack",
+  "name": "Cute Pastel Energy Cell Rack",
+  "category": "sci-fi",
+  "style": "cute pastel",
+  "description": "A compact rack holding six cylindrical energy cells, each with a pastel-colored glow, mounted on a pastel-painted metal frame with rounded corners. Built from boxes, cylinders, and thin slabs.",
+  "tags": [
+    "energy-cell",
+    "rack",
+    "sci-fi",
+    "pastel"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.6,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "pastel_metal_frame",
+      "color": "#a8d0e6",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable pastel painted metal texture, top-down"
+    },
+    {
+      "name": "energy_cell_glass",
+      "color": "#ffb3ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable translucent pastel glass texture, top-down"
+    },
+    {
+      "name": "glow_emitter",
+      "color": "#ff66cc",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive neon pattern, top-down"
+    }
+  ],
+  "image_prompt": "Cute pastel sci-fi energy cell rack, six glowing pastel cylinders on a light blue metal frame, isolated on soft gray background, soft lighting",
+  "trellis_prompt": "cute pastel sci-fi energy cell rack with six glowing cylinders on metal frame",
+  "build_notes": "Build a rectangular frame from four long boxes for the sides and four short boxes for the top and bottom. Add six evenly spaced vertical cylinders inside the frame for the energy cells. Cap each cylinder with a shallow cone to form the cell tip. Place a thin box across the front for a label plate. Attach a small torus on each cell top for the glow ring. Apply pastel metal and glass materials with emissive glow.",
+  "created": "2026-12-16T22:46:28Z",
+  "attempts": 0
+}

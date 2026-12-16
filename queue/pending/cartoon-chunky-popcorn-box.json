@@ -1,0 +1,40 @@
+{
+  "id": "cartoon-chunky-popcorn-box",
+  "name": "Cartoon Chunky Popcorn Box",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "A stylized popcorn box with a bold red-and-white striped body, a hinged lid, and an exaggerated popcorn overflow. Designed from simple boxes, cylinders, and cones for a chunky cartoon look.",
+  "tags": [
+    "popcorn",
+    "box",
+    "cartoon",
+    "snack"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.3,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "cardboard",
+      "color": "#d4a843",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable corrugated cardboard texture with red and white stripes, top-down"
+    },
+    {
+      "name": "metal_hinge",
+      "color": "#888888",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky popcorn box, red and white striped cardboard, hinged lid, overflowing popcorn, isolated on neutral gray background, vibrant colors, high detail",
+  "trellis_prompt": "low-poly cartoon chunky popcorn box with striped cardboard and metal hinge",
+  "build_notes": "Start with a tall box for the box body (0.3x0.3x0.4). Add a thinner box on top for the lid (0.3x0.3x0.1) hinged at the back. Create four vertical cylinders at the corners for reinforced edges. Place a torus around the top rim for the rolled edge. Model a cluster of small cones at the top opening to suggest popcorn overflow. Attach a small box hinge on the back of the lid. Apply striped texture via UV mapping.",
+  "created": "2026-12-16T22:46:28Z",
+  "attempts": 0
+}

@@ -1,0 +1,50 @@
+{
+  "id": "medieval-ironbound-strongbox",
+  "name": "Medieval Ironbound Strongbox",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Truhe aus Eichenholz mit dicken Eisenbändern, Beschlägen, einem komplexen Schnappschloss und Tragegriffen. Unknackbar und wetterfest.",
+  "tags": [
+    "strongbox",
+    "chest",
+    "lockbox",
+    "ironbound",
+    "storage",
+    "valuables"
+  ],
+  "poly_budget": 5200,
+  "size_m": [
+    0.7,
+    0.45,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "aged_oak",
+      "color": "#5d3a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted aged oak wood texture, dark warm brown, visible grain, iron stains around edges, stylized"
+    },
+    {
+      "name": "black_iron",
+      "color": "#231f20",
+      "roughness": 0.45,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted blackened iron bands texture, rivet heads visible, rough forged look, stylized dark grey"
+    },
+    {
+      "name": "brass_lock",
+      "color": "#b8860b",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm gold, keyhole detail, stylized"
+    }
+  ],
+  "image_prompt": "Isometric view of a medieval fantasy ironbound strongbox, rectangular oak wood chest reinforced with thick horizontal and vertical black iron bands, large decorative brass lock plate on front, two heavy iron carrying handles on sides, bracket feet, hand-painted stylized textures, warm earth tones, neutral background, game asset render",
+  "trellis_prompt": "low-poly hand-painted medieval ironbound strongbox oak wood black iron bands ",
+  "build_notes": "The main body is a large box primitive. The lid is a second box primitive, slightly overhanging. Horizontal and vertical iron bands are thin flattened boxes wrapping the corners and faces. Corner brackets are L-shaped box assemblies. A hasp (bent box) and staple (U-shape boxes) secure the lock plate (box with cylinder keyhole). Two heavy handles (torus primitives) hang from bracket mounts on the sides. Four bracket feet (cone/box) protect the bottom. Rivets (small cylinders) dot all band intersections.",
+  "created": "2026-12-16T22:48:41Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-modular-cargo-pod",
+  "name": "Sci-Fi Hard Surface Modular Cargo Pod",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein standardisierter Frachtcontainer mit Stapelverriegelungen, seitlichen Greifklauen, Treibstoffanschlüssen und einem beleuchteten Statusdisplay.",
+  "tags": [
+    "cargo",
+    "container",
+    "modular",
+    "logistics",
+    "storage"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    2.2,
+    1.6,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#4a5058",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable corrugated container metal texture, vertical ridges, corner reinforcement plates, faded decal areas, scratched"
+    },
+    {
+      "name": "trim_metal",
+      "color": "#6b7078",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable lighter steel trim texture, smooth finish, bolt holes, panel separation lines"
+    },
+    {
+      "name": "port_glass",
+      "color": "#00aaee",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing blue connector port texture, circular array of pins, energy glow ring, technical pattern"
+    }
+  ],
+  "image_prompt": "Sci-Fi Hard Surface Modular Cargo Pod, isolated on neutral grey background, isometric view, rectangular box shape with corner stacking pins and side clamps, mid-tone metal panels with blue glowing ports and status screen, clean hard surface render",
+  "trellis_prompt": "modular sci-fi cargo container with stacking pins and glowing blue ports",
+  "build_notes": "Start with a large box for the main hull. Add four corner boxes on top and bottom as stacking pins, tapered to cones. Attach two clamp assemblies (box + cylinder piston) on each long side. Create a hatch on top using an inset box. Place a status display box on one end. Add cylindrical fuel/data ports on the lower corners. Use thin boxes for reinforcing ribs along edges. Bevel all corners for panel breaks.",
+  "created": "2026-12-16T22:50:30Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

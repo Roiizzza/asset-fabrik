@@ -1,0 +1,47 @@
+{
+  "id": "hand-painted-fantasy-mechanical-bracer",
+  "name": "Hand-Painted Fantasy Mechanical Bracer",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "A forearm bracer composed of overlapping metal plates, rivets, and a glowing rune inset, all built from boxes, cylinders, and cones. Hand‑painted textures give a weathered fantasy feel.",
+  "tags": [
+    "bracer",
+    "forearm",
+    "fantasy",
+    "armor"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.15,
+    0.12,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "steel_plates",
+      "color": "#7a7a7a",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hammered steel texture, top-down"
+    },
+    {
+      "name": "bronze_rivets",
+      "color": "#cd7f32",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished bronze texture, top-down"
+    },
+    {
+      "name": "glowing_rune",
+      "color": "#00ffcc",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive rune pattern, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy mechanical bracer, overlapping steel plates with bronze rivets and a glowing cyan rune, isolated on neutral background, detailed brush strokes",
+  "trellis_prompt": "hand-painted fantasy bracer steel plates bronze rivets glowing rune",
+  "build_notes": "Create a forearm-sized box as the base plate (0.15x0.12x0.02). Add three overlapping tapered boxes along the length for articulated plates. Insert a row of small cylinders along each plate edge for rivets. Place a flat torus on the top plate for the rune recess. Model a small glowing cone in the recess for the rune. Add two small boxes on the sides for strap attachment points. Paint all parts with hand‑painted metal and rune textures.",
+  "created": "2026-12-16T22:46:28Z",
+  "attempts": 0
+}
