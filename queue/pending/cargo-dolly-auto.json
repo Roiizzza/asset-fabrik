@@ -1,0 +1,49 @@
+{
+  "id": "cargo-dolly-auto",
+  "name": "Cargo Dolly Auto",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein niedriger, autonomer Transportwagen mit vier Radmodulen, Batterieblock, Steuerkonsole, Kupplungsbolzen, Sensormast und Warnleuchten für Frachthallen.",
+  "tags": [
+    "dolly",
+    "cargo",
+    "autonomous",
+    "logistics",
+    "hoverless"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.0,
+    1.0,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#232830",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable heavy industrial dark steel plate texture with weld seams, top-down"
+    },
+    {
+      "name": "wheel_rubber",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy duty tire tread texture, top-down"
+    },
+    {
+      "name": "hazard_yellow",
+      "color": "#ffcc00",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte safety yellow paint texture with subtle wear, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi autonomous cargo dolly, low flat chassis, four wheel modules, battery box, control console, coupling pin, sensor mast, amber warning beacons, hard surface, neutral background, 4k",
+  "trellis_prompt": "sci-fi autonomous cargo dolly low chassis four wheels hazard yellow lights",
+  "build_notes": "Chassis is a long flat box with cutouts for wheels. Four wheel assemblies: each a wide cylinder (tire) + thin box (motor housing) bolted to chassis sides. Battery block is a heavy box centered atop chassis. Control console is a slanted box at front. Coupling pin is a cylinder at rear. Sensor mast is a thin tall cylinder on console. Warning beacons are flat cylinders with sphere lenses on front/rear corners. Cable tracks are thin boxes along chassis sides.",
+  "created": "2026-12-16T19:02:40Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

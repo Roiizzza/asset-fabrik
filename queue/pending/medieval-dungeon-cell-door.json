@@ -1,0 +1,50 @@
+{
+  "id": "medieval-dungeon-cell-door",
+  "name": "Medieval Dungeon Cell Door",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Gittertür aus Eisen mit Holzverstärkung, Scharnieren, Riegelverschluss und Guckloch. Rostig, massiv, handbemalt.",
+  "tags": [
+    "door",
+    "dungeon",
+    "cell",
+    "prison",
+    "architecture",
+    "iron"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    1.0,
+    0.15,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "iron",
+      "color": "#3a3a3c",
+      "roughness": 0.65,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron texture, dark grey with heavy rust patches and pitting, hand-painted stylized weathering, top-down view"
+    },
+    {
+      "name": "wood_plank",
+      "color": "#4a3520",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable old oak plank texture, dark brown, cracked grain, iron stains, hand-painted fantasy style, top-down view"
+    },
+    {
+      "name": "stone_frame",
+      "color": "#6d6d6d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough sandstone block texture, grey beige, chipped edges, moss in crevices, hand-painted stylized, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a medieval dungeon cell door, heavy vertical iron bars in a framed grille, horizontal braces, stone surround frame, wooden backing planks, strap hinges, slide bolt lock, spy hatch, hand-painted stylized textures, rust and moss, isolated on neutral grey background, orthographic front view",
+  "trellis_prompt": "low-poly hand-painted medieval dungeon cell door iron bars wood stone frame",
+  "build_notes": "The outer frame consists of four box primitives (two vertical stiles, top and bottom rails) textured as stone. The grille is built from six vertical cylinder primitives for bars, spaced evenly. Two horizontal box primitives serve as braces welded to the bars. Three torus primitives on the hinge side act as strap hinges pinned to the frame. A box primitive with a cylinder handle forms the slide bolt on the lock side. A smaller rectangular frame (boxes) near eye level creates the spy hatch, with a swinging shutter (box). The rear face has vertical box primitives representing wooden backing planks. Numerous small cylinders represent rivets and bolts throughout.",
+  "created": "2026-12-16T19:00:49Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

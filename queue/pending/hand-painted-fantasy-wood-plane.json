@@ -1,0 +1,49 @@
+{
+  "id": "hand-painted-fantasy-wood-plane",
+  "name": "Hand-Painted Fantasy Wood Plane",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein traditioneller Hobel aus Hartholz mit Eiseneisen, Keil, Tote und Vordergriff. Abgenutzt, handbemalt, funktionales Design.",
+  "tags": [
+    "plane",
+    "woodworking",
+    "tool",
+    "carpentry",
+    "hand-painted"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.07,
+    0.06,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#8b6b42",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood texture, warm tone, visible pores and grain, worn edges, hand-painted stylized, top-down view"
+    },
+    {
+      "name": "steel_iron",
+      "color": "#555555",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable tool steel texture, dark grey, forged finish, slight patina, hand-painted stylized, top-down view"
+    },
+    {
+      "name": "brass_wear",
+      "color": "#c8a040",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable polished brass texture, yellow gold, subtle scratches, hand-painted highlights, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy woodworking hand plane, wooden stock with steel sole, iron blade, wooden wedge, rear tote handle and front knob, brass wear strips, hand-painted stylized, isolated on neutral grey background, orthographic perspective view",
+  "trellis_prompt": "low-poly hand-painted wooden hand plane with steel iron brass accents",
+  "build_notes": "The main stock is a large box primitive with a rectangular cavity cut out (modeled as separate boxes for sides, bottom, front, back). The sole is a thin box primitive fitted to the bottom opening. The cutting iron is a long thin box primitive bedded at 45 degrees. The wedge is a triangular prism primitive locking the iron. The rear tote handle is a cylinder primitive with a bulbous end (sphere) attached to the stock via a box tenon. The front knob is a sphere primitive with a cylindrical base. A small cylinder on the stock rear acts as the strike button. Thin box primitives on the sole sides represent brass wear strips. Small cylinders represent the iron's securing rivets.",
+  "created": "2026-12-16T19:00:49Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

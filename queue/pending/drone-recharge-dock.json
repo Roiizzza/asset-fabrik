@@ -1,0 +1,49 @@
+{
+  "id": "drone-recharge-dock",
+  "name": "Drone Recharge Dock",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine flache Ladestation für autonome Drohnen mit Führungsleisten, zentralem Andockkegel, Ladekontakten, Lichtring, Kabeltrommel, Antenne und Kühlgitter.",
+  "tags": [
+    "drone",
+    "dock",
+    "charging",
+    "automation",
+    "station"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    1.2,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "deck_plating",
+      "color": "#3a3f4a",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi floor plating metal texture with recessed screw heads and panel lines, top-down"
+    },
+    {
+      "name": "guide_rail_metal",
+      "color": "#1a1e26",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark anodized aluminum texture with fine grooves, top-down"
+    },
+    {
+      "name": "emissive_blue",
+      "color": "#0088ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bright blue emissive energy strip texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi drone charging dock, flat base, four corner guide rails, central cone connector, blue glow ring, antenna mast, clean hard surface style, neutral background, 4k",
+  "trellis_prompt": "sci-fi drone charging dock flat base guide rails blue glow ring",
+  "build_notes": "Base is a large flat box with chamfered edges. Four corner guide rails are tall thin boxes angled inward. Central docking cone is a truncated cone primitive. Charging contacts are flat cylinders on base around cone. Perimeter light ring is a thin torus. Cable reel is a cylinder with a box side panel. Antenna mast is a tall cylinder with a small sphere tip. Cooling vent is a box with grid of cylindrical holes.",
+  "created": "2026-12-16T19:02:40Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

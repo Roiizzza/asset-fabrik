@@ -1,0 +1,49 @@
+{
+  "id": "hand-painted-fantasy-longsword",
+  "name": "Hand-Painted Fantasy Longsword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassisches Langschwert mit breiter Klinge, Hohlkehle, Parierstange, Ledergriff und birnenförmigem Knauf. Handbemalter Look mit Gebrauchsspuren.",
+  "tags": [
+    "longsword",
+    "sword",
+    "weapon",
+    "medieval",
+    "fantasy"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.05,
+    0.05,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#b0b8c0",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches and hammer finish, stylized hand-painted highlights, top-down view"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3d2314",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, dark brown, overlapping diagonals, stitching detail, hand-painted style, top-down view"
+    },
+    {
+      "name": "wood_core",
+      "color": "#6b4423",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hardwood texture, straight grain, medium brown, hand-painted stylized, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy longsword, broad double-edged blade with fuller, straight crossguard, leather wrapped grip, scent-stopper pommel, hand-painted stylized textures, isolated on neutral grey background, orthographic side view",
+  "trellis_prompt": "low-poly hand-painted fantasy longsword with fuller leather grip and steel po",
+  "build_notes": "The blade is a single elongated box primitive tapered to a point, with two thinner box primitives inset along the center for the fuller. The ricasso is a short box at the base of the blade. The crossguard is a horizontal box primitive with tapered ends, slightly curved via scaled segments. The grip core is a cylinder. The leather wrap is represented by a series of thin, rotated box primitives spiraling around the core. The pommel is a scaled sphere primitive (pear-shaped). A small cylinder forms the pommel nut/peen block. A thin box sits at the blade base as the rain guard. Small cylinders act as rivets on the crossguard ends.",
+  "created": "2026-12-16T19:00:49Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

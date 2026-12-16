@@ -1,0 +1,38 @@
+{
+  "id": "low-poly-stylized-driftwood-log",
+  "name": "Low-Poly Stylized Driftwood Log",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein verwittertes Treibholz-Stück mit Rindenstruktur, Astansätzen, Wurzelansätzen und ausgehöhltem Ende. Niedrigpolygon-Modell mit harter Kanten-Optik für Küsten- oder Waldszenen.",
+  "tags": [
+    "nature",
+    "driftwood",
+    "log"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.5,
+    0.4,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "weathered_wood",
+      "color": "#7a6b5e",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered driftwood bark texture, grey brown silvery tones, vertical grain"
+    },
+    {
+      "name": "dark_bark",
+      "color": "#3d332c",
+      "roughness": 1,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly stylized driftwood log, weathered grey brown wood, tapered cylinder main body, several branch stub cylinders, root flare cones at one end, hollowed end with ring geometry, bark knot spheres, isolated on neutral background, flat shading, hard edges",
+  "trellis_prompt": "low-poly stylized driftwood log weathered wood branch stubs root flares",
+  "build_notes": "The main trunk is a tapered cylinder primitive (wider at root end). Three branch stubs are shorter cylinders intersecting the trunk at angled rotations. Two root flares are large flat cones at the base end. The hollow end is modeled as a short cylinder ring (tube) at the tip. Four bark knots are small spheres embedded along the trunk length. The whole assembly uses a single trunk axis with Boolean-like intersections simulated by overlapping primitives.",
+  "created": "2026-12-16T18:58:05Z",
+  "attempts": 0
+}
