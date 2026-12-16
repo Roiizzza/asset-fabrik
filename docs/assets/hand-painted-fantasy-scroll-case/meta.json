@@ -1,0 +1,175 @@
+{
+  "id": "hand-painted-fantasy-scroll-case",
+  "name": "Hand-Painted Fantasy Scroll Case",
+  "category": "containers",
+  "style": "hand-painted fantasy",
+  "description": "Eine zylindrische Pergamentrolle mit Metallkappen, Trageriemen, Verzierungen und Wachssiegel.",
+  "tags": [
+    "scroll",
+    "case",
+    "tube",
+    "fantasy",
+    "container"
+  ],
+  "size_m": [
+    0.1,
+    0.1,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "leather_tube",
+      "color": "#7B4B3A",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tooled leather cylinder texture with stitching, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#B8860B",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable engraved brass band texture, top-down"
+    },
+    {
+      "name": "wax_seal",
+      "color": "#7B1F1F",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sealing wax texture with impressed symbol, top-down"
+    }
+  ],
+  "created": "2026-12-16T19:23:18Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8777,
+  "verts": 6124,
+  "dims": [
+    0.467,
+    1.521,
+    0.45
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein hellbeiger Pergament-Zylinder mit Messingbändern und Mittelriemen, aber ohne rotes Wachs-Siegel, ohne seitliche Oesen und ohne dunkelbraune Ledertextur.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein kurzer, offener brauner Zylinder ohne die charakteristischen Beschläge, Riemen oder Siegel eines Fantasy-Scroll-Case.",
+      "geometry_problems": [
+        "Korpus: Auf Zielgröße 0.1 x 0.1 x 0.45 m strecken und die offenen Enden mit oberen und unteren Kappen verschließen.",
+        "Oberer Abschluss: Messing-Ring mit rotem Wachs-Siegel und Prägung direkt oben am Korpus hinzufügen.",
+        "Mittelriemen und Ösen: Einen Lederriemen mit Messingschnalle um den Korpus spannen und zwei seitliche Messing-Ösen mit Schlaufen im oberen Bereich anbringen.",
+        "Unterer Abschluss: Messing-Ring mit 6 Nieten am unteren Rand sowie zwei Runen-Lederbänder oben und unten am Korpus anbringen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein abstraktes, einfarbiges braunes Rohr ohne erkennbare lederne Textur, Siegel, Riemen, Oesen oder Nieten.",
+      "geometry_problems": [
+        "Wachs-Siegel: Füge eine kleine rot-scheibenförmige Erhebung (ca. 0.02 m hoch, 0.04 m Durchmesser) mit Prägung auf den oberen Abschluss hinzu.",
+        "Seitliche Oesen: Füge zwei kleine messingfarbene Ringe (ca. 0.01 m Durchmesser) mit Schlaufen seitlich oben am Korpus hinzu.",
+        "Mittelriemen: Spanne einen ledernen Riemen (ca. 0.02 m breit) mit Messingschnalle um die Mitte des Korpus.",
+        "Unterer Abschluss: Füge 6 messingfarbene Nieten (ca. 0.005 m Durchmesser) am Rand des unteren Rings hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kurzer, dicker Zylinder mit Messingenden und zentraler Schnalle, dem das rote Wachs-Siegel und die seitlichen Ösen fehlen, mit falschen Proportionen und nicht passender Textur.",
+      "geometry_problems": [
+        "Wachs-Siegel fehlt auf dem oberen Abschluss; füge eine kleine rote Scheibe mit Prägung auf die obere Messingkappe hinzu.",
+        "Korpus ist zu kurz und zu dick; strecke den Zylinder auf die Zielmaße 0.1 m Breite x 0.1 m Tiefe x 0.45 m Höhe (Verhältnis ca. 4:1).",
+        "Seitliche Ösen mit Schlaufen fehlen; füge zwei kleine messing Ringe mit Schlaufen seitlich oben am Korpus hinzu.",
+        "Unterer Abschluss hat keine sichtbaren 6 Nieten; setze sechs Nieten gleichmäßig am Rand der unteren Messingkappe."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hellbeiger Pergament-Zylinder mit Messingbändern und Mittelriemen, aber ohne rotes Wachs-Siegel, ohne seitliche Oesen und ohne dunkelbraune Ledertextur.",
+      "geometry_problems": [
+        "Wachs-Siegel: Fehlendes rotes Wachs-Siegel als Scheibe auf dem oberen Messingring hinzufugen, ca. 0.02 m dick, mit Pragung.",
+        "Seitliche Oesen: Zwei messing Oesen mit Schlaufen seitlich am oberen Korpus hinzufugen, symmetrisch platziert.",
+        "Korpus: Geometrie von gerolltem Pergament zu glattem Lederzahlern andern, keine gerollten Endkanten, glatte Zylinderform.",
+        "Runen-Bander: Zwei dunne Lederbander oben und unten am Korpus hinzufugen, mit eingravierten Symbolen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 985148,
+    "model.fbx": 1667916
+  }
+}

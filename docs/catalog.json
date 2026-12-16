@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T19:23:37Z",
-  "count": 167,
+  "generated": "2026-12-16T19:23:51Z",
+  "count": 168,
   "categories": {
-    "containers": 16,
+    "containers": 17,
     "props": 15,
     "tools": 15,
     "decoration": 15,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-scroll-case",
+      "name": "Hand-Painted Fantasy Scroll Case",
+      "category": "containers",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Eine zylindrische Pergamentrolle mit Metallkappen, Trageriemen, Verzierungen und Wachssiegel.",
+      "tags": [
+        "scroll",
+        "case",
+        "tube",
+        "fantasy",
+        "container"
+      ],
+      "tris": 8777,
+      "dims": [
+        0.467,
+        1.521,
+        0.45
+      ],
+      "created": "2026-12-16T19:23:18Z",
+      "method": "trellis",
+      "materials": [
+        "leather_tube",
+        "brass_fittings",
+        "wax_seal"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-scroll-case/model.glb",
+        "preview": "assets/hand-painted-fantasy-scroll-case/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-scroll-case/model.fbx",
+        "concept": "assets/hand-painted-fantasy-scroll-case/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 985148,
+        "model.fbx": 1667916
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein hellbeiger Pergament-Zylinder mit Messingbändern und Mittelriemen, aber ohne rotes Wachs-Siegel, ohne seitliche Oesen und ohne dunkelbraune Ledertextur.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-wall-locker",
       "name": "Sci-Fi Wall Locker",

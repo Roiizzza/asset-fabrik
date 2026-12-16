@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16T19:23:37Z",
+  "updated": "2026-12-16T19:23:51Z",
   "pending": 36,
   "failed": 97,
-  "today": 137,
+  "today": 138,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 137,
-    "trixie": 137,
-    "vera": 617,
+    "flo": 138,
+    "trixie": 138,
+    "vera": 621,
     "ida": 36
   },
   "themes": [
@@ -30,8 +30,15 @@
       "pending": 5
     }
   ],
-  "total": 167,
+  "total": 168,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-scroll-case",
+      "name": "Hand-Painted Fantasy Scroll Case",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:23:18Z"
+    },
     {
       "id": "sci-fi-wall-locker",
       "name": "Sci-Fi Wall Locker",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T18:33:57Z"
-    },
-    {
-      "id": "hand-painted-fantasy-spellbook",
-      "name": "Hand-Painted Fantasy Spellbook",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T18:20:23Z"
     }
   ]
 }
