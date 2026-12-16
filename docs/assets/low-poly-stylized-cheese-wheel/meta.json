@@ -1,0 +1,108 @@
+{
+  "id": "low-poly-stylized-cheese-wheel",
+  "name": "Low-Poly Stylized Cheese Wheel",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein runder Käse-Laib mit charakteristischen Löchern, in leuchtendem Gelb, low-poly Stil.",
+  "tags": [
+    "cheese",
+    "wheel",
+    "food"
+  ],
+  "size_m": [
+    0.4,
+    0.4,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "cheese",
+      "color": "#FDE047",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable yellow cheese texture with small holes, top-down"
+    }
+  ],
+  "created": "2026-12-16T00:02:34Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7434,
+  "dims": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grüner, einfarbiger Würfel mit Löchern statt eines gelben, texturierten Käse-Laibs.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grüner, einfarbiger Würfel mit Löchern statt eines gelben, texturierten Käse-Laibs.",
+      "geometry_problems": [],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein bräunlich-gelber, zylindrischer Low-Poly-Käse-Laib mit gestuften Kanten und oberseitigem Lochmuster statt eines würfelförmigen Käseblocks mit durchgehenden Löchern.",
+      "geometry_problems": [
+        "Hauptkörper: Von zylindrischer Form in würfelförmigen Block ändern, ca. 0.4 x 0.4 x 0.2 m, Kanten und Ecken leicht abrunden.",
+        "Löcher: Acht Zylinder-Löcher an den in der Referenz beschriebenen Positionen hinzufügen (Oberseite links/rechts, linke Seite mittig/unten, rechte Seite oben rechts/mitte/unten rechts/unten Ecke), Durchmesser variabel je nach Position."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1074728,
+    "model.fbx": 1608972
+  }
+}

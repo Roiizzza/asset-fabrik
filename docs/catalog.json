@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-15T23:57:42Z",
-  "count": 109,
+  "generated": "2026-12-16T00:02:59Z",
+  "count": 110,
   "categories": {
+    "food": 10,
     "containers": 10,
     "props": 10,
     "architecture": 10,
     "nature": 10,
     "characters-accessories": 9,
     "vehicles": 9,
-    "food": 9,
     "decoration": 9,
     "tools": 9,
     "sci-fi": 8,
@@ -20,6 +20,57 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-cheese-wheel",
+      "name": "Low-Poly Stylized Cheese Wheel",
+      "category": "food",
+      "style": "low-poly stylized",
+      "description": "Ein runder Käse-Laib mit charakteristischen Löchern, in leuchtendem Gelb, low-poly Stil.",
+      "tags": [
+        "cheese",
+        "wheel",
+        "food"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "created": "2026-12-16T00:02:34Z",
+      "method": "trellis",
+      "materials": [
+        "cheese"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-cheese-wheel/model.glb",
+        "preview": "assets/low-poly-stylized-cheese-wheel/preview.webp",
+        "fbx": "assets/low-poly-stylized-cheese-wheel/model.fbx",
+        "concept": "assets/low-poly-stylized-cheese-wheel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1074728,
+        "model.fbx": 1608972
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grüner, einfarbiger Würfel mit Löchern statt eines gelben, texturierten Käse-Laibs.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-treasure-box",
       "name": "Cute Pastel Treasure Box",
