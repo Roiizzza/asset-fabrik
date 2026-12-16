@@ -25,7 +25,7 @@ def main() -> None:
         ready = []
     else:                                    # jede Idee gehoert genau einem aktiven Worker -> kein Doppelbau
         ready = [s for s in ready if worker_of(s["id"], workers) == rank]
-    ready.sort(key=lambda s: (s.get("attempts", 0), s.get("created", "")))
+    ready.sort(key=lambda s: (-int(s.get("priority", 0)), s.get("attempts", 0), s.get("created", "")))
     outage = sum(1 for s in pending_specs() if "INFRA" in str(s.get("last_error", "")))
     if outage >= b.get("outage_probe_threshold", 3):
         # Ausfall-Schutz: Der TRELLIS-Dienst liefert gerade nichts. Statt viele Jobs gleichzeitig haengen zu lassen,

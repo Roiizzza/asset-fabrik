@@ -8,6 +8,9 @@ on:
       count:
         description: Anzahl neuer Ideen
         default: "6"
+      brief:
+        description: Auftrag vom Nutzer (optional, hat Vorrang)
+        default: ""
 
 concurrency:
   group: ideas
@@ -38,6 +41,7 @@ jobs:
           LIVE_TOKEN: ${{ github.token }}
           LIVE_REPO: ${{ github.repository }}
           LIVE_SLOT: ideas
+          IDEAS_BRIEF: ${{ inputs.brief }}
         run: python ideas.py --out "$RUNNER_TEMP/ideas" ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
 
       - name: In die Queue committen

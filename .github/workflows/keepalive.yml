@@ -21,7 +21,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for wf in ideas.yml build.yml build-b.yml build-c.yml build-d.yml release.yml curate.yml; do
+          for wf in ideas.yml build.yml build-b.yml build-c.yml build-d.yml release.yml curate.yml order.yml; do
             gh workflow enable "$wf" || true
           done
       - name: Heartbeat

@@ -38,7 +38,7 @@ function boot() {
   /* ---------- HTML-Gerüst ---------- */
   root.innerHTML = `
     <div class="of-head">
-      <div><h2>Das Büro</h2><p class="of-sub">Ein Raum pro Worker mit eigenem Team. Ziehen = drehen, Mausrad = zoomen, Klick auf eine Figur = Details.</p></div>
+      <div><h2>Das Büro</h2><p class="of-sub">Ein Raum pro Worker mit eigenem Team. Ziehen = drehen, Mausrad, Pinch oder ＋/− = zoomen, Doppelklick auf eine Figur = ranzoomen, Klick = Details.</p></div>
       <div class="of-hud" id="of-hud"></div>
     </div>
     <div class="o3-bar" id="o3-bar"></div>
@@ -256,7 +256,8 @@ function boot() {
   }
   function buildBar() {
     const bar = $("o3-bar"), btns = [["all", "Übersicht"], ["lobby", "Eingangshalle"], ...rooms.map((r) => [r.slot, r.title])];
-    bar.innerHTML = btns.map(([k, l]) => `<button data-focus="${k}" class="${state.focus === k ? "on" : ""}">${esc(l)}</button>`).join("");
+    bar.innerHTML = btns.map(([k, l]) => `<button data-focus="${k}" class="${state.focus === k ? "on" : ""}">${esc(l)}</button>`).join("") +
+      `<span class="o3-sp"></span><button data-zoom="0.75" title="Hineinzoomen" aria-label="Hineinzoomen">＋</button><button data-zoom="1.33" title="Herauszoomen" aria-label="Herauszoomen">−</button><button data-order="1" class="order">📝 Auftrag ans Ideenlabor</button>`;
   }
 
   /* ---------- Kamera ---------- */
@@ -269,14 +270,42 @@ function boot() {
   }
   function applyCamTarget(snap) { const g = focusTarget(state.focus); cam.goal = { ...g, az: 0 }; if (snap) Object.assign(cam, g, { az: 0, goal: null }); }
   function placeCam() { const sp = Math.sin(cam.pol), x = cam.tx + cam.dist * sp * Math.sin(cam.az), y = cam.ty + cam.dist * Math.cos(cam.pol), z = cam.tz + cam.dist * sp * Math.cos(cam.az); camera.position.set(x, y, z); camera.lookAt(cam.tx, cam.ty, cam.tz); }
-  let drag = null, moved = 0;
-  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, az: cam.az, pol: cam.pol }; moved = 0; canvas.setPointerCapture(e.pointerId); cam.goal = null; });
-  canvas.addEventListener("pointermove", (e) => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy)); cam.az = Math.max(-1.1, Math.min(1.1, drag.az - dx * 0.006)); cam.pol = Math.max(0.35, Math.min(1.4, drag.pol - dy * 0.005)); });
-  canvas.addEventListener("pointerup", (e) => { const was = drag; drag = null; if (was && moved < 6) pick(e); });
-  canvas.addEventListener("wheel", (e) => { e.preventDefault(); cam.goal = null; cam.dist = Math.max(8, Math.min(120, cam.dist * (1 + Math.sign(e.deltaY) * 0.09))); }, { passive: false });
+  const ptrs = new Map(); let drag = null, moved = 0, pinch0 = null, lastTap = { t: 0, x: 0, y: 0 };
+  const clampD = (d) => Math.max(5, Math.min(120, d));
+  canvas.addEventListener("pointerdown", (e) => {
+    ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY }); canvas.setPointerCapture(e.pointerId); cam.goal = null;
+    if (ptrs.size === 1) { drag = { x: e.clientX, y: e.clientY, az: cam.az, pol: cam.pol }; moved = 0; }
+    else if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch0 = { d: Math.hypot(a.x - b.x, a.y - b.y), dist: cam.dist }; drag = null; moved = 99; }
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!ptrs.has(e.pointerId)) return; ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (ptrs.size === 2 && pinch0) { const [a, b] = [...ptrs.values()]; cam.dist = clampD(pinch0.dist * pinch0.d / Math.max(10, Math.hypot(a.x - b.x, a.y - b.y))); return; }
+    if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy));
+    cam.az = Math.max(-1.1, Math.min(1.1, drag.az - dx * 0.006)); cam.pol = Math.max(0.3, Math.min(1.45, drag.pol - dy * 0.005));
+  });
+  const endPtr = (e) => { ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch0 = null; };
+  canvas.addEventListener("pointercancel", endPtr);
+  canvas.addEventListener("pointerup", (e) => {
+    const was = drag; endPtr(e); drag = null;
+    if (!was || moved >= 6) return;
+    const now = Date.now(), dbl = now - lastTap.t < 350 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 24; lastTap = { t: now, x: e.clientX, y: e.clientY };
+    const hit = hitAt(e); 
+    if (dbl) zoomTo(hit); else pick(hit);
+  });
+  canvas.addEventListener("wheel", (e) => { e.preventDefault(); cam.goal = null; cam.dist = clampD(cam.dist * (1 + Math.sign(e.deltaY) * 0.1)); }, { passive: false });
+  function zoomBy(f) { const d = clampD((cam.goal?.dist ?? cam.dist) * f); cam.goal = { tx: cam.goal?.tx ?? cam.tx, ty: cam.goal?.ty ?? cam.ty, tz: cam.goal?.tz ?? cam.tz, pol: cam.goal?.pol ?? cam.pol, az: cam.goal?.az ?? cam.az, dist: d }; }
+  function nodeWorld(key) { for (const r of rooms) { const n = r.nodes?.[key]; if (n) { const v = new THREE.Vector3(); n.bot.getWorldPosition(v); return v; } } return null; }
+  function zoomTo(hit) {
+    if (hit?.userData?.key) { const v = nodeWorld(hit.userData.key); if (v) { cam.goal = { tx: v.x, ty: 1.8, tz: v.z + 0.5, dist: 7.5, pol: 1.15, az: 0 }; return; } }
+    if (hit) { cam.goal = { tx: hit.point.x, ty: Math.max(0.5, hit.point.y), tz: hit.point.z, dist: clampD(cam.dist * 0.5), pol: cam.pol, az: cam.az }; }
+  }
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
-  function pick(e) { const b = canvas.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(roomsGroup.children, true); const h = hits.find((x) => x.object.userData.key); state.sel = h ? (state.sel === h.object.userData.key ? null : h.object.userData.key) : null; render(); }
-  $("o3-bar").addEventListener("click", (e) => { const b = e.target.closest("[data-focus]"); if (!b) return; state.focus = b.dataset.focus; cam.goal = { ...focusTarget(state.focus), az: 0 }; buildBar(); });
+  function hitAt(e) { const b = canvas.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); ray.setFromCamera(ndc, camera); const hits = ray.intersectObjects(roomsGroup.children, true); const h = hits.find((x) => x.object.userData.key); return h ? { ...h, userData: h.object.userData } : hits[0] ? { ...hits[0], userData: {} } : null; }
+  function pick(h) { const k = h?.userData?.key; state.sel = k ? (state.sel === k ? null : k) : null; render(); }
+  $("o3-bar").addEventListener("click", (e) => {
+    const z = e.target.closest("[data-zoom]"); if (z) return zoomBy(+z.dataset.zoom);
+    if (e.target.closest("[data-order]")) { state.sel = "ideas:ida"; state.focus = "ideas"; cam.goal = { ...focusTarget("ideas"), az: 0 }; buildBar(); render(); $("of-info").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
+    const b = e.target.closest("[data-focus]"); if (!b) return; state.focus = b.dataset.focus; cam.goal = { ...focusTarget(state.focus), az: 0 }; buildBar(); });
 
   /* ---------- Zustand ---------- */
   const fmtDur = (ms) => { const s = Math.max(0, Math.floor(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
@@ -323,10 +352,30 @@ function boot() {
     const box = $("of-info"), s = state.sel && allStaff().find((x) => x.key === state.sel);
     if (!s) { box.hidden = true; return; }
     const { jobs } = actorState(s, s.room); box.hidden = false;
+    const ae = document.activeElement; if (s.room.slot === "ideas" && ae && box.contains(ae) && /^(oo-|o3-)/.test(ae.id)) return;   // nicht waehrend des Tippens neu zeichnen
+    const sig = [s.key, jobs.map((j) => j.task + j.asset).join()].join("|"); if (box.dataset.sig === sig && Math.floor(Date.now() / 5000) === +box.dataset.tk) return; box.dataset.sig = sig; box.dataset.tk = Math.floor(Date.now() / 5000);
     box.innerHTML = `<div class="inf-top"><span class="dot" style="background:#${s.color.toString(16).padStart(6, "0")}"></span><b>${esc(s.name)}</b> · ${esc(s.role)} <i>${esc(s.model)}</i><button class="inf-x" aria-label="Schließen">×</button></div>
       <p>${esc(s.about)}</p><p class="inf-today">${esc(s.room.title)}${s.room.slot.length === 1 ? ` (Worker ${s.room.slot})` : ""}</p>
+      ${s.room.slot === "ideas" ? orderForm() : ""}
       ${jobs.length ? `<ul>${jobs.map((j) => `<li><b>${esc(j.asset)}</b>: ${esc(j.task)} <small>(seit ${fmtDur(Date.now() - (j.since || j.ts) * 1000)})</small></li>`).join("")}</ul>` : `<p class="muted">Gerade nichts zu tun.</p>`}`;
   }
+  const CATS = ["", "props", "furniture", "weapons", "tools", "containers", "nature", "architecture", "vehicles", "sci-fi", "food", "decoration", "characters-accessories"];
+  const orderDraft = { text: "", count: 4, category: "" };
+  function orderForm() {
+    return `<form class="o3-order" id="o3-order"><b>📝 Auftrag an Sven (Ideenlabor)</b>
+      <textarea id="oo-text" rows="2" maxlength="300" placeholder="z. B. 5 mittelalterliche Waffen, oder: ein Holzfass mit Eisenbändern">${esc(orderDraft.text)}</textarea>
+      <div class="oo-row"><label>Anzahl <input id="oo-count" type="number" min="1" max="12" value="${orderDraft.count}"></label>
+      <label>Kategorie <select id="oo-cat">${CATS.map((c) => `<option value="${c}" ${c === orderDraft.category ? "selected" : ""}>${c || "egal"}</option>`).join("")}</select></label>
+      <button type="submit">Auftrag erteilen</button></div>
+      <small>Es öffnet sich ein vorausgefülltes GitHub-Issue. Dort nur auf „Submit new issue“ klicken. Sven macht Ideen daraus, die Worker bauen sie vorrangig.</small></form>`;
+  }
+  root.addEventListener("input", (e) => { if (e.target.id === "oo-text") orderDraft.text = e.target.value; if (e.target.id === "oo-count") orderDraft.count = +e.target.value || 1; if (e.target.id === "oo-cat") orderDraft.category = e.target.value; });
+  root.addEventListener("submit", (e) => {
+    if (e.target.id !== "o3-order") return; e.preventDefault();
+    const text = orderDraft.text.trim(); if (text.length < 3) return alert("Bitte beschreibe kurz, was gebaut werden soll.");
+    const m = REPO.split("/"); const body = "```json\n" + JSON.stringify({ order: { text, count: Math.max(1, Math.min(12, orderDraft.count)), category: orderDraft.category } }) + "\n```";
+    window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("order: " + text.slice(0, 50))}&body=${encodeURIComponent(body)}`, "_blank", "noopener");
+  });
   root.addEventListener("click", (e) => { if (e.target.closest(".inf-x")) { state.sel = null; render(); } });
 
   /* ---------- Animation ---------- */

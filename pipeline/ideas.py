@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import os
 import random
 import sys
 
@@ -31,18 +32,21 @@ def main() -> int:
 
 
 def _main() -> int:
+    import live
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--count", type=int, default=None)
+    ap.add_argument("--brief", default=os.environ.get("IDEAS_BRIEF", ""), help="Auftrag vom Nutzer (hat Vorrang, umgeht Queue-Limit)")
     args = ap.parse_args()
+    brief = " ".join(args.brief.split())[:300]
 
     conf = cfg()
     count = args.count or conf["ideas"]["per_run"]
 
-    if len(pending_specs()) >= conf["ideas"]["max_queue"]:
+    if not brief and len(pending_specs()) >= conf["ideas"]["max_queue"]:
         print("Queue ist voll, keine neuen Ideen.")
         return 0
-    if assets_created_today() >= conf["build"]["max_assets_per_day"]:
+    if not brief and assets_created_today() >= conf["build"]["max_assets_per_day"]:
         print("Tageslimit erreicht, keine neuen Ideen.")
         return 0
 
@@ -57,6 +61,11 @@ def _main() -> int:
               .replace("{LIKED}", "\n".join(liked) or "(noch nichts markiert)")
               .replace("{EXISTING}", "\n".join(f"- {n}" for n in recent) or "(noch nichts)"))
 
+    if brief:
+        live.event("ida", "bearbeitet deinen Auftrag")
+        prompt = (f"AUFTRAG DES CHEFS (hat Vorrang vor allen Vorgaben unten, bleibe aber bei einzelnen, aus Primitiven baubaren Objekten):\n"
+                  f"\"{brief}\"\nLiefere genau {count} Assets, die diesen Auftrag erfuellen. Waehle die passende Kategorie je Asset selbst "
+                  f"aus: {', '.join(conf['ideas']['categories'])}.\n\n") + prompt
     text = chat([{"role": "user", "content": prompt}], temperature=0.9, task="ideas")
     try:
         items = extract_json(text)
@@ -81,6 +90,9 @@ def _main() -> int:
         spec["id"] = slugify(spec["name"])
         spec["created"] = now_iso()
         spec["attempts"] = 0
+        if brief:
+            spec["priority"] = 1
+            spec["order"] = brief[:120]
         write_json(__import__("pathlib").Path(args.out) / f"{spec['id']}.json", spec)
         written += 1
         print(f"Idee: {spec['name']} ({spec['category']})")
