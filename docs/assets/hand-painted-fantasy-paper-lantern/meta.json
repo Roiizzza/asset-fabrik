@@ -1,0 +1,149 @@
+{
+  "id": "hand-painted-fantasy-paper-lantern",
+  "name": "Hand-Painted Fantasy Paper Lantern",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "A decorative paper lantern with a wooden frame and glowing interior, suited for fantasy taverns.",
+  "tags": [
+    "lantern",
+    "fantasy",
+    "decoration"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#2b1a0f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wood grain texture, top-down"
+    },
+    {
+      "name": "paper_shade",
+      "color": "#a050a0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rice paper texture, top-down"
+    },
+    {
+      "name": "metal_band",
+      "color": "#150a05",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged brass texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T09:29:50Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8349,
+  "dims": [
+    0.381,
+    0.384,
+    0.6
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine oktogonale Laterne mit Henkel und Sockel, die grob an die Referenz erinnert, aber die charakteristischen bunten handbemalten Papierfelder und die schlanken Proportionen fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine oktogonale Holzkäfig-Laterne mit Dach und Henkel in einfarbigem Braun, die die charakteristischen bemalten Papierfelder, Metallbänder und die mehrfarbige Fantasy-Bemalung der Referenz nicht aufwe",
+      "geometry_problems": [
+        "Schirmfelder: Ersetze das offene Holzgitter in den 8 Seitenflächen durch geschlossene, senkrechte Papierplatten, die ein leicht nach oben verjüngtes Oktogon bilden (Breite ca. 0.3 m, Höhe ca. 0.45 m).",
+        "Metallbänder: Füge unter und über den Schirmfeldern je einen flachen dunklen Ring ein (Dicke ca. 0.02 m, Durchmesser passend zum Oktogon).",
+        "Sockel: Reduziere die Höhe des oktogonalen Sockels auf ca. 0.04 m, damit er flacher und weniger klobig wirkt.",
+        "Dach: Senke die Höhe des Dachaufsatzes um ca. 0.05 m, damit die Laterne schlanker wirkt und näher an 1:2.2 heranreicht."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine dunkle, metallene Laterne mit Henkel, die weder die oktogonale Silhouette noch die bunten handbemalten Schirmfelder der Referenz aufweist.",
+      "geometry_problems": [
+        "Körper: Von der aktuellen runden/zylindrischen Form in ein oktogonales Prisma mit leichter Verjüngung nach oben ändern, Zielmaße ca. 0.3 m Breite und 0.6 m Höhe.",
+        "Schirmfelder und Streben: 8 senkrechte Papierfelder mit dazwischenliegenden vertikalen Streben als getrennte Teile hinzufügen, aktuell fehlen diese vollständig.",
+        "Sockel und Ringe: Unteren Ring, oberen Ring und oktogonalen Sockel als eigene Bauteile aus dem Körper herausarbeiten, aktuell als ein Block verschmolzen.",
+        "Dach und Aufsatz: Oktogonales Flachdach mit kleinem Quader als Aufsatz oben hinzufügen, aktuell fehlt das Dach komplett."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine oktogonale Laterne mit Henkel und Sockel, die grob an die Referenz erinnert, aber die charakteristischen bunten handbemalten Papierfelder und die schlanken Proportionen fehlen.",
+      "geometry_problems": [
+        "Henkel: In der Seitenansicht als offener vertikaler Stab statt als geschlossener Ring/Öse modelliert; als geschlossenen Ring mit ca. 0.04 m Durchmesser am oberen Aufsatz ausführen.",
+        "Dach: Zu hoch und pyramidenförmig statt flach oktogonal wie in der Referenz; flacher ausführen, Gesamthöhe des Daches ca. 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1127468,
+    "model.fbx": 1813228
+  }
+}

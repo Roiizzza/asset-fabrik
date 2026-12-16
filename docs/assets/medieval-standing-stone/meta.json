@@ -1,0 +1,172 @@
+{
+  "id": "medieval-standing-stone",
+  "name": "Medieval Standing Stone",
+  "category": "nature",
+  "style": "medieval",
+  "description": "A tall weathered standing stone with carved runes and moss patches, typical of ancient ritual sites.",
+  "tags": [
+    "nature",
+    "standing-stone",
+    "medieval"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#6b7074",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered stone texture, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#2d4a2d",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable moss texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#2a2a2a",
+      "roughness": 0.5,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable gold pigment texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T09:46:34Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10065,
+  "dims": [
+    2.519,
+    1.752,
+    2.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein stämmiger Monolith mit moosiger Basis und Runen, der jedoch zu breit und kurz ist und auf der Rückseite fälschlicherweise ebenfalls Runen zeigt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu schlanker, rechteckiger Steinpfeiler auf klobigem Sockel ohne abgerundete Oberseite, erkennbare Runen oder nennenswertes Moos.",
+      "geometry_problems": [
+        "Hauptkörper: Oberkante abrunden und den Schaft leicht nach oben verjüngen (ca. 0.1 m über 2.5 m Höhe), statt flacher/abgeschrägter Schnitt.",
+        "Basis: In den Hauptkörper integrieren und verbreitern (ca. 0.1 m breiter als Schaft), statt separater klobiger Sockel.",
+        "Vorderseite: Tiefe, eingemeißelte Runen-Reliefs statt flacher Oberflächenrillen hinzufügen.",
+        "Rechte Flanke: Vertikalen Riss und Moosansatz an der Kante modellieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein glatter, symmetrischer Monolith auf moosiger Basisplatte, dem die eingemeisselten Runen, der vertikale Riss und die wetterte Oberflächenstruktur fehlen.",
+      "geometry_problems": [
+        "Vorderseite: Eingemeisselte Runen zentral hinzufügen, ca. 0.1 m tief eingraviert, 0.3 m hoch.",
+        "Rechte Flanke: Vertikalen Riss hinzufügen, ca. 0.05 m breit, durchgehend, mit Moos an den Kanten.",
+        "Oberkörper: Wetterte, poröse Steinoberfläche erzeugen statt glatter Fläche, unregelmäßige Konturen.",
+        "Basis: Steinbasis verbreitern um ca. 0.1 m und Moos an der Unterkante verstärken."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein klobiger, rechteckiger Steingrabstein mit flacher Oberseite und unklaren Vertiefungen statt eines abgerundeten, verjüngten Monolithen mit Runen und Moos.",
+      "geometry_problems": [
+        "Oberseite: Abgerundet gestalten statt flach mit zentraler Vertiefung, Kantenradius ca. 0.1 m.",
+        "Hauptkörper: Leicht nach oben verjüngen und unregelmäßig formen statt perfekter Quader, obere Breite ca. 0.5 m.",
+        "Basis: Als integrierter, breiterer moosbedeckter Abschluss ausführen statt separater dicker Platte, Höhe ca. 0.2 m, Breite ca. 0.8 m.",
+        "Vorderseite: Eingemeißelte Runen als flache Vertiefungen hinzufügen statt großer unklarer Relief-Vertiefung, Tiefe ca. 0.02 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stämmiger Monolith mit moosiger Basis und Runen, der jedoch zu breit und kurz ist und auf der Rückseite fälschlicherweise ebenfalls Runen zeigt.",
+      "geometry_problems": [
+        "Hauptkörper: Verjüngung nach oben stärker ausarbeiten und Höhe auf ca. 2.5 m bei Breite 0.6 m erhöhen, da das Modell aktuell zu stämmig und zu kurz wirkt.",
+        "Rückseite: Entferne die eingemeißelten Symbole auf der Rückseite, da diese in der Referenz nicht vorhanden sind.",
+        "Rechte Flanke: Füge einen vertikalen Riss an der rechten Kante des Steins hinzu, wie in der Referenz dargestellt.",
+        "Basis: Die moosige Basis ist zu rundlich und zu breit; forme sie zu einer schmaleren, leicht verbreiterten Steinbasis um."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1179248,
+    "model.fbx": 2152332
+  }
+}

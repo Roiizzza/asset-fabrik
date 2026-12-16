@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T09:34:38Z",
-  "count": 120,
+  "generated": "2026-12-16T09:47:03Z",
+  "count": 123,
   "categories": {
+    "nature": 11,
     "containers": 11,
     "characters-accessories": 11,
     "tools": 11,
     "architecture": 11,
+    "furniture": 10,
+    "decoration": 10,
     "weapons": 10,
     "food": 10,
     "props": 10,
-    "nature": 10,
     "vehicles": 10,
-    "decoration": 9,
-    "furniture": 9,
     "sci-fi": 8
   },
   "license": {
@@ -20,6 +20,167 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-standing-stone",
+      "name": "Medieval Standing Stone",
+      "category": "nature",
+      "style": "medieval",
+      "description": "A tall weathered standing stone with carved runes and moss patches, typical of ancient ritual sites.",
+      "tags": [
+        "nature",
+        "standing-stone",
+        "medieval"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.519,
+        1.752,
+        2.5
+      ],
+      "created": "2026-12-16T09:46:34Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_stone",
+        "moss",
+        "rune_paint"
+      ],
+      "files": {
+        "glb": "assets/medieval-standing-stone/model.glb",
+        "preview": "assets/medieval-standing-stone/preview.webp",
+        "fbx": "assets/medieval-standing-stone/model.fbx",
+        "concept": "assets/medieval-standing-stone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1179248,
+        "model.fbx": 2152332
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stämmiger Monolith mit moosiger Basis und Runen, der jedoch zu breit und kurz ist und auf der Rückseite fälschlicherweise ebenfalls Runen zeigt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-bedside-table",
+      "name": "Medieval Bedside Table",
+      "category": "furniture",
+      "style": "medieval",
+      "description": "A sturdy bedside table with a drawer and lower shelf, crafted from dark oak and iron hardware.",
+      "tags": [
+        "furniture",
+        "medieval",
+        "bedside"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.451,
+        0.7
+      ],
+      "created": "2026-12-16T09:30:25Z",
+      "method": "trellis",
+      "materials": [
+        "dark_oak",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-bedside-table/model.glb",
+        "preview": "assets/medieval-bedside-table/preview.webp",
+        "fbx": "assets/medieval-bedside-table/model.fbx",
+        "concept": "assets/medieval-bedside-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087468,
+        "model.fbx": 1616892
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkler Nachttisch mit Schublade und unterer Ablage, aber die Beine sind unpassend gedrechselt und die Oberfläche zu glatt für den mittelalterlichen Stil.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-paper-lantern",
+      "name": "Hand-Painted Fantasy Paper Lantern",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "description": "A decorative paper lantern with a wooden frame and glowing interior, suited for fantasy taverns.",
+      "tags": [
+        "lantern",
+        "fantasy",
+        "decoration"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.381,
+        0.384,
+        0.6
+      ],
+      "created": "2026-12-16T09:29:50Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "paper_shade",
+        "metal_band"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-paper-lantern/model.glb",
+        "preview": "assets/hand-painted-fantasy-paper-lantern/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-paper-lantern/model.fbx",
+        "concept": "assets/hand-painted-fantasy-paper-lantern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127468,
+        "model.fbx": 1813228
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine oktogonale Laterne mit Henkel und Sockel, die grob an die Referenz erinnert, aber die charakteristischen bunten handbemalten Papierfelder und die schlanken Proportionen fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-ration-crate",
       "name": "Post-Apocalyptic Ration Crate",

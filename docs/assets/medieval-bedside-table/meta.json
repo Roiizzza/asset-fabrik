@@ -1,0 +1,165 @@
+{
+  "id": "medieval-bedside-table",
+  "name": "Medieval Bedside Table",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "A sturdy bedside table with a drawer and lower shelf, crafted from dark oak and iron hardware.",
+  "tags": [
+    "furniture",
+    "medieval",
+    "bedside"
+  ],
+  "size_m": [
+    0.5,
+    0.4,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "dark_oak",
+      "color": "#4a4038",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#333333",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T09:30:25Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10261,
+  "dims": [
+    0.579,
+    0.451,
+    0.7
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein dunkler Nachttisch mit Schublade und unterer Ablage, aber die Beine sind unpassend gedrechselt und die Oberfläche zu glatt für den mittelalterlichen Stil.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedriger Nachttisch mit gedrechselten Beinen, welliger Platte und fehlender unterer Ablage, der nur entfernt an die Referenz erinnert.",
+      "geometry_problems": [
+        "Tischplatte: Die Vorderkante ist stark wellig/geschwungen statt rechteckig mit leichtem Überstand; auf eine flache rechteckige Platte mit ca. 0.02 m Überstand und abgerundeten Kanten ändern.",
+        "Beine: Die vier Beine sind gedrechselte Spindeln mit Kugelformen statt rechteckige, leicht verjüngte Pfosten; auf einfache rechteckige Beine mit ca. 0.05 x 0.05 m Querschnitt ändern.",
+        "Untere Ablage: Fehlt komplett zwischen den Beinen im unteren Drittel; einen horizontalen Quader als Ablage zwischen den Beinen hinzufügen.",
+        "Blenden: Fehlen unter der Tischplatte zwischen den Beinen; verbindende Quader-Blenden hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Nachttisch mit zwei Schubladen statt einer Schublade und offener unterer Ablage.",
+      "geometry_problems": [
+        "Schubladenkorpus: Untere zweite Schublade entfernen und stattdessen offenen Ablageboden als Quader zwischen den Beinen im unteren Drittel einfügen.",
+        "Schubladenfront: Verbleibende obere Schublade auf ca. 0.15 m Höhe reduzieren und mittig unter der Platte platzieren.",
+        "Blenden: Vertikale Blenden zwischen den Beinen unter der Tischplatte hinzufügen.",
+        "Beine: Leicht verjüngen wie in der Referenz (oben breiter, unten schmaler)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, fast schwarzer Block mit dicken gekrümmten Beinen und schwebenden kleinen Objekten, kein erkennbarer mittelalterlicher Nachttisch mit Schublade.",
+      "geometry_problems": [
+        "Beine: Ersetze die dicken, gekrümmten Bein-Klumpen durch vier rechteckige, leicht verjüngte Pfosten an den Ecken (Querschnitt ca. 0.05 x 0.05 m, Höhe ca. 0.5 m).",
+        "Schubladenfront: Füge eine dünne, separate Platte vorne mittig unter der Tischplatte hinzu und setze einen zentralen Metallbügelgriff darauf.",
+        "Untere Ablage: Füge eine horizontale Platte zwischen den Beinen im unteren Drittel ein.",
+        "Artefakte: Entferne die kleinen schwarzen Kugeln/Diamanten, die um das Modell herum schweben."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkler Nachttisch mit Schublade und unterer Ablage, aber die Beine sind unpassend gedrechselt und die Oberfläche zu glatt für den mittelalterlichen Stil.",
+      "geometry_problems": [
+        "Beine: Entferne alle gedrechselten Ringe und Kugeln, forme die vier Eckbeine zu einfachen, leicht nach unten verjüngten geraden Pfosten (Oberbreite ca. 0.06 m, Unterbreite ca. 0.04 m, Länge ca. 0.55 m).",
+        "Unterer Blendenstreben: Füge unter der Tischplatte waagerechte Quader-Blenden zwischen den Beinen hinzu, die die Beine verbinden (Höhe ca. 0.04 m, direkt unter der Platte).",
+        "Tischplatte: Erhöhe den Überstand der Platte über den Korpus auf ca. 0.02 m pro Seite und runde die Kanten stärker ab.",
+        "Schubladenfront: Mache die Schubladenfront dünner (ca. 0.02 m) und setze sie flacher auf den Schubladenkorpus auf."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1087468,
+    "model.fbx": 1616892
+  }
+}

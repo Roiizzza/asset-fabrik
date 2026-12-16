@@ -1,21 +1,42 @@
 {
-  "updated": "2026-12-16T09:34:38Z",
-  "pending": 14,
+  "updated": "2026-12-16T09:47:03Z",
+  "pending": 11,
   "failed": 59,
-  "today": 90,
+  "today": 93,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 90,
-    "trixie": 90,
-    "vera": 408,
-    "ida": 14
+    "flo": 93,
+    "trixie": 93,
+    "vera": 419,
+    "ida": 11
   },
-  "total": 120,
+  "total": 123,
   "recent": [
+    {
+      "id": "medieval-standing-stone",
+      "name": "Medieval Standing Stone",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:46:34Z"
+    },
+    {
+      "id": "medieval-bedside-table",
+      "name": "Medieval Bedside Table",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T09:30:25Z"
+    },
+    {
+      "id": "hand-painted-fantasy-paper-lantern",
+      "name": "Hand-Painted Fantasy Paper Lantern",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T09:29:50Z"
+    },
     {
       "id": "post-apocalyptic-ration-crate",
       "name": "Post-Apocalyptic Ration Crate",
@@ -50,27 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T08:43:25Z"
-    },
-    {
-      "id": "cute-pastel-royal-crown",
-      "name": "Cute Pastel Royal Crown",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T08:33:28Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-shovel",
-      "name": "Post-Apocalyptic Scrap Shovel",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T08:11:48Z"
-    },
-    {
-      "id": "cute-pastel-ceramic-vase",
-      "name": "Cute Pastel Ceramic Vase",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T07:46:35Z"
     }
   ]
 }
