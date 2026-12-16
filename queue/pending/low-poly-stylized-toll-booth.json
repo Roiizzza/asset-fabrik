@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized wooden toll booth slate roof barrier arm",
   "build_notes": "The base is a raised box platform. Four corner posts are cylinders. Walls are boxes with boolean window cutouts between posts. Window frames are thin boxes. The roof is a tall cone (pyramid) on a square base box. A door is a box on one side with hinge cylinders. The barrier arm is a long thin box attached to a vertical pivot cylinder on a support box. A sign board is a box on a pole cylinder. Roof trim is a torus at the cone base.",
   "created": "2026-12-16T05:36:50Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -45,6 +45,6 @@
   "trellis_prompt": "low-poly stylized sci-fi mining drill with conical bit and four legs",
   "build_notes": "The base is a flat hexagonal prism. Four legs are tapered boxes angled outward. The drill tower is a vertical box. The motor housing is a large cylinder on top. The drill bit is a long cone with a flattened tip. A debris extraction pipe is a bent cylinder (made from 3 cylinder segments). A control panel is a thin box on the side. An antenna is a thin cylinder with a small cone tip. A cable reel is a torus with a cylinder axle.",
   "created": "2026-12-16T05:25:05Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
