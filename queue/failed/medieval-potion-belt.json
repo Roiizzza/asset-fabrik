@@ -45,6 +45,6 @@
   "trellis_prompt": "medieval leather potion belt glass vials metal buckle pouches scabbard",
   "build_notes": "A large torus forms the belt loop. A box buckle centers the front. Three cylinder bottles with cone necks and cylinder corks attach via box straps. Two box pouches with cylinder flaps hang on sides. A box scabbard with metal tip hangs at hip. All leather parts share beveled edges. Bottles contain colored liquid cylinders.",
   "created": "2026-12-16T21:33:21Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
