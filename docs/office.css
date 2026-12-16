@@ -88,3 +88,17 @@
 .of-info .inf-today { color: var(--accent); }
 .of-foot { margin: 8px 2px 0; font-size: 12px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .station *, .belt-track, .led { animation: none !important; } }
+
+.of-lobby { position: relative; border-radius: 12px; border: 2px solid #11162a; overflow: hidden; margin-bottom: 14px; min-width: 0; }
+.of-lobby .of-belt { left: 15.8%; top: 80.5%; width: 58.3%; height: 15%; }
+.of-room { margin-bottom: 14px; }
+.of-room-h { display: flex; gap: 10px; align-items: baseline; margin: 0 2px 4px; }
+.of-room-h span { color: var(--muted); font-size: 12px; }
+.of-room.busy .of-room-h b::after { content: " ●"; color: #22c55e; }
+.of-room.small { max-width: 50%; min-width: 360px; }
+.of-room .of-scene { min-width: 760px; }
+.of-room.small .of-scene { min-width: 0; }
+.of-room .of-bubble { bottom: 61%; width: 17.5%; }
+.of-room.small .of-bubble { width: 34%; }
+.of-room .of-plate { transform: translateX(-50%); }
+#of-rooms .of-bubble[id$="-kimi"] { bottom: 52%; width: 14%; }
