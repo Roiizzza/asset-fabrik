@@ -44,6 +44,7 @@
   "trellis_prompt": "heavy sci-fi bulkhead sliding door with hydraulic pistons and red warning lig",
   "build_notes": "Build the door frame from four thick boxes forming a rectangle. Create two large door panels (boxes) overlapping slightly in the center. Add four hydraulic cylinders (tapered cylinders) connecting frame to panels. Model a control panel box on the side with small cylinder buttons. Add a long thin box across the top frame for the rotating warning light bar. Detail panels with inset boxes for panel lines. Bevel all edges heavily.",
   "created": "2026-12-16T22:50:30Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
