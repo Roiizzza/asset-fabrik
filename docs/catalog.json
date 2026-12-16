@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T06:16:57Z",
-  "count": 97,
+  "generated": "2026-12-16T06:22:44Z",
+  "count": 98,
   "categories": {
     "vehicles": 10,
     "props": 9,
@@ -10,9 +10,9 @@
     "furniture": 9,
     "nature": 9,
     "containers": 8,
+    "weapons": 7,
     "decoration": 7,
     "characters-accessories": 6,
-    "weapons": 6,
     "sci-fi": 6
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "scrap-machete",
+      "name": "Scrap Machete",
+      "category": "weapons",
+      "style": "post-apocalyptic",
+      "description": "Eine schwere Machete aus geschärftem Federstahl mit gewickeltem Griff, Parierstange und Öse. Roh, funktional, kampferprobt.",
+      "tags": [
+        "melee",
+        "survival",
+        "improvised",
+        "steel"
+      ],
+      "tris": 3408,
+      "dims": [
+        2.25,
+        0.178,
+        0.65
+      ],
+      "created": "2026-12-16T06:10:43Z",
+      "method": "trellis",
+      "materials": [
+        "scratched_steel",
+        "wrapped_grip",
+        "brass_rivets"
+      ],
+      "files": {
+        "glb": "assets/scrap-machete/model.glb",
+        "preview": "assets/scrap-machete/preview.webp",
+        "fbx": "assets/scrap-machete/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 426696,
+        "model.fbx": 1078620
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine Low-Poly Machete mit braunem Griff, Metallparierstange und messingfarbenen Nieten, die grob einer Schrott-Machete ähnelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          7,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "jury-rigged-water-filter",
       "name": "Jury-Rigged Water Filter",

@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T06:16:57Z",
-  "pending": 19,
+  "updated": "2026-12-16T06:22:44Z",
+  "pending": 18,
   "failed": 39,
-  "today": 67,
+  "today": 68,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 67,
-    "trixie": 67,
-    "vera": 299,
-    "ida": 19
+    "flo": 68,
+    "trixie": 68,
+    "vera": 303,
+    "ida": 18
   },
-  "total": 97,
+  "total": 98,
   "recent": [
+    {
+      "id": "scrap-machete",
+      "name": "Scrap Machete",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T06:10:43Z"
+    },
     {
       "id": "jury-rigged-water-filter",
       "name": "Jury-Rigged Water Filter",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T05:58:13Z"
-    },
-    {
-      "id": "wasteland-sand-skiff",
-      "name": "Wasteland Sand Skiff",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T05:55:55Z"
     }
   ]
 }

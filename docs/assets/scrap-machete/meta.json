@@ -1,0 +1,169 @@
+{
+  "id": "scrap-machete",
+  "name": "Scrap Machete",
+  "category": "weapons",
+  "style": "post-apocalyptic",
+  "description": "Eine schwere Machete aus geschärftem Federstahl mit gewickeltem Griff, Parierstange und Öse. Roh, funktional, kampferprobt.",
+  "tags": [
+    "melee",
+    "survival",
+    "improvised",
+    "steel"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    0.65
+  ],
+  "materials": [
+    {
+      "name": "scratched_steel",
+      "color": "#5a5a5a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable scratched carbon steel texture with grind marks and faint rust pits, top-down"
+    },
+    {
+      "name": "wrapped_grip",
+      "color": "#3d2b1f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty leather wrap texture with overlapping diamond pattern stitching, top-down"
+    },
+    {
+      "name": "brass_rivets",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass metal texture with subtle patina, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:10:43Z",
+  "method": "trellis",
+  "tris": 3408,
+  "verts": 2302,
+  "dims": [
+    2.25,
+    0.178,
+    0.65
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine Low-Poly Machete mit braunem Griff, Metallparierstange und messingfarbenen Nieten, die grob einer Schrott-Machete ähnelt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      7,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine stilisierte Low-Poly Machete mit überdimensionaler Parierstange und vereinfachter Griffwicklung, erkennbar aber grob ausgeführt.",
+      "geometry_problems": [
+        "Parierstange: Breite von ca. 0.08 m auf ca. 0.03 m reduzieren und Dicke erhöhen, wirkt aktuell wie ein flaches Brett statt funktionale Stange.",
+        "Klinge: Breite an der Parierstange von ca. 0.06 m auf ca. 0.025 m verringern und zur Spitze spitzer zulassen, aktuell zu breit und platt wie ein Spaten.",
+        "Griffwicklung: Als separate gewickelte Segmente modellieren statt aktueller flacher aufgemalter Streifen, um echte Lederwicklung darzustellen.",
+        "Öse am Griffende: Durchmesser von ca. 0.02 m auf ca. 0.008 m reduzieren und als funktionale Öse statt rundem Loch ausformen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine Low-Poly Machete mit braunem Griff, Metallparierstange und messingfarbenen Nieten, die grob einer Schrott-Machete ähnelt.",
+      "geometry_problems": [
+        "Klinge: Spitze anspitzen und geschärfter ausarbeiten, aktuell zu stumpf und abgerundet (ca. 0.02m an der Spitze reduzieren).",
+        "Griff: Griffschaft schmaler und etwas kürzer gestalten, aktuell zu klobig im Verhältnis zur Klinge (ca. 0.01m reduzieren).",
+        "Parierstange: Parierstange flacher und schmaler machen, aktuell zu massiv (ca. 0.005m reduzieren).",
+        "Griffende: Öse als durchgehende Öffnung modellieren, aktuell nur flache Vertiefung (ca. 0.01m Durchmesser)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob gearbeitete Klinge mit Wickelgriff, die eher wie ein Beil als wie eine Machete aussieht und wichtige Teile wie Parierstange und Öse vermissen lässt.",
+      "geometry_problems": [
+        "Parierstange fehlt zwischen Klinge und Griff: Querschützenden Stahlsteg hinzufügen, ca. 0.04 m breit, 0.01 m dick, mittig am Klingenansatz.",
+        "Öse am Griffende fehlt: Kleinen Ring oder Loch am Ende des Griffs hinzufügen, Durchmesser ca. 0.01 m.",
+        "Klinge zu breit und kurz, Beil-Form statt Machete: Klinge auf ca. 0.03 m Breite reduzieren und Länge auf ca. 0.45 m erhöhen, Spitze zulaufend formen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob gearbeitete, untexturierte Machete in Graustufen mit Klinge, Parierstange, Griff und Öse, die die Grundform erkennen lässt, aber keine Oberflächendetails zeigt.",
+      "geometry_problems": [
+        "Klinge: Schneide uneben und wellig statt gleichmäßig geschärft, Kanten glätten und auf Zielbreite 0.05 m normieren.",
+        "Öse: Am Griffende nur als kleiner Punkt angedeutet, als offene Ring-Öse mit ca. 0.01 m Durchmesser ausführen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 426696,
+    "model.fbx": 1078620
+  }
+}
