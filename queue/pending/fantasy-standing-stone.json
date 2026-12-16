@@ -44,5 +44,6 @@
   "trellis_prompt": "low-poly hand-painted fantasy standing stone with runes and moss",
   "build_notes": "Base is a wide flat box for stability. Main shaft is a tall box tapered towards the top. Cap is a smaller box at the top. Three rune plates are thin boxes protruding slightly from the shaft faces. Moss clumps are scaled boxes clustered at base and near runes. Crack details are very thin boxes recessed into the shaft. All parts centered vertically.",
   "created": "2026-12-16T07:18:49Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

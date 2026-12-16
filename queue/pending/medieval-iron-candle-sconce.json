@@ -35,6 +35,6 @@
   "trellis_prompt": "medieval iron candle sconce with lit candle",
   "build_notes": "The sconce backplate is a rectangular box mounted to the wall. A curved box extends outward as the arm. A torus at the arm tip holds the candle cup. A small cylinder forms the candle. A flat box beneath the cup acts as a drip tray. Two thin cylinders on the backplate serve as mounting bolts. A small box at the arm joint adds decorative filigree. All parts are aligned to a planar silhouette.",
   "created": "2026-12-16T06:53:37Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
