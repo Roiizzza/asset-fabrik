@@ -44,6 +44,7 @@
   "trellis_prompt": "wall mounted holo projector gunmetal cyan lens heat sink fins articulated arm",
   "build_notes": "A rectangular base box mounts to the wall. An articulated arm uses two boxes connected by a sphere joint. The projector head is a box with a cylindrical lens housing protruding forward. Six thin long boxes radiate rearward as heat sink fins. A torus forms the data port ring on the side. A small box on top holds the cooling fan. Status LEDs are tiny cylinders along the bottom edge. A protective iris cover uses four tapered cones.",
   "created": "2026-12-16T20:21:24Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

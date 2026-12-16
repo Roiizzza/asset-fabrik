@@ -44,6 +44,7 @@
   "trellis_prompt": "low-poly sci-fi hover pallet jack dark metal cyan glow strips four thrusters",
   "build_notes": "The main chassis is a wide flat box with beveled edges. Two long thin boxes form the lifting forks at the front. A central vertical cylinder houses the lift actuator. Four angled cylinders at corners serve as vector thrusters with conical nozzles. A small box on top holds the sensor suite. Thin elongated boxes run along sides as glow strips. Corner brackets are small triangular prisms. A flat cylinder at the rear covers the power core.",
   "created": "2026-12-16T20:21:24Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi modular cargo locker cubic dark metal orange accents sealed hatch vent",
   "build_notes": "The main body is a large cube with inset panel lines created by scaled boxes. The hatch door is a slightly smaller box flush with one face. Eight corner brackets are right-angled triangular prisms. Two handle recesses are subtracted boxes on sides. A grille of thin boxes forms the cooling vent on the back. Four locking bolts are cylinders on the door face. A status display is a flat box with a glass lens material. Conduit ports are small cylinders on the bottom.",
   "created": "2026-12-16T20:21:24Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
