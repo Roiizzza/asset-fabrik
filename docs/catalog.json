@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T14:45:41Z",
-  "count": 137,
+  "generated": "2026-12-16T14:50:51Z",
+  "count": 138,
   "categories": {
     "architecture": 13,
     "vehicles": 12,
@@ -12,14 +12,70 @@
     "food": 11,
     "props": 11,
     "decoration": 11,
-    "weapons": 10,
-    "sci-fi": 9
+    "sci-fi": 10,
+    "weapons": 10
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-radar-dish",
+      "name": "Sci-Fi Radar Dish",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Eine kompakte Überwachungsradar-Station mit schwenkbarem Parabolspiegel, stabiler Basis und Steuerungseinheit. Typisch für Außenposten oder Raumschiffsdecks.",
+      "tags": [
+        "radar",
+        "surveillance",
+        "hard-surface",
+        "antenna",
+        "outpost"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.869,
+        2.874,
+        3.5
+      ],
+      "created": "2026-12-16T14:50:10Z",
+      "method": "trellis",
+      "materials": [
+        "white_armor",
+        "dark_frame",
+        "accent_lights"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-radar-dish/model.glb",
+        "preview": "assets/sci-fi-radar-dish/preview.webp",
+        "fbx": "assets/sci-fi-radar-dish/model.fbx",
+        "concept": "assets/sci-fi-radar-dish/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134692,
+        "model.fbx": 1849756
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein aufrechtes, nicht geneigtes Radar-Dish mit zu hohem zylindrischen Sockel und fehlenden Rahmenriben, das die Referenz nur grob annähert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-mine-cart",
       "name": "Low-Poly Stylized Mine Cart",

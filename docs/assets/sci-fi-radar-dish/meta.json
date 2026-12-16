@@ -1,0 +1,190 @@
+{
+  "id": "sci-fi-radar-dish",
+  "name": "Sci-Fi Radar Dish",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Eine kompakte Überwachungsradar-Station mit schwenkbarem Parabolspiegel, stabiler Basis und Steuerungseinheit. Typisch für Außenposten oder Raumschiffsdecks.",
+  "tags": [
+    "radar",
+    "surveillance",
+    "hard-surface",
+    "antenna",
+    "outpost"
+  ],
+  "size_m": [
+    2.2,
+    2.2,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "white_armor",
+      "color": "#FFFFFF",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sci-fi panel texture, subtle hexagon pattern, weathered edges, top-down"
+    },
+    {
+      "name": "dark_frame",
+      "color": "#808080",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture, dark gunmetal, fine scratches, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#00CED1",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T14:50:10Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11796,
+  "dims": [
+    2.869,
+    2.874,
+    3.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein aufrechtes, nicht geneigtes Radar-Dish mit zu hohem zylindrischen Sockel und fehlenden Rahmenriben, das die Referenz nur grob annähert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher, grauer Satellitenteller auf rundem Sockel ohne weiße Kuppel und ohne türkise Lichtakzente.",
+      "geometry_problems": [
+        "Schüssel: Zu flach und zu breit; muss als hohe, leicht geneigte Kuppel (ca. 1,0 m höher als aktuell) neu geformt werden, um der Referenzsilhouette zu entsprechen.",
+        "Rahmen: Fehlende umlaufende Rippen/Streben um die Schüssel; vertikale/diagonale Streben (ca. 0,1 m tief) hinzufügen.",
+        "Schüssel: Fehlende Niedrigpoly-Facettierung; Oberfläche muss facettiert statt glatt gerundet sein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flacher, grauer Teller auf Sockel statt der hohen, weißen, geneigten Radar-Kuppel aus der Referenz.",
+      "geometry_problems": [
+        "Schüssel: Die Kuppel ist viel zu flach und breit; muss hoch und kuppelförmig sein (ca. 1,4:1 Höhe zu Breite) und leicht nach rechts oben geneigt wie in der Referenz."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches, ufo-ähnliches Modell mit bläulichen Panels statt einer aufrechten weißen Radar-Schüssel auf Sockel.",
+      "geometry_problems": [
+        "Schüssel fehlt als aufrechte, geneigte Kuppel; stattdessen ist das Objekt eine flache Scheibe. Weiße, niedrigpoly-facettierte Kuppel hinzufügen, leicht nach rechts oben geneigt, auf dem Sockel platziert.",
+        "Sockel ist zu flach und scheibenförmig statt kurzem, segmentiertem Zylinder. Sockel als kurzen, segmentierten dunkelgrauen Zylinder unter der Schüssel modellieren, ca. 0,8 m hoch.",
+        "Haltering und Rahmenriben fehlen oder sind falsch positioniert. Dunkelgrauen Haltering um die Schüssel setzen und vertikale/diagonale Streben hinzufügen.",
+        "Lichtfugen befinden sich in der flachen Scheibe statt zwischen Schüssel und Rahmen. Schmale türkise Lichtfugen zwischen Schüssel und Rahmenriben platzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell zeigt einen hohen, grauen Trichter mit kleiner oberer Kugel und spitzen Beinen statt der kompakten weißen Radar-Schüssel auf rundem Sockel.",
+      "geometry_problems": [
+        "Schüssel: Große weiße, niedrigpoly-facettierte Kuppel (ca. 1,6 m Durchmesser) als oberes Hauptteil einfügen, leicht nach rechts oben geneigt, statt aktueller kleiner oberer Kugel und großem grauen Trichter.",
+        "Sockel: Kurzen, kreisrunden, segmentierten Sockel (Höhe ca. 0,8 m, Durchmesser ca. 1,6 m) mit seitlichen Vorsprüngen modellieren, statt aktueller hoher Basis mit langen spitzen Beinen.",
+        "Haltering: Dunkelgrauen Haltering zwischen Schüssel und Sockel hinzufügen, der die Schüssel trägt.",
+        "Rahmenriben: Umlaufende, dunkelgraue, gebogene Rahmenriben um die Schüssel hinzufügen, vertikal/diagonal verlaufend."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein aufrechtes, nicht geneigtes Radar-Dish mit zu hohem zylindrischen Sockel und fehlenden Rahmenriben, das die Referenz nur grob annähert.",
+      "geometry_problems": [
+        "Schüssel: Um ca. 15 Grad nach rechts oben kippen, um die schwenkbare Parabolstellung der Referenz zu treffen (aktuell aufrecht).",
+        "Sockel: Höhe auf ca. 1.0 m reduzieren (unteres Drittel bei 3.5 m Gesamthöhe) und seitliche Vorsprünge hinzufügen, statt aktuell zu hohem Zylinder.",
+        "Rahmenriben: Gebogene dunkelgraue Streben um die Schüssel hinzufügen, vertikal/diagonal verlaufend, wie in der Referenz.",
+        "Haltering: Deutlichen Trennring zwischen Schüssel und Sockel ausarbeiten, aktuell zu flach und nicht als separates Teil erkennbar."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1134692,
+    "model.fbx": 1849756
+  }
+}

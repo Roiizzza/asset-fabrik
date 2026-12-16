@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:45:41Z",
-  "pending": 10,
+  "updated": "2026-12-16T14:50:51Z",
+  "pending": 15,
   "failed": 73,
-  "today": 107,
+  "today": 108,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 107,
-    "trixie": 107,
-    "vera": 474,
-    "ida": 10
+    "flo": 108,
+    "trixie": 108,
+    "vera": 479,
+    "ida": 15
   },
-  "total": 137,
+  "total": 138,
   "recent": [
+    {
+      "id": "sci-fi-radar-dish",
+      "name": "Sci-Fi Radar Dish",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T14:50:10Z"
+    },
     {
       "id": "low-poly-stylized-mine-cart",
       "name": "Low-Poly Stylized Mine Cart",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T11:01:56Z"
-    },
-    {
-      "id": "medieval-shave-horse",
-      "name": "Medieval Shave Horse",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T10:54:14Z"
     }
   ]
 }
