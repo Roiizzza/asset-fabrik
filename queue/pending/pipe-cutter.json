@@ -1,0 +1,46 @@
+{
+  "id": "pipe-cutter",
+  "name": "Pipe Cutter",
+  "category": "tools",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter Rohrschneider mit drehbarer Klinge, Einstellknopf und ergonomischem Griff.",
+  "tags": [
+    "tool",
+    "pipe",
+    "cutter"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.3,
+    0.15,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "steel_body",
+      "color": "#999999",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless polished steel texture, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#222222",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber grip texture, top-down"
+    },
+    {
+      "name": "yellow_accent",
+      "color": "#ffaa00",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless bright yellow paint texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized pipe cutter with rotating blade, adjustment knob, ergonomic handle, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized pipe cutter rotating blade adjustment knob handle",
+  "build_notes": "Form the main C‑frame from two long boxes joined by a short box. Insert a rotating blade cylinder at the jaw. Add an adjustment knob cylinder on the side. Build a handle from a thick box with a rounded end. Place a pivot pin cylinder connecting the jaws. Add a spring cylinder inside the frame. Attach a rubber grip box on the handle. Finish with small box bolts on the frame.",
+  "created": "2026-12-16T15:21:10Z",
+  "attempts": 0
+}

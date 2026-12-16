@@ -1,0 +1,46 @@
+{
+  "id": "writing-desk",
+  "name": "Writing Desk",
+  "category": "furniture",
+  "style": "low-poly stylized",
+  "description": "Ein schlichter Schreibtisch mit drei Schubladen, einer Tastaturablage und einem Monitorständer.",
+  "tags": [
+    "furniture",
+    "desk",
+    "office"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.6,
+    0.8,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#a07855",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless light oak wood texture, top-down"
+    },
+    {
+      "name": "aluminum_hw",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless brushed aluminum texture, top-down"
+    },
+    {
+      "name": "white_laminate",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless white laminate texture, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized writing desk with three drawers, keyboard tray, monitor stand, clean geometry, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized writing desk three drawers keyboard tray monitor stand",
+  "build_notes": "Create a large flat desktop box. Add four leg boxes at the corners. Build three drawer boxes stacked on one side, each with a thin front box. Attach a shallow keyboard tray box beneath the desktop front. Place a monitor stand box centered at the back. Add a cable management box at the rear. Include small box knobs on each drawer front. Finish with thin box trim pieces along edges.",
+  "created": "2026-12-16T15:21:10Z",
+  "attempts": 0
+}

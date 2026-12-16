@@ -1,0 +1,46 @@
+{
+  "id": "rune-lantern",
+  "name": "Rune Lantern",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "Eine verzierte Laterne mit runenverzierten Metallringen und farbigem Glas, die magisches Licht verbreitet.",
+  "tags": [
+    "fantasy",
+    "lantern",
+    "rune"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood_base",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless dark wood grain texture, top-down"
+    },
+    {
+      "name": "metal_band",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless brushed steel texture, top-down"
+    },
+    {
+      "name": "stained_glass",
+      "color": "#66ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless colored stained glass texture, top-down"
+    }
+  ],
+  "image_prompt": "hand-painted fantasy rune lantern with ornate metal bands, stained glass panes, glowing runes, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy rune lantern metal bands stained glass glowing runes",
+  "build_notes": "Make a square base box for the foot. Add a central pole cylinder. Build a lantern housing from a larger box. Insert four thin box glass panes on each side. Top with a conical roof primitive. Place three torus rings around the housing as decorative bands. Attach a small box handle on top. Add four flat rune plate boxes on the housing faces.",
+  "created": "2026-12-16T15:21:10Z",
+  "attempts": 0
+}

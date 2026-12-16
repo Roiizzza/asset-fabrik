@@ -1,0 +1,46 @@
+{
+  "id": "pastel-gazebo",
+  "name": "Pastel Gazebo",
+  "category": "architecture",
+  "style": "cute pastel",
+  "description": "Ein niedlicher Pavillon in Pastellfarben mit Spitzdach, Geländer und kleinen Laternen.",
+  "tags": [
+    "architecture",
+    "gazebo",
+    "pastel"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    3.0,
+    3.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#ffcccc",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless pastel pink painted wood texture, top-down"
+    },
+    {
+      "name": "pastel_metal_roof",
+      "color": "#a8d0e6",
+      "roughness": 0.4,
+      "metallic": 0.5,
+      "texture_prompt": "seamless pastel blue metal roof texture, top-down"
+    },
+    {
+      "name": "frosted_glass",
+      "color": "#ffe0ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless frosted glass pane texture, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel garden gazebo with pointed roof, railings, lanterns, soft colors, isolated on neutral background",
+  "trellis_prompt": "cute pastel garden gazebo pointed roof railings lanterns soft colors",
+  "build_notes": "Lay a square base platform box. Raise four corner post cylinders. Connect posts with horizontal rail boxes forming a perimeter. Build a pyramidal roof from a cone primitive truncated to a box top. Add roof tile boxes layered on the cone. Place four lantern boxes on the roof corners. Add step boxes leading up to the platform. Insert frosted glass pane boxes in the rail openings. Finish with small decorative box finials on the roof apex.",
+  "created": "2026-12-16T15:21:10Z",
+  "attempts": 0
+}
