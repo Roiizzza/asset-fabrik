@@ -41,7 +41,7 @@
   "trellis_prompt": "low poly sci-fi deployable sensor array tripod mast wings",
   "build_notes": "Three angled leg boxes form the tripod base, connected by a central hub cylinder. The mast is a telescoping stack of three cylinders. Three sensor wings are flat boxes hinged to the top hub, rotating 90 degrees up. Each wing holds a sensor dish (cone) and lens cylinder. A top antenna is a cylinder with a sphere tip. Cable spools are tori at leg joints. Status lights are small spheres on the hub.",
   "created": "2026-12-16T17:16:07Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

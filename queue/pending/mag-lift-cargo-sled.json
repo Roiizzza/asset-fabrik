@@ -42,7 +42,7 @@
   "trellis_prompt": "low poly sci-fi hover cargo sled metal panels cyan lights",
   "build_notes": "The base is a large flattened box with chamfered edges. Four thruster housings are cylinders at each corner, tapered with cones for nozzles. A central console box sits offset to the rear. Two thin box rails run lengthwise on top for cargo locking. A handle arch uses a torus segment. Antenna is a thin cylinder with a cone tip. Glow strips are thin boxes inset into the hull.",
   "created": "2026-12-16T17:16:07Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
