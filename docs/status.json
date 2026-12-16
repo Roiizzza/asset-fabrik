@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T05:26:39Z",
-  "pending": 18,
+  "updated": "2026-12-16T05:33:43Z",
+  "pending": 17,
   "failed": 38,
-  "today": 51,
+  "today": 52,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 51,
-    "trixie": 51,
-    "vera": 223,
-    "ida": 18
+    "flo": 52,
+    "trixie": 52,
+    "vera": 228,
+    "ida": 17
   },
-  "total": 81,
+  "total": 82,
   "recent": [
+    {
+      "id": "low-poly-stylized-saguaro-cactus",
+      "name": "Low-Poly Stylized Saguaro Cactus",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T05:33:22Z"
+    },
     {
       "id": "medieval-armoire",
       "name": "Medieval Armoire",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T04:42:40Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-habitat-module",
-      "name": "Sci-Fi Hard Surface Habitat Module",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:42:11Z"
     }
   ]
 }

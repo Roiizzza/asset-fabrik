@@ -1,0 +1,195 @@
+{
+  "id": "low-poly-stylized-saguaro-cactus",
+  "name": "Low-Poly Stylized Saguaro Cactus",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein ikonischer Saguaro-Kaktus mit Hauptstamm und drei charakteristischen Armen. Die low-poly Facettierung betont die geometrische Schönheit der Wüstenpflanze.",
+  "tags": [
+    "nature",
+    "cactus",
+    "desert",
+    "plant",
+    "low-poly",
+    "saguaro"
+  ],
+  "size_m": [
+    1.5,
+    1.0,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "cactus_green",
+      "color": "#8BC34A",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cactus skin texture with subtle vertical rib lines and faint spine dots, top-down"
+    },
+    {
+      "name": "flower_pink",
+      "color": "#F8BBD0",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable waxy flower petal texture, soft pink, top-down"
+    },
+    {
+      "name": "sand_soil",
+      "color": "#FFCCBC",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse desert sand texture with small pebbles, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:33:22Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9183,
+  "dims": [
+    2.617,
+    2.675,
+    4.0
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein low-poly Saguaro-Kaktus mit zwei Armen und Blüten, aber der Stamm ist zu kurz und dick, die Arme zu kurz und steif, und es sind zu viele Stacheln vorhanden.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein niedrigpoly Saguaro-Kaktus mit zwei Armen, der jedoch durch übermäßige Stacheln, falsch gefärbte und übergroße Blüten sowie eine fehlende Basis von der Referenz abweicht.",
+      "geometry_problems": [
+        "Stamm: Entferne die zahlreichen kleinen hervorstehenden Stacheln und Spitzen am Stamm, sodass nur die glatte niedrigpoly Facettierung verbleibt.",
+        "Arme: Entferne die seitlichen Stacheln an beiden Armen, behalte nur die gebogene niedrigpoly Form ohne übermäßige Auswüchse.",
+        "Blüten: Ersetze die große lila Blüte am Stammkopf durch kleine facettierte hellrosa Blütenkelche und entferne alle zusätzlichen Knospen an den Seiten des Stamms; belasse Blüten nur an den drei Spitzen.",
+        "Basis: Füge unter dem Stamm eine flache runde sandfarbene Scheibe als Basis hinzu, zentriert, ca. 1,5 m Durchmesser."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein low-poly Saguaro-Kaktus mit zwei Armen und Blüten, aber der Stamm ist zu kurz und dick, die Arme zu kurz und steif, und es sind zu viele Stacheln vorhanden.",
+      "geometry_problems": [
+        "Zentraler Stamm: Höhe auf ca. 4,0 m erhöhen und Breite reduzieren, um das schlanke 1:3-Verhältnis der Referenz zu erreichen.",
+        "Linker und rechter Arm: Arme verlängern und stärker nach oben biegen, damit sie die charakteristische Saguaro-Silhouette ergeben.",
+        "Stamm und Arme: Überzählige dunkle Stacheln/Spitzen entfernen, die in der glatten Low-Poly-Referenz nicht vorkommen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kurzer Kaktus mit verkümmerten Arm-Stummlen, fehlenden Blüten und fehlender Basis, der nur grob an einen Saguaro erinnert.",
+      "geometry_problems": [
+        "linker_arm: Verlängere den linken Arm deutlich und biege ihn nach oben, aktuell ist er nur ein kurzer Stummel statt eines langen, bogenförmigen Arms (Referenz ca. 1.5 m).",
+        "rechter_arm: Verlängere den rechten Arm deutlich und biege ihn nach oben, aktuell ist er nur ein kurzer Stummel statt eines langen, bogenförmigen Arms (Referenz ca. 1.5 m).",
+        "blueten: Füge facettierte rosa Blütenkelche an allen drei Spitzen (Hauptstamm und beide Arme) hinzu, aktuell fehlen sie komplett.",
+        "basis: Füge einen flachen runden sandfarbenen Zylinder als Basis unter den Stamm hinzu, aktuell fehlt die Basis komplett."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein buschiger, stark verzweigter Kaktus mit vielen dünnen Ästen und Blüten überall, statt eines Saguaro mit einem dicken Stamm und zwei Armen.",
+      "geometry_problems": [
+        "Zentraler Stamm: Ersetze den aktuellen buschigen Wuchs durch einen einzelnen, dicken sechseckigen Prisma-Stamm in der Mitte, Höhe ca. 3.5 m, Breite im unteren Drittel ca. 0.8 m, nach oben leicht verjüngt.",
+        "Arme: Entferne die vielen dünnen Seitenäste und füge genau zwei gebogene Arme hinzu, links und rechts mittig am Stamm, nach oben gebogen, Länge ca. 1.5 m.",
+        "Basis: Füge eine flache runde sandfarbene Scheibe unter den Stamm hinzu, zentriert, Durchmesser ca. 1.0 m.",
+        "Blüten: Entferne Blüten von den Seitenästen und setze facettierte rosa Blütenkelche nur an der Stammspitze und den beiden Armspitzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmaler, spitz zulaufender Kaktus mit vielen kleinen Seitenfortsprüngen und Blüten über den gesamten Körper verteilt, ohne sandfarbene Basis und ohne die zwei charakteristischen großen Saguaro-Ar",
+      "geometry_problems": [
+        "zentraler_stamm: Entferne die vielen kleinen Seitenarme/Absätze und forme stattdessen zwei große, nach oben gebogene Arme links und rechts mittig am Stamm, wie im Referenzbild.",
+        "basis: Füge eine flache, runde sandfarbene Scheibe (sand_soil) unter den zentralen Stamm hinzu, zentriert und breit genug für Stabilität.",
+        "blüten: Entferne alle Blüten außer den drei an den Spitzen (Hauptstamm und beide Armspitzen); platziere die verbleibenden Blüten nur an den Spitzen.",
+        "zentraler_stamm: Verbreitere den Stamm zu einem sechseckigen Prisma, breitestes Teil im unteren Drittel, und vermeide die spitze Zulaufung unten; Zielmaße ca. 1.5 m Breite, 4.0 m Höhe."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1134176,
+    "model.fbx": 2043244
+  }
+}

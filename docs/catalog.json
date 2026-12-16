@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T05:26:39Z",
-  "count": 81,
+  "generated": "2026-12-16T05:33:43Z",
+  "count": 82,
   "categories": {
+    "nature": 9,
     "furniture": 8,
-    "nature": 8,
     "tools": 8,
     "architecture": 8,
     "props": 7,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-saguaro-cactus",
+      "name": "Low-Poly Stylized Saguaro Cactus",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein ikonischer Saguaro-Kaktus mit Hauptstamm und drei charakteristischen Armen. Die low-poly Facettierung betont die geometrische Schönheit der Wüstenpflanze.",
+      "tags": [
+        "nature",
+        "cactus",
+        "desert",
+        "plant",
+        "low-poly",
+        "saguaro"
+      ],
+      "tris": 9999,
+      "dims": [
+        2.617,
+        2.675,
+        4.0
+      ],
+      "created": "2026-12-16T05:33:22Z",
+      "method": "trellis",
+      "materials": [
+        "cactus_green",
+        "flower_pink",
+        "sand_soil"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-saguaro-cactus/model.glb",
+        "preview": "assets/low-poly-stylized-saguaro-cactus/preview.webp",
+        "fbx": "assets/low-poly-stylized-saguaro-cactus/model.fbx",
+        "concept": "assets/low-poly-stylized-saguaro-cactus/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134176,
+        "model.fbx": 2043244
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein low-poly Saguaro-Kaktus mit zwei Armen und Blüten, aber der Stamm ist zu kurz und dick, die Arme zu kurz und steif, und es sind zu viele Stacheln vorhanden.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-armoire",
       "name": "Medieval Armoire",
