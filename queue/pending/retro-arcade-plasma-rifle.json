@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade plasma rifle blocky cyan energy magazine low poly",
   "build_notes": "The main receiver is a long box. The barrel is a cylinder extending forward with a conical muzzle brake. Cooling vents are four thin boxes radiating from the barrel base. The grip is an angled box with a trigger guard torus. The trigger is a small box. The stock is a box frame made of three boxes (butt, neck, strut). The energy magazine is a box inserted vertically with a cylindrical glowing core. The sight rail is a thin box on top. The charging handle is a small box on the side.",
   "created": "2026-12-15T21:38:23Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }

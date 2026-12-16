@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly sci-fi hard surface oxygen canister with gauge valve and handle",
   "build_notes": "Main tank is a cylinder with hemispherical end caps (two spheres scaled). Valve assembly uses a small cylinder topped with a cone. Pressure gauge is a flattened cylinder with a glass disk. Carry handle is a thick torus. Two mounting brackets are boxes on the sides. Safety pin is a thin cylinder. Hose connector is a short cylinder at the valve base. All parts align to a central vertical axis.",
   "created": "2026-12-16T07:18:49Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
