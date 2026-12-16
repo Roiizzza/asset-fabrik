@@ -42,6 +42,6 @@
   "trellis_prompt": "sci-fi hard surface deployable cover shield generator",
   "build_notes": "Base is a large box. Projector housing is a vertical cylinder on top. Emitter lens is a flat cone at cylinder top. Cooling fins are thin boxes radiating from housing sides. Antenna array uses a cone tip on a thin cylinder. Battery magazine is a box with beveled edges on the rear. Control panel is a thin box on front. Four mounting feet are cones at base corners. All parts align to a central vertical axis.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
