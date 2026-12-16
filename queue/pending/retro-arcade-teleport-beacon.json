@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-teleport-beacon",
+  "name": "Retro Arcade Teleport Beacon",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein quadratischer Sci-Fi-Bodenleuchter mit leuchtenden Ringen, Antenne und retro-futuristischen Details im Arcade-Look.",
+  "tags": [
+    "sci-fi",
+    "beacon",
+    "teleporter",
+    "retro",
+    "prop"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.8,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "metalframe",
+      "color": "#4a4a5e",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture top-down"
+    },
+    {
+      "name": "glowring",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy field texture top-down"
+    },
+    {
+      "name": "hazardstripe",
+      "color": "#ffff00",
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable yellow black hazard stripe texture top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style sci-fi teleport beacon, glowing cyan rings, yellow black hazard stripes, pixel art aesthetic, isolated grey background, 3d render",
+  "trellis_prompt": "retro arcade sci-fi teleport beacon glowing rings antenna hazard stripes",
+  "build_notes": "A square box base plate anchors the structure. A tall central box column forms the core. Three torus rings float at intervals around the column for the teleport effect. A cylinder antenna tops the column with a cone tip. Four box fins attach at the base for stability. Cylinder conduits run up the sides. A front box panel holds a pixel display. Yellow-black hazard stripes wrap the base.",
+  "created": "2026-12-16T21:33:21Z",
+  "attempts": 0
+}

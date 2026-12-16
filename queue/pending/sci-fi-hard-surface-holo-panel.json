@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-hard-surface-holo-panel",
+  "name": "Sci-Fi Hard Surface Holo Panel",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine schmale, wandmontierte Hologramm‑Anzeige mit dunklem Metallrahmen und leuchtend blauem Display.",
+  "tags": [
+    "holo-panel",
+    "display",
+    "hard-surface"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    1.2,
+    0.1,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#1e1e1e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless dark anodized aluminum texture, top-down"
+    },
+    {
+      "name": "display_emissive",
+      "color": "#00bfff",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "mount_bracket",
+      "color": "#2a2a2a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed steel texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface holographic panel, thin dark metal frame, bright blue emissive display, mounting brackets, neutral background, crisp hard-surface look",
+  "trellis_prompt": "low-poly sci-fi holo panel with thin metal frame and glowing blue display",
+  "build_notes": "The frame consists of four thin boxes forming a 1.2 m × 0.8 m rectangle, 0.02 m thick. The display is a flat box 1.15 m × 0.75 m × 0.01 m with emissive material. Two mounting brackets are small boxes 0.1 m × 0.05 m × 0.1 m at the top corners. A thin cylindrical conduit 0.02 m radius runs along the back edge. Corner reinforcers are tiny cubes at each frame joint.",
+  "created": "2026-12-16T21:37:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

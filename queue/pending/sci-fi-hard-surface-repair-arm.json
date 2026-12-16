@@ -1,0 +1,46 @@
+{
+  "id": "sci-fi-hard-surface-repair-arm",
+  "name": "Sci-Fi Hard Surface Repair Arm",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein segmentierter Reparaturarm mit metallenen Gelenken, cyan‑leuchtenden Akzenten und einem gummierten Greifer.",
+  "tags": [
+    "repair-arm",
+    "robotic",
+    "hard-surface"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.3,
+    0.3,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "arm_metal",
+      "color": "#3a3a3a",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless brushed gunmetal texture, top-down"
+    },
+    {
+      "name": "joint_accent",
+      "color": "#00ffea",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "gripper_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless carbon fiber texture, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface repair arm, segmented metal joints, cyan accent lights, rubberized gripper, neutral background, clean technical style",
+  "trellis_prompt": "low-poly sci-fi repair arm with segmented metal joints and cyan lights",
+  "build_notes": "A base mount box 0.3 m × 0.3 m × 0.2 m anchors the arm. The upper arm is a cylinder 0.15 m radius, 0.8 m long. A forearm box 0.2 m × 0.15 m × 0.7 m follows. A wrist joint cylinder 0.1 m radius, 0.15 m long connects to a two‑piece gripper made of thin boxes. Thin cable tubes run along the arm as small cylinders. Cyan light strips are narrow boxes along each joint.",
+  "created": "2026-12-16T21:37:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-vanity-table",
+  "name": "Cartoon Chunky Vanity Table",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Schminktisch mit ovalem Spiegel, drei Schubladen, gedrechselten Beinen und passendem Hocker im Chunky-Stil.",
+  "tags": [
+    "furniture",
+    "vanity",
+    "table",
+    "mirror",
+    "cartoon",
+    "chunky"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.0,
+    0.5,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#bc8a5a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized painted wood grain texture top-down"
+    },
+    {
+      "name": "mirrorglass",
+      "color": "#a0e0ff",
+      "roughness": 0,
+      "metallic": 0.9
+    },
+    {
+      "name": "hardware",
+      "color": "#cccccc",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable shiny brass hardware texture top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky vanity table, oval mirror, three drawers, turned legs, matching stool, pastel wood colors, exaggerated shapes, isolated neutral background, 3d render",
+  "trellis_prompt": "cartoon chunky vanity table oval mirror drawers turned legs stool wood",
+  "build_notes": "Four cylinder legs with sphere joints support a box tabletop. A box apron connects legs. Three box drawers with cylinder knobs stack on the right side. A tall box mirror frame with torus molding holds a flat box mirror glass. A separate cylinder leg stool with box seat sits in front. All edges are heavily beveled for chunky look.",
+  "created": "2026-12-16T21:33:21Z",
+  "attempts": 0
+}

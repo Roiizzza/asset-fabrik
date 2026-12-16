@@ -1,0 +1,49 @@
+{
+  "id": "medieval-stone-water-trough",
+  "name": "Medieval Stone Water Trough",
+  "category": "nature",
+  "style": "medieval",
+  "description": "Ein grob gehauener Steintrog auf vier klobigen Beinen, verstärkt mit Eisenbändern, gefüllt mit klarem Wasser.",
+  "tags": [
+    "nature",
+    "water",
+    "trough",
+    "stone",
+    "medieval",
+    "prop"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    0.6,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6d6d6d",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone block texture top-down"
+    },
+    {
+      "name": "ironbands",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark rusted iron band texture top-down"
+    },
+    {
+      "name": "water",
+      "color": "#3a8fbf",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable calm water surface texture top-down"
+    }
+  ],
+  "image_prompt": "Medieval stone water trough, rough hewn blocks, iron reinforcement bands, filled with water, moss details, isolated nature background, 3d render",
+  "trellis_prompt": "medieval stone water trough iron bands rough hewn legs water filled",
+  "build_notes": "A large hollow box forms the trough basin with thick walls. Four short prism legs support the corners. Three torus bands wrap the exterior horizontally for iron reinforcement. A cylinder drain plug sits at one end. A flat cylinder represents the water surface inside. Small box moss patches dot the rim. The stone texture is rough and blocky.",
+  "created": "2026-12-16T21:33:21Z",
+  "attempts": 0
+}
