@@ -6,9 +6,11 @@
   <title>Asset-Fabrik · KI-generierte 3D-Modelle für Spiele</title>
   <meta name="description" content="Frei downloadbare, automatisch von KI erzeugte 3D-Assets (GLB/FBX) für Godot und Unity.">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="office.css">
   <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="office.js" defer></script>
 </head>
 <body>
   <header class="top">
@@ -22,6 +24,11 @@
   </header>
 
   <main class="wrap">
+    <details class="of-wrap" id="of-details" open>
+      <summary>🏢 Das Büro: live, was die KIs gerade tun</summary>
+      <section id="office" class="office" aria-label="Büro-Ansicht"></section>
+    </details>
+
     <section class="toolbar" aria-label="Filter">
       <input id="q" type="search" placeholder="Suchen: Name, Tag, Stil …" autocomplete="off">
       <select id="mode" aria-label="Auswahl-Filter">

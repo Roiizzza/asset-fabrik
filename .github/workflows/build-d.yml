@@ -42,6 +42,8 @@ jobs:
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
     timeout-minutes: 80
+    permissions:
+      contents: write      # Live-Status auf dem Branch live
     strategy:
       fail-fast: false
       max-parallel: 3                 # 3 x 10 RPM = 30 RPM, unter dem 40-RPM-Limit
@@ -60,6 +62,9 @@ jobs:
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY_4 }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LIVE_TOKEN: ${{ github.token }}      # nur fuer die Live-Anzeige (Branch live), wird vor Blender entfernt
+          LIVE_REPO: ${{ github.repository }}
+          LIVE_SLOT: D
         run: python generate.py --id "${{ matrix.id }}" --out "${{ github.workspace }}/out"
 
       - uses: actions/upload-artifact@v4

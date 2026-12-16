@@ -14,6 +14,8 @@ import subprocess
 import sys
 import tempfile
 import time
+
+import live
 import traceback
 from pathlib import Path
 
@@ -27,7 +29,7 @@ from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_
 from review import build_sheet, describe_concept, feedback_text, review_asset, _data_url
 from qa import check_outputs, check_script
 
-SECRET_ENV = ("NVIDIA_API_KEY", "OPENROUTER_API_KEY", "GITHUB_TOKEN", "GH_TOKEN")
+SECRET_ENV = ("NVIDIA_API_KEY", "OPENROUTER_API_KEY", "GITHUB_TOKEN", "GH_TOKEN", "LIVE_TOKEN")
 
 
 def blender_cmd() -> list[str]:
@@ -201,6 +203,7 @@ def script_build(cx: Ctx, spec: dict, request: list[dict] | None = None, code: s
                  task: str = "mesh") -> tuple[Cand | None, str]:
     """Blender-Skript-Weg. `request` = Nachricht(en) an die Modellier-KI (erste Antwort liefert den Code),
     oder `code` = vorhandenes Skript (nur neu bauen, z. B. nach Textur-/Farbkorrektur)."""
+    live.event("kimi", "schreibt ein Blender-Skript (Reserve)")
     conf = cx.conf
     spec_path = cx.work / f"spec_{cx.counter + 1}.json"
     write_json(spec_path, spec)
@@ -262,9 +265,11 @@ def trellis_build(cx: Ctx, spec: dict, prompt: str, extra: dict | None = None,
     """Text-zu-3D mit TRELLIS (bei Serverfehlern wiederholt), danach Import/Decimate/Normalisieren in Blender.
     Fehlertexte mit Praefix "INFRA" bedeuten: TRELLIS hat gar kein Modell geliefert (Dienst gestoert)."""
     t = cx.conf["trellis"]
+    live.event("trixie", "erzeugt das 3D-Modell")
     glb, note = generate_trellis(prompt[:77], extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
     if not glb:
         return None, ("TRELLIS fehlerhaft: " if note.startswith("FATAL") else "INFRA: TRELLIS lieferte kein Modell: ") + note[:200]
+    live.event("trixie", "importiert und vereinfacht das Modell")
     raw = cx.work / f"trellis_raw_{cx.counter + 1}.glb"
     raw.write_bytes(glb)
     spec_path = cx.work / f"spec_{cx.counter + 1}.json"
@@ -314,6 +319,7 @@ def correct(cx: Ctx, cand: Cand, rv: dict) -> tuple[list[Cand], str]:
             new_prompt = str(extract_json(chat([{"role": "user", "content": msg}], task="ideas"))["trellis_prompt"]).strip()[:77]
         except (ApiError, ValueError, KeyError, TypeError) as e:
             return [], f"Prompt-Korrektur fehlgeschlagen: {e}"
+        live.event("ida", "verbessert den Prompt nach der Pruefung")
         print(f"[{spec['id']}] Korrektur an TRELLIS-Prompt-KI: '{cand.prompt}' -> '{new_prompt}'", flush=True)
         t = cx.conf["trellis"]
         sweep = t.get("sweep") or [{}]
@@ -436,6 +442,7 @@ def run_method(cx: Ctx, method: str) -> tuple[Cand | None, list[dict], str]:
         ok = False
         for c in cands:
             c.pass_no = p
+            live.event("vera", f"prueft das Modell (Durchlauf {p}/{passes})")
             rv = review_asset(c.build, c.spec, cx.concept_img, cx.concept_desc)
             scored.append(c)
             if rv is None:              # Pruefer nicht erreichbar: Kandidat ohne Bewertung uebernehmen
@@ -526,15 +533,20 @@ def process(spec_id: str, out_root: Path) -> dict:
     _T0 = time.monotonic()
 
     status = {"ok": False, "id": spec_id}
+    live.begin(spec_id, spec["name"])
+    import nvidia_client
+    nvidia_client.TRELLIS_HOOK = lambda k, msg: live.event("trixie", f"wartet auf den TRELLIS-Server (Versuch {k + 1})")
     try:
         cx = Ctx(conf, spec, work, outdir, None)
         tc = conf["trellis"]
         methods = (["trellis"] if tc["enabled"] else []) + (["script"] if (tc["script_fallback"] or not tc["enabled"]) else [])
+        live.event("flo", "malt das Konzeptbild")
         cx.images = make_images(spec, conf, outdir, cx.texdir, textures="script" in methods)
         print(f"[{spec_id}] Bilder: {cx.images}", flush=True)
         if cx.images["concept"]:
             cx.concept_img = Image.open(outdir / "concept.webp").convert("RGB")
             if conf["review"].get("describe_concept", True):
+                live.event("vera", "analysiert das Konzeptbild")
                 cx.concept_desc, colors = describe_concept(cx.concept_img, spec)
                 for m in spec["materials"]:
                     if m["name"] in colors:
@@ -543,6 +555,7 @@ def process(spec_id: str, out_root: Path) -> dict:
                 print(f"[{spec_id}] Referenzanalyse: {cx.concept_desc[:160].replace(chr(10), ' ')}...", flush=True)
 
         if "trellis" in methods:
+            live.event("ida", "schreibt die TRELLIS-Prompts")
             cx.trellis_prompts = make_trellis_prompts(cx)
             print(f"[{spec_id}] TRELLIS-Prompts: {cx.trellis_prompts}", flush=True)
 
@@ -569,6 +582,7 @@ def process(spec_id: str, out_root: Path) -> dict:
     finally:
         shutil.rmtree(work, ignore_errors=True)
 
+    live.end(bool(status.get("ok")), status.get("score"), status.get("method"))
     write_json(outdir / "status.json", status)
     print(f"[{spec_id}] Ergebnis: {status}", flush=True)
     return status

@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-16T01:14:36Z",
+  "pending": 12,
+  "failed": 19,
+  "today": 8,
+  "cap": 192,
+  "trellis": {
+    "state": "ok",
+    "affected": 0
+  },
+  "ai_today": {
+    "flo": 8,
+    "trixie": 8,
+    "vera": 35,
+    "ida": 12
+  },
+  "total": 118,
+  "recent": [
+    {
+      "id": "sci-fi-ion-blade",
+      "name": "Sci-Fi Ion Blade",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T01:11:20Z"
+    },
+    {
+      "id": "sci-fi-landing-pad",
+      "name": "Sci-Fi Landing Pad",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:57:39Z"
+    },
+    {
+      "id": "medieval-siege-mantlet",
+      "name": "Medieval Siege Mantlet",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:54:37Z"
+    },
+    {
+      "id": "retro-arcade-high-score-pedestal",
+      "name": "Retro Arcade High Score Pedestal",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:48:05Z"
+    },
+    {
+      "id": "retro-arcade-bar-stool",
+      "name": "Retro Arcade Bar Stool",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:30:57Z"
+    },
+    {
+      "id": "medieval-carpenter-mallet",
+      "name": "Medieval Carpenter Mallet",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:09:47Z"
+    },
+    {
+      "id": "cartoon-chunky-delivery-tricycle",
+      "name": "Cartoon Chunky Delivery Tricycle",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:05:24Z"
+    },
+    {
+      "id": "low-poly-stylized-cheese-wheel",
+      "name": "Low-Poly Stylized Cheese Wheel",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T00:02:34Z"
+    }
+  ]
+}

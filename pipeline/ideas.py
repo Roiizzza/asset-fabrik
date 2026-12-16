@@ -21,6 +21,16 @@ def pick_categories(conf: dict, count: int) -> list[str]:
 
 
 def main() -> int:
+    import live
+    live.begin('ideas', 'neue Ideen')
+    live.event('ida', 'sammelt neue Asset-Ideen')
+    try:
+        return _main()
+    finally:
+        live.clear_job()
+
+
+def _main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--count", type=int, default=None)

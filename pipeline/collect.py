@@ -6,7 +6,7 @@ import shutil
 from collections import Counter
 from pathlib import Path
 
-from common import ASSETS, CATALOG, QUEUE_FAILED, QUEUE_PENDING, cfg, now_iso, read_json, write_json
+from common import DOCS, ASSETS, CATALOG, QUEUE_FAILED, QUEUE_PENDING, cfg, now_iso, read_json, write_json
 
 COPY = ("model.glb", "model.fbx", "preview.webp", "concept.webp", "script.py", "meta.json")
 
@@ -80,6 +80,11 @@ def main() -> None:
                 s.pop("last_error", None)
                 write_json(f, s)
     cat = rebuild_catalog()
+    try:
+        from status import build as build_status
+        write_json(DOCS / "status.json", build_status())
+    except Exception as e:  # noqa: BLE001
+        print(f"status.json nicht geschrieben: {e}")
     print(f"{ok} Assets uebernommen, {failed} fehlgeschlagen, Katalog: {cat['count']} Assets.")
 
 

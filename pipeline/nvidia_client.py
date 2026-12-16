@@ -232,6 +232,9 @@ def _heal_payload(payload: dict, resp) -> bool:
     return changed
 
 
+TRELLIS_HOOK = None      # optional: callable(versuch:int, meldung:str), wird vor jedem Wiederholungsversuch gerufen
+
+
 def trellis_request(prompt: str, seed: int | None = None, extra: dict | None = None,
                     deadline: float | None = None, max_tries: int | None = None) -> tuple[bytes | None, str]:
     """Text-zu-3D mit TRELLIS. Gibt (glb_bytes | None, Meldung) zurueck.
@@ -279,6 +282,11 @@ def trellis_request(prompt: str, seed: int | None = None, extra: dict | None = N
         if time.monotonic() + wait > deadline and k > 0:
             break
         print(f"[nvidia_client] TRELLIS Versuch {k}: {last}, neuer Versuch in {wait:.0f}s", flush=True)
+        if TRELLIS_HOOK:
+            try:
+                TRELLIS_HOOK(k, last)
+            except Exception:  # noqa: BLE001  - Anzeige darf nie stoeren
+                pass
         time.sleep(wait)
     return None, f"nach {k} Versuchen kein Ergebnis: {last}"
 

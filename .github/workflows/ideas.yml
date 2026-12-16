@@ -35,6 +35,9 @@ jobs:
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LIVE_TOKEN: ${{ github.token }}
+          LIVE_REPO: ${{ github.repository }}
+          LIVE_SLOT: ideas
         run: python ideas.py --out "$RUNNER_TEMP/ideas" ${{ inputs.count && format('--count {0}', inputs.count) || '' }}
 
       - name: In die Queue committen

@@ -21,10 +21,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for wf in ideas.yml build.yml release.yml; do
+          for wf in ideas.yml build.yml build-b.yml build-c.yml build-d.yml release.yml curate.yml; do
             gh workflow enable "$wf" || true
           done
       - name: Heartbeat
         run: |
           chmod +x scripts/*.sh
           scripts/push_with_retry.sh "chore: keepalive" bash -c 'date -u +%FT%TZ > .keepalive'
+      - name: Live-Branch zuruecksetzen (haelt die Historie klein)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/live_reset.sh
