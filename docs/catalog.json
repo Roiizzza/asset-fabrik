@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T10:50:36Z",
-  "count": 129,
+  "generated": "2026-12-16T10:54:53Z",
+  "count": 130,
   "categories": {
+    "tools": 12,
     "nature": 12,
     "food": 11,
     "props": 11,
@@ -9,7 +10,6 @@
     "decoration": 11,
     "containers": 11,
     "characters-accessories": 11,
-    "tools": 11,
     "architecture": 11,
     "weapons": 10,
     "vehicles": 10,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-shave-horse",
+      "name": "Medieval Shave Horse",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Ein traditionelles Schnitzenpferd (Shave Horse) mit Sitzbalken, Fußhebel, Spannbacke und vier Beinen. Robuste Holzkonstruktion mit wenigen Metalleinsätzen.",
+      "tags": [
+        "shave-horse",
+        "woodworking",
+        "workholding",
+        "medieval-tool",
+        "carpentry"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.005,
+        0.662,
+        1.0
+      ],
+      "created": "2026-12-16T10:54:14Z",
+      "method": "trellis",
+      "materials": [
+        "rough_wood",
+        "iron_metal",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/medieval-shave-horse/model.glb",
+        "preview": "assets/medieval-shave-horse/preview.webp",
+        "fbx": "assets/medieval-shave-horse/model.fbx",
+        "concept": "assets/medieval-shave-horse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132852,
+        "model.fbx": 1925212
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein Low-Poly Schnitzenpferd mit Sitz, Beinen, Tretarm und Klemmbacke, das die Grundform trifft, aber zu schlanke Proportionen und vereinfachte Details aufweist.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-pancake-stack",
       "name": "Cute Pastel Pancake Stack",

@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T10:50:36Z",
-  "pending": 8,
+  "updated": "2026-12-16T10:54:53Z",
+  "pending": 7,
   "failed": 62,
-  "today": 99,
+  "today": 100,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 99,
-    "trixie": 99,
-    "vera": 444,
-    "ida": 8
+    "flo": 100,
+    "trixie": 100,
+    "vera": 446,
+    "ida": 7
   },
-  "total": 129,
+  "total": 130,
   "recent": [
+    {
+      "id": "medieval-shave-horse",
+      "name": "Medieval Shave Horse",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T10:54:14Z"
+    },
     {
       "id": "cute-pastel-pancake-stack",
       "name": "Cute Pastel Pancake Stack",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T09:30:25Z"
-    },
-    {
-      "id": "hand-painted-fantasy-paper-lantern",
-      "name": "Hand-Painted Fantasy Paper Lantern",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:29:50Z"
     }
   ]
 }

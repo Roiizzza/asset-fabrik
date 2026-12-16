@@ -1,0 +1,128 @@
+{
+  "id": "medieval-shave-horse",
+  "name": "Medieval Shave Horse",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein traditionelles Schnitzenpferd (Shave Horse) mit Sitzbalken, Fußhebel, Spannbacke und vier Beinen. Robuste Holzkonstruktion mit wenigen Metalleinsätzen.",
+  "tags": [
+    "shave-horse",
+    "woodworking",
+    "workholding",
+    "medieval-tool",
+    "carpentry"
+  ],
+  "size_m": [
+    1.8,
+    0.5,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "rough_wood",
+      "color": "#8b6b4a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough sawn wood grain texture with knots and tool marks, top-down"
+    },
+    {
+      "name": "iron_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.9
+    },
+    {
+      "name": "leather_strap",
+      "color": "#5c3a21",
+      "roughness": 0.7,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T10:54:14Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9507,
+  "dims": [
+    1.005,
+    0.662,
+    1.0
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein Low-Poly Schnitzenpferd mit Sitz, Beinen, Tretarm und Klemmbacke, das die Grundform trifft, aber zu schlanke Proportionen und vereinfachte Details aufweist.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie eine mittelalterliche Karre mit Rädern und nicht wie ein Schnitzenpferd ohne Räder.",
+      "geometry_problems": [
+        "Beine: Entferne die Räder und modelliere vier senkrechte Holzprismen als Beine an den Ecken der Sitzplatte, unten leicht verbreitert, ca. 0.85 m hoch.",
+        "Tretarm: Füge einen horizontalen Quader als Tretarm am linken Bein hinzu, ca. 0.5 m lang, nach vorne ragend.",
+        "Klemmbacke: Füge einen Holzblock als Klemmbacke unter der Sitzplatte mittig hinzu, ca. 0.25 x 0.2 x 0.15 m.",
+        "Sitzplatte: Ersetze die Sitzfläche durch einen flachen Quader aus waagerechten Holzdielen, oben zentral, ca. 0.7 x 0.35 x 0.06 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein Low-Poly Schnitzenpferd mit Sitz, Beinen, Tretarm und Klemmbacke, das die Grundform trifft, aber zu schlanke Proportionen und vereinfachte Details aufweist.",
+      "geometry_problems": [
+        "Beine: Zu schlank, um ca. 0.03 m verbreitern und leicht konisch nach unten zulaufen lassen.",
+        "Untergestell: Fehlende horizontale Streben zwischen den Beinen im unteren Bereich hinzufügen, ca. 0.04 m dick.",
+        "Sitzplatte: Zu dicke Kanten, leichte Abrundung an den Ecken vornehmen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132852,
+    "model.fbx": 1925212
+  }
+}
