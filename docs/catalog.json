@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T05:15:40Z",
-  "count": 78,
+  "generated": "2026-12-16T05:22:25Z",
+  "count": 79,
   "categories": {
+    "nature": 8,
     "architecture": 8,
     "props": 7,
     "furniture": 7,
     "containers": 7,
-    "nature": 7,
     "food": 7,
     "tools": 7,
     "sci-fi": 6,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-meteorite",
+      "name": "Low-Poly Stylized Meteorite",
+      "category": "nature",
+      "style": "cartoon chunky",
+      "description": "Ein stilisierter Meteorit mit facettierter Oberfläche, leuchtenden Rissen und kleinen Kratern.",
+      "tags": [
+        "meteorite",
+        "space",
+        "rock",
+        "low-poly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.636,
+        0.603,
+        0.7
+      ],
+      "created": "2026-12-16T05:22:02Z",
+      "method": "trellis",
+      "materials": [
+        "rock",
+        "glow"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-meteorite/model.glb",
+        "preview": "assets/low-poly-stylized-meteorite/preview.webp",
+        "fbx": "assets/low-poly-stylized-meteorite/model.fbx",
+        "concept": "assets/low-poly-stylized-meteorite/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1077804,
+        "model.fbx": 1632412
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkelgrauer, facettierter Felsbrocken in klobiger Low-Poly-Form, dem jedoch die charakteristischen leuchtenden orangefarbenen Risse der Referenz völlig fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 3
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-notice-board",
       "name": "Cartoon Chunky Notice Board",

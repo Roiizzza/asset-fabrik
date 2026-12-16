@@ -1,0 +1,178 @@
+{
+  "id": "low-poly-stylized-meteorite",
+  "name": "Low-Poly Stylized Meteorite",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein stilisierter Meteorit mit facettierter Oberfläche, leuchtenden Rissen und kleinen Kratern.",
+  "tags": [
+    "meteorite",
+    "space",
+    "rock",
+    "low-poly"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "rock",
+      "color": "#2a2a2a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone texture, top-down"
+    },
+    {
+      "name": "glow",
+      "color": "#ff9500",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T05:22:02Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9945,
+  "dims": [
+    0.636,
+    0.603,
+    0.7
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein dunkelgrauer, facettierter Felsbrocken in klobiger Low-Poly-Form, dem jedoch die charakteristischen leuchtenden orangefarbenen Risse der Referenz völlig fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, moosig-texturierter Stein ohne facettierte Oberfläche und ohne leuchtende Risse.",
+      "geometry_problems": [
+        "Hauptkörper: Oberfläche von gerundeter moosiger Form in facettiertes Low-Poly-Polyeder mit harten Kanten und flachen Polygonflächen umformen, Zielgröße ca. 0.8 x 0.8 x 0.7 m.",
+        "Hauptkörper: Schmale, spinnennetzartige leuchtende Risse über die gesamte Oberfläche hinzufügen, statt glatter moosiger Fläche.",
+        "Hauptkörper: Kleine moosartige Aufwüchse entfernen und stattdessen flache Krater-Vertiefungen in die facettierte Fläche einarbeiten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein flacher, plattiger Low-Poly-Stein mit leuchtenden Rissen, der der kugelförmigen Referenzsilhouette nicht entspricht.",
+      "geometry_problems": [
+        "Hauptkörper: Höhe von ca. 0.4 m auf 0.7 m erhöhen und Breite/Tiefe auf 0.8 m anpassen, um die klobige, annähernd kugelförmige Silhouette der Referenz zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 7,
+        "proportionen": 3,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkelbrauner, borstiger Klumpen aus vielen kleinen Splittern statt eines facettierten, klobigen Low-Poly-Meteoriten mit leuchtenden Rissen.",
+      "geometry_problems": [
+        "Hauptkörper: Durch einen einzelnen, klobigen Low-Poly-Polyeder mit harten Kanten und flachen, unregelmäßigen Polygonflächen ersetzen (ca. 0.8x0.8x0.7 m).",
+        "Oberfläche: Die vielen kleinen, borstenartigen Splitter und Fragmente um den Körper herum entfernen.",
+        "Risse: Schmale, leuchtende orange Risse als Spalten über die gesamte Oberfläche hinzufügen.",
+        "Rückseite: Auch von hinten facettiert und geschlossen gestalten, nicht als offener oder hohl wirkender Bereich."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkelgrauer, facettierter Felsbrocken in klobiger Low-Poly-Form, dem jedoch die charakteristischen leuchtenden orangefarbenen Risse der Referenz völlig fehlen.",
+      "geometry_problems": [
+        "Hauptkörper: Füge eingeschnittene, spinnennetzartige Riss-Spalten über die gesamte Oberfläche hinzu, ca. 0.02 m tief und 0.01 m breit, entsprechend der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder Felsen auf einem Sockel mit kleiner Spitze oben, ohne facettierte Oberfläche und ohne leuchtende Risse.",
+      "geometry_problems": [
+        "Hauptkörper: Von gerundeter Kuppelform in facettierte Polyeder-Form umarbeiten, harte Kanten und flache Polygonflächen statt glatter Rundung, Durchmesser ca. 0.8 m.",
+        "Sockelplatte: Untere Basisplatte entfernen, da Referenz keinen separaten Sockel hat.",
+        "Oberer Aufsatz: Kleinen kegelförmigen Aufsatz auf der Oberseite entfernen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1077804,
+    "model.fbx": 1632412
+  }
+}
