@@ -42,6 +42,6 @@
   "trellis_prompt": "cartoon chunky pancake stack with butter syrup on plate",
   "build_notes": "Create a base cylinder for the plate. Stack five thin cylinders for the pancakes, each slightly smaller radius. Add a small cylinder on top for the butter pat. Model a cone for the syrup drizzle leaning against the stack. Add a thin torus around the plate rim for a decorative edge. Include a few small spheres as blueberries on top. Ensure each piece is separate for texturing.",
   "created": "2026-12-16T09:13:00Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

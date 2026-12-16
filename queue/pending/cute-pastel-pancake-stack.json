@@ -44,6 +44,6 @@
   "trellis_prompt": "cute pastel low-poly pancake stack with syrup butter berries plate",
   "build_notes": "The plate is a flat cylinder with a torus rim. Five pancakes are cylinders of decreasing radius stacked vertically with tiny gaps. A cube sits on top for the butter pat. Syrup is modeled as several thin, slightly flattened cylinders draping over the stack edges. Three spheres represent blueberries on top and beside the stack. A cylinder handle attaches to the plate side. The fork is four thin boxes for tines and one box for the handle.",
   "created": "2026-12-16T09:18:10Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
