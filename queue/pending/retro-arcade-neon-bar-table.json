@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-neon-bar-table",
+  "name": "Retro Arcade Neon Bar Table",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein hoher Tresentisch mit leuchtenden Neon-Kanten, quadratischer Platte, vier massiven Beinen und eingebauten Getränkehaltern.",
+  "tags": [
+    "bar-table",
+    "neon",
+    "retro-arcade"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    0.6,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#1f1f1f",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed dark gunmetal texture, top-down"
+    },
+    {
+      "name": "neon_trim",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless glowing magenta neon tube texture, top-down"
+    },
+    {
+      "name": "glass_top",
+      "color": "#c0e0ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless clear glass texture, top-down"
+    }
+  ],
+  "image_prompt": "isolated retro arcade neon bar table square top four thick legs neon edge glow cup holders, dark background",
+  "trellis_prompt": "retro arcade neon bar table square top thick legs neon trim",
+  "build_notes": "A rectangular box 1.2×0.6×0.05 m forms the tabletop. Four thick cylinders 0.1 m diameter, 1.0 m tall act as legs at each corner. Thin rectangular prisms along the tabletop edges become neon light channels. Two small half‑cylinders on the top serve as cup holders. A flat box under the top adds structural support.",
+  "created": "2026-12-16T02:29:13Z",
+  "attempts": 0
+}

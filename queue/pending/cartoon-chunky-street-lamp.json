@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-street-lamp",
+  "name": "Cartoon Chunky Street Lamp",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine überdimensionale Laterne mit massivem Sockel, dickem Mast, Laternenkopf und dekorativen Streben im Cartoon-Look.",
+  "tags": [
+    "street-lamp",
+    "lamp",
+    "cartoon"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "metal_base",
+      "color": "#3a3a3a",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless painted dark metal texture, top-down"
+    },
+    {
+      "name": "glass_lens",
+      "color": "#ffcc00",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless clear yellow glass texture, top-down"
+    },
+    {
+      "name": "decorative_band",
+      "color": "#d4a017",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless shiny gold metal texture, top-down"
+    }
+  ],
+  "image_prompt": "isolated cartoon chunky street lamp, oversized base thick pole lantern head decorative braces, bright colors, neutral background",
+  "trellis_prompt": "cartoon chunky street lamp with thick pole lantern head",
+  "build_notes": "A wide cylindrical base 0.5 m diameter, 0.6 m tall. A thick cylinder 0.15 m diameter rises 3.2 m for the pole. A larger cylindrical lantern head 0.4 m diameter, 0.5 m tall sits atop. Four rectangular prisms act as decorative braces around the pole mid‑height. A thin torus forms the lamp’s rim. A small cone caps the lantern top.",
+  "created": "2026-12-16T02:29:13Z",
+  "attempts": 0
+}
