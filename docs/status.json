@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T01:31:28Z",
-  "pending": 11,
+  "updated": "2026-12-16T01:36:20Z",
+  "pending": 10,
   "failed": 22,
-  "today": 11,
+  "today": 12,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 11,
-    "trixie": 11,
-    "vera": 48,
-    "ida": 11
+    "flo": 12,
+    "trixie": 12,
+    "vera": 53,
+    "ida": 10
   },
-  "total": 121,
+  "total": 122,
   "recent": [
+    {
+      "id": "low-poly-stylized-drawbridge",
+      "name": "Low-Poly Stylized Drawbridge",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T01:35:52Z"
+    },
     {
       "id": "cartoon-chunky-executioner-axe",
       "name": "Cartoon Chunky Executioner Axe",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:48:05Z"
-    },
-    {
-      "id": "retro-arcade-bar-stool",
-      "name": "Retro Arcade Bar Stool",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:30:57Z"
     }
   ]
 }

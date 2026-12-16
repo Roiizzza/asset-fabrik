@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T01:31:28Z",
-  "count": 121,
+  "generated": "2026-12-16T01:36:20Z",
+  "count": 122,
   "categories": {
+    "architecture": 12,
     "tools": 11,
     "food": 11,
-    "architecture": 11,
     "vehicles": 11,
     "furniture": 11,
     "weapons": 10,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-drawbridge",
+      "name": "Low-Poly Stylized Drawbridge",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein modulares Zugbrücken-Element mit Holzbohlen, seitlichen Seilführungen, Kettenrollen und massiven Gegengewichten für Burganlagen.",
+      "tags": [
+        "castle",
+        "bridge",
+        "modular",
+        "gate",
+        "mechanism"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.622,
+        0.714,
+        0.5
+      ],
+      "created": "2026-12-16T01:35:52Z",
+      "method": "trellis",
+      "materials": [
+        "oak_planks",
+        "iron_chain",
+        "stone_weight"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-drawbridge/model.glb",
+        "preview": "assets/low-poly-stylized-drawbridge/preview.webp",
+        "fbx": "assets/low-poly-stylized-drawbridge/model.fbx",
+        "concept": "assets/low-poly-stylized-drawbridge/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129776,
+        "model.fbx": 1844396
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine niedrigpolygonale Zugbrücke mit Holzdeck, vier Pfosten und Steinstützen, aber die Ketten verlaufen nicht als durchhängende Bögen und die Steinbasis ist durchgehend statt vier einzelner Eckblöcke.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-executioner-axe",
       "name": "Cartoon Chunky Executioner Axe",

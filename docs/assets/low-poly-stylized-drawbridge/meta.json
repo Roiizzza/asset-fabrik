@@ -1,0 +1,193 @@
+{
+  "id": "low-poly-stylized-drawbridge",
+  "name": "Low-Poly Stylized Drawbridge",
+  "category": "architecture",
+  "style": "low-poly stylized",
+  "description": "Ein modulares Zugbrücken-Element mit Holzbohlen, seitlichen Seilführungen, Kettenrollen und massiven Gegengewichten für Burganlagen.",
+  "tags": [
+    "castle",
+    "bridge",
+    "modular",
+    "gate",
+    "mechanism"
+  ],
+  "size_m": [
+    4.0,
+    3.0,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "oak_planks",
+      "color": "#6b4a2e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough oak planks texture with visible grain and gaps, top-down"
+    },
+    {
+      "name": "iron_chain",
+      "color": "#4a4a4a",
+      "roughness": 0.35,
+      "metallic": 0.9
+    },
+    {
+      "name": "stone_weight",
+      "color": "#7a7a7a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough cut stone block texture with moss patches, top-down"
+    }
+  ],
+  "created": "2026-12-16T01:35:52Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11471,
+  "dims": [
+    0.622,
+    0.714,
+    0.5
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine niedrigpolygonale Zugbrücke mit Holzdeck, vier Pfosten und Steinstützen, aber die Ketten verlaufen nicht als durchhängende Bögen und die Steinbasis ist durchgehend statt vier einzelner Eckblöcke.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine niedrigpolygonale Zugbrücke mit Holzdeck, vier Pfosten und Steinstützen, aber die Ketten verlaufen nicht als durchhängende Bögen und die Steinbasis ist durchgehend statt vier einzelner Eckblöcke.",
+      "geometry_problems": [
+        "Eisenketten: Modellieren Sie die Ketten zwischen den Pfosten als durchhängende Bögen statt als vertikale oder maschenartige Strukturen.",
+        "Steinblöcke: Ersetzen Sie die durchgehende steinerne Unterkonstruktion durch vier separate facettierte Steinblöcke unter den vier Deck-Ecken.",
+        "Unterstreben: Fügen Sie horizontale Holz-Unterstreben unter dem Deck zwischen den Eckpfosten hinzu.",
+        "Kettenrollen: Fügen Sie an den Pfostenköpfen Kettenrollen hinzu, über die die Ketten laufen, wie in der Referenz gezeigt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine stilisierte Fantasy-Hängebrücke mit hohen Türmen und gebogenem Deck statt der flachen niedrigen Zugbrücke mit vier Steinblöcken aus der Referenz.",
+      "geometry_problems": [
+        "Eckpfosten: Zu hoch und mit spitzen Zinnen versehen; Höhe auf ca. 2x Plattformdicke über dem Deck reduzieren und Zinnen entfernen.",
+        "Brückendeck: Gebogen/gekrümmt statt flach rechteckig; in eine flache rechteckige Platte umformen.",
+        "Steinblöcke: Fehlen als separate facettierte graue Blöcke unter den Deck-Ecken; unter jede der vier Ecken einen grauen Steinblock hinzufügen.",
+        "Ketten: Haben zusätzliche vertikale Stützen und zentrale Rollen; auf einfache durchhängende Bogen zwischen den Pfosten vereinfachen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Holztor mit überbrückendem Kettenbogen und Keilstützen statt einer flachen Zugbrücke mit seitlichen Ketten und Eckgewichten.",
+      "geometry_problems": [
+        "Ketten: Ersetzen Sie den aktuellen Kettenbogen über der Brücke durch zwei durchhängende Kettenbögen zwischen den vorderen und hinteren Eckpfosten, mit einem Durchhang von ca. 0.3 m zur Mitte hin.",
+        "Geländerbalken: Fügen Sie horizontale Holzquader zwischen den Eckpfosten vorne und seitlich als Geländer ein, ca. 0.4 m über dem Deck und 0.1 m dick.",
+        "Steinblöcke: Ersetzen Sie die großen Keilstützen unter den Ecken durch 4 separate facettierte Steinblöcke unter den Deck-Ecken, je ca. 0.5 x 0.5 x 0.5 m.",
+        "Brückendeck: Fügen Sie eine flache Holzplattform als Deck zwischen den Pfosten hinzu, ca. 0.2 m dick, bündig mit den Pfostenoberkanten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zu hoch aufragendes, schmales Holzgestell mit Ketten und gestuften Steinblöcken, das nur entfernt an die niedrige, breite Zugbrücke der Referenz erinnert.",
+      "geometry_problems": [
+        "Eckpfosten um ca. 1.2 m verkürzen, sodass sie nur ca. 2x Plattformdicke über dem Deck ragen (Referenz: niedrige Plattform mit kurzen Aufständern).",
+        "4 Steinblöcke durch keilförmige Stützen ersetzen, die direkt unter den Deck-Ecken sitzen; aktuelle gestufte Sockel entfernen.",
+        "Brückendeck in der Tiefe auf 3.0 m verbreitern, um Breite:Tiefe ca. 1:1 zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine überdimensionale Brücke mit massiven turmartigen Eckpfeilern und Netzgeländer statt der schmalen stilisierten Zugbrücke mit separaten Steinblöcken.",
+      "geometry_problems": [
+        "Eckpfosten: Auf schmale Quader (ca. 0,3 m x 0,3 m) reduzieren, die nur ca. 1,0 m über das 0,5 m dicke Deck ragen, statt der aktuellen turmartigen massiven Pfeiler.",
+        "Steinblöcke: 4 separate facettierte graue Prismen (je ca. 0,6 m x 0,6 m x 0,6 m) unter den vier Deck-Ecken als getrennte Stützen platzieren, statt der durchgehenden massiven Basis.",
+        "Geländer: Das diagonale Kreuzstreben-Geflecht entfernen und durch einfache horizontale Holzquader zwischen den Pfosten ersetzen (vorne und seitlich).",
+        "Gesamtmaß: Das Modell auf Zielgröße 4,0 m Breite x 3,0 m Tiefe x 0,5 m Deckhöhe skalieren, wobei die Eckpfosten ca. 1,0 m darüber ragen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1129776,
+    "model.fbx": 1844396
+  }
+}
