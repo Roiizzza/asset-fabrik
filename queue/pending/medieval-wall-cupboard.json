@@ -1,0 +1,41 @@
+{
+  "id": "medieval-wall-cupboard",
+  "name": "Medieval Wall Cupboard",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein wandmontierter Eichenschrank mit zwei Flügeltüren, drei Einlegeböden und beschlagenen Eisenbändern. Robust, funktional und typisch für Handwerksstätten oder Vorratskammern.",
+  "tags": [
+    "furniture",
+    "storage",
+    "wall-mounted",
+    "medieval",
+    "woodwork"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.35,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b6b4a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood planks texture, visible grain, knots, medium brown, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron texture, hammered surface, slight rust spots"
+    }
+  ],
+  "image_prompt": "Medieval low-poly wooden wall cupboard, two doors, iron strap hinges, latch handle, three visible shelves, rustic oak wood, dark iron hardware, concept art, isolated on neutral grey background",
+  "trellis_prompt": "medieval wooden wall cupboard with iron hinges and latch",
+  "build_notes": "Main carcass is a large hollow box (open back). Two door boxes attach via four cylinder hinge pins (two per door). Three horizontal shelf boxes sit inside. Vertical iron straps (thin boxes) run along door edges. A box latch mechanism with a cylinder handle sits center. Two cylinder wall-mount brackets protrude from back top corners.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}

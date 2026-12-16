@@ -1,0 +1,48 @@
+{
+  "id": "deployable-shield-generator",
+  "name": "Deployable Shield Generator",
+  "category": "sci-fi",
+  "style": "post-apocalyptic",
+  "description": "Ein tragbarer, schwerer Energieschild-Projektor auf stabilem Dreibein-Gestell, zusammengeschweißt aus Schrottmetall und funktionsfähiger High-Tech-Kerntechnik. Die seitlichen Emittoren klappen zum Transport ein.",
+  "tags": [
+    "sci-fi",
+    "defense",
+    "deployable",
+    "wasteland",
+    "hard-surface"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#4a3b35",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted corroded steel metal texture, scratches, pitting, orange brown rust streaks, top-down view"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy field texture, cyan electric arcs, hexagonal grid pattern, emissive"
+    },
+    {
+      "name": "cable_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber cable texture, ribbed surface, weathered"
+    }
+  ],
+  "image_prompt": "Low-poly post-apocalyptic deployable energy shield generator, rusted metal frame, tripod base, glowing cyan emitters, heavy cables, concept art, isolated on neutral grey background",
+  "trellis_prompt": "rusty post-apocalyptic deployable energy shield generator with glowing emitte",
+  "build_notes": "The base is a flat box with three angled cylinder legs attached at the corners. A tall central cylinder forms the reactor core. Four rectangular emitter housings (boxes) are hinged to the core sides with thin cylinder axles. Conical antenna tops sit on the core. Thick torus cables run from core to emitters. Small box control panels and cylinder status lights detail the core.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}

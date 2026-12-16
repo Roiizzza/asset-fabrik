@@ -1,0 +1,49 @@
+{
+  "id": "pastel-tea-trolley",
+  "name": "Pastel Tea Trolley",
+  "category": "vehicles",
+  "style": "cute pastel",
+  "description": "Ein zweistöckiges Teewägelchen auf vier Rädern mit gewölbtem Schiebegriff. Oben eine Teekanne, zwei Tassen und ein Zuckerdöschen unter einer Glasglocke, unten ein Kuchenbrett.",
+  "tags": [
+    "vehicle",
+    "cart",
+    "tea",
+    "kitchen",
+    "cute",
+    "pastel"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.7,
+    0.45,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "pastel_mint_wood",
+      "color": "#a8e6cf",
+      "roughness": 0.65,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel mint green painted wood texture, smooth matte finish"
+    },
+    {
+      "name": "white_porcelain",
+      "color": "#ffffff",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white glazed porcelain texture, shiny smooth"
+    },
+    {
+      "name": "brass_wheel",
+      "color": "#cd953b",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable polished brass metal texture"
+    }
+  ],
+  "image_prompt": "Cute pastel low-poly tea trolley cart, two shelves, four spoked wheels, curved push handle, porcelain teapot cups sugar bowl under glass dome, cake on bottom shelf, mint green pink yellow colors, concept art, isolated on neutral grey background",
+  "trellis_prompt": "cute pastel tea trolley with porcelain teapot cups pastel painted wood",
+  "build_notes": "Chassis is a long box. Four wheels: each a thin cylinder axle + torus tire + 6 thin box spokes. Vertical corner posts (cylinders) connect chassis to top shelf box. Curved handle: two vertical cylinders + one bent top cylinder (approximated by 3 boxes). Top shelf holds: teapot (box body + cylinder spout + cone lid + torus handle), two cups (cylinders + torus handles), sugar bowl (cylinder + box lid). Glass dome: flattened sphere (transparent). Bottom shelf: flat box cake.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}

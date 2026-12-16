@@ -1,0 +1,48 @@
+{
+  "id": "medieval-feast-platter",
+  "name": "Medieval Feast Platter",
+  "category": "food",
+  "style": "medieval",
+  "description": "Ein großes hölzernes Servierbrett mit einem ganzen gebratenen Spanferkel, Apfel im Maul, garniert mit Kräuterzweigen und Beeren. Ein Carving-Messer liegt bereit.",
+  "tags": [
+    "food",
+    "feast",
+    "roast",
+    "medieval",
+    "tableware"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.65,
+    0.45,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "oak_platter",
+      "color": "#7a5c3a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough cut oak wood board texture, visible grain, knife marks"
+    },
+    {
+      "name": "roast_meat",
+      "color": "#8b3e2f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable roasted pork skin texture, crispy brown crust, fat rendering"
+    },
+    {
+      "name": "garnish_green",
+      "color": "#4a7c2e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fresh herb leaves texture, rosemary thyme, green"
+    }
+  ],
+  "image_prompt": "Medieval low-poly feast platter, wooden board, whole roast suckling pig with apple in mouth, herb garnish sprigs, berries, carving knife with wooden handle, rustic hearty atmosphere, concept art, isolated on neutral grey background",
+  "trellis_prompt": "medieval feast platter with roast boar apple garnish wooden plate",
+  "build_notes": "Base is a flat cylinder (platter) with torus rim. Pig body: large horizontal capsule (cylinder + 2 spheres). Head: box tapering to snout. Four legs: vertical cylinders with box hooves. Apple: sphere on cylinder stem inserted in mouth. Garnish: 4-5 thin cone sprigs (rosemary) and small sphere clusters (berries) scattered. Knife: long thin box blade + box handle + cylinder rivets.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}

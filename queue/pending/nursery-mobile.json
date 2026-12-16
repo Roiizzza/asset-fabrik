@@ -1,0 +1,48 @@
+{
+  "id": "nursery-mobile",
+  "name": "Nursery Mobile",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein leichtes Holz-Mobile fürs Kinderzimmer mit wolkenförmigem Ring und fünf gehängten Formen: Stern, Mond, Wolke, Regentropfen und Herz. Alles in sanften Pastellfarben.",
+  "tags": [
+    "decoration",
+    "nursery",
+    "hanging",
+    "pastel",
+    "cute"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.45,
+    0.45,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#e8d5c4",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light painted wood texture, subtle grain, matte finish, pale beige"
+    },
+    {
+      "name": "pastel_pink",
+      "color": "#f8b8c8",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel pink plastic texture, smooth"
+    },
+    {
+      "name": "pastel_blue",
+      "color": "#a8d0e6",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel blue plastic texture, smooth"
+    }
+  ],
+  "image_prompt": "Cute pastel low-poly nursery mobile, wooden cloud-shaped ring, hanging star moon cloud drop heart shapes, soft pink blue yellow mint colors, thin strings, concept art, isolated on neutral grey background",
+  "trellis_prompt": "cute pastel nursery mobile with cloud star moon shapes wooden ring",
+  "build_notes": "A large flat torus forms the main cloud-shaped ring. Five distinct shapes hang below: a star (two intersecting flat boxes), a crescent moon (curved box/booleans), a cloud (cluster of 3 spheres), a teardrop (cone + sphere), and a heart (two boxes + triangle). Thin long cylinders represent strings connecting shapes to ring. A small cylinder hook tops the ring.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}

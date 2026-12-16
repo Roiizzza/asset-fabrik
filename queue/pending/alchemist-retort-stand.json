@@ -1,0 +1,48 @@
+{
+  "id": "alchemist-retort-stand",
+  "name": "Alchemist Retort Stand",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Ein verstellbarer Laborständer aus dunklem Holz und Messing, der drei Glasretorten über einem kleinen Brenner hält. Feine Justierschrauben und verzierte Klemmen zeugen von handwerklicher Kunst.",
+  "tags": [
+    "props",
+    "alchemy",
+    "laboratory",
+    "fantasy",
+    "hand-painted"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.4,
+    0.4,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#3d2b1f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark stained walnut wood texture, fine grain, polished"
+    },
+    {
+      "name": "brass_metal",
+      "color": "#c8a951",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished brass metal texture, warm golden reflection, subtle scratches"
+    },
+    {
+      "name": "glass_flask",
+      "color": "#c0e0ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, subtle refraction, thin walls"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy low-poly alchemist retort stand, dark wood base, brass vertical rod, adjustable clamp arms, three glass flasks spherical bottom long neck, small brass burner, concept art, isolated on neutral grey background",
+  "trellis_prompt": "hand-painted fantasy alchemist retort stand with glass flasks metal clamps",
+  "build_notes": "A flat box base plate supports a central vertical cylinder rod. Three horizontal arm assemblies (box + cylinder clamp + cylinder thumbscrew) attach at different heights via box brackets. Three flasks: each a sphere bottom + cylinder neck + cone tip. A small box burner with cylinder fuel tank and cone nozzle sits centered under the lowest flask. Decorative brass spheres cap the rod top and arm ends.",
+  "created": "2026-12-16T11:24:34Z",
+  "attempts": 0
+}
