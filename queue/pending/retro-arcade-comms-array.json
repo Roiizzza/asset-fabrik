@@ -43,5 +43,6 @@
   "trellis_prompt": "retro arcade satellite comms array white plastic grey metal glowing cyan",
   "build_notes": "Base is a large box. Central mast is a tall cylinder. Dish is a flattened cone or parabola approximation using a scaled cone. Four antenna masts are thin cylinders at 45 degrees. Control module is a box on the mast. Blinking lights are small spheres or boxes on the module. Cable runs are thin cylinders connecting dish to module. Mounting brackets are small boxes at base corners.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

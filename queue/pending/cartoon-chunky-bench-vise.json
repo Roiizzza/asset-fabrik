@@ -44,5 +44,6 @@
   "trellis_prompt": "cartoon chunky bench vise cast iron steel wood handle anvil horn",
   "build_notes": "Base is a wide box with mounting lugs (boxes). Fixed jaw is a tall box rising from base. Movable jaw is a matching box. Main screw is a long cylinder with helical groove suggested by texture or thin torus windings. Handle is a T-shape: two boxes crossing. Two guide rods are parallel cylinders connecting base to movable jaw. Anvil horn is a cone on rear of base. Main screw nut is a cylinder inside fixed jaw. Handle ball ends are spheres.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

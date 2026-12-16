@@ -43,6 +43,6 @@
   "trellis_prompt": "medieval leather belt with three pouches and iron buckle",
   "build_notes": "Model a long flat box for the belt strap (1.2x0.1x0.02m). Add a cylindrical buckle at center (radius 0.03m, height 0.02m). Create three pouch boxes (0.15x0.1x0.15m) spaced evenly along belt. Top each pouch with a conical flap (base radius 0.075m, height 0.05m). Add thin torus loops at pouch tops for strap attachment. Place small cylindrical rivets on belt and pouch corners. Finish with a stitched line texture along belt edges.",
   "created": "2026-12-16T04:29:05Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

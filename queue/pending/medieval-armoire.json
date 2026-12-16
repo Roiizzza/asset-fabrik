@@ -37,5 +37,6 @@
   "trellis_prompt": "medieval wooden armoire wardrobe iron hinges lock dark oak",
   "build_notes": "Main carcass is a large hollow box. Two door panels are boxes inset into the front. Hinges are flattened cylinders on door edges. Handles are tori on doors. Lock plate is a box with a keyhole cylinder. Top crown is a series of stacked boxes forming a cornice. Base feet are four cones or carved boxes. Internal shelves are thin boxes. Back panel is a thin box.",
   "created": "2026-12-16T04:37:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
