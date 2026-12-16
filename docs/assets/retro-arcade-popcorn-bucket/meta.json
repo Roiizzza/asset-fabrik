@@ -1,0 +1,189 @@
+{
+  "id": "retro-arcade-popcorn-bucket",
+  "name": "Retro Arcade Popcorn Bucket",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "Ein klassischer rot-weiß gestreifter Popcorn-Eimer im Arcade-Look, gefüllt mit stilisierten Popcorn-Stücken und einem Tragegriff.",
+  "tags": [
+    "snack",
+    "cinema",
+    "arcade",
+    "popcorn",
+    "container"
+  ],
+  "size_m": [
+    0.25,
+    0.25,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "striped_paper",
+      "color": "#E63946",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red and white vertical stripe pattern, matte paper texture, slight wear, top-down"
+    },
+    {
+      "name": "popcorn_yellow",
+      "color": "#F5E6A3",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable popcorn surface, irregular yellow-white bumps, matte, top-down"
+    },
+    {
+      "name": "metal_handle",
+      "color": "#B0B0B0",
+      "roughness": 0.4,
+      "metallic": 0.8
+    }
+  ],
+  "created": "2026-12-16T14:56:19Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8395,
+  "dims": [
+    0.363,
+    0.363,
+    0.35
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein leerer rot-weiß gestreifter Eimer mit Henkel, dem das Popcorn fehlt und dessen Proportionen zu kurz und breit sind.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer Eimer mit roten Farbflecken und horizontalen Riefen, ohne Popcorn und ohne saubere rot-weiße Streifen.",
+      "geometry_problems": [
+        "Popcorn fehlt komplett; füge einen kegelförmigen Haufen aus niedrig-polygonen Popcorn-Körnern über dem Eimerrand hinzu (ca. 0.10 m über dem Rand).",
+        "Streifen verlaufen nicht vertikal; ersetze die horizontale Riefenstruktur durch klare vertikale rot-weiße Streifen am Eimerkörper.",
+        "Weißer Flansch am oberen Rand fehlt oder ist nicht ausgeprägt; forme einen flachen weißen Rand am Eimeroberrand."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rot-weiß gestreifter Eimer mit seitlichem Metallhenkel und Ösen, dem jedoch das überquellende Popcorn oben fehlt, sodass er wie ein leerer Eimer wirkt.",
+      "geometry_problems": [
+        "Popcorn fehlt komplett: Füge oben am Eimerrand einen kegelförmigen Haufen aus niedrig-polygonen, hellgelben Popcorn-Körnern hinzu, der über den Rand ragt (ca. 0.05 m über dem Eimerrand).",
+        "Eimerkörper zu stämmig: Passe die Proportionen an, sodass das Breite:Höhe-Verhältnis näher an 1:1.5 der Referenz kommt (aktuell eher 1:1.2), indem du die Höhe erhöhst oder die Breite verringerst."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein leerer rot-weiß gestreifter Eimer mit Henkel, dem das Popcorn fehlt und dessen Proportionen zu kurz und breit sind.",
+      "geometry_problems": [
+        "Popcorn: Oben auf dem Eimer einen kegelförmigen Haufen aus niedrig-polygonen Popcorn-Körnern hinzufügen, der ca. 0.15 m über den Rand ragt.",
+        "Eimerkörper: Den Kegelstumpf höher und schlanker machen, auf Zielgröße 0.25 m Breite x 0.35 m Höhe bringen.",
+        "Henkel: Zwei kleine Metallösen an den Seiten des Eimerkörpers hinzufügen, an denen der Henkel befestigt ist.",
+        "Rand: Den oberen weißen Flansch flacher und gleichmäßiger gestalten, aktuell zu dick und unregelmäßig."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein leerer rot-weiß gestreifter Kegelstumpf-Eimer ohne Popcorn-Haufen und ohne Metallhenkel.",
+      "geometry_problems": [
+        "Popcorn-Haufen fehlt komplett; füge oben auf dem Eimer einen kegelförmigen Haufen aus niedrig-polygonalen Popcorn-Körnern hinzu, der über den Rand ragt (ca. 0.08 m über dem Eimerrand).",
+        "Henkel fehlt komplett; füge einen U-förmigen Metallbügel seitlich am Eimerkörper an, der über den oberen Rand ragt (ca. 0.05 m über den Rand).",
+        "Ösen fehlen; füge kleine Metallbefestigungsringe an den beiden seitlichen Henkelansatzpunkten am Eimerkörper hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein rot-weiß gestreifter Behälter mit geschlossener Kuppel und Kugel oben statt eines offenen Popcorn-Eimers mit überquellendem Popcorn.",
+      "geometry_problems": [
+        "Popcorn-Haufen fehlt komplett; ersetze die geschlossene Kuppel mit Kugel oben durch einen niedrig-poly Popcorn-Haufen, der kegelförmig über den offenen Eimerrand ragt.",
+        "Eimerrand fehlt; öffne die Oberseite und füge einen flachen weißen Flansch als Rand hinzu.",
+        "Eimer ist zu hoch und zu schmal; reduziere Höhe auf ca. 0.35 m und erhöhe Breite auf ca. 0.25 m (Breite:Höhe ca. 1:1.5)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1108036,
+    "model.fbx": 1761356
+  }
+}

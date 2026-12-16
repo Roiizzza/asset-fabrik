@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:55:51Z",
-  "pending": 14,
+  "updated": "2026-12-16T14:56:45Z",
+  "pending": 13,
   "failed": 74,
-  "today": 108,
+  "today": 109,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 108,
-    "trixie": 108,
-    "vera": 479,
-    "ida": 14
+    "flo": 109,
+    "trixie": 109,
+    "vera": 484,
+    "ida": 13
   },
-  "total": 138,
+  "total": 139,
   "recent": [
+    {
+      "id": "retro-arcade-popcorn-bucket",
+      "name": "Retro Arcade Popcorn Bucket",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T14:56:19Z"
+    },
     {
       "id": "sci-fi-radar-dish",
       "name": "Sci-Fi Radar Dish",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T11:07:33Z"
-    },
-    {
-      "id": "medieval-portcullis-gate",
-      "name": "Medieval Portcullis Gate",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T11:01:56Z"
     }
   ]
 }
