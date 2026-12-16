@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T20:13:35Z",
-  "pending": 28,
-  "failed": 100,
-  "today": 143,
+  "updated": "2026-12-16T20:21:37Z",
+  "pending": 34,
+  "failed": 102,
+  "today": 144,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 143,
-    "trixie": 143,
-    "vera": 646,
-    "ida": 28
+    "flo": 144,
+    "trixie": 144,
+    "vera": 651,
+    "ida": 34
   },
   "themes": [
     {
@@ -20,18 +20,25 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 38,
-      "pending": 8
+      "pending": 10
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 22,
-      "pending": 3
+      "assets": 23,
+      "pending": 4
     }
   ],
-  "total": 173,
+  "total": 174,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-airlock-frame",
+      "name": "Sci-Fi Hard Surface Airlock Frame",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T20:20:00Z"
+    },
     {
       "id": "medieval-pillory-stocks",
       "name": "Medieval Pillory Stocks",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T19:23:17Z"
-    },
-    {
-      "id": "drone-recharge-dock",
-      "name": "Drone Recharge Dock",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:12:45Z"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T20:13:35Z",
-  "count": 173,
+  "generated": "2026-12-16T20:21:37Z",
+  "count": 174,
   "categories": {
     "props": 17,
     "tools": 17,
     "containers": 17,
+    "architecture": 16,
     "decoration": 15,
     "vehicles": 15,
-    "architecture": 15,
     "characters-accessories": 14,
     "furniture": 13,
     "nature": 13,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-airlock-frame",
+      "name": "Sci-Fi Hard Surface Airlock Frame",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein modulares Luftschleusen-Rahmenmodul mit seitlichen Kolbenführungen, versiegelten Paneelen und umlaufenden Statusleuchten. Passend für Korridore und Hangar-Einheiten.",
+      "tags": [
+        "airlock",
+        "modular",
+        "doorframe",
+        "corridor",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.998,
+        1.785,
+        3.0
+      ],
+      "created": "2026-12-16T20:20:00Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "emissive_strip"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-airlock-frame/model.glb",
+        "preview": "assets/sci-fi-hard-surface-airlock-frame/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-airlock-frame/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-airlock-frame/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138012,
+        "model.fbx": 1860380
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, zu tiefer Sci-Fi-Rahmen mit goldener Einfassung und cyanem Leuchtzentrum, der die flache Proportionen und die schmalen Kantenleuchten der Referenz nicht wiedergibt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-pillory-stocks",
       "name": "Medieval Pillory Stocks",

@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-hard-surface-airlock-frame",
+  "name": "Sci-Fi Hard Surface Airlock Frame",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein modulares Luftschleusen-Rahmenmodul mit seitlichen Kolbenführungen, versiegelten Paneelen und umlaufenden Statusleuchten. Passend für Korridore und Hangar-Einheiten.",
+  "tags": [
+    "airlock",
+    "modular",
+    "doorframe",
+    "corridor",
+    "hard-surface"
+  ],
+  "size_m": [
+    2.5,
+    0.6,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#70787f",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable sci-fi hull metal texture, subtle hexagonal panel lines, brushed steel finish, cool dark grey, top-down orthographic"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#c4a466",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold titanium alloy trim texture, sharp beveled edges, highly reflective, top-down orthographic"
+    },
+    {
+      "name": "emissive_strip",
+      "color": "#8be3f0",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable neon cyan glow strip texture, sharp rectangular shape, intense bloom, alpha mask for strips, top-down orthographic"
+    }
+  ],
+  "created": "2026-12-16T20:20:00Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9327,
+  "dims": [
+    2.998,
+    1.785,
+    3.0
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klobiger, zu tiefer Sci-Fi-Rahmen mit goldener Einfassung und cyanem Leuchtzentrum, der die flache Proportionen und die schmalen Kantenleuchten der Referenz nicht wiedergibt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, zu tiefer Sci-Fi-Rahmen mit goldener Einfassung und cyanem Leuchtzentrum, der die flache Proportionen und die schmalen Kantenleuchten der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Außenrahmen: Gesamttiefe des Rahmens von ca. 1,0 m auf 0,6 m reduzieren, um das flache Profil der Referenz zu erreichen.",
+        "Innenkanten: Schmale cyan Leuchtstreifen an den vier inneren Kanten (oben, unten, links, rechts) hinzufügen statt des großen zentralen Leuchtfelds.",
+        "Seitenwand links: Vertikale Fuge und kleine runde Befestigungsdetails an der sichtbaren Seitenwand hinzufügen.",
+        "Ecktrim: Goldene Akzente als überlappende Streifen an den vier äußeren Ecken platzieren, statt als durchgehende Innenfassung um die Öffnung."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein rundes, ovales Sci-Fi-Portal mit schwarzem und goldenem Ring statt eines rechteckigen Luftschleusenrahmens.",
+      "geometry_problems": [
+        "Wandle die Grundgeometrie von einem runden/ovalen Ring in einen rechteckigen Luftschleusenrahmen um (ca. 2.5 m breit, 3.0 m hoch, 0.6 m tief).",
+        "Erstelle einen rechteckigen Außenrahmen mit umlaufender Tiefe und abgeschrägten Ecken statt der aktuellen runden Form.",
+        "Füge einen eingesunkenen rechteckigen Innenrahmen mittig in die Öffnung ein.",
+        "Setze goldene Ecktrim-Streifen an den vier äußeren Ecken, Befestigungsschrauben und kleine Füße an der Unterseite hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell zeigt ein rundes Sci-Fi-Tor mit goldener Umrandung und cyanem Zentrum statt des geforderten rechteckigen Luftschleusen-Rahmens.",
+      "geometry_problems": [
+        "Außenrahmen: Aktuell rund, muss rechteckig mit ca. 2.5 m Breite, 3.0 m Höhe und 0.6 m Tiefe sowie abgeschrägten Ecken umgebaut werden.",
+        "Innenrahmen: Aktuell rund, muss als eingesenktes Rechteck mittig im Außenrahmen platziert werden.",
+        "Seitenwand links: Fehlende seitliche Führung mit vertikaler Fuge und kleinen Kreisen in 0.6 m Tiefe hinzufügen.",
+        "Füße: Kleine dunkle Pads an der Unterseite des Rahmens hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein rundes, portalartiges Sci-Fi-Fenster statt eines rechteckigen Luftschleusen-Rahmens.",
+      "geometry_problems": [
+        "Außenrahmen: Von rund auf rechteckig ändern, umschließt die Öffnung mit vier geraden Seiten, Ecken abgeschrägt, ca. 2,5 m breit x 3,0 m hoch.",
+        "Innenrahmen: Eingesenktes Rechteck mittig im Außenrahmen platzieren, aktuell fehlt oder ist rund.",
+        "Ecktrim: Vier goldene Streifen an den äußeren Ecken hinzufügen, aktuell durchlaufender goldener Ring.",
+        "Leuchtstreifen: Cyan-Streifen an den inneren Kanten (oben, unten, links, rechts) anbringen, aktuell zentrale Glühfläche."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein runder, flacher Tisch oder Deckel statt eines rechteckigen Sci-Fi Luftschleusen-Rahmens.",
+      "geometry_problems": [
+        "Gesamte Form: Von runder Platte zu rechteckigem Rahmen ändern, ca. 2.5m breit x 3.0m hoch x 0.6m tief.",
+        "Öffnung: Hohles Zentrum einfügen, Innenrahmen mittig und eingesenkt platzieren.",
+        "Seitenwände: 3D-Tiefe an allen vier Rahmenseiten hinzufügen, nicht flach bleiben.",
+        "Ecktrim: Goldene Streifen an den vier äußeren Ecken hinzufügen, überlappend die Rahmenkanten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1138012,
+    "model.fbx": 1860380
+  }
+}
