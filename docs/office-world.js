@@ -77,7 +77,7 @@ export function initWorld(c) {
   }
 
   function buildSlots() {
-    clearSlots(); if (!catalog) return; const list = (catalog.assets || []).slice().sort((p, q) => (p.created < q.created ? -1 : 1));
+    clearSlots(); if (!catalog) return; const list = (catalog.assets || []).slice().sort((p, q) => String(p.theme || "~").localeCompare(String(q.theme || "~")) || p.category.localeCompare(q.category) || p.name.localeCompare(q.name));   // Lagerist-Ordnung: Paket > Kategorie > Name
     // Lager
     const COLSL = 6, SX = 3.6, SZ = 3.9, n = list.length, rowsL = Math.max(1, Math.ceil(n / COLSL));
     const LX = GX * 2 + 8, LZ = -6, W = COLSL * SX + 3, D = rowsL * SZ + 4;
@@ -87,6 +87,12 @@ export function initWorld(c) {
     g.add(box(W, 3.6, 0.3, wallM, LX + W / 2, 1.8, LZ + 0.15), box(0.3, 3.6, D, wallM, LX + W - 0.15, 1.8, LZ + D / 2));
     addCol(LX + W / 2, LZ + 0.15, W, 0.3, colsWorld); addCol(LX + W - 0.15, LZ + D / 2, 0.3, D, colsWorld);
     const sign = sprite(6.2, 1.3, canvasTex(640, 134, (gg, WW, HH) => { rr(gg, 4, 4, WW - 8, HH - 8, 24); gg.fillStyle = "#e2e8f0"; gg.fill(); gg.fillStyle = "#1e293b"; gg.font = "800 64px system-ui"; gg.textAlign = "center"; gg.fillText(`Lager · ${n} Modelle`, WW / 2, 90); }).t); sign.position.set(LX + 4.5, 3.2, LZ + 0.6); g.add(sign);
+    // Lagerist "Lotte" am Eingang des Lagers
+    const lot = makeBot({ color: 0xf59e0b }); lot.position.set(LX + W - 2.5, 0, LZ + 1.4); lot.rotation.y = 0.5; lot.scale.setScalar(0.95); g.add(lot);
+    const lcv = canvasTex(512, 224, (gg, WW, HH) => { rr(gg, 6, 6, WW - 12, HH - 40, 28); gg.fillStyle = "#fff"; gg.fill(); gg.fillStyle = "#1e293b"; gg.textAlign = "center"; gg.font = "700 40px system-ui"; gg.fillText("Alles sortiert:", WW / 2, 70); gg.font = "800 46px system-ui"; gg.fillText(`${n} Modelle im Regal`, WW / 2, 130); });
+    const lb = sprite(3.1, 1.36, lcv.t); lb.position.set(LX + W - 2.5, 4.0, LZ + 1.4); g.add(lb);
+    const ln = sprite(2.6, 0.7, canvasTex(512, 138, (gg, WW, HH) => { rr(gg, 4, 4, WW - 8, HH - 8, 22); gg.fillStyle = "#e2e8f0"; gg.fill(); gg.fillStyle = "#1e293b"; gg.textAlign = "center"; gg.font = "800 54px system-ui"; gg.fillText("Lotte", WW / 2, 62); gg.font = "600 32px system-ui"; gg.fillStyle = "#64748b"; gg.fillText("Lagerist · Inventar", WW / 2, 112); }).t); ln.position.set(LX + W - 2.5, 0.55, LZ + 2.0); g.add(ln);
+    addCol(LX + W - 2.5, LZ + 1.4, 1.2, 1.2, colsWorld);
     list.forEach((a, i) => {
       const col = i % COLSL, row = Math.floor(i / COLSL), x = LX + 2.4 + col * SX, z = LZ + 3.2 + row * SZ;
       g.add(box(1.5, 0.55, 1.5, M(0x6b4c32), x, 0.275, z)); addCol(x, z, 1.5, 1.5, colsWorld);

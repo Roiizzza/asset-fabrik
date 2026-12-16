@@ -81,6 +81,11 @@ def main() -> None:
                 write_json(f, s)
     cat = rebuild_catalog()
     try:
+        import lagerist
+        lagerist.run()
+    except Exception as e:  # noqa: BLE001
+        print(f"Lagerist-Fehler: {e}")
+    try:
         from status import build as build_status
         write_json(DOCS / "status.json", build_status())
     except Exception as e:  # noqa: BLE001

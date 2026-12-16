@@ -1,0 +1,6440 @@
+{
+  "generated": "2026-12-16T21:55:30Z",
+  "count": 186,
+  "usable": 27,
+  "triangles": 1629865,
+  "by_pack": {
+    "Allrounder": {
+      "count": 118,
+      "categories": {
+        "characters-accessories": 14,
+        "food": 14,
+        "vehicles": 14,
+        "containers": 11,
+        "furniture": 11,
+        "nature": 11,
+        "props": 10,
+        "decoration": 9,
+        "weapons": 9,
+        "tools": 8,
+        "architecture": 6,
+        "sci-fi": 1
+      }
+    },
+    "Mittelalter-Fantasy": {
+      "count": 43,
+      "categories": {
+        "architecture": 7,
+        "props": 7,
+        "tools": 7,
+        "decoration": 6,
+        "containers": 4,
+        "furniture": 4,
+        "weapons": 4,
+        "nature": 3,
+        "vehicles": 1
+      }
+    },
+    "Sci-Fi": {
+      "count": 25,
+      "categories": {
+        "sci-fi": 11,
+        "architecture": 4,
+        "tools": 3,
+        "containers": 2,
+        "decoration": 2,
+        "props": 1,
+        "vehicles": 1,
+        "weapons": 1
+      }
+    }
+  },
+  "problems": [],
+  "items": [
+    {
+      "id": "cartoon-chunky-watchtower",
+      "name": "Cartoon Chunky Watchtower",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        3.163,
+        3.194,
+        7.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T04:42:40Z",
+      "method": "trellis",
+      "tags": [
+        "architecture",
+        "tower",
+        "defense",
+        "cartoon",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-watchtower/model.glb",
+        "preview": "assets/cartoon-chunky-watchtower/preview.webp",
+        "fbx": "assets/cartoon-chunky-watchtower/model.fbx",
+        "concept": "assets/cartoon-chunky-watchtower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129436,
+        "model.fbx": 1884604
+      }
+    },
+    {
+      "id": "low-poly-stylized-drawbridge",
+      "name": "Low-Poly Stylized Drawbridge",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.622,
+        0.714,
+        0.5
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T01:35:52Z",
+      "method": "trellis",
+      "tags": [
+        "castle",
+        "bridge",
+        "modular",
+        "gate",
+        "mechanism"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-drawbridge/model.glb",
+        "preview": "assets/low-poly-stylized-drawbridge/preview.webp",
+        "fbx": "assets/low-poly-stylized-drawbridge/model.fbx",
+        "concept": "assets/low-poly-stylized-drawbridge/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129776,
+        "model.fbx": 1844396
+      }
+    },
+    {
+      "id": "low-poly-stylized-market-stall",
+      "name": "Low-Poly Stylized Market Stall",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        2.691,
+        1.77,
+        3.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:48:48Z",
+      "method": "trellis",
+      "tags": [
+        "market",
+        "stall",
+        "low-poly",
+        "architecture"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-market-stall/model.glb",
+        "preview": "assets/low-poly-stylized-market-stall/preview.webp",
+        "fbx": "assets/low-poly-stylized-market-stall/model.fbx",
+        "concept": "assets/low-poly-stylized-market-stall/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102000,
+        "model.fbx": 1726972
+      }
+    },
+    {
+      "id": "low-poly-stylized-toll-booth",
+      "name": "Low-Poly Stylized Toll Booth",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        1.505,
+        1.703,
+        3.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T06:13:11Z",
+      "method": "trellis",
+      "tags": [
+        "low-poly",
+        "toll",
+        "booth",
+        "gatehouse",
+        "road"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-toll-booth/model.glb",
+        "preview": "assets/low-poly-stylized-toll-booth/preview.webp",
+        "fbx": "assets/low-poly-stylized-toll-booth/model.fbx",
+        "concept": "assets/low-poly-stylized-toll-booth/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110840,
+        "model.fbx": 1746316
+      }
+    },
+    {
+      "id": "low-poly-stylized-windmill",
+      "name": "Low-Poly Stylized Windmill",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        3.265,
+        5.721,
+        7.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T07:01:16Z",
+      "method": "trellis",
+      "tags": [
+        "windmill",
+        "mill",
+        "building",
+        "low-poly",
+        "rural"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-windmill/model.glb",
+        "preview": "assets/low-poly-stylized-windmill/preview.webp",
+        "fbx": "assets/low-poly-stylized-windmill/model.fbx",
+        "concept": "assets/low-poly-stylized-windmill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147836,
+        "model.fbx": 1906604
+      }
+    },
+    {
+      "id": "pastel-gazebo",
+      "name": "Pastel Gazebo",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        2.612,
+        2.612,
+        3.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T15:42:01Z",
+      "method": "trellis",
+      "tags": [
+        "architecture",
+        "gazebo",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/pastel-gazebo/model.glb",
+        "preview": "assets/pastel-gazebo/preview.webp",
+        "fbx": "assets/pastel-gazebo/model.fbx",
+        "concept": "assets/pastel-gazebo/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1126268,
+        "model.fbx": 1850124
+      }
+    },
+    {
+      "id": "cartoon-chunky-explorer-satchel",
+      "name": "Cartoon Chunky Explorer Satchel",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.318,
+        0.149,
+        0.35
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T02:24:47Z",
+      "method": "trellis",
+      "tags": [
+        "accessory",
+        "satchel",
+        "explorer",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-explorer-satchel/model.glb",
+        "preview": "assets/cartoon-chunky-explorer-satchel/preview.webp",
+        "fbx": "assets/cartoon-chunky-explorer-satchel/model.fbx",
+        "concept": "assets/cartoon-chunky-explorer-satchel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124548,
+        "model.fbx": 1893420
+      }
+    },
+    {
+      "id": "cartoon-chunky-jetpack",
+      "name": "Cartoon Chunky Jetpack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.698,
+        0.586,
+        0.7
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:42:56Z",
+      "method": "trellis",
+      "tags": [
+        "jetpack",
+        "backpack",
+        "flight",
+        "sci-fi",
+        "chunky"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-jetpack/model.glb",
+        "preview": "assets/cartoon-chunky-jetpack/preview.webp",
+        "fbx": "assets/cartoon-chunky-jetpack/model.fbx",
+        "concept": "assets/cartoon-chunky-jetpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1161384,
+        "model.fbx": 2066524
+      }
+    },
+    {
+      "id": "cartoon-chunky-potion-belt",
+      "name": "Cartoon Chunky Potion Belt",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.338,
+        0.252,
+        0.22
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T14:26:43Z",
+      "method": "trellis",
+      "tags": [
+        "belt",
+        "potions",
+        "pouches",
+        "cartoon",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-potion-belt/model.glb",
+        "preview": "assets/cartoon-chunky-potion-belt/preview.webp",
+        "fbx": "assets/cartoon-chunky-potion-belt/model.fbx",
+        "concept": "assets/cartoon-chunky-potion-belt/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1128728,
+        "model.fbx": 1875036
+      }
+    },
+    {
+      "id": "cute-pastel-cat-ear-headband",
+      "name": "Cute Pastel Cat Ear Headband",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.103,
+        0.116,
+        0.15
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-15T21:17:50Z",
+      "method": "trellis",
+      "tags": [
+        "headband",
+        "cat-ears",
+        "accessory",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-cat-ear-headband/model.glb",
+        "preview": "assets/cute-pastel-cat-ear-headband/preview.webp",
+        "fbx": "assets/cute-pastel-cat-ear-headband/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1117168,
+        "model.fbx": 1869628
+      }
+    },
+    {
+      "id": "cute-pastel-messenger-bag",
+      "name": "Cute Pastel Messenger Bag",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.432,
+        0.25,
+        0.28
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:22:51Z",
+      "method": "trellis",
+      "tags": [
+        "bag",
+        "messenger",
+        "accessory",
+        "pastel",
+        "cute"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-messenger-bag/model.glb",
+        "preview": "assets/cute-pastel-messenger-bag/preview.webp",
+        "fbx": "assets/cute-pastel-messenger-bag/model.fbx",
+        "concept": "assets/cute-pastel-messenger-bag/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1116472,
+        "model.fbx": 1806092
+      }
+    },
+    {
+      "id": "cute-pastel-robot-backpack",
+      "name": "Cute Pastel Robot Backpack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 6875,
+      "dims": [
+        0.279,
+        0.335,
+        0.45
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:41:59Z",
+      "method": "trellis",
+      "tags": [
+        "backpack",
+        "robot",
+        "pastel",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-robot-backpack/model.glb",
+        "preview": "assets/cute-pastel-robot-backpack/preview.webp",
+        "fbx": "assets/cute-pastel-robot-backpack/model.fbx",
+        "concept": "assets/cute-pastel-robot-backpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 780628,
+        "model.fbx": 1481116
+      }
+    },
+    {
+      "id": "cute-pastel-royal-crown",
+      "name": "Cute Pastel Royal Crown",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.693,
+        0.695,
+        0.3
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T08:33:28Z",
+      "method": "trellis",
+      "tags": [
+        "crown",
+        "tiara",
+        "royal",
+        "gold",
+        "gemstone",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-royal-crown/model.glb",
+        "preview": "assets/cute-pastel-royal-crown/preview.webp",
+        "fbx": "assets/cute-pastel-royal-crown/model.fbx",
+        "concept": "assets/cute-pastel-royal-crown/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1181168,
+        "model.fbx": 2194524
+      }
+    },
+    {
+      "id": "cute-pastel-steampunk-goggles",
+      "name": "Cute Pastel Steampunk Goggles",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.205,
+        0.231,
+        0.08
+      ],
+      "score": 6,
+      "usable": true,
+      "created": "2026-12-15T23:06:25Z",
+      "method": "trellis",
+      "tags": [
+        "goggles",
+        "steampunk",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-steampunk-goggles/model.glb",
+        "preview": "assets/cute-pastel-steampunk-goggles/preview.webp",
+        "fbx": "assets/cute-pastel-steampunk-goggles/model.fbx",
+        "concept": "assets/cute-pastel-steampunk-goggles/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1157432,
+        "model.fbx": 2068156
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-rune-pendant",
+      "name": "Hand-Painted Fantasy Rune Pendant",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "tris": 5302,
+      "dims": [
+        0.049,
+        0.004,
+        0.08
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:19:55Z",
+      "method": "trellis",
+      "tags": [
+        "fantasy",
+        "accessory",
+        "pendant",
+        "rune"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-rune-pendant/model.glb",
+        "preview": "assets/hand-painted-fantasy-rune-pendant/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-rune-pendant/model.fbx",
+        "concept": "assets/hand-painted-fantasy-rune-pendant/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 636060,
+        "model.fbx": 1659436
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-spellbook",
+      "name": "Hand-Painted Fantasy Spellbook",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.957,
+        1.378,
+        0.3
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T18:20:23Z",
+      "method": "trellis",
+      "tags": [
+        "spellbook",
+        "magic",
+        "fantasy",
+        "book",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-spellbook/model.glb",
+        "preview": "assets/hand-painted-fantasy-spellbook/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-spellbook/model.fbx",
+        "concept": "assets/hand-painted-fantasy-spellbook/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1130324,
+        "model.fbx": 1947868
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-gas-mask",
+      "name": "Post-Apocalyptic Scrap Gas Mask",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        0.17,
+        0.26,
+        0.25
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T07:14:09Z",
+      "method": "trellis",
+      "tags": [
+        "accessory",
+        "gas-mask",
+        "post-apocalyptic"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-gas-mask/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-gas-mask/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-gas-mask/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-gas-mask/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113928,
+        "model.fbx": 1890380
+      }
+    },
+    {
+      "id": "post-apocalyptic-utility-belt",
+      "name": "Post-Apocalyptic Utility Belt",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.295,
+        0.175,
+        0.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-15T15:38:01Z",
+      "method": "trellis",
+      "tags": [
+        "belt",
+        "utility",
+        "post-apocalyptic"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-utility-belt/model.glb",
+        "preview": "assets/post-apocalyptic-utility-belt/preview.webp",
+        "fbx": "assets/post-apocalyptic-utility-belt/model.fbx",
+        "concept": "assets/post-apocalyptic-utility-belt/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1115408,
+        "model.fbx": 1864988
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-headset",
+      "name": "Retro Arcade Pixel Headset",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "tris": 9999,
+      "dims": [
+        0.216,
+        0.088,
+        0.22
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:06:13Z",
+      "method": "trellis",
+      "tags": [
+        "headset",
+        "accessory",
+        "retro",
+        "pixel"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-headset/model.glb",
+        "preview": "assets/retro-arcade-pixel-headset/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-headset/model.fbx",
+        "concept": "assets/retro-arcade-pixel-headset/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094144,
+        "model.fbx": 1686156
+      }
+    },
+    {
+      "id": "wasteland-goggles",
+      "name": "Wasteland Goggles",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.206,
+        0.176,
+        0.06
+      ],
+      "score": 8,
+      "usable": false,
+      "created": "2026-12-16T06:22:57Z",
+      "method": "trellis",
+      "tags": [
+        "goggles",
+        "post-apocalyptic",
+        "scrap",
+        "metal",
+        "leather"
+      ],
+      "files": {
+        "glb": "assets/wasteland-goggles/model.glb",
+        "preview": "assets/wasteland-goggles/preview.webp",
+        "fbx": "assets/wasteland-goggles/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139588,
+        "model.fbx": 1963324
+      }
+    },
+    {
+      "id": "cartoon-chunky-treasure-chest",
+      "name": "Cartoon Chunky Treasure Chest",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cartoon chunky",
+      "tris": 9999,
+      "dims": [
+        0.374,
+        0.505,
+        0.4
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T11:12:59Z",
+      "method": "trellis",
+      "tags": [
+        "treasure-chest",
+        "cartoon",
+        "container",
+        "loot"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-treasure-chest/model.glb",
+        "preview": "assets/cartoon-chunky-treasure-chest/preview.webp",
+        "fbx": "assets/cartoon-chunky-treasure-chest/model.fbx",
+        "concept": "assets/cartoon-chunky-treasure-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127264,
+        "model.fbx": 1821020
+      }
+    },
+    {
+      "id": "cute-pastel-piggy-bank",
+      "name": "Cute Pastel Piggy Bank",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.145,
+        0.195,
+        0.15
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T08:44:42Z",
+      "method": "trellis",
+      "tags": [
+        "piggy-bank",
+        "coin-bank",
+        "savings",
+        "ceramic",
+        "cute"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-piggy-bank/model.glb",
+        "preview": "assets/cute-pastel-piggy-bank/preview.webp",
+        "fbx": "assets/cute-pastel-piggy-bank/model.fbx",
+        "concept": "assets/cute-pastel-piggy-bank/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1072720,
+        "model.fbx": 1530508
+      }
+    },
+    {
+      "id": "cute-pastel-tea-chest",
+      "name": "Cute Pastel Tea Chest",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.258,
+        0.182,
+        0.18
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T01:46:40Z",
+      "method": "trellis",
+      "tags": [
+        "storage",
+        "tea",
+        "cute",
+        "pastel",
+        "domestic"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-tea-chest/model.glb",
+        "preview": "assets/cute-pastel-tea-chest/preview.webp",
+        "fbx": "assets/cute-pastel-tea-chest/model.fbx",
+        "concept": "assets/cute-pastel-tea-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144724,
+        "model.fbx": 1853468
+      }
+    },
+    {
+      "id": "cute-pastel-toolbox",
+      "name": "Cute Pastel Toolbox",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.347,
+        0.224,
+        0.22
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:17:47Z",
+      "method": "trellis",
+      "tags": [
+        "toolbox",
+        "storage",
+        "plastic",
+        "portable",
+        "organizer"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-toolbox/model.glb",
+        "preview": "assets/cute-pastel-toolbox/preview.webp",
+        "fbx": "assets/cute-pastel-toolbox/model.fbx",
+        "concept": "assets/cute-pastel-toolbox/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132800,
+        "model.fbx": 1878636
+      }
+    },
+    {
+      "id": "cute-pastel-treasure-box",
+      "name": "Cute Pastel Treasure Box",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.263,
+        0.244,
+        0.2
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T23:25:45Z",
+      "method": "trellis",
+      "tags": [
+        "treasure",
+        "box",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-treasure-box/model.glb",
+        "preview": "assets/cute-pastel-treasure-box/preview.webp",
+        "fbx": "assets/cute-pastel-treasure-box/model.fbx",
+        "concept": "assets/cute-pastel-treasure-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114504,
+        "model.fbx": 1752636
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-scroll-case",
+      "name": "Hand-Painted Fantasy Scroll Case",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "hand-painted fantasy",
+      "tris": 8777,
+      "dims": [
+        0.467,
+        1.521,
+        0.45
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:23:18Z",
+      "method": "trellis",
+      "tags": [
+        "scroll",
+        "case",
+        "tube",
+        "fantasy",
+        "container"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-scroll-case/model.glb",
+        "preview": "assets/hand-painted-fantasy-scroll-case/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-scroll-case/model.fbx",
+        "concept": "assets/hand-painted-fantasy-scroll-case/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 985148,
+        "model.fbx": 1667916
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      }
+    },
+    {
+      "id": "post-apocalyptic-metal-footlocker",
+      "name": "Post-Apocalyptic Metal Footlocker",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.943,
+        0.632,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:32:51Z",
+      "method": "trellis",
+      "tags": [
+        "postapoc",
+        "storage",
+        "loot",
+        "rusted",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-metal-footlocker/model.glb",
+        "preview": "assets/post-apocalyptic-metal-footlocker/preview.webp",
+        "fbx": "assets/post-apocalyptic-metal-footlocker/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139556,
+        "model.fbx": 2010780
+      }
+    },
+    {
+      "id": "post-apocalyptic-ration-crate",
+      "name": "Post-Apocalyptic Ration Crate",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        0.274,
+        0.168,
+        0.35
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T09:09:23Z",
+      "method": "trellis",
+      "tags": [
+        "post-apocalyptic",
+        "crate",
+        "rations",
+        "rusted",
+        "storage"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-ration-crate/model.glb",
+        "preview": "assets/post-apocalyptic-ration-crate/preview.webp",
+        "fbx": "assets/post-apocalyptic-ration-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138068,
+        "model.fbx": 1895564
+      }
+    },
+    {
+      "id": "rusted-jerrycan",
+      "name": "Rusted Jerrycan",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.373,
+        0.302,
+        0.45
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-15T21:59:24Z",
+      "method": "trellis",
+      "tags": [
+        "wasteland",
+        "fuel",
+        "water",
+        "metal",
+        "rust"
+      ],
+      "files": {
+        "glb": "assets/rusted-jerrycan/model.glb",
+        "preview": "assets/rusted-jerrycan/preview.webp",
+        "fbx": "assets/rusted-jerrycan/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1141612,
+        "model.fbx": 1956028
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-sample-case",
+      "name": "Sci-Fi Hard Surface Sample Case",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.098,
+        0.157,
+        0.18
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:03:12Z",
+      "method": "trellis",
+      "tags": [
+        "case",
+        "sample",
+        "storage",
+        "xenobiology"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sample-case/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sample-case/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-sample-case/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sample-case/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139776,
+        "model.fbx": 1896124
+      }
+    },
+    {
+      "id": "cartoon-chunky-golden-idol",
+      "name": "Cartoon Chunky Golden Idol",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.37,
+        0.388,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T18:37:58Z",
+      "method": "trellis",
+      "tags": [
+        "idol",
+        "statue",
+        "gold",
+        "treasure",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-golden-idol/model.glb",
+        "preview": "assets/cartoon-chunky-golden-idol/preview.webp",
+        "fbx": "assets/cartoon-chunky-golden-idol/model.fbx",
+        "concept": "assets/cartoon-chunky-golden-idol/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139036,
+        "model.fbx": 1904252
+      }
+    },
+    {
+      "id": "cartoon-chunky-wall-clock",
+      "name": "Cartoon Chunky Wall Clock",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cartoon chunky",
+      "tris": 7982,
+      "dims": [
+        10.411,
+        10.409,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T02:39:35Z",
+      "method": "trellis",
+      "tags": [
+        "wall-clock",
+        "clock",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-wall-clock/model.glb",
+        "preview": "assets/cartoon-chunky-wall-clock/preview.webp",
+        "fbx": "assets/cartoon-chunky-wall-clock/model.fbx",
+        "concept": "assets/cartoon-chunky-wall-clock/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 888656,
+        "model.fbx": 1654428
+      }
+    },
+    {
+      "id": "cute-pastel-ceramic-vase",
+      "name": "Cute Pastel Ceramic Vase",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.27,
+        0.267,
+        0.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T07:46:35Z",
+      "method": "trellis",
+      "tags": [
+        "cute",
+        "pastel",
+        "ceramic",
+        "vase",
+        "decoration"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-ceramic-vase/model.glb",
+        "preview": "assets/cute-pastel-ceramic-vase/preview.webp",
+        "fbx": "assets/cute-pastel-ceramic-vase/model.fbx",
+        "concept": "assets/cute-pastel-ceramic-vase/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1076932,
+        "model.fbx": 1677452
+      }
+    },
+    {
+      "id": "cute-pastel-confetti-cannon",
+      "name": "Cute Pastel Confetti Cannon",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        1.375,
+        0.502,
+        0.55
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T15:18:09Z",
+      "method": "trellis",
+      "tags": [
+        "party",
+        "celebration",
+        "prop",
+        "festive"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-confetti-cannon/model.glb",
+        "preview": "assets/cute-pastel-confetti-cannon/preview.webp",
+        "fbx": "assets/cute-pastel-confetti-cannon/model.fbx",
+        "concept": "assets/cute-pastel-confetti-cannon/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125984,
+        "model.fbx": 1801660
+      }
+    },
+    {
+      "id": "cute-pastel-gumball-machine",
+      "name": "Cute Pastel Gumball Machine",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cute pastel",
+      "tris": 8064,
+      "dims": [
+        0.277,
+        0.278,
+        0.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:09:37Z",
+      "method": "trellis",
+      "tags": [
+        "gumball",
+        "machine",
+        "candy",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-gumball-machine/model.glb",
+        "preview": "assets/cute-pastel-gumball-machine/preview.webp",
+        "fbx": "assets/cute-pastel-gumball-machine/model.fbx",
+        "concept": "assets/cute-pastel-gumball-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 922304,
+        "model.fbx": 1786572
+      }
+    },
+    {
+      "id": "glowing-crystal-geode",
+      "name": "Glowing Crystal Geode",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.282,
+        0.284,
+        0.3
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-13T00:56:48Z",
+      "method": "trellis",
+      "tags": [
+        "geode",
+        "crystal",
+        "glow"
+      ],
+      "files": {
+        "glb": "assets/glowing-crystal-geode/model.glb",
+        "preview": "assets/glowing-crystal-geode/preview.webp",
+        "fbx": "assets/glowing-crystal-geode/model.fbx",
+        "concept": "assets/glowing-crystal-geode/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102656,
+        "model.fbx": 1755276
+      }
+    },
+    {
+      "id": "low-poly-stylized-award-pedestal",
+      "name": "Low-Poly Stylized Award Pedestal",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "low-poly stylized",
+      "tris": 7458,
+      "dims": [
+        1.015,
+        1.014,
+        2.5
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:13:19Z",
+      "method": "trellis",
+      "tags": [
+        "low-poly",
+        "pedestal",
+        "award",
+        "decoration"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-award-pedestal/model.glb",
+        "preview": "assets/low-poly-stylized-award-pedestal/preview.webp",
+        "fbx": "assets/low-poly-stylized-award-pedestal/model.fbx",
+        "concept": "assets/low-poly-stylized-award-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 814052,
+        "model.fbx": 1532412
+      }
+    },
+    {
+      "id": "low-poly-stylized-trophy-cup",
+      "name": "Low-Poly Stylized Trophy Cup",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.293,
+        0.19,
+        0.35
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:42:31Z",
+      "method": "trellis",
+      "tags": [
+        "trophy",
+        "cup",
+        "decoration",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-trophy-cup/model.glb",
+        "preview": "assets/low-poly-stylized-trophy-cup/preview.webp",
+        "fbx": "assets/low-poly-stylized-trophy-cup/model.fbx",
+        "concept": "assets/low-poly-stylized-trophy-cup/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1095448,
+        "model.fbx": 1700444
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-wind-chime",
+      "name": "Post-Apocalyptic Scrap Wind Chime",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "tris": 2154,
+      "dims": [
+        0.261,
+        0.051,
+        0.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:23:13Z",
+      "method": "trellis",
+      "tags": [
+        "windchime",
+        "scrap",
+        "decoration",
+        "audio",
+        "hanging"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-wind-chime/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-wind-chime/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-wind-chime/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 339216,
+        "model.fbx": 1146716
+      }
+    },
+    {
+      "id": "cartoon-chunky-burger-stack",
+      "name": "Cartoon Chunky Burger Stack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.307,
+        0.309,
+        0.3
+      ],
+      "score": 6,
+      "usable": true,
+      "created": "2026-12-15T22:53:40Z",
+      "method": "trellis",
+      "tags": [
+        "burger",
+        "cartoon",
+        "food",
+        "stack"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-burger-stack/model.glb",
+        "preview": "assets/cartoon-chunky-burger-stack/preview.webp",
+        "fbx": "assets/cartoon-chunky-burger-stack/model.fbx",
+        "concept": "assets/cartoon-chunky-burger-stack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143600,
+        "model.fbx": 1945148
+      }
+    },
+    {
+      "id": "cartoon-chunky-club-sandwich",
+      "name": "Cartoon Chunky Club Sandwich",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.43,
+        0.429,
+        0.25
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T21:03:05Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "sandwich",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-club-sandwich/model.glb",
+        "preview": "assets/cartoon-chunky-club-sandwich/preview.webp",
+        "fbx": "assets/cartoon-chunky-club-sandwich/model.fbx",
+        "concept": "assets/cartoon-chunky-club-sandwich/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117932,
+        "model.fbx": 1782988
+      }
+    },
+    {
+      "id": "cartoon-chunky-donut-tower",
+      "name": "Cartoon Chunky Donut Tower",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.052,
+        1.053,
+        1.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T07:09:05Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "donut",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-donut-tower/model.glb",
+        "preview": "assets/cartoon-chunky-donut-tower/preview.webp",
+        "fbx": "assets/cartoon-chunky-donut-tower/model.fbx",
+        "concept": "assets/cartoon-chunky-donut-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1151448,
+        "model.fbx": 1999516
+      }
+    },
+    {
+      "id": "cartoon-chunky-ice-cream-sundae",
+      "name": "Cartoon Chunky Ice Cream Sundae",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 8078,
+      "dims": [
+        0.19,
+        0.193,
+        0.35
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T04:31:34Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "dessert",
+        "icecream",
+        "cartoon",
+        "stylized"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-ice-cream-sundae/model.glb",
+        "preview": "assets/cartoon-chunky-ice-cream-sundae/preview.webp",
+        "fbx": "assets/cartoon-chunky-ice-cream-sundae/model.fbx",
+        "concept": "assets/cartoon-chunky-ice-cream-sundae/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 905760,
+        "model.fbx": 1633148
+      }
+    },
+    {
+      "id": "cartoon-chunky-roast-turkey",
+      "name": "Cartoon Chunky Roast Turkey",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.897,
+        0.78,
+        0.35
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T15:01:11Z",
+      "method": "trellis",
+      "tags": [
+        "thanksgiving",
+        "dinner",
+        "meal",
+        "comical"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-roast-turkey/model.glb",
+        "preview": "assets/cartoon-chunky-roast-turkey/preview.webp",
+        "fbx": "assets/cartoon-chunky-roast-turkey/model.fbx",
+        "concept": "assets/cartoon-chunky-roast-turkey/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111024,
+        "model.fbx": 1751260
+      }
+    },
+    {
+      "id": "cute-pastel-pancake-stack",
+      "name": "Cute Pastel Pancake Stack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.382,
+        0.382,
+        0.15
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T10:43:30Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "breakfast",
+        "cute",
+        "pastel",
+        "stack"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-pancake-stack/model.glb",
+        "preview": "assets/cute-pastel-pancake-stack/preview.webp",
+        "fbx": "assets/cute-pastel-pancake-stack/model.fbx",
+        "concept": "assets/cute-pastel-pancake-stack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094216,
+        "model.fbx": 1741836
+      }
+    },
+    {
+      "id": "cute-pastel-pizza-slice",
+      "name": "Cute Pastel Pizza Slice",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 4614,
+      "dims": [
+        0.685,
+        0.88,
+        0.06
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:00:41Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "pizza",
+        "cute",
+        "pastel",
+        "slice",
+        "snack"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-pizza-slice/model.glb",
+        "preview": "assets/cute-pastel-pizza-slice/preview.webp",
+        "fbx": "assets/cute-pastel-pizza-slice/model.fbx",
+        "concept": "assets/cute-pastel-pizza-slice/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 535056,
+        "model.fbx": 1447820
+      }
+    },
+    {
+      "id": "low-poly-stylized-cheese-wheel",
+      "name": "Low-Poly Stylized Cheese Wheel",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:02:34Z",
+      "method": "trellis",
+      "tags": [
+        "cheese",
+        "wheel",
+        "food"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-cheese-wheel/model.glb",
+        "preview": "assets/low-poly-stylized-cheese-wheel/preview.webp",
+        "fbx": "assets/low-poly-stylized-cheese-wheel/model.fbx",
+        "concept": "assets/low-poly-stylized-cheese-wheel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1074728,
+        "model.fbx": 1608972
+      }
+    },
+    {
+      "id": "low-poly-stylized-wedding-cake",
+      "name": "Low-Poly Stylized Wedding Cake",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        0.688,
+        0.688,
+        0.85
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:35:36Z",
+      "method": "trellis",
+      "tags": [
+        "cake",
+        "wedding",
+        "celebration",
+        "low-poly",
+        "dessert"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-wedding-cake/model.glb",
+        "preview": "assets/low-poly-stylized-wedding-cake/preview.webp",
+        "fbx": "assets/low-poly-stylized-wedding-cake/model.fbx",
+        "concept": "assets/low-poly-stylized-wedding-cake/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1100540,
+        "model.fbx": 1684572
+      }
+    },
+    {
+      "id": "pastel-bento-box",
+      "name": "Pastel Bento Box",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.215,
+        0.215,
+        0.06
+      ],
+      "score": 6,
+      "usable": true,
+      "created": "2026-12-15T21:59:31Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "japanese",
+        "lunch",
+        "cute",
+        "plastic"
+      ],
+      "files": {
+        "glb": "assets/pastel-bento-box/model.glb",
+        "preview": "assets/pastel-bento-box/preview.webp",
+        "fbx": "assets/pastel-bento-box/model.fbx",
+        "concept": "assets/pastel-bento-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132792,
+        "model.fbx": 1845948
+      }
+    },
+    {
+      "id": "pastel-cupcake-tower",
+      "name": "Pastel Cupcake Tower",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.522,
+        0.521,
+        0.6
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-13T03:10:55Z",
+      "method": "trellis",
+      "tags": [
+        "cupcake",
+        "tower",
+        "pastel",
+        "food"
+      ],
+      "files": {
+        "glb": "assets/pastel-cupcake-tower/model.glb",
+        "preview": "assets/pastel-cupcake-tower/preview.webp",
+        "fbx": "assets/pastel-cupcake-tower/model.fbx",
+        "concept": "assets/pastel-cupcake-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117860,
+        "model.fbx": 1849580
+      }
+    },
+    {
+      "id": "pastel-pie-slice-stand",
+      "name": "Pastel Pie Slice Stand",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        2.493,
+        2.494,
+        0.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-15T16:22:37Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "display",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/pastel-pie-slice-stand/model.glb",
+        "preview": "assets/pastel-pie-slice-stand/preview.webp",
+        "fbx": "assets/pastel-pie-slice-stand/model.fbx",
+        "concept": "assets/pastel-pie-slice-stand/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1092256,
+        "model.fbx": 1721260
+      }
+    },
+    {
+      "id": "retro-arcade-popcorn-bucket",
+      "name": "Retro Arcade Popcorn Bucket",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.363,
+        0.363,
+        0.35
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T14:56:19Z",
+      "method": "trellis",
+      "tags": [
+        "snack",
+        "cinema",
+        "arcade",
+        "popcorn",
+        "container"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-popcorn-bucket/model.glb",
+        "preview": "assets/retro-arcade-popcorn-bucket/preview.webp",
+        "fbx": "assets/retro-arcade-popcorn-bucket/model.fbx",
+        "concept": "assets/retro-arcade-popcorn-bucket/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1108036,
+        "model.fbx": 1761356
+      }
+    },
+    {
+      "id": "retro-arcade-soda-can",
+      "name": "Retro Arcade Soda Can",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "retro arcade",
+      "tris": 9999,
+      "dims": [
+        0.066,
+        0.066,
+        0.12
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T00:59:30Z",
+      "method": "trellis",
+      "tags": [
+        "soda",
+        "pixel",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-soda-can/model.glb",
+        "preview": "assets/retro-arcade-soda-can/preview.webp",
+        "fbx": "assets/retro-arcade-soda-can/model.fbx",
+        "concept": "assets/retro-arcade-soda-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1098128,
+        "model.fbx": 1657388
+      }
+    },
+    {
+      "id": "cartoon-chunky-lounge-chair",
+      "name": "Cartoon Chunky Lounge Chair",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.917,
+        0.959,
+        1.1
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:48:45Z",
+      "method": "trellis",
+      "tags": [
+        "lounge-chair",
+        "furniture",
+        "cartoon",
+        "chunky"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-lounge-chair/model.glb",
+        "preview": "assets/cartoon-chunky-lounge-chair/preview.webp",
+        "fbx": "assets/cartoon-chunky-lounge-chair/model.fbx",
+        "concept": "assets/cartoon-chunky-lounge-chair/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113940,
+        "model.fbx": 1887660
+      }
+    },
+    {
+      "id": "cartoon-chunky-royal-throne",
+      "name": "Cartoon Chunky Royal Throne",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.795,
+        1.997,
+        2.0
+      ],
+      "score": 7,
+      "usable": true,
+      "created": "2026-12-15T21:34:25Z",
+      "method": "trellis",
+      "tags": [
+        "cartoon",
+        "chunky",
+        "throne",
+        "furniture"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-royal-throne/model.glb",
+        "preview": "assets/cartoon-chunky-royal-throne/preview.webp",
+        "fbx": "assets/cartoon-chunky-royal-throne/model.fbx",
+        "concept": "assets/cartoon-chunky-royal-throne/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1137180,
+        "model.fbx": 1946620
+      }
+    },
+    {
+      "id": "cartoon-chunky-vanity-table",
+      "name": "Cartoon Chunky Vanity Table",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "tris": 9999,
+      "dims": [
+        1.361,
+        0.487,
+        1.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T21:49:43Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "vanity",
+        "table",
+        "mirror",
+        "cartoon",
+        "chunky"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-vanity-table/model.glb",
+        "preview": "assets/cartoon-chunky-vanity-table/preview.webp",
+        "fbx": "assets/cartoon-chunky-vanity-table/model.fbx",
+        "concept": "assets/cartoon-chunky-vanity-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110512,
+        "model.fbx": 1857100
+      }
+    },
+    {
+      "id": "cartoon-chunky-workbench",
+      "name": "Cartoon Chunky Workbench",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.726,
+        0.644,
+        0.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:43:44Z",
+      "method": "trellis",
+      "tags": [
+        "workbench",
+        "crafting",
+        "garage",
+        "heavy-duty",
+        "storage"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-workbench/model.glb",
+        "preview": "assets/cartoon-chunky-workbench/preview.webp",
+        "fbx": "assets/cartoon-chunky-workbench/model.fbx",
+        "concept": "assets/cartoon-chunky-workbench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110508,
+        "model.fbx": 1764700
+      }
+    },
+    {
+      "id": "low-poly-stylized-armchair",
+      "name": "Low-Poly Stylized Armchair",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        1.169,
+        1.008,
+        1.1
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T14:34:17Z",
+      "method": "trellis",
+      "tags": [
+        "chair",
+        "armchair",
+        "furniture",
+        "interior",
+        "comfort"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-armchair/model.glb",
+        "preview": "assets/low-poly-stylized-armchair/preview.webp",
+        "fbx": "assets/low-poly-stylized-armchair/model.fbx",
+        "concept": "assets/low-poly-stylized-armchair/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1085984,
+        "model.fbx": 1669116
+      }
+    },
+    {
+      "id": "post-apocalyptic-cable-spool-table",
+      "name": "Post-Apocalyptic Cable Spool Table",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.812,
+        0.813,
+        0.75
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T20:22:09Z",
+      "method": "trellis",
+      "tags": [
+        "table",
+        "cable",
+        "spool",
+        "scrap",
+        "furniture"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-cable-spool-table/model.glb",
+        "preview": "assets/post-apocalyptic-cable-spool-table/preview.webp",
+        "fbx": "assets/post-apocalyptic-cable-spool-table/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1116380,
+        "model.fbx": 1829468
+      }
+    },
+    {
+      "id": "retro-arcade-arcade-cabinet",
+      "name": "Retro Arcade Arcade Cabinet",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.696,
+        1.03,
+        1.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:45:27Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "retro",
+        "arcade",
+        "cabinet"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-arcade-cabinet/model.glb",
+        "preview": "assets/retro-arcade-arcade-cabinet/preview.webp",
+        "fbx": "assets/retro-arcade-arcade-cabinet/model.fbx",
+        "concept": "assets/retro-arcade-arcade-cabinet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1100404,
+        "model.fbx": 1686732
+      }
+    },
+    {
+      "id": "retro-arcade-bar-stool",
+      "name": "Retro Arcade Bar Stool",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "retro arcade",
+      "tris": 6774,
+      "dims": [
+        0.446,
+        0.448,
+        1.1
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:30:57Z",
+      "method": "trellis",
+      "tags": [
+        "stool",
+        "bar",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-bar-stool/model.glb",
+        "preview": "assets/retro-arcade-bar-stool/preview.webp",
+        "fbx": "assets/retro-arcade-bar-stool/model.fbx",
+        "concept": "assets/retro-arcade-bar-stool/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 758244,
+        "model.fbx": 1524796
+      }
+    },
+    {
+      "id": "retro-arcade-high-score-pedestal",
+      "name": "Retro Arcade High Score Pedestal",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.457,
+        0.499,
+        1.2
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:48:05Z",
+      "method": "trellis",
+      "tags": [
+        "arcade",
+        "pedestal",
+        "neon",
+        "display",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-high-score-pedestal/model.glb",
+        "preview": "assets/retro-arcade-high-score-pedestal/preview.webp",
+        "fbx": "assets/retro-arcade-high-score-pedestal/model.fbx",
+        "concept": "assets/retro-arcade-high-score-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1105748,
+        "model.fbx": 1690332
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-desk",
+      "name": "Retro Arcade Pixel Desk",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.396,
+        0.39,
+        0.75
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T23:59:59Z",
+      "method": "trellis",
+      "tags": [
+        "desk",
+        "arcade",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-desk/model.glb",
+        "preview": "assets/retro-arcade-pixel-desk/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-desk/model.fbx",
+        "concept": "assets/retro-arcade-pixel-desk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114520,
+        "model.fbx": 1756076
+      }
+    },
+    {
+      "id": "retro-arcade-vending-machine",
+      "name": "Retro Arcade Vending Machine",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "retro arcade",
+      "tris": 9999,
+      "dims": [
+        1.118,
+        0.971,
+        1.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:14:37Z",
+      "method": "trellis",
+      "tags": [
+        "vending",
+        "machine",
+        "arcade",
+        "drinks"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-vending-machine/model.glb",
+        "preview": "assets/retro-arcade-vending-machine/preview.webp",
+        "fbx": "assets/retro-arcade-vending-machine/model.fbx",
+        "concept": "assets/retro-arcade-vending-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1106080,
+        "model.fbx": 1720332
+      }
+    },
+    {
+      "id": "cute-pastel-stone-totem",
+      "name": "Cute Pastel Stone Totem",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "cute pastel",
+      "tris": 6056,
+      "dims": [
+        0.832,
+        0.834,
+        2.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T02:26:01Z",
+      "method": "trellis",
+      "tags": [
+        "totem",
+        "stone",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-stone-totem/model.glb",
+        "preview": "assets/cute-pastel-stone-totem/preview.webp",
+        "fbx": "assets/cute-pastel-stone-totem/model.fbx",
+        "concept": "assets/cute-pastel-stone-totem/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 691020,
+        "model.fbx": 1576412
+      }
+    },
+    {
+      "id": "fantasy-stone-cairn",
+      "name": "Fantasy Stone Cairn",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        3.251,
+        2.211,
+        1.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:16:10Z",
+      "method": "trellis",
+      "tags": [
+        "cairn",
+        "landmark",
+        "stacked-stones",
+        "moss",
+        "trail-marker"
+      ],
+      "files": {
+        "glb": "assets/fantasy-stone-cairn/model.glb",
+        "preview": "assets/fantasy-stone-cairn/preview.webp",
+        "fbx": "assets/fantasy-stone-cairn/model.fbx",
+        "concept": "assets/fantasy-stone-cairn/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1174780,
+        "model.fbx": 2191228
+      }
+    },
+    {
+      "id": "low-poly-stylized-basalt-column-cluster",
+      "name": "Low-Poly Stylized Basalt Column Cluster",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        1.84,
+        1.84,
+        2.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:54:11Z",
+      "method": "trellis",
+      "tags": [
+        "basalt",
+        "column",
+        "volcanic",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-basalt-column-cluster/model.glb",
+        "preview": "assets/low-poly-stylized-basalt-column-cluster/preview.webp",
+        "fbx": "assets/low-poly-stylized-basalt-column-cluster/model.fbx",
+        "concept": "assets/low-poly-stylized-basalt-column-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1095876,
+        "model.fbx": 1670940
+      }
+    },
+    {
+      "id": "low-poly-stylized-geothermal-vent",
+      "name": "Low-Poly Stylized Geothermal Vent",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        4.116,
+        4.135,
+        4.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:07:17Z",
+      "method": "trellis",
+      "tags": [
+        "low-poly",
+        "geothermal",
+        "vent",
+        "nature"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-geothermal-vent/model.glb",
+        "preview": "assets/low-poly-stylized-geothermal-vent/preview.webp",
+        "fbx": "assets/low-poly-stylized-geothermal-vent/model.fbx",
+        "concept": "assets/low-poly-stylized-geothermal-vent/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125716,
+        "model.fbx": 1917324
+      }
+    },
+    {
+      "id": "low-poly-stylized-meteorite",
+      "name": "Low-Poly Stylized Meteorite",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.636,
+        0.603,
+        0.7
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:22:02Z",
+      "method": "trellis",
+      "tags": [
+        "meteorite",
+        "space",
+        "rock",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-meteorite/model.glb",
+        "preview": "assets/low-poly-stylized-meteorite/preview.webp",
+        "fbx": "assets/low-poly-stylized-meteorite/model.fbx",
+        "concept": "assets/low-poly-stylized-meteorite/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1077804,
+        "model.fbx": 1632412
+      }
+    },
+    {
+      "id": "low-poly-stylized-mineral-vein",
+      "name": "Low-Poly Stylized Mineral Vein",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.517,
+        0.6
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T02:58:56Z",
+      "method": "trellis",
+      "tags": [
+        "mineral",
+        "ore",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-mineral-vein/model.glb",
+        "preview": "assets/low-poly-stylized-mineral-vein/preview.webp",
+        "fbx": "assets/low-poly-stylized-mineral-vein/model.fbx",
+        "concept": "assets/low-poly-stylized-mineral-vein/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111452,
+        "model.fbx": 1813324
+      }
+    },
+    {
+      "id": "low-poly-stylized-palm-tree",
+      "name": "Low-Poly Stylized Palm Tree",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        3.495,
+        3.466,
+        4.2
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T20:47:02Z",
+      "method": "trellis",
+      "tags": [
+        "tree",
+        "tropical",
+        "vegetation",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-palm-tree/model.glb",
+        "preview": "assets/low-poly-stylized-palm-tree/preview.webp",
+        "fbx": "assets/low-poly-stylized-palm-tree/model.fbx",
+        "concept": "assets/low-poly-stylized-palm-tree/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143156,
+        "model.fbx": 1980268
+      }
+    },
+    {
+      "id": "low-poly-stylized-saguaro-cactus",
+      "name": "Low-Poly Stylized Saguaro Cactus",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        2.617,
+        2.675,
+        4.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:33:22Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "cactus",
+        "desert",
+        "plant",
+        "low-poly",
+        "saguaro"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-saguaro-cactus/model.glb",
+        "preview": "assets/low-poly-stylized-saguaro-cactus/preview.webp",
+        "fbx": "assets/low-poly-stylized-saguaro-cactus/model.fbx",
+        "concept": "assets/low-poly-stylized-saguaro-cactus/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134176,
+        "model.fbx": 2043244
+      }
+    },
+    {
+      "id": "low-poly-stylized-sandstone-arch",
+      "name": "Low-Poly Stylized Sandstone Arch",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        5.157,
+        3.534,
+        5.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:32:43Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "rock",
+        "arch",
+        "landmark",
+        "lowpoly",
+        "desert"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-sandstone-arch/model.glb",
+        "preview": "assets/low-poly-stylized-sandstone-arch/preview.webp",
+        "fbx": "assets/low-poly-stylized-sandstone-arch/model.fbx",
+        "concept": "assets/low-poly-stylized-sandstone-arch/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113704,
+        "model.fbx": 1842284
+      }
+    },
+    {
+      "id": "post-apocalyptic-geometric-succulent",
+      "name": "Post-Apocalyptic Geometric Succulent",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.464,
+        0.463,
+        0.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:29:48Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "plant",
+        "succulent",
+        "pot",
+        "wasteland",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-geometric-succulent/model.glb",
+        "preview": "assets/post-apocalyptic-geometric-succulent/preview.webp",
+        "fbx": "assets/post-apocalyptic-geometric-succulent/model.fbx",
+        "concept": "assets/post-apocalyptic-geometric-succulent/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1123380,
+        "model.fbx": 1917500
+      }
+    },
+    {
+      "id": "scrap-metal-rock-formation",
+      "name": "Scrap Metal Rock Formation",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        1.615,
+        1.537,
+        1.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-15T16:21:36Z",
+      "method": "trellis",
+      "tags": [
+        "scrap",
+        "rock",
+        "formation",
+        "post-apocalyptic"
+      ],
+      "files": {
+        "glb": "assets/scrap-metal-rock-formation/model.glb",
+        "preview": "assets/scrap-metal-rock-formation/preview.webp",
+        "fbx": "assets/scrap-metal-rock-formation/model.fbx",
+        "concept": "assets/scrap-metal-rock-formation/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147504,
+        "model.fbx": 2065740
+      }
+    },
+    {
+      "id": "arcade-token-dispenser",
+      "name": "Arcade Token Dispenser",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "retro arcade",
+      "tris": 5427,
+      "dims": [
+        0.138,
+        0.137,
+        0.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-15T16:12:53Z",
+      "method": "trellis",
+      "tags": [
+        "arcade",
+        "token",
+        "dispenser",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/arcade-token-dispenser/model.glb",
+        "preview": "assets/arcade-token-dispenser/preview.webp",
+        "fbx": "assets/arcade-token-dispenser/model.fbx",
+        "concept": "assets/arcade-token-dispenser/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 642624,
+        "model.fbx": 1569484
+      }
+    },
+    {
+      "id": "cartoon-chunky-notice-board",
+      "name": "Cartoon Chunky Notice Board",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.534,
+        0.084,
+        0.7
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:11:08Z",
+      "method": "trellis",
+      "tags": [
+        "bulletin-board",
+        "cork",
+        "office",
+        "cartoon",
+        "props"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-notice-board/model.glb",
+        "preview": "assets/cartoon-chunky-notice-board/preview.webp",
+        "fbx": "assets/cartoon-chunky-notice-board/model.fbx",
+        "concept": "assets/cartoon-chunky-notice-board/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1096972,
+        "model.fbx": 1665244
+      }
+    },
+    {
+      "id": "cartoon-chunky-street-lamp",
+      "name": "Cartoon Chunky Street Lamp",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "cartoon chunky",
+      "tris": 2951,
+      "dims": [
+        0.565,
+        0.564,
+        4.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T02:57:33Z",
+      "method": "trellis",
+      "tags": [
+        "street-lamp",
+        "lamp",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-street-lamp/model.glb",
+        "preview": "assets/cartoon-chunky-street-lamp/preview.webp",
+        "fbx": "assets/cartoon-chunky-street-lamp/model.fbx",
+        "concept": "assets/cartoon-chunky-street-lamp/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 374076,
+        "model.fbx": 1168268
+      }
+    },
+    {
+      "id": "cartoon-chunky-trash-can",
+      "name": "Cartoon Chunky Trash Can",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.543,
+        0.702,
+        1.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T02:12:16Z",
+      "method": "trellis",
+      "tags": [
+        "props",
+        "trash",
+        "can",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-trash-can/model.glb",
+        "preview": "assets/cartoon-chunky-trash-can/preview.webp",
+        "fbx": "assets/cartoon-chunky-trash-can/model.fbx",
+        "concept": "assets/cartoon-chunky-trash-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102660,
+        "model.fbx": 1695868
+      }
+    },
+    {
+      "id": "cute-pastel-brass-telescope",
+      "name": "Cute Pastel Brass Telescope",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "cute pastel",
+      "tris": 9812,
+      "dims": [
+        0.991,
+        0.987,
+        1.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:51:02Z",
+      "method": "trellis",
+      "tags": [
+        "telescope",
+        "brass",
+        "pastel",
+        "tripod",
+        "explorer",
+        "cute"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-brass-telescope/model.glb",
+        "preview": "assets/cute-pastel-brass-telescope/preview.webp",
+        "fbx": "assets/cute-pastel-brass-telescope/model.fbx",
+        "concept": "assets/cute-pastel-brass-telescope/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1118796,
+        "model.fbx": 1907292
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-hourglass",
+      "name": "Hand-Painted Fantasy Hourglass",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        0.211,
+        0.212,
+        0.35
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:38:51Z",
+      "method": "trellis",
+      "tags": [
+        "fantasy",
+        "hourglass",
+        "time",
+        "magic",
+        "prop"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-hourglass/model.glb",
+        "preview": "assets/hand-painted-fantasy-hourglass/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-hourglass/model.fbx",
+        "concept": "assets/hand-painted-fantasy-hourglass/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111688,
+        "model.fbx": 1779148
+      }
+    },
+    {
+      "id": "jury-rigged-water-filter",
+      "name": "Jury-Rigged Water Filter",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        0.38,
+        1.044,
+        1.2
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T06:10:12Z",
+      "method": "trellis",
+      "tags": [
+        "survival",
+        "scrap",
+        "utility",
+        "rusted"
+      ],
+      "files": {
+        "glb": "assets/jury-rigged-water-filter/model.glb",
+        "preview": "assets/jury-rigged-water-filter/preview.webp",
+        "fbx": "assets/jury-rigged-water-filter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1127552,
+        "model.fbx": 1914252
+      }
+    },
+    {
+      "id": "medieval-pillory",
+      "name": "Medieval Pillory",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        1.497,
+        1.668,
+        2.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T15:01:18Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "punishment",
+        "stocks",
+        "wood",
+        "stone"
+      ],
+      "files": {
+        "glb": "assets/medieval-pillory/model.glb",
+        "preview": "assets/medieval-pillory/preview.webp",
+        "fbx": "assets/medieval-pillory/model.fbx",
+        "concept": "assets/medieval-pillory/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1123252,
+        "model.fbx": 1821244
+      }
+    },
+    {
+      "id": "retro-arcade-ammo-crate",
+      "name": "Retro Arcade Ammo Crate",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.247,
+        0.249,
+        0.25
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:27:15Z",
+      "method": "trellis",
+      "tags": [
+        "crate",
+        "ammo",
+        "storage",
+        "military",
+        "retro"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-ammo-crate/model.glb",
+        "preview": "assets/retro-arcade-ammo-crate/preview.webp",
+        "fbx": "assets/retro-arcade-ammo-crate/model.fbx",
+        "concept": "assets/retro-arcade-ammo-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1104708,
+        "model.fbx": 1728908
+      }
+    },
+    {
+      "id": "retro-arcade-change-machine",
+      "name": "Retro Arcade Change Machine",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "retro arcade",
+      "tris": 9527,
+      "dims": [
+        0.532,
+        0.584,
+        1.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T21:32:59Z",
+      "method": "trellis",
+      "tags": [
+        "retro",
+        "arcade",
+        "machine"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-change-machine/model.glb",
+        "preview": "assets/retro-arcade-change-machine/preview.webp",
+        "fbx": "assets/retro-arcade-change-machine/model.fbx",
+        "concept": "assets/retro-arcade-change-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1062128,
+        "model.fbx": 1715148
+      }
+    },
+    {
+      "id": "retro-arcade-data-kiosk",
+      "name": "Retro Arcade Data Kiosk",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "tris": 9999,
+      "dims": [
+        0.712,
+        0.669,
+        1.6
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:45:41Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "retro",
+        "kiosk",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-data-kiosk/model.glb",
+        "preview": "assets/retro-arcade-data-kiosk/preview.webp",
+        "fbx": "assets/retro-arcade-data-kiosk/model.fbx",
+        "concept": "assets/retro-arcade-data-kiosk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133288,
+        "model.fbx": 1800044
+      }
+    },
+    {
+      "id": "cartoon-chunky-bench-vise",
+      "name": "Cartoon Chunky Bench Vise",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.175,
+        0.259,
+        0.15
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:20:27Z",
+      "method": "trellis",
+      "tags": [
+        "vise",
+        "workbench",
+        "tool",
+        "metalworking",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-bench-vise/model.glb",
+        "preview": "assets/cartoon-chunky-bench-vise/preview.webp",
+        "fbx": "assets/cartoon-chunky-bench-vise/model.fbx",
+        "concept": "assets/cartoon-chunky-bench-vise/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1101156,
+        "model.fbx": 1715068
+      }
+    },
+    {
+      "id": "cartoon-chunky-pipe-wrench",
+      "name": "Cartoon Chunky Pipe Wrench",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "tris": 3414,
+      "dims": [
+        1.149,
+        4.011,
+        0.45
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T03:12:15Z",
+      "method": "trellis",
+      "tags": [
+        "wrench",
+        "tool",
+        "adjustable",
+        "chunky",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-pipe-wrench/model.glb",
+        "preview": "assets/cartoon-chunky-pipe-wrench/preview.webp",
+        "fbx": "assets/cartoon-chunky-pipe-wrench/model.fbx",
+        "concept": "assets/cartoon-chunky-pipe-wrench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 438772,
+        "model.fbx": 1382444
+      }
+    },
+    {
+      "id": "cartoon-chunky-sledgehammer",
+      "name": "Cartoon Chunky Sledgehammer",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "tris": 4308,
+      "dims": [
+        0.363,
+        0.634,
+        1.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T04:29:07Z",
+      "method": "trellis",
+      "tags": [
+        "hammer",
+        "sledgehammer",
+        "cartoon",
+        "tool"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-sledgehammer/model.glb",
+        "preview": "assets/cartoon-chunky-sledgehammer/preview.webp",
+        "fbx": "assets/cartoon-chunky-sledgehammer/model.fbx",
+        "concept": "assets/cartoon-chunky-sledgehammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 533924,
+        "model.fbx": 1528908
+      }
+    },
+    {
+      "id": "low-poly-stylized-brace-drill",
+      "name": "Low-Poly Stylized Brace Drill",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "low-poly stylized",
+      "tris": 5994,
+      "dims": [
+        0.357,
+        1.312,
+        0.35
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T07:02:36Z",
+      "method": "trellis",
+      "tags": [
+        "brace",
+        "drill",
+        "hand-tool",
+        "low-poly",
+        "woodworking"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-brace-drill/model.glb",
+        "preview": "assets/low-poly-stylized-brace-drill/preview.webp",
+        "fbx": "assets/low-poly-stylized-brace-drill/model.fbx",
+        "concept": "assets/low-poly-stylized-brace-drill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 713500,
+        "model.fbx": 1698908
+      }
+    },
+    {
+      "id": "medieval-hand-plane",
+      "name": "Medieval Hand Plane",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "medieval",
+      "tris": 6998,
+      "dims": [
+        0.618,
+        0.452,
+        0.15
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:34:10Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "tool",
+        "woodworking"
+      ],
+      "files": {
+        "glb": "assets/medieval-hand-plane/model.glb",
+        "preview": "assets/medieval-hand-plane/preview.webp",
+        "fbx": "assets/medieval-hand-plane/model.fbx",
+        "concept": "assets/medieval-hand-plane/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 823808,
+        "model.fbx": 1790988
+      }
+    },
+    {
+      "id": "post-apocalyptic-crowbar",
+      "name": "Post-Apocalyptic Crowbar",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "tris": 2612,
+      "dims": [
+        0.409,
+        0.1,
+        0.9
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T01:21:09Z",
+      "method": "trellis",
+      "tags": [
+        "tool",
+        "crowbar",
+        "post-apocalyptic",
+        "rust"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-crowbar/model.glb",
+        "preview": "assets/post-apocalyptic-crowbar/preview.webp",
+        "fbx": "assets/post-apocalyptic-crowbar/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 357448,
+        "model.fbx": 1223212
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-shovel",
+      "name": "Post-Apocalyptic Scrap Shovel",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "tris": 2652,
+      "dims": [
+        0.891,
+        0.116,
+        1.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T08:11:48Z",
+      "method": "trellis",
+      "tags": [
+        "shovel",
+        "spade",
+        "scrap",
+        "rusted",
+        "wasteland",
+        "survival"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-shovel/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-shovel/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-shovel/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 355952,
+        "model.fbx": 1119660
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-wrench",
+      "name": "Retro Arcade Pixel Wrench",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "retro arcade",
+      "tris": 6428,
+      "dims": [
+        0.106,
+        0.191,
+        0.4
+      ],
+      "score": 8,
+      "usable": false,
+      "created": "2026-12-16T03:22:11Z",
+      "method": "trellis",
+      "tags": [
+        "wrench",
+        "tool",
+        "retro-arcade"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-wrench/model.glb",
+        "preview": "assets/retro-arcade-pixel-wrench/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-wrench/model.fbx",
+        "concept": "assets/retro-arcade-pixel-wrench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 755052,
+        "model.fbx": 1724924
+      }
+    },
+    {
+      "id": "cartoon-chunky-delivery-tricycle",
+      "name": "Cartoon Chunky Delivery Tricycle",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.711,
+        1.248,
+        1.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:05:24Z",
+      "method": "trellis",
+      "tags": [
+        "tricycle",
+        "delivery",
+        "cartoon",
+        "vehicle"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-delivery-tricycle/model.glb",
+        "preview": "assets/cartoon-chunky-delivery-tricycle/preview.webp",
+        "fbx": "assets/cartoon-chunky-delivery-tricycle/model.fbx",
+        "concept": "assets/cartoon-chunky-delivery-tricycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132128,
+        "model.fbx": 2012124
+      }
+    },
+    {
+      "id": "cartoon-chunky-flatbed-truck",
+      "name": "Cartoon Chunky Flatbed Truck",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.734,
+        4.161,
+        2.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:28:31Z",
+      "method": "trellis",
+      "tags": [
+        "vehicle",
+        "truck",
+        "flatbed",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-flatbed-truck/model.glb",
+        "preview": "assets/cartoon-chunky-flatbed-truck/preview.webp",
+        "fbx": "assets/cartoon-chunky-flatbed-truck/model.fbx",
+        "concept": "assets/cartoon-chunky-flatbed-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1122216,
+        "model.fbx": 1913564
+      }
+    },
+    {
+      "id": "cartoon-chunky-forklift",
+      "name": "Cartoon Chunky Forklift",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 9999,
+      "dims": [
+        1.295,
+        3.231,
+        2.1
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:05:52Z",
+      "method": "trellis",
+      "tags": [
+        "vehicle",
+        "industrial",
+        "yellow",
+        "forklift",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-forklift/model.glb",
+        "preview": "assets/cartoon-chunky-forklift/preview.webp",
+        "fbx": "assets/cartoon-chunky-forklift/model.fbx",
+        "concept": "assets/cartoon-chunky-forklift/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124012,
+        "model.fbx": 1797324
+      }
+    },
+    {
+      "id": "cartoon-chunky-handcart",
+      "name": "Cartoon Chunky Handcart",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.929,
+        0.626,
+        0.7
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:57:48Z",
+      "method": "trellis",
+      "tags": [
+        "handcart",
+        "cart",
+        "transport"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-handcart/model.glb",
+        "preview": "assets/cartoon-chunky-handcart/preview.webp",
+        "fbx": "assets/cartoon-chunky-handcart/model.fbx",
+        "concept": "assets/cartoon-chunky-handcart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142284,
+        "model.fbx": 1953532
+      }
+    },
+    {
+      "id": "cartoon-chunky-lunar-rover",
+      "name": "Cartoon Chunky Lunar Rover",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.898,
+        2.43,
+        1.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T16:21:13Z",
+      "method": "trellis",
+      "tags": [
+        "lunar-rover",
+        "space-vehicle",
+        "six-wheeled",
+        "solar-panel",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-lunar-rover/model.glb",
+        "preview": "assets/cartoon-chunky-lunar-rover/preview.webp",
+        "fbx": "assets/cartoon-chunky-lunar-rover/model.fbx",
+        "concept": "assets/cartoon-chunky-lunar-rover/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1186916,
+        "model.fbx": 2302028
+      }
+    },
+    {
+      "id": "low-poly-stylized-hay-wagon",
+      "name": "Low-Poly Stylized Hay Wagon",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        3.825,
+        1.556,
+        1.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:45:30Z",
+      "method": "trellis",
+      "tags": [
+        "low-poly",
+        "wagon",
+        "farm",
+        "hay",
+        "cart"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-hay-wagon/model.glb",
+        "preview": "assets/low-poly-stylized-hay-wagon/preview.webp",
+        "fbx": "assets/low-poly-stylized-hay-wagon/model.fbx",
+        "concept": "assets/low-poly-stylized-hay-wagon/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1118344,
+        "model.fbx": 1853772
+      }
+    },
+    {
+      "id": "low-poly-stylized-mine-cart",
+      "name": "Low-Poly Stylized Mine Cart",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        0.741,
+        1.509,
+        0.6
+      ],
+      "score": 8,
+      "usable": false,
+      "created": "2026-12-16T14:43:42Z",
+      "method": "trellis",
+      "tags": [
+        "low-poly",
+        "minecart",
+        "rail",
+        "mining",
+        "vehicle"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-mine-cart/model.glb",
+        "preview": "assets/low-poly-stylized-mine-cart/preview.webp",
+        "fbx": "assets/low-poly-stylized-mine-cart/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1137172,
+        "model.fbx": 1956348
+      }
+    },
+    {
+      "id": "post-apocalyptic-armored-tow-truck",
+      "name": "Post-Apocalyptic Armored Tow Truck",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        2.388,
+        5.799,
+        2.8
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:16:55Z",
+      "method": "trellis",
+      "tags": [
+        "vehicle",
+        "tow-truck",
+        "scrap",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-armored-tow-truck/model.glb",
+        "preview": "assets/post-apocalyptic-armored-tow-truck/preview.webp",
+        "fbx": "assets/post-apocalyptic-armored-tow-truck/model.fbx",
+        "concept": "assets/post-apocalyptic-armored-tow-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136888,
+        "model.fbx": 2019932
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-buggy",
+      "name": "Post-Apocalyptic Scrap Buggy",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        2.179,
+        3.738,
+        1.6
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T13:44:07Z",
+      "method": "trellis",
+      "tags": [
+        "buggy",
+        "scrap",
+        "wasteland",
+        "vehicle",
+        "rusty"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-buggy/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-buggy/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-buggy/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-buggy/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1172048,
+        "model.fbx": 2208204
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-kart",
+      "name": "Post-Apocalyptic Scrap Kart",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        1.27,
+        2.096,
+        0.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:27:51Z",
+      "method": "trellis",
+      "tags": [
+        "kart",
+        "scrap",
+        "vehicle",
+        "wasteland"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-kart/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-kart/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-kart/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-kart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1130680,
+        "model.fbx": 1968028
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      }
+    },
+    {
+      "id": "retro-arcade-hover-cart",
+      "name": "Retro Arcade Hover Cart",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.614,
+        0.708,
+        1.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T18:33:57Z",
+      "method": "trellis",
+      "tags": [
+        "hover",
+        "cart",
+        "neon",
+        "retro",
+        "vehicle"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-hover-cart/model.glb",
+        "preview": "assets/retro-arcade-hover-cart/preview.webp",
+        "fbx": "assets/retro-arcade-hover-cart/model.fbx",
+        "concept": "assets/retro-arcade-hover-cart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1171968,
+        "model.fbx": 2165804
+      }
+    },
+    {
+      "id": "scrap-tow-sled",
+      "name": "Scrap Tow Sled",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        3.526,
+        1.729,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T16:09:17Z",
+      "method": "trellis",
+      "tags": [
+        "post-apocalyptic",
+        "vehicle",
+        "sled"
+      ],
+      "files": {
+        "glb": "assets/scrap-tow-sled/model.glb",
+        "preview": "assets/scrap-tow-sled/preview.webp",
+        "fbx": "assets/scrap-tow-sled/model.fbx",
+        "concept": "assets/scrap-tow-sled/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1152632,
+        "model.fbx": 2089644
+      }
+    },
+    {
+      "id": "wasteland-sand-skiff",
+      "name": "Wasteland Sand Skiff",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.865,
+        1.406,
+        0.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:55:55Z",
+      "method": "trellis",
+      "tags": [
+        "skiff",
+        "hovercraft",
+        "post-apocalyptic",
+        "scrap",
+        "vehicle"
+      ],
+      "files": {
+        "glb": "assets/wasteland-sand-skiff/model.glb",
+        "preview": "assets/wasteland-sand-skiff/preview.webp",
+        "fbx": "assets/wasteland-sand-skiff/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1131712,
+        "model.fbx": 1933564
+      }
+    },
+    {
+      "id": "cartoon-chunky-double-axe",
+      "name": "Cartoon Chunky Double Axe",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "tris": 4799,
+      "dims": [
+        0.813,
+        0.145,
+        0.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:43:43Z",
+      "method": "trellis",
+      "tags": [
+        "double-axe",
+        "battle-axe",
+        "weapon",
+        "chunky",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-double-axe/model.glb",
+        "preview": "assets/cartoon-chunky-double-axe/preview.webp",
+        "fbx": "assets/cartoon-chunky-double-axe/model.fbx",
+        "concept": "assets/cartoon-chunky-double-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 580676,
+        "model.fbx": 1563292
+      }
+    },
+    {
+      "id": "cartoon-chunky-executioner-axe",
+      "name": "Cartoon Chunky Executioner Axe",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "tris": 2807,
+      "dims": [
+        0.556,
+        0.138,
+        1.4
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T01:27:19Z",
+      "method": "trellis",
+      "tags": [
+        "heavy-weapon",
+        "axe",
+        "fantasy",
+        "oversized"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-executioner-axe/model.glb",
+        "preview": "assets/cartoon-chunky-executioner-axe/preview.webp",
+        "fbx": "assets/cartoon-chunky-executioner-axe/model.fbx",
+        "concept": "assets/cartoon-chunky-executioner-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 356700,
+        "model.fbx": 1106060
+      }
+    },
+    {
+      "id": "cartoon-chunky-rocket-launcher",
+      "name": "Cartoon Chunky Rocket Launcher",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "tris": 5230,
+      "dims": [
+        1.113,
+        0.185,
+        0.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:53:57Z",
+      "method": "trellis",
+      "tags": [
+        "rocket-launcher",
+        "weapon",
+        "cartoon",
+        "chunky"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-rocket-launcher/model.glb",
+        "preview": "assets/cartoon-chunky-rocket-launcher/preview.webp",
+        "fbx": "assets/cartoon-chunky-rocket-launcher/model.fbx",
+        "concept": "assets/cartoon-chunky-rocket-launcher/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 601036,
+        "model.fbx": 1450988
+      }
+    },
+    {
+      "id": "cute-pastel-bubble-gun",
+      "name": "Cute Pastel Bubble Gun",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cute pastel",
+      "tris": 3879,
+      "dims": [
+        0.109,
+        0.458,
+        0.18
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T07:39:35Z",
+      "method": "trellis",
+      "tags": [
+        "cute",
+        "pastel",
+        "toy",
+        "bubble-gun",
+        "weapon"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-bubble-gun/model.glb",
+        "preview": "assets/cute-pastel-bubble-gun/preview.webp",
+        "fbx": "assets/cute-pastel-bubble-gun/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 486196,
+        "model.fbx": 1597372
+      }
+    },
+    {
+      "id": "low-poly-stylized-poleaxe",
+      "name": "Low-Poly Stylized Poleaxe",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "tris": 2344,
+      "dims": [
+        0.651,
+        0.186,
+        2.0
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T08:47:13Z",
+      "method": "trellis",
+      "tags": [
+        "weapon",
+        "poleaxe",
+        "halberd",
+        "low-poly",
+        "medieval-weapon"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-poleaxe/model.glb",
+        "preview": "assets/low-poly-stylized-poleaxe/preview.webp",
+        "fbx": "assets/low-poly-stylized-poleaxe/model.fbx",
+        "concept": "assets/low-poly-stylized-poleaxe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 313508,
+        "model.fbx": 1012972
+      }
+    },
+    {
+      "id": "medieval-crossbow",
+      "name": "Medieval Crossbow",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "medieval",
+      "tris": 3678,
+      "dims": [
+        4.681,
+        4.981,
+        0.4
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T17:26:19Z",
+      "method": "trellis",
+      "tags": [
+        "weapon",
+        "medieval",
+        "crossbow",
+        "ranged"
+      ],
+      "files": {
+        "glb": "assets/medieval-crossbow/model.glb",
+        "preview": "assets/medieval-crossbow/preview.webp",
+        "fbx": "assets/medieval-crossbow/model.fbx",
+        "concept": "assets/medieval-crossbow/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 487392,
+        "model.fbx": 1614012
+      }
+    },
+    {
+      "id": "pastel-magic-staff",
+      "name": "Pastel Magic Staff",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cute pastel",
+      "tris": 2664,
+      "dims": [
+        0.659,
+        0.744,
+        2.0
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-13T00:26:03Z",
+      "method": "trellis",
+      "tags": [
+        "staff",
+        "magic",
+        "pastel"
+      ],
+      "files": {
+        "glb": "assets/pastel-magic-staff/model.glb",
+        "preview": "assets/pastel-magic-staff/preview.webp",
+        "fbx": "assets/pastel-magic-staff/model.fbx",
+        "concept": "assets/pastel-magic-staff/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 347104,
+        "model.fbx": 1457452
+      }
+    },
+    {
+      "id": "retro-arcade-laser-pistol",
+      "name": "Retro Arcade Laser Pistol",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "retro arcade",
+      "tris": 7189,
+      "dims": [
+        0.421,
+        0.049,
+        0.28
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:23:18Z",
+      "method": "trellis",
+      "tags": [
+        "laser",
+        "pistol",
+        "retro",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-laser-pistol/model.glb",
+        "preview": "assets/retro-arcade-laser-pistol/preview.webp",
+        "fbx": "assets/retro-arcade-laser-pistol/model.fbx",
+        "concept": "assets/retro-arcade-laser-pistol/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 846524,
+        "model.fbx": 1680508
+      }
+    },
+    {
+      "id": "scrap-machete",
+      "name": "Scrap Machete",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "post-apocalyptic",
+      "tris": 3408,
+      "dims": [
+        2.25,
+        0.178,
+        0.65
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T06:10:43Z",
+      "method": "trellis",
+      "tags": [
+        "melee",
+        "survival",
+        "improvised",
+        "steel"
+      ],
+      "files": {
+        "glb": "assets/scrap-machete/model.glb",
+        "preview": "assets/scrap-machete/preview.webp",
+        "fbx": "assets/scrap-machete/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 426696,
+        "model.fbx": 1078620
+      }
+    },
+    {
+      "id": "fantasy-bell-tower",
+      "name": "Fantasy Bell Tower",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "tris": 7826,
+      "dims": [
+        5.98,
+        3.763,
+        8.0
+      ],
+      "score": 6,
+      "usable": true,
+      "created": "2026-12-15T22:47:35Z",
+      "method": "trellis",
+      "tags": [
+        "architecture",
+        "bell-tower",
+        "fantasy",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/fantasy-bell-tower/model.glb",
+        "preview": "assets/fantasy-bell-tower/preview.webp",
+        "fbx": "assets/fantasy-bell-tower/model.fbx",
+        "concept": "assets/fantasy-bell-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 876900,
+        "model.fbx": 1596764
+      }
+    },
+    {
+      "id": "fantasy-gazebo",
+      "name": "Fantasy Gazebo",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        4.505,
+        4.512,
+        4.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T14:05:59Z",
+      "method": "trellis",
+      "tags": [
+        "gazebo",
+        "pavilion",
+        "garden",
+        "fantasy",
+        "structure"
+      ],
+      "files": {
+        "glb": "assets/fantasy-gazebo/model.glb",
+        "preview": "assets/fantasy-gazebo/preview.webp",
+        "fbx": "assets/fantasy-gazebo/model.fbx",
+        "concept": "assets/fantasy-gazebo/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1150528,
+        "model.fbx": 2115980
+      }
+    },
+    {
+      "id": "medieval-gatehouse",
+      "name": "Medieval Gatehouse",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        7.271,
+        2.659,
+        6.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T13:03:58Z",
+      "method": "trellis",
+      "tags": [
+        "gatehouse",
+        "stone",
+        "medieval",
+        "fortification"
+      ],
+      "files": {
+        "glb": "assets/medieval-gatehouse/model.glb",
+        "preview": "assets/medieval-gatehouse/preview.webp",
+        "fbx": "assets/medieval-gatehouse/model.fbx",
+        "concept": "assets/medieval-gatehouse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1187160,
+        "model.fbx": 2217036
+      }
+    },
+    {
+      "id": "medieval-portcullis-gate",
+      "name": "Medieval Portcullis Gate",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval",
+      "tris": 6831,
+      "dims": [
+        5.019,
+        0.446,
+        4.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T11:01:56Z",
+      "method": "trellis",
+      "tags": [
+        "portcullis",
+        "gate",
+        "castle",
+        "defense",
+        "medieval-architecture"
+      ],
+      "files": {
+        "glb": "assets/medieval-portcullis-gate/model.glb",
+        "preview": "assets/medieval-portcullis-gate/preview.webp",
+        "fbx": "assets/medieval-portcullis-gate/model.fbx",
+        "concept": "assets/medieval-portcullis-gate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 845748,
+        "model.fbx": 1977852
+      }
+    },
+    {
+      "id": "medieval-postern-gate",
+      "name": "Medieval Postern Gate",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        4.137,
+        1.12,
+        3.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T20:18:45Z",
+      "method": "trellis",
+      "tags": [
+        "postern",
+        "gate",
+        "wall",
+        "door",
+        "portcullis",
+        "fortification"
+      ],
+      "files": {
+        "glb": "assets/medieval-postern-gate/model.glb",
+        "preview": "assets/medieval-postern-gate/preview.webp",
+        "fbx": "assets/medieval-postern-gate/model.fbx",
+        "concept": "assets/medieval-postern-gate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1140964,
+        "model.fbx": 1941532
+      }
+    },
+    {
+      "id": "medieval-stone-well",
+      "name": "Medieval Stone Well",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval",
+      "tris": 9999,
+      "dims": [
+        1.995,
+        1.991,
+        2.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:59:23Z",
+      "method": "trellis",
+      "tags": [
+        "well",
+        "medieval",
+        "stone",
+        "wood",
+        "architecture"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-well/model.glb",
+        "preview": "assets/medieval-stone-well/preview.webp",
+        "fbx": "assets/medieval-stone-well/model.fbx",
+        "concept": "assets/medieval-stone-well/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1141212,
+        "model.fbx": 2047660
+      }
+    },
+    {
+      "id": "medieval-timber-frame-stable",
+      "name": "Medieval Timber Frame Stable",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        5.33,
+        6.551,
+        5.0
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T17:09:52Z",
+      "method": "trellis",
+      "tags": [
+        "stable",
+        "timber-frame",
+        "stone",
+        "thatch",
+        "architecture"
+      ],
+      "files": {
+        "glb": "assets/medieval-timber-frame-stable/model.glb",
+        "preview": "assets/medieval-timber-frame-stable/preview.webp",
+        "fbx": "assets/medieval-timber-frame-stable/model.fbx",
+        "concept": "assets/medieval-timber-frame-stable/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138284,
+        "model.fbx": 1909580
+      }
+    },
+    {
+      "id": "fantasy-spellbook-case",
+      "name": "Fantasy Spellbook Case",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        0.627,
+        0.728,
+        0.3
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T11:07:33Z",
+      "method": "trellis",
+      "tags": [
+        "spellbook",
+        "case",
+        "leather",
+        "brass",
+        "fantasy-container"
+      ],
+      "files": {
+        "glb": "assets/fantasy-spellbook-case/model.glb",
+        "preview": "assets/fantasy-spellbook-case/preview.webp",
+        "fbx": "assets/fantasy-spellbook-case/model.fbx",
+        "concept": "assets/fantasy-spellbook-case/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125512,
+        "model.fbx": 1908444
+      }
+    },
+    {
+      "id": "iron-bound-strongbox",
+      "name": "Iron-Bound Strongbox",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        0.304,
+        0.261,
+        0.3
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T16:05:50Z",
+      "method": "trellis",
+      "tags": [
+        "chest",
+        "storage",
+        "secure",
+        "ironwood",
+        "valuables"
+      ],
+      "files": {
+        "glb": "assets/iron-bound-strongbox/model.glb",
+        "preview": "assets/iron-bound-strongbox/preview.webp",
+        "fbx": "assets/iron-bound-strongbox/model.fbx",
+        "concept": "assets/iron-bound-strongbox/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113748,
+        "model.fbx": 1692796
+      }
+    },
+    {
+      "id": "medieval-supply-crate",
+      "name": "Medieval Supply Crate",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        0.55,
+        0.551,
+        0.55
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:40:29Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "crate",
+        "storage",
+        "wood",
+        "iron",
+        "logistics"
+      ],
+      "files": {
+        "glb": "assets/medieval-supply-crate/model.glb",
+        "preview": "assets/medieval-supply-crate/preview.webp",
+        "fbx": "assets/medieval-supply-crate/model.fbx",
+        "concept": "assets/medieval-supply-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133020,
+        "model.fbx": 1817740
+      }
+    },
+    {
+      "id": "reinforced-scroll-coffer",
+      "name": "Reinforced Scroll Coffer",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.374,
+        0.272,
+        0.3
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T17:54:51Z",
+      "method": "trellis",
+      "tags": [
+        "storage",
+        "documents",
+        "ironbound",
+        "oak",
+        "lockable"
+      ],
+      "files": {
+        "glb": "assets/reinforced-scroll-coffer/model.glb",
+        "preview": "assets/reinforced-scroll-coffer/preview.webp",
+        "fbx": "assets/reinforced-scroll-coffer/model.fbx",
+        "concept": "assets/reinforced-scroll-coffer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1169488,
+        "model.fbx": 2149948
+      }
+    },
+    {
+      "id": "floor-standing-iron-candelabra",
+      "name": "Floor Standing Iron Candelabra",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9780,
+      "dims": [
+        0.628,
+        0.633,
+        1.1
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T21:02:17Z",
+      "method": "trellis",
+      "tags": [
+        "candelabra",
+        "candle-stand",
+        "iron",
+        "lighting",
+        "decoration",
+        "medieval"
+      ],
+      "files": {
+        "glb": "assets/floor-standing-iron-candelabra/model.glb",
+        "preview": "assets/floor-standing-iron-candelabra/preview.webp",
+        "fbx": "assets/floor-standing-iron-candelabra/model.fbx",
+        "concept": "assets/floor-standing-iron-candelabra/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156472,
+        "model.fbx": 2244524
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-candle-chandelier",
+      "name": "Hand-painted Fantasy Candle Chandelier",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        1.085,
+        1.084,
+        1.2
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:43:20Z",
+      "method": "trellis",
+      "tags": [
+        "chandelier",
+        "candle",
+        "fantasy",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-candle-chandelier/model.glb",
+        "preview": "assets/hand-painted-fantasy-candle-chandelier/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-candle-chandelier/model.fbx",
+        "concept": "assets/hand-painted-fantasy-candle-chandelier/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164664,
+        "model.fbx": 2076460
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-paper-lantern",
+      "name": "Hand-Painted Fantasy Paper Lantern",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.381,
+        0.384,
+        0.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:29:50Z",
+      "method": "trellis",
+      "tags": [
+        "lantern",
+        "fantasy",
+        "decoration"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-paper-lantern/model.glb",
+        "preview": "assets/hand-painted-fantasy-paper-lantern/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-paper-lantern/model.fbx",
+        "concept": "assets/hand-painted-fantasy-paper-lantern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127468,
+        "model.fbx": 1813228
+      }
+    },
+    {
+      "id": "medieval-heraldic-wall-banner",
+      "name": "Medieval Heraldic Wall Banner",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval",
+      "tris": 6304,
+      "dims": [
+        0.999,
+        0.135,
+        1.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T08:58:06Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "heraldry",
+        "wall-mounted",
+        "banner",
+        "decoration"
+      ],
+      "files": {
+        "glb": "assets/medieval-heraldic-wall-banner/model.glb",
+        "preview": "assets/medieval-heraldic-wall-banner/preview.webp",
+        "fbx": "assets/medieval-heraldic-wall-banner/model.fbx",
+        "concept": "assets/medieval-heraldic-wall-banner/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 735216,
+        "model.fbx": 1583484
+      }
+    },
+    {
+      "id": "medieval-wall-sconce",
+      "name": "Medieval Wall Sconce",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval",
+      "tris": 9494,
+      "dims": [
+        0.265,
+        0.343,
+        0.45
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T09:48:22Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "lighting",
+        "wall-mounted",
+        "iron",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/medieval-wall-sconce/model.glb",
+        "preview": "assets/medieval-wall-sconce/preview.webp",
+        "fbx": "assets/medieval-wall-sconce/model.fbx",
+        "concept": "assets/medieval-wall-sconce/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1058776,
+        "model.fbx": 1754524
+      }
+    },
+    {
+      "id": "medieval-wooden-signpost",
+      "name": "Medieval Wooden Signpost",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        2.309,
+        0.583,
+        2.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T17:19:11Z",
+      "method": "trellis",
+      "tags": [
+        "signpost",
+        "wood",
+        "iron",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/medieval-wooden-signpost/model.glb",
+        "preview": "assets/medieval-wooden-signpost/preview.webp",
+        "fbx": "assets/medieval-wooden-signpost/model.fbx",
+        "concept": "assets/medieval-wooden-signpost/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1158720,
+        "model.fbx": 2077484
+      }
+    },
+    {
+      "id": "medieval-armoire",
+      "name": "Medieval Armoire",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        1.206,
+        0.599,
+        2.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:23:23Z",
+      "method": "trellis",
+      "tags": [
+        "wardrobe",
+        "storage",
+        "medieval",
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-armoire/model.glb",
+        "preview": "assets/medieval-armoire/preview.webp",
+        "fbx": "assets/medieval-armoire/model.fbx",
+        "concept": "assets/medieval-armoire/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094884,
+        "model.fbx": 1669724
+      }
+    },
+    {
+      "id": "medieval-bedside-table",
+      "name": "Medieval Bedside Table",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.451,
+        0.7
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T09:30:25Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "medieval",
+        "bedside"
+      ],
+      "files": {
+        "glb": "assets/medieval-bedside-table/model.glb",
+        "preview": "assets/medieval-bedside-table/preview.webp",
+        "fbx": "assets/medieval-bedside-table/model.fbx",
+        "concept": "assets/medieval-bedside-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087468,
+        "model.fbx": 1616892
+      }
+    },
+    {
+      "id": "medieval-trestle-table",
+      "name": "Medieval Trestle Table",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval",
+      "tris": 9999,
+      "dims": [
+        0.905,
+        1.417,
+        0.75
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:49:45Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "table",
+        "trestle",
+        "furniture",
+        "wood"
+      ],
+      "files": {
+        "glb": "assets/medieval-trestle-table/model.glb",
+        "preview": "assets/medieval-trestle-table/preview.webp",
+        "fbx": "assets/medieval-trestle-table/model.fbx",
+        "concept": "assets/medieval-trestle-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1101064,
+        "model.fbx": 1680156
+      }
+    },
+    {
+      "id": "medieval-writing-desk",
+      "name": "Medieval Writing Desk",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        0.715,
+        0.497,
+        0.78
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:47:24Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "furniture",
+        "desk",
+        "writing",
+        "study",
+        "oak"
+      ],
+      "files": {
+        "glb": "assets/medieval-writing-desk/model.glb",
+        "preview": "assets/medieval-writing-desk/preview.webp",
+        "fbx": "assets/medieval-writing-desk/model.fbx",
+        "concept": "assets/medieval-writing-desk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117228,
+        "model.fbx": 1808316
+      }
+    },
+    {
+      "id": "fantasy-prism-crystal-cluster",
+      "name": "Fantasy Prism Crystal Cluster",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        1.173,
+        1.179,
+        1.5
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:26:49Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "crystal",
+        "prism",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/fantasy-prism-crystal-cluster/model.glb",
+        "preview": "assets/fantasy-prism-crystal-cluster/preview.webp",
+        "fbx": "assets/fantasy-prism-crystal-cluster/model.fbx",
+        "concept": "assets/fantasy-prism-crystal-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1140832,
+        "model.fbx": 1882124
+      }
+    },
+    {
+      "id": "fantasy-runestone",
+      "name": "Fantasy Runestone",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        1.051,
+        1.054,
+        1.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:42:40Z",
+      "method": "trellis",
+      "tags": [
+        "runestone",
+        "fantasy",
+        "stone",
+        "runes",
+        "nature"
+      ],
+      "files": {
+        "glb": "assets/fantasy-runestone/model.glb",
+        "preview": "assets/fantasy-runestone/preview.webp",
+        "fbx": "assets/fantasy-runestone/model.fbx",
+        "concept": "assets/fantasy-runestone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124140,
+        "model.fbx": 1792444
+      }
+    },
+    {
+      "id": "medieval-standing-stone",
+      "name": "Medieval Standing Stone",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "nature",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        2.519,
+        1.752,
+        2.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:46:34Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "standing-stone",
+        "medieval"
+      ],
+      "files": {
+        "glb": "assets/medieval-standing-stone/model.glb",
+        "preview": "assets/medieval-standing-stone/preview.webp",
+        "fbx": "assets/medieval-standing-stone/model.fbx",
+        "concept": "assets/medieval-standing-stone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1179248,
+        "model.fbx": 2152332
+      }
+    },
+    {
+      "id": "arcane-lectern",
+      "name": "Arcane Lectern",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        0.77,
+        0.772,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:43:17Z",
+      "method": "trellis",
+      "tags": [
+        "lectern",
+        "fantasy",
+        "magic",
+        "wood",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/arcane-lectern/model.glb",
+        "preview": "assets/arcane-lectern/preview.webp",
+        "fbx": "assets/arcane-lectern/model.fbx",
+        "concept": "assets/arcane-lectern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090376,
+        "model.fbx": 1671900
+      }
+    },
+    {
+      "id": "blacksmith-double-bellows",
+      "name": "Blacksmith Double Bellows",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        0.365,
+        0.232,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:02:03Z",
+      "method": "trellis",
+      "tags": [
+        "forge",
+        "air",
+        "leather",
+        "wood",
+        "blacksmithing"
+      ],
+      "files": {
+        "glb": "assets/blacksmith-double-bellows/model.glb",
+        "preview": "assets/blacksmith-double-bellows/preview.webp",
+        "fbx": "assets/blacksmith-double-bellows/model.fbx",
+        "concept": "assets/blacksmith-double-bellows/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087720,
+        "model.fbx": 1655020
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-alchemist-distillery",
+      "name": "Hand-Painted Fantasy Alchemist Distillery",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        2.351,
+        2.349,
+        1.6
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T04:37:02Z",
+      "method": "trellis",
+      "tags": [
+        "fantasy",
+        "alchemy",
+        "crafting",
+        "handpainted",
+        "laboratory"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-alchemist-distillery/model.glb",
+        "preview": "assets/hand-painted-fantasy-alchemist-distillery/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-alchemist-distillery/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1133344,
+        "model.fbx": 1961836
+      }
+    },
+    {
+      "id": "medieval-iron-brazier",
+      "name": "Medieval Iron Brazier",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        0.993,
+        0.803,
+        0.8
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T23:21:12Z",
+      "method": "trellis",
+      "tags": [
+        "brazier",
+        "iron",
+        "medieval"
+      ],
+      "files": {
+        "glb": "assets/medieval-iron-brazier/model.glb",
+        "preview": "assets/medieval-iron-brazier/preview.webp",
+        "fbx": "assets/medieval-iron-brazier/model.fbx",
+        "concept": "assets/medieval-iron-brazier/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1105444,
+        "model.fbx": 1831516
+      }
+    },
+    {
+      "id": "medieval-iron-cauldron",
+      "name": "Medieval Iron Cauldron",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        0.653,
+        0.653,
+        0.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T17:11:34Z",
+      "method": "trellis",
+      "tags": [
+        "cauldron",
+        "iron",
+        "cooking",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/medieval-iron-cauldron/model.glb",
+        "preview": "assets/medieval-iron-cauldron/preview.webp",
+        "fbx": "assets/medieval-iron-cauldron/model.fbx",
+        "concept": "assets/medieval-iron-cauldron/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127076,
+        "model.fbx": 1889132
+      }
+    },
+    {
+      "id": "medieval-pillory-stocks",
+      "name": "Medieval Pillory Stocks",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        1.946,
+        0.918,
+        1.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T19:51:37Z",
+      "method": "trellis",
+      "tags": [
+        "pillory",
+        "stocks",
+        "justice",
+        "town",
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-pillory-stocks/model.glb",
+        "preview": "assets/medieval-pillory-stocks/preview.webp",
+        "fbx": "assets/medieval-pillory-stocks/model.fbx",
+        "concept": "assets/medieval-pillory-stocks/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138232,
+        "model.fbx": 1937020
+      }
+    },
+    {
+      "id": "medieval-weapon-rack",
+      "name": "Medieval Weapon Rack",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        2.642,
+        1.629,
+        2.1
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:58:13Z",
+      "method": "trellis",
+      "tags": [
+        "medieval",
+        "storage",
+        "weaponry",
+        "castle"
+      ],
+      "files": {
+        "glb": "assets/medieval-weapon-rack/model.glb",
+        "preview": "assets/medieval-weapon-rack/preview.webp",
+        "fbx": "assets/medieval-weapon-rack/model.fbx",
+        "concept": "assets/medieval-weapon-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1148980,
+        "model.fbx": 2018348
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-alchemist-mortar",
+      "name": "Hand-painted Fantasy Alchemist Mortar",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.579,
+        0.45
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:38:10Z",
+      "method": "trellis",
+      "tags": [
+        "mortar",
+        "pestle",
+        "alchemy",
+        "crafting",
+        "ritual"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-alchemist-mortar/model.glb",
+        "preview": "assets/hand-painted-fantasy-alchemist-mortar/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-alchemist-mortar/model.fbx",
+        "concept": "assets/hand-painted-fantasy-alchemist-mortar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1091256,
+        "model.fbx": 1708812
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-runic-hammer",
+      "name": "Hand-Painted Fantasy Runic Hammer",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "hand-painted fantasy",
+      "tris": 3558,
+      "dims": [
+        1.751,
+        0.214,
+        0.95
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T05:59:09Z",
+      "method": "trellis",
+      "tags": [
+        "fantasy",
+        "hammer",
+        "runic",
+        "magic",
+        "blacksmith"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-runic-hammer/model.glb",
+        "preview": "assets/hand-painted-fantasy-runic-hammer/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-runic-hammer/model.fbx",
+        "concept": "assets/hand-painted-fantasy-runic-hammer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 464560,
+        "model.fbx": 1517164
+      }
+    },
+    {
+      "id": "medieval-blacksmith-anvil",
+      "name": "Medieval Blacksmith Anvil",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval",
+      "tris": 4208,
+      "dims": [
+        1.457,
+        0.473,
+        0.45
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T21:43:07Z",
+      "method": "trellis",
+      "tags": [
+        "anvil",
+        "blacksmith",
+        "medieval",
+        "tool",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-blacksmith-anvil/model.glb",
+        "preview": "assets/medieval-blacksmith-anvil/preview.webp",
+        "fbx": "assets/medieval-blacksmith-anvil/model.fbx",
+        "concept": "assets/medieval-blacksmith-anvil/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 502372,
+        "model.fbx": 1541020
+      }
+    },
+    {
+      "id": "medieval-carpenter-mallet",
+      "name": "Medieval Carpenter Mallet",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval",
+      "tris": 2954,
+      "dims": [
+        0.104,
+        0.151,
+        0.4
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:09:47Z",
+      "method": "trellis",
+      "tags": [
+        "hammer",
+        "woodworking",
+        "medieval",
+        "tool"
+      ],
+      "files": {
+        "glb": "assets/medieval-carpenter-mallet/model.glb",
+        "preview": "assets/medieval-carpenter-mallet/preview.webp",
+        "fbx": "assets/medieval-carpenter-mallet/model.fbx",
+        "concept": "assets/medieval-carpenter-mallet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 368408,
+        "model.fbx": 1333084
+      }
+    },
+    {
+      "id": "medieval-shave-horse",
+      "name": "Medieval Shave Horse",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        1.005,
+        0.662,
+        1.0
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T10:54:14Z",
+      "method": "trellis",
+      "tags": [
+        "shave-horse",
+        "woodworking",
+        "workholding",
+        "medieval-tool",
+        "carpentry"
+      ],
+      "files": {
+        "glb": "assets/medieval-shave-horse/model.glb",
+        "preview": "assets/medieval-shave-horse/preview.webp",
+        "fbx": "assets/medieval-shave-horse/model.fbx",
+        "concept": "assets/medieval-shave-horse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132852,
+        "model.fbx": 1925212
+      }
+    },
+    {
+      "id": "medieval-twybill",
+      "name": "Medieval Twybill",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "tris": 1820,
+      "dims": [
+        0.084,
+        0.355,
+        0.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T20:17:35Z",
+      "method": "trellis",
+      "tags": [
+        "twybill",
+        "roofing",
+        "axe",
+        "pick",
+        "carpentry",
+        "shingle"
+      ],
+      "files": {
+        "glb": "assets/medieval-twybill/model.glb",
+        "preview": "assets/medieval-twybill/preview.webp",
+        "fbx": "assets/medieval-twybill/model.fbx",
+        "concept": "assets/medieval-twybill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 261596,
+        "model.fbx": 1254044
+      }
+    },
+    {
+      "id": "medieval-woodworking-plane",
+      "name": "Medieval Woodworking Plane",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "tris": 4909,
+      "dims": [
+        0.246,
+        0.069,
+        0.1
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T17:19:02Z",
+      "method": "trellis",
+      "tags": [
+        "plane",
+        "woodworking",
+        "tool",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/medieval-woodworking-plane/model.glb",
+        "preview": "assets/medieval-woodworking-plane/preview.webp",
+        "fbx": "assets/medieval-woodworking-plane/model.fbx",
+        "concept": "assets/medieval-woodworking-plane/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 574496,
+        "model.fbx": 1528268
+      }
+    },
+    {
+      "id": "medieval-siege-mantlet",
+      "name": "Medieval Siege Mantlet",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "vehicles",
+      "style": "medieval",
+      "tris": 10000,
+      "dims": [
+        1.104,
+        1.784,
+        1.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T00:54:37Z",
+      "method": "trellis",
+      "tags": [
+        "siege",
+        "shield",
+        "wheels",
+        "medieval",
+        "mobile-cover"
+      ],
+      "files": {
+        "glb": "assets/medieval-siege-mantlet/model.glb",
+        "preview": "assets/medieval-siege-mantlet/preview.webp",
+        "fbx": "assets/medieval-siege-mantlet/model.fbx",
+        "concept": "assets/medieval-siege-mantlet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164040,
+        "model.fbx": 2177180
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-longsword",
+      "name": "Hand-Painted Fantasy Longsword",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 1444,
+      "dims": [
+        4.27,
+        14.444,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:30:14Z",
+      "method": "trellis",
+      "tags": [
+        "longsword",
+        "sword",
+        "weapon",
+        "medieval",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-longsword/model.glb",
+        "preview": "assets/hand-painted-fantasy-longsword/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-longsword/model.fbx",
+        "concept": "assets/hand-painted-fantasy-longsword/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 245864,
+        "model.fbx": 995356
+      }
+    },
+    {
+      "id": "medieval-flanged-mace",
+      "name": "Medieval Flanged Mace",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval",
+      "tris": 4826,
+      "dims": [
+        0.368,
+        0.362,
+        0.9
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T22:41:52Z",
+      "method": "trellis",
+      "tags": [
+        "weapon",
+        "mace",
+        "flanged",
+        "medieval"
+      ],
+      "files": {
+        "glb": "assets/medieval-flanged-mace/model.glb",
+        "preview": "assets/medieval-flanged-mace/preview.webp",
+        "fbx": "assets/medieval-flanged-mace/model.fbx",
+        "concept": "assets/medieval-flanged-mace/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 594604,
+        "model.fbx": 1699868
+      }
+    },
+    {
+      "id": "medieval-halberd",
+      "name": "Medieval Halberd",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 2616,
+      "dims": [
+        1.02,
+        0.37,
+        2.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T20:34:43Z",
+      "method": "trellis",
+      "tags": [
+        "halberd",
+        "polearm",
+        "axe",
+        "spike",
+        "hook",
+        "infantry"
+      ],
+      "files": {
+        "glb": "assets/medieval-halberd/model.glb",
+        "preview": "assets/medieval-halberd/preview.webp",
+        "fbx": "assets/medieval-halberd/model.fbx",
+        "concept": "assets/medieval-halberd/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 374808,
+        "model.fbx": 1128524
+      }
+    },
+    {
+      "id": "ornate-fantasy-greatsword",
+      "name": "Ornate Fantasy Greatsword",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 2105,
+      "dims": [
+        0.483,
+        0.227,
+        1.55
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T21:07:14Z",
+      "method": "trellis",
+      "tags": [
+        "greatsword",
+        "zweihander",
+        "fantasy",
+        "hand-painted",
+        "weapon"
+      ],
+      "files": {
+        "glb": "assets/ornate-fantasy-greatsword/model.glb",
+        "preview": "assets/ornate-fantasy-greatsword/preview.webp",
+        "fbx": "assets/ornate-fantasy-greatsword/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 302564,
+        "model.fbx": 1031996
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-airlock-frame",
+      "name": "Sci-Fi Hard Surface Airlock Frame",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.998,
+        1.785,
+        3.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T20:20:00Z",
+      "method": "trellis",
+      "tags": [
+        "airlock",
+        "modular",
+        "doorframe",
+        "corridor",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-airlock-frame/model.glb",
+        "preview": "assets/sci-fi-hard-surface-airlock-frame/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-airlock-frame/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-airlock-frame/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138012,
+        "model.fbx": 1860380
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-cargo-bay-door",
+      "name": "Sci-Fi Hard Surface Cargo Bay Door",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        3.156,
+        1.764,
+        3.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-15T21:53:37Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "door",
+        "cargo",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cargo-bay-door/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cargo-bay-door/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-cargo-bay-door/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cargo-bay-door/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136800,
+        "model.fbx": 1866188
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-habitat-module",
+      "name": "Sci-Fi Hard Surface Habitat Module",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi",
+      "tris": 9999,
+      "dims": [
+        5.431,
+        5.747,
+        6.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:42:11Z",
+      "method": "trellis",
+      "tags": [
+        "habitat",
+        "module",
+        "sci-fi",
+        "architecture"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-habitat-module/model.glb",
+        "preview": "assets/sci-fi-hard-surface-habitat-module/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-habitat-module/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-habitat-module/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144696,
+        "model.fbx": 2017260
+      }
+    },
+    {
+      "id": "sci-fi-landing-pad",
+      "name": "Sci-Fi Landing Pad",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        5.934,
+        5.743,
+        3.0
+      ],
+      "score": 5,
+      "usable": true,
+      "created": "2026-12-16T00:57:39Z",
+      "method": "trellis",
+      "tags": [
+        "landing-pad",
+        "platform",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-landing-pad/model.glb",
+        "preview": "assets/sci-fi-landing-pad/preview.webp",
+        "fbx": "assets/sci-fi-landing-pad/model.fbx",
+        "concept": "assets/sci-fi-landing-pad/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1169728,
+        "model.fbx": 2145260
+      }
+    },
+    {
+      "id": "cryo-pod-canister",
+      "name": "Cryo-Pod Canister",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.572,
+        1.458,
+        2.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:32:46Z",
+      "method": "trellis",
+      "tags": [
+        "cryo",
+        "transport",
+        "stasis",
+        "futuristic"
+      ],
+      "files": {
+        "glb": "assets/cryo-pod-canister/model.glb",
+        "preview": "assets/cryo-pod-canister/preview.webp",
+        "fbx": "assets/cryo-pod-canister/model.fbx",
+        "concept": "assets/cryo-pod-canister/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142476,
+        "model.fbx": 1969436
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-modular-crate",
+      "name": "Sci-Fi Hard Surface Modular Crate",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.992,
+        0.786,
+        0.7
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T16:02:44Z",
+      "method": "trellis",
+      "tags": [
+        "crate",
+        "storage",
+        "modular",
+        "logistics",
+        "hard-surface",
+        "container"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-modular-crate/model.glb",
+        "preview": "assets/sci-fi-hard-surface-modular-crate/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-modular-crate/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-modular-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139388,
+        "model.fbx": 1916892
+      }
+    },
+    {
+      "id": "hex-wall-sconce",
+      "name": "Hex Wall Sconce",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.55,
+        0.09,
+        0.55
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T18:46:09Z",
+      "method": "trellis",
+      "tags": [
+        "lighting",
+        "wall-mounted",
+        "modular",
+        "corridor"
+      ],
+      "files": {
+        "glb": "assets/hex-wall-sconce/model.glb",
+        "preview": "assets/hex-wall-sconce/preview.webp",
+        "fbx": "assets/hex-wall-sconce/model.fbx",
+        "concept": "assets/hex-wall-sconce/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133332,
+        "model.fbx": 1914828
+      }
+    },
+    {
+      "id": "wall-holo-projector",
+      "name": "Wall Holo Projector",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.563,
+        0.204,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T21:15:36Z",
+      "method": "trellis",
+      "tags": [
+        "hologram",
+        "projector",
+        "wall-mounted",
+        "tactical",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/wall-holo-projector/model.glb",
+        "preview": "assets/wall-holo-projector/preview.webp",
+        "fbx": "assets/wall-holo-projector/model.fbx",
+        "concept": "assets/wall-holo-projector/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124476,
+        "model.fbx": 1845388
+      }
+    },
+    {
+      "id": "sci-fi-wall-locker",
+      "name": "Sci-Fi Wall Locker",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.22,
+        0.533,
+        0.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:23:17Z",
+      "method": "trellis",
+      "tags": [
+        "locker",
+        "storage",
+        "corridor",
+        "hard-surface",
+        "modular"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-wall-locker/model.glb",
+        "preview": "assets/sci-fi-wall-locker/preview.webp",
+        "fbx": "assets/sci-fi-wall-locker/model.fbx",
+        "concept": "assets/sci-fi-wall-locker/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1093940,
+        "model.fbx": 1619708
+      }
+    },
+    {
+      "id": "drone-recharge-dock",
+      "name": "Drone Recharge Dock",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.512,
+        0.512,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T19:12:45Z",
+      "method": "trellis",
+      "tags": [
+        "drone",
+        "dock",
+        "charging",
+        "automation",
+        "station"
+      ],
+      "files": {
+        "glb": "assets/drone-recharge-dock/model.glb",
+        "preview": "assets/drone-recharge-dock/preview.webp",
+        "fbx": "assets/drone-recharge-dock/model.fbx",
+        "concept": "assets/drone-recharge-dock/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1152524,
+        "model.fbx": 1999980
+      }
+    },
+    {
+      "id": "low-poly-stylized-comm-relay",
+      "name": "Low-Poly Stylized Comm Relay",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        1.777,
+        1.783,
+        4.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:36:49Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "tech",
+        "tower",
+        "lowpoly",
+        "communication"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-comm-relay/model.glb",
+        "preview": "assets/low-poly-stylized-comm-relay/preview.webp",
+        "fbx": "assets/low-poly-stylized-comm-relay/model.fbx",
+        "concept": "assets/low-poly-stylized-comm-relay/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1177192,
+        "model.fbx": 2251004
+      }
+    },
+    {
+      "id": "low-poly-stylized-power-cell-charger",
+      "name": "Low-Poly Stylized Power Cell Charger",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.354,
+        0.259,
+        0.6
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T08:43:25Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "charger",
+        "power-cell",
+        "hard-surface",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-power-cell-charger/model.glb",
+        "preview": "assets/low-poly-stylized-power-cell-charger/preview.webp",
+        "fbx": "assets/low-poly-stylized-power-cell-charger/model.fbx",
+        "concept": "assets/low-poly-stylized-power-cell-charger/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094580,
+        "model.fbx": 1615740
+      }
+    },
+    {
+      "id": "low-poly-stylized-power-core",
+      "name": "Low-Poly Stylized Power Core",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        1.556,
+        1.558,
+        2.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T05:09:55Z",
+      "method": "trellis",
+      "tags": [
+        "power-core",
+        "energy",
+        "modular",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-power-core/model.glb",
+        "preview": "assets/low-poly-stylized-power-core/preview.webp",
+        "fbx": "assets/low-poly-stylized-power-core/model.fbx",
+        "concept": "assets/low-poly-stylized-power-core/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133840,
+        "model.fbx": 1900652
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-ion-thruster",
+      "name": "Sci-Fi Hard Surface Ion Thruster",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.919,
+        1.25,
+        0.8
+      ],
+      "score": 6,
+      "usable": true,
+      "created": "2026-12-15T22:57:47Z",
+      "method": "trellis",
+      "tags": [
+        "thruster",
+        "propulsion",
+        "engine"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-ion-thruster/model.glb",
+        "preview": "assets/sci-fi-hard-surface-ion-thruster/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-ion-thruster/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-ion-thruster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156940,
+        "model.fbx": 2103356
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-plasma-conduit",
+      "name": "Sci-Fi Hard Surface Plasma Conduit",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.464,
+        3.629,
+        2.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T03:54:56Z",
+      "method": "trellis",
+      "tags": [
+        "plasma",
+        "conduit",
+        "pipe",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-plasma-conduit/model.glb",
+        "preview": "assets/sci-fi-hard-surface-plasma-conduit/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-plasma-conduit/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-plasma-conduit/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1126724,
+        "model.fbx": 2028348
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-sentry-turret",
+      "name": "Sci-Fi Hard Surface Sentry Turret",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        0.725,
+        1.009,
+        1.3
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T06:51:34Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "turret",
+        "sentry",
+        "hard-surface",
+        "defense"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sentry-turret/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sentry-turret/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-sentry-turret/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sentry-turret/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134472,
+        "model.fbx": 1938492
+      }
+    },
+    {
+      "id": "sci-fi-oxygen-canister",
+      "name": "Sci-Fi Oxygen Canister",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 9042,
+      "dims": [
+        0.483,
+        0.483,
+        1.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T09:49:36Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "hard-surface",
+        "prop",
+        "equipment",
+        "oxygen"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-oxygen-canister/model.glb",
+        "preview": "assets/sci-fi-oxygen-canister/preview.webp",
+        "fbx": "assets/sci-fi-oxygen-canister/model.fbx",
+        "concept": "assets/sci-fi-oxygen-canister/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1009680,
+        "model.fbx": 1654604
+      }
+    },
+    {
+      "id": "sci-fi-power-relay",
+      "name": "Sci-Fi Power Relay",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 8756,
+      "dims": [
+        2.559,
+        1.366,
+        2.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T01:57:21Z",
+      "method": "trellis",
+      "tags": [
+        "power",
+        "relay",
+        "station"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-power-relay/model.glb",
+        "preview": "assets/sci-fi-power-relay/preview.webp",
+        "fbx": "assets/sci-fi-power-relay/model.fbx",
+        "concept": "assets/sci-fi-power-relay/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 993420,
+        "model.fbx": 1818860
+      }
+    },
+    {
+      "id": "sci-fi-radar-dish",
+      "name": "Sci-Fi Radar Dish",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        2.869,
+        2.874,
+        3.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T14:50:10Z",
+      "method": "trellis",
+      "tags": [
+        "radar",
+        "surveillance",
+        "hard-surface",
+        "antenna",
+        "outpost"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-radar-dish/model.glb",
+        "preview": "assets/sci-fi-radar-dish/preview.webp",
+        "fbx": "assets/sci-fi-radar-dish/model.fbx",
+        "concept": "assets/sci-fi-radar-dish/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134692,
+        "model.fbx": 1849756
+      }
+    },
+    {
+      "id": "sci-fi-server-rack",
+      "name": "Sci-Fi Server Rack",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.501,
+        1.096,
+        1.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T04:19:53Z",
+      "method": "trellis",
+      "tags": [
+        "server",
+        "rack",
+        "tech",
+        "props"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-server-rack/model.glb",
+        "preview": "assets/sci-fi-server-rack/preview.webp",
+        "fbx": "assets/sci-fi-server-rack/model.fbx",
+        "concept": "assets/sci-fi-server-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1149788,
+        "model.fbx": 1982764
+      }
+    },
+    {
+      "id": "mag-lock-torque-wrench",
+      "name": "Mag-Lock Torque Wrench",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 6280,
+      "dims": [
+        0.04,
+        0.18,
+        0.18
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T16:51:15Z",
+      "method": "trellis",
+      "tags": [
+        "wrench",
+        "magnetic",
+        "digital-display",
+        "battery",
+        "heavy-duty"
+      ],
+      "files": {
+        "glb": "assets/mag-lock-torque-wrench/model.glb",
+        "preview": "assets/mag-lock-torque-wrench/preview.webp",
+        "fbx": "assets/mag-lock-torque-wrench/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 765784,
+        "model.fbx": 1838044
+      }
+    },
+    {
+      "id": "plasma-cutter-tool",
+      "name": "Plasma Cutter Tool",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 9025,
+      "dims": [
+        0.346,
+        0.072,
+        0.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-16T19:10:50Z",
+      "method": "trellis",
+      "tags": [
+        "plasma",
+        "cutter",
+        "welder",
+        "handheld",
+        "industrial"
+      ],
+      "files": {
+        "glb": "assets/plasma-cutter-tool/model.glb",
+        "preview": "assets/plasma-cutter-tool/preview.webp",
+        "fbx": "assets/plasma-cutter-tool/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1012468,
+        "model.fbx": 1770428
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-plasma-torch",
+      "name": "Sci-Fi Hard Surface Plasma Torch",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 7233,
+      "dims": [
+        0.393,
+        0.126,
+        0.55
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-16T19:35:13Z",
+      "method": "trellis",
+      "tags": [
+        "plasma",
+        "cutter",
+        "torch",
+        "welding",
+        "industrial"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-plasma-torch/model.glb",
+        "preview": "assets/sci-fi-hard-surface-plasma-torch/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-plasma-torch/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 846284,
+        "model.fbx": 1760204
+      }
+    },
+    {
+      "id": "hover-pallet-jack",
+      "name": "Hover Pallet Jack",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.504,
+        0.595,
+        1.1
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T21:26:48Z",
+      "method": "trellis",
+      "tags": [
+        "hover",
+        "logistics",
+        "industrial",
+        "drone",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/hover-pallet-jack/model.glb",
+        "preview": "assets/hover-pallet-jack/preview.webp",
+        "fbx": "assets/hover-pallet-jack/model.fbx",
+        "concept": "assets/hover-pallet-jack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147264,
+        "model.fbx": 2011260
+      }
+    },
+    {
+      "id": "sci-fi-ion-blade",
+      "name": "Sci-Fi Ion Blade",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "weapons",
+      "style": "sci-fi hard surface",
+      "tris": 2644,
+      "dims": [
+        0.216,
+        0.407,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T01:11:20Z",
+      "method": "trellis",
+      "tags": [
+        "sword",
+        "energy",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-ion-blade/model.glb",
+        "preview": "assets/sci-fi-ion-blade/preview.webp",
+        "fbx": "assets/sci-fi-ion-blade/model.fbx",
+        "concept": "assets/sci-fi-ion-blade/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 360172,
+        "model.fbx": 1310732
+      }
+    }
+  ]
+}

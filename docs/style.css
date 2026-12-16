@@ -105,3 +105,9 @@ summary { cursor: pointer; font-weight: 600; }
 .curcat input { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: inherit; font: inherit; }
 .savebar { border-color: #f59e0b; }
 .okbar { margin-bottom: 16px; }
+
+.lagerbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin: 12px 0; padding: 12px 14px; border: 1px solid var(--line, #2a3345); border-radius: 12px; background: rgba(255,255,255,.03); font-size: 14px; }
+.lagerbar .lb-text span { color: var(--muted); }
+.lagerbar .lb-btns { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.lagerbar .ot-btn { text-decoration: none; padding: 9px 16px; font-size: 14px; }
+.lagerbar .lb-link { color: var(--accent); text-decoration: none; }

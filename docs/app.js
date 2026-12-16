@@ -101,6 +101,7 @@
     list = [...list];
     if (s === "old") list.sort((a, b) => a.created.localeCompare(b.created));
     else if (s === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+    else if (s === "lager") { const pk = (z) => z.theme || "~"; list.sort((p, q) => pk(p).localeCompare(pk(q)) || catOf(p).localeCompare(catOf(q)) || p.name.localeCompare(q.name)); }
     else if (s === "tris") list.sort((a, b) => a.tris - b.tris);
     return list;
   }
@@ -253,6 +254,11 @@
 
   /* ---------- Events ---------- */
   $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+  // Lagerist: Inventar-Zusammenfassung
+  fetch("inventory.json", { cache: "no-cache" }).then((r) => r.json()).then((i) => {
+    const packs = Object.entries(i.by_pack || {}).map(([k, v]) => `${k}: ${v.count}`).join(" · ");
+    $("lb-sum").textContent = `${i.count} Assets · ${i.usable} brauchbar · ${packs}` + (i.problems?.length ? ` · ⚠ ${i.problems.length} Auffälligkeiten` : " · alles sortiert ✓");
+  }).catch(() => { $("lb-sum").textContent = "Inventar wird beim nächsten Build erstellt."; });
   // Pakete (Themen) aus status.json: Mittelalter-Fantasy, Sci-Fi ...
   state.pack = "";
   fetch("status.json", { cache: "no-cache" }).then((r) => r.json()).then((s) => {

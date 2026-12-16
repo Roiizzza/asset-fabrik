@@ -46,6 +46,15 @@
     </section>
     <section id="office" class="office" aria-label="Büro-Ansicht" hidden></section>
 
+    <section class="lagerbar" aria-label="Lager">
+      <div class="lb-text"><strong>📦 Lager</strong> <span id="lb-sum">Der Lagerist zählt …</span></div>
+      <div class="lb-btns">
+        <a class="ot-btn" id="lb-zip" href="assets-all.zip" download>⬇ Alle Assets (ZIP)</a>
+        <a class="lb-link" href="inventory.csv" download>📋 Inventar (CSV)</a>
+        <a class="lb-link" href="inventory.json" download>{ } Inventar (JSON)</a>
+      </div>
+    </section>
+
     <section class="toolbar" aria-label="Filter">
       <input id="q" type="search" placeholder="Suchen: Name, Tag, Stil …" autocomplete="off">
       <select id="mode" aria-label="Auswahl-Filter">
@@ -58,6 +67,7 @@
         <option value="new">Neueste zuerst</option>
         <option value="old">Älteste zuerst</option>
         <option value="name">Name A–Z</option>
+        <option value="lager">Lager-Ordnung (Paket › Kategorie)</option>
         <option value="tris">Wenigste Dreiecke</option>
       </select>
     </section>

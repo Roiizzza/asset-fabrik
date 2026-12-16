@@ -25,6 +25,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lagerist - Inventar und Gesamt-ZIP
+        run: pip install pyyaml -q && python pipeline/lagerist.py --zip docs/assets-all.zip
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
