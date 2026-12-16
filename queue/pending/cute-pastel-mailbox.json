@@ -44,6 +44,6 @@
   "trellis_prompt": "cute pastel blue mailbox rounded shape red flag silver post low poly",
   "build_notes": "The post is a tall cylinder. The mailbox body is a box with a half-cylinder on top (arched roof). The door is a box covering the front face. The flag is a thin box pivoting on a small cylinder. The flag pivot base is a box. A small lock box sits on the door. A base plate box sits at the bottom of the post. The roof overhang is a scaled box.",
   "created": "2026-12-16T08:16:51Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
