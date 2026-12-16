@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-energy-crate",
+  "name": "Retro Arcade Energy Crate",
+  "category": "containers",
+  "style": "retro arcade",
+  "description": "Ein schwebender Energiespeicher-Würfel mit Gitterrahmen, Leuchtröhren, Warnstreifen und Tragegriffen. Reinster Arcade-Sci-Fi-Loot.",
+  "tags": [
+    "crate",
+    "energy",
+    "power-core",
+    "retro",
+    "loot",
+    "sci-fi"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3a3a4a",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark sci-fi panel metal texture, hexagonal grid, top-down"
+    },
+    {
+      "name": "hazard_stripes",
+      "color": "#ffcc00",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable yellow black diagonal hazard stripe texture, top-down"
+    },
+    {
+      "name": "energy_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Retro arcade energy crate, cubic wireframe structure made of thick beams, glowing cyan energy core cylinder inside, yellow black hazard stripes on corners, two carry handle loops, vent grilles on sides, neon glow, isometric view, plain dark background",
+  "trellis_prompt": "retro arcade energy crate glowing cyan core hazard stripes wireframe",
+  "build_notes": "Outer frame consists of 12 thick boxes forming cube edges. 8 corner protectors are cylinders. Energy core is a glowing cylinder in center. Two handle loops are tori on top edges. Vent grilles are boxes with cylindrical holes (boolean or modeled as separate bars). Hazard stripes are thin boxes on corner protectors. Energy rings are two tori around core. Base plate is a thin box.",
+  "created": "2026-12-16T04:37:19Z",
+  "attempts": 0
+}

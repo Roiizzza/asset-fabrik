@@ -1,0 +1,47 @@
+{
+  "id": "retro-arcade-comms-array",
+  "name": "Retro Arcade Comms Array",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein klobiger Retro-Satellit mit parabolischem Reflektor, vier Antennen und blinkendem Kontrollmodul. Typische Arcade-Ästhetik mit leuchtenden Akzenten.",
+  "tags": [
+    "satellite",
+    "communications",
+    "retro",
+    "arcade",
+    "hard-surface"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.0,
+    2.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#e0e0e0",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable smooth white plastic texture, subtle scratches, top-down"
+    },
+    {
+      "name": "grey_metal",
+      "color": "#808080",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed aluminium metal texture, top-down"
+    },
+    {
+      "name": "glowing_blue",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Retro arcade style communications satellite, chunky geometric shapes, parabolic dish, four thin antennas, blinking control lights, white plastic and grey metal, glowing cyan accents, isometric view, plain background",
+  "trellis_prompt": "retro arcade satellite comms array white plastic grey metal glowing cyan",
+  "build_notes": "Base is a large box. Central mast is a tall cylinder. Dish is a flattened cone or parabola approximation using a scaled cone. Four antenna masts are thin cylinders at 45 degrees. Control module is a box on the mast. Blinking lights are small spheres or boxes on the module. Cable runs are thin cylinders connecting dish to module. Mounting brackets are small boxes at base corners.",
+  "created": "2026-12-16T04:37:19Z",
+  "attempts": 0
+}
