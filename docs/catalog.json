@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T23:38:28Z",
-  "count": 194,
+  "generated": "2026-12-16T23:57:47Z",
+  "count": 195,
   "categories": {
     "decoration": 19,
     "containers": 18,
@@ -9,7 +9,7 @@
     "tools": 18,
     "furniture": 17,
     "architecture": 17,
-    "nature": 15,
+    "nature": 16,
     "weapons": 14,
     "food": 14,
     "characters-accessories": 14,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-tree-stump",
+      "name": "Hand-Painted Fantasy Tree Stump",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "A stylized tree stump with visible growth rings, a few protruding roots, and a small mushroom cap on top, all built from cylinders, cones, and a torus for the ring detail. Hand‑painted textures give a storybook feel.",
+      "tags": [
+        "tree-stump",
+        "nature",
+        "fantasy",
+        "hand-painted"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.352,
+        1.342,
+        0.5
+      ],
+      "created": "2026-12-16T23:57:09Z",
+      "method": "trellis",
+      "materials": [
+        "bark_wood",
+        "mushroom_cap",
+        "root_wood"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-tree-stump/model.glb",
+        "preview": "assets/hand-painted-fantasy-tree-stump/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-tree-stump/model.fbx",
+        "concept": "assets/hand-painted-fantasy-tree-stump/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1178364,
+        "model.fbx": 2257564
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Baumstumpf mit Wurzeln und flacher Schnittfläche, dem jedoch der Pilz, das Astloch und viele handgezeichnete Details fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-floor-lamp",
       "name": "Post-Apocalyptic Scrap Floor Lamp",

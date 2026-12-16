@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly retro arcade pixel jetpack white red tanks",
   "build_notes": "Main chassis is a large rounded box. Two fuel tanks are vertical cylinders attached to the sides. Two engine nozzles are cones pointing downward at the bottom. A control box sits on top front with a flat cylinder display. Shoulder straps are flattened boxes curving over the tanks. An antenna is a thin cylinder on top. Thruster flames are elongated cones with a torus base. Mounting clips are small boxes on the back.",
   "created": "2026-12-16T22:52:51Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly post-apocalyptic jury rigged power cell wires fins",
   "build_notes": "Core cell body is a rectangular box. Cooling fins are thin boxes stacked on two sides. Copper coil windings are torus primitives wrapped around the midsection. Jury-rigged clamps are C-shaped boxes bolted on. Cable bundles are groups of cylinders exiting the top. A status LED cluster is small cylinders on one end. Duct tape patches are thin boxes with rounded edges. Mounting feet are cones at the bottom corners.",
   "created": "2026-12-16T22:52:51Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

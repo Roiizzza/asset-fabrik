@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T23:38:28Z",
-  "count": 194,
+  "generated": "2026-12-16T23:57:47Z",
+  "count": 195,
   "usable": 27,
-  "triangles": 1690828,
+  "triangles": 1700828,
   "by_pack": {
     "Allrounder": {
-      "count": 122,
+      "count": 123,
       "categories": {
         "vehicles": 15,
         "characters-accessories": 14,
         "food": 14,
+        "nature": 13,
         "furniture": 12,
-        "nature": 12,
         "containers": 11,
         "decoration": 10,
         "props": 10,
@@ -2406,6 +2406,40 @@
       "bytes": {
         "model.glb": 1174780,
         "model.fbx": 2191228
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-tree-stump",
+      "name": "Hand-Painted Fantasy Tree Stump",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        1.352,
+        1.342,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T23:57:09Z",
+      "method": "trellis",
+      "tags": [
+        "tree-stump",
+        "nature",
+        "fantasy",
+        "hand-painted"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-tree-stump/model.glb",
+        "preview": "assets/hand-painted-fantasy-tree-stump/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-tree-stump/model.fbx",
+        "concept": "assets/hand-painted-fantasy-tree-stump/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1178364,
+        "model.fbx": 2257564
       }
     },
     {

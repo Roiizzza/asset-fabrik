@@ -1,0 +1,195 @@
+{
+  "id": "hand-painted-fantasy-tree-stump",
+  "name": "Hand-Painted Fantasy Tree Stump",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "A stylized tree stump with visible growth rings, a few protruding roots, and a small mushroom cap on top, all built from cylinders, cones, and a torus for the ring detail. Hand‑painted textures give a storybook feel.",
+  "tags": [
+    "tree-stump",
+    "nature",
+    "fantasy",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "bark_wood",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough bark texture with visible growth rings, top-down"
+    },
+    {
+      "name": "mushroom_cap",
+      "color": "#E53935",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red mushroom cap texture, top-down"
+    },
+    {
+      "name": "root_wood",
+      "color": "#8D6E63",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark root wood texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T23:57:09Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10845,
+  "dims": [
+    1.352,
+    1.342,
+    0.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein Baumstumpf mit Wurzeln und flacher Schnittfläche, dem jedoch der Pilz, das Astloch und viele handgezeichnete Details fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner Baumstumpf mit ausladenden Wurzeln, dem jedoch Pilz, Moos, Astloch und Jahresringe fehlen.",
+      "geometry_problems": [
+        "Pilz fehlt komplett: Zentral auf der Schnittfläche einen roten Pilzhut mit grünem Stiel hinzufügen (Kegel/Kugel + dünner Zylinder).",
+        "Astloch fehlt: Rechts vorne am Stamm eine runde Vertiefung als Astloch einfügen.",
+        "Moos fehlt: Auf Stamm, Wurzeln und Schnittfläche unregelmäßige grüne Moosklumpen hinzufügen.",
+        "Jahresringe fehlen: Auf der oberen Schnittfläche konzentrische Ringe als Vertiefung oder Erhebung modellieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kompakter, blockiger Baumstumpf mit verkürzten Wurzeln, ohne Pilz auf der Schnittfläche und ohne Astloch.",
+      "geometry_problems": [
+        "Pilz fehlt auf der Schnittfläche; füge zentral auf der Oberseite einen Pilz mit rotem Hut und grünem Stiel hinzu (Höhe ca. 0.1 m, Hutdurchmesser ca. 0.15 m).",
+        "Wurzeln sind als eine breite, verschmolzene Sockelbasis ausgebildet statt als 6-8 separate, radiär nach außen/unten spitz zulaufende Wurzeln; trenne die Basis in einzelne Wurzeln und verlängere sie um ca. 0.15 m nach außen.",
+        "Astloch rechts vorne am Stamm fehlt; füge eine runde Vertiefung mit ca. 0.05 m Durchmesser im Stammbereich hinzu.",
+        "Schnittfläche oben hat keine Jahresringe und ist einheitlich rosa gefärbt; forme die Oberseite als flache, moosbewachsene Fläche mit sichtbaren konzentrischen Jahresringen um."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Baumstumpf mit Wurzeln und flacher Schnittfläche, dem jedoch der Pilz, das Astloch und viele handgezeichnete Details fehlen.",
+      "geometry_problems": [
+        "Pilz auf der Schnittfläche fehlt komplett; füge einen zentralen Pilz mit rotem Hut und grünem Stiel hinzu, ca. 0.1 m hoch.",
+        "Wurzeln zu kurz und zu wenige; forme die Basis um zu 6-8 radiär ausladenden, spitz zulaufenden Wurzeln, die ca. 0.15 m nach außen/unten reichen.",
+        "Astloch rechts vorne am Stamm fehlt; füge eine runde Vertiefung mit ca. 0.05 m Durchmesser hinzu.",
+        "Moos-Klumpen auf Stamm und Wurzeln zu spärlich; füge unregelmäßige grüne Moos-Klumpen an den Übergängen hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kompakter, zu kurzer Baumstumpf ohne Pilz, ohne Jahresringe und ohne Astloch, mit nur angedeuteten Wurzeln.",
+      "geometry_problems": [
+        "Pilz fehlt komplett auf der Schnittfläche; zentralen roten Pilzhut mit grünem Stiel auf die Oberseite setzen.",
+        "Astloch fehlt rechts vorne am Stamm; runde Vertiefung im Stammbereich hinzufügen.",
+        "Wurzeln sind nicht als 6-8 separate verjüngte Zylinder/Kegel radiell nach außen/unten ausgebildet; Wurzelbasis in einzelne spitz zulaufende Wurzeln aufteilen.",
+        "Stamm ist zu kurz und zu breit; Höhe auf ca. 0.5 m und Breite auf ca. 0.6 m anpassen, um Referenz-Proportionen zu erreichen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu hoher, schmaler Baumstumpf ohne Pilz und ohne ausladende Wurzelbasis, mit rosa Schnittfläche und gräulicher Rinde.",
+      "geometry_problems": [
+        "Pilz: Füge einen roten Pilzhut mit weißen Punkten und grünen Stiel zentral auf die Schnittfläche hinzu.",
+        "Wurzeln: Füge 6-8 radiale, verjüngte Wurzeln an der Basis hinzu, die nach außen und unten spitz zulaufen und die Basis verbreitern.",
+        "Schnittfläche: Ersetze die flache rosa Oberfläche durch einen flachen Zylinder mit sichtbaren Jahresringen und Moosbewachsung.",
+        "Stamm: Füge vertikale Rindenfurchen und ein Astloch rechts vorne hinzu und mache die Kontur unregelmäßiger."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1178364,
+    "model.fbx": 2257564
+  }
+}

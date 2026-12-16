@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T23:38:28Z",
-  "pending": 41,
+  "updated": "2026-12-16T23:57:47Z",
+  "pending": 40,
   "failed": 110,
-  "today": 164,
+  "today": 165,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 164,
-    "trixie": 164,
-    "vera": 742,
-    "ida": 41
+    "flo": 165,
+    "trixie": 165,
+    "vera": 747,
+    "ida": 40
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 194,
+  "total": 195,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-tree-stump",
+      "name": "Hand-Painted Fantasy Tree Stump",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:57:09Z"
+    },
     {
       "id": "post-apocalyptic-scrap-floor-lamp",
       "name": "Post-Apocalyptic Scrap Floor Lamp",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:20:06Z"
-    },
-    {
-      "id": "cute-pastel-hot-air-balloon",
-      "name": "Cute Pastel Hot Air Balloon",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:13:54Z"
     }
   ]
 }
