@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi hard surface modular fuel cell rack with four cylinders",
   "build_notes": "Build frame from four corner boxes and four horizontal rail boxes. Insert four tall cylinder cell bodies into slots. Top each cell with a cone nozzle. Construct side pipe manifold from boxes and cylinders. Add small cylinder gauges on manifold. Attach box locking levers on frame front. Place thin box LED strip across front. Add four box base feet. Detail with cylinder hose connections on manifold.",
   "created": "2026-12-16T16:44:13Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
