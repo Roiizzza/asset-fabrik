@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-watchtower",
+  "name": "Cartoon Chunky Watchtower",
+  "category": "architecture",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, freundlicher Wachturm mit Plattform, Zinnen, Leiter, Fahne und Fenstern, gebaut aus dicken Holzbohlen und Schindeldach.",
+  "tags": [
+    "architecture",
+    "tower",
+    "defense",
+    "cartoon",
+    "fantasy"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    3.0,
+    3.0,
+    7.0
+  ],
+  "materials": [
+    {
+      "name": "wood_plank",
+      "color": "#8d6e63",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wooden planks texture, thick grain, warm brown, hand-painted feel"
+    },
+    {
+      "name": "roof_shingle",
+      "color": "#b71c1c",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon roof shingles texture, overlapping red tiles, simplified"
+    },
+    {
+      "name": "metal_band",
+      "color": "#424242",
+      "roughness": 0.5,
+      "metallic": 0.8
+    }
+  ],
+  "image_prompt": "cartoon chunky wooden watchtower, square base, four thick legs, platform with crenellations, pyramidal red shingle roof, ladder on side, flag pole with banner, shuttered windows, thick outlines, bright saturated colors, isometric, isolated",
+  "trellis_prompt": "cartoon chunky wooden watchtower with crenellations and red roof",
+  "build_notes": "Four large tapered boxes form the splayed legs. A thick box connects them at the base. A large box sits atop as the floor platform. Four wall sections are boxes with window cutouts (smaller boxes subtracted or framed). A tall cone with 4 sides forms the pyramidal roof. A thin cylinder on the roof peak holds a flag (flat box). A ladder consists of two long boxes (rails) and short cylinders (rungs). Crenellations are alternating boxes on the platform edge. Metal bands (thin cylinders) wrap the leg bases.",
+  "created": "2026-12-16T04:23:56Z",
+  "attempts": 0
+}

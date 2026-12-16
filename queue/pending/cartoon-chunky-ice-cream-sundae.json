@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-ice-cream-sundae",
+  "name": "Cartoon Chunky Ice Cream Sundae",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensioniertes, stilisiertes Eisbecher-Dessert mit drei Kugeln, Sahnehaube, Kirsche, Waffelrolle und Schokosoße in knalligen Farben.",
+  "tags": [
+    "food",
+    "dessert",
+    "icecream",
+    "cartoon",
+    "stylized"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.22,
+    0.22,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "ceramic",
+      "color": "#ffffff",
+      "roughness": 0.2,
+      "metallic": 0
+    },
+    {
+      "name": "icecream",
+      "color": "#ffb6c1",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "toppings",
+      "color": "#8b4513",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable chocolate sauce drizzle texture, glossy brown"
+    }
+  ],
+  "image_prompt": "cartoon chunky ice cream sundae, three large scoops pink white brown, whipped cream torus swirl, bright red cherry with stem, wafer stick, chocolate sauce drizzle, colorful sprinkles, waffle bowl, vibrant colors, thick outlines, isolated white background",
+  "trellis_prompt": "cartoon chunky ice cream sundae with three scoops whipped cream and cherry",
+  "build_notes": "The bowl is a wide, short cylinder with a slightly flared rim. Three large spheres sit stacked as ice cream scoops. A torus stacked on the top scoop forms the whipped cream swirl. A small sphere with a thin cylinder stem is the cherry. A long thin box rotated diagonally acts as the wafer stick. Flattened spheres drizzled down the sides represent chocolate sauce. Small flattened boxes on top are sprinkles. A cube on the side represents a brownie chunk.",
+  "created": "2026-12-16T04:23:56Z",
+  "attempts": 0
+}
