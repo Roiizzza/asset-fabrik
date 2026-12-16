@@ -1,0 +1,47 @@
+{
+  "id": "retro-arcade-data-kiosk",
+  "name": "Retro Arcade Data Kiosk",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "A compact retro-futuristic data kiosk with a glowing screen, keyboard, and antenna, built from blocky primitives.",
+  "tags": [
+    "sci-fi",
+    "retro",
+    "kiosk",
+    "hard-surface"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.6,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#3a3a3a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#001f3f",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing CRT screen texture, top-down"
+    },
+    {
+      "name": "plastic_keys",
+      "color": "#1a1a1a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style sci-fi data kiosk, isolated on neutral background, vibrant neon colors, low-poly hard-surface",
+  "trellis_prompt": "retro arcade sci-fi data kiosk with neon screen and keyboard",
+  "build_notes": "The base is a wide box for the cabinet floor. Two vertical boxes form the side panels. A horizontal box on top creates the marquee. A flattened cylinder serves as the curved screen. A smaller box in front acts as the keyboard deck. Four thin cylinders represent the antenna mast. Small boxes form the coin slot and button cluster. Additional thin boxes add decorative panel lines.",
+  "created": "2026-12-16T15:45:25Z",
+  "attempts": 0
+}

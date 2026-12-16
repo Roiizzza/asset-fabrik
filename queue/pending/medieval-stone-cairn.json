@@ -1,0 +1,40 @@
+{
+  "id": "medieval-stone-cairn",
+  "name": "Medieval Stone Cairn",
+  "category": "nature",
+  "style": "medieval",
+  "description": "A stacked stone cairn composed of irregular blocky stones, suitable for medieval landscapes.",
+  "tags": [
+    "nature",
+    "medieval",
+    "cairn",
+    "stone"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.9,
+    0.9,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7d7d7d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone texture, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#2e4d2e",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable moss patches texture, top-down"
+    }
+  ],
+  "image_prompt": "Medieval stone cairn, low-poly, isolated on neutral background, hand-painted style",
+  "trellis_prompt": "medieval stone cairn stacked rough stones with moss",
+  "build_notes": "The cairn consists of nine irregular boxes of varying sizes stacked in a tapered pile. Each stone is a box with slight random scaling. Four prisms serve as angular capstones at the top. Thin flattened boxes represent moss patches on the upper surfaces. Small cylinders act as pebbles lodged in gaps. The base stones are wider boxes for stability. The overall silhouette remains blocky and geometric.",
+  "created": "2026-12-16T15:45:25Z",
+  "attempts": 0
+}

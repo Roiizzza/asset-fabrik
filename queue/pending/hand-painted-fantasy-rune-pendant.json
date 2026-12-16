@@ -1,0 +1,47 @@
+{
+  "id": "hand-painted-fantasy-rune-pendant",
+  "name": "Hand-Painted Fantasy Rune Pendant",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "A flat pendant with a central rune, bail, and decorative border, modeled from boxes and cylinders.",
+  "tags": [
+    "fantasy",
+    "accessory",
+    "pendant",
+    "rune"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.06,
+    0.05,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "pendant_metal",
+      "color": "#b87333",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged bronze texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#00ffff",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted glowing rune texture, top-down"
+    },
+    {
+      "name": "leather_cord",
+      "color": "#4b2e1e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy rune pendant, isolated, neutral background, stylized low-poly",
+  "trellis_prompt": "hand-painted fantasy rune pendant with bronze bail and leather cord",
+  "build_notes": "A thin flat box forms the pendant face. A small cylinder on top creates the bail loop. The central rune is built from several tiny boxes arranged in a symbolic shape. A border of thin boxes runs around the edge. Two tiny cylinders on the sides represent decorative rivets. A long thin box attaches to the bail for the leather cord. Additional small boxes add subtle bevel details.",
+  "created": "2026-12-16T15:45:25Z",
+  "attempts": 0
+}
