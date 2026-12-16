@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T01:29:34Z",
-  "pending": 12,
+  "updated": "2026-12-16T01:31:28Z",
+  "pending": 11,
   "failed": 22,
-  "today": 10,
+  "today": 11,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 10,
-    "trixie": 10,
-    "vera": 43,
-    "ida": 12
+    "flo": 11,
+    "trixie": 11,
+    "vera": 48,
+    "ida": 11
   },
-  "total": 120,
+  "total": 121,
   "recent": [
+    {
+      "id": "cartoon-chunky-executioner-axe",
+      "name": "Cartoon Chunky Executioner Axe",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T01:27:19Z"
+    },
     {
       "id": "post-apocalyptic-crowbar",
       "name": "Post-Apocalyptic Crowbar",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:30:57Z"
-    },
-    {
-      "id": "medieval-carpenter-mallet",
-      "name": "Medieval Carpenter Mallet",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:09:47Z"
     }
   ]
 }

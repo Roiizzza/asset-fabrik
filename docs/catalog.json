@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-16T01:29:34Z",
-  "count": 120,
+  "generated": "2026-12-16T01:31:28Z",
+  "count": 121,
   "categories": {
     "tools": 11,
     "food": 11,
     "architecture": 11,
     "vehicles": 11,
     "furniture": 11,
+    "weapons": 10,
     "containers": 10,
     "props": 10,
     "nature": 10,
-    "weapons": 9,
     "characters-accessories": 9,
     "decoration": 9,
     "sci-fi": 8
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-executioner-axe",
+      "name": "Cartoon Chunky Executioner Axe",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "Ein massives, überdimensioniertes Henkerbeil mit breiter Klinge, dickem Stiel, Metallbändern und einem keulenförmigen Gegengewicht.",
+      "tags": [
+        "heavy-weapon",
+        "axe",
+        "fantasy",
+        "oversized"
+      ],
+      "tris": 2807,
+      "dims": [
+        0.556,
+        0.138,
+        1.4
+      ],
+      "created": "2026-12-16T01:27:19Z",
+      "method": "trellis",
+      "materials": [
+        "steel_blade",
+        "wood_handle",
+        "iron_bands"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-executioner-axe/model.glb",
+        "preview": "assets/cartoon-chunky-executioner-axe/preview.webp",
+        "fbx": "assets/cartoon-chunky-executioner-axe/model.fbx",
+        "concept": "assets/cartoon-chunky-executioner-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 356700,
+        "model.fbx": 1106060
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob gearbeitete Axt mit dreieckiger statt sichelförmiger Klinge, drei Eisenbänder ohne sichtbare Nieten und einem zu zylindrischen Griff.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-crowbar",
       "name": "Post-Apocalyptic Crowbar",

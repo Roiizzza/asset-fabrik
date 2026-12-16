@@ -1,0 +1,188 @@
+{
+  "id": "cartoon-chunky-executioner-axe",
+  "name": "Cartoon Chunky Executioner Axe",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein massives, überdimensioniertes Henkerbeil mit breiter Klinge, dickem Stiel, Metallbändern und einem keulenförmigen Gegengewicht.",
+  "tags": [
+    "heavy-weapon",
+    "axe",
+    "fantasy",
+    "oversized"
+  ],
+  "size_m": [
+    0.7,
+    0.12,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "steel_blade",
+      "color": "#929ba1",
+      "roughness": 0.25,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture with subtle scratch lines, top-down"
+    },
+    {
+      "name": "wood_handle",
+      "color": "#c8864c",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain texture with visible knots, top-down"
+    },
+    {
+      "name": "iron_bands",
+      "color": "#7d878d",
+      "roughness": 0.4,
+      "metallic": 0.9
+    }
+  ],
+  "created": "2026-12-16T01:27:19Z",
+  "method": "trellis",
+  "tris": 2807,
+  "verts": 2013,
+  "dims": [
+    0.556,
+    0.138,
+    1.4
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob gearbeitete Axt mit dreieckiger statt sichelförmiger Klinge, drei Eisenbänder ohne sichtbare Nieten und einem zu zylindrischen Griff.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob gearbeitete Axt mit dreieckiger statt sichelförmiger Klinge, drei Eisenbänder ohne sichtbare Nieten und einem zu zylindrischen Griff.",
+      "geometry_problems": [
+        "Klinge (steel_blade): Form von dreieckig/spitz zu sichelförmig/halbmondförmig ändern, Breite um ca. 0.15 m vergrößern und Unterkante geschwungen ausbilden.",
+        "Griff (wood_handle): Leicht konisch nach unten verjüngen, aktuell zu gleichmäßig zylindrisch.",
+        "Eisenbaender (iron_bands): Sichtbare Nieten (kleine Zylinder ca. 0.02 m) in jedes der drei Bänder einfügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell sieht aus wie eine symmetrische Fantasy-Doppelaxt mit vertikalem Griff, nicht wie das einseitige, sichelförmige Cartoon-Henkerbeil der Referenz.",
+      "geometry_problems": [
+        "Klinge: Entferne die linke Klingenhälfte und forme die verbleibende Klinge zu einem massiven, einseitig sichelförmigen Block mit geschwungener Unterkante, entsprechend der Referenz.",
+        "Griff: Drehe den Griff diagonal nach unten links, vergrößere den oberen Durchmesser auf ca. 0.1 m und lasse ihn konisch zum abgerundeten Ende verjüngen.",
+        "Eisenbänder: Platziere drei zylindrische Eisenbänder mit je zwei sichtbaren Nieten am Holzgriff in den Positionen der Referenz (oben unter Klinge, Mitte, unten)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Das Modell zeigt eine beidseitig spitz zulaufende Fantasy-Axt mit dünnem, gedrehtem Griff statt einer sichelförmigen, massiven Henkeraxt mit dickem Holzstiel.",
+      "geometry_problems": [
+        "Klinge: Ersetze die beidseitig spitze, dünne Plattenklinge durch eine massive, sichelförmige Blockklinge mit einseitiger Schneide und ca. 0.1 m Dicke, die nach oben rechts geschwungen ist.",
+        "Griff: Ersetze den dünnen, gedrehten Holzgriff durch einen glatten, zylindrischen Griff mit leicht konischer Verjüngung nach unten und einem Durchmesser von ca. 0.12 m.",
+        "Griffende: Runde das untere Griffende keulenförmig ab, statt es spitz oder offen zu lassen.",
+        "Eisenbänder: Positioniere die drei zylindrischen Eisenbänder mit Nieten korrekt am glatten Griff (oben unter Klinge, Mitte, unten), da der aktuelle gedrehte Griff die Bänder verzerrt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine symmetrische Streitaxt mit beidseitigen Klingen statt eines einseitigen Henkerbeils mit sichelförmiger Klinge; Griff und Bänder sind vorhanden, aber Proportionen und Klingenform weichen stark ab.",
+      "geometry_problems": [
+        "Klinge: Von symmetrischer Streitaxt-Form in einseitige, große sichelförmige Klinge (oben/rechts) umformen, mit geschärfter Unterkante, stumpfer Oberseite und massiver Dicke; Breite ca. 0.7 m.",
+        "Griff: Zu dünn und gleichmäßig zylindrisch; auf Zielmaße bringen und leicht konisch nach unten verjüngen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob ähnliche Axt mit viel zu dünnem Griff und nicht sichelförmiger Klinge, die nicht chunky wirkt.",
+      "geometry_problems": [
+        "Klinge: Sichelförmige/halbmondförmige Form fehlen; Klinge zu spitz und schmal, Breite auf ca. 0.5 m erhöhen und Unterkante geschwungen ausformen.",
+        "Griff: Zu dünn, Durchmesser auf ca. 0.1 m erhöhen, leicht konisch verjüngen und Ende abgerundet statt spitz gestalten.",
+        "Eisenbänder: Drei zylindrische Ringe mit Nieten fehlen oder sind unsichtbar; als Ringe um den Griff bei Klingenansatz, Mitte und unterem Ende hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 356700,
+    "model.fbx": 1106060
+  }
+}
