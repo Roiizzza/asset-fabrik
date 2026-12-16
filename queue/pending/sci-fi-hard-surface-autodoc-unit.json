@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-autodoc-unit",
+  "name": "Sci-Fi Hard Surface Autodoc Unit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Kompakte automatisierte Medizinstation mit Scanner-Arm, Injektor-Magazin, Vitalmonitor und steriler Ablage. Für Notfallversorgung auf Schiffen und Stationen.",
+  "tags": [
+    "medical",
+    "autodoc",
+    "diagnostics",
+    "emergency",
+    "station"
+  ],
+  "poly_budget": 6200,
+  "size_m": [
+    0.75,
+    0.55,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "chassis_white",
+      "color": "#e8eef5",
+      "roughness": 0.3,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable medical white composite panel texture, smooth matte, subtle anti-microbial speckle, clean panel lines, top-down orthographic"
+    },
+    {
+      "name": "tech_blue",
+      "color": "#103050",
+      "roughness": 0.25,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi dark blue metal accent texture, carbon fiber weave pattern, sharp geometric edges, top-down orthographic"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable medical holographic display texture, cyan grid and waveform lines, high emissive glow, alpha for data, top-down orthographic"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface autodoc medical unit, white composite chassis with dark blue technical accents, articulated scanner arm folded, injector magazine visible, holographic vital monitor, sterile tray, neutral background, clinical lighting, 8k",
+  "trellis_prompt": "sci-fi medical autodoc unit white blue scanner arm injector magazine holograp",
+  "build_notes": "Base cabinet is a large box with chamfered top edges. Scanner arm is two boxes connected by a cylindrical joint, folded flat on top. Injector magazine is a box with cylindrical holes arrayed on top face. Vital monitor is a thin vertical box on front face with emissive screen. Sterile tray is a shallow box on top side. Cooling vents are arrays of thin horizontal boxes on rear. Status lights are small cylinders on front corners. Cable port is a recessed cylinder at base rear.",
+  "created": "2026-12-16T19:11:28Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

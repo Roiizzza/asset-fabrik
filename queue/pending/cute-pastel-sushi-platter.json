@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-sushi-platter",
+  "name": "Cute Pastel Sushi Platter",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein niedliches, pastellfarbenes Sushi-Set auf einem rechteckigen Teller mit Sojaschälchen und Stäbchen, ganz aus einfachen Klötzen und Zylindern gebaut.",
+  "tags": [
+    "food",
+    "japanese",
+    "cute",
+    "platter",
+    "sushi"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.3,
+    0.2,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "ceramic_platter",
+      "color": "#ffe4e1",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel ceramic glaze texture, subtle speckles, top-down view"
+    },
+    {
+      "name": "food_items",
+      "color": "#ff6b6b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized salmon and rice texture, soft color transitions, top-down view"
+    },
+    {
+      "name": "wood_chopsticks",
+      "color": "#d4a574",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light bamboo wood grain texture, vertical orientation"
+    }
+  ],
+  "image_prompt": "Cute pastel sushi platter concept art, isometric view, isolated on white background, soft studio lighting, 3d render style, bright cheerful colors",
+  "trellis_prompt": "cute pastel sushi platter with salmon nigiri soy dish chopsticks",
+  "build_notes": "The platter is a flattened box with rounded corners via bevel. Six nigiri pieces are stacked boxes: white rice box topped with colored fish slice box, wrapped by a thin nori box. The soy sauce dish is a shallow cylinder. Wasabi is a small green cone. Pickled ginger slices are thin flattened boxes. Two chopsticks are long thin boxes with tapered ends. All parts aligned neatly on the platter.",
+  "created": "2026-12-16T19:07:07Z",
+  "attempts": 0
+}

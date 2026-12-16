@@ -1,0 +1,50 @@
+{
+  "id": "medieval-halberd",
+  "name": "Medieval Halberd",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine klassische Hellebarde mit Axtblatt, Dorn und Hakenspieß an langem Schaft. Die Eisenklinge zeigt handgeschmiedete Details und Langetten zur Befestigung.",
+  "tags": [
+    "halberd",
+    "polearm",
+    "axe",
+    "spike",
+    "hook",
+    "infantry"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.3,
+    0.08,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "ash_wood",
+      "color": "#a8967a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable straight grain ash wood texture, smooth polished shaft, hand-painted style"
+    },
+    {
+      "name": "forged_steel",
+      "color": "#5a5f66",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable forged carbon steel texture, hammer marks, subtle grind lines, hand-painted style"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3d2314",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, overlapping strips, worn, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval halberd, steel head with axe blade, top spike and rear hook, long wooden shaft with leather grip and iron langets, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "low-poly hand-painted medieval halberd steel head wooden shaft leather grip",
+  "build_notes": "The shaft is a long tapered cylinder. The axe blade is a flattened box with a beveled edge (prism). The top spike is a tall cone. The rear hook is a bent tapered box (prism). Two long langets (thin boxes) run down the shaft sides from the head socket. A leather grip section (cylinder) wraps the lower shaft. A steel butt cap (cylinder) ends the shaft. Rivets (small cylinders) pin the langets.",
+  "created": "2026-12-16T19:09:25Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

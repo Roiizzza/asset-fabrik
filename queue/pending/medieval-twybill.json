@@ -1,0 +1,43 @@
+{
+  "id": "medieval-twybill",
+  "name": "Medieval Twybill",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein traditionelles Dachdecker-Werkzeug (Zweischneide) mit breiter Axtklinge und schmaler Pickenseite auf kurzem Stiel. Unverzichtbar für Spalten und Formen von Holzschindeln.",
+  "tags": [
+    "twybill",
+    "roofing",
+    "axe",
+    "pick",
+    "carpentry",
+    "shingle"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.25,
+    0.06,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "beech_wood",
+      "color": "#9e8468",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood texture, fine straight grain, tool handle wear, hand-painted style"
+    },
+    {
+      "name": "tool_steel",
+      "color": "#484b4e",
+      "roughness": 0.45,
+      "metallic": 0.98,
+      "texture_prompt": "seamless tileable hardened tool steel texture, polished cutting edges, forged body, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval twybill roofing tool, forged steel head with wide axe blade and narrow pick point, short wooden handle with iron eye, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "low-poly hand-painted medieval twybill steel head wooden handle roofing tool",
+  "build_notes": "The handle is a slightly curved cylinder. The head is a single block (box) with an eye hole (cylinder boolean). The axe blade extends as a thin flattened box (prism) on one side. The pick extends as a tapered box (prism) on the other side. Two iron wedges (prisms) are visible in the eye top. The blade and pick have beveled edges modeled via scaled prisms.",
+  "created": "2026-12-16T19:09:25Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

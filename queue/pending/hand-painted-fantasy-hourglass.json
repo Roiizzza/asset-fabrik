@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-hourglass",
+  "name": "Hand-Painted Fantasy Hourglass",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Eine handbemalte Fantasy-Sanduhr mit verziertem Holzrahmen, Glaskolben und fließendem Sand, detailreich aber primitiv-basiert.",
+  "tags": [
+    "fantasy",
+    "hourglass",
+    "time",
+    "magic",
+    "prop"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.15,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#4a3728",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark fantasy wood texture, hand-painted grain, carved rune accents"
+    },
+    {
+      "name": "glass_bulbs",
+      "color": "#e8f4fd",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear fantasy glass texture, subtle magical swirl distortion"
+    },
+    {
+      "name": "sand",
+      "color": "#c9b896",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fine magical sand texture, golden shimmer particles, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy hourglass concept art, isometric view, ornate dark wood frame with carvings, glass bulbs with glowing golden sand, magical aura, detailed texture painting style, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy hourglass ornate wood frame glass bulbs glowing sand",
+  "build_notes": "Each bulb is two cones base-to-base (truncated) forming an hourglass shape. A thin cylinder connects the bulb tips as the neck. Top and bottom caps are flat cylinders with decorative bevels. The frame consists of four vertical boxes at corners with carved tops. Four horizontal boxes connect frame tops and bottoms. Two diagonal brace boxes add rigidity. Sand is a cylinder inside lower bulb. All edges softly beveled for painted look.",
+  "created": "2026-12-16T19:07:07Z",
+  "attempts": 0
+}

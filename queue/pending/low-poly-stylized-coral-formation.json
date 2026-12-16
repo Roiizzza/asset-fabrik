@@ -1,0 +1,41 @@
+{
+  "id": "low-poly-stylized-coral-formation",
+  "name": "Low-Poly Stylized Coral Formation",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine stilisierte Korallenformation aus geometrischen Ästen und Fächern auf einem Felsensockel, low-poly und bunt.",
+  "tags": [
+    "nature",
+    "coral",
+    "underwater",
+    "low-poly",
+    "reef"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.0,
+    1.0,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "coral_branches",
+      "color": "#ff6f91",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized coral surface texture, subtle polyp bumps, pastel pink orange palette"
+    },
+    {
+      "name": "base_rock",
+      "color": "#6b6b6b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered rock texture, flat colors, low-poly shading ready"
+    }
+  ],
+  "image_prompt": "Low-poly stylized coral formation concept art, isometric view, vibrant pink orange teal colors, geometric branches and fans, rocky base, clean flat shading, isolated on white background",
+  "trellis_prompt": "low-poly stylized coral reef formation geometric branches rocky base",
+  "build_notes": "The base is a cluster of 3-4 uneven boxes forming a rocky mound. Five main coral branches are tapered cylinders or cones rising vertically. Three sea fans are flattened boxes rotated at angles, attached to branch sides. Branch tips have small sphere or cone polyps. Two smaller isolated coral nubs are boxes near base. All parts use hard edges and flat shading.",
+  "created": "2026-12-16T19:07:07Z",
+  "attempts": 0
+}

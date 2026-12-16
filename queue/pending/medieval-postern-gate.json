@@ -1,0 +1,50 @@
+{
+  "id": "medieval-postern-gate",
+  "name": "Medieval Postern Gate",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein kleines, stabiles Nebentor in der Stadtmauer mit rundbogigem Steinportal, eisenbeschlagener Eichentür und Fallgitterführung. Perfekt für heimliche Ausfälle oder Lieferungen.",
+  "tags": [
+    "postern",
+    "gate",
+    "wall",
+    "door",
+    "portcullis",
+    "fortification"
+  ],
+  "poly_budget": 7500,
+  "size_m": [
+    2.5,
+    1.2,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "limestone",
+      "color": "#b8b0a3",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable limestone block wall texture, weathered mortar joints, hand-painted style"
+    },
+    {
+      "name": "oak_wood",
+      "color": "#6d4c2a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical oak planks texture, iron nail heads, hand-painted style"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2d2d2e",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable black wrought iron texture, hammered finish, rust streaks, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval postern gate, stone arched doorway with heavy wooden plank door, iron hinges, lock, and portcullis groove, hand-painted fantasy style, warm earth tones, isolated on neutral background",
+  "trellis_prompt": "low-poly hand-painted medieval postern gate stone arch wooden door iron hardw",
+  "build_notes": "The stone surround uses boxes for ashlar blocks forming a semi-circular arch (wedged prisms) over the opening. Vertical jambs are stacked boxes. The door is vertical planks (boxes) with horizontal battens (boxes) on back. Strap hinges (thin bent boxes) attach door to jambs. A heavy lock plate (box) and ring (torus) sit center. Portcullis grooves (thin boxes) run up the jambs interior. A stone lintel (box) caps the arch. Merlons (boxes) top the structure.",
+  "created": "2026-12-16T19:09:25Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

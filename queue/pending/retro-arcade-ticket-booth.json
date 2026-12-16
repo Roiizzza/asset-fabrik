@@ -1,0 +1,49 @@
+{
+  "id": "retro-arcade-ticket-booth",
+  "name": "Retro Arcade Ticket Booth",
+  "category": "architecture",
+  "style": "retro arcade",
+  "description": "Ein retro-arcade Ticket-Häuschen mit Schalterfenster, Neon-Schild, Dach und Treppe, im pixeligen 80er-Jahre-Stil.",
+  "tags": [
+    "architecture",
+    "arcade",
+    "ticket",
+    "booth",
+    "retro",
+    "building"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    1.5,
+    1.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "metal_siding",
+      "color": "#1a1a2e",
+      "roughness": 0.5,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable corrugated metal panel texture, dark blue purple, rivet rows"
+    },
+    {
+      "name": "neon_trim",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable neon tube texture, magenta cyan glow, emissive map"
+    },
+    {
+      "name": "glass_window",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tinted arcade glass texture, scanline reflection, slight grid"
+    }
+  ],
+  "image_prompt": "Retro arcade ticket booth concept art, isometric view, dark metal siding, magenta cyan neon trim, glowing ticket window, pixel art signage, steps entrance, 80s synthwave aesthetic, isolated on dark background",
+  "trellis_prompt": "retro arcade ticket booth neon trim glass window pixel sign steps",
+  "build_notes": "The main cabinet is a large box. The roof is a flattened box overhanging on all sides. The service window is a rectangular cutout framed by four thin boxes. Glass pane is a thin box in the frame. The ticket slot is a thin horizontal box at window base. A neon sign box sits on roof with two vertical cylinder supports. Steps are three stacked boxes increasing in depth. Corner pillars are cylinders. Neon trim are thin tori along roof edges and window frame. Light box on side is a box with emissive face.",
+  "created": "2026-12-16T19:07:07Z",
+  "attempts": 0
+}

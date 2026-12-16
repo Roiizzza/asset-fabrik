@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-airlock-frame",
+  "name": "Sci-Fi Hard Surface Airlock Frame",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein modulares Luftschleusen-Rahmenmodul mit seitlichen Kolbenführungen, versiegelten Paneelen und umlaufenden Statusleuchten. Passend für Korridore und Hangar-Einheiten.",
+  "tags": [
+    "airlock",
+    "modular",
+    "doorframe",
+    "corridor",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    2.5,
+    0.6,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a2f3a",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable sci-fi hull metal texture, subtle hexagonal panel lines, brushed steel finish, cool dark grey, top-down orthographic"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#c8a040",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold titanium alloy trim texture, sharp beveled edges, highly reflective, top-down orthographic"
+    },
+    {
+      "name": "emissive_strip",
+      "color": "#00e5ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable neon cyan glow strip texture, sharp rectangular shape, intense bloom, alpha mask for strips, top-down orthographic"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface airlock frame module, freestanding, neutral grey background, clean technical look, metal panels with gold trim and cyan light strips, orthographic side view, unreal engine 5 render, 8k",
+  "trellis_prompt": "sci-fi hard surface airlock frame metal panels gold trim cyan lights modular",
+  "build_notes": "Main structure uses two tall vertical boxes for side jambs and one horizontal box for the header. Cylindrical pistons run along inner edges of jambs. Flat boxes form recessed panel inserts on each face. Thin elongated boxes create gold accent ridges along panel seams. Emissive strips are thin boxes with emissive material placed in horizontal recesses across header and vertical recesses on jambs. A flat cylinder at base center acts as floor threshold plate.",
+  "created": "2026-12-16T19:11:28Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "medieval-pillory-stocks",
+  "name": "Medieval Pillory Stocks",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Pranger mit eisernen Bändern und Schloss, typisch für mittelalterliche Marktplätze. Das Gerät besteht aus zwei beweglichen Holzbalken, die Hals und Handgelenke fixieren.",
+  "tags": [
+    "pillory",
+    "stocks",
+    "justice",
+    "town",
+    "wood",
+    "iron"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    0.6,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#7d5a3b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn oak wood planks texture, visible grain and knots, hand-painted style, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3a3a3c",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, hammered surface, slight rust spots, hand-painted style"
+    },
+    {
+      "name": "leather_straps",
+      "color": "#4a2f1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, cracked surface, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval wooden pillory stocks, heavy oak frame with wrought iron hinges, bands and lock, hand-painted fantasy style, warm earth tones, isolated on neutral background",
+  "trellis_prompt": "low-poly hand-painted medieval wooden pillory stocks with iron hinges and loc",
+  "build_notes": "The base is a long rectangular box. Two vertical posts (boxes) stand on the base. A top beam (box) connects the posts. The movable upper stock half consists of two semi-cylindrical boxes hinged to the posts. The lower stock half is two fixed semi-cylindrical boxes on the base. Iron hinge straps (thin boxes) and bands (tori) wrap the joints. A hasp and padlock (boxes/cylinder) secure the front. Four wooden feet (cylinders) elevate the base slightly.",
+  "created": "2026-12-16T19:09:25Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

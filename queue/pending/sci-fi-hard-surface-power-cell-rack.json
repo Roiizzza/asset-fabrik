@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-power-cell-rack",
+  "name": "Sci-Fi Hard Surface Power Cell Rack",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Wandmontierter Rack für Energiespeicherzellen mit vier Schächten, Verriegelungshebel, Kabelkanälen und Ladezustands-Anzeigen. Kompakt und wartungsfreundlich.",
+  "tags": [
+    "power",
+    "rack",
+    "battery",
+    "wall-mounted",
+    "energy"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.0,
+    0.25,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#1e222a",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture, fine brushed anisotropic lines, subtle bolt heads array, top-down orthographic"
+    },
+    {
+      "name": "cell_body",
+      "color": "#3a4555",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sci-fi battery cell casing texture, matte dark blue-grey, recessed label area, top-down orthographic"
+    },
+    {
+      "name": "ui_glass",
+      "color": "#00ffaa",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic display glass texture, subtle grid lines, emissive green-cyan tint, alpha for digits, top-down orthographic"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface power cell rack wall mounted, four cylindrical cells loaded, dark gunmetal frame, cyan holographic charge indicators, locking levers, cable conduits, neutral background, product visualization, 8k",
+  "trellis_prompt": "sci-fi wall rack four power cells gunmetal cyan displays cable conduits",
+  "build_notes": "Backplate is a large flat box with rounded corner bevels. Four cell slots are created by horizontal box dividers spaced evenly. Each cell is a tall cylinder with a chamfered top cap. Locking levers are thin angled boxes pivoting from slot tops. Cable conduits are torus segments running along bottom edge. UI displays are thin boxes recessed into cell caps. Mounting brackets are L-shaped boxes at rear corners.",
+  "created": "2026-12-16T19:11:28Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
