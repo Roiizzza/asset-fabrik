@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T17:51:44Z",
-  "pending": 31,
+  "updated": "2026-12-16T17:58:07Z",
+  "pending": 30,
   "failed": 85,
-  "today": 128,
+  "today": 129,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 4
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 128,
-    "trixie": 128,
-    "vera": 573,
-    "ida": 31
+    "flo": 129,
+    "trixie": 129,
+    "vera": 578,
+    "ida": 30
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 34,
-      "pending": 6
+      "assets": 35,
+      "pending": 5
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 7
     }
   ],
-  "total": 158,
+  "total": 159,
   "recent": [
+    {
+      "id": "reinforced-scroll-coffer",
+      "name": "Reinforced Scroll Coffer",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T17:54:51Z"
+    },
     {
       "id": "medieval-crossbow",
       "name": "Medieval Crossbow",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T16:45:41Z"
-    },
-    {
-      "id": "retro-arcade-arcade-cabinet",
-      "name": "Retro Arcade Arcade Cabinet",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T16:45:27Z"
     }
   ]
 }

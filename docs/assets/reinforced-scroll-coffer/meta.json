@@ -1,0 +1,196 @@
+{
+  "id": "reinforced-scroll-coffer",
+  "name": "Reinforced Scroll Coffer",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine kleine, eisenbeschlagene Truhe aus dunklem Eichenholz mit gewölbtem Deckel, speziell für Pergamente und Karten. Der handbemalte Look betont abgenutzte Kanten, Nietenreihen und ein massives Vorhängeschloss.",
+  "tags": [
+    "storage",
+    "documents",
+    "ironbound",
+    "oak",
+    "lockable"
+  ],
+  "size_m": [
+    0.55,
+    0.35,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted oak wood grain texture, warm brown, worn edges, visible brush strokes, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3E454C",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark iron metal texture, rust spots, hammered surface, subtle scratches, top-down view"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#8D6E63",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown, creases, stitching holes, top-down view"
+    }
+  ],
+  "created": "2026-12-16T17:54:51Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10983,
+  "dims": [
+    0.374,
+    0.272,
+    0.3
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine übermäßig verzierte Truhe mit zusätzlichen Füßen und Schnitzereien, die nur grob an eine eisenbeschlagene Holzkiste erinnert, aber den spezifischen Ledergriff, das Vorhängeschloss und die schmale",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine rötliche Holzkiste mit flachem Deckel, die keinerlei Eisenbänder, Eckbeschläge, Ledergriff oder Vorhängeschloss aufweist und farblich nicht zum dunklen Eichenholz passt.",
+      "geometry_problems": [
+        "Deckel: Aktuell flach, muss gewölbt (Tonnenform) sein mit ca. 40% der Gesamthöhe als Wölbung.",
+        "Eisenbaender: 2 breite Laengsbaender ueber Deckel und lange Seitenkanten fehlen komplett, müssen hinzugefügt werden.",
+        "Vorhaengeschloss: Fehlt rechts vorne auf dem Korpus, muss montiert werden.",
+        "Ledergriff: Fehlt links vorne, muss an zwei Metallbuegeln befestigt werden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine flache, kastenartige Truhe ohne gewölbten Deckel, fehlenden Ledergriff und fehlendes Vorhängeschloss.",
+      "geometry_problems": [
+        "Deckel: Von flach auf gewölbte Tonnenform ändern, zentrale Wölbung ca. 0.12 m hoch über die gesamte Breite.",
+        "Griff: Lederriemen links vorne an zwei Metallbügeln hinzufügen, schlauchenförmig, ca. 0.08 m breit.",
+        "Schloss: Vorhängeschloss mit Bügel rechts vorne auf dem Holz montieren, ca. 0.06 m hoch.",
+        "Eckbeschläge: Rechteckige Eisenplatten an den vorderen unteren Ecken hinzufügen, ca. 0.1 x 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine grob ähnliche Truhe mit flachem Deckel und dicken Eckpfeilern, aber ohne Eisenbänder, Nieten und Ledergriff.",
+      "geometry_problems": [
+        "Deckel: Von flacher Platte zu gewölbtem Tonnen-Deckel umformen, Höhe ca. 40% der Gesamthöhe, mit längs verlaufenden Holzplanken statt aktueller Riffelung.",
+        "Eisenbänder: Zwei breite dunkle Eisenbänder über Deckel und lange Seitenkanten von vorne nach hinten hinzufügen, mit Nieten gesäumt.",
+        "Eckbeschläge: Dicke Eckpfeiler an vorderen unteren Ecken durch flache rechteckige Eisenplatten ersetzen.",
+        "Griff: Schlauchförmigen Ledergriff links vorne an zwei Metallbügeln hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine übermäßig verzierte Truhe mit zusätzlichen Füßen und Schnitzereien, die nur grob an eine eisenbeschlagene Holzkiste erinnert, aber den spezifischen Ledergriff, das Vorhängeschloss und die schmale",
+      "geometry_problems": [
+        "Füge einen schlaufenförmigen Ledergriff links vorne am Korpus hinzu, befestigt an zwei Metallbügeln, gemäß Referenz.",
+        "Ersetze das zentrale Schloss-Element am Korpus durch ein massives Vorhängeschloss mit Bügel rechts vorne auf dem Holz.",
+        "Entferne alle zusätzlichen Füße, seitlichen Vorsprünge und Schnitzereien, um die schlichte rechteckige Kiste mit gewölbtem Deckel wiederherzustellen.",
+        "Reduziere die Metallbänder auf zwei breite Längsbänder über Deckel und lange Seitenkanten und entferne alle zusätzlichen Bänder."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine zu breite und flache Truhe mit gewölbtem Deckel, die Eckbeschläge, Nietenreihen und den Ledergriff vermissen lässt und eine falsche, zu bunte Textur verwendet.",
+      "geometry_problems": [
+        "Korpus und Deckel: Breite reduzieren und Gesamthöhe erhöhen, sodass Breite:Höhe ca. 1:1 entspricht.",
+        "Vordere untere Ecken: Fehlende rechteckige Eckbeschläge aus Eisen hinzufügen.",
+        "Unterseite: Unregelmäßigen felsigen Sockel entfernen und durch flachen Boden ersetzen.",
+        "Links vorne: Fehlenden schlaufenförmigen Ledergriff mit zwei Metallbügeln hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1169488,
+    "model.fbx": 2149948
+  }
+}

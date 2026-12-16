@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T17:51:44Z",
-  "count": 158,
+  "generated": "2026-12-16T17:58:07Z",
+  "count": 159,
   "categories": {
+    "containers": 16,
     "architecture": 15,
-    "containers": 15,
     "tools": 14,
     "vehicles": 14,
     "decoration": 13,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "reinforced-scroll-coffer",
+      "name": "Reinforced Scroll Coffer",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine kleine, eisenbeschlagene Truhe aus dunklem Eichenholz mit gewölbtem Deckel, speziell für Pergamente und Karten. Der handbemalte Look betont abgenutzte Kanten, Nietenreihen und ein massives Vorhängeschloss.",
+      "tags": [
+        "storage",
+        "documents",
+        "ironbound",
+        "oak",
+        "lockable"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.374,
+        0.272,
+        0.3
+      ],
+      "created": "2026-12-16T17:54:51Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/reinforced-scroll-coffer/model.glb",
+        "preview": "assets/reinforced-scroll-coffer/preview.webp",
+        "fbx": "assets/reinforced-scroll-coffer/model.fbx",
+        "concept": "assets/reinforced-scroll-coffer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1169488,
+        "model.fbx": 2149948
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine übermäßig verzierte Truhe mit zusätzlichen Füßen und Schnitzereien, die nur grob an eine eisenbeschlagene Holzkiste erinnert, aber den spezifischen Ledergriff, das Vorhängeschloss und die schmale",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-crossbow",
       "name": "Medieval Crossbow",
@@ -6324,61 +6381,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -6431,6 +6433,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

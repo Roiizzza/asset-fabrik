@@ -37,6 +37,7 @@
   "trellis_prompt": "low-poly hand-painted iron wall sconce brass accents torch holder",
   "build_notes": "The backplate is a flat box with a flared top (prism). The arm is three connected cylinders bent in a gentle curve. A brass collar (torus) sits at the wall joint. The drip pan is an inverted cone. The pricket is a tall cylinder. A decorative leaf is a flattened cone on the arm. Mounting bolts are four cylinders on the backplate. A ring collar (torus) connects arm to drip pan. A small finial sphere caps the pricket base.",
   "created": "2026-12-16T17:12:35Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
