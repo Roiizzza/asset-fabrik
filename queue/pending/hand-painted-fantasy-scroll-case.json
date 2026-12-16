@@ -44,5 +44,6 @@
   "trellis_prompt": "hand painted fantasy scroll case leather brass caps wax seal",
   "build_notes": "A long cylinder forms the main tube body. Two shorter cylinders at each end act as protective caps. Three thin torus shapes sit as decorative reinforcement rings along the tube. A flat box wraps around as a carrying strap with a small box buckle. A cone on one cap holds a sphere as the wax seal. Two small cylinders on the caps form hinge pins. A flat box on the side represents a name tag plaque.",
   "created": "2026-12-16T17:10:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

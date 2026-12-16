@@ -44,5 +44,6 @@
   "trellis_prompt": "hand painted fantasy spellbook leather brass gem clasp runes",
   "build_notes": "A thick box forms the page block. Two larger boxes form front and back covers. A rounded spine box connects them. Four corner cones act as protective caps. A central cylinder on the front cover holds a sphere gem. Thin torus shapes form the clasp mechanism. Flat boxes on the cover represent raised runes. Thin cylinders on the spine simulate raised bands.",
   "created": "2026-12-16T17:10:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

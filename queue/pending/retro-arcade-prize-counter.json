@@ -44,5 +44,6 @@
   "trellis_prompt": "low-poly retro arcade prize counter with neon tubes and glass display",
   "build_notes": "Main cabinet is a large box. Upper display case uses a box frame with thin scaled boxes for glass panes. Neon sign uses bent torus segments or thick cylinders. Ticket dispenser is a box with a horizontal cylinder slot. Shelves are flattened boxes. Control panel is a box with small cylinder buttons. Speaker grills are boxes with inset cylinder arrays. Coin slot is a vertical cylinder.",
   "created": "2026-12-16T16:38:31Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

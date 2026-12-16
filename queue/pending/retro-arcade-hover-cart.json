@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly retro arcade hover cart neon lights boxy shape",
   "build_notes": "The main chassis is a flattened box. Four vertical cylinders act as thrusters at the corners. A raised box forms the cockpit with a thin box windshield. A cylindrical handlebar connects to the front. A box seat sits inside. Small cones serve as antenna and warning lights. Thin boxes create the dashboard and footrest. All edges are sharp 90-degree angles.",
   "created": "2026-12-16T17:10:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
