@@ -1,0 +1,48 @@
+{
+  "id": "wasteland-sand-skiff",
+  "name": "Wasteland Sand Skiff",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein flaches Schwebefahrzeug aus Schrottmetall mit seitlichen Pontons, offener Kabine und nach hinten gerichteten Triebwerken.",
+  "tags": [
+    "skiff",
+    "hovercraft",
+    "post-apocalyptic",
+    "scrap",
+    "vehicle"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    2.5,
+    1.2,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rusted scrap metal panels texture, top-down"
+    },
+    {
+      "name": "glass_canopy",
+      "color": "#1a3a4a",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tinted transparent canopy texture, top-down"
+    },
+    {
+      "name": "engine_glow",
+      "color": "#ff6600",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing orange engine exhaust texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap metal sand skiff, low flat hull with side pontoons, open cockpit, rear thrusters glowing orange, isolated on neutral background, gritty realism",
+  "trellis_prompt": "post-apocalyptic scrap metal sand skiff with side pontoons and rear thrusters",
+  "build_notes": "Build the main hull from a long flat box and attach two large side pontoons as cylinders along the length. Add a raised cockpit box at front center with a half-cylinder canopy. Place two rear engine housings as boxes with conical nozzles and add thruster cones at engine ends. Include armor plates as boxes on hull sides, a rudder fin as a vertical box at rear, and a seat box inside cockpit.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}

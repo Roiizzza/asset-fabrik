@@ -1,0 +1,48 @@
+{
+  "id": "fantasy-runestone",
+  "name": "Fantasy Runestone",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein aufrechter Runenstein mit flacher Basis, gemeißelten Runen und einem verzierten Kapitell.",
+  "tags": [
+    "runestone",
+    "fantasy",
+    "stone",
+    "runes",
+    "nature"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.3,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6b6b6b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered standing stone texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing gold runic inscription texture, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#3a5a2a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable green moss texture, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy runestone, tall weathered stone with glowing gold runes and patches of moss, isolated on neutral background, stylized",
+  "trellis_prompt": "hand-painted fantasy runestone with glowing gold runes and moss",
+  "build_notes": "Form the main slab from a tall box with slightly tapered top and create a base platform from a wider flat box. Add four rune plates as thin boxes embedded on the front face and place a decorative capstone as a small box on top. Include moss patches as small flattened spheres on base and crevices. Add a bottom ring of stones as flattened cylinders around the base.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}

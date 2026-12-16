@@ -1,0 +1,48 @@
+{
+  "id": "medieval-stone-well",
+  "name": "Medieval Stone Well",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein runder Steinbrunnen mit Mauerring, Holzdeckel, Kurbelwinde und Holzeimer.",
+  "tags": [
+    "well",
+    "medieval",
+    "stone",
+    "wood",
+    "architecture"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    1.2,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7d7d7d",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone wall texture, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood texture, top-down"
+    },
+    {
+      "name": "metal_iron",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron texture, top-down"
+    }
+  ],
+  "image_prompt": "Medieval stone well with circular stone wall, wooden cover, iron winch and bucket, isolated on neutral background, realistic game asset",
+  "trellis_prompt": "medieval stone well with wooden cover iron winch and bucket",
+  "build_notes": "Create the well shaft from a tall cylinder and build the upper wall ring from stacked boxes forming a circle. Add a conical roof from a cone primitive and make a wooden cover from a flat cylinder with plank boxes. Construct a winch frame from boxes with a horizontal cylinder axle and attach a handle cylinder. Create a bucket from a tapered box with a bail handle from a torus and add a thin cylinder rope from winch to bucket.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}

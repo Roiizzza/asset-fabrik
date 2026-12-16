@@ -1,0 +1,48 @@
+{
+  "id": "wasteland-goggles",
+  "name": "Wasteland Goggles",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Robuste Schutzbrille aus Schrottmetall mit runden Gläsern, verstellbarem Nasensteg und breitem Lederriemen.",
+  "tags": [
+    "goggles",
+    "post-apocalyptic",
+    "scrap",
+    "metal",
+    "leather"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.18,
+    0.08,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#555555",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted scrap metal texture, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#1a1a2e",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark tinted glass texture, top-down"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#3b2a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap metal goggles with round lenses and leather strap, isolated on neutral background, gritty realistic style",
+  "trellis_prompt": "post-apocalyptic scrap metal goggles with round lenses and leather strap",
+  "build_notes": "Form each eye cup from a short cylinder with a hollow center and connect them with a flat box as nose bridge. Add a small box for nose pad and attach side arms as thin elongated boxes. Create a wide strap from a long flat box and add lens discs as flat cylinders inside eye cups. Place rivet cylinders on frame corners and add a buckle box on strap end.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}

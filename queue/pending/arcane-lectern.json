@@ -1,0 +1,48 @@
+{
+  "id": "arcane-lectern",
+  "name": "Arcane Lectern",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Ein verzierter Lespult aus dunklem Holz mit Metallbeschlägen, Runenverzierungen und einer schrägen Ablage für Zauberbücher.",
+  "tags": [
+    "lectern",
+    "fantasy",
+    "magic",
+    "wood",
+    "metal"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged wood grain texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#b8b8b8",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture with subtle scratches, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#8a2be2",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing runic symbols texture, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy arcane lectern, dark wood with iron bands and glowing runes, isolated on neutral background, stylized game asset",
+  "trellis_prompt": "hand-painted fantasy wooden lectern with iron bands and glowing runes",
+  "build_notes": "Create a rectangular base from a scaled box and add four corner cylinders as legs. Build a central column from a tall box and attach a slanted top slab using a tapered box. Add side support brackets from thin boxes and place decorative iron bands as thin torus rings around column and legs. Add rune plates as small flattened boxes on the front and finish with a book rest lip as a thin box along the top edge.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-railgun",
+  "name": "Retro Arcade Railgun",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Eine klobige Energie-Railgun im Arcade-Look mit leuchtenden Akzenten, quadratischem Lauf und markantem Kühlkörper.",
+  "tags": [
+    "railgun",
+    "retro-arcade",
+    "energy-weapon",
+    "neon",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.3,
+    0.15,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#2d2d2d",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal texture with subtle panel lines, top-down"
+    },
+    {
+      "name": "neon_accent",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing neon cyan texture, top-down"
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber grip texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style railgun, chunky blocky shape with neon cyan glowing accents, isolated on neutral background, vibrant pixel art aesthetic",
+  "trellis_prompt": "retro arcade chunky railgun with neon cyan glowing accents",
+  "build_notes": "Build the main receiver from a large box and attach a long square barrel using a stretched box. Add a boxy stock at rear and a pistol grip from a vertical box. Form trigger guard from a torus and add a top sight box. Place cooling fin boxes along barrel sides, insert a cylindrical power cell near rear, and add a conical muzzle brake at barrel end.",
+  "created": "2026-12-16T05:49:38Z",
+  "attempts": 0
+}
