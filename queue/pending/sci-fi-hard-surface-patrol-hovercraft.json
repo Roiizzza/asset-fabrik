@@ -41,6 +41,7 @@
   "trellis_prompt": "low-poly sci-fi hovercraft with angular metal panels and blue glow",
   "build_notes": "The hull is a flattened box 3 m long, 1.5 m wide, 0.4 m thick. Two side thrusters are cylinders 0.3 m radius, 0.6 m long, attached mid‑height on each side. A pointed nose cone sits at the front, 0.5 m tall. A rectangular cockpit box 1 m × 0.8 m × 0.5 m sits centered on top. Two landing skids are thin boxes 2.5 m × 0.1 m × 0.1 m under the hull, and a thin cylindrical antenna rises 0.6 m from the rear.",
   "created": "2026-12-16T21:37:13Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
