@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-wall-locker",
+  "name": "Sci-Fi Wall Locker",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontierter Spind aus Metallpaneelen mit zwei Türen, Lüftungsschlitzen, Griffleiste, Tastenfeld und Statusleuchten. Typisch für Korridore oder Hangars auf Raumstationen.",
+  "tags": [
+    "locker",
+    "storage",
+    "corridor",
+    "hard-surface",
+    "modular"
+  ],
+  "size_m": [
+    0.6,
+    0.3,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#8a8a8a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hex bolt details, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#4fd1c5",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan emissive strip texture for sci-fi edges, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#1a1a1a",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark tinted glass with faint grid lines, top-down"
+    }
+  ],
+  "created": "2026-12-16T19:23:17Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 6595,
+  "dims": [
+    0.22,
+    0.533,
+    0.8
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein hochrechteckiger Sci-Fi-Spind, der jedoch wie zwei nebeneinanderstehende Türen wirkt und dem Referenzmodell an mehreren Stellen Teile und Platzierungen fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein hochrechter Metallspind mit offener Rückseite und fehlenden Details wie Cyan-Streifen, Lüftungsrosten und Bedienfeld, der nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Rückseite: Schließe die offene Rückseite mit einer Platte und entferne die sichtbaren Regalfächer im Inneren, da die Referenz eine geschlossene Wandplatte zeigt.",
+        "Fronttür links: Füge einen schmalen vertikalen Streifen (ca. 0.05 m breit, durchgehend von oben bis unten) als accent_trim hinzu.",
+        "Fronttür oben rechts und unten rechts: Füge jeweils ein horizontales Lüftungsrost mit Lamellen (ca. 0.15 m breit, 0.08 m hoch) hinzu.",
+        "Fronttür mittig rechts: Füge ein kleines quadratisches Bedienfeld (ca. 0.1 x 0.1 m) mit Tastenraster und Display hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein offener Schrank mit weit aufgeschlagenen Türen und cyanfarbenem Innenstreifen statt eines geschlossenen hochrechteckigen Sci-Fi Wandspinds.",
+      "geometry_problems": [
+        "Fronttuer: Schließe beide Türen und setze sie leicht versenkt auf die Vorderseite des Korpus, statt sie weit geöffnet nach außen zu stellen.",
+        "Hauptkorpus: Füge einen oberen Deckel mit Eckenieten und abgeschrägten Kanten hinzu, ca. 0.6 x 0.3 m groß.",
+        "Bedienfeld: Füge ein kleines Quadrat mit Tastenraster und Display mittig rechts auf der geschlossenen Tür hinzu, ca. 0.1 x 0.1 m.",
+        "Lueftungsroste: Füge horizontale Lamellenroste oben rechts und unten rechts auf der Tür hinzu, jeweils ca. 0.2 x 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grober, hochrechteckiger grauer Kasten ohne die charakteristischen Sci-Fi-Details wie cyan-Leuchtstreifen, Lüftungsroste oder Nieten, mit falsch platziertem Bedienfeld.",
+      "geometry_problems": [
+        "Fronttür: geschlossen und bündig mit dem Korpus ausrichten, Spaltmaße ca. 0.02 m einhalten; aktuell ist die Tür entfernt oder zurückgeklappt und die Innenseite sichtbar.",
+        "Vertikaler Streifen (accent_trim): links auf der Fronttür als schmales vertikales Rechteck (ca. 0.04 m breit, 0.7 m hoch) hinzufügen, durchgehend oben bis unten.",
+        "Lüftungsroste: oben rechts und unten rechts auf der Tür als horizontale Rechtecke (ca. 0.18 m breit, 0.06 m hoch) mit Lamellen hinzufügen.",
+        "Nieten: kleine Kreise (ca. 0.02 m Durchmesser) an allen Ecken und Stößen der Platten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grober, breiter Kasten mit zwei Türen, ohne cyan-Leuchtstreifen, Bedienfeld oder Lüftungsroste, der nicht an den Sci-Fi Wall Locker erinnert.",
+      "geometry_problems": [
+        "Fronttür: Einzelne Tür statt zwei getrennter Paneele erstellen; links einen schmalen vertikalen cyan-Streifen (accent_trim) hinzufügen.",
+        "Bedienfeld: Kleines Quadrat mit Tastenraster und Display mittig rechts auf der Tür hinzufügen.",
+        "Lüftungsroste: Horizontale Rost-Lamellen oben rechts und unten rechts auf der Tür hinzufügen.",
+        "Hauptkorpus: Höhe auf 0.8 m und Breite auf 0.6 m anpassen, derzeit zu breit und zu kurz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hochrechteckiger Sci-Fi-Spind, der jedoch wie zwei nebeneinanderstehende Türen wirkt und dem Referenzmodell an mehreren Stellen Teile und Platzierungen fehlen.",
+      "geometry_problems": [
+        "Fronttür: Eine große, mittig versenkte Fronttür mit linksseitigem durchgehendem vertikalem cyan Streifen modellieren; aktuell wirken zwei separate Türen/Paneele nebeneinander.",
+        "Bedienfeld: Bedienfeld von oben rechts auf die Tür in die mittig-rechte Position versetzen (ca. 0.15 m vom rechten Rand, 0.4 m von unten).",
+        "Lüftungsroste: Zwei horizontale Lüftungsroste mit Lamellen an der Tür hinzufügen: einen oben rechts und einen unten rechts (je ca. 0.2 m breit, 0.05 m hoch).",
+        "Nieten/Kanten: Abgeschrägte Kanten am Hauptkorpus und Nieten an allen Ecken und Stößen hinzufügen (ca. 0.02 m Durchmesser)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1093940,
+    "model.fbx": 1619708
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "plasma-cutter-tool",
+  "name": "Plasma Cutter Tool",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handgeführtes Plasmaschneider-Brenner-Modul mit Griff, Abzugsbügel, Lauf, Fokuskammer, Kühlrippen, Gaskartusche, Kabelkanal und Sicherungsschalter.",
+  "tags": [
+    "plasma",
+    "cutter",
+    "welder",
+    "handheld",
+    "industrial"
+  ],
+  "size_m": [
+    0.1,
+    0.3,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "tool_body",
+      "color": "#3a3d42",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable gunmetal machined steel texture with fine knurling bands, top-down"
+    },
+    {
+      "name": "heat_sink_copper",
+      "color": "#b87333",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished copper fin texture with oxidation edges, top-down"
+    },
+    {
+      "name": "emissive_cyan",
+      "color": "#00e5ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bright cyan plasma energy glow texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T19:10:50Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9025,
+  "verts": 6928,
+  "dims": [
+    0.346,
+    0.072,
+    0.2
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein schwarzes Sci-Fi-Handwerkzeug in Pistolenform mit cyanem Leuchtelement und orangefarbenen Akzenten, das eher einer Energiewaffe als einem spezifischen Plasmaschneider-Brenner-Modul ähnelt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein blockiges, schwarz-cyanes Sci-Fi-Werkzeug ohne erkennbare Plasma-Cutter-spezifische Bauteile wie Kühlrippen, Gaskartusche oder hinteren Pistolengriff.",
+      "geometry_problems": [
+        "Teil 'griff': Fehlender senkrechter Pistolengriff am Heck hinzufügen (ca. 0,05 m breit, 0,08 m hoch, 0,04 m tief).",
+        "Teil 'lauf': Kühlrippen am vorderen Lauf hinzufügen (Rippen 0,02 m tief, über 0,1 m Länge verteilt).",
+        "Teil 'gaskartusche': Zylindrische Gaskartusche (Ø 0,04 m, Länge 0,08 m) am Unterlauf befestigen.",
+        "Teil 'fokuskammer': Vorderes Laufmodul als separates Element um 0,06 m verlängern und optisch absetzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgraues Sci-Fi-Handgerät mit cyan Leuchtakzenten und seitlichen Rippen, das jedoch keine klar erkennbaren Plasma-Cutter-Komponenten wie Lauf, Abzug oder Gaskartusche zeigt.",
+      "geometry_problems": [
+        "Füge vorne ein zylindrisches Laufrohr (Brenner) hinzu, ca. 0.08 m lang und 0.04 m Durchmesser, nach vorne ausgerichtend.",
+        "Füge unter dem Hauptkörper einen Abzugsbügel (Trigger) hinzu, ca. 0.05 m breit und 0.03 m hoch, nach unten gerichtet.",
+        "Füge am Heck eine zylindrische Gaskartusche hinzu, ca. 0.06 m Durchmesser und 0.08 m lang, nach hinten gerichtet.",
+        "Vertiefe die seitlichen Kühlrippen um ca. 0.01 m und forme sie als separate Rippenstruktur aus."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwarzes Sci-Fi-Handwerkzeug in Pistolenform mit cyanem Leuchtelement und orangefarbenen Akzenten, das eher einer Energiewaffe als einem spezifischen Plasmaschneider-Brenner-Modul ähnelt.",
+      "geometry_problems": [
+        "Lauf: Füge Kühlrippen (heat sink) am Laufkörper hinzu, rippenförmig, ca. 0.02 m tief, entlang der Längsachse verlaufend.",
+        "Griff: Füge eine Gaskartusche am Untergriff hinzu, zylindrisch, ca. 0.05 m Durchmesser und 0.08 m Länge, nach unten gerichtet.",
+        "Griff: Füge einen Sicherungsschalter seitlich am Griff hinzu, kleiner Hebel, ca. 0.01 m dick und 0.03 m lang, nach außen gerichtet.",
+        "Körper: Fräse einen Kabelkanal am Oberkörper ein, Rinne ca. 0.005 m breit und 0.003 m tief, entlang der Oberseite verlaufend."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blaugrünes, zylindrisches Gerät, das einer Gasflasche ähnelt, mit einer Armatur oben und ohne erkennbaren Griff, Abzug oder Lauf.",
+      "geometry_problems": [
+        "Griff fehlt: Füge einen seitlichen Handgriff am Zylinderkörper an, ca. 0.1 m lang und 0.02 m dick, senkrecht zur Körperachse.",
+        "Abzugsbügel fehlt: Füge einen Abzugsbügel unter der Oberseite ein, ca. 0.05 m breit und 0.03 m hoch, vorne am Gehäuse.",
+        "Lauf fehlt: Füge einen vorderen Lauf aus dem Zylinder herausragend hinzu, ca. 0.08 m lang und 0.04 m im Durchmesser, axial vorne.",
+        "Kühlrippen fehlen: Füge radiale Kühlrippen am Zylinderkörper an, ca. 0.01 m tief und 0.005 m breit, gleichmäßig verteilt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Objekt sieht aus wie ein blauer Feuerloescher oder Gasbehaelter, nicht wie ein sci-fi Plasma Cutter.",
+      "geometry_problems": [
+        "tool_body: Ersetze den blauen Zylinderbehaelter durch einen dunklen Griff mit Abzugsbuegel und Lauf (ca. 0.3m Hoehe).",
+        "heat_sink_copper: Fuege Kuehlrippen aus Kupfer am vorderen Laufbereich hinzu.",
+        "tool_body: Fuege eine Fokuskammer an der Laufspitze hinzu.",
+        "tool_body: Fuege einen Kabelkanal und Sicherungsschalter am Griff hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1012468,
+    "model.fbx": 1770428
+  }
+}

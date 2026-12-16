@@ -1,25 +1,195 @@
 {
-  "generated": "2026-12-16T19:15:35Z",
-  "count": 164,
+  "generated": "2026-12-16T19:23:37Z",
+  "count": 167,
   "categories": {
     "containers": 16,
+    "props": 15,
+    "tools": 15,
     "decoration": 15,
     "vehicles": 15,
     "architecture": 15,
-    "props": 14,
     "characters-accessories": 14,
-    "tools": 14,
     "furniture": 13,
     "nature": 13,
     "food": 13,
-    "weapons": 11,
-    "sci-fi": 11
+    "sci-fi": 12,
+    "weapons": 11
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-wall-locker",
+      "name": "Sci-Fi Wall Locker",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein wandmontierter Spind aus Metallpaneelen mit zwei Türen, Lüftungsschlitzen, Griffleiste, Tastenfeld und Statusleuchten. Typisch für Korridore oder Hangars auf Raumstationen.",
+      "tags": [
+        "locker",
+        "storage",
+        "corridor",
+        "hard-surface",
+        "modular"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.22,
+        0.533,
+        0.8
+      ],
+      "created": "2026-12-16T19:23:17Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "screen_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-wall-locker/model.glb",
+        "preview": "assets/sci-fi-wall-locker/preview.webp",
+        "fbx": "assets/sci-fi-wall-locker/model.fbx",
+        "concept": "assets/sci-fi-wall-locker/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1093940,
+        "model.fbx": 1619708
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein hochrechteckiger Sci-Fi-Spind, der jedoch wie zwei nebeneinanderstehende Türen wirkt und dem Referenzmodell an mehreren Stellen Teile und Platzierungen fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "drone-recharge-dock",
+      "name": "Drone Recharge Dock",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine flache Ladestation für autonome Drohnen mit Führungsleisten, zentralem Andockkegel, Ladekontakten, Lichtring, Kabeltrommel, Antenne und Kühlgitter.",
+      "tags": [
+        "drone",
+        "dock",
+        "charging",
+        "automation",
+        "station"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.512,
+        0.512,
+        0.5
+      ],
+      "created": "2026-12-16T19:12:45Z",
+      "method": "trellis",
+      "materials": [
+        "deck_plating",
+        "guide_rail_metal",
+        "emissive_blue"
+      ],
+      "files": {
+        "glb": "assets/drone-recharge-dock/model.glb",
+        "preview": "assets/drone-recharge-dock/preview.webp",
+        "fbx": "assets/drone-recharge-dock/model.fbx",
+        "concept": "assets/drone-recharge-dock/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1152524,
+        "model.fbx": 1999980
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine ringförmige, runde Ladestation mit vier hohen Eckpfosten und blauem Leuchtzentrum statt einer quadratischen Basisplatte mit Ecknieten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "plasma-cutter-tool",
+      "name": "Plasma Cutter Tool",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein handgeführtes Plasmaschneider-Brenner-Modul mit Griff, Abzugsbügel, Lauf, Fokuskammer, Kühlrippen, Gaskartusche, Kabelkanal und Sicherungsschalter.",
+      "tags": [
+        "plasma",
+        "cutter",
+        "welder",
+        "handheld",
+        "industrial"
+      ],
+      "tris": 9025,
+      "dims": [
+        0.346,
+        0.072,
+        0.2
+      ],
+      "created": "2026-12-16T19:10:50Z",
+      "method": "trellis",
+      "materials": [
+        "tool_body",
+        "heat_sink_copper",
+        "emissive_cyan"
+      ],
+      "files": {
+        "glb": "assets/plasma-cutter-tool/model.glb",
+        "preview": "assets/plasma-cutter-tool/preview.webp",
+        "fbx": "assets/plasma-cutter-tool/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1012468,
+        "model.fbx": 1770428
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein schwarzes Sci-Fi-Handwerkzeug in Pistolenform mit cyanem Leuchtelement und orangefarbenen Akzenten, das eher einer Energiewaffe als einem spezifischen Plasmaschneider-Brenner-Modul ähnelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "blacksmith-double-bellows",
       "name": "Blacksmith Double Bellows",

@@ -1,0 +1,196 @@
+{
+  "id": "drone-recharge-dock",
+  "name": "Drone Recharge Dock",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine flache Ladestation für autonome Drohnen mit Führungsleisten, zentralem Andockkegel, Ladekontakten, Lichtring, Kabeltrommel, Antenne und Kühlgitter.",
+  "tags": [
+    "drone",
+    "dock",
+    "charging",
+    "automation",
+    "station"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "deck_plating",
+      "color": "#3a3f4a",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi floor plating metal texture with recessed screw heads and panel lines, top-down"
+    },
+    {
+      "name": "guide_rail_metal",
+      "color": "#1a1e26",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark anodized aluminum texture with fine grooves, top-down"
+    },
+    {
+      "name": "emissive_blue",
+      "color": "#0088ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bright blue emissive energy strip texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T19:12:45Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10246,
+  "dims": [
+    0.512,
+    0.512,
+    0.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine ringförmige, runde Ladestation mit vier hohen Eckpfosten und blauem Leuchtzentrum statt einer quadratischen Basisplatte mit Ecknieten.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hoher, klobiger Käfig mit vier Eckenpfeilern und zentralem Mast, keine flache Ladestation mit radialen Führungsschienen und blauem Leucht-Ring.",
+      "geometry_problems": [
+        "Basisplatte: Reduziere die Höhe der Basisplatte auf ca. 0.1 m und setze die Breite auf 1.2 m x 1.2 m, damit sie flach und quadratisch wie in der Referenz wirkt.",
+        "Führungsschienen: Ersetze die vier vertikalen Eckenpfeiler durch flache radiale Rechteck-Prismen auf der Basisplatte, die vom zentralen Hub zur Peripherie strahlen.",
+        "Leucht-Ring: Füge einen emissiven blauen Torus um den Fuß des zentralen Hubs auf der Basisplatte hinzu.",
+        "Antennenmast: Verlängere den Mast auf ca. 2.4 m Höhe und reduziere den Durchmesser stark, mit leichter Verjüngung nach oben."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein hoher, viereckiger Turm mit vier Eckstützen und einer oberen Plattform, der keinerlei Ähnlichkeit mit der flachen Referenz-Ladestation hat.",
+      "geometry_problems": [
+        "Basisplatte: Ersetze die hohe zentrale Säule durch eine flache quadratische Basisplatte von ca. 1.2 x 1.2 m und ca. 0.1 m Dicke.",
+        "Zentraler Hub: Setze auf die Basisplatte einen zentralen zylindrischen Hub mit einem dünnen, leicht verjüngten Antennenmast von ca. 2.4 m Höhe.",
+        "Führungsschienen: Füge 4 flache radiale Rechteck-Prismen als Führungsschienen vom Hub zu den vier Ecken der Basisplatte hinzu.",
+        "Leucht-Ring: Füge einen emissiven blauen Torus um den Fuß des zentralen Hubs auf der Basisplatte hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein hoher, dunkler Metallschrank mit Türen statt einer flachen Drohnenladestation mit Antenne.",
+      "geometry_problems": [
+        "Antennenmast: Fehlt komplett; einen dünnen, leicht verjüngten Zylinder (Durchmesser ca. 0.05 m, Höhe ca. 2.4 m) mittig auf dem zentralen Hub hinzufügen.",
+        "Basisplatte: Aktuell ein hoher geschlossener Kasten; zu einer flachen quadratischen Platte (1.2 x 1.2 m, Höhe ca. 0.08 m) umbauen.",
+        "Zentraler Hub: Fehlt als zylindrisches Element; einen Zylinder (Durchmesser ca. 0.4 m, Höhe ca. 0.3 m) mittig auf der Basisplatte hinzufügen.",
+        "Fuehrungsschienen: Fehlen komplett; 4 flache Rechteck-Prismen (je ca. 0.1 m breit, 0.05 m hoch) radial vom Hub zur Peripherie auf der Basisplatte hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine ringförmige, runde Ladestation mit vier hohen Eckpfosten und blauem Leuchtzentrum statt einer quadratischen Basisplatte mit Ecknieten.",
+      "geometry_problems": [
+        "Basisplatte: Von kreisförmig/ringförmig auf quadratischen Quader ändern, ca. 1.2 x 1.2 m breit und ca. 0.1 m hoch, flach.",
+        "Eckbefestigungen: Die vier hohen vertikalen Stangen an den Ecken entfernen und durch 4 kleine Zylinder (Nieten) an den Ecken der quadratischen Basisplatte ersetzen.",
+        "Führungsschienen: Die aktuellen radialen Streben durch 4 flache Rechteck-Prismen ersetzen, die radial vom zentralen Hub zur Peripherie auf der Basisplatte verlaufen.",
+        "Antennenmast: Leicht nach oben verjüngen, damit er zur Referenz passt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine runde, erhöhte Plattform auf vier dünnen Beinen mit zentraler Antenne und blauem Ring statt der geforderten flachen quadratischen Basisplatte mit radialen Führungsschienen.",
+      "geometry_problems": [
+        "Basisplatte: Form von rund/oval auf quadratisch (1,2 x 1,2 m) ändern und Dicke auf ca. 0,15 m reduzieren, sodass sie flach aufliegt statt auf Beinen zu stehen.",
+        "Stützbeine: Die vier dünnen Stützbeine unter der Plattform vollständig entfernen.",
+        "Führungsschienen: Vier flache radiale Rechteck-Prismen vom zentralen Hub zur Basisplatte-Peripherie hinzufügen.",
+        "Eckbefestigungen: Vier kleine Zylinder an den vier Ecken der quadratischen Basisplatte hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1152524,
+    "model.fbx": 1999980
+  }
+}

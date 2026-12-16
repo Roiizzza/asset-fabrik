@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T19:15:35Z",
-  "pending": 39,
+  "updated": "2026-12-16T19:23:37Z",
+  "pending": 36,
   "failed": 97,
-  "today": 134,
+  "today": 137,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 134,
-    "trixie": 134,
-    "vera": 602,
-    "ida": 39
+    "flo": 137,
+    "trixie": 137,
+    "vera": 617,
+    "ida": 36
   },
   "themes": [
     {
@@ -26,12 +26,33 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 18,
-      "pending": 8
+      "assets": 21,
+      "pending": 5
     }
   ],
-  "total": 164,
+  "total": 167,
   "recent": [
+    {
+      "id": "sci-fi-wall-locker",
+      "name": "Sci-Fi Wall Locker",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:23:17Z"
+    },
+    {
+      "id": "drone-recharge-dock",
+      "name": "Drone Recharge Dock",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:12:45Z"
+    },
+    {
+      "id": "plasma-cutter-tool",
+      "name": "Plasma Cutter Tool",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T19:10:50Z"
+    },
     {
       "id": "blacksmith-double-bellows",
       "name": "Blacksmith Double Bellows",
@@ -66,27 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T18:20:23Z"
-    },
-    {
-      "id": "reinforced-scroll-coffer",
-      "name": "Reinforced Scroll Coffer",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T17:54:51Z"
-    },
-    {
-      "id": "medieval-crossbow",
-      "name": "Medieval Crossbow",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T17:26:19Z"
-    },
-    {
-      "id": "medieval-wooden-signpost",
-      "name": "Medieval Wooden Signpost",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T17:19:11Z"
     }
   ]
 }
