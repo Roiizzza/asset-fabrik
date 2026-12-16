@@ -44,7 +44,7 @@
   "trellis_prompt": "hand-painted medieval heavy arbalest crossbow dark wood steel prod cranequin",
   "build_notes": "The stock is a long tapered box with a recessed bolt groove. The steel prod is a flattened curved cylinder pair forming a recurve bow. The stirrup is a bent torus at the front. The cranequin winding mechanism uses nested cylinders and a box housing on the side. The trigger mechanism is a small box assembly under the stock. The string is a thin cylinder connecting prod tips. Iron bands are thin flattened tori reinforcing the stock. A simple sight bridge sits atop the stock near the trigger.",
   "created": "2026-12-16T15:48:37Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "medieval",
   "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
