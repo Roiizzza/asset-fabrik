@@ -43,5 +43,6 @@
   "trellis_prompt": "hand-painted fantasy tree stump bark growth rings roots mushroom cap",
   "build_notes": "Start with a thick cylinder for the stump trunk (0.6 diameter, 0.4 height). Add a thin torus at the top to represent the growth ring. Model three smaller tapered cylinders around the base for exposed roots. Place a small cone on the top center for a mushroom stem. Cap the stem with a scaled sphere for the mushroom cap. Paint bark, ring, roots, and mushroom with hand‑painted textures.",
   "created": "2026-12-16T22:46:28Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
