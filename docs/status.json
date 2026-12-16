@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T14:56:45Z",
-  "pending": 13,
+  "updated": "2026-12-16T15:01:39Z",
+  "pending": 12,
   "failed": 74,
-  "today": 109,
+  "today": 110,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 109,
-    "trixie": 109,
-    "vera": 484,
-    "ida": 13
+    "flo": 110,
+    "trixie": 110,
+    "vera": 489,
+    "ida": 12
   },
-  "total": 139,
+  "total": 140,
   "recent": [
+    {
+      "id": "cartoon-chunky-roast-turkey",
+      "name": "Cartoon Chunky Roast Turkey",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T15:01:11Z"
+    },
     {
       "id": "retro-arcade-popcorn-bucket",
       "name": "Retro Arcade Popcorn Bucket",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T13:44:07Z"
-    },
-    {
-      "id": "fantasy-spellbook-case",
-      "name": "Fantasy Spellbook Case",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T11:07:33Z"
     }
   ]
 }

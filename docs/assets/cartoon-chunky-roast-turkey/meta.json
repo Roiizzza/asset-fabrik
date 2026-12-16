@@ -1,0 +1,194 @@
+{
+  "id": "cartoon-chunky-roast-turkey",
+  "name": "Cartoon Chunky Roast Turkey",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein massiver, blockiger Brathahn auf einer Platte mit Keulen, Flügeln, Schwanzfeder und Garnitur. Alles aus groben Primitiven für einen humorvollen Cartoon-Look.",
+  "tags": [
+    "thanksgiving",
+    "dinner",
+    "meal",
+    "comical"
+  ],
+  "size_m": [
+    0.55,
+    0.45,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "roasted_skin",
+      "color": "#D9A441",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon roasted turkey skin texture, crispy brown, hand-painted style"
+    },
+    {
+      "name": "meat_pink",
+      "color": "#B86E5A",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cooked meat texture, pale pink, subtle grain"
+    },
+    {
+      "name": "ceramic_platter",
+      "color": "#F0F0F0",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white ceramic plate texture, glossy, subtle rim shadow"
+    }
+  ],
+  "created": "2026-12-16T15:01:11Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10470,
+  "dims": [
+    0.897,
+    0.78,
+    0.35
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klotziger Brathahn auf einer zu dunklen Platte, mit falsch platzierten Anhängseln und fehlenden Knochenenden.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein niedrigpolygonales Stier-Ochse-Modell mit Hörnern statt eines Truthahns auf einer Platte.",
+      "geometry_problems": [
+        "Hauptkörper: Entferne die nach oben gebogenen Hörner und forme den Körper zu einem runden, klotzigen Truthahn-Hauptkörper von ca. 0.35 m Breite, 0.25 m Tiefe und 0.25 m Höhe gemäß Referenz.",
+        "Keulen: Füge zwei seitliche Keulen als Zylinder/Kugel-Verbund links und rechts am Körper hinzu, je ca. 0.15 m lang und 0.08 m dick.",
+        "Flügel: Füge zwei kleine Kegel als Flügel oben links und rechts am Körper hinzu, je ca. 0.1 m hoch und 0.05 m breit.",
+        "Platte: Füge eine flache cremeweiße Platte unter den Körper, ca. 0.55 m breit, 0.45 m tief und 0.02 m hoch."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klotziger Brathahn auf einer zu dunklen Platte, mit falsch platzierten Anhängseln und fehlenden Knochenenden.",
+      "geometry_problems": [
+        "Hauptkörper: Zu flach und breit, vertikal um ca. 0.04 m strecken und runder gestalten, Richtung +Y.",
+        "Keule links: Seitlich zu hoch angebracht, um ca. 0.03 m nach unten versetzen und dicker machen (+0.04 m Durchmesser).",
+        "Flügel oben links/rechts: Als kleine Kegel oberhalb des Körpers hinzufügen, Höhe ca. 0.08 m, Richtung +Y.",
+        "Platte: Zu klein und zu hoch, Durchmesser auf ca. 0.5 m vergrößern und Höhe auf ca. 0.02 m reduzieren, Richtung Y."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein farbloser, klumpiger Low-Poly-Haufen auf einer Platte, der kaum an einen Brathahn erinnert.",
+      "geometry_problems": [
+        "Hauptkörper: Ersetze die unregelmäßigen Klumpen durch eine einzelne facettierte Ellipsoid-Kugel, ca. 0,45 m breit und 0,3 m hoch, zentriert auf der Platte.",
+        "Keulen: Modelle zwei dicke Keulen als Zylinder/Kugel-Verbund an den Körperseiten mit sichtbaren stumpfen Knochenenden, ca. 0,15 m lang.",
+        "Flügel: Füge zwei kleine braune Kegel als Flügel oben links und rechts am Körper hinzu.",
+        "Platte: Ersetze die aktuelle Platte durch einen flachen cremeweißen Zylinder mit schmalem Rand, ca. 0,55 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein glatter, hellbrauner Truthahn ohne Platte und mit zu langen, dünnen Keulen, der nicht der chunky Low-Poly-Silhouette der Referenz entspricht.",
+      "geometry_problems": [
+        "Platte fehlt komplett; füge einen flachen cremeweißen Zylinder unter den Hauptkörper hinzu, Durchmesser ca. 0,55 m, Höhe ca. 0,03 m, mittig ausgerichtet.",
+        "Keulen sind zu lang und dünn; verkürze beide Keulen auf ca. 0,12 m Länge und erhöhe den Durchmesser auf ca. 0,08 m, damit sie dick und rostbraun wie in der Referenz wirken.",
+        "Hauptkörper ist zu eiförmig und nicht rundlich-klotzig; forme ihn zu einer facettierten Ellipsoid-Kugel mit Breite ca. 0,45 m und Höhe ca. 0,30 m um.",
+        "Oberfläche ist glatt statt low-poly facettiert; reduziere die Polygonzahl so, dass sichtbare Facetten auf dem gesamten Truthahn entstehen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein brauner, klumpiger Low-Poly-Fleischklumpen mit zwei dicken Keulen vorne, ohne Flügel und ohne Platte, der nur entfernt an einen Brathahn erinnert.",
+      "geometry_problems": [
+        "Flügel: Füge zwei kleine Kegel oben links und rechts am Hauptkörper hinzu, Höhe ca. 0.08 m, Breite ca. 0.06 m, braun.",
+        "Platte: Füge eine flache Scheibe unter den Körper, Durchmesser ca. 0.50 m, Höhe ca. 0.02 m, cremeweiß.",
+        "Keulen: Verschiebe beide Keulen von vorne nach seitlich links und rechts unter den Körper, Durchmesser ca. 0.12 m.",
+        "Hauptkörper: Verforme die Kugel zu einem Ellipsoid, Breite ca. 0.50 m, Höhe ca. 0.25 m, Tiefe ca. 0.40 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1111024,
+    "model.fbx": 1751260
+  }
+}
