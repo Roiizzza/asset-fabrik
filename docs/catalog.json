@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T03:21:53Z",
-  "count": 53,
+  "generated": "2026-12-16T03:22:29Z",
+  "count": 54,
   "categories": {
     "containers": 6,
     "architecture": 6,
     "food": 6,
     "nature": 5,
     "vehicles": 5,
+    "tools": 4,
     "props": 4,
     "decoration": 4,
     "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
-    "tools": 3,
     "sci-fi": 2
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-wrench",
+      "name": "Retro Arcade Pixel Wrench",
+      "category": "tools",
+      "style": "retro arcade",
+      "description": "Ein pixeliger Schraubenschlüssel mit klobigem Griff, verstellbarem Maul und leuchtenden Konturen im Arcade-Stil.",
+      "tags": [
+        "wrench",
+        "tool",
+        "retro-arcade"
+      ],
+      "tris": 6428,
+      "dims": [
+        0.106,
+        0.191,
+        0.4
+      ],
+      "created": "2026-12-16T03:22:11Z",
+      "method": "trellis",
+      "materials": [
+        "plastic_body",
+        "metal_jaw",
+        "glow_accent"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-wrench/model.glb",
+        "preview": "assets/retro-arcade-pixel-wrench/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-wrench/model.fbx",
+        "concept": "assets/retro-arcade-pixel-wrench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 755052,
+        "model.fbx": 1724924
+      },
+      "review": {
+        "score": 8,
+        "looks_like": "Ein pixeliger, dunkelblauer Schraubenschlüssel mit Neon-Konturen und abgerundetem Griffende in Low-Poly-Optik.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          2,
+          8
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 9,
+          "proportionen": 7,
+          "details": 8
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-toolbox",
       "name": "Cute Pastel Toolbox",
@@ -399,60 +453,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -504,6 +504,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T03:21:53Z",
+  "updated": "2026-12-16T03:22:29Z",
   "pending": 19,
   "failed": 30,
-  "today": 23,
+  "today": 24,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 23,
-    "trixie": 23,
-    "vera": 98,
+    "flo": 24,
+    "trixie": 24,
+    "vera": 103,
     "ida": 19
   },
-  "total": 53,
+  "total": 54,
   "recent": [
+    {
+      "id": "retro-arcade-pixel-wrench",
+      "name": "Retro Arcade Pixel Wrench",
+      "score": 8,
+      "method": "trellis",
+      "created": "2026-12-16T03:22:11Z"
+    },
     {
       "id": "cute-pastel-toolbox",
       "name": "Cute Pastel Toolbox",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T02:12:16Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T02:03:28Z"
     }
   ]
 }

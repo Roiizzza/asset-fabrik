@@ -1,0 +1,182 @@
+{
+  "id": "retro-arcade-pixel-wrench",
+  "name": "Retro Arcade Pixel Wrench",
+  "category": "tools",
+  "style": "retro arcade",
+  "description": "Ein pixeliger Schraubenschlüssel mit klobigem Griff, verstellbarem Maul und leuchtenden Konturen im Arcade-Stil.",
+  "tags": [
+    "wrench",
+    "tool",
+    "retro-arcade"
+  ],
+  "size_m": [
+    0.15,
+    0.05,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "plastic_body",
+      "color": "#1a1a4a",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless glossy red plastic texture, top-down"
+    },
+    {
+      "name": "metal_jaw",
+      "color": "#0a0a2a",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless chrome metal texture, top-down"
+    },
+    {
+      "name": "glow_accent",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless emissive neon cyan texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:22:11Z",
+  "method": "trellis",
+  "tris": 6428,
+  "verts": 7365,
+  "dims": [
+    0.106,
+    0.191,
+    0.4
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 8,
+    "looks_like": "Ein pixeliger, dunkelblauer Schraubenschlüssel mit Neon-Konturen und abgerundetem Griffende in Low-Poly-Optik.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      2,
+      8
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 9,
+      "proportionen": 7,
+      "details": 8
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein blockiger, hammerähnlicher Gegenstand mit braunem Stiel und grauem Kopf, kein Schraubenschlüssel.",
+      "geometry_problems": [
+        "Kopf: Fehlende U-Öffnung und zwei Backen; als offener Schraubenschlüssel-Kopf mit Maul ummodellieren (ca. 0.05 m breit, 0.1 m hoch).",
+        "Stiel: Zu dünn und falsch gefärbt; dunkelblau und klobiger gestalten (ca. 0.04 m breit).",
+        "Kontur: Fehlende leuchtende Neon-Kanten entlang aller Außen- und Innenkanten hinzufügen.",
+        "Stielende: Fehlender kleiner runder Punkt/Erhebung am unteren Ende hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein pixeliger Behälter oder Aquarium mit Innenraum statt eines Schraubenschlüssels.",
+      "geometry_problems": [
+        "Gesamtsilhouette: Von der aktuellen breit-kompakten Box-Form zu einer schlanken Schraubenschlüssel-Umrissform mit Kopf oben und langem Stiel nach unten ändern, Breite:Höhe ca. 1:2.2, Zielgröße ca. 0.15 x 0.05 x 0.4 m.",
+        "Kopf: Die aktuelle geschlossene Oberseite zu zwei Backen mit offenem U-Ausschnitt dazwischen umformen, Breite ca. 0.15 m, im oberen Drittel platziert.",
+        "Stiel: Einen langen zentralen Quader unter dem Kopf hinzufügen, der vertikal nach unten verläuft, leicht verjüngt, untere Kante abgerundet, Länge bis ca. 0.3 m ab Kopf.",
+        "Stielende: Am unteren Ende einen kleinen runden Punkt/Erhebung hinzufügen und die Kante abrunden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein bunter Arcade-Spielautomat statt eines pixeligen Schraubenschlüssels.",
+      "geometry_problems": [
+        "Modelliere das Objekt komplett neu als Schraubenschlüssel mit Kopf, offenem U-Maul und langem Stiel statt als Arcade-Automat."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 8,
+      "looks_like": "Ein pixeliger, dunkelblauer Schraubenschlüssel mit Neon-Konturen und abgerundetem Griffende in Low-Poly-Optik.",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 9,
+        "proportionen": 7,
+        "details": 8
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein pixeliger Schraubenschlüssel mit dunkelblauem Körper und Neon-Konturen, aber der Kopf hat riesige, nicht vorhandene orangefarbene Flügel-Seitenteile, die die Silhouette stark verzerren.",
+      "geometry_problems": [
+        "Kopf: Entferne die riesigen, flügelartigen orangefarbenen Seitenteile links und rechts am Kopf, sodass nur die zwei Backen mit dem offenen U-Maul übrig bleiben (Referenzbreite ca. 0.15 m)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 755052,
+    "model.fbx": 1724924
+  }
+}
