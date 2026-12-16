@@ -1,0 +1,49 @@
+{
+  "id": "post-apocalyptic-scrap-shovel",
+  "name": "Post-Apocalyptic Scrap Shovel",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig reparierter Spaten aus rostigem Blech, gesplittertem Holzgriff, Klebebandwickeln und Nietverstärkungen. Zeigt harten Überlebensalltag.",
+  "tags": [
+    "shovel",
+    "spade",
+    "scrap",
+    "rusted",
+    "wasteland",
+    "survival"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.3,
+    0.1,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture, orange brown dark red flaking paint, top-down"
+    },
+    {
+      "name": "weathered_wood",
+      "color": "#3d2b1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked dry old wood texture, dark brown grey, splintered grain, top-down"
+    },
+    {
+      "name": "duct_tape",
+      "color": "#7a7a7a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty silver duct tape texture, fabric mesh visible, wrinkled edges, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap shovel, rusted metal blade bent slightly, wooden handle split at end, wrapped with grey duct tape strips, metal reinforcement plates bolted with rivets, blood stains on blade, dramatic lighting, dusty background, gritty realism",
+  "trellis_prompt": "post-apocalyptic rusted scrap shovel wooden handle duct tape rivets",
+  "build_notes": "Blade is a flattened box tapered to a trapezoid via scaling. Socket is a cylinder connecting blade to handle. Handle is a long cylinder. Grip tape is three flattened boxes wrapped around handle end. Six rivets are cylinders through blade and socket. Two reinforcement plates are thin boxes on blade front/back. Duct tape strips are thin boxes spiraling. Blood decal is a flat red box on blade.",
+  "created": "2026-12-16T08:02:05Z",
+  "attempts": 0
+}

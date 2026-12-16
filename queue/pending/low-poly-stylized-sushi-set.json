@@ -1,0 +1,49 @@
+{
+  "id": "low-poly-stylized-sushi-set",
+  "name": "Low-Poly Stylized Sushi Set",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein Holztablett mit Lachs-Nigiri, Thunfisch-Nigiri, Garnelen, vier Maki-Rollen, Ingwerhaufen, Wasabi-Kegel und Sojaschälchen. Blockig, appetitlich, klar lesbar.",
+  "tags": [
+    "sushi",
+    "nigiri",
+    "maki",
+    "japanese",
+    "platter",
+    "lowpoly"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.3,
+    0.2,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "wood_tray",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light wood grain texture, warm brown, distinct straight grain lines, top-down"
+    },
+    {
+      "name": "fish_rice",
+      "color": "#ffffff",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized rice grain cluster texture, white, subtle bumps, top-down"
+    },
+    {
+      "name": "food_colors",
+      "color": "#ff6b6b",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable solid color palette texture, salmon pink, tuna red, shrimp orange, nori dark green, wasabi bright green, ginger pale pink, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized sushi set on rectangular wooden tray, blocky salmon and tuna nigiri boxes on rice blocks, four cylinder maki rolls with green nori lines, curved shrimp nigiri, cone wasabi mound, sphere ginger pile, small cylinder soy sauce dish, clean flat colors, orthographic view, white background",
+  "trellis_prompt": "low-poly stylized sushi platter nigiri maki rolls wood tray",
+  "build_notes": "Tray is a flat box with chamfered bottom edge. Two nigiri bases are boxes. Fish toppings are scaled boxes on top. Four maki rolls are cylinders sliced visually by texture. Shrimp is three boxes bent in an arc. Wasabi is a cone. Ginger is a cluster of three small spheres. Soy dish is a short cylinder. Chopsticks are two long thin boxes.",
+  "created": "2026-12-16T08:02:05Z",
+  "attempts": 0
+}

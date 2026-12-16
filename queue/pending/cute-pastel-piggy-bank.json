@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-piggy-bank",
+  "name": "Cute Pastel Piggy Bank",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Ein rundliches Sparschwein in Mintgrün mit Rosé-Akzenten, Münzschlitz und Gummistopfen. Ein charmantes Accessoire für Kinderzimmer-Szenen.",
+  "tags": [
+    "piggy-bank",
+    "coin-bank",
+    "savings",
+    "ceramic",
+    "cute"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.15,
+    0.1,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "mint_ceramic",
+      "color": "#a8e6cf",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glazed ceramic texture, pastel mint green, subtle speckles, top-down"
+    },
+    {
+      "name": "rose_ceramic",
+      "color": "#ffb7b2",
+      "roughness": 0.15,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glazed ceramic texture, pastel rose pink, subtle speckles, top-down"
+    },
+    {
+      "name": "rubber_plug",
+      "color": "#4a4a4a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte rubber texture, dark grey, top-down"
+    }
+  ],
+  "image_prompt": "Cute pastel piggy bank, mint green ceramic body, rose pink ears and snout, four stubby cylinder legs, coin slot on top, black rubber plug on belly, glossy finish, studio lighting, plain pastel grey background, high quality 3d render",
+  "trellis_prompt": "cute pastel ceramic piggy bank mint green rose pink coin slot",
+  "build_notes": "Main body is a sphere scaled slightly flat on bottom. Head is a smaller sphere intersecting front. Four legs are short cylinders. Ears are two cones on top of head. Snout is a cylinder on face front. Coin slot is a thin flattened box cut into top. Tail is a thin torus segment curled. Bottom plug is a cylinder. Eyes are two tiny black spheres.",
+  "created": "2026-12-16T08:02:05Z",
+  "attempts": 0
+}

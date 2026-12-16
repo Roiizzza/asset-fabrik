@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-comm-beacon",
+  "name": "Sci-Fi Comm Beacon",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter, aufklappbarer Kommunikations-Pylon mit Solarpaneelen, Schüsselantenne und Sensor-Cluster. Typisch für Low-Poly Sci-Fi Welten als Wegpunkt oder Quest-Objekt.",
+  "tags": [
+    "beacon",
+    "communication",
+    "deployable",
+    "antenna",
+    "solar"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.5,
+    1.5,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "white_composite",
+      "color": "#e0e8f0",
+      "roughness": 0.3,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable subtle carbon fiber weave texture, light grey white, top-down"
+    },
+    {
+      "name": "dark_metal_frame",
+      "color": "#2a2e35",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed gunmetal texture, dark grey, top-down"
+    },
+    {
+      "name": "emissive_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic grid texture, cyan glow, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized sci-fi communication beacon, deployed state with solar panels extended, parabolic dish antenna, glowing cyan sensor lights, white and gunmetal grey materials, isometric view, plain grey background, clean hard surface edges",
+  "trellis_prompt": "low-poly stylized sci-fi comm beacon with solar panels and dish antenna",
+  "build_notes": "Base is a flattened box with four corner cylinder mounting feet. Central mast is a tall cylinder tapering via a cone. Four solar panels are thin boxes rotated outward on cylinder hinges. Dish antenna is a shallow cone inverted on a cylinder swivel. Sensor cluster uses three small boxes stacked on cylinders. Status lights are small spheres on the cluster. Cable runs are thin cylinders connecting base to dish. Eight bolts are cylinders on the base corners.",
+  "created": "2026-12-16T08:02:05Z",
+  "attempts": 0
+}
