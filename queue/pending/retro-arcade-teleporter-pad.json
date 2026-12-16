@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-teleporter-pad",
+  "name": "Retro Arcade Teleporter Pad",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein quadratisches Teleporter-Pad im Retro-Arcade-Look mit leuchtenden Ringen, einer seitlichen Konsole und Kabelkanälen. Die geometrischen Formen und Neon-Akzente erinnern an klassische Sci-Fi-Arcade-Automaten.",
+  "tags": [
+    "teleporter",
+    "platform",
+    "neon",
+    "console",
+    "arcade"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.0,
+    2.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2a2a3e",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed dark metal panel texture with subtle grid lines, top-down"
+    },
+    {
+      "name": "console_plastic",
+      "color": "#1a1a2e",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable smooth matte plastic texture with faint scratches, top-down"
+    },
+    {
+      "name": "glow_rod",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive neon cyan tube texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style sci-fi teleporter pad, square platform with four corner pillars, glowing cyan rings, side console with buttons, cable conduits, isometric view, clean background, vibrant neon colors, high detail 3d render",
+  "trellis_prompt": "retro arcade teleport pad neon rings console low poly",
+  "build_notes": "The base is a large flat box. Four corner pillars are tall cylinders. Two concentric torus rings sit atop the pillars for the teleport effect. A side console is a box with a slanted cylinder top. Buttons are small cylinders on the console face. Cable conduits are thin cylinders running along the base edges. A central emitter is a short cylinder in the pad center. All parts align to a 2x2 meter grid.",
+  "created": "2026-12-16T13:00:43Z",
+  "attempts": 0
+}

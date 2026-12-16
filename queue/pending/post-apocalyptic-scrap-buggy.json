@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-scrap-buggy",
+  "name": "Post-Apocalyptic Scrap Buggy",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein offenes, zusammengewürfeltes Buggy-Fahrzeug aus Schrottmetall mit freiliegendem Motorblock, Rollkäfig, vier groben Geländerädern und einem Benzinkanister. Rost und Dellen erzählen Geschichten vom Überleben.",
+  "tags": [
+    "buggy",
+    "scrap",
+    "wasteland",
+    "vehicle",
+    "rusty"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    3.2,
+    1.8,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#5d3a2b",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavy rusted scrap metal texture with flaking paint and pitting, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn tire tread texture with cracks and dirt, top-down"
+    },
+    {
+      "name": "leather_seat",
+      "color": "#2b1a0f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked leather texture with stitching, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap buggy, open chassis made of welded boxes, exposed engine block, roll cage from pipes, four large knobby tires, jerrycan on rear, driver seat, side view, harsh sunlight, dusty atmosphere, detailed rust textures",
+  "trellis_prompt": "post apocalyptic scrap buggy rusty wheels rollcage engine",
+  "build_notes": "Chassis is a long box with cutouts. Engine block is a detailed box with cylinder headers on top. Roll cage uses four vertical cylinders and four horizontal cylinders. Four wheels are large cylinders with box rims and cylinder hubs. Seat is a box base and box backrest. Steering wheel is a torus. Exhaust are two angled cylinders. Fuel tank is a horizontal cylinder on rear.",
+  "created": "2026-12-16T13:00:43Z",
+  "attempts": 0
+}

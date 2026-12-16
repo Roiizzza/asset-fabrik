@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-potion-shelf",
+  "name": "Hand-Painted Fantasy Potion Shelf",
+  "category": "furniture",
+  "style": "hand-painted fantasy",
+  "description": "Ein hölzernes Wandregal im Fantasy-Stil mit drei Ablagen, dekorativen Kragsteinen und drei fest integrierten Glasfläschchen mit farbigen Flüssigkeiten. Die handbemalten Texturen betonen Holzmaserung und metallische Beschläge.",
+  "tags": [
+    "shelf",
+    "alchemy",
+    "potions",
+    "wall-mounted",
+    "fantasy"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    1.0,
+    0.35,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#6d4c2b",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted fantasy wood plank texture with visible grain and stylized knots, top-down"
+    },
+    {
+      "name": "metal_bracket",
+      "color": "#8a7d6b",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged wrought iron texture with dark patina and rivets, top-down"
+    },
+    {
+      "name": "glass_liquid",
+      "color": "#ff66aa",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized potion liquid texture with swirling color gradient, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy wall shelf, three wooden shelves, decorative carved corbels, iron brackets, three glass potion bottles with red blue green liquids on shelves, isometric view, neutral background, stylized painterly textures",
+  "trellis_prompt": "hand painted fantasy potion shelf wood iron bottles",
+  "build_notes": "The back panel is a thin box. Three shelf boards are boxes spaced evenly. Four legs are short cylinders at the front corners. Two side panels are boxes connecting legs. Decorative corbels are triangular prisms under each shelf front. Three potion bottles are cylinders with cone necks and sphere stoppers. Metal brackets are thin boxes bolting shelves to back.",
+  "created": "2026-12-16T13:00:43Z",
+  "attempts": 0
+}

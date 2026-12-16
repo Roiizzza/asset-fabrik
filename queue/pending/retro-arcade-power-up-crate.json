@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-power-up-crate",
+  "name": "Retro Arcade Power-Up Crate",
+  "category": "containers",
+  "style": "retro arcade",
+  "description": "Eine leuchtende Kiste im Arcade-Stil mit aufklappbarem Deckel, Neon-Randbeleuchtung, Griffen und einem Pixel-Art-Aufkleber. Sie schwebt leicht über dem Boden durch Anti-Grav-Technik.",
+  "tags": [
+    "crate",
+    "powerup",
+    "glowing",
+    "arcade",
+    "loot"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.6,
+    0.45,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "crate_metal",
+      "color": "#1e1e3f",
+      "roughness": 0.35,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable dark sci-fi metal panel texture with hexagonal grid and panel lines, top-down"
+    },
+    {
+      "name": "glow_trim",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive magenta neon strip texture, top-down"
+    },
+    {
+      "name": "screen_plastic",
+      "color": "#001122",
+      "roughness": 0.2,
+      "metallic": 0.05,
+      "texture_prompt": "seamless tileable pixel art decal texture with retro game symbols, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade power-up crate, glowing magenta edges, metal body, hinged lid, side handles, pixel art decal on front, floating slightly above ground, isometric view, vibrant synthwave colors, clean render",
+  "trellis_prompt": "retro arcade glowing crate powerup neon edges lid",
+  "build_notes": "Crate base is a box with beveled edges (chamfered box). Lid is a matching box on top. Four corner brackets are small boxes at vertical edges. Two hinges are short cylinders on the back. Lock catch is a box with cone on front. Glowing trim is a thin torus around the base perimeter. Handles are horizontal tori on sides. Decal panel is a thin box on front face.",
+  "created": "2026-12-16T13:00:43Z",
+  "attempts": 0
+}
