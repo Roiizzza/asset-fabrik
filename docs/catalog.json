@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T07:00:48Z",
-  "count": 107,
+  "generated": "2026-12-16T07:02:59Z",
+  "count": 108,
   "categories": {
+    "tools": 10,
     "props": 10,
     "nature": 10,
     "architecture": 10,
@@ -9,7 +10,6 @@
     "characters-accessories": 9,
     "containers": 9,
     "food": 9,
-    "tools": 9,
     "furniture": 9,
     "weapons": 8,
     "sci-fi": 7,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-brace-drill",
+      "name": "Low-Poly Stylized Brace Drill",
+      "category": "tools",
+      "style": "low-poly stylized",
+      "description": "Eine handbetriebene Brustbohrmaschine (Brace) mit U-förmigem Rahmen, seitlichem Kurbelgriff, vierbackigem Bohrfutter und einem oberen Druckknauf. Die Geometrie ist kantig, aber klar lesbar, mit flachen Schraffuren als Texturersatz.",
+      "tags": [
+        "brace",
+        "drill",
+        "hand-tool",
+        "low-poly",
+        "woodworking"
+      ],
+      "tris": 5994,
+      "dims": [
+        0.357,
+        1.312,
+        0.35
+      ],
+      "created": "2026-12-16T07:02:36Z",
+      "method": "trellis",
+      "materials": [
+        "wood_handle",
+        "steel_metal",
+        "brass_chuck"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-brace-drill/model.glb",
+        "preview": "assets/low-poly-stylized-brace-drill/preview.webp",
+        "fbx": "assets/low-poly-stylized-brace-drill/model.fbx",
+        "concept": "assets/low-poly-stylized-brace-drill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 713500,
+        "model.fbx": 1698908
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Low-Poly-Modell einer Brustbohrmaschine mit U-Rahmen und Griffformen, aber mit Abweichungen in Proportionen und fehlenden Details.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-sentry-turret",
       "name": "Sci-Fi Hard Surface Sentry Turret",

@@ -1,0 +1,195 @@
+{
+  "id": "low-poly-stylized-brace-drill",
+  "name": "Low-Poly Stylized Brace Drill",
+  "category": "tools",
+  "style": "low-poly stylized",
+  "description": "Eine handbetriebene Brustbohrmaschine (Brace) mit U-förmigem Rahmen, seitlichem Kurbelgriff, vierbackigem Bohrfutter und einem oberen Druckknauf. Die Geometrie ist kantig, aber klar lesbar, mit flachen Schraffuren als Texturersatz.",
+  "tags": [
+    "brace",
+    "drill",
+    "hand-tool",
+    "low-poly",
+    "woodworking"
+  ],
+  "size_m": [
+    0.45,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_handle",
+      "color": "#c9b18f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable low-poly wood grain texture, stylized bands, top-down"
+    },
+    {
+      "name": "steel_metal",
+      "color": "#f0f0f0",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forged steel texture, subtle hammer marks, top-down"
+    },
+    {
+      "name": "brass_chuck",
+      "color": "#e0c395",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable polished brass texture, warm tone, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:02:36Z",
+  "method": "trellis",
+  "tris": 5994,
+  "verts": 5003,
+  "dims": [
+    0.357,
+    1.312,
+    0.35
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Low-Poly-Modell einer Brustbohrmaschine mit U-Rahmen und Griffformen, aber mit Abweichungen in Proportionen und fehlenden Details.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkelgrauer, massiver Block mit zwei Säulen und braunem gezahnten Sockel, der keinerlei Ähnlichkeit mit einer U-förmigen Brustbohrmaschine hat.",
+      "geometry_problems": [
+        "Hauptrahmen: Geschlossener Block mit zwei Säulen in offenen U-Bogen mit flachem Standfuß umformen, Breite ca. 0.45 m, Höhe ca. 0.35 m.",
+        "Standfuß: Braunen gezahnten Sockel in flachen Standfuß umformen, Zähne entfernen, Höhe stark reduzieren auf ca. 0.02 m.",
+        "Holzgriff: Facettierten sechseckigen Holzknopf oben links am Rahmen hinzufügen.",
+        "Bohrfutter und Bohrer: Kurzen Messingzylinder zwischen den oberen Knöpfen und schwebenden weißen Bohrer oben rechts hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Low-Poly-Modell einer Brustbohrmaschine mit U-Rahmen und Griffformen, aber mit Abweichungen in Proportionen und fehlenden Details.",
+      "geometry_problems": [
+        "Hauptrahmen: unterer Standfuß zu schmal, um ca. 0.05 m verbreitern und flacher ausführen",
+        "Bohrer: schwebt nicht korrekt über dem Bohrfutter, um 0.03 m nach oben rechts versetzen",
+        "Holzgriff: zu klein und nicht ausreichend facettiert, um 0.03 m vergrößern und Kanten herausarbeiten",
+        "Oberer Kopf: Form zu rundlich, facettierte Sechskant-Form herstellen"
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt eine Standbohrmaschine mit rundem Sockel und horizontalem Bohrarm statt einer U-förmigen Brustbohrmaschine.",
+      "geometry_problems": [
+        "Hauptrahmen: Ersetzen Sie den runden Sockel mit vertikaler Säule durch einen U-förmigen Stahlrahmen mit integriertem flachem Fuß, Breite ca. 0.45 m, Höhe ca. 0.35 m.",
+        "Holzgriff: Ersetzen Sie den aktuellen horizontalen Holzzylinder oben durch einen facettierten sechseckigen Holzknopf oben links am Rahmen.",
+        "Oberer Kopf: Fügen Sie oben rechts am Rahmen einen weißen facettierten Metallknopf hinzu.",
+        "Bohrer: Platzieren Sie den Bohrer als schwebenden separaten Zylinder oben rechts statt als fest montierten Bohrarm."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein langes Rohr auf einem Stativ, das einer Kanone oder einem Teleskop ähnelt, nicht einer U-förmigen Brustbohrmaschine.",
+      "geometry_problems": [
+        "Hauptrahmen: Ersetze das derzeitige Rohr-Stativ-Modell durch einen U-förmigen Bogen mit integriertem flachen Fuß, Breite ca. 0.45 m, Höhe ca. 0.35 m, Stahlmetall.",
+        "Holzgriff: Füge oben links am Rahmen einen facettierten sechseckigen Holzknopf hinzu, ca. 0.05 m groß.",
+        "Oberer Kopf: Füge oben rechts am Rahmen einen facettierten weißen Metallknopf hinzu, ähnlich groß wie der Holzgriff.",
+        "Bohrfutter und Bohrer: Füge zwischen den oberen Knöpfen einen kurzen Messingzylinder (Bohrfutter) und einen schwebenden kleinen Bohrer oben rechts hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine graue Low-Poly Standbohrmaschine mit vertikalem Ständer und seitlichem Hebel, die keinerlei Ähnlichkeit mit der U-förmigen Referenz-Brustbohrmaschine aufweist.",
+      "geometry_problems": [
+        "Hauptrahmen: Der aktuelle vertikale Ständer mit Basis muss durch einen U-förmigen Bogen mit integriertem flachem Fuß ersetzt werden, Breite ca. 0.45 m, Höhe ca. 0.35 m, nach oben leicht verjüngt.",
+        "Holzgriff: Ein facettierter sechseckiger Holzknopf muss oben links am Rahmen hinzugefügt werden.",
+        "Oberer Kopf: Ein weißer facettierter Knopf muss oben rechts am Rahmen hinzugefügt werden.",
+        "Bohrer: Ein kleiner schwebender Zylinder muss oben rechts neben dem oberen Kopf hinzugefügt werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 713500,
+    "model.fbx": 1698908
+  }
+}

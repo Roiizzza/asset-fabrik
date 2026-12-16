@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T07:00:48Z",
-  "pending": 15,
+  "updated": "2026-12-16T07:02:59Z",
+  "pending": 14,
   "failed": 45,
-  "today": 77,
+  "today": 78,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 77,
-    "trixie": 77,
-    "vera": 347,
-    "ida": 15
+    "flo": 78,
+    "trixie": 78,
+    "vera": 352,
+    "ida": 14
   },
-  "total": 107,
+  "total": 108,
   "recent": [
+    {
+      "id": "low-poly-stylized-brace-drill",
+      "name": "Low-Poly Stylized Brace Drill",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T07:02:36Z"
+    },
     {
       "id": "sci-fi-hard-surface-sentry-turret",
       "name": "Sci-Fi Hard Surface Sentry Turret",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:32:46Z"
-    },
-    {
-      "id": "wasteland-goggles",
-      "name": "Wasteland Goggles",
-      "score": 8,
-      "method": "trellis",
-      "created": "2026-12-16T06:22:57Z"
     }
   ]
 }
