@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T21:16:09Z",
-  "count": 183,
+  "generated": "2026-12-16T21:28:43Z",
+  "count": 184,
   "categories": {
     "tools": 18,
     "decoration": 17,
     "architecture": 17,
     "props": 17,
     "containers": 17,
-    "vehicles": 15,
+    "vehicles": 16,
     "weapons": 14,
     "food": 14,
     "nature": 14,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hover-pallet-jack",
+      "name": "Hover Pallet Jack",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein kompakter, autonomer Schwebestapler für Frachthallen mit vier Vektor-Düsen und integrierter Lastgabel. Die Bauform ist flach, kantig und rein funktional mit leuchtenden Statusstreifen.",
+      "tags": [
+        "hover",
+        "logistics",
+        "industrial",
+        "drone",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.504,
+        0.595,
+        1.1
+      ],
+      "created": "2026-12-16T21:26:48Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "dark_seal"
+      ],
+      "files": {
+        "glb": "assets/hover-pallet-jack/model.glb",
+        "preview": "assets/hover-pallet-jack/preview.webp",
+        "fbx": "assets/hover-pallet-jack/model.fbx",
+        "concept": "assets/hover-pallet-jack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147264,
+        "model.fbx": 2011260
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein untexturiertes, graues Low-Poly-Modell eines Gabelstaplers mit stark verkürzten Gabeln, falsch platzierten Rädern und fehlenden cyan Leuchtstreifen sowie Bedienrad.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "wall-holo-projector",
       "name": "Wall Holo Projector",
@@ -7741,61 +7798,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -7848,6 +7850,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T21:16:09Z",
-  "pending": 23,
-  "failed": 104,
-  "today": 153,
+  "updated": "2026-12-16T21:28:43Z",
+  "pending": 20,
+  "failed": 106,
+  "today": 154,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 153,
-    "trixie": 153,
-    "vera": 692,
-    "ida": 23
+    "flo": 154,
+    "trixie": 154,
+    "vera": 697,
+    "ida": 20
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 24,
-      "pending": 3
+      "assets": 25,
+      "pending": 0
     }
   ],
-  "total": 183,
+  "total": 184,
   "recent": [
+    {
+      "id": "hover-pallet-jack",
+      "name": "Hover Pallet Jack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T21:26:48Z"
+    },
     {
       "id": "wall-holo-projector",
       "name": "Wall Holo Projector",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T20:22:09Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-airlock-frame",
-      "name": "Sci-Fi Hard Surface Airlock Frame",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T20:20:00Z"
     }
   ]
 }

@@ -1,0 +1,196 @@
+{
+  "id": "hover-pallet-jack",
+  "name": "Hover Pallet Jack",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter, autonomer Schwebestapler für Frachthallen mit vier Vektor-Düsen und integrierter Lastgabel. Die Bauform ist flach, kantig und rein funktional mit leuchtenden Statusstreifen.",
+  "tags": [
+    "hover",
+    "logistics",
+    "industrial",
+    "drone",
+    "hard-surface"
+  ],
+  "size_m": [
+    1.6,
+    0.9,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#3c4146",
+      "roughness": 0.25,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark steel panel texture with subtle panel lines and micro scratches, PBR, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00f0ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing cyan energy strip texture with faint hex grid pattern, emissive map style"
+    },
+    {
+      "name": "dark_seal",
+      "color": "#14181c",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber gasket texture with subtle porosity"
+    }
+  ],
+  "created": "2026-12-16T21:26:48Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10080,
+  "dims": [
+    0.504,
+    0.595,
+    1.1
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein untexturiertes, graues Low-Poly-Modell eines Gabelstaplers mit stark verkürzten Gabeln, falsch platzierten Rädern und fehlenden cyan Leuchtstreifen sowie Bedienrad.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein graues, blockiges Gerüst mit dünnen Stangen und kurzen Gabeln, das nur entfernt an einen Hover Pallet Jack erinnert und keinerlei cyan Leuchtstreifen oder Bedienelemente aufweist.",
+      "geometry_problems": [
+        "Mast-Säulen: Zu dünn und zu kurz; zu massiven Rechteckquadern (ca. 0,2 m breit, 1,0 m hoch) umformen und mit einer oberen Querstrebe verbinden.",
+        "Gabeln: Zu kurz und zu dick; zu zwei langen, flachen Rechteckquadern (ca. 0,8 m lang, 0,1 m dick) umformen, die von der Basis nach vorne-unten verlaufen.",
+        "Bedienrad: Fehlt an der rechten Säule in mittlerer Höhe; als Zylinder oder Torus hinzufügen.",
+        "Leuchtstreifen: Fehlen komplett; als schmale cyan Quader innen an beiden Säulen und längs an den Gabeln hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein breiter, klobiger Schwebestapler mit kurzen Gabeln und zu niedrigem Mast, der nur grob an die schlanke Referenz erinnert.",
+      "geometry_problems": [
+        "Mast: Die beiden senkrechten Säulen sind zu kurz und zu massiv; sie müssen höher und schlanker gestaltet werden, um das Höhen-Breite-Verhältnis von ca. 2,5:1 der Referenz zu erreichen.",
+        "Gabeln: Die Gabeln sind zu kurz und verlaufen zu horizontal; sie müssen länger und deutlich nach vorne-unten geneigt werden.",
+        "Basis: Die Basis ist zu breit und klobig; sie muss kompakter und schmaler werden, damit die Gabeln frei hervortreten.",
+        "Querstrebe: Die obere Querstrebe ist zu dünn und sitzt zu tief; sie muss flacher und bündig mit den Mastköpfen abschließen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein blau-grauer Roboter-ähnlicher Vierbeiner mit Plattform, kein Hubwagen.",
+      "geometry_problems": [
+        "Mast fehlt komplett: Füge zwei senkrechte Rechteck-Säulen mit oberer Querstrebe und horizontalen Mittelstreben hinzu, Höhe ca. 1.1 m, zentral auf der Basis.",
+        "Gabeln fehlen komplett: Ersetze die aktuellen vorderen Bauteile durch zwei lange, flache Rechteck-Quader, die von der Basis nach vorne-unten verlaufen, Länge ca. 0.9 m.",
+        "Rollen fehlen: Füge kleine Zylinder an den Gabelspitzen hinzu, Durchmesser ca. 0.05 m.",
+        "Falsche Eckteile: Entferne oder ersetze die großen blauen Kugel-Zylinder an den vier Ecken, sie entsprechen nicht der Referenz."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie ein niedriger, grauer Handhubwagen ohne den torförmigen Mast, die langen Gabeln und die cyan Leuchtstreifen der Referenz.",
+      "geometry_problems": [
+        "Mast: Ersetze die dünnen vertikalen Stangen durch zwei breite, senkrechte Rechteckquadern (ca. 0,2 m breit, 1,0 m hoch) und füge oben eine flache Querstrebe hinzu, um das torförmige Gestell der Referenz zu bilden.",
+        "Gabeln: Füge zwei lange, flache Rechteckquadern (ca. 0,8 m lang, 0,1 m dick) hinzu, die von der Basis nach vorne-unten verlaufen, statt der aktuellen kurzen Plattform.",
+        "Leuchtstreifen: Füge schmale cyan Quader als Statusstreifen an den inneren Kanten beider Säulen und längs an den Gabeln hinzu.",
+        "Bedienrad: Füge ein Zylinder- oder Torus-Element als Bedienrad an der rechten Säule in mittlerer Höhe hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein untexturiertes, graues Low-Poly-Modell eines Gabelstaplers mit stark verkürzten Gabeln, falsch platzierten Rädern und fehlenden cyan Leuchtstreifen sowie Bedienrad.",
+      "geometry_problems": [
+        "Gabeln: Beide Gabeln sind zu kurz und nicht nach vorne-unten geneigt; verlängere sie um ca. 0,5 m und forme sie flacher.",
+        "Rollen: Die großen Räder unter der Basis müssen entfernt und durch kleine Zylinder an den Gabelspitzen ersetzt werden.",
+        "Bedienrad: Fehlt an der rechten Säule in mittlerer Höhe; füge einen Zylinder/Torus hinzu.",
+        "Leuchtstreifen: Fehlen komplett; füge schmale cyan Quader innen an beiden Säulen und längs an den Gabeln hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1147264,
+    "model.fbx": 2011260
+  }
+}

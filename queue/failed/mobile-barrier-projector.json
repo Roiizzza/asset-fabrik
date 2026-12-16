@@ -44,7 +44,7 @@
   "trellis_prompt": "tripod hardlight barrier projector magenta core rotating emitter ring dark me",
   "build_notes": "Three legs each consist of two tapered boxes (thigh/shin) connected by a cylinder joint. Feet are flat boxes with rubber pads. The central column is a cylinder housing the power core (glowing box). The emitter head is a short cylinder with a torus emitter ring on top. Six lens facets are flat cones around the ring. A control module box sits on the column. Two battery packs are boxes on opposite legs. An antenna array uses three thin cylinders on top.",
   "created": "2026-12-16T20:21:24Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
