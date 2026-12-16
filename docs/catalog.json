@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T15:30:44Z",
-  "count": 142,
+  "generated": "2026-12-16T15:42:34Z",
+  "count": 143,
   "categories": {
+    "architecture": 14,
     "food": 13,
-    "architecture": 13,
     "decoration": 12,
     "props": 12,
     "vehicles": 12,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "pastel-gazebo",
+      "name": "Pastel Gazebo",
+      "category": "architecture",
+      "style": "cute pastel",
+      "description": "Ein niedlicher Pavillon in Pastellfarben mit Spitzdach, Geländer und kleinen Laternen.",
+      "tags": [
+        "architecture",
+        "gazebo",
+        "pastel"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.612,
+        2.612,
+        3.0
+      ],
+      "created": "2026-12-16T15:42:01Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "pastel_metal_roof",
+        "frosted_glass"
+      ],
+      "files": {
+        "glb": "assets/pastel-gazebo/model.glb",
+        "preview": "assets/pastel-gazebo/preview.webp",
+        "fbx": "assets/pastel-gazebo/model.fbx",
+        "concept": "assets/pastel-gazebo/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1126268,
+        "model.fbx": 1850124
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedlicher pastellfarbener Pavillon mit Pyramidendach, dem jedoch die vier hängenden Laternen und der Zickzack-Dachrand fehlen und dessen Geländer sowie Dachfarben von der Referenz abweichen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-confetti-cannon",
       "name": "Cute Pastel Confetti Cannon",

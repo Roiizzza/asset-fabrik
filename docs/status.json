@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T15:30:44Z",
-  "pending": 12,
+  "updated": "2026-12-16T15:42:34Z",
+  "pending": 11,
   "failed": 77,
-  "today": 112,
+  "today": 113,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 112,
-    "trixie": 112,
-    "vera": 498,
-    "ida": 12
+    "flo": 113,
+    "trixie": 113,
+    "vera": 503,
+    "ida": 11
   },
-  "total": 142,
+  "total": 143,
   "recent": [
+    {
+      "id": "pastel-gazebo",
+      "name": "Pastel Gazebo",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T15:42:01Z"
+    },
     {
       "id": "cute-pastel-confetti-cannon",
       "name": "Cute Pastel Confetti Cannon",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:34:17Z"
-    },
-    {
-      "id": "cartoon-chunky-potion-belt",
-      "name": "Cartoon Chunky Potion Belt",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T14:26:43Z"
     }
   ]
 }

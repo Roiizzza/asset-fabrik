@@ -1,0 +1,193 @@
+{
+  "id": "pastel-gazebo",
+  "name": "Pastel Gazebo",
+  "category": "architecture",
+  "style": "cute pastel",
+  "description": "Ein niedlicher Pavillon in Pastellfarben mit Spitzdach, Geländer und kleinen Laternen.",
+  "tags": [
+    "architecture",
+    "gazebo",
+    "pastel"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#ADD8E6",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless pastel pink painted wood texture, top-down"
+    },
+    {
+      "name": "pastel_metal_roof",
+      "color": "#FFC0CB",
+      "roughness": 0.4,
+      "metallic": 0.5,
+      "texture_prompt": "seamless pastel blue metal roof texture, top-down"
+    },
+    {
+      "name": "frosted_glass",
+      "color": "#FFFFE0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless frosted glass pane texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T15:42:01Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10981,
+  "dims": [
+    2.612,
+    2.612,
+    3.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein niedlicher pastellfarbener Pavillon mit Pyramidendach, dem jedoch die vier hängenden Laternen und der Zickzack-Dachrand fehlen und dessen Geländer sowie Dachfarben von der Referenz abweichen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein untexturiertes graues Low-Poly-Pavillon-Modell mit Pyramidendach und Geländer, dem die Pastellfarben, die vier hängenden Laternen und der Zickzack-Fries fehlen.",
+      "geometry_problems": [
+        "4 hängende Laternen unter dem Dach hinzufügen (Zylinder mit Glas), Position: unter den vier Dachspitzen, Abstand zur Traufe ca. 0.3 m",
+        "Zickzack-Fries unter der Traufe rundum hinzufügen (Prismen), Höhe ca. 0.1 m, Breite passend zur Traufe",
+        "Dachpyramide spitzer ausformen, Firsthöhe um ca. 0.3 m erhöhen zur Referenzsilhouette",
+        "Vogelähnliche Dekorationen an den vier Eckpfeilern entfernen (nicht in Referenz vorhanden)"
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein niedlicher pastellfarbener Pavillon mit Pyramidendach, dem jedoch die vier hängenden Laternen und der Zickzack-Dachrand fehlen und dessen Geländer sowie Dachfarben von der Referenz abweichen.",
+      "geometry_problems": [
+        "Laternen hinzufügen: 4 hängende Laternen (Zylinder mit Glas, schwarz/gelb) unter dem Dach platzieren, ca. 0.5 m unter der Traufe, an den vier Ecken.",
+        "Dachrand ersetzen: Aktuelle wellige Kante unter der Traufe durch Zickzack-Leiste (Prismen) in rosa ersetzen, Höhe ca. 0.1 m.",
+        "Geländerstreben anpassen: Dünne Stäbe durch gleichmäßige vertikale Prismen ersetzen, Höhe ca. 0.6 m, Abstand ca. 0.15 m.",
+        "Dach spitzer machen: Dachpyramide höher ausformen, Firsthöhe um ca. 0.3 m erhöhen, um Breite:Höhe 1:1.5 zu erreichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein brauner, strohgedeckter Pavillon mit schwarzen Vorhängen und zentralem Tisch, der keinerlei Pastellfarben, Geländer oder Laternen aufweist.",
+      "geometry_problems": [
+        "Geländer: Füge einen rechteckigen Rahmen mit vertikalen Streben um den oberen Sockelrand hinzu, Höhe ca. 0.8 m.",
+        "Laternen: Füge 4 hängende Zylinder mit Glas unter den Dachspitzen ein, an den Ecken positioniert, Höhe ca. 0.3 m.",
+        "Dachrand: Füge eine Zickzack-Leiste aus Prismen unter der gesamten Traufe hinzu, Tiefe ca. 0.1 m.",
+        "Zentraler Aufsatz: Entferne den braunen Tisch oder Podest in der Mitte des Pavillons, der in der Referenz nicht vorkommt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, achteckiger Pavillon mit rosa Spitzdach, vielen dünnen Säulen und ohne Pastellfarben, Laternen oder Zickzack-Details.",
+      "geometry_problems": [
+        "Säulen: Reduziere die vielen dünnen Säulen auf 4 Zylinder-Säulen an den Ecken, vertikal und durchgehend bis zum Dach.",
+        "Laternen: Füge 4 hängende Laternen (Zylinder mit Glas) unter dem Dach ein.",
+        "Dachrand: Füge eine Zickzack-Leiste (Prismen) unter der Traufe hinzu.",
+        "Geländer: Ersetze das aktuelle Geländer durch einfache vertikale Prismen-Streben zwischen oberem und unterem Rahmen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbig rosa Pavillon mit falscher Dachspitze und hängenden Dekorationen statt Laternen.",
+      "geometry_problems": [
+        "Dach: Die Dachspitze trägt ein falsches Ornament und die Dachflächen sind geschwungen statt als einfache Pyramide; forme das Dach in eine 4-seitige Pyramide um und entferne das Ornament, Gesamthöhe ca. 1.5 m.",
+        "Laternen: Die hängenden Elemente sind rosa Tropfen statt 4 Zylinder mit Glas; ersetze sie durch 4 Laternen als Zylinder mit Glas unter dem Dach, schwarz mit gelbweißem Glas, Höhe je ca. 0.3 m.",
+        "Geländer: Die vertikalen Streben fehlen oder sind zu massiv; füge schmale vertikale Prismen als Geländerstreben hinzu, Abstand ca. 0.1 m.",
+        "Dachrand: Der Zickzack-Fries unter der Traufe fehlt; füge eine rosa Zickzack-Leiste unter dem Dachvorsprung hinzu, Höhe ca. 0.1 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1126268,
+    "model.fbx": 1850124
+  }
+}
