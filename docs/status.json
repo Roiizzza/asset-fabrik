@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T03:27:34Z",
-  "pending": 16,
+  "updated": "2026-12-16T03:38:29Z",
+  "pending": 15,
   "failed": 30,
-  "today": 27,
+  "today": 28,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 27,
-    "trixie": 27,
-    "vera": 110,
-    "ida": 16
+    "flo": 28,
+    "trixie": 28,
+    "vera": 115,
+    "ida": 15
   },
-  "total": 57,
+  "total": 58,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-alchemist-mortar",
+      "name": "Hand-painted Fantasy Alchemist Mortar",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:38:10Z"
+    },
     {
       "id": "retro-arcade-ammo-crate",
       "name": "Retro Arcade Ammo Crate",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T02:57:33Z"
-    },
-    {
-      "id": "cartoon-chunky-wall-clock",
-      "name": "Cartoon Chunky Wall Clock",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T02:39:35Z"
     }
   ]
 }

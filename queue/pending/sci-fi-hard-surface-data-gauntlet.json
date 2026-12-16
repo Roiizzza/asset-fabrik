@@ -43,5 +43,6 @@
   "trellis_prompt": "sci-fi hard surface data gauntlet titanium plates cyan conduits carbon fiber",
   "build_notes": "Build forearm plate from a scaled box, split into three overlapping boxes for articulation. Add four finger segments using tapered cylinders, each capped with a small sphere joint. Insert a central spine box running along the back of the hand. Place glowing conduit cylinders along the spine and each finger. Add small box brackets at each joint for mechanical detail. Finish with a thin torus ring around the wrist as a locking collar.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

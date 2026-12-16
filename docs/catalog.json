@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T03:27:34Z",
-  "count": 57,
+  "generated": "2026-12-16T03:38:29Z",
+  "count": 58,
   "categories": {
+    "tools": 6,
     "containers": 6,
     "architecture": 6,
     "food": 6,
     "props": 5,
     "decoration": 5,
-    "tools": 5,
     "nature": 5,
     "vehicles": 5,
     "characters-accessories": 4,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-alchemist-mortar",
+      "name": "Hand-painted Fantasy Alchemist Mortar",
+      "category": "tools",
+      "style": "hand-painted fantasy",
+      "description": "Ein schwerer Steintrichter mit messingverziertem Rand und passendem Stößel, auf einem dreibeinigen Holzgestell mit Runenverzierung.",
+      "tags": [
+        "mortar",
+        "pestle",
+        "alchemy",
+        "crafting",
+        "ritual"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.579,
+        0.579,
+        0.45
+      ],
+      "created": "2026-12-16T03:38:10Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_stone",
+        "polished_brass",
+        "dark_wood"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-alchemist-mortar/model.glb",
+        "preview": "assets/hand-painted-fantasy-alchemist-mortar/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-alchemist-mortar/model.fbx",
+        "concept": "assets/hand-painted-fantasy-alchemist-mortar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1091256,
+        "model.fbx": 1708812
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grober Steinmörser auf drei Beinen mit Stößel, dem jedoch die Messingkugelkappe, die Nieten und die Holzschnitzereien fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-ammo-crate",
       "name": "Retro Arcade Ammo Crate",

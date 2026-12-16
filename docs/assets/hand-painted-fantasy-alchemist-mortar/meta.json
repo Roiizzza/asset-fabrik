@@ -1,0 +1,193 @@
+{
+  "id": "hand-painted-fantasy-alchemist-mortar",
+  "name": "Hand-painted Fantasy Alchemist Mortar",
+  "category": "tools",
+  "style": "hand-painted fantasy",
+  "description": "Ein schwerer Steintrichter mit messingverziertem Rand und passendem Stößel, auf einem dreibeinigen Holzgestell mit Runenverzierung.",
+  "tags": [
+    "mortar",
+    "pestle",
+    "alchemy",
+    "crafting",
+    "ritual"
+  ],
+  "size_m": [
+    0.3,
+    0.3,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#8a9399",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted stylized stone texture with mossy cracks and subtle rune carvings, muted blue-grey, top-down"
+    },
+    {
+      "name": "polished_brass",
+      "color": "#c5a059",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture with subtle directional polish lines, warm gold, top-down"
+    },
+    {
+      "name": "dark_wood",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted dark walnut wood texture with swirling grain and carved knot details, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:38:10Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10685,
+  "dims": [
+    0.579,
+    0.579,
+    0.45
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grober Steinmörser auf drei Beinen mit Stößel, dem jedoch die Messingkugelkappe, die Nieten und die Holzschnitzereien fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer steinerner Mörser auf einem klobigen steinernen Block-Sockel ohne Messingring, ohne dreibeiniges Holzgestell und ohne Messingkappe am Stößel.",
+      "geometry_problems": [
+        "Ständer: Ersetzen Sie den aktuellen steinernen Block-Sockel durch ein dreibeiniges Holzgestell (dark_wood) mit drei spreizenden Beinen, kurzer zentraler Mittelsäule und geschnitzten Kreuzmotiven an den Beinansätzen, wie in der Referenz.",
+        "Randring: Fügen Sie einen polished_brass Randring mit sichtbaren Nieten um den oberen Schalenrand hinzu, der leicht über die Schalenkante übersteht.",
+        "Stößel: Ersetzen Sie das stumpfe Holzende des Stößels durch eine abgerundete polished_brass Kugel-Kappe oben."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober Steinmörser auf drei Beinen mit Stößel, dem jedoch die Messingkugelkappe, die Nieten und die Holzschnitzereien fehlen.",
+      "geometry_problems": [
+        "Stößel: Setze oben eine polierte Messingkugel-Kappe (ca. 0.04 m Durchmesser) auf und stelle sicher, dass das obere Ende massiv und geschlossen ist, nicht hohl oder stumpf.",
+        "Ständer-Beine: Füge an den oberen Beinansätzen geschnitzte Kreuzmuster/Runen hinzu (ca. 0.01 m tief).",
+        "Entferne die schwarze quadratische Platte unter dem Ständer, sie gehört nicht zum Asset."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zylindrischer, stark beschädigter Behälter auf massiver Basis, der kaum an einen Fantasy-Alchemisten-Mörser erinnert.",
+      "geometry_problems": [
+        "Mörserschale: Von zylindrischer Tonne zu Halbkugel-Schale umformen, Durchmesser ca. 0.25 m, Höhe ca. 0.15 m, Wandstärke reduzieren.",
+        "Ständer: Von massiver Basis zu drei spreizenden Holzbeinen (rechteckige Prismen) umbauen, Beine ca. 0.2 m lang nach außen spreizend, mit kurzer Mittelsäule unter der Schale.",
+        "Stößel: Als schräg in die Schale gelegter Stößel mit Holzstiel (ca. 0.25 m) und abgerundeter Messingkappe (ca. 0.05 m) neu positionieren und formen, Kopf oben rechts.",
+        "Randring: Als dünner, überstehender Messingring um den Schalenrand mit sichtbaren Nieten hinzufügen, ca. 0.02 m dick."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine dunkle, urnenartige Steinvase mit Fuß statt eines Mörsers auf dreibeinigem Holzständer mit Stößel.",
+      "geometry_problems": [
+        "Stößel fehlt komplett; füge einen schräg in die Schale gestellten Holzstiel mit Messingkappe hinzu.",
+        "Ständer fehlt; ersetze den runden Urnenfuß durch einen dreibeinigen Holzständer mit spreizenden Beinen und kurzer Mittelsäule.",
+        "Randring fehlt; füge einen durchgehenden Messingring mit Nieten um den oberen Schalenrand hinzu.",
+        "Schalenform ist urnenartig statt halbkugelförmig mit unebenem Oberrand; forme die Schale zur Referenz um."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein steinerner Mörser mit Messingrand auf einem runden Sockel, dem der Stößel und das dreibeinige Holzgestell fehlen.",
+      "geometry_problems": [
+        "Stößel: Füge einen schräg in die Schale gestellten Stößel hinzu (Zylinder-Stiel dark_wood, ca. 0.35 m lang, mit abgerundeter Kugel-Kappe polished_brass oben rechts, ca. 0.08 m Durchmesser).",
+        "Ständer: Ersetze den einzelnen runden Fuß durch ein dreibeiniges Gestell aus 3 spreizenden rechteckigen Prismen (dark_wood, ca. 0.25 m lang, 0.05 m breit) mit kurzer Mittelsäule unter der Schale.",
+        "Randring: Füge sichtbare Nieten (kleine Zylinder) gleichmäßig um den oberen Messingrand hinzu.",
+        "Schale: Mache den Oberrand uneben und füge sichtbare Risse in die Steinoberfläche ein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1091256,
+    "model.fbx": 1708812
+  }
+}
