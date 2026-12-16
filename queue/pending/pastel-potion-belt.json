@@ -1,0 +1,47 @@
+{
+  "id": "pastel-potion-belt",
+  "name": "Pastel Potion Belt",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Ein breiter Stoffgürtel mit Schnalle, der vier bunte Tränkefläschchen und zwei kleine Beutel hält. Perfekt für niedliche Abenteurer.",
+  "tags": [
+    "cute",
+    "pastel",
+    "belt",
+    "potions",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.75,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "canvas_fabric",
+      "color": "#f5e6cc",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light beige canvas fabric weave texture, soft folds, top-down view"
+    },
+    {
+      "name": "glass_bottle",
+      "color": "#a8d0e6",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "cork_stop",
+      "color": "#8b7355",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable natural cork board texture, porous surface, top-down view"
+    }
+  ],
+  "image_prompt": "Cute pastel potion belt with four colorful glass bottles and two pouches, flat lay, soft lighting, neutral pastel background, game asset concept art",
+  "trellis_prompt": "cute pastel canvas belt with colorful glass potion bottles and pouches",
+  "build_notes": "The belt strap is a flattened box with rounded edges via bevel. The buckle is a box with a cylindrical pin. Each potion bottle is a cylinder body, a cone neck, a small cylinder lip, and a sphere stopper. Corks are short cylinders on top. Two pouches are boxes with a hinged flap box attached. Small cylinder loops hold the bottles onto the strap.",
+  "created": "2026-12-16T05:36:50Z",
+  "attempts": 0
+}
