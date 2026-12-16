@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T03:38:29Z",
-  "pending": 15,
+  "updated": "2026-12-16T03:39:03Z",
+  "pending": 14,
   "failed": 30,
-  "today": 28,
+  "today": 29,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 28,
-    "trixie": 28,
-    "vera": 115,
-    "ida": 15
+    "flo": 29,
+    "trixie": 29,
+    "vera": 120,
+    "ida": 14
   },
-  "total": 58,
+  "total": 59,
   "recent": [
     {
       "id": "hand-painted-fantasy-alchemist-mortar",
@@ -36,6 +36,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:23:13Z"
+    },
+    {
+      "id": "cute-pastel-messenger-bag",
+      "name": "Cute Pastel Messenger Bag",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:22:51Z"
     },
     {
       "id": "retro-arcade-pixel-wrench",
@@ -64,13 +71,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T02:58:56Z"
-    },
-    {
-      "id": "cartoon-chunky-street-lamp",
-      "name": "Cartoon Chunky Street Lamp",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T02:57:33Z"
     }
   ]
 }

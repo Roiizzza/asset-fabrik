@@ -1,0 +1,195 @@
+{
+  "id": "cute-pastel-messenger-bag",
+  "name": "Cute Pastel Messenger Bag",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Eine rechteckige Umhängetasche in Pastellfarben mit Klappe, verstellbarem Gurt, Schnallen und aufgenähtem Abzeichen. Weiche Kanten durch Fase, aber harte Primitive-Formen.",
+  "tags": [
+    "bag",
+    "messenger",
+    "accessory",
+    "pastel",
+    "cute"
+  ],
+  "size_m": [
+    0.35,
+    0.12,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "canvas_fabric",
+      "color": "#B0D4E3",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light pastel blue canvas fabric texture with visible weave, top-down"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#A67C52",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable brown leather texture with subtle grain and pores, top-down"
+    },
+    {
+      "name": "metal_buckle",
+      "color": "#D4B46E",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed brass metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:22:51Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7925,
+  "dims": [
+    0.432,
+    0.25,
+    0.28
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob stilisierte pastellblaue Umhängetasche mit fehlendem Aufnäher und fehlenden Schnallen, weißen statt braunen Nähten und unklarer Klappenform.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein braunes, ledernes Reisetasche-Modell mit Tragegriff und Riemen, das keinerlei pastellblaue Stoffteile, Klappe, Aufnäher oder goldene Schnalle aufweist.",
+      "geometry_problems": [
+        "Hauptkorpus: Von der aktuellen länglichen, zylindrischen Form in einen rechteckigen Quader mit abgerundeten Ecken umformen, Breite ca. 0.35 m, Höhe ca. 0.28 m, Tiefe ca. 0.12 m.",
+        "Klappe: Als separaten abgerundeten Quader im oberen Drittel des Korpus hinzufügen, hellblau, überdeckt ca. ein Drittel der Vorderseite.",
+        "Aufnäher: Runden weißen Aufnäher mit Aufdruck unten rechts auf die Vorderseite des Korpus aufnähen.",
+        "Schnallen: Goldene Metallschnallen am zentralen Verschlussriemen und am Schultergurt hinzufügen, statt aktueller brauner Riemen ohne Beschläge."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine dunkelblaue, voluminöse Tasche mit vielen Riemen und Schnallen, die eher wie ein Rucksack oder eine Umhängetasche im Militärstil wirkt und nicht wie die niedliche pastellblaue Messenger Bag.",
+      "geometry_problems": [
+        "Hauptkorpus: Von aufgedunsenem Volumen in rechteckige Form mit abgerundeten Ecken umformen, Tiefe auf ca. 0.12 m reduzieren.",
+        "Tragegriff: Bogenförmigen Ledergriff oben am Korpus hinzufügen, wie in der Referenz.",
+        "Aufnäher: Runden Aufnäher unten rechts auf der Vorderseite hinzufügen.",
+        "Klappe: Als separaten abgerundeten Quader über dem oberen Drittel des Korpus positionieren."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkelbrauner, rucksackartiger Beutel mit falscher Form und fehlenden Details, der kaum an die hellblaue Umhängetasche erinnert.",
+      "geometry_problems": [
+        "Hauptkorpus: Form von dunkelbraunem Beutel zu rechteckiger hellblauer Tasche mit abgerundeten Ecken ändern, Größe ca. 0.35 x 0.12 x 0.28 m.",
+        "Klappe: Oberen Drittel des Korpuss als separate hellblaue Klappe mit abgerundeter Unterkante hinzufügen.",
+        "Schultergurt: Braunen Lederriemen rechts seitlich befestigen und nach oben führen, statt aktueller Träger.",
+        "Aufnäher: Runden weißen Aufnäher mit Aufdruck unten rechts auf die Vorderseite aufnähen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, hellgraues Kissen ohne erkennbare Taschenmerkmale wie Klappe, Riemen, Schnallen oder Aufnäher.",
+      "geometry_problems": [
+        "Hauptkorpus: Zu flach und ohne Taschenkontur, Tiefe auf ca. 0.12 m erhöhen und rechteckige Taschenform mit abgerundeten Ecken modellieren.",
+        "Klappe: Fehlt komplett, als separater abgerundeter Quader im oberen Drittel des Korpus hinzufügen.",
+        "Tragegriff und Schultergurt: Fehlen, braune Lederriemen als Bogen oben und als Riemen seitlich befestigt anbringen.",
+        "Verschlussriemen, Schnallen und Aufnäher: Fehlen, zentral auf der Klappe und unten rechts auf der Vorderseite hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob stilisierte pastellblaue Umhängetasche mit fehlendem Aufnäher und fehlenden Schnallen, weißen statt braunen Nähten und unklarer Klappenform.",
+      "geometry_problems": [
+        "Aufnäher hinzufügen: runder weißer Aufnäher mit Aufdruck, unten rechts auf der Vorderseite, Durchmesser ca. 0.04 m.",
+        "Schnallen hinzufügen: goldene Metallschnallen am vertikalen Verschlussriemen auf der Klappe und am Schultergurt, Breite ca. 0.02 m.",
+        "Klappe als separates Teil modellieren: abgerundeter Quader, der den oberen Drittel des Korpus bedeckt, klar vom Hauptkörper abgesetzt.",
+        "Tragegriff befestigen: bogenförmiger brauner Ledergriff am oberen Rand des Korpus anbringen, nicht auf der Klappe aufliegen lassen, Höhe ca. 0.1 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1116472,
+    "model.fbx": 1806092
+  }
+}

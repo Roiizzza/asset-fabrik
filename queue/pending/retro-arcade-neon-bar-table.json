@@ -42,6 +42,6 @@
   "trellis_prompt": "retro arcade neon bar table square top thick legs neon trim",
   "build_notes": "A rectangular box 1.2×0.6×0.05 m forms the tabletop. Four thick cylinders 0.1 m diameter, 1.0 m tall act as legs at each corner. Thin rectangular prisms along the tabletop edges become neon light channels. Two small half‑cylinders on the top serve as cup holders. A flat box under the top adds structural support.",
   "created": "2026-12-16T02:29:13Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

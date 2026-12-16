@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T03:38:29Z",
-  "count": 58,
+  "generated": "2026-12-16T03:39:03Z",
+  "count": 59,
   "categories": {
     "tools": 6,
     "containers": 6,
@@ -8,9 +8,9 @@
     "food": 6,
     "props": 5,
     "decoration": 5,
+    "characters-accessories": 5,
     "nature": 5,
     "vehicles": 5,
-    "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
     "sci-fi": 2
@@ -182,6 +182,62 @@
           "teile": 4,
           "proportionen": 4,
           "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-messenger-bag",
+      "name": "Cute Pastel Messenger Bag",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "Eine rechteckige Umhängetasche in Pastellfarben mit Klappe, verstellbarem Gurt, Schnallen und aufgenähtem Abzeichen. Weiche Kanten durch Fase, aber harte Primitive-Formen.",
+      "tags": [
+        "bag",
+        "messenger",
+        "accessory",
+        "pastel",
+        "cute"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.432,
+        0.25,
+        0.28
+      ],
+      "created": "2026-12-16T03:22:51Z",
+      "method": "trellis",
+      "materials": [
+        "canvas_fabric",
+        "leather_strap",
+        "metal_buckle"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-messenger-bag/model.glb",
+        "preview": "assets/cute-pastel-messenger-bag/preview.webp",
+        "fbx": "assets/cute-pastel-messenger-bag/model.fbx",
+        "concept": "assets/cute-pastel-messenger-bag/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1116472,
+        "model.fbx": 1806092
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob stilisierte pastellblaue Umhängetasche mit fehlendem Aufnäher und fehlenden Schnallen, weißen statt braunen Nähten und unklarer Klappenform.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
         },
         "draft": true
       }

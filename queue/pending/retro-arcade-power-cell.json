@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade sci-fi power cell plastic metal glowing display",
   "build_notes": "Main body is a large box. Top and bottom caps are thinner boxes. Four cylindrical contact pins sit on top face. A rectangular display box is inset on front. A curved handle uses a thick torus segment. Side vent grilles are arrays of thin boxes. Corner reinforcement brackets are small cubes.",
   "created": "2026-12-16T02:46:46Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
