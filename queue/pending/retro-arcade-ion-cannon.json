@@ -45,5 +45,6 @@
   "trellis_prompt": "retro arcade ion cannon blocky dark grey square barrel teal fins magenta core",
   "build_notes": "Main receiver is a large box. Barrel is a long square prism (box) extruded forward. Cooling fins are 6 thin boxes radiating from the barrel sides. Magazine is a box inserted vertically at the rear with a glowing cylinder inside. Shoulder stock is a hollow box frame made of 4 thin boxes. Grip is a vertical box with a trigger guard torus. Front sight is a small pyramid. Side handles are bent cylinders. Energy cables are thin torus segments connecting magazine to barrel base.",
   "created": "2026-12-16T14:28:42Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
