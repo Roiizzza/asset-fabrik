@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T02:44:26Z",
-  "pending": 9,
-  "failed": 28,
-  "today": 19,
+  "updated": "2026-12-16T02:44:43Z",
+  "pending": 7,
+  "failed": 29,
+  "today": 20,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 19,
-    "trixie": 19,
-    "vera": 84,
-    "ida": 9
+    "flo": 20,
+    "trixie": 20,
+    "vera": 89,
+    "ida": 7
   },
-  "total": 49,
+  "total": 50,
   "recent": [
+    {
+      "id": "cartoon-chunky-wall-clock",
+      "name": "Cartoon Chunky Wall Clock",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:39:35Z"
+    },
     {
       "id": "cute-pastel-stone-totem",
       "name": "Cute Pastel Stone Totem",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T01:46:40Z"
-    },
-    {
-      "id": "low-poly-stylized-drawbridge",
-      "name": "Low-Poly Stylized Drawbridge",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T01:35:52Z"
     }
   ]
 }

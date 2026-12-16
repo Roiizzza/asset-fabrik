@@ -1,0 +1,189 @@
+{
+  "id": "cartoon-chunky-wall-clock",
+  "name": "Cartoon Chunky Wall Clock",
+  "category": "decoration",
+  "style": "cartoon chunky",
+  "description": "Eine große Wanduhr mit dickem Rahmen, klaren Ziffern, zeigenden Zeigern und einem pendelnden Gewicht im Cartoon-Look.",
+  "tags": [
+    "wall-clock",
+    "clock",
+    "cartoon"
+  ],
+  "size_m": [
+    0.5,
+    0.1,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#F58220",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless wood grain texture, top-down"
+    },
+    {
+      "name": "glass_face",
+      "color": "#BDE7F6",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless clear glass texture, top-down"
+    },
+    {
+      "name": "metal_hands",
+      "color": "#FF8C69",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless shiny gold metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:39:35Z",
+  "method": "trellis",
+  "tris": 7982,
+  "verts": 5923,
+  "dims": [
+    10.411,
+    10.409,
+    0.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine zu flache Wanduhr mit fehlender Chunky-Tiefe, aufgemalten Zahlen und falsch gefärbten Zeigern.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine runde Wanduhr mit braunem Rahmen und grauem Zifferblatt, die grob an eine Uhr erinnert, aber die chunky Cartoon-Proportionen und Farben nicht trifft.",
+      "geometry_problems": [
+        "Rahmen: Radial dicker ausformen für Chunky-Silhouette, um ca. 0.04 m vergrößern.",
+        "Zahlen: Als erhabene Blöcke am Zifferblattrand modellieren statt als flache Gravur.",
+        "Zeiger: Länger und breiter gestalten, vom Zentrum bis nahe an den Zifferblattrand reichen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine erkennbare Wanduhr mit allen Teilen, aber deutlich zu flach und mit bedrucktem statt einfarbigem hellblauem Zifferblatt.",
+      "geometry_problems": [
+        "Rahmen: Gesamttiefe des Modells von ca. 0.05 m auf ca. 0.2 m erhöhen, damit Durchmesser:Tiefe ca. 2.5:1 und die chunky Silhouette entsteht.",
+        "Zifferblatt: Bedruckte Illustrationen entfernen und Fläche einfarbig hellblau gestalten, erhabene Zahlen beibehalten.",
+        "Rahmen: Torus-Querschnitt massiver und runder gestalten, aktuell zu platt und dünn."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine zu flache, braune Wanduhr ohne Ziffern und mit falschen Zeigern statt eines orangefarbenen cartoon Chunky Modells.",
+      "geometry_problems": [
+        "Rahmen: Erhöhe die Dicke des Rahmens massiv, um das chunky Profil der Referenz zu erreichen (aktuell zu flach und schmal).",
+        "Ziffern: Füge die fehlenden erhabenen Zahlen 1-12 als bunte Blöcke am Zifferblattrand hinzu.",
+        "Zeiger: Ersetze die aktuellen Zeiger durch zwei schmale, gerade Rechtecke vom Zentrum aus.",
+        "Entferne die nicht zur Referenz gehörenden rosa, blauen und gelben Anhängsel am Zifferblattrand."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine zu flache Wanduhr mit fehlender Chunky-Tiefe, aufgemalten Zahlen und falsch gefärbten Zeigern.",
+      "geometry_problems": [
+        "Rahmen: Tiefe (Dicke) deutlich erhöhen, um chunky Silhouette zu erreichen (Ziel ca. 0.1m bei 0.5m Breite).",
+        "Zahlen: Als erhabene Blöcke am Zifferblattrand modellieren, nicht nur als flache Aufdrucke."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine viel zu flache, einfarbige Wanduhr ohne Ziffern und mit schwarzen statt lachsfarbenen Zeigern.",
+      "geometry_problems": [
+        "Rahmen und Zifferblatt: Gesamttiefe des Objekts von geschätzt 0.03 m auf 0.1 m erhöhen, damit das chunky Durchmesser-zu-Tiefe-Verhältnis ca. 2.5:1 erreicht wird.",
+        "Zifferblatt: Zwölf erhabene Zahlenblöcke (1-12) am Zifferblattrand hinzufügen, da diese im Modell komplett fehlen.",
+        "Zeiger: Zwei schmale Rechtecke vom Zentrum ausgehend erstellen, statt der aktuellen schwarzen, sternförmigen Zeiger.",
+        "Achse: Zentralen kleinen Kreis in Lachsorange hinzufügen, der derzeit nicht sichtbar ist."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 888656,
+    "model.fbx": 1654428
+  }
+}

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T02:44:26Z",
-  "count": 49,
+  "generated": "2026-12-16T02:44:43Z",
+  "count": 50,
   "categories": {
     "architecture": 6,
     "food": 6,
     "vehicles": 5,
     "containers": 5,
+    "decoration": 4,
     "nature": 4,
     "characters-accessories": 4,
     "weapons": 4,
     "furniture": 4,
     "props": 3,
     "tools": 3,
-    "decoration": 3,
     "sci-fi": 2
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-wall-clock",
+      "name": "Cartoon Chunky Wall Clock",
+      "category": "decoration",
+      "style": "cartoon chunky",
+      "description": "Eine große Wanduhr mit dickem Rahmen, klaren Ziffern, zeigenden Zeigern und einem pendelnden Gewicht im Cartoon-Look.",
+      "tags": [
+        "wall-clock",
+        "clock",
+        "cartoon"
+      ],
+      "tris": 7982,
+      "dims": [
+        10.411,
+        10.409,
+        0.5
+      ],
+      "created": "2026-12-16T02:39:35Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "glass_face",
+        "metal_hands"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-wall-clock/model.glb",
+        "preview": "assets/cartoon-chunky-wall-clock/preview.webp",
+        "fbx": "assets/cartoon-chunky-wall-clock/model.fbx",
+        "concept": "assets/cartoon-chunky-wall-clock/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 888656,
+        "model.fbx": 1654428
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine zu flache Wanduhr mit fehlender Chunky-Tiefe, aufgemalten Zahlen und falsch gefärbten Zeigern.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-stone-totem",
       "name": "Cute Pastel Stone Totem",

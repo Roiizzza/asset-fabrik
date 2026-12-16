@@ -42,6 +42,6 @@
   "trellis_prompt": "hand-painted fantasy wrought iron wall sconce with wax candle flame",
   "build_notes": "Base plate is a flattened box bolted to wall with four cylinder rivets. Curved arm uses two bent cylinder segments tapered at ends. Decorative curls are thin torus segments. Candle holder is a cylinder with a flared cone lip. Candle body is a tapered cylinder with sphere drips. Flame is a scaled cone with a sphere tip. Drip details are small flattened spheres along candle side.",
   "created": "2026-12-16T01:13:32Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
