@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T04:33:46Z",
-  "pending": 15,
+  "updated": "2026-12-16T04:37:35Z",
+  "pending": 19,
   "failed": 35,
-  "today": 40,
+  "today": 42,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 40,
-    "trixie": 40,
-    "vera": 171,
-    "ida": 15
+    "flo": 42,
+    "trixie": 42,
+    "vera": 179,
+    "ida": 19
   },
-  "total": 70,
+  "total": 72,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-alchemist-distillery",
+      "name": "Hand-Painted Fantasy Alchemist Distillery",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-16T04:37:02Z"
+    },
+    {
+      "id": "low-poly-stylized-comm-relay",
+      "name": "Low-Poly Stylized Comm Relay",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:36:49Z"
+    },
     {
       "id": "cartoon-chunky-watchtower",
       "name": "Cartoon Chunky Watchtower",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:19:53Z"
-    },
-    {
-      "id": "retro-arcade-vending-machine",
-      "name": "Retro Arcade Vending Machine",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:14:37Z"
-    },
-    {
-      "id": "cute-pastel-gumball-machine",
-      "name": "Cute Pastel Gumball Machine",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:09:37Z"
     }
   ]
 }

@@ -1,0 +1,145 @@
+{
+  "id": "hand-painted-fantasy-alchemist-distillery",
+  "name": "Hand-Painted Fantasy Alchemist Distillery",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Ein kunstvoller Alchemisten-Destillierapparat mit Kupferkessel, Kühlschlange, Auffangkolben und gemauertem Brennofen, bemalt im Fantasy-Stil.",
+  "tags": [
+    "fantasy",
+    "alchemy",
+    "crafting",
+    "handpainted",
+    "laboratory"
+  ],
+  "size_m": [
+    1.0,
+    0.8,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "copper",
+      "color": "#b87333",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hammered copper texture with warm patina and subtle scratches, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#c0e0ff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "iron_brick",
+      "color": "#3a3a3a",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable dark cast iron texture with rivets and soot stains, top-down"
+    }
+  ],
+  "created": "2026-12-16T04:37:02Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11925,
+  "dims": [
+    2.351,
+    2.349,
+    1.6
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein runder steinerner Sockel mit Kupferkessel, gemauertem Ofen und gläsernen Kolben im Fantasy-Stil.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein runder steinerner Sockel mit Kupferkessel, gemauertem Ofen und gläsernen Kolben im Fantasy-Stil.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein niedriger, breit wirkender Apparat aus Kupferrohren, einem tonnenförmigen Kessel und einem Schornstein auf einer Platte, der nicht sofort als Alchemisten-Destillerie erkennbar ist.",
+      "geometry_problems": [
+        "Kupferkessel: Von tonnenförmig zu bauchigem Destillierkessel mit Hals umformen, Höhe ca. 0.5m, Durchmesser ca. 0.4m.",
+        "Kühlschlange: Das waagerechte Rohr rechts ist zu kurz und zu dick; zu einer längeren, dünneren Schlangenform umbauen (Länge ca. 0.6m, Durchmesser ca. 0.05m).",
+        "Brennofen: Fehlenden gemauerten Brennofen unter dem Kessel als eiserne Struktur hinzufügen, Höhe ca. 0.4m.",
+        "Auffangkolben: Glas-Kolben als durchsichtigen Behälter am Auslass hinzufügen, ca. 0.2m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine klobige industrielle Dampfmaschine mit offenem Kessel und lila Basis, die nicht wie eine hand-painted Fantasy-Alchemistendestille aussieht.",
+      "geometry_problems": [
+        "Vorderen offenen Kesselring schließen und zu einem geschlossenen Kupferkessel umformen, Öffnung nach innen um ca. 0,3 m reduzieren.",
+        "Rechten vertikalen Schornstein schlanker gestalten und als Kupferkessel ausformen, Durchmesser um ca. 0,2 m verringern.",
+        "Lila Basisplatte in gemauerten Brennofen aus dunkelgrauem Eisenstein umformen, Höhe um ca. 0,1 m reduzieren und rechteckiger gestalten.",
+        "Fehlende Kühlschlange als geschlungenes Kupferrohr zwischen Hauptkessel und Auffangkolben hinzufügen, Länge ca. 0,5 m oberhalb des Hauptkörpers."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1133344,
+    "model.fbx": 1961836
+  }
+}

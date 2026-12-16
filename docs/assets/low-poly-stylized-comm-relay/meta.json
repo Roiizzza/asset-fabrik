@@ -1,0 +1,194 @@
+{
+  "id": "low-poly-stylized-comm-relay",
+  "name": "Low-Poly Stylized Comm Relay",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter Kommunikations-Relais-Turm mit Solarpaneelen, Schüsselantenne und modularen Elektronikboxen, optimiert für Low-Poly-Asthetik.",
+  "tags": [
+    "sci-fi",
+    "tech",
+    "tower",
+    "lowpoly",
+    "communication"
+  ],
+  "size_m": [
+    2.0,
+    2.0,
+    4.5
+  ],
+  "materials": [
+    {
+      "name": "paneling",
+      "color": "#A9A9A9",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed metal panel texture with subtle sci-fi grid lines, top-down"
+    },
+    {
+      "name": "solar",
+      "color": "#2C3E50",
+      "roughness": 0.1,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable photovoltaic cell texture with hexagonal grid, dark blue reflective"
+    },
+    {
+      "name": "accent",
+      "color": "#F1C40F",
+      "roughness": 0.3,
+      "metallic": 0.5
+    }
+  ],
+  "created": "2026-12-16T04:36:49Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12881,
+  "dims": [
+    1.777,
+    1.783,
+    4.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grauer, verjüngter Gittermast-Turm mit Sockel und Kopfplattform, dem jedoch die seitlichen Kästen, die Satellitenschale, farbige Solarpanele und gelb-schwarze Warnstreifen fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, verjüngter Gittermast-Turm mit Sockel und Kopfplattform, dem jedoch die seitlichen Kästen, die Satellitenschale, farbige Solarpanele und gelb-schwarze Warnstreifen fehlen.",
+      "geometry_problems": [
+        "Füge am Turmfuß rechts einen kleinen grauen Quader als seitlichen Kasten hinzu (ca. 0.3 x 0.3 x 0.4 m).",
+        "Füge seitlich am Turm mittig einen grauen Quader als Elektronikkasten hinzu (ca. 0.4 x 0.3 x 0.5 m).",
+        "Füge links am Kopf ein graues Schüsselsegment als Satellitenschale hinzu (ca. 0.6 m Durchmesser).",
+        "Modifiziere die drei Platten am Kopf zu radial angeordneten Solarpaneelen mit sichtbarer Gitterstruktur (je ca. 0.8 x 0.4 m)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein viel zu hoher, schmaler Gittermast mit überdimensionalen Solarpaneelen oben, ohne erkennbaren Sockel, seitliche Kästen, Satellitenschale, Antenne oder Warnstreifen.",
+      "geometry_problems": [
+        "Sockelplatte: Einen breiten quadratischen Sockel unter den Turmfuß setzen, ca. 2.2 m breit x 2.2 m tief x 0.4 m hoch, mit gelb-schwarzen Warnstreifen am unteren Rand.",
+        "Turm: Gesamthöhe auf ca. 4.5 m reduzieren und Breite vergrößern, damit Breite:Höhe ca. 1:2.5 entspricht; aktuell zu schlank und überhöht.",
+        "Seitliche Kästen: Zwei graue Quader seitlich am Turmfuß und mittel am Turm in entsprechender Höhe hinzufügen.",
+        "Kopfaufbau: Satellitenschale links und Antenne mit Kugel mittig auf die Kopfplattform setzen; Solarpanele auf ca. 0.6 m Länge reduzieren und radial korrekt ausrichten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dünner Mast mit einer großen, runden, turbinenartigen Kopfstruktur in Dunkelblau-Grau, der keinerlei Ähnlichkeit mit dem referenzierten Kommunikationsrelais-Turm aufweist.",
+      "geometry_problems": [
+        "Kopfplattform: Von runder turbinenartiger Struktur zu flachem quadratischen Quader (ca. 0.8 x 0.8 x 0.1 m) umgestalten, darauf 3 radiale Solarpanele, links Satellitenschale und mittig Antenne mit Kugel platzieren.",
+        "Mast: Durch verjüngten Gittermast-Quader ersetzen, Fußbreite ca. 0.8 m, Kopfbreite ca. 0.5 m, Höhe ca. 3.0 m, mit sichtbaren X-Verbänden.",
+        "Sockelplatte: Auf ca. 1.5 x 1.5 m verbreitern und gelb-schwarze Warnstreifen am unteren Rand hinzufügen.",
+        "Seitliche Kästen: Zwei graue Quader (je ca. 0.4 x 0.3 x 0.3 m) rechts am Turmfuß und mittig am Turm anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer Gittermast auf einer überdimensionalen Platte mit grünem Grasrand, dem die Solarpanele, die Satellitenschale, die seitlichen Elektronikboxen und die Warnstreifen fehlen.",
+      "geometry_problems": [
+        "Sockelplatte: Die große graue Platte mit Grasrand entfernen und durch einen massiven quadratischen Sockel-Quader ersetzen, der etwas breiter als der Turmfuß ist (ca. 2.0 x 2.0 x 0.5 m), mit gelb-schwarzen Warnstreifen am unteren Rand.",
+        "Solarpanele: Am Kopf drei flache Quader mit Gitterstruktur radial anbringen, statt des aktuellen undefinierten Antennen-Gewirrs.",
+        "Satellitenschale: Links am Kopf ein Schüsselsegment hinzufügen.",
+        "Kopfplattform: Das aktuelle undefinierte Antennen-Gewirr durch eine flache Quader-Plattform ersetzen, auf der die Kopfkomponenten sitzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder grauer Sockel mit kurzem Gitterturm und unklarer Kopfstruktur, der kaum an den schlanken Kommunikations-Relais-Turm mit Solarpaneelen erinnert.",
+      "geometry_problems": [
+        "Sockelplatte: Runde Basis mit vielen kleinen Anbauklötzen durch einen breiten quadratischen Quader ersetzen (ca. 2.2 x 2.2 m, Höhe 0.4 m), seitliche Kleinteile entfernen.",
+        "Turm: Zu kurzen, dicken Mast durch verjüngten Gittermast-Quader ersetzen (Höhe ca. 3.5 m, Breite Fuß 1.0 m, Kopf 0.6 m), X-Verbände als Vertiefungen hinzufügen.",
+        "Kopf: Fehlende Kopfplattform, 3 radiale Solarpanele, linke Satellitenschale und mittige Antenne mit Kugel hinzufügen; aktuelle unklare Kopfstruktur entfernen.",
+        "Seitliche Kästen: Zwei graue Quader (klein unten rechts, mittel rechts) am Turmfuß bzw. Turm anbringen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1177192,
+    "model.fbx": 2251004
+  }
+}
