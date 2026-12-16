@@ -1,0 +1,46 @@
+{
+  "id": "low-poly-stylized-trophy-cup",
+  "name": "Low-Poly Stylized Trophy Cup",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein pastellfarbener Pokal mit breiter Schale, schlankem Stiel und dekorativen Henkeln.",
+  "tags": [
+    "trophy",
+    "cup",
+    "decoration",
+    "pastel"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.25,
+    0.25,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "cup",
+      "color": "#ffb6c1",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed ceramic texture, top-down"
+    },
+    {
+      "name": "base",
+      "color": "#ffe4b5",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte ceramic texture, top-down"
+    },
+    {
+      "name": "handle",
+      "color": "#ff69b4",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cute pastel trophy cup, pink bowl, beige base, magenta handles, isolated on soft gray background",
+  "trellis_prompt": "cute pastel trophy cup pink bowl beige base magenta handles",
+  "build_notes": "A sphere forms the bowl of the cup. A vertical cylinder beneath the sphere acts as the stem. A wider cylinder at the bottom creates the base. Two torus shapes on opposite sides of the bowl serve as handles. A thin cylinder encircles the stem as a decorative band. A small box on the front of the base represents an engraved plate. A short cylinder under the base provides a stable foot. All parts are aligned centrally for symmetry.",
+  "created": "2026-12-16T05:13:36Z",
+  "attempts": 0
+}

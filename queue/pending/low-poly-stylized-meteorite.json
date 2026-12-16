@@ -1,0 +1,39 @@
+{
+  "id": "low-poly-stylized-meteorite",
+  "name": "Low-Poly Stylized Meteorite",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein stilisierter Meteorit mit facettierter Oberfläche, leuchtenden Rissen und kleinen Kratern.",
+  "tags": [
+    "meteorite",
+    "space",
+    "rock",
+    "low-poly"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.8,
+    0.8,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "rock",
+      "color": "#3b3b3b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone texture, top-down"
+    },
+    {
+      "name": "glow",
+      "color": "#ffaa00",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly stylized meteorite, dark gray faceted rock with orange glowing cracks, isolated on neutral background",
+  "trellis_prompt": "low-poly stylized meteorite dark rock orange glowing cracks",
+  "build_notes": "A central box forms the core mass. Six smaller boxes are attached at angles to create a faceted silhouette. Four cylinders indent the surface as shallow craters. Three thin boxes cut across the facets to represent glowing cracks. Two tiny boxes protrude as debris shards. A small sphere in the center can be used for an inner glow effect. All parts share the same rock material except the crack boxes which use the glow material.",
+  "created": "2026-12-16T05:13:36Z",
+  "attempts": 0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-rocket-launcher",
+  "name": "Cartoon Chunky Rocket Launcher",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Raketenwerfer mit dickem Rohr, klobigem Griff und simplen Visier.",
+  "tags": [
+    "rocket-launcher",
+    "weapon",
+    "cartoon",
+    "chunky"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.3,
+    1.2,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "tube",
+      "color": "#555555",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable gunmetal texture, top-down"
+    },
+    {
+      "name": "grip",
+      "color": "#333333",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber grip texture, top-down"
+    },
+    {
+      "name": "sight",
+      "color": "#ff0000",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cartoon chunky rocket launcher, dark gray tube, black grip, red sight, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky rocket launcher gray tube black grip red sight",
+  "build_notes": "A long cylinder forms the launch tube. A short cylinder at the rear caps the tube. A cone at the front represents the nozzle. A box beneath the tube serves as the pistol grip. A smaller box in front of the grip acts as the trigger guard, with a tiny box for the trigger. A box on top of the tube holds the sight base, capped by a thin cylinder for the aperture. Two angled boxes at the front become a simple bipod. A curved cylinder on the side forms a carry handle.",
+  "created": "2026-12-16T05:13:36Z",
+  "attempts": 0
+}

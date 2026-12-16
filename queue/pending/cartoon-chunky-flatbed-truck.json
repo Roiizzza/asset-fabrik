@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-flatbed-truck",
+  "name": "Cartoon Chunky Flatbed Truck",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, bunt lackierter Flatbed-LKW mit übertriebenen Proportionen und einfachen geometrischen Formen.",
+  "tags": [
+    "vehicle",
+    "truck",
+    "flatbed",
+    "cartoon"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    2.5,
+    5.0,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "color": "#ff6b6b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted metal sheet texture, top-down"
+    },
+    {
+      "name": "wheel",
+      "color": "#222222",
+      "roughness": 0.9,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable rubber tire tread texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#a0d0ff",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cartoon chunky flatbed truck, bright red body, black wheels, blue windows, isolated on neutral gray background, stylized low-poly",
+  "trellis_prompt": "cartoon chunky flatbed truck with red body black wheels blue windows",
+  "build_notes": "The chassis is a long box. A shorter box on top forms the cab. The flatbed is a flat box behind the cab. Four cylinders serve as wheels, two at front and two at rear. Two small boxes at the front act as headlights. A front bumper box and a rear bumper box add detail. Side mirrors are thin boxes on each side of the cab. An exhaust pipe cylinder sits behind the cab. A grille box at the front completes the silhouette.",
+  "created": "2026-12-16T05:13:36Z",
+  "attempts": 0
+}
