@@ -1,0 +1,37 @@
+name: 4 · Lager-ZIP (alle Assets)
+
+# Der Lagerist legt jede Nacht ein ZIP mit ALLEN Modellen (GLB + FBX) + Inventar in ein Release.
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: all-zip
+  cancel-in-progress: true
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python pipeline/lagerist.py --zip assets-all.zip && ls -la assets-all.zip
+      - name: Release "lager" aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Alle Assets (GLB + FBX) und Inventar. Wird jede Nacht vom Lagerist neu gebaut. Stand: $(date -u +%F)"
+          if gh release view lager >/dev/null 2>&1; then
+            gh release upload lager assets-all.zip --clobber
+            gh release edit lager --notes "$notes"
+          else
+            gh release create lager assets-all.zip --title "Lager: alle Assets" --notes "$notes"
+          fi

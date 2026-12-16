@@ -2,6 +2,7 @@
 (() => {
   const PAGE = 48;
   const $ = (id) => document.getElementById(id);
+  const RAW = "https://raw.githubusercontent.com/Roiizzza/asset-fabrik/main/docs/";   // FBX liegen nur im Repo, nicht auf Pages
   const state = { all: [], cat: "alle", q: "", sort: "new", shown: PAGE, sel: new Set(), meta: null,
                   mode: "all", cur: {}, pend: {} };
   const PEND_KEY = "asset-fabrik-pending-v1";
@@ -208,7 +209,7 @@
     const f = a.files, b = a.bytes || {};
     $("d-dl").innerHTML = [
       `<a class="btn primary" href="${esc(f.glb)}" download="${esc(a.id)}.glb">GLB · Godot ${b["model.glb"] ? "(" + fmtBytes(b["model.glb"]) + ")" : ""}</a>`,
-      f.fbx ? `<a class="btn primary" href="${esc(f.fbx)}" download="${esc(a.id)}.fbx">FBX · Unity ${b["model.fbx"] ? "(" + fmtBytes(b["model.fbx"]) + ")" : ""}</a>` : "",
+      f.fbx ? `<a class="btn primary fbx-dl" href="${esc(RAW + f.fbx)}" data-name="${esc(a.id)}.fbx">FBX · Unity ${b["model.fbx"] ? "(" + fmtBytes(b["model.fbx"]) + ")" : ""}</a>` : "",
       `<a class="btn" href="${esc(f.preview)}" download="${esc(a.id)}.webp">Vorschau</a>`,
       f.concept ? `<a class="btn" href="${esc(f.concept)}" download="${esc(a.id)}-concept.webp">Konzeptbild</a>` : "",
       f.script ? `<a class="btn" href="${esc(f.script)}" target="_blank" rel="noopener">Blender-Skript</a>` : "",
@@ -238,7 +239,7 @@
       btn.textContent = `Lade ${++i}/${state.sel.size} …`;
       for (const key of ["glb", "fbx", "preview"]) {
         if (!a.files[key]) continue;
-        const r = await fetch(a.files[key]);
+        const r = await fetch(key === "fbx" ? RAW + a.files[key] : a.files[key]);
         if (r.ok) zip.file(`${isOk(a.id) ? cur(a.id).category : a.category}/${a.id}/${a.files[key].split("/").pop()}`, await r.blob());
       }
     }
@@ -280,6 +281,14 @@
     if (!isOk(state.openId)) return;
     setCur(state.openId, true, e.target.value || "Sonstiges");
     renderStats(); renderChips(); render();
+  });
+  // FBX liegen im Repo (raw.githubusercontent), nicht auf Pages: per Blob laden, damit der Browser sie speichert statt anzeigt
+  document.addEventListener("click", async (e) => {
+    const l = e.target.closest?.(".fbx-dl"); if (!l) return; e.preventDefault();
+    const t = l.textContent; l.textContent = "Lade …";
+    try { const r = await fetch(l.href); const u = URL.createObjectURL(await r.blob()); const d = document.createElement("a"); d.href = u; d.download = l.dataset.name; d.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+    catch { window.open(l.href, "_blank"); }
+    l.textContent = t;
   });
   $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   $("more").addEventListener("click", () => { state.shown += PAGE; render(); });

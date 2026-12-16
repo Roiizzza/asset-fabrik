@@ -131,10 +131,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Lagerist - Inventar und Gesamt-ZIP
-        run: pip install pyyaml -q && python pipeline/lagerist.py --zip docs/assets-all.zip
+        run: pip install pyyaml -q && python pipeline/lagerist.py
+      - name: Seite schlank halten (FBX liegen im Repo/Release, nicht auf Pages)
+        run: |
+          mkdir _site && rsync -a --exclude="*.fbx" --exclude="*.zip" docs/ _site/
+          du -sh _site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
 

@@ -78,9 +78,11 @@ def make_zip(path: str, inv: dict) -> None:
             z.write(DOCS / fn, fn)
         z.writestr("LICENSE.txt", str(cfg().get("license", "")))
         for a in inv["items"]:
-            g = DOCS / a["files"]["glb"]
-            if g.exists():
-                z.write(g, f"{a['paket']}/{a['category']}/{a['id']}.glb".replace(" ", "_"))
+            base = f"{a['paket']}/{a['category']}/{a['id']}".replace(" ", "_")
+            for ext in ("glb", "fbx"):
+                f = DOCS / a["files"].get(ext, "-")
+                if f.is_file():
+                    z.write(f, f"{base}.{ext}")
     print(f"ZIP: {path}")
 
 
