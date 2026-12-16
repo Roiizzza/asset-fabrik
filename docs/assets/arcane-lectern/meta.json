@@ -1,0 +1,195 @@
+{
+  "id": "arcane-lectern",
+  "name": "Arcane Lectern",
+  "category": "props",
+  "style": "hand-painted fantasy",
+  "description": "Ein verzierter Lespult aus dunklem Holz mit Metallbeschlägen, Runenverzierungen und einer schrägen Ablage für Zauberbücher.",
+  "tags": [
+    "lectern",
+    "fantasy",
+    "magic",
+    "wood",
+    "metal"
+  ],
+  "size_m": [
+    0.6,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged wood grain texture, top-down"
+    },
+    {
+      "name": "metal",
+      "color": "#455A64",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed steel texture with subtle scratches, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#C0CA33",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing runic symbols texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:43:17Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7322,
+  "dims": [
+    0.77,
+    0.772,
+    1.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkles Holzpult auf Säule mit Basis, aber die Auflageplatte ist flach statt schräg und es fehlen Runen, Nieten sowie detaillierte Metallbeschläge.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schlichtes, unverziertes Holzpult ohne die charakteristischen Metallbeschläge, leuchtenden Runen und die breite, verzierte Basis der Referenz.",
+      "geometry_problems": [
+        "Auflageplatte: Verbreitern auf ca. 0.6 m und stärker nach hinten neigen, um die schräge Ablage der Referenz zu treffen.",
+        "Mittelsäule: Untere Hälfte verbreitern und massiver gestalten, damit die Basis breiter als die Mitte ist (Referenzproportionen).",
+        "Fußplatte: Auf ca. 0.5 x 0.5 m vergrößern und flacher ausführen, um das breite Podest der Referenz zu bilden.",
+        "Metall-Eckbeschläge und -bänder: An Auflageplatte, Säule und Fußplatte hinzufügen mit Nieten, wie in der Referenz an Ecken und Kanten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein rechteckiger Holzschrein mit flacher Oberplatte und leuchtenden Runen, der kein schräges Lespult ist.",
+      "geometry_problems": [
+        "Auflageplatte: Von flacher Platte zu schräger Ablage ummodellieren, nach hinten geneigt (ca. 35 Grad), Breite 0.6 m, Tiefe 0.4 m.",
+        "Mittelsäule: Von rechteckigem Block zu geschwungener Säule mit breiterer Basis und schmalerer Mitte umarbeiten, Basisbreite 0.5 m, Mitte 0.3 m, Höhe 0.8 m.",
+        "Metall-Eckbeschläge: Eckplatten und Kantenleisten um die schräge Auflageplatte hinzufügen, 4 Eckplatten je ca. 0.1 x 0.1 m.",
+        "Fussplatte: Flaches rechteckiges Holzpodest breiter und flacher gestalten, Breite 0.6 m, Tiefe 0.5 m, Höhe 0.1 m, Eckverstärkungen an den Ecken positionieren."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, kastenartiger Schrein mit flacher Oberplatte statt eines schrägen Lespults mit Holzmaserung und Runen.",
+      "geometry_problems": [
+        "Auflageplatte: Aktuell flach horizontal, muss schräg geneigt nach hinten sein (ca. 30-45 Grad) wie im Referenzbild.",
+        "Mittelsäule: Aktuell ein gleichmäßiger dunkler Kasten, sollte ein zentraler Holzpfeiler mit breiter Basis und schmalerer Mitte sein, der die schräge Platte trägt.",
+        "Fremde Elemente entfernen: Blaue runde Einsätze und grüne Ranken an den Seiten entfernen, da nicht in der Referenz vorhanden.",
+        "Metall-Eckbeschläge: Fehlende Eckplatten und Kantenleisten um die Auflageplatte hinzufügen, passend zur Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkles Holzpult auf Säule mit Basis, aber die Auflageplatte ist flach statt schräg und es fehlen Runen, Nieten sowie detaillierte Metallbeschläge.",
+      "geometry_problems": [
+        "Auflageplatte: Aktuell flach horizontal; muss als schräge Auflagefläche (ca. 25° Neigung nach hinten) neu geformt werden, Breite ca. 0.6m, Tiefe ca. 0.4m.",
+        "Metall-Eckbeschläge oben: Fehlen an den Ecken der Auflageplatte; Eckplatten ca. 0.05m x 0.05m und Kantenleisten um den Plattenrand hinzufügen.",
+        "Runenverzierungen: Fehlen auf Säule und Platte; leuchtende rune_paint Symbole auf Holz und Metall hinzufügen.",
+        "Nieten: Fehlen auf allen Metallbändern und Eckbeschlägen; kleine zylindrische Nieten (Ø ca. 0.02m) in regelmäßigen Abständen auf Metallteilen platzieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmales, filigranes Holzpult auf dünner Säule mit kleiner Basis, das der breiten, verzierten Referenzsilhouette nicht entspricht.",
+      "geometry_problems": [
+        "Auflageplatte verbreitern auf ca. 0.6 m und Ecken ausarbeiten, um die breite Referenzform zu treffen.",
+        "Mittelsäule verdicken (ca. +0.08 m Durchmesser), damit sie massiver und stabiler wirkt.",
+        "Fußplatte verbreitern auf ca. 0.6 x 0.5 m und ausladender gestalten.",
+        "Oberkante der Auflageplatte stärker schräg ausbilden (Neigung ca. 30-40 Grad)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1090376,
+    "model.fbx": 1671900
+  }
+}

@@ -1,21 +1,35 @@
 {
-  "updated": "2026-12-16T06:50:24Z",
-  "pending": 15,
-  "failed": 44,
-  "today": 72,
+  "updated": "2026-12-16T06:50:44Z",
+  "pending": 12,
+  "failed": 45,
+  "today": 74,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 72,
-    "trixie": 72,
-    "vera": 322,
-    "ida": 15
+    "flo": 74,
+    "trixie": 74,
+    "vera": 332,
+    "ida": 12
   },
-  "total": 102,
+  "total": 104,
   "recent": [
+    {
+      "id": "cartoon-chunky-double-axe",
+      "name": "Cartoon Chunky Double Axe",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:43:43Z"
+    },
+    {
+      "id": "arcane-lectern",
+      "name": "Arcane Lectern",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:43:17Z"
+    },
     {
       "id": "cute-pastel-robot-backpack",
       "name": "Cute Pastel Robot Backpack",
@@ -57,20 +71,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T06:10:12Z"
-    },
-    {
-      "id": "retro-arcade-pixel-headset",
-      "name": "Retro Arcade Pixel Headset",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:06:13Z"
-    },
-    {
-      "id": "cartoon-chunky-forklift",
-      "name": "Cartoon Chunky Forklift",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:05:52Z"
     }
   ]
 }

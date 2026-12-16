@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T06:50:24Z",
-  "count": 102,
+  "generated": "2026-12-16T06:50:44Z",
+  "count": 104,
   "categories": {
+    "props": 10,
     "architecture": 10,
     "vehicles": 10,
     "containers": 9,
-    "props": 9,
     "food": 9,
     "tools": 9,
     "furniture": 9,
     "nature": 9,
+    "weapons": 8,
     "characters-accessories": 8,
-    "weapons": 7,
     "decoration": 7,
     "sci-fi": 6
   },
@@ -20,6 +20,118 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-double-axe",
+      "name": "Cartoon Chunky Double Axe",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "Eine massive Doppelaxt mit zwei breiten, halbmondförmigen Klingen, die an einem zentralen, quaderförmigen Kopf befestigt sind. Der Stiel ist kurz und dick, mit einem runden Knauf und gewickelten Griffbändern.",
+      "tags": [
+        "double-axe",
+        "battle-axe",
+        "weapon",
+        "chunky",
+        "fantasy"
+      ],
+      "tris": 4799,
+      "dims": [
+        0.813,
+        0.145,
+        0.9
+      ],
+      "created": "2026-12-16T06:43:43Z",
+      "method": "trellis",
+      "materials": [
+        "axe_steel",
+        "haft_wood",
+        "leather_wrap"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-double-axe/model.glb",
+        "preview": "assets/cartoon-chunky-double-axe/preview.webp",
+        "fbx": "assets/cartoon-chunky-double-axe/model.fbx",
+        "concept": "assets/cartoon-chunky-double-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 580676,
+        "model.fbx": 1563292
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine Doppelaxt mit zwei spitzen, flügelartigen Klingen, langem dünnem Holzgriff und schwarzer Klingenoberfläche statt sichelförmiger Klingen und kurzem dickem Stiel.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "arcane-lectern",
+      "name": "Arcane Lectern",
+      "category": "props",
+      "style": "hand-painted fantasy",
+      "description": "Ein verzierter Lespult aus dunklem Holz mit Metallbeschlägen, Runenverzierungen und einer schrägen Ablage für Zauberbücher.",
+      "tags": [
+        "lectern",
+        "fantasy",
+        "magic",
+        "wood",
+        "metal"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.77,
+        0.772,
+        1.2
+      ],
+      "created": "2026-12-16T06:43:17Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "metal",
+        "rune_paint"
+      ],
+      "files": {
+        "glb": "assets/arcane-lectern/model.glb",
+        "preview": "assets/arcane-lectern/preview.webp",
+        "fbx": "assets/arcane-lectern/model.fbx",
+        "concept": "assets/arcane-lectern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090376,
+        "model.fbx": 1671900
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkles Holzpult auf Säule mit Basis, aber die Auflageplatte ist flach statt schräg und es fehlen Runen, Nieten sowie detaillierte Metallbeschläge.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-robot-backpack",
       "name": "Cute Pastel Robot Backpack",

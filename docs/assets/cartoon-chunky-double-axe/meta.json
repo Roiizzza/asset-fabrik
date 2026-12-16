@@ -1,0 +1,195 @@
+{
+  "id": "cartoon-chunky-double-axe",
+  "name": "Cartoon Chunky Double Axe",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Eine massive Doppelaxt mit zwei breiten, halbmondförmigen Klingen, die an einem zentralen, quaderförmigen Kopf befestigt sind. Der Stiel ist kurz und dick, mit einem runden Knauf und gewickelten Griffbändern.",
+  "tags": [
+    "double-axe",
+    "battle-axe",
+    "weapon",
+    "chunky",
+    "fantasy"
+  ],
+  "size_m": [
+    0.7,
+    0.1,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "axe_steel",
+      "color": "#3a3f47",
+      "roughness": 0.45,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark tool steel texture, subtle scratches, matte finish, top-down"
+    },
+    {
+      "name": "haft_wood",
+      "color": "#5d3a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark hardwood texture, stylized grain lines, top-down"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#2b1b0e",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, overlapping bands, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:43:43Z",
+  "method": "trellis",
+  "tris": 4799,
+  "verts": 3495,
+  "dims": [
+    0.813,
+    0.145,
+    0.9
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine Doppelaxt mit zwei spitzen, flügelartigen Klingen, langem dünnem Holzgriff und schwarzer Klingenoberfläche statt sichelförmiger Klingen und kurzem dickem Stiel.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Doppelaxt mit zwei spitzen, flügelartigen Klingen, langem dünnem Holzgriff und schwarzer Klingenoberfläche statt sichelförmiger Klingen und kurzem dickem Stiel.",
+      "geometry_problems": [
+        "Klinge: Beide Klingen von spitz-flügelartig in sichelförmige, halbmondförmige Form mit geschwungener Außenkante und scharfer Innenkante ändern, Breite pro Klinge ca. 0.35 m.",
+        "Griffschaft: Länge um ca. 0.2 m verkürzen und Durchmesser um ca. 0.03 m erhöhen, um kurzen, dicken Chunky-Look zu erzeugen.",
+        "Kopfansatz: Blockigen Kopf durch kugelförmigen Übergang zwischen Klingen und Griff ersetzen, Durchmesser ca. 0.12 m, mit 2 kleinen Nieten an den Seiten.",
+        "Lederwicklung: Aktuelle Ring-Wicklung in ca. 6 spiral gewickelte Lederbänder um die Griffmitte ändern, Bandbreite ca. 0.02 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine einseitige Axt mit kleiner, flacher Klinge und gestreiftem Griff, die nicht an die sichelförmige Cartoon-Doppelaxt erinnert.",
+      "geometry_problems": [
+        "Klinge: Geometrie von aktueller flacher Axtklinge zu sichelförmiger Halbmond-Klinge ändern, Breite um ca. 0.2 m und Höhe um ca. 0.15 m vergrößern, scharfe Innenkante nach oben rechts ausrichten.",
+        "Kopf: Zweite sichelförmige Klinge auf der Rückseite des quaderförmigen Kopfes hinzufügen, symmetrisch zur vorhandenen Klinge.",
+        "Knauf: Unteres Griffende von aktueller spitzer Form zu abgerundetem Knauf mit ca. 0.04 m Radius umformen.",
+        "Kopfansatz: Zwei kleine runde Nieten (Durchmesser ca. 0.02 m) seitlich am Metallübergang zwischen Klinge und Griff hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine kurze, kompakte Axt mit kleinem Kopf und kurzem Griff, die nicht an die lange sichelförmige Referenz-Axt erinnert.",
+      "geometry_problems": [
+        "Klinge: Vergrößere die Klinge erheblich und forme sie sichelförmig/halbmondförmig nach oben rechts, statt der aktuellen kleinen dreieckigen Form; Zielmaße ca. 0,4 m breit x 0,5 m hoch.",
+        "Griffschaft: Verlängere den Griff auf ca. 0,6 m und reduziere den Durchmesser, um die lange Referenz-Silhouette zu treffen.",
+        "Kopfansatz: Füge einen kugelförmigen Übergang zwischen Klinge und Griff mit zwei sichtbaren Nieten hinzu, wie in der Referenz.",
+        "Zweite Klinge: Füge eine zweite breite halbmondförmige Klinge gegenüber der ersten am Kopf hinzu, da es eine Double Axe sein soll."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine vertikal ausgerichtete Doppelaxt mit zwei seitlichen sichelförmigen Klingen und einem gekugelten Griff, die nicht der diagonalen Referenz mit einer großen Klinge und Lederwicklung entspricht.",
+      "geometry_problems": [
+        "Klingen: Die zwei symmetrischen seitlichen Klingen entfernen und eine einzelne große sichelförmige Klinge diagonal oben rechts am Kopf anbringen (Breite ca. 0.3 m, Höhe ca. 0.4 m, Dicke ca. 0.02 m).",
+        "Griffschaft: Den aktuellen gekugelten Griff durch einen glatten, zylindrischen Holzschaft ersetzen, der diagonal vom Kopfansatz zum Knauf verläuft (Länge ca. 0.5 m, Durchmesser ca. 0.05 m).",
+        "Lederwicklung: Ca. 6 spiral gewickelte Lederbänder um die Mitte des Griffschafts hinzufügen (Bandbreite ca. 0.02 m, Windungsabstand ca. 0.03 m).",
+        "Knauf: Das untere Ende als rundes, abgerundetes Holzstück ausführen (Durchmesser ca. 0.06 m), nicht als spitze oder gekugelte Spitze."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine symmetrische, vertikale Doppelaxt mit zwei Klingen und stacheligem Stiel, die kaum Ähnlichkeit mit der diagonalen Ein-Klinge-Referenz mit rundem Knauf und Lederwicklung hat.",
+      "geometry_problems": [
+        "Klinge: Zweite sichelförmige Klinge entfernen, da Referenz nur eine große Klinge oben rechts zeigt; verbleibende Klinge diagonal nach oben rechts ausrichten.",
+        "Griffschaft: Seitliche Spikes/Vorsprünge entfernen, die in der Seitenansicht sichtbar sind und nicht in der Referenz vorkommen.",
+        "Knauf: Abgerundeten, runden Knauf statt der aktuellen spitzen/abgeflachten Endform modellieren, Durchmesser ca. 0.15 m.",
+        "Griffschaft: Stiel auf kurze, dicke Proportionen bringen (Länge ca. 0.5 m, Durchmesser ca. 0.08 m) statt aktuell lang und dünn."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 580676,
+    "model.fbx": 1563292
+  }
+}
