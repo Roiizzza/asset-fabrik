@@ -1,0 +1,49 @@
+{
+  "id": "retro-arcade-ion-cannon",
+  "name": "Retro Arcade Ion Cannon",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Eine schwere, blockige Schulterkanone mit quadratischem Lauf, seitlichen Kühlrippen, Energiezellen-Magazin und leuchtenden Technologie-Akzenten im 80er-Jahre-Look.",
+  "tags": [
+    "retro",
+    "arcade",
+    "cannon",
+    "ion",
+    "sci-fi",
+    "weapon"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.4,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "chassis_plastic",
+      "color": "#2d2d2d",
+      "roughness": 0.5,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark grey abs plastic texture, subtle injection molding marks, top-down view"
+    },
+    {
+      "name": "cooling_fins",
+      "color": "#00aaaa",
+      "roughness": 0.4,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable anodized teal aluminum texture, parallel fins, top-down view"
+    },
+    {
+      "name": "energy_core",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing magenta energy crystal texture, emissive, pulsing veins, top-down view"
+    }
+  ],
+  "image_prompt": "retro arcade style ion cannon, blocky dark grey chassis, square barrel, teal cooling fins, magenta glowing energy cell magazine, bright magenta accents, isometric view, neutral background, pixel art vibe 3d render",
+  "trellis_prompt": "retro arcade ion cannon blocky dark grey square barrel teal fins magenta core",
+  "build_notes": "Main receiver is a large box. Barrel is a long square prism (box) extruded forward. Cooling fins are 6 thin boxes radiating from the barrel sides. Magazine is a box inserted vertically at the rear with a glowing cylinder inside. Shoulder stock is a hollow box frame made of 4 thin boxes. Grip is a vertical box with a trigger guard torus. Front sight is a small pyramid. Side handles are bent cylinders. Energy cables are thin torus segments connecting magazine to barrel base.",
+  "created": "2026-12-16T14:28:42Z",
+  "attempts": 0
+}

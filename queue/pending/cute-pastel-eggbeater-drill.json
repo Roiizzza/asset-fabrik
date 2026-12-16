@@ -1,0 +1,49 @@
+{
+  "id": "cute-pastel-eggbeater-drill",
+  "name": "Cute Pastel Eggbeater Drill",
+  "category": "tools",
+  "style": "cute pastel",
+  "description": "Ein handlicher, pastellfarbener Handbohrer (Eierbohrer) mit Kurbelgetriebe, Zwei-Gang-Schaltung, Holzgriff und auswechselbarem Bohreraufsatz.",
+  "tags": [
+    "cute",
+    "pastel",
+    "tool",
+    "drill",
+    "eggbeater",
+    "hand-tool"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.25,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "main_body",
+      "color": "#a8d0e6",
+      "roughness": 0.65,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel blue plastic texture, smooth, slight subsurface scattering, top-down view"
+    },
+    {
+      "name": "gear_accents",
+      "color": "#ffd6a5",
+      "roughness": 0.4,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable brushed pastel gold metal texture, soft reflection, top-down view"
+    },
+    {
+      "name": "wood_grip",
+      "color": "#d4a373",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light beech wood texture, fine grain, sanded smooth, top-down view"
+    }
+  ],
+  "image_prompt": "cute pastel eggbeater hand drill, pastel blue main body, pastel gold gears and chuck, light wood handle and knob, crank handle, compact design, soft studio lighting, isolated on neutral background, 3d render",
+  "trellis_prompt": "cute pastel blue eggbeater hand drill gold gears wood handle crank",
+  "build_notes": "Main gearbox is a flattened box with a cylindrical protrusion for the chuck. The chuck is a short cylinder with three small box jaws. The main drive gear is a thick cylinder on the side. The pinion gear is a smaller cylinder meshing at 90 degrees. Crank arm is a bent box (L-shape) with a rotating handle (cylinder on a pin). The top handle is a vertical cylinder with a sphere knob. The side handle is a horizontal cylinder with sphere ends. A gear selector switch is a small box on top. The wood grip covers the main handle cylinder.",
+  "created": "2026-12-16T14:28:42Z",
+  "attempts": 0
+}

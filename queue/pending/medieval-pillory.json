@@ -1,0 +1,48 @@
+{
+  "id": "medieval-pillory",
+  "name": "Medieval Pillory",
+  "category": "props",
+  "style": "low-poly stylized",
+  "description": "Ein hölzerner Pranger auf einem Steinfundament mit beweglichen Klappen für Kopf und Hände, typisch für mittelalterliche Marktplätze.",
+  "tags": [
+    "medieval",
+    "punishment",
+    "stocks",
+    "wood",
+    "stone"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    0.8,
+    2.4
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#7d4e2a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood planks texture, vertical grain, rough sawn surface, subtle knots, top-down view"
+    },
+    {
+      "name": "stone",
+      "color": "#6b6b6b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval cobblestone texture, irregular shapes, moss in crevices, top-down view"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, hammered finish, subtle rust spots, top-down view"
+    }
+  ],
+  "image_prompt": "low-poly stylized medieval wooden pillory on stone base, iron hinges and locks, isometric view, neutral grey background, game asset style",
+  "trellis_prompt": "low-poly stylized medieval wooden pillory stone base iron hinges",
+  "build_notes": "The base is a large flattened cube of stone. Two vertical posts are tall boxes with chamfered edges. The horizontal beam is a box connecting the posts at top. The upper stock is a box with a half-cylinder cutout for the neck, hinged by two small cylinders. The lower stock mirrors the upper for wrists. Iron bands are thin toruses around post tops. A simple box ladder leans against one post.",
+  "created": "2026-12-16T14:28:42Z",
+  "attempts": 0
+}
