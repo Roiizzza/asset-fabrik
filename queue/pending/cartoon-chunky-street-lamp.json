@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky street lamp with thick pole lantern head",
   "build_notes": "A wide cylindrical base 0.5 m diameter, 0.6 m tall. A thick cylinder 0.15 m diameter rises 3.2 m for the pole. A larger cylindrical lantern head 0.4 m diameter, 0.5 m tall sits atop. Four rectangular prisms act as decorative braces around the pole mid‑height. A thin torus forms the lamp’s rim. A small cone caps the lantern top.",
   "created": "2026-12-16T02:29:13Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
