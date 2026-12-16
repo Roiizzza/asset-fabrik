@@ -42,5 +42,6 @@
   "trellis_prompt": "cute pastel tape measure with mint case and pink grip",
   "build_notes": "Create a rounded box for the case using a box with beveled edges (approximated by a box and a cylinder). Add a cylinder on each side as the rounded ends. Insert a thin long box for the tape strip, coiled inside a central cylinder spool. Add a small box button on the front. Attach a thin box clip on the back. Place a tiny cylinder as the tape hook at the strip end. Add a small sphere as a decorative knob on the case.",
   "created": "2026-12-16T01:46:00Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T01:53:45Z",
-  "pending": 13,
+  "updated": "2026-12-16T02:03:49Z",
+  "pending": 12,
   "failed": 24,
-  "today": 13,
+  "today": 14,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 13,
-    "trixie": 13,
-    "vera": 57,
-    "ida": 13
+    "flo": 14,
+    "trixie": 14,
+    "vera": 61,
+    "ida": 12
   },
-  "total": 123,
+  "total": 124,
   "recent": [
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T02:03:28Z"
+    },
     {
       "id": "cute-pastel-tea-chest",
       "name": "Cute Pastel Tea Chest",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:57:39Z"
-    },
-    {
-      "id": "medieval-siege-mantlet",
-      "name": "Medieval Siege Mantlet",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:54:37Z"
     }
   ]
 }

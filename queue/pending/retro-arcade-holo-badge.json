@@ -42,5 +42,6 @@
   "trellis_prompt": "retro arcade holo badge with neon pink display",
   "build_notes": "Make a thin box for the badge base. Add a slightly larger box as a frame around it. Insert a flat box for the holographic screen. Attach four small cylinders as corner bolts. Add thin box strips along edges for neon glow. Place a tiny cone antenna on top center. Add a small box clip on the back. Include a tiny sphere as a decorative gem on the frame.",
   "created": "2026-12-16T01:46:00Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

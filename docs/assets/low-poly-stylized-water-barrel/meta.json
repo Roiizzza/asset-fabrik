@@ -1,0 +1,171 @@
+{
+  "id": "low-poly-stylized-water-barrel",
+  "name": "Low-Poly Stylized Water Barrel",
+  "category": "containers",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+  "tags": [
+    "barrel",
+    "water",
+    "lowpoly"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "weathered_metal",
+      "color": "#808080",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable weathered galvanized metal texture, top-down"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber seal texture, top-down"
+    },
+    {
+      "name": "painted_label",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white painted label with blue text texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T02:03:28Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7326,
+  "dims": [
+    0.677,
+    0.676,
+    0.9
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein bauchiges braunes Holzfass statt des grauen zylindrischen Wasserfasses aus der Referenz, mit fehlendem Label, fehlendem Deckelknopf und falsch ausgeführten Griffen.",
+      "geometry_problems": [
+        "Hauptkörper: Von bauchiger Weinfass-Form in zylindrische Form ändern, Durchmesser 0.6 m, Höhe 0.9 m, Referenz-Silhouette beachten.",
+        "Deckelknopf: Fehlenden kleinen braunen Zylinder mittig auf dem Deckel hinzufügen.",
+        "Label: Weißes Rechteck auf Vorderseite zwischen den beiden mittleren Bändern hinzufügen.",
+        "Griffe: C-förmige Bügel mit kleinen Befestigungsplatten statt offener Ringe seitlich in Körpermitte modellieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein graues Low-Poly-Fass ohne seitliche Griffe, mit rundem statt rechteckigem Label und kleinen Zapfen oben am Deckelrand statt der referenzkonformen Henkel.",
+      "geometry_problems": [
+        "Griffe: Füge zwei C-förmige Bügel mit Befestigungsplatten links und rechts in Körpermitte hinzu, ca. 0.15 m hoch und 0.1 m tief.",
+        "Label: Ersetze das runde weiße Label durch ein weißes Rechteck auf der Vorderseite zwischen den Bändern, ca. 0.25 x 0.15 m.",
+        "Deckel: Verringere den Deckeldurchmesser um ca. 0.05 m, sodass er schmaler als der Körper ist.",
+        "Zapfen: Entferne die kleinen Hahn-ähnlichen Vorsprünge oben links und rechts am Deckelrand."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein braunes Holzfass mit Metallbändern statt des grauen zylindrischen Wasserfasses mit Label und Henkeln.",
+      "geometry_problems": [
+        "Hauptkörper: Von bauchiger Holzfass-Form zu glattem grauen Zylinder mit leichter Taille ändern, Breite 0.6 m, Höhe 0.9 m.",
+        "Deckel: Geschlossener grauer Deckel mit zentralem braunem Knopf statt offener Holzkonstruktion erstellen.",
+        "Griffe: Zwei C-förmige Bügel seitlich in Körpermitte mit kleinen Befestigungsplatten hinzufügen.",
+        "Label: Weißes Rechteck mittig auf Vorderseite zwischen den Bändern hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+      "geometry_problems": [
+        "Füge zwei C-förmige Griffe mit kleinen Befestigungsplatten links und rechts in Körpermitte hinzu.",
+        "Füge ein weißes Label-Rechteck mittig auf der Vorderseite zwischen den Bändern hinzu.",
+        "Strecke den Hauptkörper vertikal auf ca. 0.9 m und verringere die Breite auf 0.6 m, um das Referenzverhältnis 1:1.8 zu erreichen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1090832,
+    "model.fbx": 1735004
+  }
+}
