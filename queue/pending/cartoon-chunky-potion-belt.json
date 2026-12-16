@@ -44,5 +44,6 @@
   "trellis_prompt": "cartoon chunky potion belt leather vials pouches buckle",
   "build_notes": "The belt strap is a long flat box curved via torus segment. The buckle is a large box with a cylindrical pin. Four potion vials are cylinders with cone tops and sphere corks, parented to strap. Two pouches are boxes with curved box flaps. A dagger sheath is a tapered box with a cone tip. Leather loops are thin tori holding vials.",
   "created": "2026-12-16T13:00:43Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }
