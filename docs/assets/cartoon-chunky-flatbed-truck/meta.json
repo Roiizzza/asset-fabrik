@@ -1,0 +1,190 @@
+{
+  "id": "cartoon-chunky-flatbed-truck",
+  "name": "Cartoon Chunky Flatbed Truck",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, bunt lackierter Flatbed-LKW mit übertriebenen Proportionen und einfachen geometrischen Formen.",
+  "tags": [
+    "vehicle",
+    "truck",
+    "flatbed",
+    "cartoon"
+  ],
+  "size_m": [
+    2.5,
+    5.0,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "color": "#E74C3C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted metal sheet texture, top-down"
+    },
+    {
+      "name": "wheel",
+      "color": "#2B2B2B",
+      "roughness": 0.9,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable rubber tire tread texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#2196F3",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T05:28:31Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10720,
+  "dims": [
+    1.734,
+    4.161,
+    2.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein roter, klobiger Flatbed-LKW in Low-Poly-Optik, der grob an die Referenz erinnert, aber durch zu hohe Auspuffrohre, fehlende Blinker/Scheinwerfer und ein falsches Grill-Design auffällt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein graues, untexturiertes Low-Poly-LKW-Modell mit grober Ähnlichkeit zur Referenz, das jedoch Farben, Texturen und viele Details vermissen lässt.",
+      "geometry_problems": [
+        "Räder: Durchmesser vergrößern, da sie im Vergleich zur Referenz zu klein und nicht wuchtig genug sind (ca. 0.6 m).",
+        "Stoßstange: Als separaten grauen Quader vorne unten am Fahrerhaus hinzufügen, da sie fehlt.",
+        "Ladefläche: Hintere Bordwand und seitliche Streben als separate geometrische Elemente ausarbeiten, da sie derzeit nicht erkennbar sind.",
+        "Fahrerhaus: Frontpartie vorne tiefer ausformen, damit der Kühlergrill-Bereich hervorsteht wie in der Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein roter Cartoon-LKW mit falscher Ladeflächenstruktur und Doppelrädern hinten, der grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Ladefläche: Entferne die Gitter-/Korbstruktur und baue eine einfache offene Ladefläche mit niedrigen Seitenwänden und vertikalen Streben wie in der Referenz.",
+        "Hinterräder: Ersetze die Doppelräder hinten durch einzelne Räder pro Seite (keine Tandem-Bereifung).",
+        "Front: Füge vorne links und rechts orangefarbene Blinker-Quadrate sowie darunter weiße Scheinwerfer-Kreise hinzu.",
+        "Ladefläche: Senke die Ladeflächenhöhe ab, sodass sie unter der Kabinenoberkante bleibt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer LKW mit falscher Kabinenform, fehlender roter Lackierung, blauen Fenstern und charakteristischen Details wie Blinkern oder Kühlergrill.",
+      "geometry_problems": [
+        "Fahrerhaus: Die Front ist zu lang und spitz wie eine klassische Motorhaube, soll aber flach und klobig sein; vorne um ca. 0.8 m verkürzen und blockiger gestalten.",
+        "Ladefläche: Die Seitenwände sind zu niedrig und nicht klobig genug; Seitenwände um ca. 0.3 m erhöhen und als offene, blockige Ladefläche ausformen.",
+        "Stoßstange: Die vorhandene Stoßstange ist zu klein und braun, soll ein dunkler grauer Quader vorne unten sein; als Quader mit Breite ca. 1.2 m und Höhe 0.2 m ersetzen.",
+        "Fenster: Die Fensteröffnungen im Fahrerhaus sind zu klein und nicht als blaue Glasscheiben ausgeführt; Öffnungen vergrößern und mit blauem Glas füllen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer, klobiger roter LKW mit blauen Fenstern, dessen Ladefläche jedoch schwarz statt rot ist und dem viele Details sowie Oberflächentexturen fehlen.",
+      "geometry_problems": [
+        "Ladefläche: Oberkante um ca. 0.3 m anheben, damit sie mit der Fahrerhaus-Oberkante eine durchgehende Linie bildet."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein roter, klobiger Flatbed-LKW in Low-Poly-Optik, der grob an die Referenz erinnert, aber durch zu hohe Auspuffrohre, fehlende Blinker/Scheinwerfer und ein falsches Grill-Design auffällt.",
+      "geometry_problems": [
+        "Auspuffrohre am Fahrerhausdach um ca. 0.5 m verkürzen, da sie die Silhouette stark verfälschen und in der Referenz nicht vorhanden sind.",
+        "Kühlergrill vorne von vertikalen auf horizontale Streben umbauen, um der Referenz zu entsprechen.",
+        "Vertikale Streben an den Seitenwänden der offenen Ladefläche hinzufügen.",
+        "Blinker (orange Quadrate) und Scheinwerfer (weiße Kreise) an der Front links und rechts als separate Geometrie hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1122216,
+    "model.fbx": 1913564
+  }
+}

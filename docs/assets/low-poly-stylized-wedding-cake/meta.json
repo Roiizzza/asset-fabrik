@@ -1,0 +1,172 @@
+{
+  "id": "low-poly-stylized-wedding-cake",
+  "name": "Low-Poly Stylized Wedding Cake",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Eine dreistöckige Hochzeitstorte mit klaren Kanten, Zuckerguss-Rändern, Säulen und einem Brautpaar-Topper. Low-Poly-Look mit flachen Farbflächen.",
+  "tags": [
+    "cake",
+    "wedding",
+    "celebration",
+    "low-poly",
+    "dessert"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "cake_sponge",
+      "color": "#FFFFFF",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sponge cake texture, fine porous crumb, top-down"
+    },
+    {
+      "name": "fondant_icing",
+      "color": "#FFFFFF",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth white fondant icing texture, subtle sheen, top-down"
+    },
+    {
+      "name": "gold_leaf",
+      "color": "#C5A059",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T05:35:36Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8093,
+  "dims": [
+    0.688,
+    0.688,
+    0.85
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dreistöckiger, durchgehend lila Kuchen mit goldenen Bändern und Krone-Topper, der jedoch zu kurz und breit ist, die weißen unteren Etagen fehlen und die seitlichen goldenen Säulen komplett fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dreistöckiger, durchgehend lila Kuchen mit goldenen Bändern und Krone-Topper, der jedoch zu kurz und breit ist, die weißen unteren Etagen fehlen und die seitlichen goldenen Säulen komplett fehlen.",
+      "geometry_problems": [
+        "Fehlende Säulen: Füge zwei goldene Zylinder mit Kugelkopf an der unteren Etage links und rechts hinzu (Höhe ca. 0.15 m, Durchmesser ca. 0.04 m, Kugelkopf ca. 0.04 m).",
+        "Falsche Proportionen: Erhöhe die Gesamthöhe auf ca. 0.85 m und reduziere die Breite auf ca. 0.6 m, sodass das Verhältnis Breite:Höhe etwa 1:1.8 beträgt und die Stockwerke schlanker wirken.",
+        "Falscher Topper: Ersetze die Krone durch einen goldenen Kegel und platziere zwei stilisierte Brautpaar-Figuren zentriert auf der oberen Etage."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine rundliche, mehrstöckige lila Torte ohne quadratische Etagen, Säulen, Goldbänder oder Brautpaar-Topper.",
+      "geometry_problems": [
+        "Gesamte Torte: Runde mehrstöckige Form in drei klar getrennte, sich nach oben verjüngende quadratische Etagen umbauen (untere ca. 0.6x0.6x0.3m, mittlere ca. 0.4x0.4x0.25m, obere ca. 0.25x0.25x0.2m).",
+        "Säulen: Zwei goldene Zylinder mit Kugelkopf links und rechts an die untere Etage anbringen, Höhe ca. 0.15m.",
+        "Topper: Stilisiertes Brautpaar und goldenen Kegel auf die oberste Etage setzen.",
+        "Goldbänder: Zwei umlaufende goldene Ringe an untere und mittlere Etage anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine runde, lila-weiße Geburtstagstorte mit Kerzen und Tropfenguss statt der eckigen, stilisierten Hochzeitstorte.",
+      "geometry_problems": [
+        "Grundform: Runde Etagen in quadratische, stufenförmige Quader umbauen, sodass die Silhouette einem dreistufigen Turm mit quadratischen Grundrissen entspricht.",
+        "Säulen: Zwei goldene Zylinder mit Kugelkopf seitlich links und rechts an der unteren Etage hinzufügen.",
+        "Topper: Brautpaar-Figuren und goldenen Kegel auf der obersten Etage platzieren.",
+        "Goldbänder: Zwei umlaufende goldene Ringe an unterer und mittlerer Etage hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine dreistöckige, runde Torte in Lila-Weiß mit Goldakzenten und einem goldenen Kegel oben, die jedoch keine quadratischen Grundrisse, keine seitlichen Säulen und kein Brautpaar-Topper aufweist.",
+      "geometry_problems": [
+        "Untere Etage: Geometrie von zylindrisch zu quadratischem Quader ändern, Breite ca. 0.6m, Farbe auf weiß setzen.",
+        "Säulen: Zwei goldene Zylinder mit Kugelkopf links und rechts an der unteren Etage hinzufügen.",
+        "Topper: Zwei stilisierte Brautpaar-Figuren auf der oberen Etage hinzufügen (neben dem vorhandenen goldenen Kegel).",
+        "Obere Etage: Farbe auf helllila ändern und quadratischen Grundriss sicherstellen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1100540,
+    "model.fbx": 1684572
+  }
+}

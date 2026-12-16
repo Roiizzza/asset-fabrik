@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-16T05:33:43Z",
-  "pending": 17,
+  "updated": "2026-12-16T05:35:58Z",
+  "pending": 15,
   "failed": 38,
-  "today": 52,
+  "today": 54,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 52,
-    "trixie": 52,
-    "vera": 228,
-    "ida": 17
+    "flo": 54,
+    "trixie": 54,
+    "vera": 237,
+    "ida": 15
   },
-  "total": 82,
+  "total": 84,
   "recent": [
+    {
+      "id": "low-poly-stylized-wedding-cake",
+      "name": "Low-Poly Stylized Wedding Cake",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:35:36Z"
+    },
     {
       "id": "low-poly-stylized-saguaro-cactus",
       "name": "Low-Poly Stylized Saguaro Cactus",
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T05:33:22Z"
+    },
+    {
+      "id": "cartoon-chunky-flatbed-truck",
+      "name": "Cartoon Chunky Flatbed Truck",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T05:28:31Z"
     },
     {
       "id": "medieval-armoire",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T05:09:55Z"
-    },
-    {
-      "id": "cartoon-chunky-lounge-chair",
-      "name": "Cartoon Chunky Lounge Chair",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:48:45Z"
-    },
-    {
-      "id": "cartoon-chunky-watchtower",
-      "name": "Cartoon Chunky Watchtower",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T04:42:40Z"
     }
   ]
 }

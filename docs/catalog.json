@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-16T05:33:43Z",
-  "count": 82,
+  "generated": "2026-12-16T05:35:58Z",
+  "count": 84,
   "categories": {
     "nature": 9,
+    "food": 8,
     "furniture": 8,
     "tools": 8,
     "architecture": 8,
+    "vehicles": 7,
     "props": 7,
     "containers": 7,
-    "food": 7,
     "sci-fi": 6,
-    "vehicles": 6,
     "decoration": 6,
     "weapons": 5,
     "characters-accessories": 5
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-wedding-cake",
+      "name": "Low-Poly Stylized Wedding Cake",
+      "category": "food",
+      "style": "low-poly stylized",
+      "description": "Eine dreistöckige Hochzeitstorte mit klaren Kanten, Zuckerguss-Rändern, Säulen und einem Brautpaar-Topper. Low-Poly-Look mit flachen Farbflächen.",
+      "tags": [
+        "cake",
+        "wedding",
+        "celebration",
+        "low-poly",
+        "dessert"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.688,
+        0.688,
+        0.85
+      ],
+      "created": "2026-12-16T05:35:36Z",
+      "method": "trellis",
+      "materials": [
+        "cake_sponge",
+        "fondant_icing",
+        "gold_leaf"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-wedding-cake/model.glb",
+        "preview": "assets/low-poly-stylized-wedding-cake/preview.webp",
+        "fbx": "assets/low-poly-stylized-wedding-cake/model.fbx",
+        "concept": "assets/low-poly-stylized-wedding-cake/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1100540,
+        "model.fbx": 1684572
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dreistöckiger, durchgehend lila Kuchen mit goldenen Bändern und Krone-Topper, der jedoch zu kurz und breit ist, die weißen unteren Etagen fehlen und die seitlichen goldenen Säulen komplett fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-saguaro-cactus",
       "name": "Low-Poly Stylized Saguaro Cactus",
@@ -73,6 +129,61 @@
           "teile": 6,
           "proportionen": 5,
           "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-flatbed-truck",
+      "name": "Cartoon Chunky Flatbed Truck",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein klobiger, bunt lackierter Flatbed-LKW mit übertriebenen Proportionen und einfachen geometrischen Formen.",
+      "tags": [
+        "vehicle",
+        "truck",
+        "flatbed",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.734,
+        4.161,
+        2.2
+      ],
+      "created": "2026-12-16T05:28:31Z",
+      "method": "trellis",
+      "materials": [
+        "body",
+        "wheel",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-flatbed-truck/model.glb",
+        "preview": "assets/cartoon-chunky-flatbed-truck/preview.webp",
+        "fbx": "assets/cartoon-chunky-flatbed-truck/model.fbx",
+        "concept": "assets/cartoon-chunky-flatbed-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1122216,
+        "model.fbx": 1913564
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein roter, klobiger Flatbed-LKW in Low-Poly-Optik, der grob an die Referenz erinnert, aber durch zu hohe Auspuffrohre, fehlende Blinker/Scheinwerfer und ein falsches Grill-Design auffällt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 3
         },
         "draft": false
       }
