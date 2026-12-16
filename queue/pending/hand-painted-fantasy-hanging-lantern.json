@@ -1,0 +1,39 @@
+{
+  "id": "hand-painted-fantasy-hanging-lantern",
+  "name": "Hand-Painted Fantasy Hanging Lantern",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "A decorative hanging lantern with an ornate metal frame and stained glass panels.",
+  "tags": [
+    "decoration",
+    "lantern",
+    "fantasy"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.3,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#5a4a3a",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless wrought iron texture, top-down"
+    },
+    {
+      "name": "glass_panels",
+      "color": "#ffcc00",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless stained glass texture, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy hanging lantern, ornate iron frame, colorful stained glass, soft glow, neutral background",
+  "trellis_prompt": "hand-painted fantasy hanging lantern with stained glass",
+  "build_notes": "The lantern frame starts with a vertical cylinder for the central pole. A tapered cone on top forms the roof. Four curved boxes create the decorative arms. A torus rings the middle as a decorative band. Eight thin boxes form the glass panel frames. Small cylinders at the bottom act as chain links. A flat box at the base serves as the mounting plate. All pieces are arranged symmetrically.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}

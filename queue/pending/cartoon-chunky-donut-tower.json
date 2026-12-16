@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-donut-tower",
+  "name": "Cartoon Chunky Donut Tower",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "A towering stack of cartoon donuts with colorful icing and sprinkles.",
+  "tags": [
+    "food",
+    "donut",
+    "cartoon"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.4,
+    0.4,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "donut_dough",
+      "color": "#d2691e",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless baked dough texture, top-down"
+    },
+    {
+      "name": "icing",
+      "color": "#ff69b4",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless glossy icing texture, top-down"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#ffffff",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless sprinkle pattern texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky donut tower, multiple donuts stacked, bright icing and sprinkles, neutral pastel background",
+  "trellis_prompt": "cartoon chunky donut tower with colorful icing",
+  "build_notes": "The tower base is a wide cylinder. Each donut is a torus stacked vertically with a small gap. A thin box between each torus represents the icing layer. Small spheres scattered on top of each icing box act as sprinkles. A conical top piece caps the tower. Four thin cylinders at the bottom serve as support legs. A flat box at the very bottom is the serving plate. All parts share the same central axis.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}

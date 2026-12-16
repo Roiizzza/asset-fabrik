@@ -1,0 +1,39 @@
+{
+  "id": "cartoon-chunky-data-terminal",
+  "name": "Cartoon Chunky Data Terminal",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "A blocky sci-fi data terminal with glowing screens and an antenna array.",
+  "tags": [
+    "sci-fi",
+    "terminal",
+    "cartoon"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.4,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed metal texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless glowing screen texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky sci-fi data terminal, blocky shape, glowing cyan screens, antenna on top, neutral gray background",
+  "trellis_prompt": "cartoon chunky sci-fi data terminal with glowing screens",
+  "build_notes": "The terminal base is a large box. A thinner box on top forms the screen housing. Four cylindrical antennas attach to the top corners. Two flat boxes on the front act as keyboard panels. A horizontal cylinder serves as a cable conduit. Small boxes on the sides are vent grills. A torus forms a decorative ring around the screen. All parts align to a blocky silhouette.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}

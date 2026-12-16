@@ -1,0 +1,39 @@
+{
+  "id": "medieval-iron-candle-sconce",
+  "name": "Medieval Iron Candle Sconce",
+  "category": "props",
+  "style": "medieval",
+  "description": "A wall-mounted iron candle sconce with a decorative arm and drip tray.",
+  "tags": [
+    "props",
+    "sconce",
+    "medieval"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.25,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless forged iron texture, top-down"
+    },
+    {
+      "name": "candle_wax",
+      "color": "#fff8dc",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless wax texture, top-down"
+    }
+  ],
+  "image_prompt": "Medieval iron candle sconce, ornate arm, drip tray, lit candle, stone wall background",
+  "trellis_prompt": "medieval iron candle sconce with lit candle",
+  "build_notes": "The sconce backplate is a rectangular box mounted to the wall. A curved box extends outward as the arm. A torus at the arm tip holds the candle cup. A small cylinder forms the candle. A flat box beneath the cup acts as a drip tray. Two thin cylinders on the backplate serve as mounting bolts. A small box at the arm joint adds decorative filigree. All parts are aligned to a planar silhouette.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}

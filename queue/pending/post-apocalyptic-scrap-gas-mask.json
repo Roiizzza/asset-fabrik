@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-scrap-gas-mask",
+  "name": "Post-Apocalyptic Scrap Gas Mask",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "A rugged gas mask assembled from scrap metal, rubber hose, and cracked lenses.",
+  "tags": [
+    "accessory",
+    "gas-mask",
+    "post-apocalyptic"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.2,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless rusted metal texture, top-down"
+    },
+    {
+      "name": "rubber_hose",
+      "color": "#222222",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber hose texture, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#88ccff",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless cracked glass texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap gas mask, assembled from rusted metal plates, rubber hose, cracked lenses, neutral background",
+  "trellis_prompt": "post-apocalyptic scrap gas mask with rusted metal and rubber",
+  "build_notes": "The mask faceplate is a large box with a cutout for the lenses. Two curved boxes form the cheek guards. A cylinder connects the faceplate to the strap anchor. Four small boxes create the filter cartridges on the sides. A torus forms the rubber hose loop. Two flat boxes serve as the strap buckles. A thin cylinder acts as the breathing valve. All components are bolted together with visible rivets.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}

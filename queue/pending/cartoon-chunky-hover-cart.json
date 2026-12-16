@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-hover-cart",
+  "name": "Cartoon Chunky Hover Cart",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "A boxy hover cart with four thrusters, cargo platform, and control console.",
+  "tags": [
+    "vehicle",
+    "hover-cart",
+    "cartoon"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.2,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "metal_body",
+      "color": "#a0a0a0",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed aluminum texture, top-down"
+    },
+    {
+      "name": "thruster_glow",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless glowing plasma texture, top-down"
+    },
+    {
+      "name": "console_plastic",
+      "color": "#333333",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless matte plastic texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky hover cart, boxy shape, four glowing thrusters, cargo platform, neutral background",
+  "trellis_prompt": "cartoon chunky hover cart with four thrusters",
+  "build_notes": "The cart chassis is a long box. Four cylindrical thrusters attach to the bottom corners. A flat box on top forms the cargo platform. A smaller box at the front houses the control console. Two thin boxes on the sides act as handrails. A torus around each thruster creates a glow ring. A short cylinder at the rear serves as a hitch. All components are blocky and aligned to a low profile.",
+  "created": "2026-12-16T06:53:37Z",
+  "attempts": 0
+}
