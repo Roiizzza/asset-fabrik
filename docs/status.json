@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-16T04:20:15Z",
-  "pending": 11,
-  "failed": 34,
-  "today": 34,
+  "updated": "2026-12-16T04:23:45Z",
+  "pending": 8,
+  "failed": 35,
+  "today": 36,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 34,
-    "trixie": 34,
-    "vera": 143,
-    "ida": 11
+    "flo": 36,
+    "trixie": 36,
+    "vera": 151,
+    "ida": 8
   },
-  "total": 64,
+  "total": 66,
   "recent": [
+    {
+      "id": "retro-arcade-laser-pistol",
+      "name": "Retro Arcade Laser Pistol",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:23:18Z"
+    },
     {
       "id": "sci-fi-server-rack",
       "name": "Sci-Fi Server Rack",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:19:53Z"
+    },
+    {
+      "id": "retro-arcade-vending-machine",
+      "name": "Retro Arcade Vending Machine",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T04:14:37Z"
     },
     {
       "id": "cute-pastel-gumball-machine",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T03:38:10Z"
-    },
-    {
-      "id": "retro-arcade-ammo-crate",
-      "name": "Retro Arcade Ammo Crate",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:27:15Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-wind-chime",
-      "name": "Post-Apocalyptic Scrap Wind Chime",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T03:23:13Z"
     }
   ]
 }

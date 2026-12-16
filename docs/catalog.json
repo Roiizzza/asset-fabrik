@@ -1,25 +1,79 @@
 {
-  "generated": "2026-12-16T04:20:15Z",
-  "count": 64,
+  "generated": "2026-12-16T04:23:45Z",
+  "count": 66,
   "categories": {
+    "furniture": 6,
     "decoration": 6,
     "nature": 6,
     "tools": 6,
     "containers": 6,
     "architecture": 6,
     "food": 6,
-    "furniture": 5,
+    "weapons": 5,
     "props": 5,
     "characters-accessories": 5,
     "vehicles": 5,
-    "sci-fi": 4,
-    "weapons": 4
+    "sci-fi": 4
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-laser-pistol",
+      "name": "Retro Arcade Laser Pistol",
+      "category": "weapons",
+      "style": "retro arcade",
+      "description": "Eine klobige Laserpistole mit kantigem Griff, quadratischem Lauf, Energiezellen-Magazin und leuchtendem Mündungsbereich im 80er-Jahre-Arcade-Look.",
+      "tags": [
+        "laser",
+        "pistol",
+        "retro",
+        "sci-fi"
+      ],
+      "tris": 7189,
+      "dims": [
+        0.421,
+        0.049,
+        0.28
+      ],
+      "created": "2026-12-16T04:23:18Z",
+      "method": "trellis",
+      "materials": [
+        "white_plastic",
+        "neon_trim",
+        "energy_cell"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-laser-pistol/model.glb",
+        "preview": "assets/retro-arcade-laser-pistol/preview.webp",
+        "fbx": "assets/retro-arcade-laser-pistol/model.fbx",
+        "concept": "assets/retro-arcade-laser-pistol/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 846524,
+        "model.fbx": 1680508
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine blockige Laserpistole mit stark verlängertem, schmalem Griff und falscher Oberflächentextur, die nur grob an die Referenz erinnert.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-server-rack",
       "name": "Sci-Fi Server Rack",
@@ -71,6 +125,61 @@
           "teile": 4,
           "proportionen": 5,
           "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-vending-machine",
+      "name": "Retro Arcade Vending Machine",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Ein klassischer Arcade-Automat mit quadratischem Display, Münzschlitz, Ausgabefach und bunten Getränkedosen im Sichtfenster.",
+      "tags": [
+        "vending",
+        "machine",
+        "arcade",
+        "drinks"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.118,
+        0.971,
+        1.9
+      ],
+      "created": "2026-12-16T04:14:37Z",
+      "method": "trellis",
+      "materials": [
+        "metal_body",
+        "glass_window",
+        "plastic_accents"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-vending-machine/model.glb",
+        "preview": "assets/retro-arcade-vending-machine/preview.webp",
+        "fbx": "assets/retro-arcade-vending-machine/model.fbx",
+        "concept": "assets/retro-arcade-vending-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1106080,
+        "model.fbx": 1720332
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher Arcade-Automat, der aber klobiger wirkt, hinten fälschlich ein Fenster zeigt und wichtige Details wie Knopf, Münzschlitz und Nieten vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
         },
         "draft": true
       }

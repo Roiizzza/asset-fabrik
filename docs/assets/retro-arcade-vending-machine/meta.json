@@ -1,0 +1,193 @@
+{
+  "id": "retro-arcade-vending-machine",
+  "name": "Retro Arcade Vending Machine",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein klassischer Arcade-Automat mit quadratischem Display, Münzschlitz, Ausgabefach und bunten Getränkedosen im Sichtfenster.",
+  "tags": [
+    "vending",
+    "machine",
+    "arcade",
+    "drinks"
+  ],
+  "size_m": [
+    0.7,
+    0.7,
+    1.9
+  ],
+  "materials": [
+    {
+      "name": "metal_body",
+      "color": "#F5F5F5",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable white painted metal texture, subtle dents, top-down"
+    },
+    {
+      "name": "glass_window",
+      "color": "#1A2330",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "plastic_accents",
+      "color": "#CC3333",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red glossy plastic texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T04:14:37Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 6892,
+  "dims": [
+    1.118,
+    0.971,
+    1.9
+  ],
+  "poly_budget": 5200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher Arcade-Automat, der aber klobiger wirkt, hinten fälschlich ein Fenster zeigt und wichtige Details wie Knopf, Münzschlitz und Nieten vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Arcade-Automat, der aber klobiger wirkt, hinten fälschlich ein Fenster zeigt und wichtige Details wie Knopf, Münzschlitz und Nieten vermissen lässt.",
+      "geometry_problems": [
+        "Rückseite: Großes Fenster mit rotem Rahmen entfernen und durch geschlossene weiße Wand ersetzen, da Referenz hinten keine Öffnung hat.",
+        "Vorderseite: Silbernen runden Knopf als Erhebung auf dem roten Bedienfeld hinzufügen (ca. 0.05 m Durchmesser).",
+        "Unterteil: Schmalen vertikalen Münzschlitz als Aussparung im weißen Bereich unter dem Bedienfeld hinzufügen.",
+        "Seitenwand: Rote dreieckige Geometrie entfernen, da in Referenz nicht vorhanden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell zeigt einen geschwungenen Arcade-Automaten mit bedruckten Oberflächen statt des rechteckigen weißen Vending-Automaten mit Sichtfenster aus der Referenz.",
+      "geometry_problems": [
+        "Hauptkorpus: Von geschwungener Form in rechteckigen Turm ändern, Breite 0.7 m, Tiefe 0.7 m, Höhe 1.9 m, leichte Verjüngung nach oben.",
+        "Glasfenster: Großes rechteckiges Sichtfenster im oberen Vorderteil mit schwarzem Rahmen einfügen, aktuell als bedruckte Fläche dargestellt.",
+        "Bedienfeld: Roter Quader unter dem Fenster als separates Teil hinzufügen, aktuell nicht als eigenes Teil erkennbar.",
+        "Rückseite: Von schwarzer Fläche zu detaillierter Rückwand mit weißen und roten Akzenten umarbeiten, aktuell leer und falsch gefärbt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler Arcade-Automat mit seitlichen Grafiken und abgeschrägter Oberseite statt eines weißen Getränkeautomaten.",
+      "geometry_problems": [
+        "Hauptkorpus: In einen weißen Quader umbauen, Oberseite flach gestalten, seitliche Grafiken entfernen, Maße auf ca. 0.7 x 0.7 x 1.9 m anpassen.",
+        "Glasfenster: Großes Rechteck mit schwarzem Rahmen im oberen Vorderteil hinzufügen, Innenraum blau beleuchtet mit Getränkedosen-Zylindern.",
+        "Bedienfeld: Rotes Bedienfeld unter dem Fenster einfügen, Ausgabeschlitz und Münzschlitz entsprechend der Referenz platzieren.",
+        "Sockel: Roten Streifen am unteren Rand des Korpus hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmales Arcade-Cabinet mit überstehendem oberen Teil und bunten Oberflächenmustern statt eines kompakten rechteckigen Getränkeautomaten mit großem Sichtfenster.",
+      "geometry_problems": [
+        "Hauptkorpus: Die aktuelle Form mit überstehendem oberen Teil (Marquee) in einen einfachen rechteckigen weißen Turm umformen, Breite ca. 0.7 m, Tiefe ca. 0.7 m, Höhe ca. 1.9 m.",
+        "Seitenwand: Die sichtbare rechte Seite ist nur eine dünne Platte; als massiven Quader mit ca. 0.7 m Tiefe ausbilden.",
+        "Glasfenster: Das kleine zentrale Display durch ein großes rechteckiges Sichtfenster im oberen Vorderteil ersetzen, das sich über fast die gesamte Breite erstreckt.",
+        "Sockel: Einen durchgehenden roten Streifen als Sockel am unteren Rand des weißen Korpus hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein schwarzer Arcade-Automat mit Joystick und Side-Art statt eines weißen Getränkeverkaufsautomaten.",
+      "geometry_problems": [
+        "Hauptkorpus: Geometrie von schwarzem Arcade-Gehäuse zu weißem rechteckigen Verkaufsautomaten-Korpus ändern, Maße ca. 0.7x0.7x1.9 m.",
+        "Glasfenster: Großes rechteckiges Glasfenster im oberen Vorderteil mit schwarzem Rahmen hinzufügen.",
+        "Bedienfeld: Rotes Bedienfeld mit dunklem Ausgabeschlitz unter dem Fenster hinzufügen, statt Steuerungspult mit Joystick.",
+        "Sockel: Roter Streifen am unteren Rand des Korpus hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1106080,
+    "model.fbx": 1720332
+  }
+}

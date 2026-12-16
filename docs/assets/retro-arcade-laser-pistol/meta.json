@@ -1,0 +1,148 @@
+{
+  "id": "retro-arcade-laser-pistol",
+  "name": "Retro Arcade Laser Pistol",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Eine klobige Laserpistole mit kantigem Griff, quadratischem Lauf, Energiezellen-Magazin und leuchtendem Mündungsbereich im 80er-Jahre-Arcade-Look.",
+  "tags": [
+    "laser",
+    "pistol",
+    "retro",
+    "sci-fi"
+  ],
+  "size_m": [
+    0.18,
+    0.06,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#F0F0F0",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable smooth white abs plastic texture, subtle injection marks, top-down"
+    },
+    {
+      "name": "neon_trim",
+      "color": "#FF40FF",
+      "roughness": 0.1,
+      "metallic": 0.5
+    },
+    {
+      "name": "energy_cell",
+      "color": "#40E0FF",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T04:23:18Z",
+  "method": "trellis",
+  "tris": 7189,
+  "verts": 5158,
+  "dims": [
+    0.421,
+    0.049,
+    0.28
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine blockige Laserpistole mit stark verlängertem, schmalem Griff und falscher Oberflächentextur, die nur grob an die Referenz erinnert.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell sieht aus wie eine realistische graue Maschinenpistole statt der weißen Retro-Arcade-Laserpistole mit magenta und cyan Akzenten.",
+      "geometry_problems": [
+        "Gesamte Geometrie: Baue das Modell komplett neu als blockige Retro-Laserpistole mit ca. 0.18 m Breite, 0.06 m Tiefe und 0.28 m Höhe statt als realistische Pistole.",
+        "Lauf: Ersetze den Lauf durch einen quadratischen Quader mit ca. 0.04 m Kantenlänge und zylindrischer Bohrung, positioniert vorne links.",
+        "Griff: Forme den Griff als geprismten Quader, schräg nach hinten unten geneigt, statt als realistische Pistolengriffschale.",
+        "Neon-Leisten: Füge dünne magenta Quader (ca. 0.005 m dick) an Lauf-Oberkante, Schlitten-Oberkante und Laufrand hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine blockige Laserpistole mit stark verlängertem, schmalem Griff und falscher Oberflächentextur, die nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Griff: Um ca. 0.05 m verkürzen und um ca. 0.02 m verbreitern; Neigung nach hinten unten stärker ausarbeiten.",
+        "Griff-Einsatz: Vertikale cyan-Platte (ca. 0.02 m breit, 0.10 m hoch) im Griffbereich hinzufügen.",
+        "Lauf: Mündung auf quadratische Öffnung mit zylindrischer Bohrung (ca. 0.04 m Durchmesser) umarbeiten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine detaillierte cyan-graue Sci-Fi-Pistole mit vielen Rundungen und Löchern statt der blockigen weißen Retro-Arcade-Laserpistole mit magenta Akzenten.",
+      "geometry_problems": [
+        "Lauf: Ersetze den aktuellen Lauf durch einen weißen Quader mit zylindrischer Bohrung an der Vorderseite, ca. 0.06m breit, 0.04m tief und 0.1m lang.",
+        "Griff: Ersetze den aktuellen Griff durch einen geprismten weißen Quader, schräg nach hinten unten geneigt, ca. 0.08m breit und 0.12m hoch.",
+        "Rahmen: Färbe den zentralen Rahmen weiß statt cyan und forme ihn als blockigen Quader ohne Rundungen, ca. 0.1m breit und 0.15m hoch.",
+        "Neon-Leisten: Füge dünne magenta Quader auf Lauf-Oberkante, Schlitten-Oberkante und Laufrand hinzu, ca. 0.005m dick."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 846524,
+    "model.fbx": 1680508
+  }
+}
