@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T21:03:36Z",
-  "count": 180,
+  "generated": "2026-12-16T21:14:42Z",
+  "count": 182,
   "categories": {
     "tools": 18,
     "architecture": 17,
     "props": 17,
     "containers": 17,
-    "decoration": 15,
+    "decoration": 16,
     "vehicles": 15,
+    "weapons": 14,
     "food": 14,
     "nature": 14,
     "furniture": 14,
     "characters-accessories": 14,
-    "weapons": 13,
     "sci-fi": 12
   },
   "license": {
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "ornate-fantasy-greatsword",
+      "name": "Ornate Fantasy Greatsword",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein imposantes Zweihänder-Schwert mit breiter Klinge, Parierhaken (Ricasso), verziertem Parierstab und birnenförmigem Knauf. Die Hand-painted-Textur betont abgenutzten Stahl, dunkles Leder am Griff und messingfarbene Verzierungen.",
+      "tags": [
+        "greatsword",
+        "zweihander",
+        "fantasy",
+        "hand-painted",
+        "weapon"
+      ],
+      "tris": 2105,
+      "dims": [
+        0.483,
+        0.227,
+        1.55
+      ],
+      "created": "2026-12-16T21:07:14Z",
+      "method": "trellis",
+      "materials": [
+        "steel",
+        "leather_grip",
+        "brass_trim"
+      ],
+      "files": {
+        "glb": "assets/ornate-fantasy-greatsword/model.glb",
+        "preview": "assets/ornate-fantasy-greatsword/preview.webp",
+        "fbx": "assets/ornate-fantasy-greatsword/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 302564,
+        "model.fbx": 1031996
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein niedrigpolydes Schwert mit einfacher Klinge, Parierstab und Knauf, das die Grundform eines Fantasy-Zweihänders andeutet, aber ohne breite Klinge, ausgeprägte Ornamentik oder Oberflächentexturen wi",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-club-sandwich",
       "name": "Cartoon Chunky Club Sandwich",
@@ -72,6 +127,64 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "floor-standing-iron-candelabra",
+      "name": "Floor Standing Iron Candelabra",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein dreifüßiger, schmiedeeiserner Leuchter mit zentralem Schaft, drei geschwungenen Armen, Tropfschalen und Kerzenhaltern. Ein Zierknauf krönt den Schaft. Dunkles, handbemaltes Eisen mit Messingakzenten an den Gelenken und Wachstropfen an den Kerzen.",
+      "tags": [
+        "candelabra",
+        "candle-stand",
+        "iron",
+        "lighting",
+        "decoration",
+        "medieval"
+      ],
+      "tris": 9780,
+      "dims": [
+        0.628,
+        0.633,
+        1.1
+      ],
+      "created": "2026-12-16T21:02:17Z",
+      "method": "trellis",
+      "materials": [
+        "dark_iron",
+        "brass_accents",
+        "wax"
+      ],
+      "files": {
+        "glb": "assets/floor-standing-iron-candelabra/model.glb",
+        "preview": "assets/floor-standing-iron-candelabra/preview.webp",
+        "fbx": "assets/floor-standing-iron-candelabra/model.fbx",
+        "concept": "assets/floor-standing-iron-candelabra/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156472,
+        "model.fbx": 2244524
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein graues, untexturiertes Low-Poly-Candelabra mit gedrehtem Schaft und drei Armen, das die Grundsilhouette erfasst, aber Materialien, Farben und Feinheiten wie Wachstropfen vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

@@ -1,0 +1,197 @@
+{
+  "id": "floor-standing-iron-candelabra",
+  "name": "Floor Standing Iron Candelabra",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein dreifüßiger, schmiedeeiserner Leuchter mit zentralem Schaft, drei geschwungenen Armen, Tropfschalen und Kerzenhaltern. Ein Zierknauf krönt den Schaft. Dunkles, handbemaltes Eisen mit Messingakzenten an den Gelenken und Wachstropfen an den Kerzen.",
+  "tags": [
+    "candelabra",
+    "candle-stand",
+    "iron",
+    "lighting",
+    "decoration",
+    "medieval"
+  ],
+  "size_m": [
+    0.45,
+    0.45,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#3d352f",
+      "roughness": 0.65,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, hammered finish, subtle rust in crevices, stylized fantasy, top-down"
+    },
+    {
+      "name": "brass_accents",
+      "color": "#7a6a4a",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm gold, clean edges, fantasy stylized, top-down"
+    },
+    {
+      "name": "wax",
+      "color": "#f5f0e6",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted beeswax texture, dripped melted look, off-white yellow, matte, stylized, top-down"
+    }
+  ],
+  "created": "2026-12-16T21:02:17Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9780,
+  "verts": 9900,
+  "dims": [
+    0.628,
+    0.633,
+    1.1
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein graues, untexturiertes Low-Poly-Candelabra mit gedrehtem Schaft und drei Armen, das die Grundsilhouette erfasst, aber Materialien, Farben und Feinheiten wie Wachstropfen vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler dreifüßiger Leuchter mit drei Kerzen, der grob an die Referenz erinnert, aber Wachstropfen, Flammen, Messingakzente und feine Oberflächendetails vermissen lässt.",
+      "geometry_problems": [
+        "Wachstropfen an den drei Kerzen hinzufügen: Kegel/Spheren laufend nach unten, ca. 0.02 m groß.",
+        "Flammen oben auf den drei Kerzen hinzufügen: Tröpfchen/Kegel, ca. 0.05 m hoch.",
+        "Zierknauf am oberen Ende des Schafts hinzufügen: Kugel, ca. 0.04 m Durchmesser.",
+        "Seitliche Arme direkt am Schaft befestigen statt an einer schwebenden Mittelkugel."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein mehrarmiger Kerzenleuchter mit rundem Fuß und gedrehtem Schaft, der nicht dem dreifüßigen Referenzdesign entspricht.",
+      "geometry_problems": [
+        "Basis: Runde Standplatte durch drei gebogene Beine mit Tatzenfüßen (Sphären) ersetzen, sternförmig angeordnet, Außenmaß ca. 0.45 m.",
+        "Arme: Mehrere kleine Arme auf drei geschwungene Arme reduzieren (ein zentraler vertikaler Arm, zwei seitliche nach oben geschwungene Arme).",
+        "Kerzen: Anzahl der Kerzen auf drei reduzieren, mit flachen Tropfschalen an den Armen verbinden.",
+        "Wachs/Flamme: Wachstropfen (Kegel/Sphären) an den Kerzen und Kerzenflammen (Tröpfchen/Kegel) oben hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein brauner, mehrarmiger Kandelaber mit vielen Kerzen, der nicht dem dreifüßigen, dreiarmen Referenz-Leuchter mit Tatzenfüßen und tropfendem Wachs entspricht.",
+      "geometry_problems": [
+        "Arme: Reduziere die Anzahl der Arme von etwa fünf auf drei (einer zentral vertikal, zwei seitlich nach oben geschwungen) und entferne die zusätzlichen Kerzenhalter.",
+        "Basis: Füge den drei gebogenen Basisbeinen Tatzenfüße (Sphären) am unteren Ende hinzu und forme den Fuß sternförmig.",
+        "Schaft: Modelliere den zentralen Schaft als gedrehten Zylinder mit Ringen oben und unten, statt des aktuellen kurzen, glatten Schafts.",
+        "Kerzen/Wachs: Reduziere auf drei Kerzen in flachen Schalen und füge tropfendes Wachs (Kegel/Sphären) an den Kerzen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein mehrarmiger Kronleuchter mit vielen Kerzen statt eines dreifüßigen, dreiarmen Schmiedeeisen-Leuchters.",
+      "geometry_problems": [
+        "Arme: Reduziere die vielen Kreisarme auf 3 geschwungene Außenarme, die nach oben gebogen sind, und positioniere sie symmetrisch um den Schaft.",
+        "Basis/Füße: Ersetze die spitzen Beine durch 3 gebogene Beine mit kugelförmigen Tatzenfüßen (Sphären) am unteren Ende.",
+        "Schaft: Modelliere den Schaft gedreht/gedrillt mit Ringen oben und unten statt glatt mit Kugeln.",
+        "Kerzen/Wachs: Reduziere auf 3 Kerzen und füge tropfendes Wachs (Kegel/Sphären) sowie Kerzenflammen (Tröpfchen) oben hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein graues, untexturiertes Low-Poly-Candelabra mit gedrehtem Schaft und drei Armen, das die Grundsilhouette erfasst, aber Materialien, Farben und Feinheiten wie Wachstropfen vermissen lässt.",
+      "geometry_problems": [
+        "Basisbeine: Die drei Beine sind zu filigran und verzweigt statt als klare gebogene Zylinder mit Tatzenfüßen; sie sollen kräftiger und mit kugelförmigen Füßen (ca. 0.05 m Durchmesser) neu geformt werden.",
+        "Seitenarme: Die drei Arme sind zu steil und kurz; sie sollen weiter nach außen geschwungen werden (ca. 0.15 m mehr Ausladung) und sanfter verlaufen.",
+        "Kerzen: Die Kerzen sind zu kurz und klobig; sie sollen schlanker und höher sein (ca. 0.2 m Höhe, 0.04 m Durchmesser).",
+        "Zentraler Schaft: Der Schaft ist zu dünn und der obere Zierknauf zu groß; der Schaft soll kräftiger (ca. 0.08 m Durchmesser) und der Knauf proportioniert kleiner sein."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1156472,
+    "model.fbx": 2244524
+  }
+}

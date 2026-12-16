@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T21:03:36Z",
-  "pending": 28,
-  "failed": 102,
-  "today": 150,
+  "updated": "2026-12-16T21:14:42Z",
+  "pending": 24,
+  "failed": 104,
+  "today": 152,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 150,
-    "trixie": 150,
-    "vera": 679,
-    "ida": 28
+    "flo": 152,
+    "trixie": 152,
+    "vera": 687,
+    "ida": 24
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 41,
-      "pending": 7
+      "assets": 43,
+      "pending": 3
     },
     {
       "slot": "B",
@@ -30,14 +30,28 @@
       "pending": 4
     }
   ],
-  "total": 180,
+  "total": 182,
   "recent": [
+    {
+      "id": "ornate-fantasy-greatsword",
+      "name": "Ornate Fantasy Greatsword",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T21:07:14Z"
+    },
     {
       "id": "cartoon-chunky-club-sandwich",
       "name": "Cartoon Chunky Club Sandwich",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T21:03:05Z"
+    },
+    {
+      "id": "floor-standing-iron-candelabra",
+      "name": "Floor Standing Iron Candelabra",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T21:02:17Z"
     },
     {
       "id": "low-poly-stylized-palm-tree",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T20:18:45Z"
-    },
-    {
-      "id": "medieval-twybill",
-      "name": "Medieval Twybill",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T20:17:35Z"
-    },
-    {
-      "id": "medieval-pillory-stocks",
-      "name": "Medieval Pillory Stocks",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T19:51:37Z"
     }
   ]
 }
