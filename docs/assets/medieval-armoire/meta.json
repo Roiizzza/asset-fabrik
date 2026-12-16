@@ -1,0 +1,188 @@
+{
+  "id": "medieval-armoire",
+  "name": "Medieval Armoire",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Ein massiver, hölzerner Kleiderschrank mit zwei Flügeltüren, Eisenbeschlägen, Schnitzleisten und Füßen. Klassisches Mittelalter-Möbelstück.",
+  "tags": [
+    "wardrobe",
+    "storage",
+    "medieval",
+    "wood",
+    "iron"
+  ],
+  "size_m": [
+    1.2,
+    0.55,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#2b2b2b",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain texture, medieval planks, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#222222",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable rough wrought iron texture, dark hammered metal, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:23:23Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7811,
+  "dims": [
+    1.206,
+    0.599,
+    2.0
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler Holzschrank mit zwei Türen und Kugelfüßen, der grob an eine Armoire erinnert, aber fehlende Beschläge, Griffe und das ornamentale Kranzgesims sowie falsch geformte Türen mit Bögen machen i",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hellgrauer, untexturierter Schrank ohne erkennbare mittelalterliche Details wie Eisenbänder, Griffe oder profiliertes Kranzgesims.",
+      "geometry_problems": [
+        "Kranzgesims: Profiliertes, ornamentales Kranzgesims nach Referenz umformen, Höhe ca. 0.15 m, statt flachem Bogen.",
+        "Füße: Zwei vordere Kugelfüße mit Durchmesser ca. 0.08 m hinzufügen, statt kleiner konischer Füße.",
+        "Scharniere: Vier Bandscharniere (je zwei pro Türflügel) an den Türseiten anbringen, Größe ca. 0.15 x 0.04 m.",
+        "Verschluss: Ringgriff links und Falle rechts an der Türmitte anbringen, Durchmesser ca. 0.06 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher, aber stark vereinfachter dunkler Schrank ohne charakteristische mittelalterliche Details wie profiliertes Kranzgesims, Kugelfüße oder Eisenbeschläge.",
+      "geometry_problems": [
+        "Kranzgesims: Der obere Abschluss ist ein flacher Deckel ohne profilierte Kante und ornamentales Fries; muss als profilierter Block mit Fries unter dem Kranz ausgeführt werden, der den Korpus um ca. 0.1 m überragt.",
+        "Füße: Die vorderen Füße sind klobige Blöcke statt zwei Kugelfüße; müssen als Kugeln mit ca. 0.08 m Durchmesser an der Vorderseite ersetzt werden.",
+        "Türen: Die Türen wirken wie vertikale Gitter oder Streben statt massiver Paneeltüren; müssen als zwei geschlossene vertikale Holzpaneele mit schmalem Spalt in der Mitte neu modelliert werden.",
+        "Rückseite: Die Rückseite ist ein leerer schwarzer Quader ohne Sockel, Abschluss oder Scharniere; muss zumindest die Konturen von Sockel und oberen Abschluss zeigen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein hellbeiger Kachelofen mit Ofenrohr statt eines dunklen mittelalterlichen Kleiderschranks mit zwei Flügeltüren.",
+      "geometry_problems": [
+        "Korpus: Das Modell stellt einen Ofen dar, nicht einen Schrank; komplett als hoher Quader mit zwei Flügeltüren neu modellieren, Breite ca. 1.2 m, Tiefe 0.55 m, Hoehe 2.0 m.",
+        "Kranzgesims: Oben fehlt das profilierte Kranzgesims; flachen Deckel durch profilierten Holzabschluss ersetzen, Hoehe ca. 0.1 m.",
+        "Fuesse: Vorne fehlen die zwei Kugelfuesse; kleine runde Holzfuesse an der Vorderunterkante hinzufügen, Durchmesser ca. 0.1 m.",
+        "Tueren: Fehlende zwei vertikale Paneeltueren; Ofentuer durch zwei geschlossene Holzfluegeltueren ersetzen, die den Korpus bedecken."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Holzschrank mit zwei Türen, aber der Kopf ist geschwungen statt profiliert und die Füße sind Blöcke statt Kugeln.",
+      "geometry_problems": [
+        "Kranzgesims: Den welligen, geschwungenen oberen Abschluss entfernen und durch ein flaches, profiliertes Kranzgesims mit ornamentalem Fries (Höhe ca. 0.1 m) ersetzen.",
+        "Türen: Die spitzbogigen Tür-Oberkanten entfernen und die Türen als gerade vertikale Paneeltüren ausführen.",
+        "Füße: Die rechteckigen Fuß-Blöcke entfernen und vorne zwei Kugelfüße (Durchmesser ca. 0.1 m) ansetzen.",
+        "Griff: Den linken Knopf durch einen Ringgriff (Durchmesser ca. 0.05 m) und den rechten Knopf durch eine Falle/Drücker ersetzen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Holzschrank mit zwei Türen und Kugelfüßen, der grob an eine Armoire erinnert, aber fehlende Beschläge, Griffe und das ornamentale Kranzgesims sowie falsch geformte Türen mit Bögen machen i",
+      "geometry_problems": [
+        "Türen: Oberen Bogen entfernen und durch flache rechteckige Paneele ersetzen, um der Referenz zu entsprechen (je ca. 1.0 m hoch, 0.55 m breit).",
+        "Kranzgesims: Ornamentales Fries und profilierte Kante unter dem oberen Rand hinzufügen (Höhe ca. 0.15 m, über die volle Breite von 1.2 m).",
+        "Scharniere: Vier Bandscharniere seitlich anbringen, je zwei pro Türseite (oben und unten), Position ca. 0.2 m von oberen/unten Kanten, Tiefe ca. 0.05 m.",
+        "Verschluss: Ringgriff auf der linken Tür in Griffhöhe (ca. 1.0 m) und Falle auf der rechten Tür hinzufügen, Durchmesser ca. 0.08 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1094884,
+    "model.fbx": 1669724
+  }
+}

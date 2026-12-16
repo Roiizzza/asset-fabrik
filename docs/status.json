@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-16T05:23:51Z",
-  "pending": 15,
-  "failed": 37,
-  "today": 49,
+  "updated": "2026-12-16T05:26:39Z",
+  "pending": 18,
+  "failed": 38,
+  "today": 51,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 49,
-    "trixie": 49,
-    "vera": 213,
-    "ida": 15
+    "flo": 51,
+    "trixie": 51,
+    "vera": 223,
+    "ida": 18
   },
-  "total": 79,
+  "total": 81,
   "recent": [
+    {
+      "id": "medieval-armoire",
+      "name": "Medieval Armoire",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:23:23Z"
+    },
     {
       "id": "low-poly-stylized-meteorite",
       "name": "Low-Poly Stylized Meteorite",
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T05:22:02Z"
+    },
+    {
+      "id": "cartoon-chunky-bench-vise",
+      "name": "Cartoon Chunky Bench Vise",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:20:27Z"
     },
     {
       "id": "cartoon-chunky-notice-board",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T04:42:11Z"
-    },
-    {
-      "id": "hand-painted-fantasy-alchemist-distillery",
-      "name": "Hand-Painted Fantasy Alchemist Distillery",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T04:37:02Z"
-    },
-    {
-      "id": "low-poly-stylized-comm-relay",
-      "name": "Low-Poly Stylized Comm Relay",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T04:36:49Z"
     }
   ]
 }

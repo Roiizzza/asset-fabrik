@@ -1,0 +1,195 @@
+{
+  "id": "cartoon-chunky-bench-vise",
+  "name": "Cartoon Chunky Bench Vise",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Parallelschraubstock mit dicken Backen, großem Holzgriff, sichtbarem Gewindetrieb und Amboss-Horn. Robustes Cartoon-Werkzeug.",
+  "tags": [
+    "vise",
+    "workbench",
+    "tool",
+    "metalworking",
+    "cartoon"
+  ],
+  "size_m": [
+    0.35,
+    0.18,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#7f878e",
+      "roughness": 0.6,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable cast iron texture, rough porous dark grey, top-down"
+    },
+    {
+      "name": "steel_bright",
+      "color": "#aab2b8",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches, top-down"
+    },
+    {
+      "name": "wood_handle",
+      "color": "#c9a87f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth tool handle wood texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:20:27Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11183,
+  "dims": [
+    0.175,
+    0.259,
+    0.15
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine stark vereinfachte, graue Bankschraube ohne Griffe und Montagelöcher, die nur grob an die Referenz erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine stark vereinfachte, graue Bankschraube ohne Griffe und Montagelöcher, die nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "oberer_griff: Fehlenden langen Holz-Zylinder schräg oben rechts über Metallarm hinzufügen, ca. 0,15 m lang.",
+        "seitenkurbel: Fehlenden kurzen Holz-Zylinder mit Metallmutter mittig rechts am Körper hinzufügen.",
+        "sockel: Zwei runde Montagelöcher (Bohrungen) vorn im Sockel ergänzen, wie in der Referenz als schwarze Kreise sichtbar.",
+        "gewindespindel: Glatte Spindel zu sichtbarer zylindrischer Spirale/Gewinde umarbeiten, damit der Gewindetrieb erkennbar ist."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine zylindrische, graue Vorrichtung auf rundem Sockel, die keinerlei Ähnlichkeit mit einer klotzigen Bankschraube hat.",
+      "geometry_problems": [
+        "Sockel: Rund statt flacher, breiter Quader mit zwei Bohrungen vorn; auf rechteckige Basis ca. 0.35 x 0.18 m ändern.",
+        "Feste Backe: Fehlt komplett vorn links; als hohen senkrechten Quader hinzufügen.",
+        "Bewegliche Backe: Fehlt rechts; als Quader neben der Spindel hinzufügen.",
+        "Oberer Griff: Fehlt schräg oben rechts; langen Holz-Zylinder über Metallarm hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Eine beige zylindrische Walze auf rundem Sockel, keine erkennbare Bankschraube.",
+      "geometry_problems": [
+        "Gesamte Form ummodellieren: Von zylindrischer Walze auf rundem Sockel zu massivem klotzigen Bankschrauben-Körper mit Sockel, Rahmen und Backen (Breite ca. 0.35 m, Höhe ca. 0.15 m).",
+        "Feste und bewegliche Backe als senkrechte Quader links und rechts des Rahmens hinzufügen, ca. 0.08 m breit und 0.12 m hoch.",
+        "Gewindespindel als zylindrische Spirale mittig zwischen den Backen einfügen, Durchmesser ca. 0.03 m.",
+        "Zwei runde Montagelöcher in die Vorderseite des Sockels bohren, Durchmesser ca. 0.02 m, Tiefe ca. 0.01 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein graues, zylindrisches Geschütz-ähnliches Objekt auf Sockel, kein Schraubstock mit Backen und Griff.",
+      "geometry_problems": [
+        "Gesamtform: Ersetze die zylindrische Trommel durch einen Schraubstock mit zwei senkrechten Backen und zentraler Spindel, Breite ca. 0.35 m, Höhe ca. 0.15 m.",
+        "Oberer Griff: Füge einen langen schrägen Holz-Zylinder oben rechts hinzu, Länge ca. 0.12 m, verbunden mit einem Metallarm.",
+        "Seitenkurbel: Füge einen kurzen Holz-Zylinder mit Metallmutter mittig rechts hinzu, Durchmesser ca. 0.04 m.",
+        "Montagelöcher: Bohre zwei runde Löcher vorn in den Sockel, Durchmesser ca. 0.02 m, Tiefe ca. 0.01 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell sieht aus wie eine Kanone mit zylindrischem Lauf und seitlichen Holzgriffen, nicht wie eine Bankschraube mit Backen und Spindel.",
+      "geometry_problems": [
+        "Hauptkörper: Ersetze den zylindrischen Kanonen-Lauf durch einen massiven Quader-Rahmen mit flachem Sockel und zwei senkrechten Backen (fest links, beweglich rechts).",
+        "Gewindespindel: Füge eine zylindrische Gewindespindel mittig zwischen den Backen hinzu.",
+        "Griff: Ersetze die seitlichen Holzgriffe durch einen langen schrägen Holzgriff über Metallarm oben rechts und eine kurze Seitenkurbel mittig rechts.",
+        "Sockel: Ersetze den runden Sockel durch einen flachen Quader mit zwei runden Befestigungslöchern vorn."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1101156,
+    "model.fbx": 1715068
+  }
+}

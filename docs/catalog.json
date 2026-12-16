@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T05:23:51Z",
-  "count": 79,
+  "generated": "2026-12-16T05:26:39Z",
+  "count": 81,
   "categories": {
+    "furniture": 8,
     "nature": 8,
+    "tools": 8,
     "architecture": 8,
     "props": 7,
-    "furniture": 7,
     "containers": 7,
     "food": 7,
-    "tools": 7,
     "sci-fi": 6,
     "vehicles": 6,
     "decoration": 6,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-armoire",
+      "name": "Medieval Armoire",
+      "category": "furniture",
+      "style": "medieval",
+      "description": "Ein massiver, hölzerner Kleiderschrank mit zwei Flügeltüren, Eisenbeschlägen, Schnitzleisten und Füßen. Klassisches Mittelalter-Möbelstück.",
+      "tags": [
+        "wardrobe",
+        "storage",
+        "medieval",
+        "wood",
+        "iron"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.206,
+        0.599,
+        2.0
+      ],
+      "created": "2026-12-16T05:23:23Z",
+      "method": "trellis",
+      "materials": [
+        "dark_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-armoire/model.glb",
+        "preview": "assets/medieval-armoire/preview.webp",
+        "fbx": "assets/medieval-armoire/model.fbx",
+        "concept": "assets/medieval-armoire/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1094884,
+        "model.fbx": 1669724
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler Holzschrank mit zwei Türen und Kugelfüßen, der grob an eine Armoire erinnert, aber fehlende Beschläge, Griffe und das ornamentale Kranzgesims sowie falsch geformte Türen mit Bögen machen i",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-meteorite",
       "name": "Low-Poly Stylized Meteorite",
@@ -72,6 +127,62 @@
           "details": 3
         },
         "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-bench-vise",
+      "name": "Cartoon Chunky Bench Vise",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "description": "Ein massiver Parallelschraubstock mit dicken Backen, großem Holzgriff, sichtbarem Gewindetrieb und Amboss-Horn. Robustes Cartoon-Werkzeug.",
+      "tags": [
+        "vise",
+        "workbench",
+        "tool",
+        "metalworking",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.175,
+        0.259,
+        0.15
+      ],
+      "created": "2026-12-16T05:20:27Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "steel_bright",
+        "wood_handle"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-bench-vise/model.glb",
+        "preview": "assets/cartoon-chunky-bench-vise/preview.webp",
+        "fbx": "assets/cartoon-chunky-bench-vise/model.fbx",
+        "concept": "assets/cartoon-chunky-bench-vise/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1101156,
+        "model.fbx": 1715068
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine stark vereinfachte, graue Bankschraube ohne Griffe und Montagelöcher, die nur grob an die Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
