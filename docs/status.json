@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-16T14:27:05Z",
-  "pending": 11,
+  "updated": "2026-12-16T14:34:43Z",
+  "pending": 13,
   "failed": 71,
-  "today": 104,
+  "today": 106,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 104,
-    "trixie": 104,
-    "vera": 464,
-    "ida": 11
+    "flo": 106,
+    "trixie": 106,
+    "vera": 469,
+    "ida": 13
   },
-  "total": 134,
+  "total": 136,
   "recent": [
+    {
+      "id": "low-poly-stylized-armchair",
+      "name": "Low-Poly Stylized Armchair",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T14:34:17Z"
+    },
     {
       "id": "cartoon-chunky-potion-belt",
       "name": "Cartoon Chunky Potion Belt",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:26:43Z"
+    },
+    {
+      "id": "fantasy-gazebo",
+      "name": "Fantasy Gazebo",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T14:05:59Z"
     },
     {
       "id": "post-apocalyptic-scrap-buggy",
@@ -57,20 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T10:43:30Z"
-    },
-    {
-      "id": "cute-pastel-brass-telescope",
-      "name": "Cute Pastel Brass Telescope",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:51:02Z"
-    },
-    {
-      "id": "medieval-trestle-table",
-      "name": "Medieval Trestle Table",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:49:45Z"
     }
   ]
 }

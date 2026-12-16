@@ -1,0 +1,129 @@
+{
+  "id": "fantasy-gazebo",
+  "name": "Fantasy Gazebo",
+  "category": "architecture",
+  "style": "hand-painted fantasy",
+  "description": "Ein sechseckiger Gartenpavillon mit Kuppeldach, gedrehten Säulen, geschwungenem Geländer und aufgesetzter Wetterfahne, märchenhaft bemalt.",
+  "tags": [
+    "gazebo",
+    "pavilion",
+    "garden",
+    "fantasy",
+    "structure"
+  ],
+  "size_m": [
+    3.5,
+    3.5,
+    4.5
+  ],
+  "materials": [
+    {
+      "name": "white_wash",
+      "color": "#F0EEE8",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable whitewashed plaster texture, subtle brush strokes, aged fantasy look, top-down"
+    },
+    {
+      "name": "blue_roof_tiles",
+      "color": "#3B6EA5",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable curved roof tile texture, fantasy blue ceramic, overlapping scales, top-down"
+    },
+    {
+      "name": "gold_trim",
+      "color": "#D4A030",
+      "roughness": 0.25,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T14:05:59Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12655,
+  "dims": [
+    4.505,
+    4.512,
+    4.5
+  ],
+  "poly_budget": 7500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein untexturiertes Graumodell eines sechseckigen Pavillons mit gedrehten Säulen, das die Grundform erahnen lässt, aber Farben, Wetterfahne und dekorative Details vermissen lässt.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 2
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein untexturiertes Graumodell eines sechseckigen Pavillons mit gedrehten Säulen, das die Grundform erahnen lässt, aber Farben, Wetterfahne und dekorative Details vermissen lässt.",
+      "geometry_problems": [
+        "Wetterfahne mit goldener Kugel auf der Dachspitze hinzufügen (klein, ca. 0.1 m hoch).",
+        "Vier goldene Schnörkelkonsolen unter der Traufe zwischen den Säulen hinzufügen (mittelgroß, ca. 0.15 m).",
+        "Umlaufende goldene Traufleiste unter der Dachkante hinzufügen (dünn, ca. 0.05 m hoch)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flacher Pavillon mit blauem Dach und goldenem Geländer, der Sockel, Stufen, gedrehte Säulen und Konsolen vermissen lässt.",
+      "geometry_problems": [
+        "Sockel hinzufügen: quadratischer weißer/grauer Sockel unter der Plattform, ca. 0.9 m hoch (1/5 der Gesamthöhe).",
+        "Hauptsäulen hinzufügen: 4 weiße gedrehte Säulen an den Ecken, vertikal, ca. 3 m hoch.",
+        "Stufen hinzufügen: graue Steinstufen vorne rechts, ca. 0.3 m hoch und 1 m breit.",
+        "Dach steiler machen: Pyramidendach nach oben spitz zulaufend, Firsthöhe um ca. 1 m erhöhen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1150528,
+    "model.fbx": 2115980
+  }
+}
