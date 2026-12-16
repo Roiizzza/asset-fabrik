@@ -36,5 +36,6 @@
   "trellis_prompt": "cartoon chunky explorer satchel with flap and shoulder strap",
   "build_notes": "Start with a rectangular box for the main compartment. Add a thinner box on top as the flap, overlapping the front. Create a long thin cylinder for the shoulder strap, attached with two small box buckles. Attach three smaller boxes on the front and sides as external pockets. Use a torus for each buckle clasp. Keep edges slightly beveled for a chunky feel.",
   "created": "2026-12-16T01:05:46Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

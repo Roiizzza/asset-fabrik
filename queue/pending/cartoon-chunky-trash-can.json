@@ -36,5 +36,6 @@
   "trellis_prompt": "cartoon chunky green trash can with flip lid and wheels",
   "build_notes": "Model the main body as a thick cylinder. Add a slightly larger cylinder on top for the flip lid, hinged with a small box. Create a torus around the top edge for the reinforced rim. Attach four small cylinders at the bottom as wheels. Use boxes for the lid handle and side reinforcement ribs. Ensure all pieces have exaggerated, rounded proportions.",
   "created": "2026-12-16T01:05:46Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

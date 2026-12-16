@@ -40,6 +40,6 @@
   "trellis_prompt": "sci-fi holo frame with corner emitters",
   "build_notes": "Build four corner emitter boxes at the frame corners (0.05 m each). Connect them with a thin central panel box spanning the width and height. Add four vertical cylinder struts between corners and panel. Place top and bottom rail boxes along the edges. Add a base platform box under the frame. Detail each emitter with a small cylinder for the glow source.",
   "created": "2026-12-16T00:13:24Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
