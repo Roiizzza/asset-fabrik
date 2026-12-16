@@ -42,6 +42,6 @@
   "trellis_prompt": "cute pastel low-poly robot backpack with antennas",
   "build_notes": "Main compartment is a rounded box (beveled cube). Lid is a slightly smaller box on top attached via two cylinder hinges. Two antenna cones on top lid. Front face has 4 cylinder buttons. Two shoulder straps are long flat boxes with cylinder buckles. Bottom has 4 sphere feet. Side pockets are extruded boxes. Handle on top is a torus.",
   "created": "2026-12-16T03:57:45Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

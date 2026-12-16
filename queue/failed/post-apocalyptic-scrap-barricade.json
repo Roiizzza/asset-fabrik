@@ -43,6 +43,6 @@
   "trellis_prompt": "low-poly post-apocalyptic scrap barricade with metal plates, pipes, wood plan",
   "build_notes": "Create a rectangular base from a scaled box. Add vertical metal plates as thin boxes along the front and back. Insert three horizontal pipe cylinders through the plates for reinforcement. Place wooden plank boxes between the pipes. Stack sandbag cylinders on top of the planks. Add small bolt cylinders at plate intersections. Finish with a few debris boxes scattered at the base.",
   "created": "2026-12-16T03:17:34Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
