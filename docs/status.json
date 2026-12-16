@@ -1,37 +1,44 @@
 {
-  "updated": "2026-12-16T19:03:56Z",
-  "pending": 28,
-  "failed": 96,
-  "today": 133,
+  "updated": "2026-12-16T19:15:35Z",
+  "pending": 39,
+  "failed": 97,
+  "today": 134,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 133,
-    "trixie": 133,
-    "vera": 597,
-    "ida": 28
+    "flo": 134,
+    "trixie": 134,
+    "vera": 602,
+    "ida": 39
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 35,
-      "pending": 8
+      "assets": 36,
+      "pending": 10
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 18,
-      "pending": 4
+      "pending": 8
     }
   ],
-  "total": 163,
+  "total": 164,
   "recent": [
+    {
+      "id": "blacksmith-double-bellows",
+      "name": "Blacksmith Double Bellows",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:02:03Z"
+    },
     {
       "id": "hex-wall-sconce",
       "name": "Hex Wall Sconce",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T17:19:11Z"
-    },
-    {
-      "id": "medieval-woodworking-plane",
-      "name": "Medieval Woodworking Plane",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T17:19:02Z"
     }
   ]
 }

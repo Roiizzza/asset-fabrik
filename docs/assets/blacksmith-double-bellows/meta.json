@@ -1,0 +1,196 @@
+{
+  "id": "blacksmith-double-bellows",
+  "name": "Blacksmith Double Bellows",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassischer Doppellbalg aus Holzrahmen und Lederbalg mit Eisendüse und Handgriff. Die handbemalte Textur zeigt Rußspuren, Lederfalten und gehämmertes Metall an Düse und Beschlägen.",
+  "tags": [
+    "forge",
+    "air",
+    "leather",
+    "wood",
+    "blacksmithing"
+  ],
+  "size_m": [
+    0.45,
+    0.3,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "pine_wood",
+      "color": "#C19A6B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted pine wood texture, light warm tone, visible knots, rough brush strokes, top-down view"
+    },
+    {
+      "name": "cured_leather",
+      "color": "#8D5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted thick leather texture, folded bellows shape, dark brown, soot stains, visible stitching, top-down view"
+    },
+    {
+      "name": "forge_iron",
+      "color": "#6E7676",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted blackened steel texture, soot covered, hammer marks, slightly reflective, top-down view"
+    }
+  ],
+  "created": "2026-12-16T19:02:03Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7437,
+  "dims": [
+    0.365,
+    0.232,
+    0.5
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler Holztisch mit einem zentralen Lederbalg und Metalldüse, der jedoch den zweiten Seitenbalg, Nieten, Riemen und Kohledetails der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Holztisch mit einem zentralen Lederbalg und Metalldüse, der jedoch den zweiten Seitenbalg, Nieten, Riemen und Kohledetails der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Füge einen ledernen linken Blasebalg am linken Gestell hinzu, seitlich aufgehängt mit Riemen, wie in der Referenz.",
+        "Füge einen großen ledernen rechten Blasebalg unten zwischen den Beinen hinzu, sackförmig, wie in der Referenz.",
+        "Füge kleine zylindrische Nieten an allen Holzecken und am Metallgehäuse hinzu, ca. 0.02 m Durchmesser.",
+        "Füge unregelmäßige schwarze Kohleklumpen auf der Oberplatte und dem Boden hinzu, ca. 0.03-0.05 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein lederner Rucksack oder Beutel auf kleinem Holzgestell statt eines Schmiedebalgs mit Tisch, Düse und Hebeln.",
+      "geometry_problems": [
+        "Holzrahmen: Aktuelle Beutel-Struktur entfernen und als Tisch mit 4 senkrechten Beinen (je ca. 0.3 m hoch) sowie flacher Oberplatte (ca. 0.45 x 0.3 m) neu modellieren, quadratischer Standfuss wie Referenz.",
+        "Metallgehäuse und Düse: Mittig auf der Oberplatte ein forge_iron Gehäuse (ca. 0.15 m hoch) mit senkrechter Kegelstumpf-Düse (Höhe ca. 0.15 m, Öffnung oben ca. 0.05 m) hinzufügen.",
+        "Hebel: Zwei forge_iron Hebel am Gehäuse anbringen, einen diagonal nach oben rechts (ca. 0.2 m lang) und einen waagerecht nach rechts mit Endknopf (ca. 0.25 m lang).",
+        "Blasebalgen: Linken Lederbalg als Sack links am Gestell mit Riemen befestigen, rechten Lederbalg als Sack unten zwischen den Beinen positionieren, statt aktueller großer Beutelform."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein lederner Rucksack mit zwei runden Oberteilen und Riemen, der keinerlei Ähnlichkeit mit einem Schmiedebalgestell hat.",
+      "geometry_problems": [
+        "Ersetze das gesamte Modell durch einen Holztisch mit Bodenplatte, vier senkrechten Beinen und einer dicken Oberplatte aus pine_wood, wie in der Referenz gezeigt.",
+        "Füge eine senkrechte Metalldüse (forge_iron) als Kegelstumpf mittig auf der Oberplatte hinzu.",
+        "Füge zwei forge_iron Hebel hinzu: einen diagonal nach oben rechts und einen waagerecht nach rechts mit Endknopf.",
+        "Modelliere die cured_leather Balge als seitliche Säcke zwischen den Beinen und links am Gestell hängend, nicht als zentralen Rucksack."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein dunkler lederner Beutel mit Riemen auf einer flachen Platte, ohne Holztisch, Metalldüse oder Hebel.",
+      "geometry_problems": [
+        "Holzgestell fehlt komplett: Füge eine Bodenplatte, 4 senkrechte Beine und eine dicke Oberplatte aus pine_wood hinzu, um einen quadratischen Standfuss von ca. 0.45 x 0.3 x 0.5 m zu bilden.",
+        "Metalldüse fehlt: Platziere einen forge_iron-Kegelstumpf senkrecht auf der Mitte der Oberplatte.",
+        "Hebel fehlen: Befestige zwei forge_iron-Zylinder am Metallgehäuse, einen diagonal nach oben rechts und einen waagerecht nach rechts mit Endknopf.",
+        "Lederbalg falsch positioniert: Befestige den vorhandenen cured_leather-Sack als linken Blasebalg an Riemen am Holzgestell und füge einen zweiten großen Lederbalg unten zwischen den Beinen hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine geschlossene Holzkiste mit schwarzem Metallaufsatz statt eines offenen Schmiedetischs mit vier Beinen und seitlichen Lederbalgen.",
+      "geometry_problems": [
+        "Holzgestell: Von geschlossener Kiste zu offenem Tisch-Rahmen mit vier senkrechten Beinen an den Ecken und sichtbarer Bodenplatte darunter umbauen, Standfuss quadratisch ca. 0.45x0.3m.",
+        "Linker Blasebalg: Von oberer Position am Gestell entfernen und links am Rahmen mit Riemen befestigen, sodass er seitlich herunterhaengt wie in der Referenz.",
+        "Rechter Blasebalg: Von oben auf die Kiste nehmen und stattdessen unten zwischen den Beinen positionieren, grossere Sackform.",
+        "Oberplatte: Dicke Holzplatte auf den Beinen platzieren statt geschlossener Kistenwand, Metallgehaeuse mittig darauf."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1087720,
+    "model.fbx": 1655020
+  }
+}

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T19:03:56Z",
-  "count": 163,
+  "generated": "2026-12-16T19:15:35Z",
+  "count": 164,
   "categories": {
     "containers": 16,
     "decoration": 15,
     "vehicles": 15,
     "architecture": 15,
+    "props": 14,
     "characters-accessories": 14,
     "tools": 14,
-    "props": 13,
     "furniture": 13,
     "nature": 13,
     "food": 13,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "blacksmith-double-bellows",
+      "name": "Blacksmith Double Bellows",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein klassischer Doppellbalg aus Holzrahmen und Lederbalg mit Eisendüse und Handgriff. Die handbemalte Textur zeigt Rußspuren, Lederfalten und gehämmertes Metall an Düse und Beschlägen.",
+      "tags": [
+        "forge",
+        "air",
+        "leather",
+        "wood",
+        "blacksmithing"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.365,
+        0.232,
+        0.5
+      ],
+      "created": "2026-12-16T19:02:03Z",
+      "method": "trellis",
+      "materials": [
+        "pine_wood",
+        "cured_leather",
+        "forge_iron"
+      ],
+      "files": {
+        "glb": "assets/blacksmith-double-bellows/model.glb",
+        "preview": "assets/blacksmith-double-bellows/preview.webp",
+        "fbx": "assets/blacksmith-double-bellows/model.fbx",
+        "concept": "assets/blacksmith-double-bellows/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087720,
+        "model.fbx": 1655020
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler Holztisch mit einem zentralen Lederbalg und Metalldüse, der jedoch den zweiten Seitenbalg, Nieten, Riemen und Kohledetails der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "hex-wall-sconce",
       "name": "Hex Wall Sconce",
