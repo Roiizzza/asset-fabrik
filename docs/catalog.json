@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T16:17:32Z",
-  "count": 146,
+  "generated": "2026-12-16T16:22:18Z",
+  "count": 148,
   "categories": {
     "containers": 15,
     "architecture": 14,
+    "characters-accessories": 13,
+    "vehicles": 13,
     "food": 13,
     "decoration": 12,
     "props": 12,
-    "vehicles": 12,
     "furniture": 12,
-    "characters-accessories": 12,
     "tools": 12,
     "nature": 12,
     "sci-fi": 10,
@@ -20,6 +20,117 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-rune-pendant",
+      "name": "Hand-Painted Fantasy Rune Pendant",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "A flat pendant with a central rune, bail, and decorative border, modeled from boxes and cylinders.",
+      "tags": [
+        "fantasy",
+        "accessory",
+        "pendant",
+        "rune"
+      ],
+      "tris": 5302,
+      "dims": [
+        0.049,
+        0.004,
+        0.08
+      ],
+      "created": "2026-12-16T16:19:55Z",
+      "method": "trellis",
+      "materials": [
+        "pendant_metal",
+        "rune_paint",
+        "leather_cord"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-rune-pendant/model.glb",
+        "preview": "assets/hand-painted-fantasy-rune-pendant/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-rune-pendant/model.fbx",
+        "concept": "assets/hand-painted-fantasy-rune-pendant/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 636060,
+        "model.fbx": 1659436
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grauer, untexturierter sechseckiger Anhänger mit eingravierter Rune, der die Grundform trifft, aber Farben, Materialien und die Lederkordel vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "scrap-tow-sled",
+      "name": "Scrap Tow Sled",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein improvisierter Schlitten aus Schrottmetall mit Seilwinde und robusten Rädern für schwere Lasten.",
+      "tags": [
+        "post-apocalyptic",
+        "vehicle",
+        "sled"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.526,
+        1.729,
+        1.2
+      ],
+      "created": "2026-12-16T16:09:17Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rubber_tire",
+        "orange_accent"
+      ],
+      "files": {
+        "glb": "assets/scrap-tow-sled/model.glb",
+        "preview": "assets/scrap-tow-sled/preview.webp",
+        "fbx": "assets/scrap-tow-sled/model.fbx",
+        "concept": "assets/scrap-tow-sled/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1152632,
+        "model.fbx": 2089644
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grober Low-Poly-Schlitten mit Rädern und Gitter, dem aber die charakteristische Vorne-Winde und viele Schrott-Details fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "iron-bound-strongbox",
       "name": "Iron-Bound Strongbox",
@@ -5652,61 +5763,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -5759,6 +5815,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

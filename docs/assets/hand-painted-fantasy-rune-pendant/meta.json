@@ -1,0 +1,189 @@
+{
+  "id": "hand-painted-fantasy-rune-pendant",
+  "name": "Hand-Painted Fantasy Rune Pendant",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "A flat pendant with a central rune, bail, and decorative border, modeled from boxes and cylinders.",
+  "tags": [
+    "fantasy",
+    "accessory",
+    "pendant",
+    "rune"
+  ],
+  "size_m": [
+    0.06,
+    0.05,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "pendant_metal",
+      "color": "#B08D5C",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged bronze texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#3E2723",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted glowing rune texture, top-down"
+    },
+    {
+      "name": "leather_cord",
+      "color": "#4E342E",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:19:55Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 5302,
+  "verts": 5153,
+  "dims": [
+    0.049,
+    0.004,
+    0.08
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grauer, untexturierter sechseckiger Anhänger mit eingravierter Rune, der die Grundform trifft, aber Farben, Materialien und die Lederkordel vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grauer, untexturierter sechseckiger Anhänger mit eingravierter Rune, der die Grundform trifft, aber Farben, Materialien und die Lederkordel vermissen lässt.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein kugelförmiges, mehrfarbig bemaltes Objekt mit einem Ring oben statt eines sechseckigen, flachen Anhängers mit zentraler Rune.",
+      "geometry_problems": [
+        "Hauptkörper: Ersetze die kugelförmige Geometrie durch ein flaches sechseckiges Prisma, spitz zulaufend oben und unten, Breite ca. 0.06 m, Höhe ca. 0.08 m, Dicke ca. 0.015 m.",
+        "Bail: Positioniere den Ösenring flach an der oberen Spitze des Sechsecks statt als aufgesetzter Kugelaufsatz.",
+        "Runen-Relief: Füge ein eingeschnittenes zentrales Symbol hinzu (Kreuz mit seitlichen Pfeilspitzen, Tropfen unten, Spitze oben), Tiefe ca. 0.002 m.",
+        "Randfasen: Füge abgeschrägte Kanten am gesamten Außenrand des sechseckigen Plattenkörpers hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein graues Schwert oder Dolch statt eines sechseckigen Bronze-Anhängers mit Runen.",
+      "geometry_problems": [
+        "Hauptkörper: Das Modell ist ein Schwert/Dolch statt eines sechseckigen Plattenanhängers; komplett als sechseckiges Prisma mit spitzen Enden neu modellieren, Zielgröße ca. 0.06 x 0.05 x 0.08 m.",
+        "Runen-Relief: Das eingravierte mittlere Rune-Symbol (Kreuz mit Pfeilspitzen, Tropfenform unten, Spitze oben) fehlt vollständig und muss in die Plattenmitte eingeschnitten werden.",
+        "Bail: Die Aufhängöse am oberen Ende für die Lederkordel fehlt und muss am oberen Spitzenpunkt angebracht werden.",
+        "Randfasen: Die abgeschrägten Kanten am Außenrand des Sechsecks fehlen und müssen am Plattenrand hinzugefügt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein runder, oktogonaler Anhänger mit falscher Rune und fehlendem grünen Akzent, der nicht der sechseckigen Referenz entspricht.",
+      "geometry_problems": [
+        "Hauptkörper: Von aktueller runder/oktogonaler Form zu sechseckigem Prisma mit Spitze oben und unten ändern, Breite ca. 0.06 m, Höhe ca. 0.08 m.",
+        "Runen-Relief: Aktuelles zentrales Dreieck durch großes eingesenktes Kreuz mit seitlichen Pfeilspitzen, unterer Tropfenform und oberer Spitze ersetzen.",
+        "Randfasen: Abgeschrägte Kanten am Außenrand hinzufügen, aktuell zu rund und ohne Facetten.",
+        "Oberfläche: Leicht gewölbte Fläche herstellen, aktuell zu flach."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein tropfenförmiger Anhänger mit dickem dunklem Rand und aufgemalter gelber Rune statt eines sechseckigen Bronze-Anhängers mit eingeschnittener dunkelbrauner Rune.",
+      "geometry_problems": [
+        "Hauptkörper: Form zu sechseckigem Plattenkörper ändern, spitz oben und unten, Breite:Höhe ca. 1:1.6, physische Dicke ca. 0.015 m.",
+        "Rand: Dicken, dunklen Außenrand entfernen und durch abgeschrägte Kanten (Randfasen) am sechseckigen Außenrand ersetzen.",
+        "Runen-Relief: Aufgemaltes gelbes Symbol entfernen und durch eingeschnittenes dunkelbraunes Relief (Kreuz mit Pfeilspitzen, Tropfen unten) ersetzen, zentral mit sichtbarer Vertiefung."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 636060,
+    "model.fbx": 1659436
+  }
+}

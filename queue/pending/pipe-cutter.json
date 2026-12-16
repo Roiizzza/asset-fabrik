@@ -42,5 +42,6 @@
   "trellis_prompt": "low-poly stylized pipe cutter rotating blade adjustment knob handle",
   "build_notes": "Form the main C‑frame from two long boxes joined by a short box. Insert a rotating blade cylinder at the jaw. Add an adjustment knob cylinder on the side. Build a handle from a thick box with a rounded end. Place a pivot pin cylinder connecting the jaws. Add a spring cylinder inside the frame. Attach a rubber grip box on the handle. Finish with small box bolts on the frame.",
   "created": "2026-12-16T15:21:10Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

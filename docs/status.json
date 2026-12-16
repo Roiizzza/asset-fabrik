@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T16:17:32Z",
-  "pending": 23,
+  "updated": "2026-12-16T16:22:18Z",
+  "pending": 21,
   "failed": 80,
-  "today": 116,
+  "today": 118,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 116,
-    "trixie": 116,
-    "vera": 518,
-    "ida": 23
+    "flo": 118,
+    "trixie": 118,
+    "vera": 528,
+    "ida": 21
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 2
     }
   ],
-  "total": 146,
+  "total": 148,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-rune-pendant",
+      "name": "Hand-Painted Fantasy Rune Pendant",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T16:19:55Z"
+    },
+    {
+      "id": "scrap-tow-sled",
+      "name": "Scrap Tow Sled",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T16:09:17Z"
+    },
     {
       "id": "iron-bound-strongbox",
       "name": "Iron-Bound Strongbox",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T15:01:18Z"
-    },
-    {
-      "id": "cartoon-chunky-roast-turkey",
-      "name": "Cartoon Chunky Roast Turkey",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T15:01:11Z"
-    },
-    {
-      "id": "retro-arcade-popcorn-bucket",
-      "name": "Retro Arcade Popcorn Bucket",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T14:56:19Z"
     }
   ]
 }

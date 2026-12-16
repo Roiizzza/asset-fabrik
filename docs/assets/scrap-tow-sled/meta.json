@@ -1,0 +1,194 @@
+{
+  "id": "scrap-tow-sled",
+  "name": "Scrap Tow Sled",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisierter Schlitten aus Schrottmetall mit Seilwinde und robusten Rädern für schwere Lasten.",
+  "tags": [
+    "post-apocalyptic",
+    "vehicle",
+    "sled"
+  ],
+  "size_m": [
+    2.5,
+    1.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8B5A2B",
+      "roughness": 0.9,
+      "metallic": 0.8,
+      "texture_prompt": "seamless rusted steel plate texture, top-down"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#2B2B2B",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tire rubber texture, top-down"
+    },
+    {
+      "name": "orange_accent",
+      "color": "#D2691E",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless faded orange paint texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:09:17Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 11040,
+  "dims": [
+    3.526,
+    1.729,
+    1.2
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grober Low-Poly-Schlitten mit Rädern und Gitter, dem aber die charakteristische Vorne-Winde und viele Schrott-Details fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein beschädigtes Geländefahrzeug auf einer Grasmatte statt eines niedrigen Schrott-Schlittens mit Ladefläche, Seilwinde und Drahtnetz.",
+      "geometry_problems": [
+        "Ladefläche: Ersetze die aktuelle Fahrzeugkarosserie durch einen flachen rechteckigen Kasten aus rostigem Metall, ca. 2,5 m lang, 1,2 m breit und 0,4 m hoch, zentriert auf der Basis.",
+        "Seitenwände: Füge an beiden Längsseiten der Ladefläche trapezförmige Blechwände hinzu, leicht nach oben und außen geneigt, Höhe ca. 0,5 m.",
+        "Räder: Versetze die 4 Räder an die vier Ecken der Ladefläche, Raddurchmesser ca. 0,6 m, Spurweite ca. 1,2 m.",
+        "Seilwinde: Füge links vorne am Frontrahmen eine zylindrische Trommel mit rechteckiger Halterung hinzu, Durchmesser ca. 0,3 m, Höhe ca. 0,4 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein orangefarbener, geschlossener Kasten auf vier großen Rädern mit Drahtkäfig, der nur grob an einen Schrottschlitten erinnert.",
+      "geometry_problems": [
+        "Füge links vorne am Frontrahmen eine zylindrische Seiltrommel mit rechteckiger Halterung hinzu, ca. 0,4 m hoch und 0,3 m Durchmesser.",
+        "Füge nahe der Hinterachse eine sichtbare Spiralfeder zwischen Achse und Rahmen hinzu, ca. 0,2 m Durchmesser.",
+        "Ersetze den geschlossenen Kasten durch eine offene Ladefläche mit geneigten, trapezförmigen Seitenwänden und vier vertikalen Pfosten an den Ecken, Pfostenhöhe ca. 0,4 m.",
+        "Spanne das Drahtgeflecht flach über die Ladefläche statt als Käfig um den gesamten Aufbau."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkler, gepolsterter Schlitten ohne Räder, Ladefläche oder Seilwinde, der keinerlei Ähnlichkeit mit dem Schrott-Schlitten aufweist.",
+      "geometry_problems": [
+        "Füge 4 große Gummiräder mit Profil und Metallnaben an den vier Ecken des Untergestells hinzu, Rad-Durchmesser ca. 0.5m, Referenz zeigt Räder an allen vier Ecken.",
+        "Ersetze die gepolsterte Liegefläche durch einen flachen rechteckigen Ladeflächen-Kasten aus rostigem Metall, Länge ca. 2.0m, Breite ca. 1.0m, Höhe ca. 0.2m.",
+        "Füge links vorne am Frontrahmen eine zylindrische Seiltrommel mit rechteckiger Halterung an, Trommel-Durchmesser ca. 0.3m, Höhe ca. 0.4m.",
+        "Füge 4 vertikale Eckpfosten an den Ladeflächenecken hinzu und spanne ein Drahtnetz darüber, Pfostenhöhe ca. 0.6m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober Low-Poly-Schlitten mit Rädern und Gitter, dem aber die charakteristische Vorne-Winde und viele Schrott-Details fehlen.",
+      "geometry_problems": [
+        "Vorne links fehlt die zylindrische Winde mit rechteckiger Halterung am Frontrahmen; füge eine Trommel (Ø ca. 0.3 m, Höhe ca. 0.25 m) mit rechteckiger Halterung an der Front links hinzu.",
+        "Die Seitenwände sind zu vertikal und nicht trapezförmig geneigt; forme die Bleche an den Ladeflächenseiten nach oben außen erweitert um ca. 0.2 m um.",
+        "Die 4 Räder sind glatte Zylinder ohne sichtbares Profil; füge Reifenprofil (ca. 0.05 m tief) hinzu und forme die Naben deutlicher aus.",
+        "Fehlende Spiralfeder nahe der Hinterachse; füge eine sichtbare Feder (ca. 0.2 m Höhe) zwischen Achse und Rahmen hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher Plattformwagen mit Gitteraufbau und kleinen Rädern, dem die charakteristische Seilwinde und die großen Reifen fehlen.",
+      "geometry_problems": [
+        "Seilwinde vorne links fehlt; zylindrische Trommel mit rechteckiger Halterung am Frontrahmen hinzufügen (Trommel ca. 0.4m Durchmesser, 0.3m breit).",
+        "Räder zu klein und ohne Profil; durch 4 große Gummi-Reifen mit Profil ersetzen (Durchmesser ca. 0.5m, Breite ca. 0.2m).",
+        "Spiralfeder nahe Hinterachse fehlt; sichtbare Spiralfeder zwischen Hinterachse und Rahmen hinzufügen (ca. 0.2m Höhe).",
+        "Seitenwände fehlen; trapezförmige, geneigte Bleche an den Ladeflächenseiten anbringen (Höhe ca. 0.3m, Neigung 30 Grad)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1152632,
+    "model.fbx": 2089644
+  }
+}
