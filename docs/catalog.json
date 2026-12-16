@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T20:25:29Z",
-  "count": 175,
+  "generated": "2026-12-16T20:35:12Z",
+  "count": 178,
   "categories": {
+    "tools": 18,
+    "architecture": 17,
     "props": 17,
-    "tools": 17,
     "containers": 17,
-    "architecture": 16,
     "decoration": 15,
     "vehicles": 15,
     "furniture": 14,
     "characters-accessories": 14,
+    "weapons": 13,
     "nature": 13,
     "food": 13,
-    "weapons": 12,
     "sci-fi": 12
   },
   "license": {
@@ -20,6 +20,64 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-halberd",
+      "name": "Medieval Halberd",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine klassische Hellebarde mit Axtblatt, Dorn und Hakenspieß an langem Schaft. Die Eisenklinge zeigt handgeschmiedete Details und Langetten zur Befestigung.",
+      "tags": [
+        "halberd",
+        "polearm",
+        "axe",
+        "spike",
+        "hook",
+        "infantry"
+      ],
+      "tris": 2616,
+      "dims": [
+        1.02,
+        0.37,
+        2.2
+      ],
+      "created": "2026-12-16T20:34:43Z",
+      "method": "trellis",
+      "materials": [
+        "ash_wood",
+        "forged_steel",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/medieval-halberd/model.glb",
+        "preview": "assets/medieval-halberd/preview.webp",
+        "fbx": "assets/medieval-halberd/model.fbx",
+        "concept": "assets/medieval-halberd/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 374808,
+        "model.fbx": 1128524
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob erkennbare Hellebarde, aber die Axtklinge ist zu breit und massiv und die hängenden Lederriemen fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-cable-spool-table",
       "name": "Post-Apocalyptic Cable Spool Table",
@@ -129,6 +187,121 @@
           "teile": 5,
           "proportionen": 4,
           "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-postern-gate",
+      "name": "Medieval Postern Gate",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein kleines, stabiles Nebentor in der Stadtmauer mit rundbogigem Steinportal, eisenbeschlagener Eichentür und Fallgitterführung. Perfekt für heimliche Ausfälle oder Lieferungen.",
+      "tags": [
+        "postern",
+        "gate",
+        "wall",
+        "door",
+        "portcullis",
+        "fortification"
+      ],
+      "tris": 9999,
+      "dims": [
+        4.137,
+        1.12,
+        3.5
+      ],
+      "created": "2026-12-16T20:18:45Z",
+      "method": "trellis",
+      "materials": [
+        "limestone",
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-postern-gate/model.glb",
+        "preview": "assets/medieval-postern-gate/preview.webp",
+        "fbx": "assets/medieval-postern-gate/model.fbx",
+        "concept": "assets/medieval-postern-gate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1140964,
+        "model.fbx": 1941532
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob angedeutetes Rundbogentor aus Stein mit brauner Tür, das in der Seitenansicht fast keine Tiefe zeigt und wichtige Beschläge sowie den zweiflügeligen Aufbau vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-twybill",
+      "name": "Medieval Twybill",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein traditionelles Dachdecker-Werkzeug (Zweischneide) mit breiter Axtklinge und schmaler Pickenseite auf kurzem Stiel. Unverzichtbar für Spalten und Formen von Holzschindeln.",
+      "tags": [
+        "twybill",
+        "roofing",
+        "axe",
+        "pick",
+        "carpentry",
+        "shingle"
+      ],
+      "tris": 1820,
+      "dims": [
+        0.084,
+        0.355,
+        0.8
+      ],
+      "created": "2026-12-16T20:17:35Z",
+      "method": "trellis",
+      "materials": [
+        "beech_wood",
+        "tool_steel"
+      ],
+      "files": {
+        "glb": "assets/medieval-twybill/model.glb",
+        "preview": "assets/medieval-twybill/preview.webp",
+        "fbx": "assets/medieval-twybill/model.fbx",
+        "concept": "assets/medieval-twybill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 261596,
+        "model.fbx": 1254044
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine einseitige Axt mit Holzstiel und Spitze oben, aber der charakteristische Rückstachel des Twybill fehlt und die Silhouette ist nicht spezifisch genug.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 5
         },
         "draft": true
       }

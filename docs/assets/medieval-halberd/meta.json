@@ -1,0 +1,197 @@
+{
+  "id": "medieval-halberd",
+  "name": "Medieval Halberd",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine klassische Hellebarde mit Axtblatt, Dorn und Hakenspieß an langem Schaft. Die Eisenklinge zeigt handgeschmiedete Details und Langetten zur Befestigung.",
+  "tags": [
+    "halberd",
+    "polearm",
+    "axe",
+    "spike",
+    "hook",
+    "infantry"
+  ],
+  "size_m": [
+    0.3,
+    0.08,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "ash_wood",
+      "color": "#a8967a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable straight grain ash wood texture, smooth polished shaft, hand-painted style"
+    },
+    {
+      "name": "forged_steel",
+      "color": "#5a5f66",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable forged carbon steel texture, hammer marks, subtle grind lines, hand-painted style"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3d2314",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, overlapping strips, worn, hand-painted style"
+    }
+  ],
+  "created": "2026-12-16T20:34:43Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 2616,
+  "verts": 2205,
+  "dims": [
+    1.02,
+    0.37,
+    2.2
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob erkennbare Hellebarde, aber die Axtklinge ist zu breit und massiv und die hängenden Lederriemen fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Stangenwaffe mit übergroßer Axtklinge, aber ohne Speerspitze und mit falschen Proportionen und Materialien.",
+      "geometry_problems": [
+        "Speerspitze: Fehlender langer spitzer Stahlkegel oben mittig am Kopf hinzufügen, ca. 0.15 m lang, senkrecht nach oben gerichtet.",
+        "Axtklinge: Übergroßes Halbmondblatt verkleinern auf ca. 0.2 m Breite und flacher ausformen, nach hinten unten gebogen.",
+        "Lederriemen: Hängende Lederriemen mit Metallöse seitlich am Kopf hinzufügen, ca. 0.1 m lang.",
+        "Mittleres Metallband: Stahlring unter dem oberen Ledergriff am Schaft hinzufügen, ca. 0.02 m dick."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Hellebarde mit übermäßig breiter, flügelartiger Axtklinge und fehlendem seitlichen Lederriemen; der Kopf wirkt im Verhältnis zum Schaft zu massiv.",
+      "geometry_problems": [
+        "Axtklinge: Breite der halbmondförmigen Klinge stark reduzieren (ca. 0.15 m schmaler) und nach unten gebogen formen wie in der Referenz, nicht flügelartig ausladend.",
+        "Lederriemen: Fehlenden seitlichen Lederriemen mit Metallöse am Kopf hinzufügen, herabhängend, ca. 0.15 m lang.",
+        "Speerspitze: Länge der Speerspitze erhöhen um ca. 0.05 m und spitzer ausformen, aktuell zu kurz und stumpf.",
+        "Oberes Metallband: Durchmesser des Rings am Kopf-Schaft-Übergang reduzieren um ca. 0.02 m, wirkt aktuell zu klobig."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Hellebarde mit stark übergroßer, flügelartiger Axtklinge und fehlenden Kopfdetails wie Bändern und Ledergriffen.",
+      "geometry_problems": [
+        "Axtklinge: Von aktuell zu breiter, flügelartiger Form auf halbmondförmige Referenzform reduzieren, Breite ca. 0.25m statt 0.5m.",
+        "Oberer Ledergriff: Gewickelte braune Ledersektion unter dem oberen Stahlband am Schaft hinzufügen, Länge ca. 0.15m.",
+        "Mittleres Metallband: Stahlring mit ca. 0.05m Breite unter dem oberen Ledergriff am Schaft hinzufügen.",
+        "Lederriemen: Hängende Lederriemen mit Metallöse seitlich am Kopf hinzufügen, Länge ca. 0.1m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare Hellebarde, aber die Axtklinge ist zu breit und massiv und die hängenden Lederriemen fehlen.",
+      "geometry_problems": [
+        "Axtklinge: Zu breit und symmetrisch massiv, sollte schmaler und halbmondförmig einseitig sein, Breite um ca. 0.04 m reduzieren.",
+        "Speerspitze: Zu kurz und stumpf, sollte länger und spitzer sein, Länge um ca. 0.08 m erhöhen.",
+        "Kopf: Fehlende hängende Lederriemen mit Metallöse seitlich am Kopf hinzufügen.",
+        "Schaft: Zu kurz im Verhältnis zur Kopfgröße, sollte länger sein um Zielhöhe 2.2 m zu erreichen, Länge um ca. 0.15 m erhöhen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine zu kurze und klobige Hellebarde mit übergroßem Kopf, die die schlanken Proportionen der Referenz nicht erreicht.",
+      "geometry_problems": [
+        "Schaft: Deutlich verlängern auf ca. 2.0 m Länge und Durchmesser reduzieren auf ca. 0.03 m, um das schlanke Verhältnis 1:10 der Referenz zu erreichen.",
+        "Kopf: Verkleinern und flacher gestalten, damit er nur ca. 15 % der Gesamthöhe einnimmt und nicht den oberen Bereich dominiert.",
+        "Speerspitze: Verlängern und spitzer ausformen, aktuell zu kurz und stumpf im Vergleich zur Referenz.",
+        "Langenetten: Lange Metallstreben vom Kopf den Schaft hinunter hinzufügen, wie in der Referenz zur Befestigung sichtbar."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 374808,
+    "model.fbx": 1128524
+  }
+}

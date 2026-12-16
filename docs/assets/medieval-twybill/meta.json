@@ -1,0 +1,188 @@
+{
+  "id": "medieval-twybill",
+  "name": "Medieval Twybill",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein traditionelles Dachdecker-Werkzeug (Zweischneide) mit breiter Axtklinge und schmaler Pickenseite auf kurzem Stiel. Unverzichtbar für Spalten und Formen von Holzschindeln.",
+  "tags": [
+    "twybill",
+    "roofing",
+    "axe",
+    "pick",
+    "carpentry",
+    "shingle"
+  ],
+  "size_m": [
+    0.25,
+    0.06,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "beech_wood",
+      "color": "#A0522D",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood texture, fine straight grain, tool handle wear, hand-painted style"
+    },
+    {
+      "name": "tool_steel",
+      "color": "#708090",
+      "roughness": 0.45,
+      "metallic": 0.98,
+      "texture_prompt": "seamless tileable hardened tool steel texture, polished cutting edges, forged body, hand-painted style"
+    }
+  ],
+  "created": "2026-12-16T20:17:35Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1820,
+  "verts": 1396,
+  "dims": [
+    0.084,
+    0.355,
+    0.8
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine einseitige Axt mit Holzstiel und Spitze oben, aber der charakteristische Rückstachel des Twybill fehlt und die Silhouette ist nicht spezifisch genug.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine grob gearbeitete Fantasy-Axt mit viel zu kurzem, dickem Stiel und fehlenden Twybill-spezifischen Teilen wie Metallfassung, Stielkappe und Rückstachel.",
+      "geometry_problems": [
+        "Holzstiel: Verlängere den Stiel von derzeit ca. 0.2 m auf ca. 0.6 m Länge und reduziere den Durchmesser auf ca. 0.03 m, leicht konisch verjüngend zum Ende hin.",
+        "Metallkopf: Mache den Kopf asymmetrisch, verbreitere die Axtklinge links auf ca. 0.2 m und forme einen schmalen Rückstachel rechts statt der aktuellen symmetrischen Doppelklinge.",
+        "Metallfassung: Füge eine zylindrische Metallfassung am oberen Stielansatz hinzu, ca. 0.05 m hoch, die den Stielansatz umschließt.",
+        "Stielkappe: Füge eine kleine Zylinder-Scheibe mit zentraler Niete an der unteren Stielspitze hinzu, ca. 0.04 m Durchmesser."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein stumpfer, symmetrischer Metallhammer auf kurzem Holzstiel statt eines asymmetrischen Twybill mit Axtklinge und Stacheln.",
+      "geometry_problems": [
+        "Axtklinge: Fehlender geschwungener Halbzylinder auf der linken Kopfseite hinzufügen, ca. 0.15 m breit und 0.08 m hoch, asymmetrisch zur Stielachse.",
+        "Oberer Stachel: Fehlendes spitzes Vierkantprisma an der Kopfspitze oben hinzufügen, ca. 0.05 m lang.",
+        "Rückstachel: Fehlender gebogener Kegel/Prisma auf der rechten Kopfseite hinzufügen, ca. 0.06 m lang.",
+        "Metallkopf: Von symmetrischem stumpfen Zylinder zu asymmetrischer Twybill-Form ummodellieren, Breite ca. 0.25 m, Höhe ca. 0.12 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine symmetrische Fantasy-Zweiklingen-Axt mit kurzem Stiel statt eines asymmetrischen Medieval Twybill mit breiter Klinge und schmalem Pickel.",
+      "geometry_problems": [
+        "Rechte Kopfseite: Ersetze die zweite breite Axtklinge durch einen schmalen, gebogenen Rückstachel (Kegel/Prisma), ca. 0.05 m breit und 0.15 m lang, nach rechts oben gerichtet.",
+        "Holzstiel: Verlängere den Stiel auf ca. 0.6 m und mache ihn konisch schlanker (oben 0.03 m, unten 0.02 m Durchmesser).",
+        "Linke Axtklinge: Mache die Klinge schmaler und länger (geschwungener Halbzylinder), aktuell zu breit und kurz.",
+        "Stielkappe unten: Ersetze die spitze Kappe durch eine flache Zylinder-Scheibe mit zentraler Niete, ca. 0.04 m hoch und 0.05 m breit."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, kurzstieliger Äxt-ähnlicher Gegenstand, der grob an eine Twybill erinnert, aber die charakteristischen Proportionen und Details vermissen lässt.",
+      "geometry_problems": [
+        "Stiel: Verlängern von aktuell ca. 0.2 m auf ca. 0.6 m Richtung unten rechts und Durchmesser von ca. 0.04 m auf ca. 0.02 m reduzieren, damit Kopf:Stiel-Verhältnis ca. 1:3 zur Referenz passt.",
+        "Metallkopf: Breite von ca. 0.25 m auf ca. 0.15 m reduzieren und Höhe anpassen, damit nicht überproportional groß im Verhältnis zum Stiel wirkt.",
+        "Oberer Stachel: Nach oben spitz ausformen und Länge auf ca. 0.08 m erhöhen, aktuell zu stumpf und kurz.",
+        "Stielkappe: An die untere Spitze des verlängerten Stiels versetzen, aktuell sitzt sie zu nah am Metallkopf."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine einseitige Axt mit Holzstiel und Spitze oben, aber der charakteristische Rückstachel des Twybill fehlt und die Silhouette ist nicht spezifisch genug.",
+      "geometry_problems": [
+        "Füge an der rechten Kopfseite (gegenüber der Axtklinge) einen gebogenen Kegel/Prisma als Rückstachel hinzu, mittelgroß, wie in der Referenz.",
+        "Forme die Axtklinge als geschwungenen Halbzylinder um und passe die Proportionen an, damit Kopf:Stiel näher an 1:3 herankommt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 261596,
+    "model.fbx": 1254044
+  }
+}

@@ -45,7 +45,7 @@
   "trellis_prompt": "low-poly hand-painted medieval dungeon cell door iron bars wood stone frame",
   "build_notes": "The outer frame consists of four box primitives (two vertical stiles, top and bottom rails) textured as stone. The grille is built from six vertical cylinder primitives for bars, spaced evenly. Two horizontal box primitives serve as braces welded to the bars. Three torus primitives on the hinge side act as strap hinges pinned to the frame. A box primitive with a cylinder handle forms the slide bolt on the lock side. A smaller rectangular frame (boxes) near eye level creates the spy hatch, with a swinging shutter (box). The rear face has vertical box primitives representing wooden backing planks. Numerous small cylinders represent rivets and bolts throughout.",
   "created": "2026-12-16T19:00:49Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "medieval",
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T20:25:29Z",
-  "pending": 33,
+  "updated": "2026-12-16T20:35:12Z",
+  "pending": 30,
   "failed": 102,
-  "today": 145,
+  "today": 148,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 145,
-    "trixie": 145,
-    "vera": 656,
-    "ida": 33
+    "flo": 148,
+    "trixie": 148,
+    "vera": 671,
+    "ida": 30
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 38,
-      "pending": 10
+      "assets": 41,
+      "pending": 7
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 4
     }
   ],
-  "total": 175,
+  "total": 178,
   "recent": [
+    {
+      "id": "medieval-halberd",
+      "name": "Medieval Halberd",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T20:34:43Z"
+    },
     {
       "id": "post-apocalyptic-cable-spool-table",
       "name": "Post-Apocalyptic Cable Spool Table",
@@ -45,6 +52,20 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T20:20:00Z"
+    },
+    {
+      "id": "medieval-postern-gate",
+      "name": "Medieval Postern Gate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T20:18:45Z"
+    },
+    {
+      "id": "medieval-twybill",
+      "name": "Medieval Twybill",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T20:17:35Z"
     },
     {
       "id": "medieval-pillory-stocks",
@@ -66,27 +87,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-16T19:35:13Z"
-    },
-    {
-      "id": "medieval-hand-plane",
-      "name": "Medieval Hand Plane",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:34:10Z"
-    },
-    {
-      "id": "hand-painted-fantasy-longsword",
-      "name": "Hand-Painted Fantasy Longsword",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:30:14Z"
-    },
-    {
-      "id": "hand-painted-fantasy-scroll-case",
-      "name": "Hand-Painted Fantasy Scroll Case",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:23:18Z"
     }
   ]
 }

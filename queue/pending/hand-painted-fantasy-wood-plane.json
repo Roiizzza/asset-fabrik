@@ -44,7 +44,7 @@
   "trellis_prompt": "low-poly hand-painted wooden hand plane with steel iron brass accents",
   "build_notes": "The main stock is a large box primitive with a rectangular cavity cut out (modeled as separate boxes for sides, bottom, front, back). The sole is a thin box primitive fitted to the bottom opening. The cutting iron is a long thin box primitive bedded at 45 degrees. The wedge is a triangular prism primitive locking the iron. The rear tote handle is a cylinder primitive with a bulbous end (sphere) attached to the stock via a box tenon. The front knob is a sphere primitive with a cylindrical base. A small cylinder on the stock rear acts as the strike button. Thin box primitives on the sole sides represent brass wear strips. Small cylinders represent the iron's securing rivets.",
   "created": "2026-12-16T19:00:49Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

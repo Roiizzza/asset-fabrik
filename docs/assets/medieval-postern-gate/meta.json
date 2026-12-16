@@ -1,0 +1,197 @@
+{
+  "id": "medieval-postern-gate",
+  "name": "Medieval Postern Gate",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein kleines, stabiles Nebentor in der Stadtmauer mit rundbogigem Steinportal, eisenbeschlagener Eichentür und Fallgitterführung. Perfekt für heimliche Ausfälle oder Lieferungen.",
+  "tags": [
+    "postern",
+    "gate",
+    "wall",
+    "door",
+    "portcullis",
+    "fortification"
+  ],
+  "size_m": [
+    2.5,
+    1.2,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "limestone",
+      "color": "#C2B280",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable limestone block wall texture, weathered mortar joints, hand-painted style"
+    },
+    {
+      "name": "oak_wood",
+      "color": "#8B5A2B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical oak planks texture, iron nail heads, hand-painted style"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#546E7A",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable black wrought iron texture, hammered finish, rust streaks, hand-painted style"
+    }
+  ],
+  "created": "2026-12-16T20:18:45Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9484,
+  "dims": [
+    4.137,
+    1.12,
+    3.5
+  ],
+  "poly_budget": 7500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob angedeutetes Rundbogentor aus Stein mit brauner Tür, das in der Seitenansicht fast keine Tiefe zeigt und wichtige Beschläge sowie den zweiflügeligen Aufbau vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein steinernes Rundbogenportal mit Pfeilern, dem jedoch die geschlossene Holztür fehlt; stattdessen sind Gitterstäbe sichtbar und alle Beschläge sowie der Ringklopfer fehlen.",
+      "geometry_problems": [
+        "Tür: Ersetze die sichtbaren Gitterstäbe im Portal durch zwei geschlossene Holztürenflügel mit vertikalen Dielen und mittigem Stoß, die die Öffnung vollständig abdecken.",
+        "Ringklopfer: Füge mittig am linken Türflügel einen Ringklopfer hinzu (ca. 0.15 m Durchmesser, auf halber Türhöhe).",
+        "Schloss: Füge am rechten Türflügel eine runde Schlossplatte hinzu (ca. 0.2 m Durchmesser, auf halber Türhöhe).",
+        "Bänder: Füge an beiden Türflügeln schmale Außenbänder unten sowie obere Scharnierplatten hinzu (je ca. 0.3 m lang, 0.05 m breit)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein klobiges Steinportal mit falsch gestalteter blauer Tür und fehlenden Beschlägen, das nur grob an ein mittelalterliches Nebentor erinnert.",
+      "geometry_problems": [
+        "Holztür: Ersetze die blaue einflügelige Tür mit horizontalen Streben durch zwei braune Türflügel mit vertikalen Dielen, je ca. 1.2 m breit und 3 m hoch, mit mittigem Stoß.",
+        "Türbeschläge: Füge am linken Flügel einen Ringklopfer mittig, am rechten Flügel eine runde Schlossplatte, oben an beiden Flügeln Scharniere sowie außen und unten schmale Bänder hinzu.",
+        "Steinportal: Modelliere den Rundbogen aus behauenen Keilsteinen mit Schlussstein und die flankierenden Pfeiler aus massiven, unten breiteren Quadern statt glattem Putz.",
+        "Tiefe: Gib dem Tor eine Durchgangstiefe von ca. 1.2 m, da die seitliche Ansicht derzeit fast flach wirkt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob angedeutetes Rundbogentor aus Stein mit brauner Tür, das in der Seitenansicht fast keine Tiefe zeigt und wichtige Beschläge sowie den zweiflügeligen Aufbau vermissen lässt.",
+      "geometry_problems": [
+        "Tür: Zwei getrennte Flügel mit mittlerem Stoß modellieren statt einer einflügeligen Platte.",
+        "Tiefe: Das Modell ist in der Seitenansicht fast flach; Tiefe auf ca. 1,2 m erhöhen und massiven Torbau statt Frontplatte erstellen.",
+        "Sockel: Untere große rechteckige Steinblöcke am Sockel hinzufügen, aktuell fehlen oder sind falsch geformt.",
+        "Pfeiler: Steinpfeiler unten verbreitern und massiver gestalten, aktuell zu schmal und gleichmäßig."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein großes graues Stadttor mit Zinnen und Türmen statt eines kleinen mittelalterlichen Postern-Tors mit Holztür.",
+      "geometry_problems": [
+        "Gesamtes Modell: Von großem Stadttor mit Zinnen zu kleinem Rundbogen-Postern-Tor umbauen, Breite 2.5 m, Höhe 3.5 m, Tiefe 1.2 m, Zinnen entfernen.",
+        "Holztür: Zweiflügelige Eichentür mit vertikalen Dielen im Torbogen einfügen, statt offener Stein-Durchgang.",
+        "Eisenbeschläge: Bänder, Ringgriff, Schloss und Scharniere an der Tür hinzufügen.",
+        "Steinpfeiler: Flankierende massive Quaderpfeiler ohne Zinnen modellieren und Sockelblöcke unten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine dunkle Stadtmauer mit zwei zinnenbekrönten Türmen und Fallgitter statt eines kleinen rundbogigen Steinpostern-Tors mit Holztür.",
+      "geometry_problems": [
+        "Torstruktur: Ersetzen Sie die beiden zinnenbekrönten Türme und das Fallgitter durch einen einzelnen rundbogigen Steinbogen mit seitlichen massiven Pfeilern (Breite ca. 2.5 m, Höhe ca. 3.5 m).",
+        "Tür: Fügen Sie eine eichenholzene Zweiflügeltür mit vertikalen Dielen und mittigem Stoß in die Bogenöffnung ein (aktuell fehlt die Tür vollständig).",
+        "Bogen: Formen Sie die Öffnung als Halbkreis-Rundbogen mit Schlussstein und Keilsteinen (aktuell keine Rundbogenform erkennbar).",
+        "Pfeiler: Entfernen Sie die Zinnen von den Pfeilern und gestalten Sie sie als massive Quader mit breiterem Sockel (aktuell zinnenbekrönte Türme)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1140964,
+    "model.fbx": 1941532
+  }
+}
