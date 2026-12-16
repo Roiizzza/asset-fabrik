@@ -1,0 +1,49 @@
+{
+  "id": "reinforced-scroll-coffer",
+  "name": "Reinforced Scroll Coffer",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine kleine, eisenbeschlagene Truhe aus dunklem Eichenholz mit gewölbtem Deckel, speziell für Pergamente und Karten. Der handbemalte Look betont abgenutzte Kanten, Nietenreihen und ein massives Vorhängeschloss.",
+  "tags": [
+    "storage",
+    "documents",
+    "ironbound",
+    "oak",
+    "lockable"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.55,
+    0.35,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#4a2f1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted oak wood grain texture, warm brown, worn edges, visible brush strokes, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2b2b2b",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark iron metal texture, rust spots, hammered surface, subtle scratches, top-down view"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#3d2314",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown, creases, stitching holes, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy reinforced scroll coffer, hand-painted style, dark oak wood with wrought iron bands and fittings, curved lid, heavy padlock, leather carrying handle, warm earth tones, isolated on neutral grey background",
+  "trellis_prompt": "low-poly hand-painted oak coffer with iron bands and curved lid",
+  "build_notes": "The base is a rounded box primitive. The lid is a half-cylinder scaled to width. Four vertical corner brackets are thin boxes. Two horizontal bands per side are flattened toruses. Hinges are three small cylinders per side. The lock plate is a box with a cylindrical keyhole. The hasp is a bent cylinder. The handle uses two leather boxes and a torus loop. Rivets are small cylinders on all metal parts.",
+  "created": "2026-12-16T17:12:35Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ornate-wall-sconce",
+  "name": "Ornate Wall Sconce",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein geschmiedeter Wandleuchter mit dekorativem Rückblatt, geschwungenem Arm, Tropfschale und Dorn für Pechkerzen. Handbemalte Details zeigen Messingakzente, Hammerschlag und Patina auf dem Eisen.",
+  "tags": [
+    "lighting",
+    "wall",
+    "iron",
+    "brass",
+    "torch"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.2,
+    0.18,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wrought_iron_dark",
+      "color": "#1a1a1a",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, hammered finish, dark patina, subtle rust in crevices, top-down view"
+    },
+    {
+      "name": "polished_brass",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted brass metal texture, warm gold tone, polished highlights, subtle scratches, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy ornate wall sconce, hand-painted style, wrought iron backplate with fleur-de-lis shape, curved arm with brass collar, conical drip pan, central pricket, decorative leaf motifs, warm lighting mood, isolated on neutral grey background",
+  "trellis_prompt": "low-poly hand-painted iron wall sconce brass accents torch holder",
+  "build_notes": "The backplate is a flat box with a flared top (prism). The arm is three connected cylinders bent in a gentle curve. A brass collar (torus) sits at the wall joint. The drip pan is an inverted cone. The pricket is a tall cylinder. A decorative leaf is a flattened cone on the arm. Mounting bolts are four cylinders on the backplate. A ring collar (torus) connects arm to drip pan. A small finial sphere caps the pricket base.",
+  "created": "2026-12-16T17:12:35Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hex-wall-sconce",
+  "name": "Hex Wall Sconce",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine sechseckige Wandleuchte mit integriertem Lichtleiter-Ring und statusanzeigendem Kern. Modulares Beleuchtungselement für Korridore, Luftschleusen und Kontrollräume.",
+  "tags": [
+    "lighting",
+    "wall-mounted",
+    "modular",
+    "corridor"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.55,
+    0.12,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "housing_metal",
+      "color": "#1e2228",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed gunmetal texture with hexagonal perforations, top-down"
+    },
+    {
+      "name": "diffuser",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted glass texture with subtle hexagonal grid lines, top-down"
+    },
+    {
+      "name": "core_glow",
+      "color": "#00ffcc",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface hexagonal wall sconce, flush mounted, glowing cyan ring, central core, clean geometric metal housing, neutral studio lighting, front view",
+  "trellis_prompt": "low poly sci-fi hex wall light fixture glowing ring",
+  "build_notes": "Backplate is a hexagonal prism. Inner frame is a smaller hexagonal prism inset. The diffuser is a flat hexagonal box. Six LED housings are small cylinders arrayed around the inner ring. Six lens covers are tiny cones over the LEDs. Central core is a short cylinder in the middle. Two mounting arms are flat boxes on the back. A cable conduit cylinder exits the bottom.",
+  "created": "2026-12-16T17:16:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

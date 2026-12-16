@@ -1,0 +1,46 @@
+{
+  "id": "fold-out-sensor-array",
+  "name": "Fold-Out Sensor Array",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein ausklappbarer Sensormast auf Dreibein-Basis mit drei entfaltbaren Sensorflügeln und zentraler Datenantenne. Für taktische Aufklärung und Umgebungsanalyse im Feldeinsatz.",
+  "tags": [
+    "sensor",
+    "deployable",
+    "recon",
+    "antenna"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    1.2,
+    1.2,
+    2.4
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3a3f4a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable anodized aluminum panel texture with fine scratches, top-down"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "joint_accent",
+      "color": "#ffaa00",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface deployable sensor array, tripod base, central mast, three unfolding sensor wings with glowing lenses, central antenna, technical clean look, neutral background",
+  "trellis_prompt": "low poly sci-fi deployable sensor array tripod mast wings",
+  "build_notes": "Three angled leg boxes form the tripod base, connected by a central hub cylinder. The mast is a telescoping stack of three cylinders. Three sensor wings are flat boxes hinged to the top hub, rotating 90 degrees up. Each wing holds a sensor dish (cone) and lens cylinder. A top antenna is a cylinder with a sphere tip. Cable spools are tori at leg joints. Status lights are small spheres on the hub.",
+  "created": "2026-12-16T17:16:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

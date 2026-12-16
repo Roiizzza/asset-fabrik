@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-scroll-case",
+  "name": "Hand-Painted Fantasy Scroll Case",
+  "category": "containers",
+  "style": "hand-painted fantasy",
+  "description": "Eine zylindrische Pergamentrolle mit Metallkappen, Trageriemen, Verzierungen und Wachssiegel.",
+  "tags": [
+    "scroll",
+    "case",
+    "tube",
+    "fantasy",
+    "container"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.1,
+    0.1,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "leather_tube",
+      "color": "#6b4423",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tooled leather cylinder texture with stitching, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#cd952e",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable engraved brass band texture, top-down"
+    },
+    {
+      "name": "wax_seal",
+      "color": "#8b0000",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sealing wax texture with impressed symbol, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy scroll case, leather tube body, brass end caps with decorative rings, leather strap with buckle, red wax seal on cap, embossed runic bands, isometric view, plain background",
+  "trellis_prompt": "hand painted fantasy scroll case leather brass caps wax seal",
+  "build_notes": "A long cylinder forms the main tube body. Two shorter cylinders at each end act as protective caps. Three thin torus shapes sit as decorative reinforcement rings along the tube. A flat box wraps around as a carrying strap with a small box buckle. A cone on one cap holds a sphere as the wax seal. Two small cylinders on the caps form hinge pins. A flat box on the side represents a name tag plaque.",
+  "created": "2026-12-16T17:10:28Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-spellbook",
+  "name": "Hand-Painted Fantasy Spellbook",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Ein dickes Zauberbuch mit Ledereinband, Metallbeschlägen, Edelsteinverschluss und leuchtenden Runen.",
+  "tags": [
+    "spellbook",
+    "magic",
+    "fantasy",
+    "book",
+    "accessory"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.22,
+    0.06,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "leather_cover",
+      "color": "#3b2418",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture with embossed pattern, top-down"
+    },
+    {
+      "name": "metal_fittings",
+      "color": "#b8860b",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged brass metal texture with engravings, top-down"
+    },
+    {
+      "name": "magic_gem",
+      "color": "#4b0082",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable faceted gemstone texture with internal glow, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy spellbook, thick leather cover, brass corner plates and boss, central gem clasp, glowing runic strips on cover, spine with raised bands, isometric view, parchment page edges visible, neutral background",
+  "trellis_prompt": "hand painted fantasy spellbook leather brass gem clasp runes",
+  "build_notes": "A thick box forms the page block. Two larger boxes form front and back covers. A rounded spine box connects them. Four corner cones act as protective caps. A central cylinder on the front cover holds a sphere gem. Thin torus shapes form the clasp mechanism. Flat boxes on the cover represent raised runes. Thin cylinders on the spine simulate raised bands.",
+  "created": "2026-12-16T17:10:28Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "stackable-cell-magazine",
+  "name": "Stackable Cell Magazine",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbares Magazin für Energiezellen oder Munitionsblöcke mit Verriegelungsmechanismus, Datenport und Belüftung. Standard-Logistikbehälter für Waffen- und Energiesysteme.",
+  "tags": [
+    "ammo",
+    "energy",
+    "storage",
+    "logistics",
+    "modular"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.45,
+    0.3,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "case_metal",
+      "color": "#2c313a",
+      "roughness": 0.45,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi container metal panel texture with recessed screw heads and panel lines, top-down"
+    },
+    {
+      "name": "cell_body",
+      "color": "#0a0f1a",
+      "roughness": 0.2,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable carbon fiber composite texture dark, top-down"
+    },
+    {
+      "name": "ui_accent",
+      "color": "#ff6600",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface stackable cell magazine, rectangular box shape, visible cell cylinders inside, locking latch, data port, vent grilles, orange accent lights, clean technical design, neutral background",
+  "trellis_prompt": "low poly sci-fi ammo energy cell magazine box metal",
+  "build_notes": "Outer shell is a box with chamfered corners (beveled box). Inner divider walls are thin boxes creating a 3x4 grid. Twelve cell slots are cylinders passing through dividers. A locking latch is a box with a curved tongue (torus segment) on the side. A carry handle is a large torus on top. Data port is a recessed cylinder on the front. Status display is a thin box on the side. Vent grilles are boxes with extruded slit patterns on the rear. Corner guards are quarter-cylinders on vertical edges.",
+  "created": "2026-12-16T17:16:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

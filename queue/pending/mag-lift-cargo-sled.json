@@ -1,0 +1,47 @@
+{
+  "id": "mag-lift-cargo-sled",
+  "name": "Mag-Lift Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein flacher, schwebender Transportschlitten mit vier Vektor-Düsen und einer zentralen Steuerkonsole. Für den automatisierten Frachttransport in Hangars und Korridoren konzipiert.",
+  "tags": [
+    "hover",
+    "cargo",
+    "utility",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.6,
+    0.9,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a2e35",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hex grid pattern, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00bfff",
+      "roughness": 0.05,
+      "metallic": 1
+    },
+    {
+      "name": "thruster_nozzle",
+      "color": "#111111",
+      "roughness": 0.2,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable heat resistant ceramic metal texture dark grey, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface mag-lift cargo sled, floating, four vector thrusters, control console, clean metal panels, cyan glow strips, neutral grey background, orthographic view",
+  "trellis_prompt": "low poly sci-fi hover cargo sled metal panels cyan lights",
+  "build_notes": "The base is a large flattened box with chamfered edges. Four thruster housings are cylinders at each corner, tapered with cones for nozzles. A central console box sits offset to the rear. Two thin box rails run lengthwise on top for cargo locking. A handle arch uses a torus segment. Antenna is a thin cylinder with a cone tip. Glow strips are thin boxes inset into the hull.",
+  "created": "2026-12-16T17:16:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
