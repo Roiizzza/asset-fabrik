@@ -1,0 +1,47 @@
+{
+  "id": "medieval-wall-sconce",
+  "name": "Medieval Wall Sconce",
+  "category": "decoration",
+  "style": "medieval",
+  "description": "Eine schmiedeeiserne Wandleuchte mit Tropfschale und Kerzenhalter, typisch für Burggänge und Tavernen. Das Design nutzt klare geometrische Formen für einen robusten Low-Poly-Look.",
+  "tags": [
+    "medieval",
+    "lighting",
+    "wall-mounted",
+    "iron",
+    "low-poly"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.25,
+    0.18,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#2a2a2e",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged iron texture with hammer marks and subtle rust streaks, top-down view"
+    },
+    {
+      "name": "candle_wax",
+      "color": "#f5f0e1",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable off-white candle wax texture with subtle vertical drip lines, top-down view"
+    },
+    {
+      "name": "flame_emissive",
+      "color": "#ffaa00",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly medieval iron wall sconce with candle, isometric view, plain grey background, hard surface modeling, game asset style",
+  "trellis_prompt": "low-poly medieval iron wall sconce with candle and drip pan",
+  "build_notes": "The backplate is a flat scaled box bolted to the wall with four cylinder bolts. A rectangular box forms the horizontal arm extending outward. A flattened cone serves as the drip pan beneath the candle socket. The socket itself is a short cylinder with a smaller inner cylinder hole. A tall cylinder represents the candle body. A small cone on top acts as the flame. Decorative scrolls are made from bent torus segments or elongated boxes at the arm base. All parts share the dark iron material except the candle and flame.",
+  "created": "2026-12-16T09:18:10Z",
+  "attempts": 0
+}

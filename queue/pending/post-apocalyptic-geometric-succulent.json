@@ -1,0 +1,49 @@
+{
+  "id": "post-apocalyptic-geometric-succulent",
+  "name": "Post-Apocalyptic Geometric Succulent",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Eine geometrische Sukkulente in einem rostigen Blechtopf, die im Wasteland überlebt. Low-Poly-Pflanzenstil mit harten Kanten und gedämpften Farben.",
+  "tags": [
+    "nature",
+    "plant",
+    "succulent",
+    "pot",
+    "wasteland",
+    "low-poly"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.3,
+    0.3,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "rusted_tin",
+      "color": "#6b4a3a",
+      "roughness": 0.8,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable rusted tin can metal texture with dents and peeling label remnants, top-down view"
+    },
+    {
+      "name": "dry_soil",
+      "color": "#3d2b1f",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry cracked desert soil texture, coarse granular, top-down view"
+    },
+    {
+      "name": "succulent_green",
+      "color": "#4a7c59",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable waxy succulent leaf texture with subtle vertical striations, top-down view"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic low-poly geometric succulent plant in rusty tin pot, muted green grey colors, hard edges, isometric view, plain background, game asset",
+  "trellis_prompt": "low-poly geometric succulent in rusty tin pot wasteland style",
+  "build_notes": "The pot is a cylinder, slightly tapered downwards, with a thickened rim (torus or scaled cylinder). Soil fills the top as a flattened cylinder. The plant base is a central short cylinder. Leaves are 8-12 elongated boxes or triangular prisms, rotated and scaled around the center in a rosette pattern, pointing upwards and outwards. Leaf tips are slightly beveled. A few smaller leaf boxes cluster at the base. Dust particles are tiny boxes or spheres scattered on leaves. The pot has a few rectangular box patches for rust variation.",
+  "created": "2026-12-16T09:18:10Z",
+  "attempts": 0
+}

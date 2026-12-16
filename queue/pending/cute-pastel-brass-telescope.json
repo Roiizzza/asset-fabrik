@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-brass-telescope",
+  "name": "Cute Pastel Brass Telescope",
+  "category": "props",
+  "style": "cute pastel",
+  "description": "Ein verspieltes Messingteleskop auf Dreibeinstativ mit pastellblauen Akzenten. Ein charmantes Requisit für Entdecker oder Astronomen in einer bunten Welt.",
+  "tags": [
+    "telescope",
+    "brass",
+    "pastel",
+    "tripod",
+    "explorer",
+    "cute"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.5,
+    0.5,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "brass_gold",
+      "color": "#d4a843",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable polished brass metal texture with fine linear brushing and subtle fingerprints, top-down view"
+    },
+    {
+      "name": "pastel_blue",
+      "color": "#88ccee",
+      "roughness": 0.5,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable matte pastel blue painted metal texture, smooth finish, top-down view"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#a0d0ff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cute pastel brass telescope on tripod, gold and light blue colors, low poly hard surface, isometric view, plain background, game asset style",
+  "trellis_prompt": "cute pastel brass telescope on tripod with blue accents",
+  "build_notes": "The main tube is a long cylinder tapered slightly (two cylinders scaled). The eyepiece is a shorter, wider cylinder at the near end. The objective housing is a flared cylinder (cone frustum) at the far end. Lens elements are thin cylinders inside both ends. The focuser knob is a cylinder perpendicular to the tube. The mount head is a sphere (ball joint) connecting tube to tripod. Three legs are long boxes with cylindrical feet. Decorative bands are thin torus rings around the tube. A small finderscope cylinder sits atop the main tube.",
+  "created": "2026-12-16T09:18:10Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-pancake-stack",
+  "name": "Cute Pastel Pancake Stack",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein fröhlicher Stapel fluffiger Pfannkuchen mit Butterstück, Sirup und Beeren auf einem Teller. Perfekt für ein gemütliches Frühstücks-Setting in Pastellfarben.",
+  "tags": [
+    "food",
+    "breakfast",
+    "cute",
+    "pastel",
+    "stack"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.2,
+    0.2,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "pancake_dough",
+      "color": "#f5d6a0",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fluffy pancake surface texture with tiny air bubbles and slight browning spots, top-down view"
+    },
+    {
+      "name": "syrup",
+      "color": "#8b4513",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick amber maple syrup texture, glossy and viscous, top-down view"
+    },
+    {
+      "name": "berry_red",
+      "color": "#e04040",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable strawberry skin texture with tiny seeds, top-down view"
+    }
+  ],
+  "image_prompt": "Cute pastel low-poly pancake stack with butter, syrup drizzle and berries on white plate, soft studio lighting, isometric view, game asset",
+  "trellis_prompt": "cute pastel low-poly pancake stack with syrup butter berries plate",
+  "build_notes": "The plate is a flat cylinder with a torus rim. Five pancakes are cylinders of decreasing radius stacked vertically with tiny gaps. A cube sits on top for the butter pat. Syrup is modeled as several thin, slightly flattened cylinders draping over the stack edges. Three spheres represent blueberries on top and beside the stack. A cylinder handle attaches to the plate side. The fork is four thin boxes for tines and one box for the handle.",
+  "created": "2026-12-16T09:18:10Z",
+  "attempts": 0
+}
