@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T01:19:24Z",
-  "count": 118,
+  "generated": "2026-12-16T01:19:54Z",
+  "count": 119,
   "categories": {
+    "food": 11,
     "architecture": 11,
     "vehicles": 11,
     "furniture": 11,
     "tools": 10,
-    "food": 10,
     "containers": 10,
     "props": 10,
     "nature": 10,
@@ -72,6 +72,60 @@
           "details": 5
         },
         "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-soda-can",
+      "name": "Retro Arcade Soda Can",
+      "category": "food",
+      "style": "retro arcade",
+      "description": "A low‑poly pixel‑style soda can with a pull tab, red label band and tiny condensation droplets.",
+      "tags": [
+        "soda",
+        "pixel",
+        "retro"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.066,
+        0.066,
+        0.12
+      ],
+      "created": "2026-12-16T00:59:30Z",
+      "method": "trellis",
+      "materials": [
+        "aluminum",
+        "label",
+        "condensation"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-soda-can/model.glb",
+        "preview": "assets/retro-arcade-soda-can/preview.webp",
+        "fbx": "assets/retro-arcade-soda-can/model.fbx",
+        "concept": "assets/retro-arcade-soda-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1098128,
+        "model.fbx": 1657388
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein roter Low-Poly-Zylinder mit Aluminium-Deckel und -Boden, der einer Soda-Dose ähnelt, aber Kondensation, Ringlasche, Verjüngung und Kontur fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

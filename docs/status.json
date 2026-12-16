@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T01:19:24Z",
-  "pending": 17,
-  "failed": 19,
-  "today": 8,
+  "updated": "2026-12-16T01:19:54Z",
+  "pending": 15,
+  "failed": 20,
+  "today": 9,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 8,
-    "trixie": 8,
-    "vera": 35,
-    "ida": 17
+    "flo": 9,
+    "trixie": 9,
+    "vera": 40,
+    "ida": 15
   },
-  "total": 118,
+  "total": 119,
   "recent": [
     {
       "id": "sci-fi-ion-blade",
@@ -22,6 +22,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T01:11:20Z"
+    },
+    {
+      "id": "retro-arcade-soda-can",
+      "name": "Retro Arcade Soda Can",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T00:59:30Z"
     },
     {
       "id": "sci-fi-landing-pad",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T00:05:24Z"
-    },
-    {
-      "id": "low-poly-stylized-cheese-wheel",
-      "name": "Low-Poly Stylized Cheese Wheel",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T00:02:34Z"
     }
   ]
 }

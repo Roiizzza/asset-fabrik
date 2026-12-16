@@ -1,0 +1,189 @@
+{
+  "id": "retro-arcade-soda-can",
+  "name": "Retro Arcade Soda Can",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "A low‑poly pixel‑style soda can with a pull tab, red label band and tiny condensation droplets.",
+  "tags": [
+    "soda",
+    "pixel",
+    "retro"
+  ],
+  "size_m": [
+    0.066,
+    0.066,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "aluminum",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed aluminum texture, matte finish"
+    },
+    {
+      "name": "label",
+      "color": "#FF3B30",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "condensation",
+      "color": "#FFFFFF",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T00:59:30Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7744,
+  "dims": [
+    0.066,
+    0.066,
+    0.12
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein roter Low-Poly-Zylinder mit Aluminium-Deckel und -Boden, der einer Soda-Dose ähnelt, aber Kondensation, Ringlasche, Verjüngung und Kontur fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein gerippter roter Zylinder mit grauem Deckel, der eher an eine Mülltonne denn an eine schlanke Soda-Dose erinnert und zentrale Details wie Pull-Tab, Kondensation und Kontur vermissen lässt.",
+      "geometry_problems": [
+        "Körper: Entferne die vertikalen Rillen und forme einen glatten Zylinder mit ca. 0.12 m Höhe und 0.066 m Durchmesser, damit die Dosen-Silhouette entsteht.",
+        "Deckel: Ersetze den dicken grauen Ring durch einen flachen Aluminium-Deckel mit zentraler Ring-Pull-Öffnung (Pull-Tab).",
+        "Oberfläche: Füge weiße Kondensationstropfen auf der roten Label-Fläche hinzu.",
+        "Kontur: Füge einen schwarzen pixeligen Umriss (Outline) um das gesamte Modell hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedrigpolydes rotes Dosen-Modell ohne Kondensationstropfen, schwarzen Umriss und deutliche Ringlasche, mit zu dunklem Rot und fehlender Aluminium-Oberflächenstruktur.",
+      "geometry_problems": [
+        "Kondensation: Verteilte weiße Tropfen (ca. 0.002 m Durchmesser) auf dem roten Körper hinzufügen, aktuell fehlen sie komplett.",
+        "Deckel: Ring-Pull-Öffnung in der Mitte des Deckels modellieren, ca. 0.01 m Durchmesser, aktuell nicht erkennbar.",
+        "Körper: Leicht nach unten verjüngen, Durchmesser am Boden um ca. 0.005 m reduzieren, aktuell zylindrisch."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine zu kurze, orangefarbene Dose ohne Pull-Tab und mit falschem Label-Design statt einer roten Retro-Soda-Dose.",
+      "geometry_problems": [
+        "Deckel: Fehlende Ring-Pull-Lasche als herausstehendes Element zentral auf dem Deckel hinzufügen (ca. 0.005 m hoch).",
+        "Körper: Höhe auf 0.12 m und Breite auf 0.066 m anpassen, aktuell zu kurz und zu breit (Verhältnis ca. 2.2:1 herstellen).",
+        "Kondensation: Weiße flache Flecken in kleine erhabene 3D-Tropfen umwandeln und auf der roten Fläche verteilen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein roter Low-Poly-Zylinder mit silbernem Deckel und Boden, der grob einer Soda-Dose ähnelt, aber Retro-Arcade-Merkmale wie Pull-Tab, Kondensation und pixeliger Umriss fehlen.",
+      "geometry_problems": [
+        "Deckel: Füge eine Ring-Pull-Öffnung als erhabene Lasche in der Mitte hinzu (ca. 0.015 m hoch, 0.02 m breit).",
+        "Körper: Füge kleine weiße Kondensationstropfen als separate Geometrie auf der roten Fläche hinzu (je ca. 0.003 m Durchmesser).",
+        "Körper: Verjünge den Zylinder leicht nach unten (Durchmesser oben ca. 0.066 m, unten ca. 0.06 m) und erzeuge pixelartige Stufenkanten statt glatter Low-Poly-Kanten.",
+        "Modell: Füge einen schwarzen Kontur-Umriss um das gesamte Objekt hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein roter Low-Poly-Zylinder mit Aluminium-Deckel und -Boden, der einer Soda-Dose ähnelt, aber Kondensation, Ringlasche, Verjüngung und Kontur fehlen.",
+      "geometry_problems": [
+        "Füge verteilte weiße Kondensationstropfen (ca. 0.002 m Durchmesser) auf der roten Körperoberfläche hinzu.",
+        "Modelliere eine herausstehende Ring-Pull-Lasche auf dem Aluminium-Deckel (ca. 0.01 m hoch, zentral).",
+        "Verjünge den roten Zylinder leicht nach unten (Durchmesser am Boden ca. 0.003 m kleiner als oben).",
+        "Füge einen schwarzen Kontur-Umriss um das gesamte Modell hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1098128,
+    "model.fbx": 1657388
+  }
+}
