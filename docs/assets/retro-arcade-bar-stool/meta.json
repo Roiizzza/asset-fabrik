@@ -1,0 +1,190 @@
+{
+  "id": "retro-arcade-bar-stool",
+  "name": "Retro Arcade Bar Stool",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "A low‑poly bar stool with a cylindrical seat, four legs, chrome footrest ring and a simple backrest.",
+  "tags": [
+    "stool",
+    "bar",
+    "retro"
+  ],
+  "size_m": [
+    0.45,
+    0.45,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#D32F2F",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless painted red metal texture, slight wear"
+    },
+    {
+      "name": "seat_plastic",
+      "color": "#000000",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "footrest_chrome",
+      "color": "#C0C0C0",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-16T00:30:57Z",
+  "method": "trellis",
+  "tris": 6774,
+  "verts": 4370,
+  "dims": [
+    0.446,
+    0.448,
+    1.1
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein schwarzer Barhocker mit braunen, fast geraden Beinen und einer silbernen Leiter-Fussstrebe statt rotem Rahmen und chromem Ring.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein schwarzer Barhocker mit braunen, fast geraden Beinen und einer silbernen Leiter-Fussstrebe statt rotem Rahmen und chromem Ring.",
+      "geometry_problems": [
+        "Beine: Die vier Beine sind braun statt rot und stehen zu parallel; sie sollen rot (#D32F2F) sein und von den Sitz-Ecken nach unten und aussen geneigt werden, sodass die Basis breiter als die Sitzflaeche ist.",
+        "Fussstrebe: Das aktuelle silberne Leiter-Profil entfernen und durch einen horizontalen chromen Ring (Torus-Segment) ersetzen, der alle vier Beine in mittlerer Hoehe verbindet.",
+        "Sitzrahmen: Ein flaches rotes Metallprofil umlaufend direkt unter der Sitzflaeche hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell zeigt einen gepolsterten Sessel mit Armlehnen, hoher Rueckenlehne und zentralem Fusskreuz statt eines einfachen Barhockers mit vier Beinen und quadratischem Sitz.",
+      "geometry_problems": [
+        "Sitz: Runde, gepolsterte Sitzflaeche durch schwarzes, leicht gewoelbtes Quadrat mit abgerundeten Ecken ersetzen (ca. 0,45 x 0,45 m, zentriert).",
+        "Beine: Zentrales schwarzes Fusskreuz und mittlere Saeule entfernen; vier rote Rechteckrohre als Beine an den Sitz-Ecken anbringen, nach unten und aussen geneigt (Trapezform).",
+        "Fussstrebe: Roten Ring um zentrale Saeule durch silbernen Chromring ersetzen, der alle vier Beine in mittlerer Hoehe verbindet.",
+        "Rueckenlehne/Armlehnen: Ueberdimensionale gepolsterte Rueckenlehne und Armlehnen entfernen oder auf einfache flache Rueckenlehne reduzieren (Referenz zeigt keine Armlehnen)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein roter Barhocker mit schwarzem Sitz und dunkelgrauen Beinen, aber die Sitzflaeche ist gewellt statt quadratisch, die Beine stehen parallel statt ausladend und die Fussstrebe fehlt als chromener Rin",
+      "geometry_problems": [
+        "Sitz: Form von gewellt/sattelfoermig zu flachem Quadrat mit abgerundeten Ecken aendern, Breite und Tiefe ca. 0.45 m.",
+        "Beine: Farbe von schwarz zu rot aendern und von den Sitz-Ecken nach unten und aussen geneigt (trapezfoermig) ausrichten statt parallel.",
+        "Fussstrebe: Durch einen waagerechten chromfarbenen Ring in mittlerer Hoehe ersetzen, der alle vier Beine verbindet.",
+        "Sitzrahmen: Flaches rotes Metallprofil umlaufend direkt unter der Sitzflaeche hinzufuegen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein roter Hocker mit Rückenlehne und mehreren horizontalen Streben statt eines Chromrings, mit dunkelrotem Sitz statt schwarzem.",
+      "geometry_problems": [
+        "Rückenlehne entfernen; das Referenzbild zeigt einen Barhocker ohne Rückenlehne.",
+        "Sitzteil: Form von gepolsterter Bank mit Lehne zu schwarzem, quadratischem Sitz mit abgerundeten Ecken ändern; Kanten abrunden.",
+        "Beine: Vier rote Rechteckrohre von den Sitz-Ecken nach unten und außen geneigt machen (trapezförmig, nach unten verbreitert), aktuell zu schmal und fast parallel.",
+        "Fußstrebe: Mehrere rote horizontale Streben durch einen einzelnen waagerechten chromenen Ring in mittlerer Höhe ersetzen, der alle vier Beine verbindet."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein roter Barhocker mit vier Beinen und unterer Querstrebe, aber ohne schwarzen Sitz und ohne Chrom-Fußstützenring.",
+      "geometry_problems": [
+        "Fußstrebe: Füge einen horizontalen Chromring (Torus-Segment) in mittlerer Beinhöhe hinzu, der alle vier Beine verbindet.",
+        "Untergestell: Entferne die untere rote Querstrebe zwischen den Beinen, da sie in der Referenz nicht vorkommt.",
+        "Sitz: Reduziere die Sitzdicke auf ca. 0.04 m und forme die Oberseite als flaches, leicht gewölbtes Quadrat mit abgerundeten Ecken.",
+        "Beine: Stelle sicher, dass die vier Beine von den Sitz-Ecken nach unten und außen geneigt sind (Trapezform), statt fast parallel zu verlaufen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 758244,
+    "model.fbx": 1524796
+  }
+}

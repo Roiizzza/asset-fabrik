@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T00:34:07Z",
-  "count": 113,
+  "generated": "2026-12-16T00:34:28Z",
+  "count": 114,
   "categories": {
+    "furniture": 10,
     "tools": 10,
     "vehicles": 10,
     "food": 10,
@@ -9,7 +10,6 @@
     "props": 10,
     "architecture": 10,
     "nature": 10,
-    "furniture": 9,
     "characters-accessories": 9,
     "decoration": 9,
     "sci-fi": 8,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-bar-stool",
+      "name": "Retro Arcade Bar Stool",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "A low‑poly bar stool with a cylindrical seat, four legs, chrome footrest ring and a simple backrest.",
+      "tags": [
+        "stool",
+        "bar",
+        "retro"
+      ],
+      "tris": 6774,
+      "dims": [
+        0.446,
+        0.448,
+        1.1
+      ],
+      "created": "2026-12-16T00:30:57Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "seat_plastic",
+        "footrest_chrome"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-bar-stool/model.glb",
+        "preview": "assets/retro-arcade-bar-stool/preview.webp",
+        "fbx": "assets/retro-arcade-bar-stool/model.fbx",
+        "concept": "assets/retro-arcade-bar-stool/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 758244,
+        "model.fbx": 1524796
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein schwarzer Barhocker mit braunen, fast geraden Beinen und einer silbernen Leiter-Fussstrebe statt rotem Rahmen und chromem Ring.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-carpenter-mallet",
       "name": "Medieval Carpenter Mallet",
