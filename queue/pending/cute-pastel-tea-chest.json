@@ -1,0 +1,47 @@
+{
+  "id": "cute-pastel-tea-chest",
+  "name": "Cute Pastel Tea Chest",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Eine kleine, quadratische Teekiste mit Scharnierdeckel, Metallbeschlägen, innenliegenden Fächern und einer zarten Blumenverzierung.",
+  "tags": [
+    "storage",
+    "tea",
+    "cute",
+    "pastel",
+    "domestic"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.25,
+    0.2,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "pastel_wood",
+      "color": "#e8d5c4",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light painted wood texture with subtle grain and soft brush strokes, top-down"
+    },
+    {
+      "name": "brass_hardware",
+      "color": "#d4a843",
+      "roughness": 0.3,
+      "metallic": 0.85
+    },
+    {
+      "name": "fabric_lining",
+      "color": "#ffb3d1",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft velvet fabric texture with subtle fiber direction, top-down"
+    }
+  ],
+  "image_prompt": "cute pastel tea chest, square wooden box with hinged lid, brass corner brackets and lock, interior divided into 9 small compartments, floral decal on lid, soft pink and mint colors, isolated on neutral background",
+  "trellis_prompt": "cute pastel wooden tea chest brass hinges compartments floral",
+  "build_notes": "Base box and lid box are separate cubes with chamfered edges. Four corner brackets are thin L-shaped boxes. Hinge is two flat boxes pinned with a cylinder. Lock plate is a flat box with a cylinder keyhole. Interior dividers are a 3x3 grid of thin wall boxes. Floral decal is a flat cylinder on lid. Feet are four small spheres. Handle on lid is a torus half.",
+  "created": "2026-12-16T01:13:32Z",
+  "attempts": 0
+}

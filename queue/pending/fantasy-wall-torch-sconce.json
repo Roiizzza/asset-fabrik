@@ -1,0 +1,46 @@
+{
+  "id": "fantasy-wall-torch-sconce",
+  "name": "Fantasy Wall Torch Sconce",
+  "category": "decoration",
+  "style": "hand-painted fantasy",
+  "description": "Eine verzierte Wandhalterung mit geschwungenem Arm, tropfendem Wachs und flackernder Flamme, typisch für Dungeons und Burgen.",
+  "tags": [
+    "wall-mounted",
+    "lighting",
+    "dungeon",
+    "medieval"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "iron_dark",
+      "color": "#2a2a2e",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged iron texture with subtle hammer marks and rust streaks, top-down"
+    },
+    {
+      "name": "wax",
+      "color": "#e8d0a8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dried wax texture with drips and uneven surface, top-down"
+    },
+    {
+      "name": "flame_emissive",
+      "color": "#ff9900",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "hand-painted fantasy wall torch sconce, wrought iron bracket with decorative curls, dripping wax candle, glowing orange flame, isolated on neutral grey background, stylized texture, game asset render",
+  "trellis_prompt": "hand-painted fantasy wrought iron wall sconce with wax candle flame",
+  "build_notes": "Base plate is a flattened box bolted to wall with four cylinder rivets. Curved arm uses two bent cylinder segments tapered at ends. Decorative curls are thin torus segments. Candle holder is a cylinder with a flared cone lip. Candle body is a tapered cylinder with sphere drips. Flame is a scaled cone with a sphere tip. Drip details are small flattened spheres along candle side.",
+  "created": "2026-12-16T01:13:32Z",
+  "attempts": 0
+}

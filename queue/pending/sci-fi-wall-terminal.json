@@ -1,0 +1,45 @@
+{
+  "id": "sci-fi-wall-terminal",
+  "name": "Sci-Fi Wall Terminal",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein wandmontiertes Bedienpult mit abgewinkeltem Screen, Tastenblock, Kartenleser und Statusleuchten für Sci-Fi-Korridore.",
+  "tags": [
+    "control-panel",
+    "interface",
+    "hard-surface",
+    "corridor"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.5,
+    0.15,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#3a3f4a",
+      "roughness": 0.3,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed aluminum panel texture with subtle hexagonal grid pattern, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffee",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "accent_lights",
+      "color": "#ff3366",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "low-poly stylized sci-fi wall terminal, angled metal housing, rectangular holographic screen, grid of square buttons, card slot, glowing status strips, isolated on neutral background, clean hard surface edges",
+  "trellis_prompt": "low-poly sci-fi wall terminal with screen buttons card reader",
+  "build_notes": "Main housing is a deep box with beveled front edge. Screen face is an inset box with emissive plane. Keyboard area is a grid of 16 small cube buttons. Card reader is a thin horizontal box with glowing slot. Top status bar uses three thin cylinder lights. Side vents are arrays of thin box slats. Mounting bracket is a flat L-shaped box behind unit. Antenna is a thin cylinder on top corner.",
+  "created": "2026-12-16T01:13:32Z",
+  "attempts": 0
+}

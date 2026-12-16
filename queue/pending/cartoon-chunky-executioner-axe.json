@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-executioner-axe",
+  "name": "Cartoon Chunky Executioner Axe",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Ein massives, überdimensioniertes Henkerbeil mit breiter Klinge, dickem Stiel, Metallbändern und einem keulenförmigen Gegengewicht.",
+  "tags": [
+    "heavy-weapon",
+    "axe",
+    "fantasy",
+    "oversized"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.7,
+    0.12,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "steel_blade",
+      "color": "#b0b8c0",
+      "roughness": 0.25,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture with subtle scratch lines, top-down"
+    },
+    {
+      "name": "wood_handle",
+      "color": "#4a3018",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain texture with visible knots, top-down"
+    },
+    {
+      "name": "iron_bands",
+      "color": "#3a3a3a",
+      "roughness": 0.4,
+      "metallic": 0.9
+    }
+  ],
+  "image_prompt": "cartoon chunky executioner axe, huge crescent steel blade with notch, thick wooden shaft wrapped in iron bands, large cylindrical pommel counterweight, exaggerated proportions, vibrant colors, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky oversized executioner axe steel blade wood handle",
+  "build_notes": "Blade is a wide curved box flattened, with a triangular notch cut via boolean. Blade spine is a thick box along top edge. Two iron bands are thin cylinders squashed around shaft. Shaft is a long octagonal prism. Grip area is a slightly thicker cylinder. Pommel is a large cylinder with chamfered ends. Spike on pommel is a small cone. Rivets are small spheres on bands.",
+  "created": "2026-12-16T01:13:32Z",
+  "attempts": 0
+}
