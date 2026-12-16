@@ -1,0 +1,47 @@
+{
+  "id": "low-poly-stylized-power-core",
+  "name": "Low-Poly Stylized Power Core",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein modularer Energiekern mit leuchtenden Panels und Verbindungsringen, ideal für Sci-Fi-Innenräume.",
+  "tags": [
+    "power-core",
+    "energy",
+    "modular",
+    "sci-fi"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    1.2,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#3a3f4b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed dark metal texture, top-down"
+    },
+    {
+      "name": "glass_panel",
+      "color": "#00bfff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless transparent blue glass texture with subtle grid lines"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless matte black rubber texture"
+    }
+  ],
+  "image_prompt": "Low-poly stylized sci-fi power core, central cylinder with glowing blue panels, surrounding rectangular modules and torus rings, isolated on neutral gray background, crisp lighting",
+  "trellis_prompt": "low-poly stylized sci-fi power core with glowing panels",
+  "build_notes": "Start with a tall central cylinder (height 1.8m, radius 0.25m). Attach four rectangular prisms around the midsection as side modules (0.4x0.3x0.6m). Add a torus ring at the top and bottom of the cylinder (radius 0.35m, tube 0.05m). Place four conical caps on the outer corners of the side modules. Insert two thin box connectors between side modules and central cylinder. Finish with small cylindrical bolts on each joint.",
+  "created": "2026-12-16T04:29:05Z",
+  "attempts": 0
+}

@@ -1,0 +1,40 @@
+{
+  "id": "medieval-stone-gargoyle-head",
+  "name": "Medieval Stone Gargoyle Head",
+  "category": "decoration",
+  "style": "medieval",
+  "description": "Ein grotesker Steinkopf mit Hörnern und offenen Mund, als Wandverzierung für Burgen.",
+  "tags": [
+    "gargoyle",
+    "stone",
+    "decoration",
+    "medieval"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.4,
+    0.35,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6b6b6b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless weathered stone texture with moss patches"
+    },
+    {
+      "name": "moss_accent",
+      "color": "#2e4d1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless dark green moss texture"
+    }
+  ],
+  "image_prompt": "Medieval stone gargoyle head, blocky geometric face with horn cones, hollow eye cylinders, open mouth box, ear boxes, flat base plate, isolated on neutral background",
+  "trellis_prompt": "medieval stone gargoyle head with horns and open mouth",
+  "build_notes": "Create a main head box (0.4x0.35x0.3m). Attach two cone horns on top sides (base radius 0.05m, height 0.15m). Add two cylindrical eye sockets (radius 0.03m, depth 0.05m). Form an open mouth with a shallow box (0.2x0.1x0.1m). Add two small boxes as ears on sides. Place a flat base plate box (0.45x0.4x0.05m) under the head. Apply stone material to all, moss accent on horn tips and eye rims.",
+  "created": "2026-12-16T04:29:05Z",
+  "attempts": 0
+}

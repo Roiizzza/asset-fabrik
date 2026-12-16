@@ -1,0 +1,47 @@
+{
+  "id": "medieval-leather-belt-pouch-set",
+  "name": "Medieval Leather Belt Pouch Set",
+  "category": "characters-accessories",
+  "style": "medieval",
+  "description": "Drei Lederbeutel an einem breiten Gürtel mit Schnalle, typisch für Abenteurer im Mittelalter.",
+  "tags": [
+    "belt-pouch",
+    "medieval",
+    "leather",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.2,
+    0.15,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#4b2e1e",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless dark brown leather grain texture"
+    },
+    {
+      "name": "iron_buckle",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless rough iron metal texture"
+    },
+    {
+      "name": "stitching",
+      "color": "#2b1b0e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless thin thread stitching pattern"
+    }
+  ],
+  "image_prompt": "Medieval leather belt pouch set, wide brown leather belt with iron buckle, three rectangular pouches with flap covers, visible stitching, isolated on neutral background",
+  "trellis_prompt": "medieval leather belt with three pouches and iron buckle",
+  "build_notes": "Model a long flat box for the belt strap (1.2x0.1x0.02m). Add a cylindrical buckle at center (radius 0.03m, height 0.02m). Create three pouch boxes (0.15x0.1x0.15m) spaced evenly along belt. Top each pouch with a conical flap (base radius 0.075m, height 0.05m). Add thin torus loops at pouch tops for strap attachment. Place small cylindrical rivets on belt and pouch corners. Finish with a stitched line texture along belt edges.",
+  "created": "2026-12-16T04:29:05Z",
+  "attempts": 0
+}

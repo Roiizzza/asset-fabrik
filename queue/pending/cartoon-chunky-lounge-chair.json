@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-lounge-chair",
+  "name": "Cartoon Chunky Lounge Chair",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, gemütlicher Sessel mit dicken Polstern und massiven Beinen im Cartoon-Look.",
+  "tags": [
+    "lounge-chair",
+    "furniture",
+    "cartoon",
+    "chunky"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.9,
+    0.9,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless light brown wood grain texture, top-down"
+    },
+    {
+      "name": "fabric_cushion",
+      "color": "#4aa5a5",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless teal fabric weave texture"
+    },
+    {
+      "name": "metal_leg",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless brushed steel texture"
+    }
+  ],
+  "image_prompt": "Cartoon chunky lounge chair, oversized seat and backrest with thick cushions, four sturdy cylindrical legs, bright teal fabric and warm wood, isolated on plain background",
+  "trellis_prompt": "cartoon chunky lounge chair with thick cushions",
+  "build_notes": "Create a large box for the seat (0.9x0.9x0.2m). Add a taller box behind it for the backrest (0.9x0.3x0.7m). Attach two armrest boxes on each side (0.2x0.5x0.3m). Place four thick cylinders as legs at the seat corners (radius 0.07m, height 0.4m). Add two cylindrical cushions on seat and backrest (radius 0.35m, height 0.15m). Top with a small box headrest. Finish with a decorative spherical knob on each armrest.",
+  "created": "2026-12-16T04:29:05Z",
+  "attempts": 0
+}
