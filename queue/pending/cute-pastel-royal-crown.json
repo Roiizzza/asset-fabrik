@@ -45,5 +45,6 @@
   "trellis_prompt": "cute pastel gold crown red velvet cap ermine trim gems",
   "build_notes": "Base ring is a torus. Five points are cones on boxes (fleur-de-lis style). Top spheres on points are small spheres. Central orb is a sphere on a box column. Cross is two intersecting boxes on orb. Velvet cap is a flattened sphere inside ring. Ermine trim is a thin torus at base. Eight gem settings are cylinders. Gems are octahedrons (two cones base-to-base).",
   "created": "2026-12-16T08:02:05Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
