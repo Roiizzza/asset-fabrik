@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T16:03:15Z",
-  "pending": 27,
-  "failed": 78,
-  "today": 114,
+  "updated": "2026-12-16T16:03:47Z",
+  "pending": 24,
+  "failed": 80,
+  "today": 115,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 114,
-    "trixie": 114,
-    "vera": 508,
-    "ida": 27
+    "flo": 115,
+    "trixie": 115,
+    "vera": 513,
+    "ida": 24
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 2
     }
   ],
-  "total": 144,
+  "total": 145,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-sample-case",
+      "name": "Sci-Fi Hard Surface Sample Case",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T16:03:12Z"
+    },
     {
       "id": "sci-fi-hard-surface-modular-crate",
       "name": "Sci-Fi Hard Surface Modular Crate",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T14:50:10Z"
-    },
-    {
-      "id": "low-poly-stylized-mine-cart",
-      "name": "Low-Poly Stylized Mine Cart",
-      "score": 8,
-      "method": "trellis",
-      "created": "2026-12-16T14:43:42Z"
     }
   ]
 }

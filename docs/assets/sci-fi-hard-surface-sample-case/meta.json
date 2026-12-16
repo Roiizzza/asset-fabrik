@@ -1,0 +1,194 @@
+{
+  "id": "sci-fi-hard-surface-sample-case",
+  "name": "Sci-Fi Hard Surface Sample Case",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein robuster sci-fi Probenkoffer mit versiegeltem Deckel, Scharnieren, Verschlüssen, Tragegriff und Innenfach-Raster. Für xenobiologische oder mineralische Samples.",
+  "tags": [
+    "case",
+    "sample",
+    "storage",
+    "xenobiology"
+  ],
+  "size_m": [
+    0.5,
+    0.35,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "case_shell",
+      "color": "#D9D9D9",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sci-fi hard case shell texture, white grey panel lines, carbon fiber weave"
+    },
+    {
+      "name": "trim_accent",
+      "color": "#FF8C33",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable anodized orange aluminum trim texture, sharp edges"
+    },
+    {
+      "name": "glass_window",
+      "color": "#4DB6AC",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sci-fi transparent display glass, cyan tint, holo grid lines"
+    }
+  ],
+  "created": "2026-12-16T16:03:12Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9543,
+  "dims": [
+    0.098,
+    0.157,
+    0.18
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer Sci-Fi-Probenkoffer mit orangefarbenen Kanten und türkisen Fenstern, aber mit zu stark abgerundeten Ecken und fehlenden Oberflächentexturen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein überladenes, dunkelgraues Sci-Fi-Tür-Element mit blauen Akzenten statt eines einfachen weißen Probenkoffers mit orangefarbenen Kanten.",
+      "geometry_problems": [
+        "Gehäuse: Die aktuelle komplexe Tür-Form mit seitlichen Paneelen und Vorsprüngen entfernen und durch einen einfachen Quader mit abgeschrägten Kanten ersetzen, Zielgröße ca. 0.5 x 0.35 x 0.18 m.",
+        "Kantenleisten: Orangefarbene Akzentstreifen an allen sichtbaren senkrechten und oberen Kanten des Gehäuses hinzufügen.",
+        "Frontfenster: Das zentrale dunkle Paneel durch ein großes, versenktes Rechteck mit orangefarbener Einfassung ersetzen.",
+        "Lüftungsgitter: Ein perforiertes Rechteck an der unteren rechten Seite des Gehäuses hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Sci-Fi-Probenkoffer mit orangefarbenen Kanten und türkisen Fenstern, aber mit zu stark abgerundeten Ecken und fehlenden Oberflächentexturen.",
+      "geometry_problems": [
+        "Gehäuse: Ecken zu stark abgerundet (Radius ca. 0.04 m), Referenz hat scharfe abgeschrägte Kanten; Abrundung auf max. 0.01 m reduzieren oder Fase anlegen.",
+        "Rückseite: Unerwartetes vertikales türkises Element in der Mitte, das in der Referenz nicht vorkommt; entfernen oder an Rückseite des Koffers anpassen.",
+        "Lüftungsgitter: Auf der rechten Seite unten zu flach und ohne Tiefe; als versenktes perforiertes Rechteck mit ca. 0.02 m Tiefe ausführen.",
+        "Frontfenster: Versenkung zu gering, sollte tiefer in das Gehäuse eingelassen sein (ca. 0.03 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, kompakter Sci-Fi-Koffer mit Deckel und Nieten, der dem hellgrauen, flachen Probenkoffer mit Fenstern und Lüftungsgitter nicht ähnelt.",
+      "geometry_problems": [
+        "case_shell: Geometrie von kompaktem Deckelkoffer in flachen, aufrechten Kasten mit abgeschrägten Ecken umbauen; Höhe auf ca. 0.18 m, Breite ca. 0.5 m, Tiefe ca. 0.35 m anpassen.",
+        "glass_window: Großes, versenktes Frontfenster mit orangefarbener Einfassung an der Front Mitte-oben hinzufügen.",
+        "glass_window: Kleineres, versenktes Seitenfenster mit orangefarbener Einfassung an der rechten Seite Mitte-oben hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer, komplexer Sci-Fi-Rahmen mit orangefarbenen Akzenten, der nur grob an einen Probenkoffer erinnert und dem hellgrauen Referenzmodell stark abweicht.",
+      "geometry_problems": [
+        "case_shell: Gehäuse ist dunkelgrau und zu komplex statt ein einfacher hellgrauer Quader mit abgeschrägten Ecken; auf hellgrauen Block vereinfachen, ca. 0.5x0.35x0.18 m.",
+        "front_window: Großes versenktes Frontfenster mit orangefarbener Einfassung fehlt; stattdessen dunkle Platten mit orangefarbenen Streifen; großes türkises Rechteck in der Frontmitte oben einfügen.",
+        "vent_grille: Lüftungsgitter auf der rechten Seite unten fehlt; perforiertes Rechteck hinzufügen.",
+        "handle_slot: Schmaler vertikaler Schlitz als Griff/Verschluss an der Front unten rechts fehlt; schmalen vertikalen Ausschnitt hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein komplexes Sci-Fi-Gerät mit seitlichen Flossen, zentralem Kreis und unterer Klappe, kein einfacher Probenkoffer.",
+      "geometry_problems": [
+        "Gehäuse: Vereinfache den Korpus zu einem rechteckigen Block mit abgeschrägten Ecken, ca. 0.5 m breit, 0.35 m tief, 0.18 m hoch, entferne seitliche Flossen und oberen Aufsatz.",
+        "Frontfenster: Ersetze den zentralen runden Bereich durch ein großes, versenktes rechteckiges Fenster mit orangefarbener Einfassung in der oberen Frontmitte.",
+        "Seitliches Fenster: Füge auf der rechten Seite Mitte-oben ein kleines, versenktes rechteckiges Fenster mit orangefarbener Einfassung hinzu.",
+        "Lüftungsgitter: Füge auf der rechten Seite unten ein perforiertes Rechteck als Lüftungsgitter hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1139776,
+    "model.fbx": 1896124
+  }
+}
