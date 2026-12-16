@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T11:14:25Z",
-  "pending": 5,
+  "updated": "2026-12-16T11:27:31Z",
+  "pending": 10,
   "failed": 63,
-  "today": 101,
+  "today": 102,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 101,
-    "trixie": 101,
-    "vera": 450,
-    "ida": 5
+    "flo": 102,
+    "trixie": 102,
+    "vera": 455,
+    "ida": 10
   },
-  "total": 131,
+  "total": 132,
   "recent": [
+    {
+      "id": "fantasy-spellbook-case",
+      "name": "Fantasy Spellbook Case",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T11:07:33Z"
+    },
     {
       "id": "medieval-portcullis-gate",
       "name": "Medieval Portcullis Gate",
@@ -64,13 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T09:48:22Z"
-    },
-    {
-      "id": "medieval-standing-stone",
-      "name": "Medieval Standing Stone",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T09:46:34Z"
     }
   ]
 }

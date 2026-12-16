@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T11:14:25Z",
-  "count": 131,
+  "generated": "2026-12-16T11:27:31Z",
+  "count": 132,
   "categories": {
+    "containers": 12,
     "architecture": 12,
     "tools": 12,
     "nature": 12,
@@ -9,7 +10,6 @@
     "props": 11,
     "furniture": 11,
     "decoration": 11,
-    "containers": 11,
     "characters-accessories": 11,
     "weapons": 10,
     "vehicles": 10,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "fantasy-spellbook-case",
+      "name": "Fantasy Spellbook Case",
+      "category": "containers",
+      "style": "hand-painted fantasy",
+      "description": "Ein reich verzierter Lederband-Umschlag für ein Zauberbuch mit Messingbeschlägen, Eckenschonern, Schnappschloss und Edelsteinverzierung.",
+      "tags": [
+        "spellbook",
+        "case",
+        "leather",
+        "brass",
+        "fantasy-container"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.627,
+        0.728,
+        0.3
+      ],
+      "created": "2026-12-16T11:07:33Z",
+      "method": "trellis",
+      "materials": [
+        "dyed_leather",
+        "brass_fittings",
+        "gemstone"
+      ],
+      "files": {
+        "glb": "assets/fantasy-spellbook-case/model.glb",
+        "preview": "assets/fantasy-spellbook-case/preview.webp",
+        "fbx": "assets/fantasy-spellbook-case/model.fbx",
+        "concept": "assets/fantasy-spellbook-case/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125512,
+        "model.fbx": 1908444
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein flaches, buchähnliches Fantasy-Gehäuse mit Messing-Eckbeschlägen, Lederriemen und zentralem lila Edelstein, das aber zu breit und zu flach im Vergleich zur würfelförmigen Referenz ist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 4,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-portcullis-gate",
       "name": "Medieval Portcullis Gate",

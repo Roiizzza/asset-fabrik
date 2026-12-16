@@ -42,6 +42,6 @@
   "trellis_prompt": "retro arcade chunky hover scooter vehicle",
   "build_notes": "Chassis is a long horizontal box with rounded corners via bevel. Seat is a thinner box on top rear. Handlebar stem is a vertical cylinder. Grips are two small cylinders at stem ends. Four hover pads are flat cylinders at bottom corners. Two thruster cones attach to rear underside. Dashboard is a sloped box at front. Antenna is a thin cylinder with a cone tip on dashboard.",
   "created": "2026-12-16T10:17:10Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

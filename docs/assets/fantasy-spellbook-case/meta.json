@@ -1,0 +1,192 @@
+{
+  "id": "fantasy-spellbook-case",
+  "name": "Fantasy Spellbook Case",
+  "category": "containers",
+  "style": "hand-painted fantasy",
+  "description": "Ein reich verzierter Lederband-Umschlag für ein Zauberbuch mit Messingbeschlägen, Eckenschonern, Schnappschloss und Edelsteinverzierung.",
+  "tags": [
+    "spellbook",
+    "case",
+    "leather",
+    "brass",
+    "fantasy-container"
+  ],
+  "size_m": [
+    0.4,
+    0.15,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "dyed_leather",
+      "color": "#3D4855",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable embossed leather texture with fantasy tooling patterns, top-down"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#C9A665",
+      "roughness": 0.3,
+      "metallic": 0.95
+    },
+    {
+      "name": "gemstone",
+      "color": "#C8A2E8",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T11:07:33Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9298,
+  "dims": [
+    0.627,
+    0.728,
+    0.3
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein flaches, buchähnliches Fantasy-Gehäuse mit Messing-Eckbeschlägen, Lederriemen und zentralem lila Edelstein, das aber zu breit und zu flach im Vergleich zur würfelförmigen Referenz ist.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 7,
+      "proportionen": 4,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle Lederkiste mit Messingbändern und Beschlägen, die jedoch den zentralen lila Edelstein und die pyramidenstumpfförmigen Eckbeschläge vermisst und stattdessen vertikale Bänder zeigt.",
+      "geometry_problems": [
+        "Verschluss: Zentralen lila Edelstein (ca. 0.04 m Durchmesser) in Messing-Sternfassung am rechten Riemen hinzufügen, da er komplett fehlt.",
+        "Eckbeschläge: 8 pyramidenstumpfförmige Messingplatten (je ca. 0.06 m hoch) an allen 8 Ecken (4 oben, 4 unten) hinzufügen, statt aktueller einfacher Eckkappen.",
+        "Riemen: Zusätzliche vertikale Lederbänder an den Ecken entfernen und auf die 2 beschriebenen horizontalen Riemen um die Körpermitte (je ca. 0.05 m breit) reduzieren.",
+        "Schnalle: Messingschnalle am linken Riemen (ca. 0.05 m) korrekt platzieren und aktuelle mittlere Griff-ähnliche Vorrichtung entfernen oder anpassen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches Buch mit sichtbaren Seiten und goldenen Eckbeschlägen statt eines würfelförmigen, geschlossenen Zauberbuch-Umschlags.",
+      "geometry_problems": [
+        "Korpus: Von flachem Buch mit sichtbarem Seitenblock zu würfelförmiger Kiste mit ca. 1:1:1 Kantenverhältnis umformen.",
+        "Verschluss: Fehlenden zentralen lila Edelstein und Messing-Sternfassung am rechten Riemen hinzufügen, aktuellen goldenen Bügelverschluss ersetzen.",
+        "Riemen: Zwei fehlende horizontale Lederbänder um die Körpermitte hinzufügen.",
+        "Eckbeschläge: Fehlende untere 4 Eckplatten hinzufügen, sodass insgesamt 8 pyramidenstumpfförmige Messingplatten an allen Ecken vorhanden sind."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flaches, lila Lederbuch mit goldenen Eckbeschlägen und zentralem Edelstein statt der dunkelblau-grauen würfelförmigen Kiste mit rechtsseitigem Verschluss.",
+      "geometry_problems": [
+        "Korpus: Ändere die Silhouette von flachem Buchformat zu würfelförmigem Quader mit annähernd gleichen Kantenlängen (ca. 1:1:1), aktuell zu niedrig und zu breit.",
+        "Verschluss: Versetze den Edelstein-Verschluss von der Frontmitte an den rechten Lederriemen.",
+        "Schnalle: Setze die Messingschnalle am linken Lederriemen statt in der Mitte."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flaches Lederbuch mit Messingriemen und Eckbeschlägen, das nicht würfelförmig ist und den zentralen Edelstein sowie die Schnalle vermissen lässt.",
+      "geometry_problems": [
+        "Korpus: Von flachem Buchformat zu würfelförmigem Quader umformen, Höhe auf ca. 0.3 m und Tiefe auf ca. 0.15 m anpassen (Referenz-Verhältnis ca. 1:1:1).",
+        "Verschluss: Zentralen Messing-Sternfassung mit lila Edelstein am rechten Riemen hinzufügen.",
+        "Schnalle: Messingschnalle am linken Riemen hinzufügen.",
+        "Eckbeschläge: Von flachen Platten zu pyramidenstumpfförmigen Beschlägen an allen 8 Ecken umformen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein flaches, buchähnliches Fantasy-Gehäuse mit Messing-Eckbeschlägen, Lederriemen und zentralem lila Edelstein, das aber zu breit und zu flach im Vergleich zur würfelförmigen Referenz ist.",
+      "geometry_problems": [
+        "Korpus: Zu flach und zu breit; auf würfelförmige Proportionen (ca. 1:1:1) anpassen, um der Referenzsilhouette zu entsprechen.",
+        "Eckbeschläge: Pyramidenstumpf-Form stärker herausarbeiten, aktuell zu flach und wenig räumlich ausgeprägt.",
+        "Verschluss: Zentrale Messing-Sternfassung um den Edelstein hinzufügen, aktuell fehlt die Fassung.",
+        "Schnalle: Linke Riemenschnalle als separates, klar erkennbares Teil ausarbeiten, aktuell mit dem Riemen verschmolzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 4,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1125512,
+    "model.fbx": 1908444
+  }
+}
