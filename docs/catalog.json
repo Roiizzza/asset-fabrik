@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T07:14:02Z",
-  "count": 109,
+  "generated": "2026-12-16T07:20:15Z",
+  "count": 110,
   "categories": {
+    "characters-accessories": 10,
     "food": 10,
     "tools": 10,
     "props": 10,
     "nature": 10,
     "architecture": 10,
     "vehicles": 10,
-    "characters-accessories": 9,
     "containers": 9,
     "furniture": 9,
     "weapons": 8,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-scrap-gas-mask",
+      "name": "Post-Apocalyptic Scrap Gas Mask",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "description": "A rugged gas mask assembled from scrap metal, rubber hose, and cracked lenses.",
+      "tags": [
+        "accessory",
+        "gas-mask",
+        "post-apocalyptic"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.17,
+        0.26,
+        0.25
+      ],
+      "created": "2026-12-16T07:14:09Z",
+      "method": "trellis",
+      "materials": [
+        "scrap_metal",
+        "rubber_hose",
+        "lens_glass"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-gas-mask/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-gas-mask/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-gas-mask/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-gas-mask/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1113928,
+        "model.fbx": 1890380
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine dunkle Gasmaske mit einem einzelnen zentralen Filter vorne statt zwei seitlichen Filtern, die charakteristische Schrott-Silhouette fehlt weitgehend.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-donut-tower",
       "name": "Cartoon Chunky Donut Tower",
@@ -3501,60 +3555,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -3606,6 +3606,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

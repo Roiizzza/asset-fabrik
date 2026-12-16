@@ -1,0 +1,193 @@
+{
+  "id": "post-apocalyptic-scrap-gas-mask",
+  "name": "Post-Apocalyptic Scrap Gas Mask",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "A rugged gas mask assembled from scrap metal, rubber hose, and cracked lenses.",
+  "tags": [
+    "accessory",
+    "gas-mask",
+    "post-apocalyptic"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#5d4037",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless rusted metal texture, top-down"
+    },
+    {
+      "name": "rubber_hose",
+      "color": "#2b2b2b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless rubber hose texture, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#1a1a1a",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless cracked glass texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:14:09Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10133,
+  "dims": [
+    0.17,
+    0.26,
+    0.25
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine dunkle Gasmaske mit einem einzelnen zentralen Filter vorne statt zwei seitlichen Filtern, die charakteristische Schrott-Silhouette fehlt weitgehend.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 6
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grauer, klobiger Low-Poly-Behälter mit rundem Deckel, der keinerlei Merkmale einer Schrott-Gasmaske zeigt.",
+      "geometry_problems": [
+        "Hauptschale: Von klobigem Topf mit Kuppel zu eiförmiger, nach oben verjüngter Schale umformen (ca. 0,2 m breit, 0,25 m hoch), mit seitlichen Ansätzen für Filter.",
+        "Filter: Zwei Zylinder (Ø ca. 0,06 m, Höhe ca. 0,08 m) unten links und rechts an die Hauptschale anbringen, mit offenen Rohrenden nach vorne.",
+        "Gläser: Zwei runde Einsätze (Ø ca. 0,05 m) oben links und rechts in die Hauptschale einfügen, umgeben von Metallringen.",
+        "Kopfband und Schläuche: Ein Kopfband oben zentral und gerippte Schläuche seitlich hinter den Filtern hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine braune, eimerartige Gasmaske mit offenem Oberteil, einem zentralen Filter vorne und fehlenden seitlichen Filtern sowie Schläuchen.",
+      "geometry_problems": [
+        "Hauptschale: Oberes offenes Loch schließen und Form von zylindrisch/eimerartig zu eiförmig sowie kuppelförmig ändern, Gesamtmaße ca. 0.2 m Breite x 0.25 m Höhe.",
+        "Filter: Einzelnen zentralen Filter entfernen, zwei zylindrische Filter (Ø ca. 0.06 m, Länge ca. 0.08 m) unten links und rechts an der Hauptschale befestigen, offene Rohrenden zeigen nach vorne.",
+        "Schläuche: Zwei gerippte Gummischläuche (Länge ca. 0.1 m, Ø ca. 0.03 m) seitlich hinter den Filtern anbringen.",
+        "Kopfband: Kopfband von aktueller seitlicher Position nach oben zentral versetzen und mit kurzen Laschen an den beiden Brillengläsern befestigen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kantiges, grob gearbeitetes Gasmaske-Modell mit eckigen Gläsern und falsch ausgerichteten Filtern, das die Referenz nur annähernd widerspiegelt.",
+      "geometry_problems": [
+        "Gläser: Von eckig auf rund ändern, Durchmesser ca. 0.04 m, Position oben links und rechts in Metallringen.",
+        "Filter: Von Trichter-Form zu Zylinder mit offener Vorderseite ändern, Länge ca. 0.08 m, Durchmesser ca. 0.06 m, Öffnung nach vorne gerichtet.",
+        "Hauptschale: Von kantig zu eiförmig/kuppelförmig glätten, Höhe ca. 0.25 m, Breite ca. 0.2 m.",
+        "Ventil: Unten zentral hinzufügen, klein, rund, ca. 0.02 m Durchmesser."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle Gasmaske mit einem einzelnen zentralen Filter vorne statt zwei seitlichen Filtern, die charakteristische Schrott-Silhouette fehlt weitgehend.",
+      "geometry_problems": [
+        "Filter: Ersetze den einzelnen zentralen Filter durch zwei zylindrische Filter unten links und rechts am Hauptkorpus, offene Rohrenden nach vorne gerichtet, Durchmesser ca. 0.06 m, Höhe ca. 0.08 m.",
+        "Hauptschale: Verbreitere die Hauptschale und senke die Gesamthöhe, damit das Verhältnis Höhe:Breite ca. 1.3:1 entspricht (aktuell zu hoch und schmal), Zielmaße ca. 0.2 m Breite x 0.25 m Höhe.",
+        "Gläser: Setze zwei runde Gläser oben links und rechts in die Hauptschale, vergrößere sie auf ca. 0.05 m Durchmesser und fasse sie in Metallringe ein.",
+        "Kopfband: Verbinde das Kopfband mit seitlichen Laschen direkt an den Glasfassungen, damit es nicht schwebend wirkt und oben zentral verläuft."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine rundliche Gasmaske mit zwei Gläsern und zentralem Filter-Stack, die die charakteristischen seitlichen Filter, Risse und Nieten der Referenz vermisst.",
+      "geometry_problems": [
+        "Zwei seitliche Filter-Zylinder mit offenen Rohrenden nach vorne fehlen. Zwei Zylinder (ca. 0.06 m Durchmesser, 0.08 m Höhe) links und rechts unter den Gläsern hinzufügen.",
+        "Hauptschale ist zu kugelförmig statt eiförmig und nach oben verjüngt. Hauptschale in die Höhe strecken und nach oben zulaufen lassen (Höhe:Breite ca. 1.3:1).",
+        "Gerippte Schläuche seitlich hinter den Filtern fehlen. Gerippte Schläuche (ca. 0.02 m Durchmesser) seitlich hinter den Filteransätzen hinzufügen.",
+        "Nieten um Gläser und Filteransätze fehlen. Kleine runde Nieten (ca. 0.005 m) um die Glasringe und Filteransätze verteilen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1113928,
+    "model.fbx": 1890380
+  }
+}

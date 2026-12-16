@@ -35,5 +35,6 @@
   "trellis_prompt": "hand-painted fantasy hanging lantern with stained glass",
   "build_notes": "The lantern frame starts with a vertical cylinder for the central pole. A tapered cone on top forms the roof. Four curved boxes create the decorative arms. A torus rings the middle as a decorative band. Eight thin boxes form the glass panel frames. Small cylinders at the bottom act as chain links. A flat box at the base serves as the mounting plate. All pieces are arranged symmetrically.",
   "created": "2026-12-16T06:53:37Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

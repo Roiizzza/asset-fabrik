@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T07:14:02Z",
-  "pending": 12,
+  "updated": "2026-12-16T07:20:15Z",
+  "pending": 17,
   "failed": 46,
-  "today": 79,
+  "today": 80,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 79,
-    "trixie": 79,
-    "vera": 356,
-    "ida": 12
+    "flo": 80,
+    "trixie": 80,
+    "vera": 361,
+    "ida": 17
   },
-  "total": 109,
+  "total": 110,
   "recent": [
+    {
+      "id": "post-apocalyptic-scrap-gas-mask",
+      "name": "Post-Apocalyptic Scrap Gas Mask",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T07:14:09Z"
+    },
     {
       "id": "cartoon-chunky-donut-tower",
       "name": "Cartoon Chunky Donut Tower",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:42:40Z"
-    },
-    {
-      "id": "cute-pastel-robot-backpack",
-      "name": "Cute Pastel Robot Backpack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:41:59Z"
     }
   ]
 }
