@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly stylized wood and steel brace drill with u-frame and chuck",
   "build_notes": "Two long boxes form the parallel sides of the U-frame, connected by a box at the bottom. A horizontal cylinder through the top box forms the spindle. A cone at the spindle end centers the bit. Four tapered boxes around the spindle tip form the chuck jaws. A cylinder on the side of the frame is the crank handle. A sphere or flattened sphere on top of the frame is the head knob. A small box on the frame side is the ratchet selector. A short cylinder below the chuck represents the bit shank.",
   "created": "2026-12-16T06:32:24Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
