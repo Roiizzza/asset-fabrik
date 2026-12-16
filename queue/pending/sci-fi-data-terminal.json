@@ -1,0 +1,44 @@
+{
+  "id": "sci-fi-data-terminal",
+  "name": "Sci-Fi Data Terminal",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "A compact wall‑mounted data terminal with a glowing screen, keyboard slab, antenna and cooling vents.",
+  "tags": [
+    "terminal",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.3,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "hull",
+      "color": "#2b2b2b",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless brushed dark metal panel texture, subtle scratches, top-down"
+    },
+    {
+      "name": "screen",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "accent",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface wall-mounted data terminal, angular metal hull, glowing screen, antenna, cooling vents, neutral gray background, orthographic view",
+  "trellis_prompt": "low-poly sci-fi data terminal with screen and antenna",
+  "build_notes": "Start with a rectangular box for the main chassis (0.6x0.3x0.9 m). Attach a thinner box on the front for the screen panel. Add a flat box on the lower front for the keyboard. Place a vertical cylinder on top for the antenna. Add four thin box vents on the sides. Include two side panel boxes flanking the chassis. Finish with a cylindrical cable conduit at the rear.",
+  "created": "2026-12-16T00:13:24Z",
+  "attempts": 0
+}

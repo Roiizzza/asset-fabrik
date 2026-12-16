@@ -1,0 +1,44 @@
+{
+  "id": "retro-arcade-bar-stool",
+  "name": "Retro Arcade Bar Stool",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "A low‑poly bar stool with a cylindrical seat, four legs, chrome footrest ring and a simple backrest.",
+  "tags": [
+    "stool",
+    "bar",
+    "retro"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.45,
+    0.45,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#cc0000",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless painted red metal texture, slight wear"
+    },
+    {
+      "name": "seat_plastic",
+      "color": "#111111",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "footrest_chrome",
+      "color": "#e0e0e0",
+      "roughness": 0.2,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "retro arcade style bar stool, low-poly, red painted metal frame, black plastic seat, chrome footrest ring, isolated on neutral background",
+  "trellis_prompt": "retro arcade bar stool with footrest ring",
+  "build_notes": "Model a short cylinder for the seat (diameter 0.45 m, height 0.05 m). Add four leg cylinders (0.04 m diameter, 0.9 m tall) at the seat corners. Connect legs with a torus footrest ring at 0.3 m height. Attach a vertical box backrest behind the seat. Place a base plate box under the legs. Add four small box braces between legs and seat. Finish with a thin cushion box on the seat.",
+  "created": "2026-12-16T00:13:24Z",
+  "attempts": 0
+}
