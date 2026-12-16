@@ -1,0 +1,194 @@
+{
+  "id": "medieval-supply-crate",
+  "name": "Medieval Supply Crate",
+  "category": "containers",
+  "style": "medieval",
+  "description": "Eine robuste Holzkiste mit Eiseneckbeschlägen, Bändern und einem Vorhängeschloss. Wirkt wetterfest und stapelbar, ideal für Burghöfe oder Karawanen.",
+  "tags": [
+    "medieval",
+    "crate",
+    "storage",
+    "wood",
+    "iron",
+    "logistics"
+  ],
+  "size_m": [
+    0.8,
+    0.6,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "aged_wood",
+      "color": "#5c574c",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged wooden plank texture, visible grain, knots, cracks, weathered grey-brown, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#6b7072",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable wrought iron texture, dark rough metal with hammer marks and rust spots, top-down"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#9a8262",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, dark brown, visible pores and creases, top-down"
+    }
+  ],
+  "created": "2026-12-16T05:40:29Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8112,
+  "dims": [
+    0.55,
+    0.551,
+    0.55
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob ähnliche Holzkiste mit Eisenbeschlägen, aber der Deckel übersteht nicht, die Planken sind vertikal statt waagerecht und die Seilgriffe fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grober, untexturierter Holzkasten-Block ohne erkennbare Eisenbeschläge, Schloss oder Griffe.",
+      "geometry_problems": [
+        "Eckbeschläge: Füge an allen 8 sichtbaren Ecken eiserne Winkelplatten (ca. 0.08 x 0.08 m) mit Nieten hinzu, ausgerichtet an den Eckpfosten.",
+        "Verschluss: Füge zentral vorne eine eiserne Klappe mit Haken und ein messingfarbenes Vorhängeschloss (ca. 0.1 m hoch) hinzu.",
+        "Seilgriffe: Füge an linker und rechter Seite seilartige Griffe (ca. 0.15 m lang) an den Seitenwänden hinzu.",
+        "Kantenbänder: Füge eiserne Streben an den senkrechten Kanten und einen zentralen Deckelriemen vorne nach hinten hinzu (ca. 0.04 m breit)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob ähnliche Holzkiste mit Eisenbändern, die jedoch das zentrale Vorhängeschloss und die seitlichen Seilgriffe vermissen lässt.",
+      "geometry_problems": [
+        "Verschluss: Zentral vorne fehlendes eisernes Vorhängeschloss mit Klappe und Haken hinzufügen, ca. 0.1 m hoch, messingfarben.",
+        "Griff links: Seilartigen Griff an der linken Seite des Korpus befestigen, ca. 0.15 m lang.",
+        "Griff rechts: Seilartigen Griff an der rechten Seite des Korpus befestigen, ca. 0.15 m lang.",
+        "Eckbeschläge: Die 8 eisernen Winkelplatten an allen Ecken (oben/unten, vorne/hinten) als deutlich 3D-Ausgeprägte Platten mit Nieten modellieren, statt flacher Bänder."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Holzkiste mit Eisenbändern, die jedoch das zentrale Vorhängeschloss und die seitlichen Seilgriffe der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Verschluss: Füge zentral vorne ein messingenes Vorhängeschloss mit Bügel an der eisernen Klappe hinzu, das aktuell fehlt.",
+        "Griffe: Füge an linker und rechter Seite je ein seilartiges Griffband hinzu, das aktuell fehlt.",
+        "Korpus: Erhöhe die Gesamthöhe um ca. 0.08 m, um das würfelförmige Verhältnis der Referenz (ca. 1:1:1) besser zu treffen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle Holzkiste mit Eisenbeschlägen, die der Referenz grob ähnelt, aber durch fehlende Griffe, fehlendes Vorhängeschloss und falsche Proportionen abweicht.",
+      "geometry_problems": [
+        "Seilgriffe an linker und rechter Seite fehlen komplett; seilartige Bänder an den Seiten hinzufügen.",
+        "Vorhängeschloss fehlt als 3D-Objekt mit Bügel zentral vorne; messingfarbenes Schloss mit Bügel hinzufügen.",
+        "Korpus zu breit und zu flach im Vergleich zur Referenz (0.8x0.6x0.55 m); auf würfelförmigeres Verhältnis korrigieren."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob ähnliche Holzkiste mit Eisenbeschlägen, aber der Deckel übersteht nicht, die Planken sind vertikal statt waagerecht und die Seilgriffe fehlen.",
+      "geometry_problems": [
+        "Deckel: Um ca. 0.03 m über den Korpus überstehen lassen (aktuell bündig/eingelassen).",
+        "Korpus: Holzplanken an Front und Seite von vertikal auf waagerecht ausrichten.",
+        "Seiten: Zwei seilartige Griffe an linker und rechter Seite hinzufügen.",
+        "Vorderseite: Zentrale eiserne Klappe mit Haken über dem Vorhängeschloss hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1133020,
+    "model.fbx": 1817740
+  }
+}

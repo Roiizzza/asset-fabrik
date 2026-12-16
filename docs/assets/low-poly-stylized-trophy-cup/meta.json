@@ -1,0 +1,166 @@
+{
+  "id": "low-poly-stylized-trophy-cup",
+  "name": "Low-Poly Stylized Trophy Cup",
+  "category": "decoration",
+  "style": "cute pastel",
+  "description": "Ein pastellfarbener Pokal mit breiter Schale, schlankem Stiel und dekorativen Henkeln.",
+  "tags": [
+    "trophy",
+    "cup",
+    "decoration",
+    "pastel"
+  ],
+  "size_m": [
+    0.25,
+    0.25,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "cup",
+      "color": "#FFC0CB",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed ceramic texture, top-down"
+    },
+    {
+      "name": "base",
+      "color": "#F5F5DC",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte ceramic texture, top-down"
+    },
+    {
+      "name": "handle",
+      "color": "#CC66CC",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T05:42:31Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7447,
+  "dims": [
+    0.293,
+    0.19,
+    0.35
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein brauner Low-Poly-Pokal mit cremefarbenem Fuß und braunen Henkeln, der die Grundform eines Pokals trifft, aber in falschen Farben und mit abweichenden Proportionen und Henkel-Form dargestellt ist.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 8,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Pokal mit Stiel und Fuß, aber die Henkel sitzen zentral vorne/hinten statt seitlich und alle Teile haben dieselbe stumpfe Farbe ohne Materialunterschiede.",
+      "geometry_problems": [
+        "Handle: Die Henkel sind falsch platziert; sie erscheinen zentral vorne und hinten statt als zwei bogenförmige Griffe links und rechts am Cup-Oberteil wie in der Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer Low-Poly-Pokal mit blockigen, rosa statt violetten Henkeln und leicht gedrungenen Proportionen.",
+      "geometry_problems": [
+        "Handle: Die Henkel sind eckige Blöcke statt runder Torus-Bögen. Modelle sie als glatte, runde Bögen mit ca. 0.04 m Durchmesser, seitlich am Cup-Oberteil befestigt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein brauner Low-Poly-Pokal mit cremefarbenem Fuß und braunen Henkeln, der die Grundform eines Pokals trifft, aber in falschen Farben und mit abweichenden Proportionen und Henkel-Form dargestellt ist.",
+      "geometry_problems": [
+        "Handle: Henkel als durchgehende, solide Torus-Bögen ohne Aussparungen modellieren, seitlich am Cup-Oberteil befestigen.",
+        "Cup: Unteren Bereich zum Stiel hin als Kegelstumpf stärker verjüngen, Durchmesser am Stielansatz um ca. 0.03 m reduzieren.",
+        "Stiel: Durchmesser um ca. 0.015 m erhöhen und Länge um ca. 0.04 m verkürzen.",
+        "Base: Als einzelne flache Scheibe modellieren, Durchmesser um ca. 0.04 m vergrößern, Höhe auf ca. 0.02 m reduzieren."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 8,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein blockiger, einfarbiger Beige-Pokal mit falsch geformten Henkeln und einer gestapelten braunen Basis statt eines pastellrosa Pokals mit violetten Henkeln und cremefarbenem Fuß.",
+      "geometry_problems": [
+        "Base: Ersetze die gestapelten braunen Ringe durch eine einzelne flache cremefarbene Scheibe mit ca. 0.02 m Höhe und 0.15 m Durchmesser.",
+        "Handle: Ersetze die dicken blockigen Griffe durch zwei schmale violette Torus-Bögen, die seitlich am Cup-Oberteil befestigt sind.",
+        "Stiel: Mache den Stiel schlanker und länger, damit er zur Referenz passt (ca. 0.1 m hoch, 0.04 m Durchmesser).",
+        "Cup: Verjünge den Cup stärker nach oben und mache die Öffnung breiter, um die Trichterform der Referenz zu treffen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1095448,
+    "model.fbx": 1700444
+  }
+}

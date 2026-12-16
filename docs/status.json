@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-16T05:46:08Z",
-  "pending": 20,
-  "failed": 38,
-  "today": 55,
+  "updated": "2026-12-16T05:47:16Z",
+  "pending": 17,
+  "failed": 39,
+  "today": 57,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 55,
-    "trixie": 55,
-    "vera": 242,
-    "ida": 20
+    "flo": 57,
+    "trixie": 57,
+    "vera": 251,
+    "ida": 17
   },
-  "total": 85,
+  "total": 87,
   "recent": [
     {
       "id": "low-poly-stylized-hay-wagon",
@@ -22,6 +22,20 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T05:45:30Z"
+    },
+    {
+      "id": "low-poly-stylized-trophy-cup",
+      "name": "Low-Poly Stylized Trophy Cup",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T05:42:31Z"
+    },
+    {
+      "id": "medieval-supply-crate",
+      "name": "Medieval Supply Crate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T05:40:29Z"
     },
     {
       "id": "low-poly-stylized-wedding-cake",
@@ -57,20 +71,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T05:22:02Z"
-    },
-    {
-      "id": "cartoon-chunky-bench-vise",
-      "name": "Cartoon Chunky Bench Vise",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:20:27Z"
-    },
-    {
-      "id": "cartoon-chunky-notice-board",
-      "name": "Cartoon Chunky Notice Board",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T05:11:08Z"
     }
   ]
 }

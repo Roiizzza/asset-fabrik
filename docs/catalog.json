@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T05:46:08Z",
-  "count": 85,
+  "generated": "2026-12-16T05:47:16Z",
+  "count": 87,
   "categories": {
     "nature": 9,
     "vehicles": 8,
+    "containers": 8,
     "food": 8,
     "furniture": 8,
     "tools": 8,
     "architecture": 8,
+    "decoration": 7,
     "props": 7,
-    "containers": 7,
     "sci-fi": 6,
-    "decoration": 6,
     "weapons": 5,
     "characters-accessories": 5
   },
@@ -72,6 +72,118 @@
           "teile": 6,
           "proportionen": 7,
           "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-trophy-cup",
+      "name": "Low-Poly Stylized Trophy Cup",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Ein pastellfarbener Pokal mit breiter Schale, schlankem Stiel und dekorativen Henkeln.",
+      "tags": [
+        "trophy",
+        "cup",
+        "decoration",
+        "pastel"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.293,
+        0.19,
+        0.35
+      ],
+      "created": "2026-12-16T05:42:31Z",
+      "method": "trellis",
+      "materials": [
+        "cup",
+        "base",
+        "handle"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-trophy-cup/model.glb",
+        "preview": "assets/low-poly-stylized-trophy-cup/preview.webp",
+        "fbx": "assets/low-poly-stylized-trophy-cup/model.fbx",
+        "concept": "assets/low-poly-stylized-trophy-cup/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1095448,
+        "model.fbx": 1700444
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein brauner Low-Poly-Pokal mit cremefarbenem Fuß und braunen Henkeln, der die Grundform eines Pokals trifft, aber in falschen Farben und mit abweichenden Proportionen und Henkel-Form dargestellt ist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 8,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-supply-crate",
+      "name": "Medieval Supply Crate",
+      "category": "containers",
+      "style": "medieval",
+      "description": "Eine robuste Holzkiste mit Eiseneckbeschlägen, Bändern und einem Vorhängeschloss. Wirkt wetterfest und stapelbar, ideal für Burghöfe oder Karawanen.",
+      "tags": [
+        "medieval",
+        "crate",
+        "storage",
+        "wood",
+        "iron",
+        "logistics"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.55,
+        0.551,
+        0.55
+      ],
+      "created": "2026-12-16T05:40:29Z",
+      "method": "trellis",
+      "materials": [
+        "aged_wood",
+        "wrought_iron",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/medieval-supply-crate/model.glb",
+        "preview": "assets/medieval-supply-crate/preview.webp",
+        "fbx": "assets/medieval-supply-crate/model.fbx",
+        "concept": "assets/medieval-supply-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133020,
+        "model.fbx": 1817740
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob ähnliche Holzkiste mit Eisenbeschlägen, aber der Deckel übersteht nicht, die Planken sind vertikal statt waagerecht und die Seilgriffe fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 5
         },
         "draft": true
       }
@@ -2169,60 +2281,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -2274,6 +2332,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
