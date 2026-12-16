@@ -1,0 +1,195 @@
+{
+  "id": "retro-arcade-data-kiosk",
+  "name": "Retro Arcade Data Kiosk",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "A compact retro-futuristic data kiosk with a glowing screen, keyboard, and antenna, built from blocky primitives.",
+  "tags": [
+    "sci-fi",
+    "retro",
+    "kiosk",
+    "hard-surface"
+  ],
+  "size_m": [
+    0.8,
+    0.6,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#9932CC",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#050505",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing CRT screen texture, top-down"
+    },
+    {
+      "name": "plastic_keys",
+      "color": "#1A1A1A",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte plastic texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:45:41Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 6859,
+  "dims": [
+    0.712,
+    0.669,
+    1.6
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein klassischer Arcade-Automat mit bemalten Seiten, der grob die Kiosk-Form trifft, aber die schlanken Proportionen, das Neon und die angegebenen Materialien der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher Arcade-Automat, der jedoch wichtige Teile wie Bedienfeld und Lüftungstür vermisst und falsche Proportionen sowie ein buntes Fleckenmuster statt des vorgesehenen Farbverlaufs zeigt.",
+      "geometry_problems": [
+        "Marquee: Runde Aussparungen am oberen Rand entfernen und Kante leicht abrunden, Radius ca. 0.05 m, passend zur Referenz.",
+        "Bildschirm: Um ca. 15-20° nach hinten neigen und in den Korpus versenken, statt flach senkrecht vorne aufzusetzen.",
+        "Bedienfeld: Fehlende schräge Bedienplatte unter dem Bildschirm hinzufügen, Tiefe ca. 0.2 m, Breite passend zum Bildschirm.",
+        "Lüftungstür: Rechteckige Klappe mit horizontalen Schlitzen unten vorne hinzufügen, ca. 0.3 m breit x 0.2 m hoch."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein lila Arcade-Automat mit roter Kantenbeleuchtung, der grob die Form eines Retro-Kiosks hat, aber zu flach, zu eckig und mit falschen Farben bei Bildschirm und Tasten ist.",
+      "geometry_problems": [
+        "Marquee zu hoch und stark vorstehend, obere Kante nicht abgerundet wie in Referenz; Marquee flacher und weniger vorstehend gestalten, obere Kante leicht abrunden.",
+        "Hauptkorpus in Seitenansicht zu flach, Tiefe deutlich unter Zielgröße 0.6 m; Korpus in Tiefe vergrößern.",
+        "Lüftungstür unten vorne glatt ohne horizontale Schlitze; Lüftungstür mit horizontalen Lüftungsschlitzen versehen.",
+        "Bildschirm und Bedienfeld zu flach geneigt, Neigungswinkel stimmt nicht mit Referenz überein; Bildschirm und Bedienfeld stärker nach hinten geneigt ausrichten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher, aber zu breiter und flacher Arcade-Automat mit fehlenden Bedienelementen, falschen Farben und nicht passendem Seitenmuster.",
+      "geometry_problems": [
+        "Marquee: Breite von ca. 0.8 m auf 0.6 m reduzieren, Höhe von ca. 0.2 m auf 0.3 m erhöhen, oberen Rand mit 0.05 m Radius abrunden statt flach lassen.",
+        "Bildschirm: 0.1 m tief in den Korpus einlassen und um 15 Grad nach hinten geneigt ausrichten statt flach aufgesetzt.",
+        "Bedienfeld: 0.05 m große Quader und Zylinder als Tasten und Sticks links und rechts in 0.1 m Abstand zum Rand hinzufügen.",
+        "Front: Unten vorne 0.4 m breite und 0.3 m hohe Lüftungstür mit horizontalen Schlitzen hinzufügen statt schwarzem Flachfeld."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein klassischer Arcade-Automat mit bemalten Seiten, der grob die Kiosk-Form trifft, aber die schlanken Proportionen, das Neon und die angegebenen Materialien der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Hauptkorpus: Zu breit und zu kurz im Vergleich zur Referenz (Verhältnis 1:2.5); auf Zielgröße ca. 0.6 m Breite und 1.6 m Höhe anpassen.",
+        "Marquee: Oberer Abschluss ist flach und kantig statt leicht abgerundet; obere Kante mit Radius ca. 0.05 m abrunden.",
+        "Bildschirm: Nicht tief genug in den Korpus eingelassen; um ca. 0.05 m tiefer versenken.",
+        "Gehäuse-Kanten: Fehlende dünne Neon-Streifen an allen sichtbaren Kanten; ca. 0.02 m breite Streifen als Geometrie anlegen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger blauer Arcade-Automat mit seitlicher Grafik, dem jedoch die abgerundete Kopfseite, die Antenne, die Lüftungstür und die Neon-Kantenleisten fehlen.",
+      "geometry_problems": [
+        "Oberer Abschluss des Hauptkorpus abrunden (Radius ca. 0.05 m), statt flach zu belassen, um der Referenz zu entsprechen.",
+        "Tiefe des Hauptkorpus auf ca. 0.6 m erhöhen, da die Seitenansicht im Vergleich zur Referenz zu flach wirkt.",
+        "Unten vorne eine rechteckige Lüftungsklappe mit horizontalen Schlitzen hinzufügen (ca. 0.3 x 0.2 m).",
+        "Oben mittig eine dünne Antenne hinzufügen (Höhe ca. 0.15 m, Durchmesser ca. 0.01 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1133288,
+    "model.fbx": 1800044
+  }
+}

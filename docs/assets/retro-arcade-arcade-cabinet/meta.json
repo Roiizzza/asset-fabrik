@@ -1,0 +1,195 @@
+{
+  "id": "retro-arcade-arcade-cabinet",
+  "name": "Retro Arcade Arcade Cabinet",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "A classic upright arcade cabinet with marquee, screen, control panel, and coin door, built from boxes and cylinders.",
+  "tags": [
+    "furniture",
+    "retro",
+    "arcade",
+    "cabinet"
+  ],
+  "size_m": [
+    0.7,
+    0.8,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "cabinet_wood",
+      "color": "#E91E63",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark wood grain texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#000000",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable CRT screen texture, top-down"
+    },
+    {
+      "name": "metal_trim",
+      "color": "#FFCA28",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T16:45:27Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 6891,
+  "dims": [
+    0.696,
+    1.03,
+    1.8
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein lila-pinkes Arcade-Cabinet in Low-Poly mit gelben Kantenleisten, aber fehlenden Details wie Aufkleber, Münzschlitz und bunten Buttons sowie blauem statt schwarzem Bildschirm.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein einfacher, dunkelroter Schrank ohne die typischen Arcade-Elemente wie überstehenden Kopf, Marquee, gelben Rahmen oder Seitenaufkleber.",
+      "geometry_problems": [
+        "Kopfaufbau: Den oberen Kopfbereich um ca. 0.1 m nach vorne überstehen lassen und die Oberkante abrunden, um die Referenzsilhouette zu treffen.",
+        "Marquee: Oben ein blaues Marquee-Schild mit gelbem Rand und Schriftzug hinzufügen, ca. 0.05 m hoch und leicht überstehend.",
+        "Seitenaufkleber: Auf der rechten Seite ein rechteckiges Aufkleber-Element mit abgebildeter Person und Kreisen hinzufügen.",
+        "Bedienfeld: Unter dem Monitor mehrere bunte Buttons und mindestens einen Joystick als erhabene Elemente hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein lilafarbenes Arcade-Cabinet mit gelben Kantenleisten, das die grobe Umrisse trifft, aber den überstehenden Kopf, die abgerundete Oberkante und die korrekten Materialien vermissen lässt.",
+      "geometry_problems": [
+        "Kopfaufbau: Um ca. 0.1 m nach vorne versetzen und obere Kante abrunden, um die überstehende Form der Referenz zu erreichen.",
+        "Rückseite: Komplett schwarz und leer; Lüftungsschlitze oder Struktur in ca. 0.05 m Tiefe hinzufügen.",
+        "Bedienfeld: Als separate horizontale Platte ca. 0.1 m tief unter dem Monitor herausarbeiten.",
+        "Monitor: Zentral im Kopf mit gelbem Rahmen platzieren, aktuell bündig und ohne klare Trennung."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein gelber, klobiger Block mit falschem Kopfaufbau und fehlenden Arcade-Elementen, der kaum an ein Retro-Arcade-Cabinet erinnert.",
+      "geometry_problems": [
+        "Korpus: Von gelbem Block zu pinkem Quader (0.7 x 0.8 x 0.9 m) umformen, untere Hälfte des Cabinets.",
+        "Kopfaufbau: Überstehenden Kopf mit abgerundeter Oberkante hinzufügen, ca. 0.7 x 0.4 x 0.6 m, leicht zurückversetzt mit gelbem Rahmen.",
+        "Marquee: Blaues Marquee-Schild mit gelbem Rand oben aufsetzen, ca. 0.7 x 0.1 x 0.2 m.",
+        "Fronttür: Blaue Tür mit silbernem Münzschlitz unten links einfügen, ca. 0.3 x 0.4 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober rosa Block mit Monitorausschnitt und zwei Joysticks, der nur entfernt an ein Retro-Arcade-Cabinet erinnert.",
+      "geometry_problems": [
+        "Marquee fehlt: Füge oben auf den Kopf ein blaues Schild mit gelbem Rand und Schriftzug hinzu (ca. 0.7 x 0.1 x 0.05 m).",
+        "Fronttür fehlt: Füge unten links auf der Vorderseite ein blaues Rechteck mit silbernem Münzschlitz hinzu (ca. 0.2 x 0.3 m).",
+        "Gelbe Kantenleisten fehlen: Füge gelbe Profile (metal_trim) an allen sichtbaren Kanten von Korpus und Kopf hinzu.",
+        "Seitenaufkleber fehlt: Füge auf die rechte Seite des Korpus ein rechteckiges Aufkleber-Bild hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein lila-pinkes Arcade-Cabinet in Low-Poly mit gelben Kantenleisten, aber fehlenden Details wie Aufkleber, Münzschlitz und bunten Buttons sowie blauem statt schwarzem Bildschirm.",
+      "geometry_problems": [
+        "Seitenaufkleber auf der rechten Seite hinzufügen: rechteckiges Bild mit Person und Kreisen, ca. 0.3m x 0.4m, auf der rechten Flanke des Korpuss positionieren.",
+        "Münzschlitz an der Fronttür unten links ausarbeiten: schmaler silberner Rechteckschlitz, ca. 0.05m breit, in das blaue Türfeld einfügen.",
+        "Bunte Buttons und Joysticks auf dem Bedienfeld hinzufügen: kleine farbige Zylinder und Quader auf der horizontalen Platte unter dem Monitor verteilen.",
+        "Marquee-Schriftzug hinzufügen: erhabener Text auf dem oberen Schild, ca. 0.2m breit, gelb auf blauem Hintergrund."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1100404,
+    "model.fbx": 1686732
+  }
+}

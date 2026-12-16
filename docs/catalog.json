@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-16T16:56:55Z",
-  "count": 150,
+  "generated": "2026-12-16T16:57:04Z",
+  "count": 152,
   "categories": {
     "containers": 15,
     "vehicles": 14,
     "architecture": 14,
+    "furniture": 13,
     "characters-accessories": 13,
     "nature": 13,
     "food": 13,
     "decoration": 12,
     "props": 12,
-    "furniture": 12,
     "tools": 12,
-    "sci-fi": 10,
+    "sci-fi": 11,
     "weapons": 10
   },
   "license": {
@@ -20,6 +20,118 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-data-kiosk",
+      "name": "Retro Arcade Data Kiosk",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "A compact retro-futuristic data kiosk with a glowing screen, keyboard, and antenna, built from blocky primitives.",
+      "tags": [
+        "sci-fi",
+        "retro",
+        "kiosk",
+        "hard-surface"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.712,
+        0.669,
+        1.6
+      ],
+      "created": "2026-12-16T16:45:41Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "screen_glass",
+        "plastic_keys"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-data-kiosk/model.glb",
+        "preview": "assets/retro-arcade-data-kiosk/preview.webp",
+        "fbx": "assets/retro-arcade-data-kiosk/model.fbx",
+        "concept": "assets/retro-arcade-data-kiosk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1133288,
+        "model.fbx": 1800044
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein klassischer Arcade-Automat mit bemalten Seiten, der grob die Kiosk-Form trifft, aber die schlanken Proportionen, das Neon und die angegebenen Materialien der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "retro-arcade-arcade-cabinet",
+      "name": "Retro Arcade Arcade Cabinet",
+      "category": "furniture",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "A classic upright arcade cabinet with marquee, screen, control panel, and coin door, built from boxes and cylinders.",
+      "tags": [
+        "furniture",
+        "retro",
+        "arcade",
+        "cabinet"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.696,
+        1.03,
+        1.8
+      ],
+      "created": "2026-12-16T16:45:27Z",
+      "method": "trellis",
+      "materials": [
+        "cabinet_wood",
+        "screen_glass",
+        "metal_trim"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-arcade-cabinet/model.glb",
+        "preview": "assets/retro-arcade-arcade-cabinet/preview.webp",
+        "fbx": "assets/retro-arcade-arcade-cabinet/model.fbx",
+        "concept": "assets/retro-arcade-arcade-cabinet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1100404,
+        "model.fbx": 1686732
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein lila-pinkes Arcade-Cabinet in Low-Poly mit gelben Kantenleisten, aber fehlenden Details wie Aufkleber, Münzschlitz und bunten Buttons sowie blauem statt schwarzem Bildschirm.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cartoon-chunky-lunar-rover",
       "name": "Cartoon Chunky Lunar Rover",
