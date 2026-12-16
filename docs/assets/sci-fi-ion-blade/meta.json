@@ -1,0 +1,170 @@
+{
+  "id": "sci-fi-ion-blade",
+  "name": "Sci-Fi Ion Blade",
+  "category": "weapons",
+  "style": "sci-fi hard surface",
+  "description": "A sleek energy sword with a dark metal hilt, glowing cyan blade core, cooling vents and rubber grip.",
+  "tags": [
+    "sword",
+    "energy",
+    "sci-fi"
+  ],
+  "size_m": [
+    0.1,
+    0.1,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "hilt_metal",
+      "color": "#2a2a2a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless dark sci-fi metal texture, fine grooves"
+    },
+    {
+      "name": "blade_emissive",
+      "color": "#b0ffff",
+      "roughness": 0,
+      "metallic": 0
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#0a0a0a",
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-16T01:11:20Z",
+  "method": "trellis",
+  "tris": 2644,
+  "verts": 2129,
+  "dims": [
+    0.216,
+    0.407,
+    1.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kurzes, breites Schwert mit zu massiver Klinge und falsch geformtem Knauf, das nur grob an ein Sci-Fi-Ion-Blade erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein klobiger, axtähnlicher Gegenstand mit breiter Klinge und dickem Griff, der kein schmales Sci-Fi-Schwert ist.",
+      "geometry_problems": [
+        "Klinge: Breite von ca. 0.2 m auf ca. 0.05 m reduzieren und Länge auf ca. 0.8 m erhöhen, spitz zulaufend statt breit und hackig.",
+        "Griff: Durchmesser auf ca. 0.02 m reduzieren und zylindrisch mit Querriffelung formen statt aktuell klobig und unregelmäßig.",
+        "Parierstange: Winkelig und schmal gestalten, aktuelle breite Blockform entfernen/anpassen.",
+        "Seitliche Vorsprünge: Entfernen, da nicht in der Referenz vorhanden und die Silhouette zerstören."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein überkomplexes, zu breites Sci-Fi-Waffe mit flügelartiger Klinge statt eines schmalen Ion-Blade-Schwerts.",
+      "geometry_problems": [
+        "Klinge: Breite stark reduzieren und trapezförmig spitz zulaufend gestalten, aktuell zu breit und flügelartig (ca. 0.05 m statt breiter).",
+        "Griff: Zu zylindrischem, schmalen Griff mit Querriffelung umarbeiten, aktuell klobig und überkomplex.",
+        "Knauf: Zu achteckigem, kastenförmigen Abschluss umformen, aktuell rundlich/komplex.",
+        "Parierstange: Als winkelige Verbindung mit zwei runden Schrauben/Befestigungspunkten neu gestalten, aktuell nicht erkennbar."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein kompaktes Sci-Fi-Schusswaffen-Modell ohne lange Klinge, das nicht an ein Schwert erinnert.",
+      "geometry_problems": [
+        "Klinge fehlt komplett; ersetze den Lauf durch eine lange, trapezförmige, spitz zulaufende Klinge, die ca. 0.8 m der 1.2 m Höhe einnimmt und diagonal nach unten links zeigt.",
+        "Griff ist zu kurz und pistolenartig; forme ihn zu einem zylindrischen Griff mit Querriffelung um, der ca. 0.4 m lang ist und am oberen Ende sitzt.",
+        "Parierstange fehlt; füge eine winkelige metallische Parierstange zwischen Klinge und Griff hinzu mit zwei runden Befestigungspunkten.",
+        "Knauf fehlt; setze einen achteckigen, kastenförmigen Knauf aus dunkelgrauem Metall am oberen Griffende ein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein kurzes, breites Schwert mit zu massiver Klinge und falsch geformtem Knauf, das nur grob an ein Sci-Fi-Ion-Blade erinnert.",
+      "geometry_problems": [
+        "Klinge: Breite von ca. 0.08 m auf ca. 0.03 m reduzieren und Länge von ca. 0.4 m auf ca. 0.8 m erhöhen, damit sie schmal und spitz zulaufend wird.",
+        "Knauf: Als achteckigen, kastenförmigen Abschluss mit ca. 0.06 m Breite neu formen, statt aktuell kleiner runder Block.",
+        "Griff: Länge von ca. 0.3 m auf ca. 0.4 m erhöhen und Durchmesser auf ca. 0.03 m verringern, mit Querriffelung.",
+        "Parierstange: Zwei runde Befestigungspunkte (Schrauben) mit je ca. 0.01 m Durchmesser an den Verbindungen zu Klinge und Griff hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 360172,
+    "model.fbx": 1310732
+  }
+}

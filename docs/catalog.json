@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T01:06:25Z",
-  "count": 117,
+  "generated": "2026-12-16T01:11:41Z",
+  "count": 118,
   "categories": {
     "architecture": 11,
     "vehicles": 11,
@@ -10,16 +10,70 @@
     "containers": 10,
     "props": 10,
     "nature": 10,
+    "weapons": 9,
     "characters-accessories": 9,
     "decoration": 9,
-    "sci-fi": 8,
-    "weapons": 8
+    "sci-fi": 8
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-ion-blade",
+      "name": "Sci-Fi Ion Blade",
+      "category": "weapons",
+      "style": "sci-fi hard surface",
+      "description": "A sleek energy sword with a dark metal hilt, glowing cyan blade core, cooling vents and rubber grip.",
+      "tags": [
+        "sword",
+        "energy",
+        "sci-fi"
+      ],
+      "tris": 2644,
+      "dims": [
+        0.216,
+        0.407,
+        1.2
+      ],
+      "created": "2026-12-16T01:11:20Z",
+      "method": "trellis",
+      "materials": [
+        "hilt_metal",
+        "blade_emissive",
+        "grip_rubber"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-ion-blade/model.glb",
+        "preview": "assets/sci-fi-ion-blade/preview.webp",
+        "fbx": "assets/sci-fi-ion-blade/model.fbx",
+        "concept": "assets/sci-fi-ion-blade/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 360172,
+        "model.fbx": 1310732
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kurzes, breites Schwert mit zu massiver Klinge und falsch geformtem Knauf, das nur grob an ein Sci-Fi-Ion-Blade erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-landing-pad",
       "name": "Sci-Fi Landing Pad",
