@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T19:45:17Z",
-  "pending": 33,
+  "updated": "2026-12-16T19:53:09Z",
+  "pending": 31,
   "failed": 97,
-  "today": 141,
+  "today": 143,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 141,
-    "trixie": 141,
-    "vera": 636,
-    "ida": 33
+    "flo": 143,
+    "trixie": 143,
+    "vera": 646,
+    "ida": 31
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 36,
-      "pending": 10
+      "assets": 38,
+      "pending": 8
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 4
     }
   ],
-  "total": 171,
+  "total": 173,
   "recent": [
+    {
+      "id": "medieval-pillory-stocks",
+      "name": "Medieval Pillory Stocks",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T19:51:37Z"
+    },
     {
       "id": "hand-painted-fantasy-hourglass",
       "name": "Hand-Painted Fantasy Hourglass",
@@ -54,6 +61,13 @@
       "created": "2026-12-16T19:34:10Z"
     },
     {
+      "id": "hand-painted-fantasy-longsword",
+      "name": "Hand-Painted Fantasy Longsword",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T19:30:14Z"
+    },
+    {
       "id": "hand-painted-fantasy-scroll-case",
       "name": "Hand-Painted Fantasy Scroll Case",
       "score": 5,
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T19:12:45Z"
-    },
-    {
-      "id": "plasma-cutter-tool",
-      "name": "Plasma Cutter Tool",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T19:10:50Z"
-    },
-    {
-      "id": "blacksmith-double-bellows",
-      "name": "Blacksmith Double Bellows",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T19:02:03Z"
     }
   ]
 }

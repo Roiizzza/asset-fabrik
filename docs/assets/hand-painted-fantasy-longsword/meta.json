@@ -1,0 +1,195 @@
+{
+  "id": "hand-painted-fantasy-longsword",
+  "name": "Hand-Painted Fantasy Longsword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassisches Langschwert mit breiter Klinge, Hohlkehle, Parierstange, Ledergriff und birnenförmigem Knauf. Handbemalter Look mit Gebrauchsspuren.",
+  "tags": [
+    "longsword",
+    "sword",
+    "weapon",
+    "medieval",
+    "fantasy"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "steel",
+      "color": "#C0C0C0",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches and hammer finish, stylized hand-painted highlights, top-down view"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#5D4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, dark brown, overlapping diagonals, stitching detail, hand-painted style, top-down view"
+    },
+    {
+      "name": "wood_core",
+      "color": "#8D6E63",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hardwood texture, straight grain, medium brown, hand-painted stylized, top-down view"
+    }
+  ],
+  "created": "2026-12-16T19:30:14Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1444,
+  "verts": 1216,
+  "dims": [
+    4.27,
+    14.444,
+    1.2
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Fantasy-Langschwert mit falscher Parierstangenform, spitzer Klingenspitze und fehlenden Oberflächendetails.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob stilisiertes Low-Poly-Schwert mit erkennbarer Grundform, aber fehlender Parierstangen-Ausformung, spitzem statt kugelförmigem Knauf und ohne Klingenornamentik.",
+      "geometry_problems": [
+        "Knauf: Von spitz kegelförmig zu kugelförmig/zylindrisch ändern, Durchmesser ca. 0.04 m, am Griffende links.",
+        "Parierstange: Zu kleinen Flügeln zu echter Parierstange mit nach unten gebogenem Quillon und nach oben gebogenem Parierbügel umarbeiten, ca. 0.1 m breit.",
+        "Klingenspitze: Von spitz zulaufend zu abgerundeter/flacher Spitze ändern, Radius ca. 0.01 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob modelliertes Fantasy-Langschwert mit messingfarbenem Knauf und Parier, braunem Griff und silberner Klinge, das der Referenz nur in der Grundform ähnelt.",
+      "geometry_problems": [
+        "Parierstange: Ersetzen Sie das flache Kreuz durch einen räumlich gebogenen Quillon (nach unten) und Parierbügel (nach oben) gemäß Referenz.",
+        "Klingenspitze: Ändern Sie die spitze Spitze in eine abgeflachte oder abgerundete Spitze, ca. 0.02 m breit, gemäß Referenz.",
+        "Griff: Fügen Sie dem glatten Griff eine diamantartige Lederkreuzwicklung mit Nieten hinzu, ca. 0.15 m lang, gemäß Referenz.",
+        "Knauf: Vergrößern und kugelförmig gestalten statt des aktuellen kleinen Knaufs, ca. 0.04 m Durchmesser, gemäß Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, niedrig-polygoneller Stab mit nadeldünner Klinge und überdimensioniertem Griff, der nur entfernt an ein Fantasy-Langschwert erinnert.",
+      "geometry_problems": [
+        "Knauf: Von zylindrisch/blockig zu birnenförmig/kugelförmig ummodellieren, Durchmesser ca. 0.08 m, messingfarben.",
+        "Parierstange: Einfaches Kreuz durch gebogene Quillons nach unten und Parierbügel nach oben ersetzen, Spannweite ca. 0.15 m.",
+        "Klinge: Nadeldünnes Prisma durch breite Klinge mit Hohlkehle und verjüngter, abgerundeter Spitze ersetzen, Breite ca. 0.05 m am Forte, Länge ca. 0.8 m.",
+        "Griff: Durchmesser von überdimensioniertem Stab auf ca. 0.02 m reduzieren und als Lederwicklung mit Kreuzmuster ausbilden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob gearbeitetes Schwert mit zu kurzer, breiter Klinge, klobiger Parierstange und fehlenden Rankenornamenten sowie Lederkreuzwicklung.",
+      "geometry_problems": [
+        "Klinge: Von aktuell ca. 0.4 m auf ca. 0.9 m verlängern und zur Spitze hin verjüngen; Spitze von spitz auf flach/abgerundet ändern (Referenz: Klinge ca. 3x so lang wie Griff).",
+        "Griff: Auf ca. 0.3 m Länge und schlankeren Durchmesser bringen; Lederkreuzwicklung mit Nieten modellieren.",
+        "Parierstange: Auf schlankere Querschneide umformen mit nach unten gebogenem Quillon und nach oben gebogenem Bügel, statt aktuell klobigem massivem Kreuz.",
+        "Knauf: Zu kleiner kugelförmiger messingfarbener Abschluss modellieren, statt aktuell zu großem Zylinder."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Fantasy-Langschwert mit falscher Parierstangenform, spitzer Klingenspitze und fehlenden Oberflächendetails.",
+      "geometry_problems": [
+        "Parierstange umformen: aktuell gerade Kreuzform, muss nach unten gebogenen Quillon und nach oben gebogenen Parierbügel haben (je ca. 0.02 m Bogenhöhe).",
+        "Klingenspitze abflachen: aktuell spitz/dreieckig, Referenz zeigt abgerundete/flache Spitze (ca. 0.01 m breiter ausformen).",
+        "Griff verlängern: aktuell zu kurz im Verhältnis zur Klinge (Referenz: Klinge ca. 3x Griff), Griff um ca. 0.1 m verlängern.",
+        "Knauf birnenförmig umformen: aktuell kleine Kugel, Referenz zeigt birnenförmigen Knauf (ca. 0.03 m höher und breiter)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 245864,
+    "model.fbx": 995356
+  }
+}

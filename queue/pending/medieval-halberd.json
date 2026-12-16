@@ -45,6 +45,7 @@
   "trellis_prompt": "low-poly hand-painted medieval halberd steel head wooden shaft leather grip",
   "build_notes": "The shaft is a long tapered cylinder. The axe blade is a flattened box with a beveled edge (prism). The top spike is a tall cone. The rear hook is a bent tapered box (prism). Two long langets (thin boxes) run down the shaft sides from the head socket. A leather grip section (cylinder) wraps the lower shaft. A steel butt cap (cylinder) ends the shaft. Rivets (small cylinders) pin the langets.",
   "created": "2026-12-16T19:09:25Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

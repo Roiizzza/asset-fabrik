@@ -1,0 +1,196 @@
+{
+  "id": "medieval-pillory-stocks",
+  "name": "Medieval Pillory Stocks",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Pranger mit eisernen Bändern und Schloss, typisch für mittelalterliche Marktplätze. Das Gerät besteht aus zwei beweglichen Holzbalken, die Hals und Handgelenke fixieren.",
+  "tags": [
+    "pillory",
+    "stocks",
+    "justice",
+    "town",
+    "wood",
+    "iron"
+  ],
+  "size_m": [
+    1.2,
+    0.6,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#7d5a3b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn oak wood planks texture, visible grain and knots, hand-painted style, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3a3a3c",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark wrought iron metal texture, hammered surface, slight rust spots, hand-painted style"
+    },
+    {
+      "name": "leather_straps",
+      "color": "#4a2f1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, cracked surface, hand-painted style"
+    }
+  ],
+  "created": "2026-12-16T19:51:37Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9093,
+  "dims": [
+    1.946,
+    0.918,
+    1.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein mittelalterlicher Pranger aus Holz mit Eisenbändern, der die Grundform erkennt, aber durch einen falschen seitlichen Zylinder und gerade statt ausgestellte Beine von der Referenz abweicht.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein niedriger, breiter hölzerner Rahmen mit vier kurzen Standfüßen, der eher an einen Tisch oder ein Gestell erinnert als an einen hohen mittelalterlichen Pranger.",
+      "geometry_problems": [
+        "Vordere Pfosten: Zu kurz und zu breit; als hohe schlanke vertikale Quader (ca. 1,5 m hoch) neu modellieren, statt als kurze breite Beine.",
+        "Oberer Querbalken: Fehlt in der richtigen Höhe; muss die beiden vorderen Pfosten oben verbinden (ca. 1,5 m über dem Boden).",
+        "Eckbänder: Fehlen komplett an den vier Ecken; als schmale Schmiedeeisenbänder mit Nieten um Pfosten und Balken hinzufügen.",
+        "Seitliche Haspe: Fehlt am linken Pfosten mittelhoch; mit Ring und Bolzen als seitlichen Verschluss hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein mittelalterlicher Pranger aus Holz mit Eisenbändern, der die Grundform erkennt, aber durch einen falschen seitlichen Zylinder und gerade statt ausgestellte Beine von der Referenz abweicht.",
+      "geometry_problems": [
+        "Zylindrischen seitlichen Vorsprung an der rechten Außenseite entfernen (nicht in der Referenz, ca. 0,3 m lang, 0,1 m Durchmesser).",
+        "Vordere Pfosten unten verbreitern und nach außen ausstellen, damit die Basis breiter ist als der obere Rahmen (Referenz: Beine nach unten leicht ausgestellt, ca. 0,15 m Differenz).",
+        "Innenpfosten in der Mitte schmaler machen und zurückversetzen, damit die Öffnung offener wirkt wie in der Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler, grob gearbeiteter Holzrahmen mit runden Stangen statt eckiger Balken, der nur entfernt an einen mittelalterlichen Pranger erinnert.",
+      "geometry_problems": [
+        "Oberen und unteren Querbalken von runden Stangen in eckige Quaderbalken ändern, ca. 0,15 m breit und 0,12 m hoch.",
+        "Vordere Pfosten unten um ca. 0,05 m pro Seite nach außen stellen, um leichte Ausstellung zu erzeugen.",
+        "Eckbänder an allen vier Ecken hinzufügen, um Pfosten und Querbalken gelegt, mit sichtbaren Nieten, ca. 0,08 m breit.",
+        "Seitliche Haspe mittelhoch am linken Pfosten hinzufügen mit Ring und Bolzen, ca. 0,1 m hoch."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedriger, breiter Holztisch mit kurzen Stützen statt eines hohen mittelalterlichen Prangers.",
+      "geometry_problems": [
+        "vorderer linker Pfosten: um ca. 1.0 m vertikal nach oben verlängern, um Gesamthöhe ca. 1.5 m zu erreichen",
+        "vorderer rechter Pfosten: um ca. 1.0 m vertikal nach oben verlängern, spiegelbildlich zum linken",
+        "Basisplatte: entfernen oder auf schmale Bodenplatte reduzieren, da Referenz keine dicke Platte unter den Pfosten hat",
+        "seitliche Haspe: am linken Pfosten mittelhoch hinzufügen mit Ring und Bolzen"
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hölzernes Gestell mit spitzen Pfostenaufsätzen, Leiter-Sprossen und breiten Bodenbalken, das nicht den offenen rechteckigen Rahmen des mittelalterlichen Prangers wiedergibt.",
+      "geometry_problems": [
+        "Entferne die spitzen Zacken auf den vier Pfosten und ersetze den oberen Abschluss durch einen waagerechten Querbalken, der beide vorderen Pfosten verbindet (Referenz: flacher Rahmen).",
+        "Ersetze die beiden langen, getrennten Bodenbalken durch einen einzelnen unteren Querbalken, der die vorderen Pfosten am Boden verbindet (Breite ca. 1.2 m).",
+        "Entferne die Leiterartige Sprossenstruktur in der Mitte und setze stattdessen zwei schmale vertikale Innenpfosten hinten in die Öffnung.",
+        "Ersetze die großen seitlichen Klappen an beiden Pfosten durch eine schmale seitliche Haspe mit Ring und Bolzen am linken Pfosten (mittelhoch)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1138232,
+    "model.fbx": 1937020
+  }
+}
