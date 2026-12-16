@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T22:29:13Z",
-  "pending": 27,
+  "updated": "2026-12-16T22:30:22Z",
+  "pending": 24,
   "failed": 107,
-  "today": 157,
+  "today": 160,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 157,
-    "trixie": 157,
-    "vera": 712,
-    "ida": 27
+    "flo": 160,
+    "trixie": 160,
+    "vera": 727,
+    "ida": 24
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 43,
-      "pending": 6
+      "assets": 46,
+      "pending": 3
     },
     {
       "slot": "B",
@@ -30,8 +30,29 @@
       "pending": 1
     }
   ],
-  "total": 187,
+  "total": 190,
   "recent": [
+    {
+      "id": "medieval-armor-stand",
+      "name": "Medieval Armor Stand",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:29:36Z"
+    },
+    {
+      "id": "medieval-craftsman-chest",
+      "name": "Medieval Craftsman Chest",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:28:35Z"
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T22:28:35Z"
+    },
     {
       "id": "sci-fi-hard-surface-patrol-hovercraft",
       "name": "Sci-Fi Hard Surface Patrol Hovercraft",
@@ -66,27 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T21:15:36Z"
-    },
-    {
-      "id": "ornate-fantasy-greatsword",
-      "name": "Ornate Fantasy Greatsword",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T21:07:14Z"
-    },
-    {
-      "id": "cartoon-chunky-club-sandwich",
-      "name": "Cartoon Chunky Club Sandwich",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T21:03:05Z"
-    },
-    {
-      "id": "floor-standing-iron-candelabra",
-      "name": "Floor Standing Iron Candelabra",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T21:02:17Z"
     }
   ]
 }

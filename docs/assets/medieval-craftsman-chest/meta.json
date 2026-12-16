@@ -1,0 +1,195 @@
+{
+  "id": "medieval-craftsman-chest",
+  "name": "Medieval Craftsman Chest",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine stabile Werkzeugtruhe aus Holz mit Eisenbändern, Scharnieren und einem Vorhängeschloss. Der Deckel ist gewölbt, innen liegt ein herausnehmbares Fach.",
+  "tags": [
+    "storage",
+    "tools",
+    "wood",
+    "iron",
+    "banded"
+  ],
+  "size_m": [
+    0.9,
+    0.5,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#9C5B3A",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted coarse wood planks texture, dark warm brown, visible grain and knots, medieval fantasy style, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#554433",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted rusted iron bands texture, dark metal with orange-brown rust edges, rivet heads, medieval fantasy style, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#B87333",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted thick leather texture, very dark brown, worn folds, stitching holes, medieval fantasy style, top-down"
+    }
+  ],
+  "created": "2026-12-16T22:28:35Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8760,
+  "dims": [
+    0.854,
+    0.477,
+    0.45
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine viel zu dunkle, längliche Kiste ohne Tragegriff und Lederriemen, die nicht wie eine mittelalterliche Werkzeugtruhe wirkt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein untexturiertes, graues Low-Poly-Truhenmodell mit groben Eisenbeschlägen, dem fehlenden Ledergriff und fehlendem Schlossriemen.",
+      "geometry_problems": [
+        "Tragegriff oben mittig fehlt komplett; gebogener Ledergriff mit Eisenbügeln gemäß Referenz hinzufügen.",
+        "Schlossriemen vorne rechts über dem Schlossbügel fehlt; Lederriemen hinzufügen.",
+        "Nieten als kleine runde Erhebungen im Raster auf allen Eisenbeschlägen fehlen; als Geometrie hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine dunkle, gewölbte Truhe mit vertikalen Eisenbändern und Ringgriff, die stark von der flachen Referenztruhe abweicht.",
+      "geometry_problems": [
+        "Deckel: Von gewölbt auf flach ändern, leicht überstehend, ca. 0.9m breit x 0.5m tief.",
+        "Tragegriff: Oben mittig hinzufügen, gebogener Ledergriff mit Eisenbügeln, ca. 0.1m hoch über dem Deckel.",
+        "Schloss: Vorne rechts Eisen-Haspel mit Vorhängeschloss-Bügel hinzufügen, ca. 0.3m vom rechten Rand entfernt.",
+        "Eckbeschläge: Eckige Eisenplatten an allen 8 senkrechten Kanten (oben und unten) hinzufügen, aktuelle vertikale Bänder an die Eckbeschläge anpassen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine Schatztruhe mit gewölbtem Deckel und Riemen statt der flachen Werkzeugtruhe mit Ledergriff aus der Referenz.",
+      "geometry_problems": [
+        "Deckel: Von aktuell gewölbt auf flach ändern und ca. 0.02 m über den Korpus überstehen lassen, wie in der Referenz.",
+        "Tragegriff: Fehlenden gebogenen Ledergriff oben mittig hinzufügen, mit Eisenbügeln befestigt, Höhe ca. 0.12 m.",
+        "Eckbeschläge: Eckige Eisenplatten an allen 8 senkrechten Kanten (oben und unten) anbringen, aktuell nicht vorhanden oder falsch platziert.",
+        "Bandbänder: Vertikale Eisenbänder an den Ecken über die Planken führen statt aktueller horizontaler Riemen über den Deckel."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkle Truhe mit stark gewölbtem Tonnendeckel und fehlendem Tragegriff, die der Referenz mit flachem Deckel und Griff nicht ähnelt.",
+      "geometry_problems": [
+        "Deckel: Von stark gewölbtem Tonnengewölbe auf flache Holzplatte mit leichtem Überstand (ca. 0.05 m) ändern, um der Referenz-Silhouette zu entsprechen.",
+        "Tragegriff: Gebogenen Ledergriff oben mittig am Deckel hinzufügen, da in der Referenz vorhanden und im Modell komplett fehlend.",
+        "Eckbeschläge: Eckige Eisenplatten an allen 8 senkrechten Kanten (oben und unten) als separate Teile modellieren, statt durchgehender vertikaler Bänder.",
+        "Proportionen: Modell auf Zielgröße 0.9 m Breite x 0.5 m Tiefe x 0.45 m Höhe anpassen, da aktuell zu hoch und zu kompakt im Vergleich zur Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine viel zu dunkle, längliche Kiste ohne Tragegriff und Lederriemen, die nicht wie eine mittelalterliche Werkzeugtruhe wirkt.",
+      "geometry_problems": [
+        "Tragegriff: Fehlenden gebogenen Ledergriff oben mittig hinzufügen, mit Eisenbügeln befestigt, ca. 0.15 m über dem Deckel.",
+        "Schlossriemen: Lederriemen über dem Schlossbügel vorne rechts hinzufügen, ca. 0.05 m breit.",
+        "Eckbeschläge: Acht separate eckige Eisenplatten an den senkrechten Kanten oben und unten als erhabene Geometrie modellieren, ca. 0.08 x 0.08 m.",
+        "Deckelüberstand: Deckel leicht überstehen lassen, ca. 0.02 m über den Korpusrand hinaus."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1115988,
+    "model.fbx": 1781404
+  }
+}

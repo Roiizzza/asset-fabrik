@@ -1,0 +1,196 @@
+{
+  "id": "medieval-armor-stand",
+  "name": "Medieval Armor Stand",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Rüstständer mit Eisenbeschlägen, um eine Ritterrüstung zur Schau zu stellen. Basis, Säule, Arme und Helmhalter sind separat gearbeitet und wirken handbemalt.",
+  "tags": [
+    "armor",
+    "display",
+    "wood",
+    "iron",
+    "castle"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    1.9
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wood texture, visible brush strokes, warm brown grain, medieval fantasy style, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#555555",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey with subtle rust spots, hammered finish, medieval fantasy style, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#8D4E2A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown, cracked surface, stitching details, medieval fantasy style, top-down"
+    }
+  ],
+  "created": "2026-12-16T22:29:36Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11143,
+  "dims": [
+    1.836,
+    0.968,
+    1.9
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kompakter brauner Rüstungstorso mit Schultern, aber ohne gespreizte Beinstützen, Fußkappen und klare Materialunterschiede zwischen Holz, Eisen und Leder.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkle, geschlossene Ritterrüstung aus Metall statt eines hölzernen Rüstständers mit Eisenbeschlägen und Lederriemen.",
+      "geometry_problems": [
+        "Hals: Geschlossenen Helm durch offenen Eisenkragen ersetzen, oben zentriert, ca. 0.2 m hoch und vorne offen.",
+        "Schultern: Geschlossene Schulterpanzer durch zwei große gewölbte Holzplatten links und rechts ersetzen, ca. 0.3 m breit und nach außen gewölbt.",
+        "Brust: Geschlossene Brustplatte durch vertikale Holzplanken ersetzen, mittig unter den Schultern, ca. 0.4 m breit und 0.6 m hoch.",
+        "Taille/Hüfte: Schmalen Gürtel durch breiten horizontalen Lederriemen mit großer zentraler Eisen-Schnalle (ca. 0.15 m) und herhängenden Eisenplättchen seitlich vorne ersetzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkles hölzernes Gestell mit Helm auf einer Basis, das keinerlei Ähnlichkeit mit einem mittelalterlichen Rüstständer hat.",
+      "geometry_problems": [
+        "Oberkörper: Ersetze das aktuelle Gestell durch einen humanoiden Rüstungstorso aus vertikalen Holzplanken mit schmaler Taille und nach außen gespreizten Beinen (Breite:Höhe ca. 1:2.5).",
+        "Arme: Füge zylindrische Holzrohre seitlich unter den Schultern als Arme hinzu.",
+        "Halsring: Platziere einen offenen Eisenkragen oben zentriert am Halsausschnitt.",
+        "Lederriemen: Füge schräge Brustriemen und einen horizontalen Taillengürtel mit zentraler Eisen-Schnalle am Holzkorpus hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, flacher Rüstungstorso ohne erkennbare Holzstruktur, Lederriemen oder gespreizte Beinstützen, der eher einer schwarzen Plattenrüstung als einem mittelalterlichen hölzernen Rüstständer ähne",
+      "geometry_problems": [
+        "Arme: Breite flache Platten zu zylindrischen Holzrohren umformen, seitlich unter den Schultern angebracht, Durchmesser ca. 0.15 m, nach außen gerichtet.",
+        "Halsring: Offenen Eisenkragen oben zentriert hinzufügen, Durchmesser ca. 0.25 m, Höhe ca. 0.05 m.",
+        "Beinstützen: Schräge Holzplatten unten links und rechts hinzufügen, nach außen gewinkelt, Länge ca. 0.3 m.",
+        "Fußkappen: Kleine Eisenplatten an den unteren Enden der Beinstützen hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein kompakter brauner Rüstungstorso mit Schultern, aber ohne gespreizte Beinstützen, Fußkappen und klare Materialunterschiede zwischen Holz, Eisen und Leder.",
+      "geometry_problems": [
+        "Beinstützen: Untere Holzplatten links und rechts fehlen oder sind nicht nach außen gewinkelt. Füge schräge Holzplatten hinzu, die ca. 0.2 m nach außen abgewinkelt sind.",
+        "Fußkappen: Kleine Eisenplatten an den unteren Enden der Beinstützen fehlen komplett. Füge ca. 0.05 m hohe Eisenplatten an den Fußenden hinzu.",
+        "Hüftschutz: Herabhängende Eisenplättchen seitlich vorne unter der Taille fehlen. Füge ca. 0.15 m lange Eisenplättchen hinzu.",
+        "Halsring: Offener Eisenkragen oben zentriert fehlt als separates Teil. Füge einen offenen Eisenkragen am Halsausschnitt hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Rüstungstorso ohne spreizende Standbeine, Fußkappen, Halsring oder Brustriemen, der nur entfernt an den Medieval Armor Stand erinnert.",
+      "geometry_problems": [
+        "Beinstützen: Fehlende schräge Holzplatten unten links/rechts nach außen gewinkelt hinzufügen, ca. 0.3m lang und 0.1m dick.",
+        "Fußkappen: Kleine Eisenplatten an den unteren Enden der Standbeine hinzufügen, ca. 0.15m x 0.1m.",
+        "Halsring: Offenen Eisenkragen oben zentriert am Halsausschnitt hinzufügen, ca. 0.2m Durchmesser.",
+        "Brustriemen: Schräge Lederriemen über der Brust mit Eisen-Schnallen hinzufügen, von Schulter zur Taille verlaufend, ca. 0.4m lang und 0.05m breit."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1133836,
+    "model.fbx": 1997404
+  }
+}

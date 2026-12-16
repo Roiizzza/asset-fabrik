@@ -1,0 +1,189 @@
+{
+  "id": "medieval-stone-font",
+  "name": "Medieval Stone Font",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+  "tags": [
+    "holy",
+    "water",
+    "stone",
+    "church",
+    "ritual"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#8a9399",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted rough sandstone texture, grey-beige, chiseled marks, subtle moss in crevices, medieval fantasy style, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#34495e",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, matte black with rust highlights, simple geometric pattern, medieval fantasy style, top-down"
+    }
+  ],
+  "created": "2026-12-16T22:28:35Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 6037,
+  "verts": 6238,
+  "dims": [
+    0.378,
+    0.377,
+    1.1
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+      "geometry_problems": [
+        "Kreuz: Fehlt komplett oben auf der Kappe; ein kleines Kreuz auf einer Kugel hinzufügen, ca. 0.05 m hoch, mittig platziert.",
+        "Ketten: Fehlen komplett am Schalenrand; zwei eiserne Ketten als Henkel an den Seiten der Schale anbringen, die ca. 0.15 m herabhängen.",
+        "Schale: Zu schmal und nicht halbkugelförmig; Breite der Schale auf ca. 0.5 m erhöhen und breiteren Rand sowie halbkugelförmige Form anpassen.",
+        "Säule: Fehlende Blatt-/Blumenreliefs; vertikale Nuten durch Blattreliefs ergänzen oder ersetzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein herzförmiges eisernes Tor mit zwei steinernen Pfeilern und hängenden Ketten, kein Weihwasserbecken.",
+      "geometry_problems": [
+        "Schale: Fehlt komplett; füge eine große, segmentierte steinerne Halbschale mit breitem Rand und Rissen in der Mitte des Modells hinzu (ca. 0,6 m Durchmesser).",
+        "Oberer Abschluss: Fehlt komplett; setze auf der Schale einen kurzen zylindrischen Hals, eine rissige steinerne Kappe, eine kleine Kugel und ein Kreuz als Spitze (Gesamthöhe ca. 1,1 m).",
+        "Unterer Aufbau: Fehlt komplett; ersetze die beiden herzförmigen Pfeiler durch eine zentrale Säule mit Blattreliefs auf einem viereckigen Sockel (Sockel breiter als Säule).",
+        "Ketten: Falsche Position; befestige zwei eiserne Ketten als Henkel seitlich am Schalenrand statt in der Mitte zwischen den Pfeilern."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein kurzer, stämmiger steinerner Sockel mit flacher Schale oben, der den charakteristischen Turmaufsatz mit Kreuz, Kappe und Ketten vermissen lässt.",
+      "geometry_problems": [
+        "Oberaufsatz fehlen: Kappe, Zylinder (Hals), Kugel und Kreuz müssen oben auf die Schale gesetzt werden, um die turmartige Silhouette (Höhe ca. 2,5x Breite) zu erreichen.",
+        "Ketten fehlen: Zwei eiserne Ketten müssen seitlich am Schalenrand befestigt und herabhängend hinzugefügt werden.",
+        "Schale falsch geformt: Die Schale muss als tiefe, halbkugelförmige, segmentierte Schüssel mit breitem Rand modelliert werden, nicht als flacher Teller.",
+        "Säule zu kurz und zu dick: Die Säule muss schlanker und höher gestaltet werden, um zur Referenzproportion zu passen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkler, breiter Becher auf einem Fuß ohne Turmspitze, Kreuz, Kappe oder Ketten, der kaum an das Referenzobjekt erinnert.",
+      "geometry_problems": [
+        "Kreuz, Kugel, Kappe und Hals fehlen komplett; füge einen turmartigen Aufbau auf die Schale mit ca. 0.4 m Höhe hinzu.",
+        "Zwei eiserne Ketten am Schalenrand fehlen; füge herabhängende Ketten mit ca. 0.15 m Länge an den Seiten hinzu.",
+        "Blattreliefs an der Säule fehlen; füge geschnitzte Blattornamente an der Säule hinzu.",
+        "Gesamtproportionen falsch: Modell ist zu breit und zu kurz; passe auf Zielgröße 0.6 x 0.6 x 1.1 m an."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkles steinernes Schalengefäß auf einem Fuß ohne Kreuz, Kappe, Hals, Ketten oder Säulenreliefs, das eher einer Urne als einem mittelalterlichen Weihwasserbecken ähnelt.",
+      "geometry_problems": [
+        "Kappe, Kugel und Kreuz fehlen: Oberhalb der Schale einen zylindrischen Hals (ca. 0.15 m hoch), darauf eine kegelförmige Kappe, eine kleine Kugel und ein Kreuz hinzufügen, um die Turm-Silhouette der Referenz herzustellen.",
+        "Ketten fehlen: Zwei eiserne Ketten am Schalenrand befestigen und herabhängend modellieren (Länge ca. 0.2 m).",
+        "Blattreliefs fehlen: An der Säule unter der Schale Blatt- oder Blumenreliefs eingravieren oder aufmodellieren.",
+        "Gesamtproportionen falsch: Höhe von aktuell ca. 0.6 m auf 1.1 m erhöhen und Schale sowie Sockel an die Referenz-Proportionen (Höhe ca. 2,5x Breite) anpassen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 725428,
+    "model.fbx": 1723996
+  }
+}
