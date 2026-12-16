@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16T15:44:42Z",
-  "count": 143,
+  "generated": "2026-12-16T16:03:15Z",
+  "count": 144,
   "categories": {
     "architecture": 14,
+    "containers": 13,
     "food": 13,
     "decoration": 12,
     "props": 12,
     "vehicles": 12,
     "furniture": 12,
     "characters-accessories": 12,
-    "containers": 12,
     "tools": 12,
     "nature": 12,
     "sci-fi": 10,
@@ -20,6 +20,64 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-modular-crate",
+      "name": "Sci-Fi Hard Surface Modular Crate",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein stapelbarer Frachtcontainer mit verstärkten Kanten, integrierten Verriegelungen und einem seitlichen Statusdisplay. Griffe und Stapelzapfen ermöglichen modulare Lagerung.",
+      "tags": [
+        "crate",
+        "storage",
+        "modular",
+        "logistics",
+        "hard-surface",
+        "container"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.992,
+        0.786,
+        0.7
+      ],
+      "created": "2026-12-16T16:02:44Z",
+      "method": "trellis",
+      "materials": [
+        "crate_metal",
+        "lock_metal",
+        "display_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-modular-crate/model.glb",
+        "preview": "assets/sci-fi-hard-surface-modular-crate/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-modular-crate/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-modular-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139388,
+        "model.fbx": 1916892
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer, klobiger Frachtcontainer mit überdimensionalen Eckverstärkungen, fehlendem Seiten-Display und orangefarbenen Verschlüssen statt anthrazitfarbener Riegel.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "pastel-gazebo",
       "name": "Pastel Gazebo",

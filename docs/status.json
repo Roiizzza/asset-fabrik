@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T15:44:42Z",
-  "pending": 10,
+  "updated": "2026-12-16T16:03:15Z",
+  "pending": 27,
   "failed": 78,
-  "today": 113,
+  "today": 114,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 113,
-    "trixie": 113,
-    "vera": 503,
-    "ida": 10
+    "flo": 114,
+    "trixie": 114,
+    "vera": 508,
+    "ida": 27
   },
   "themes": [
     {
@@ -20,18 +20,25 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 29,
-      "pending": 0
+      "pending": 4
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 15,
-      "pending": 0
+      "assets": 16,
+      "pending": 2
     }
   ],
-  "total": 143,
+  "total": 144,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-modular-crate",
+      "name": "Sci-Fi Hard Surface Modular Crate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T16:02:44Z"
+    },
     {
       "id": "pastel-gazebo",
       "name": "Pastel Gazebo",
@@ -80,13 +87,6 @@
       "score": 8,
       "method": "trellis",
       "created": "2026-12-16T14:43:42Z"
-    },
-    {
-      "id": "low-poly-stylized-armchair",
-      "name": "Low-Poly Stylized Armchair",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T14:34:17Z"
     }
   ]
 }
