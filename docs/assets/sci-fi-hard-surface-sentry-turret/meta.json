@@ -1,0 +1,194 @@
+{
+  "id": "sci-fi-hard-surface-sentry-turret",
+  "name": "Sci-Fi Hard Surface Sentry Turret",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Eine kompakte, automatische Turmkanone mit Doppellauf, Sensorkopf und Munitionskasten. Montierbar auf Wänden oder Boden.",
+  "tags": [
+    "sci-fi",
+    "turret",
+    "sentry",
+    "hard-surface",
+    "defense"
+  ],
+  "size_m": [
+    0.85,
+    0.85,
+    1.3
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#909090",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed titanium metal panel texture, subtle directional grain, top-down view"
+    },
+    {
+      "name": "emissive_sensor",
+      "color": "#44ccff",
+      "roughness": 0,
+      "metallic": 0
+    },
+    {
+      "name": "rubber_base",
+      "color": "#909090",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber mat texture, diamond plate pattern, top-down view"
+    }
+  ],
+  "created": "2026-12-16T06:51:34Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9065,
+  "dims": [
+    0.725,
+    1.009,
+    1.3
+  ],
+  "poly_budget": 5800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbarer Sci-Fi Turret mit sechseckiger Front und blauem Sensor, dem jedoch der zweite Lauf, das Oberventil und klare Sockel-Lamellen fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein breiter Gatling-Turm auf vier gelben Stützen statt eines kompakten grauen Turrets mit zwei Läufen.",
+      "geometry_problems": [
+        "Hauptkorpus: Die Vielzahl an Laufrohren entfernen und nur zwei waagerechte Zylinder (links klein, rechts groß) wie in der Referenz belassen.",
+        "Sockel: Die vier gelben Stützen/Beine entfernen und durch einen blockigen Sockel mit seitlichen Lamellen ersetzen.",
+        "Front: Eine sechseckige Frontblende mit mittigem leuchtendem Sensor hinzufügen.",
+        "Oberseite: Einen flachen Quader mit Lamellen auf dem Korpus hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Sci-Fi Turret mit sechseckiger Front und blauem Sensor, dem jedoch der zweite Lauf, das Oberventil und klare Sockel-Lamellen fehlen.",
+      "geometry_problems": [
+        "Lauf links: Füge einen kleineren Zylinder links am Korpus hinzu, waagerecht nach vorne gerichtet, Länge ca. 0.25 m, Durchmesser ca. 0.1 m, bündig mit der Frontblende.",
+        "Ventil oben: Ersetze die aktuelle Aufsatzstruktur auf dem Korpus durch einen flachen Quader mit Lamellen, ca. 0.35 m breit, 0.25 m tief, 0.04 m hoch, zentriert auf der Oberseite.",
+        "Sockel: Füge seitliche Lamellenrippen am Sockel hinzu, ca. 0.03 m tief, 4 Rippen pro sichtbare Seite, um die blockige Basisstruktur der Referenz zu treffen.",
+        "Korpus: Strecke den Hauptkorpus vertikal um ca. 0.15 m und verjunge die Oberkante leicht, um das Verhältnis 1:1.5 (Höhe zu Breite) der Referenz zu erreichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein langer zylindrischer Lauf auf blockigem Sockel statt des sechseckigen, kompakten Turrets aus der Referenz.",
+      "geometry_problems": [
+        "Hauptkorpus: Modelliere den Korpus als blockigen Quader mit ca. 0.85m Breite, 0.85m Tiefe und 1.2m Hoehe, nach oben leicht verjuegt, statt des aktuellen langen Zylinders.",
+        "Frontblende: Setze eine sechseckige Frontblende vorne am Korpus mit zentralem leuchtendem Sensor, statt der runden Lauföffnung.",
+        "Läufe: Füge zwei seitliche waagerechte Zylinder hinzu (links ca. 0.3m lang und schmaler, rechts ca. 0.5m lang und groesser), statt des einzelnen langen zentralen Laufs.",
+        "Ventil oben: Platziere einen flachen Quader mit Lamellen auf der Oberseite des Korpus, statt der aktuellen runden Struktur."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkles, kantiges Sci-Fi-Geschütz mit zwei vorderen Rohren und unpassendem Sockel, das nicht der kompakten sechseckigen Turret-Referenz entspricht.",
+      "geometry_problems": [
+        "Frontblende: In Sechseckform umarbeiten und zentralen leuchtenden Sensor-Kreis mittig einfügen, statt zwei großer runder Öffnungen.",
+        "Läufe: Zwei Zylinder seitlich links und rechts am Hauptkorpus waagerecht anbringen, vordere Rohre entfernen oder umsetzen.",
+        "Ventil oben: Auf der Oberseite des Korpus einen flachen Quader mit Lamellen hinzufügen, statt aktueller unpassender Kielstruktur.",
+        "Sockel: Kompaktere blockige Basis mit seitlichen Lamellen gestalten, aktueller Sockel zu massiv und falsch proportioniert."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein symmetrischer Sci-Fi-Sentry-Turm mit zwei gleich großen seitlichen Rohren, blockigem Sockel und blauem Sensor, der aber die sechseckige Front, das obere Ventil und die Sockel-Lamellen der Referenz",
+      "geometry_problems": [
+        "Lauf links und rechts: Beide Läufe sind gleich groß und symmetrisch; linken Lauf auf ca. 0.15 m Durchmesser verkleinern und nach hinten versetzen, rechten Lauf auf ca. 0.25 m vergrößern und nach vorne versetzen, um die Referenz-Asymmetrie zu treffen.",
+        "Frontblende: Aktuell rund/oval, muss sechseckig sein; in ein regelmäßiges Sechseck umformen, ca. 0.4 m breit, mittig auf der Vorderseite des Korpus platzieren.",
+        "Ventil oben: Fehlender flacher Quader mit Lamellen auf der Oberseite; hinzufügen, ca. 0.35 x 0.35 x 0.04 m, zentriert auf dem Korpus.",
+        "Sockel: Fehlende seitliche Lamellen; vertikale Lamellen an den Seiten des Sockels hinzufügen, ca. 0.02 m tief, über die gesamte Sockelhöhe."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1134472,
+    "model.fbx": 1938492
+  }
+}

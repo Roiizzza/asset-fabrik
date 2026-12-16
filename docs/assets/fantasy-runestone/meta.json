@@ -1,0 +1,195 @@
+{
+  "id": "fantasy-runestone",
+  "name": "Fantasy Runestone",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein aufrechter Runenstein mit flacher Basis, gemeißelten Runen und einem verzierten Kapitell.",
+  "tags": [
+    "runestone",
+    "fantasy",
+    "stone",
+    "runes",
+    "nature"
+  ],
+  "size_m": [
+    0.5,
+    0.3,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6b7280",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered standing stone texture, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#fde047",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing gold runic inscription texture, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#4ade80",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable green moss texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:42:40Z",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9122,
+  "dims": [
+    1.051,
+    1.054,
+    1.8
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein breiter, kurzer Grabstein mit Kapitell und Sockel, dem die leuchtenden Runen und die schlanke Monolith-Silhouette fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein kurzer, runder Steinstumpf mit Loch oben und unebener Basis, kein aufrechter Monolith mit Runen.",
+      "geometry_problems": [
+        "Hauptkörper: Aufrecht strecken und verjüngen, Breite 0.5 m, Tiefe 0.3 m, Höhe 1.8 m, statt aktueller kurzer runder Stumpf.",
+        "Oberkante: Loch oben schließen und verziertes Kapitell hinzufügen.",
+        "Vorderseite: Leuchtende goldene Runen vertikal mittig als gemeißelte Symbole hinzufügen.",
+        "Moos: Moosbüschel an Seitenkanten, Oberkante und Sockel platzieren, nicht nur als runde Basis herum."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein flacher, moosbewachsener Sockel mit spitzen Steinen und einer schwarzen Scheibe, kein aufrechter Runenstein.",
+      "geometry_problems": [
+        "Hauptkörper: Der aufrechte Monolith fehlt komplett; ein vertikaler Steinquader von ca. 0.5 x 0.3 x 1.8 m modellieren und zentral ausrichten.",
+        "Runen: Vertikal angeordnete, leuchtende Runen auf der Vorderseite fehlen; mittig auf den Hauptkörper aufbringen.",
+        "Kapitell: Das verzierte Kapitell oben fehlt; als Abschluss auf den Hauptkörper setzen.",
+        "Schwarze Scheibe: Die große schwarze Scheibe in der Mitte gehört nicht zum Asset und muss entfernt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein breiter, niedriger Steinblock mit grünen Adern und Stützfüßen, der eher an einen niedrigen Sarkophag als an einen hohen Runenstein erinnert.",
+      "geometry_problems": [
+        "Hauptkörper: Breite auf ca. 0.3 m reduzieren und Höhe auf 1.8 m erhöhen, um das schmale Monolith-Verhältnis (ca. 1:3.5) der Referenz zu erreichen.",
+        "Basis: Die vier kleinen Stützfüße an der Unterseite entfernen und durch eine flache, gerade Basis ersetzen.",
+        "Oberseite: Das breite, flache Abdeckungselement entfernen und die Oberkante unregelmäßig und behauen gestalten wie in der Referenz.",
+        "Seitenflächen: Die seitliche Plattenform korrigieren, sodass der Körper von allen Seiten als massiver vertikaler Quader wirkt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein breiter, kurzer Grabstein mit Kapitell und Sockel, dem die leuchtenden Runen und die schlanke Monolith-Silhouette fehlen.",
+      "geometry_problems": [
+        "Hauptkörper: Breite auf ca. 0.3 m reduzieren und Höhe auf 1.8 m erhöhen, damit das Breite:Höhe-Verhältnis ca. 1:3.5 entspricht (aktuell zu breit und zu kurz).",
+        "Oberkante: Verziertes Kapitell mit Kugel entfernen und durch unregelmäßige, leicht verjüngte behauene Oberkante ersetzen wie in der Referenz.",
+        "Sockel: Mehrstufigen Sockel entfernen oder auf flache Basis reduzieren, da die Referenz nur eine flache Basis aufweist.",
+        "Vorderseite: Vertiefte, vertikal angeordnete Runen als Geometrie auf der Vorderseite hinzufügen, da diese komplett fehlen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kurzer, breiter Grabstein mit moosbedeckter Basis und gelben Runen statt eines hohen schmalen Monoliths.",
+      "geometry_problems": [
+        "Hauptkörper: Höhe auf 1.8 m und Breite auf 0.5 m anpassen, um das hohe schmale Monolith-Profil der Referenz zu erreichen.",
+        "Basis: Unregelmäßige Plattform auf flache Sockelbasis mit ca. 0.5 m Breite und 0.3 m Tiefe reduzieren.",
+        "Oberkante: Glatte Kante in unregelmäßige, leicht nach oben verjüngte behauene Kante umarbeiten.",
+        "Steinoberfläche: Vertikale Steinrisse durch den gesamten Körper hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1124140,
+    "model.fbx": 1792444
+  }
+}

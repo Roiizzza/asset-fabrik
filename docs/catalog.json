@@ -1,25 +1,81 @@
 {
-  "generated": "2026-12-16T06:51:48Z",
-  "count": 104,
+  "generated": "2026-12-16T06:51:54Z",
+  "count": 107,
   "categories": {
     "props": 10,
+    "nature": 10,
     "architecture": 10,
     "vehicles": 10,
+    "characters-accessories": 9,
     "containers": 9,
     "food": 9,
     "tools": 9,
     "furniture": 9,
-    "nature": 9,
     "weapons": 8,
-    "characters-accessories": 8,
-    "decoration": 7,
-    "sci-fi": 6
+    "sci-fi": 7,
+    "decoration": 7
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-sentry-turret",
+      "name": "Sci-Fi Hard Surface Sentry Turret",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Eine kompakte, automatische Turmkanone mit Doppellauf, Sensorkopf und Munitionskasten. Montierbar auf Wänden oder Boden.",
+      "tags": [
+        "sci-fi",
+        "turret",
+        "sentry",
+        "hard-surface",
+        "defense"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.725,
+        1.009,
+        1.3
+      ],
+      "created": "2026-12-16T06:51:34Z",
+      "method": "trellis",
+      "materials": [
+        "titanium_alloy",
+        "emissive_sensor",
+        "rubber_base"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sentry-turret/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sentry-turret/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-sentry-turret/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sentry-turret/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134472,
+        "model.fbx": 1938492
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer Sci-Fi Turret mit sechseckiger Front und blauem Sensor, dem jedoch der zweite Lauf, das Oberventil und klare Sockel-Lamellen fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cartoon-chunky-double-axe",
       "name": "Cartoon Chunky Double Axe",
@@ -127,6 +183,118 @@
           "silhouette": 4,
           "teile": 5,
           "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-jetpack",
+      "name": "Cartoon Chunky Jetpack",
+      "category": "characters-accessories",
+      "style": "cartoon chunky",
+      "description": "Ein klobiger, rucksackartiger Jetpack mit zwei seitlichen Treibstofftanks, einem zentralen Steuerkasten und vier nach unten gerichteten Düsen. Die Gurte und Schnallen sind überdimensioniert und farblich abgesetzt.",
+      "tags": [
+        "jetpack",
+        "backpack",
+        "flight",
+        "sci-fi",
+        "chunky"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.698,
+        0.586,
+        0.7
+      ],
+      "created": "2026-12-16T06:42:56Z",
+      "method": "trellis",
+      "materials": [
+        "metal_casing",
+        "plastic_accent",
+        "fabric_strap"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-jetpack/model.glb",
+        "preview": "assets/cartoon-chunky-jetpack/preview.webp",
+        "fbx": "assets/cartoon-chunky-jetpack/model.fbx",
+        "concept": "assets/cartoon-chunky-jetpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1161384,
+        "model.fbx": 2066524
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grauer, klobiger Jetpack mit seitlichen Tanks und vier Kugelfüßen, der farblich und detaillich stark von der orangefarbenen Referenz abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "fantasy-runestone",
+      "name": "Fantasy Runestone",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "description": "Ein aufrechter Runenstein mit flacher Basis, gemeißelten Runen und einem verzierten Kapitell.",
+      "tags": [
+        "runestone",
+        "fantasy",
+        "stone",
+        "runes",
+        "nature"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.051,
+        1.054,
+        1.8
+      ],
+      "created": "2026-12-16T06:42:40Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "rune_paint",
+        "moss"
+      ],
+      "files": {
+        "glb": "assets/fantasy-runestone/model.glb",
+        "preview": "assets/fantasy-runestone/preview.webp",
+        "fbx": "assets/fantasy-runestone/model.fbx",
+        "concept": "assets/fantasy-runestone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124140,
+        "model.fbx": 1792444
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein breiter, kurzer Grabstein mit Kapitell und Sockel, dem die leuchtenden Runen und die schlanke Monolith-Silhouette fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
           "details": 4
         },
         "draft": true
@@ -3223,60 +3391,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -3328,6 +3442,60 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

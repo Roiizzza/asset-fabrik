@@ -1,0 +1,195 @@
+{
+  "id": "cartoon-chunky-jetpack",
+  "name": "Cartoon Chunky Jetpack",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, rucksackartiger Jetpack mit zwei seitlichen Treibstofftanks, einem zentralen Steuerkasten und vier nach unten gerichteten Düsen. Die Gurte und Schnallen sind überdimensioniert und farblich abgesetzt.",
+  "tags": [
+    "jetpack",
+    "backpack",
+    "flight",
+    "sci-fi",
+    "chunky"
+  ],
+  "size_m": [
+    0.6,
+    0.35,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "metal_casing",
+      "color": "#c0c0c0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel metal texture, subtle scratches, top-down"
+    },
+    {
+      "name": "plastic_accent",
+      "color": "#ff6600",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy plastic texture, solid color, top-down"
+    },
+    {
+      "name": "fabric_strap",
+      "color": "#333333",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy nylon webbing texture, matte finish, top-down"
+    }
+  ],
+  "created": "2026-12-16T06:42:56Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10403,
+  "dims": [
+    0.698,
+    0.586,
+    0.7
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grauer, klobiger Jetpack mit seitlichen Tanks und vier Kugelfüßen, der farblich und detaillich stark von der orangefarbenen Referenz abweicht.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein graues, untexturiertes Low-Poly-Modell mit ähnlicher klobiger Silhouette, aber ohne farbliche Akzente, Glasfenster, silberne Ringe oder kugelförmige Füße.",
+      "geometry_problems": [
+        "Füße: Ersetze die vier platten Stützen unten durch kugelförmige Füße mit ca. 0.05 m Durchmesser an den vier Ecken des Hauptkorpus.",
+        "Sichtfenster: Füge drei runde Fensteröffnungen mit silbernem Ring hinzu: vorn links (groß, schwarzes Glas), oben rechts (klein, oranges Glas) und unten rechts (groß, schwarzes Glas), jeweils ca. 0.1 m Durchmesser.",
+        "Schlitz: Füge mittig links am Hauptkorpus einen horizontalen silbernen Schlitz von ca. 0.1 m x 0.02 m hinzu.",
+        "Gurte: Modelliere die überdimensionierten Gurte und Schnallen als hervortretende Bänder um den Hauptkorpus, ca. 0.05 m breit."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blockiger Jetpack mit seitlichen Tanks und Tragegriff, der die runde, kompakte Silhouette sowie die Fenster und Füße der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Hauptkorpus: Von eckig-blockig zu kugelförmig-zylindrisch aufrunden, Breite ca. 0.6 m, Höhe ca. 0.7 m, damit Silhouette der Referenz entspricht.",
+        "Füße: Vier silberne Kugeln (Durchmesser ca. 0.08 m) an den unteren Ecken des Hauptkorpus hinzufügen, statt aktueller flacher Halterungen.",
+        "Sichtfenster: Drei runde Fenster mit silbernen Ringen hinzufügen (groß vorn links, klein oben rechts, mittel unten rechts).",
+        "Unterseite: Vier nach unten gerichtete runde Düsen/Stützpunkte statt aktueller schräger Metallstreben ausführen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grauer, zylindrischer Behälter mit seitlichem vertikalen Tank, der keinerlei Ähnlichkeit mit dem orangefarbenen, klobigen Cartoon-Jetpack hat.",
+      "geometry_problems": [
+        "Hauptkorpus: Form von zylindrisch zu klobig-kugelförmig-zylindrisch ändern, Breite ca. 0.6 m, Höhe ca. 0.7 m, statt aktueller schmaler Zylinderform.",
+        "Füsse: Vier silberne Kugeln mit ca. 0.08 m Durchmesser an den unteren Ecken hinzufügen, statt aktueller flacher Basis.",
+        "Fenster: Drei runde Sichtfenster mit silbernen Ringen an den Positionen vorn links (gross, schwarz), oben rechts (klein, orange) und unten rechts (schwarz) hinzufügen.",
+        "Seitlicher_Tank: Den massiven seitlichen Zylinder entfernen oder zu zwei kleineren seitlichen Treibstofftanks umarbeiten, da er die Silhouette falsch dominiert."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer Raketenrucksack mit seitlichen Treibstofftanks statt des orangefarbenen, kompakten Cartoon-Jetpacks mit schwarzer Umrandung.",
+      "geometry_problems": [
+        "Hauptkorpus: Von grauem, zylindrischem Aufbau mit seitlichen Tanks zu kompaktem, fast kugelförmig-zylindrischen orangefarbenen Körper umformen, Breite ca. 0.6 m, Höhe ca. 0.7 m.",
+        "Seitliche Tanks: Die großen seitlichen orangefarbenen Platten entfernen oder stark verkleinern, da sie in der Referenz nicht vorhanden sind und die Silhouette zerstören.",
+        "Sichtfenster: Drei silberne Ringe mit Glas (groß vorn links, klein oben rechts, unten rechts) an der richtigen Position hinzufügen; aktuell fehlen oder sind falsch platziert.",
+        "Füße: Vier silberne Kugeln an den unteren Ecken positionieren, aktuell nur teilweise vorhanden und falsch geformt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, klobiger Jetpack mit seitlichen Tanks und vier Kugelfüßen, der farblich und detaillich stark von der orangefarbenen Referenz abweicht.",
+      "geometry_problems": [
+        "Seitliche Tanks: Durchmesser um ca. 0.08 m reduzieren und 0.08 m näher an den Hauptkorpus rücken, um die kompakte Silhouette der Referenz zu erreichen.",
+        "Großes Frontfenster: Das durchsichtige Gitter entfernen und durch eine geschlossene, schwarze Scheibe in silbernem Ring ersetzen.",
+        "Seitliche Fenster: Zwei fehlende silberne Ringe mit Glas (oben rechts orange, unten rechts schwarz) am Hauptkorpus hinzufügen.",
+        "Oberer Bereich: Das violette Antennen-Element oben entfernen und durch kleines Oberfenster gemäß Referenz ersetzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1161384,
+    "model.fbx": 2066524
+  }
+}

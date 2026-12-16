@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T06:51:48Z",
-  "pending": 12,
+  "updated": "2026-12-16T06:51:54Z",
+  "pending": 9,
   "failed": 45,
-  "today": 74,
+  "today": 77,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 74,
-    "trixie": 74,
-    "vera": 332,
-    "ida": 12
+    "flo": 77,
+    "trixie": 77,
+    "vera": 347,
+    "ida": 9
   },
-  "total": 104,
+  "total": 107,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-sentry-turret",
+      "name": "Sci-Fi Hard Surface Sentry Turret",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:51:34Z"
+    },
     {
       "id": "cartoon-chunky-double-axe",
       "name": "Cartoon Chunky Double Axe",
@@ -29,6 +36,20 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:43:17Z"
+    },
+    {
+      "id": "cartoon-chunky-jetpack",
+      "name": "Cartoon Chunky Jetpack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:42:56Z"
+    },
+    {
+      "id": "fantasy-runestone",
+      "name": "Fantasy Runestone",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T06:42:40Z"
     },
     {
       "id": "cute-pastel-robot-backpack",
@@ -50,27 +71,6 @@
       "score": 8,
       "method": "trellis",
       "created": "2026-12-16T06:22:57Z"
-    },
-    {
-      "id": "low-poly-stylized-toll-booth",
-      "name": "Low-Poly Stylized Toll Booth",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T06:13:11Z"
-    },
-    {
-      "id": "scrap-machete",
-      "name": "Scrap Machete",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T06:10:43Z"
-    },
-    {
-      "id": "jury-rigged-water-filter",
-      "name": "Jury-Rigged Water Filter",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-16T06:10:12Z"
     }
   ]
 }
