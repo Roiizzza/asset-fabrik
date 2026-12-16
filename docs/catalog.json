@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T03:15:11Z",
-  "count": 52,
+  "generated": "2026-12-16T03:21:53Z",
+  "count": 53,
   "categories": {
+    "containers": 6,
     "architecture": 6,
     "food": 6,
     "nature": 5,
     "vehicles": 5,
-    "containers": 5,
     "props": 4,
     "decoration": 4,
     "characters-accessories": 4,
@@ -20,6 +20,61 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-toolbox",
+      "name": "Cute Pastel Toolbox",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Ein handliches Kunststoff-Werkzeugkasten in Mint und Rosa mit klappbarem Tragegriff, zwei Schnappverschlüssen und herausnehmbarem Einlegeboden.",
+      "tags": [
+        "toolbox",
+        "storage",
+        "plastic",
+        "portable",
+        "organizer"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.347,
+        0.224,
+        0.22
+      ],
+      "created": "2026-12-16T03:17:47Z",
+      "method": "trellis",
+      "materials": [
+        "mint_plastic",
+        "pink_plastic",
+        "metal_latches"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-toolbox/model.glb",
+        "preview": "assets/cute-pastel-toolbox/preview.webp",
+        "fbx": "assets/cute-pastel-toolbox/model.fbx",
+        "concept": "assets/cute-pastel-toolbox/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132800,
+        "model.fbx": 1878636
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedlicher Pastell-Werkzeugkasten in Mint und Rosa, aber mit scharfen Kanten, fehlendem Deckelüberstand und durchscheinenden Oberflächen statt glatter Kunststofftexturen.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-mineral-vein",
       "name": "Low-Poly Stylized Mineral Vein",
@@ -344,60 +399,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -449,6 +450,60 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

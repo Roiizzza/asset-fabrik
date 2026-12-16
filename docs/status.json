@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T03:15:11Z",
-  "pending": 14,
+  "updated": "2026-12-16T03:21:53Z",
+  "pending": 19,
   "failed": 30,
-  "today": 22,
+  "today": 23,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 22,
-    "trixie": 22,
-    "vera": 95,
-    "ida": 14
+    "flo": 23,
+    "trixie": 23,
+    "vera": 98,
+    "ida": 19
   },
-  "total": 52,
+  "total": 53,
   "recent": [
+    {
+      "id": "cute-pastel-toolbox",
+      "name": "Cute Pastel Toolbox",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T03:17:47Z"
+    },
     {
       "id": "low-poly-stylized-mineral-vein",
       "name": "Low-Poly Stylized Mineral Vein",
@@ -57,13 +64,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-16T02:12:16Z"
-    },
-    {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T02:03:28Z"
     },
     {
       "id": "post-apocalyptic-scrap-motorcycle",

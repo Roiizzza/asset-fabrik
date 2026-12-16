@@ -44,7 +44,8 @@
   "trellis_prompt": "low-poly hand-painted fantasy mortar pestle stone brass wood runes",
   "build_notes": "The mortar bowl is a hemisphere (sphere cut in half) with a thickened rim torus. A decorative brass band cylinder sits at the lip. The pestle is a long cylinder with a conical tip and a brass cap cylinder at the top. The stand uses three splayed tapered box legs connected by a central ring torus. A hexagonal prism base plate connects the legs. Small rune shapes are thin boxes extruded on the legs and bowl side. The bowl interior is a scaled-down hemisphere void.",
   "created": "2026-12-16T03:02:42Z",
-  "attempts": 0,
+  "attempts": 1,
   "priority": 1,
-  "order": "Charaktere low poly"
+  "order": "Charaktere low poly",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

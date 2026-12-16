@@ -1,0 +1,147 @@
+{
+  "id": "cute-pastel-toolbox",
+  "name": "Cute Pastel Toolbox",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "Ein handliches Kunststoff-Werkzeugkasten in Mint und Rosa mit klappbarem Tragegriff, zwei Schnappverschlüssen und herausnehmbarem Einlegeboden.",
+  "tags": [
+    "toolbox",
+    "storage",
+    "plastic",
+    "portable",
+    "organizer"
+  ],
+  "size_m": [
+    0.4,
+    0.2,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "mint_plastic",
+      "color": "#C1E8CD",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte mint green plastic texture with subtle injection molding flow lines, top-down"
+    },
+    {
+      "name": "pink_plastic",
+      "color": "#F8C8DC",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy pastel pink plastic texture, slightly reflective, top-down"
+    },
+    {
+      "name": "metal_latches",
+      "color": "#C0C0C0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed aluminum texture with fine linear grain, top-down"
+    }
+  ],
+  "created": "2026-12-16T03:17:47Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11531,
+  "dims": [
+    0.347,
+    0.224,
+    0.22
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein niedlicher Pastell-Werkzeugkasten in Mint und Rosa, aber mit scharfen Kanten, fehlendem Deckelüberstand und durchscheinenden Oberflächen statt glatter Kunststofftexturen.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Werkzeugkasten in der richtigen Grundform, aber mit vertauschten Farben (Körper rosa statt mint, Deckel und Griff mint statt pink) und fehlenden Verschlüssen sowie Einsatz.",
+      "geometry_problems": [
+        "Verschlüsse: 2 silberne Metallklappen vorne links und rechts am Körper fehlen komplett und müssen hinzugefügt werden.",
+        "Einsatz: Das pinkes Teil rechts vorne im Körper fehlt und muss eingefügt werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 4,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein niedlicher Pastell-Werkzeugkasten in Mint und Rosa, aber mit scharfen Kanten, fehlendem Deckelüberstand und durchscheinenden Oberflächen statt glatter Kunststofftexturen.",
+      "geometry_problems": [
+        "Deckel: Fehlender Überstand zum Körper um ca. 0.02 m nach oben und außen hinzufügen, damit der Deckel leicht übersteht.",
+        "Körper: Zu scharfe Ecken, Abrundung auf ca. 0.03 m Radius erhöhen für stark abgerundete Silhouette.",
+        "Griff: Zu dick, Dicke von ca. 0.06 m auf 0.02 m reduzieren und als Bogen neu formen.",
+        "Verschlüsse: Zu groß und lose aufgesetzt, auf ca. 0.04 m Höhe verkleinern und bündig an Deckel und Körper anschließen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein einfarbiger, staubig rosafarbener Werkzeugkasten ohne die geplante Mint-Rosa-Farbtrennung, mit blauem Griff und nicht-metallisch wirkenden Verschlüssen.",
+      "geometry_problems": [
+        "Füge den rosa Einsatz rechts vorne im Körper hinzu, leicht sichtbar, ca. 0.1 x 0.05 x 0.04 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132800,
+    "model.fbx": 1878636
+  }
+}
