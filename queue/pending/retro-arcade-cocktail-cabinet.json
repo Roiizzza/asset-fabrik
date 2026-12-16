@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-cocktail-cabinet",
+  "name": "Retro Arcade Cocktail Cabinet",
+  "category": "furniture",
+  "style": "retro arcade",
+  "description": "Ein niedriger, tischförmiger Arcade-Automat im Cocktail-Stil mit horizontalem Bildschirm, zwei Spielerseiten mit je einem Joystick und sechs Buttons, einem Münzeinwurfschacht und eingebauten Lautsprechern im Frontpanel.",
+  "tags": [
+    "arcade",
+    "cocktail",
+    "cabinet",
+    "table",
+    "retro"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.9,
+    0.7,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "laminate_wood",
+      "color": "#2a2a2a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black wood laminate texture, subtle grain, matte finish, top-down"
+    },
+    {
+      "name": "chrome_trim",
+      "color": "#dcdcdc",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome metal texture, mirror reflection, top-down"
+    },
+    {
+      "name": "plastic_control",
+      "color": "#ff0000",
+      "roughness": 0.25,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth colored plastic texture, injection molding marks, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a retro arcade cocktail cabinet table, isolated on neutral background, horizontal screen under glass, two joysticks and button layouts, coin doors, chrome T-molding edges, pixel art attract mode visible, orthographic view",
+  "trellis_prompt": "retro arcade cocktail table cabinet horizontal screen dual controls chrome tr",
+  "build_notes": "A large flat box forms the main table body. A thinner box on top, inset, represents the screen bezel glass. A flat cylinder or flattened sphere on each front corner forms the player start buttons. Two box clusters on left and right front edges hold the joystick bases (box) and tops (sphere). Six small cylinders per side are the action buttons. A horizontal box on the front center is the coin door. A long thin box along the bottom front edge is the speaker grille. Four short cylinders at the bottom corners are the levelers/feet.",
+  "created": "2026-12-16T06:32:24Z",
+  "attempts": 0
+}

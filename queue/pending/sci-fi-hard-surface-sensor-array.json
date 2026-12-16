@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-sensor-array",
+  "name": "Sci-Fi Hard Surface Sensor Array",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine bodengestellte Sensorstation mit einer schwenkbaren Schüsselantenne, einem rechteckigen Sockelgehäuse, seitlichen Kühlrippen und einem Ring aus Statusleuchten. Technische Details wie Kabelkanäle und Montageplatten sind deutlich ausgeformt.",
+  "tags": [
+    "sensor",
+    "antenna",
+    "array",
+    "hard-surface",
+    "station"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.2,
+    1.2,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "titanium_hull",
+      "color": "#a8b0b8",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable titanium alloy plate texture, subtle hexagonal pattern, brushed finish, top-down"
+    },
+    {
+      "name": "glass_lens",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean sci-fi glass texture, slight iridescence, top-down"
+    },
+    {
+      "name": "emissive_trim",
+      "color": "#00ff88",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glowing edge trim texture, pulsed energy lines, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface ground sensor array, isolated on neutral background, parabolic dish antenna on articulated arm, rectangular base with cooling fins, cyan glowing accents, sharp bevels, orthographic view",
+  "trellis_prompt": "sci-fi hard surface sensor array with parabolic dish and cooling fins, titani",
+  "build_notes": "A flat wide box forms the base platform. A tall vertical box sits in the center as the mount pivot. A thin curved box (torus segment) forms the dish arm. A flattened cone or shallow dish primitive creates the parabolic antenna. Thin boxes radiate from the base box as cooling fins. A torus around the base top holds emissive light strips. Small cylinders on the base corners are anchor bolts. A box on the dish back houses the receiver electronics.",
+  "created": "2026-12-16T06:32:24Z",
+  "attempts": 0
+}

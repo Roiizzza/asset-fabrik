@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-jetpack",
+  "name": "Cartoon Chunky Jetpack",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, rucksackartiger Jetpack mit zwei seitlichen Treibstofftanks, einem zentralen Steuerkasten und vier nach unten gerichteten Düsen. Die Gurte und Schnallen sind überdimensioniert und farblich abgesetzt.",
+  "tags": [
+    "jetpack",
+    "backpack",
+    "flight",
+    "sci-fi",
+    "chunky"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.35,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "metal_casing",
+      "color": "#c0c0c0",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel metal texture, subtle scratches, top-down"
+    },
+    {
+      "name": "plastic_accent",
+      "color": "#ff6600",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy plastic texture, solid color, top-down"
+    },
+    {
+      "name": "fabric_strap",
+      "color": "#333333",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy nylon webbing texture, matte finish, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a cartoon chunky jetpack, isolated on neutral grey background, exaggerated proportions, thick outlines, vibrant orange and silver colors, orthographic view",
+  "trellis_prompt": "cartoon chunky jetpack with twin tanks and four nozzles, silver metal orange ",
+  "build_notes": "The main body is a large rounded box. Two vertical cylinders sit on the sides as fuel tanks. A smaller box on top acts as the control unit. Four cones point downward from the bottom box as nozzles. Two flattened boxes curve over the shoulders as straps. Small boxes on the strap ends form buckles. A horizontal cylinder on the back connects the tanks. A small box on the control unit serves as a display.",
+  "created": "2026-12-16T06:32:24Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-double-axe",
+  "name": "Cartoon Chunky Double Axe",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Eine massive Doppelaxt mit zwei breiten, halbmondförmigen Klingen, die an einem zentralen, quaderförmigen Kopf befestigt sind. Der Stiel ist kurz und dick, mit einem runden Knauf und gewickelten Griffbändern.",
+  "tags": [
+    "double-axe",
+    "battle-axe",
+    "weapon",
+    "chunky",
+    "fantasy"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.7,
+    0.1,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "axe_steel",
+      "color": "#3a3f47",
+      "roughness": 0.45,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark tool steel texture, subtle scratches, matte finish, top-down"
+    },
+    {
+      "name": "haft_wood",
+      "color": "#5d3a1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark hardwood texture, stylized grain lines, top-down"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#2b1b0e",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, overlapping bands, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a cartoon chunky double bladed battle axe, isolated on neutral background, exaggerated wide crescent blades, thick short wooden haft, leather wrap, metal pommel, high contrast cel shading, orthographic view",
+  "trellis_prompt": "cartoon chunky double axe wide crescent blades thick haft leather grip",
+  "build_notes": "A horizontal box forms the central axe head hub. Two large flattened cones (or boxes with tapered scale) extend left and right as the blades. A vertical box extends down from the hub as the haft. A sphere at the bottom of the haft is the pommel. Several flattened torus segments or thin boxes wrap around the upper haft as leather grips. Two small boxes on the hub sides are langets (reinforcements). A thin cylinder through the hub top represents the haft rivet. A small cone on the pommel top adds a spike detail.",
+  "created": "2026-12-16T06:32:24Z",
+  "attempts": 0
+}
