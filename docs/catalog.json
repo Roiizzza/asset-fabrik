@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T21:50:22Z",
-  "count": 185,
+  "generated": "2026-12-16T21:51:54Z",
+  "count": 186,
   "categories": {
+    "props": 18,
     "tools": 18,
     "decoration": 17,
     "architecture": 17,
-    "props": 17,
     "containers": 17,
     "vehicles": 16,
     "furniture": 15,
@@ -72,6 +72,61 @@
         "criteria": {
           "silhouette": 5,
           "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-change-machine",
+      "name": "Retro Arcade Change Machine",
+      "category": "props",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein klassischer Arcade-Geldwechsler im 80er-Jahre-Look: großes Gehäuse, Scheineinzug, Münzausgabeschale, Tastenfeld, Bildschirmrahmen, Lüftungsschlitze und Schloss. Pixelfreundliche Formen.",
+      "tags": [
+        "retro",
+        "arcade",
+        "machine"
+      ],
+      "tris": 9527,
+      "dims": [
+        0.532,
+        0.584,
+        1.4
+      ],
+      "created": "2026-12-16T21:32:59Z",
+      "method": "trellis",
+      "materials": [
+        "cabinet_paint",
+        "plastic_buttons",
+        "screen_glass"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-change-machine/model.glb",
+        "preview": "assets/retro-arcade-change-machine/preview.webp",
+        "fbx": "assets/retro-arcade-change-machine/model.fbx",
+        "concept": "assets/retro-arcade-change-machine/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1062128,
+        "model.fbx": 1715148
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rot gerahmter Arcade-Automat mit türkisem Bildschirm, der wichtige Details wie Tasten, Schloss und Lüftung vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
           "proportionen": 5,
           "details": 3
         },

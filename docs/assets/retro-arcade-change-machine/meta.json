@@ -1,0 +1,192 @@
+{
+  "id": "retro-arcade-change-machine",
+  "name": "Retro Arcade Change Machine",
+  "category": "props",
+  "style": "retro arcade",
+  "description": "Ein klassischer Arcade-Geldwechsler im 80er-Jahre-Look: großes Gehäuse, Scheineinzug, Münzausgabeschale, Tastenfeld, Bildschirmrahmen, Lüftungsschlitze und Schloss. Pixelfreundliche Formen.",
+  "tags": [
+    "retro",
+    "arcade",
+    "machine"
+  ],
+  "size_m": [
+    0.6,
+    0.5,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "cabinet_paint",
+      "color": "#E7DFD4",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable painted metal cabinet texture, subtle scratches, beige off-white"
+    },
+    {
+      "name": "plastic_buttons",
+      "color": "#B22222",
+      "roughness": 0.3,
+      "metallic": 0
+    },
+    {
+      "name": "screen_glass",
+      "color": "#1A1A1A",
+      "roughness": 0.05,
+      "metallic": 0.9
+    }
+  ],
+  "created": "2026-12-16T21:32:59Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9527,
+  "verts": 6378,
+  "dims": [
+    0.532,
+    0.584,
+    1.4
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rot gerahmter Arcade-Automat mit türkisem Bildschirm, der wichtige Details wie Tasten, Schloss und Lüftung vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober, brauner Arcade-Kasten mit falschen Farben und fehlenden Bedienelementen, der nur entfernt an einen Geldwechsler erinnert.",
+      "geometry_problems": [
+        "Ausgabefach unten links fehlt; füge ein großes Rechteck mit silbernem Rahmen (ca. 0.2 x 0.15 m) hinzu.",
+        "Münzschlitz rechts von Mitte fehlt; füge einen senkrechten Schlitz hinzu.",
+        "Lüftungsschlitze unten links fehlen; füge drei Reihen horizontale Lamellen hinzu.",
+        "Bedienfeld ist nicht schräg und rote Tasten fehlen; forme das Bedienfeld schräg und füge rote Zylinder hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rot gerahmter Arcade-Automat mit türkisem Bildschirm, der wichtige Details wie Tasten, Schloss und Lüftung vermissen lässt.",
+      "geometry_problems": [
+        "Schwarzer Sockel fehlt: Unteren Standfuss als schwarzen Quader (ca. 0.05 m hoch) unter den Hauptkorpus setzen.",
+        "Bedienfeld und Tasten fehlen: Schraeges Bedienfeld unter Bildschirm hinzufuegen und rote Zylinder-Tasten (2 links, 5 rechts, Durchmesser ca. 0.02 m) platzieren.",
+        "Ausgabefach falsch gestaltet: Grosses Rechteck mit silbernem Rahmen unten links modellieren (Breite ca. 0.15 m, Hoehe ca. 0.1 m) statt aktueller zwei Schlitze in der Mitte.",
+        "Lueftungsschlitze fehlen: Drei Reihen horizontale Lamellen unten links anbringen (jede Reihe ca. 0.1 m breit)."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein roter Arcade-Automat mit Joysticks, blauem Rahmen und seitlichen Grafiken, der keinerlei Ähnlichkeit mit der beige farbenen Referenz-Geldwechselmaschine hat.",
+      "geometry_problems": [
+        "Hauptkorpus: Aktueller roter geschwungener Schrank in aufrechten beige Quader mit leicht überstehendem Kopfteil umformen, Breite ca. 0.6 m, Tiefe ca. 0.5 m, Höhe ca. 1.4 m.",
+        "Bedienfeld: Schräge Fläche mit Joysticks entfernen und durch flaches beige Bedienfeld unter dem Bildschirm ersetzen, mit zwei roten Tasten links und einer Gruppe von ca. 5 roten Tasten rechts.",
+        "Münzausgabefach: Großes Rechteck mit silbernem Rahmen unten links am Gehäuse hinzufügen, darin sichtbare Goldmünzen platzieren.",
+        "Lüftungsschlitze: Drei Reihen horizontale silberne Lamellen unten links am Gehäuse hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein beigefarbener Arcade-Schrank mit falschem Oberteil (roter Balken statt Bildschirm), offener Münzschale statt geschlossenem Ausgabefach und fehlendem Bedienfeld sowie den meisten Details.",
+      "geometry_problems": [
+        "Bildschirm: Fehlenden eingefassten Bildschirm mit schwarzem Rahmen oben Mitte hinzufügen, leicht geneigt, statt des aktuellen roten horizontalen Elements.",
+        "Bedienfeld: Schräge Bedienfläche unter dem Bildschirm hinzufügen mit roten Tasten (zwei links, Gruppe rechts ca. 5 Stück) und Münzschlitz rechts von Mitte.",
+        "Ausgabefach: Geschlossenes großes Rechteck mit silbernem Rahmen unten links hinzufügen, statt aktueller offener Münzschale in der Mitte.",
+        "Lüftung: Drei Reihen horizontale Lüftungslamellen unten links hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein einfacher hölzerner Beistelltisch mit grauem Frontteil und schwarzem Sockel, der keinerlei Merkmale einer Retro Arcade Change Machine aufweist.",
+      "geometry_problems": [
+        "Oberer Kopfteil: Überstehenden flachen Quader oben hinzufügen, aktuell fehlt komplett, Höhe ca. 0.15 m, überstehend um ca. 0.05 m nach vorne.",
+        "Bildschirm und Bedienfeld: Eingefasstes schwarzes Bildschirmrechteck und schräges beige Bedienfeld unter dem Kopfteil hinzufügen, Position oben Mitte, Bildschirmhöhe ca. 0.25 m.",
+        "Tasten und Regler: Rote Zylinder-Tasten (zwei links, Gruppe rechts ca. 5 Stück) und silbernen Kreis-Regler auf dem Bedienfeld platzieren, Durchmesser ca. 0.03 m.",
+        "Unterbereich: Unten links großes silbernes Ausgabefach mit Rahmen, senkrechten Münzschlitz rechts von Mitte, kleines Schloss rechts vom Fach und drei Reihen Lüftungslamellen unten links hinzufügen, Fachbreite ca. 0.2 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1062128,
+    "model.fbx": 1715148
+  }
+}
