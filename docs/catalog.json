@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-16T07:02:59Z",
-  "count": 108,
+  "generated": "2026-12-16T07:09:25Z",
+  "count": 109,
   "categories": {
+    "food": 10,
     "tools": 10,
     "props": 10,
     "nature": 10,
@@ -9,7 +10,6 @@
     "vehicles": 10,
     "characters-accessories": 9,
     "containers": 9,
-    "food": 9,
     "furniture": 9,
     "weapons": 8,
     "sci-fi": 7,
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-donut-tower",
+      "name": "Cartoon Chunky Donut Tower",
+      "category": "food",
+      "style": "cartoon chunky",
+      "description": "A towering stack of cartoon donuts with colorful icing and sprinkles.",
+      "tags": [
+        "food",
+        "donut",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.052,
+        1.053,
+        1.0
+      ],
+      "created": "2026-12-16T07:09:05Z",
+      "method": "trellis",
+      "materials": [
+        "donut_dough",
+        "icing",
+        "sprinkles"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-donut-tower/model.glb",
+        "preview": "assets/cartoon-chunky-donut-tower/preview.webp",
+        "fbx": "assets/cartoon-chunky-donut-tower/model.fbx",
+        "concept": "assets/cartoon-chunky-donut-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1151448,
+        "model.fbx": 1999516
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein Turm aus drei flachen, einfarbig lila glasierten Ringen ohne Löcher, der nur grob an einen Donut-Turm erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-brace-drill",
       "name": "Low-Poly Stylized Brace Drill",

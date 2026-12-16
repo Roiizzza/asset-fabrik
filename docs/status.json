@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T07:02:59Z",
-  "pending": 14,
+  "updated": "2026-12-16T07:09:25Z",
+  "pending": 13,
   "failed": 45,
-  "today": 78,
+  "today": 79,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 78,
-    "trixie": 78,
-    "vera": 352,
-    "ida": 14
+    "flo": 79,
+    "trixie": 79,
+    "vera": 356,
+    "ida": 13
   },
-  "total": 108,
+  "total": 109,
   "recent": [
+    {
+      "id": "cartoon-chunky-donut-tower",
+      "name": "Cartoon Chunky Donut Tower",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T07:09:05Z"
+    },
     {
       "id": "low-poly-stylized-brace-drill",
       "name": "Low-Poly Stylized Brace Drill",
@@ -64,13 +71,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T06:41:59Z"
-    },
-    {
-      "id": "cryo-pod-canister",
-      "name": "Cryo-Pod Canister",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T06:32:46Z"
     }
   ]
 }

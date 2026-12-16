@@ -1,0 +1,169 @@
+{
+  "id": "cartoon-chunky-donut-tower",
+  "name": "Cartoon Chunky Donut Tower",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "A towering stack of cartoon donuts with colorful icing and sprinkles.",
+  "tags": [
+    "food",
+    "donut",
+    "cartoon"
+  ],
+  "size_m": [
+    0.4,
+    0.4,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "donut_dough",
+      "color": "#F5DEB3",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless baked dough texture, top-down"
+    },
+    {
+      "name": "icing",
+      "color": "#FF69B4",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless glossy icing texture, top-down"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#FFD700",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless sprinkle pattern texture, top-down"
+    }
+  ],
+  "created": "2026-12-16T07:09:05Z",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11427,
+  "dims": [
+    1.052,
+    1.053,
+    1.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein Turm aus drei flachen, einfarbig lila glasierten Ringen ohne Löcher, der nur grob an einen Donut-Turm erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein Stapel aus drei kantigen, rosa überzogenen Ringen ohne erkennbare Donut-Löcher, Glasur-Tropfen oder Streusel.",
+      "geometry_problems": [
+        "Oberer Donut: Loch in der Mitte fehlt, muss als Durchbruch mit ca. 0.15 m Durchmesser eingefügt werden.",
+        "Alle Donuts: Glasur-Schicht mit wellenförmigem Tropfenrand fehlt komplett, muss über den unteren Rand modelliert werden (Dicke ca. 0.02 m).",
+        "Alle Donuts: Kanten sind zu scharf, müssen abgerundet werden (Radius ca. 0.03 m) für den chunky Cartoon-Stil.",
+        "Alle Donuts: Einzelne Donuts sind zu hoch im Verhältnis zum Durchmesser, Höhe pro Donut auf ca. 0.25 m reduzieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Turm aus drei flachen, braunen Scheiben mit weißer Zwischenmasse und rosa oberer Glasur, der nicht wie ein Donut-Turm mit Löchern aussieht.",
+      "geometry_problems": [
+        "Alle drei Donuts fehlen die zentralen Löcher und sind als flache Scheiben statt als Torus modelliert; bohre in jeden Donut ein Loch mit ca. 0.15 m Durchmesser in der Mitte.",
+        "Die einzelnen Donut-Schichten sind zu flach und zu breit im Verhältnis zur Höhe; mache jeden Donut-Ring dicker (ca. 0.2 m) und runder, um den chunky Donut-Look zu erreichen.",
+        "Zwischen den Donuts befindet sich weiße Masse statt direkter Kontakt; entferne die weiße Zwischenmasse und stapel die Donuts direkt aufeinander, sodass nur die Glasur über den Rand tropft."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Stapel aus etwa sechs bis sieben rosa/lila Donut-ähnlichen Etagen statt drei gestapelten Donuts mit gelbem Teig und farbiger Glasur.",
+      "geometry_problems": [
+        "Reduziere den Turm auf genau 3 gestapelte Donut-Torusse (oben, mitte, unten) statt aktuell ca. 6-7 Etagen.",
+        "Die unteren beiden Etagen sind zu flache Scheiben; forme sie zu vollen Donuts mit gleichem Durchmesser wie die oberen um.",
+        "Verringere die Gesamthöhe auf 1.0 m bei 0.4 m Breite; aktuell ist der Turm zu hoch und zu schlank.",
+        "Vergrößere die Lochbohrung aller drei Donuts, damit sie wie in der Referenz sichtbar ist."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein Turm aus drei flachen, einfarbig lila glasierten Ringen ohne Löcher, der nur grob an einen Donut-Turm erinnert.",
+      "geometry_problems": [
+        "Alle drei Donut-Ringe fehlen das zentrale Loch (Torus-Durchbruch); bohre in jeden Ring ein zentrales Loch mit ca. 0.16 m Durchmesser bei 0.4 m Außendurchmesser, damit sie wie Donuts aussehen.",
+        "Die drei Donut-Segmente sind zu flach und wirken wie Platten; erhöhe die vertikale Dicke jedes Rings um ca. 0.1 m, damit der Turm chunky und proportioniert zur Referenz wirkt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1151448,
+    "model.fbx": 1999516
+  }
+}

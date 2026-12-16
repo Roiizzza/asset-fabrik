@@ -35,5 +35,6 @@
   "trellis_prompt": "cartoon chunky sci-fi data terminal with glowing screens",
   "build_notes": "The terminal base is a large box. A thinner box on top forms the screen housing. Four cylindrical antennas attach to the top corners. Two flat boxes on the front act as keyboard panels. A horizontal cylinder serves as a cable conduit. Small boxes on the sides are vent grills. A torus forms a decorative ring around the screen. All parts align to a blocky silhouette.",
   "created": "2026-12-16T06:53:37Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
