@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-messenger-bag",
+  "name": "Cute Pastel Messenger Bag",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Eine rechteckige Umhängetasche in Pastellfarben mit Klappe, verstellbarem Gurt, Schnallen und aufgenähtem Abzeichen. Weiche Kanten durch Fase, aber harte Primitive-Formen.",
+  "tags": [
+    "bag",
+    "messenger",
+    "accessory",
+    "pastel",
+    "cute"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.35,
+    0.12,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "canvas_fabric",
+      "color": "#a8d0e6",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light pastel blue canvas fabric texture with visible weave, top-down"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#8b5e3c",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable brown leather texture with subtle grain and pores, top-down"
+    },
+    {
+      "name": "metal_buckle",
+      "color": "#ffdf80",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed brass metal texture, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a cute pastel messenger bag, low poly, pastel blue canvas body, brown leather flap and strap, gold buckle and slider, cute patch badge, soft studio lighting, neutral background",
+  "trellis_prompt": "cute pastel messenger bag canvas leather flap metal buckles",
+  "build_notes": "Main body is a box with beveled edges (chamfered box). Flap is a thinner box hinged on top back. Strap is a long flattened box. Buckle frame is a torus. Buckle pin is a cylinder. Slider is a box with hole. Badge is a prism on front. Stitching details are thin torus loops.",
+  "created": "2026-12-16T02:46:46Z",
+  "attempts": 0
+}

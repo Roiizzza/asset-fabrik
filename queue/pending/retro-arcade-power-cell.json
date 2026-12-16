@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-power-cell",
+  "name": "Retro Arcade Power Cell",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Eine quaderförmige Energiezelle im 80er-Jahre-Arcade-Look mit leuchtendem Display, Metallkontakten und Tragegriff. Hartkantiges Hard-Surface-Design mit klaren Primitiven.",
+  "tags": [
+    "energy",
+    "battery",
+    "hard-surface",
+    "retro",
+    "sci-fi-prop"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.15,
+    0.1,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "plastic_casing",
+      "color": "#d0d0d0",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light grey smooth plastic texture with subtle injection molding marks, top-down"
+    },
+    {
+      "name": "metal_contacts",
+      "color": "#ffd700",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished gold plated metal texture, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean glass texture with subtle grid lines, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a retro arcade sci-fi power cell, low poly, grey plastic casing, gold contacts, cyan glowing screen, carry handle, neutral grey background, studio lighting",
+  "trellis_prompt": "retro arcade sci-fi power cell plastic metal glowing display",
+  "build_notes": "Main body is a large box. Top and bottom caps are thinner boxes. Four cylindrical contact pins sit on top face. A rectangular display box is inset on front. A curved handle uses a thick torus segment. Side vent grilles are arrays of thin boxes. Corner reinforcement brackets are small cubes.",
+  "created": "2026-12-16T02:46:46Z",
+  "attempts": 0
+}

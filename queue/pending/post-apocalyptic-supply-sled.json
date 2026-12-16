@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-supply-sled",
+  "name": "Post-Apocalyptic Supply Sled",
+  "category": "vehicles",
+  "style": "post-apocalyptic",
+  "description": "Ein einfacher, schwerer Lastenschlitten aus Holzbohlen und Metallkufen, zum Ziehen per Seil oder Fahrzeug. Robust, stapelbar, unverwüstlich.",
+  "tags": [
+    "sled",
+    "supply",
+    "transport",
+    "wasteland",
+    "utilitarian"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.0,
+    0.6,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "weathered_wood",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered grey brown wood planks texture with cracks and nail heads, top-down"
+    },
+    {
+      "name": "rusted_runner",
+      "color": "#4a1a0a",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted steel runner texture with ice scratches, top-down"
+    },
+    {
+      "name": "canvas_tarp",
+      "color": "#777777",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty grey canvas tarp texture with fold lines and grommets, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a post-apocalyptic supply sled, low poly, weathered wood plank bed, two curved rusted metal runners, cross braces, tow bar, rolled canvas tarp cover, lantern boxes, neutral background",
+  "trellis_prompt": "post-apocalyptic supply sled wood runners metal frame tarp",
+  "build_notes": "Bed is composed of 5 plank boxes side by side. Two runners are long boxes with front end tapered via cone. Cross braces are boxes between runners. Tow bar is a box with a torus ring at end. Side rails are boxes. Tarp is a large box covering top. Two lanterns are box+cylinder on front corners.",
+  "created": "2026-12-16T02:46:46Z",
+  "attempts": 0
+}
