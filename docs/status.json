@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T01:14:39Z",
-  "pending": 28,
+  "updated": "2026-12-17T01:17:31Z",
+  "pending": 27,
   "failed": 113,
-  "today": 16,
+  "today": 17,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 16,
-    "trixie": 16,
-    "vera": 72,
-    "ida": 28
+    "flo": 17,
+    "trixie": 17,
+    "vera": 77,
+    "ida": 27
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 54,
-      "pending": 4
+      "assets": 55,
+      "pending": 3
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 6
     }
   ],
-  "total": 216,
+  "total": 217,
   "recent": [
+    {
+      "id": "medieval-stone-staircase",
+      "name": "Medieval Stone Staircase",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T01:16:48Z"
+    },
     {
       "id": "long-range-sensor-array",
       "name": "Long-Range Sensor Array",
@@ -80,13 +87,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-17T00:37:24Z"
-    },
-    {
-      "id": "low-poly-stylized-great-maul",
-      "name": "Low-Poly Stylized Great Maul",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:33:13Z"
     }
   ]
 }

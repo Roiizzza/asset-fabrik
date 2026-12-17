@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T01:14:38Z",
-  "count": 216,
+  "generated": "2026-12-17T01:17:31Z",
+  "count": 217,
   "categories": {
     "containers": 21,
+    "architecture": 20,
     "props": 20,
     "decoration": 20,
     "tools": 19,
     "vehicles": 19,
-    "architecture": 19,
     "furniture": 18,
     "weapons": 17,
     "food": 16,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-stone-staircase",
+      "name": "Medieval Stone Staircase",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine abgenutzte Steinstiege mit schmiedeeisernem Geländer, die zu einem Turmaufgang führt.",
+      "tags": [
+        "architecture",
+        "stairs",
+        "stone",
+        "iron",
+        "hand-painted"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.046,
+        3.767,
+        4.0
+      ],
+      "created": "2026-12-17T01:16:48Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-staircase/model.glb",
+        "preview": "assets/medieval-stone-staircase/preview.webp",
+        "fbx": "assets/medieval-stone-staircase/model.fbx",
+        "concept": "assets/medieval-stone-staircase/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1188432,
+        "model.fbx": 2309516
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine Treppe mit Backstein-Optik und einfachem Geländer, die nur grob an eine mittelalterliche Steinstiege erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "long-range-sensor-array",
       "name": "Long-Range Sensor Array",
