@@ -44,5 +44,6 @@
   "trellis_prompt": "post-apocalyptic geometric petrified log with mineral crust",
   "build_notes": "The log is built from five tapered cylinders stacked lengthwise, each 0.24 meters long. The cylinders are split longitudinally by scaling box cutters to create geometric segments. Mineral crust is represented by scaled spheres and cones clustered on fracture surfaces. Rusty rebar pieces are thin cylinders protruding from broken ends. A flat box base stabilizes the log. Total height 1.2 meters.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
