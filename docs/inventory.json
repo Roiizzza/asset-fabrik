@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-17T09:00:52Z",
-  "count": 226,
+  "generated": "2026-12-17T09:02:06Z",
+  "count": 227,
   "usable": 27,
-  "triangles": 1974317,
+  "triangles": 1984316,
   "by_pack": {
     "Allrounder": {
-      "count": 139,
+      "count": 140,
       "categories": {
         "characters-accessories": 17,
         "food": 17,
         "vehicles": 16,
         "nature": 15,
         "furniture": 13,
+        "weapons": 12,
         "containers": 11,
         "props": 11,
-        "weapons": 11,
         "decoration": 10,
         "tools": 8,
         "architecture": 7,
@@ -4677,6 +4677,39 @@
       "bytes": {
         "model.glb": 313508,
         "model.fbx": 1012972
+      }
+    },
+    {
+      "id": "low-poly-stylized-tower-shield",
+      "name": "Low-Poly Stylized Tower Shield",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        0.806,
+        0.278,
+        1.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T09:01:17Z",
+      "method": "trellis",
+      "tags": [
+        "shield",
+        "tower",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-tower-shield/model.glb",
+        "preview": "assets/low-poly-stylized-tower-shield/preview.webp",
+        "fbx": "assets/low-poly-stylized-tower-shield/model.fbx",
+        "concept": "assets/low-poly-stylized-tower-shield/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129992,
+        "model.fbx": 1914284
       }
     },
     {

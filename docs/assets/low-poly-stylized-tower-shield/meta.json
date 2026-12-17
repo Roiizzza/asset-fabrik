@@ -1,0 +1,149 @@
+{
+  "id": "low-poly-stylized-tower-shield",
+  "name": "Low-Poly Stylized Tower Shield",
+  "category": "weapons",
+  "style": "low-poly stylized",
+  "description": "Ein massiver, niedrig-polygonaler Turmschild mit rechteckiger Platte, zentralem Buckel, Randverstärkung, Griffleiste, Riemenbefestigungen und Ziernieten.",
+  "tags": [
+    "shield",
+    "tower",
+    "low-poly"
+  ],
+  "size_m": [
+    0.8,
+    0.12,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood_core",
+      "color": "#0a0a0a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wood plank texture, top-down"
+    },
+    {
+      "name": "metal_rim",
+      "color": "#121212",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable steel band texture, top-down"
+    },
+    {
+      "name": "boss",
+      "color": "#050505",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel dome texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T09:01:17Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7563,
+  "dims": [
+    0.806,
+    0.278,
+    1.2
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein dunkelgrauer Turmschild mit korrekter Grundsilhouette, aber überkomplexem zentralen Buckel und zu breiten Proportionen im Vergleich zur Referenz.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein goldener, spitzer Stab mit seitlichen Griffen statt eines schwarzen Turmschilds.",
+      "geometry_problems": [
+        "wood_core: Ersetze die aktuelle spitze Säulenform durch eine breite, hochrechteckige Schildplatte mit konvex gewölbten Längsseiten und spitz zulaufender Unterseite; Breite ca. 0,8 m, Höhe ca. 1,2 m.",
+        "metal_rim: Füge einen umlaufenden, dicken Rand entlang der gesamten Außenkontur der Schildplatte hinzu.",
+        "boss: Platziere einen zentralen, erhöhten, stark facettierten Buckel in der Mitte der Platte, vertikal ausgedehnt wie in der Referenz.",
+        "Ersetze die spitze Oberkante und die seitlichen Griff-Vorsprünge durch eine flache Oberkante und entferne nicht referenzkonforme Vorsprünge."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder, brauner Holzschild mit Metallbändern und Nieten statt eines schwarzen, hochrechteckigen Turmschilds mit spitz zulaufender Unterseite.",
+      "geometry_problems": [
+        "wood_core: Ändere die Gesamtform von rund zu hochrechteckiger Turmschild-Silhouette mit konvex gewölbten Längsseiten, spitz zulaufender Unterseite und flacher Oberkante (Zielgröße ca. 0.8 x 0.12 x 1.2 m).",
+        "metal_rim: Passe den umlaufenden Rand an die neue rechteckige/spitze Außenkontur an, nicht rund.",
+        "boss: Gestalte den zentralen Buckel vertikal ausgedehnt und stark facettiert statt rund/kugelförmig."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 4,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkelgrauer Turmschild mit korrekter Grundsilhouette, aber überkomplexem zentralen Buckel und zu breiten Proportionen im Vergleich zur Referenz.",
+      "geometry_problems": [
+        "boss: Vereinfache den zentralen Buckel auf wenige, große dreieckige Facetten ohne eingeritzte Muster; halte die maximale Höhe des Buckels auf ca. 0.15 m über der Platte und entferne alle Symmetrielinien.",
+        "wood_core und metal_rim: Reduziere die Breite auf ca. 0.55 m und erhöhe die Höhe auf ca. 1.2 m, um das Referenz-Verhältnis 1:2.2 zu erreichen (aktuell ca. 0.8 x 1.2 m).",
+        "wood_core (Rückseite): Entferne alle vertikalen Streben und strukturellen Details auf der Rückseite; gestalte sie als schlichte, leicht gewölbte Platte."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1129992,
+    "model.fbx": 1914284
+  }
+}

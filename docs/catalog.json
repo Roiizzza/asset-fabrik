@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T09:00:52Z",
-  "count": 226,
+  "generated": "2026-12-17T09:02:06Z",
+  "count": 227,
   "categories": {
     "props": 21,
     "containers": 21,
     "vehicles": 20,
     "architecture": 20,
     "decoration": 20,
+    "weapons": 19,
     "furniture": 19,
     "tools": 19,
     "nature": 18,
-    "weapons": 18,
     "food": 17,
     "characters-accessories": 17,
     "sci-fi": 16
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-tower-shield",
+      "name": "Low-Poly Stylized Tower Shield",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein massiver, niedrig-polygonaler Turmschild mit rechteckiger Platte, zentralem Buckel, Randverstärkung, Griffleiste, Riemenbefestigungen und Ziernieten.",
+      "tags": [
+        "shield",
+        "tower",
+        "low-poly"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.806,
+        0.278,
+        1.2
+      ],
+      "created": "2026-12-17T09:01:17Z",
+      "method": "trellis",
+      "materials": [
+        "wood_core",
+        "metal_rim",
+        "boss"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-tower-shield/model.glb",
+        "preview": "assets/low-poly-stylized-tower-shield/preview.webp",
+        "fbx": "assets/low-poly-stylized-tower-shield/model.fbx",
+        "concept": "assets/low-poly-stylized-tower-shield/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129992,
+        "model.fbx": 1914284
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkelgrauer Turmschild mit korrekter Grundsilhouette, aber überkomplexem zentralen Buckel und zu breiten Proportionen im Vergleich zur Referenz.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-shelving-unit",
       "name": "Post-Apocalyptic Scrap Shelving Unit",
