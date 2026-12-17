@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-mine-cart",
+  "name": "Cartoon Chunky Mine Cart",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Lorenwagen mit kastenförmiger Mulde, dicken Speichenrädern mit Flanschen, einer schweren Kupplungskette und einem Bremshebel. Gefüllt mit lose geschichteten Erzkuben.",
+  "tags": [
+    "vehicle",
+    "minecart",
+    "cartoon",
+    "mining",
+    "train"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.3,
+    0.85,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#8b5e3c",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon chunky wood texture, thick planks, exaggerated grain, metal band straps, bright diffuse color"
+    },
+    {
+      "name": "metal_parts",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable cartoon metal texture, dark grey steel wheels, axles, brackets, rivets, stylized specular"
+    },
+    {
+      "name": "ore_load",
+      "color": "#a0522d",
+      "roughness": 0.9,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable cartoon ore rock texture, rough crystalline chunks, rusty red and grey tones, low poly facets"
+    }
+  ],
+  "image_prompt": "concept art of a cartoon chunky mine cart, boxy wooden tub with metal reinforcement bands, two chunky wheel sets with thick flanged wheels and square axles, large coupling hook and chain at front, brake lever on side, piled high with stylized ore cubes, isolated on neutral background, vibrant exaggerated proportions",
+  "trellis_prompt": "cartoon chunky mine cart wooden tub flanged wheels ore load brake lever",
+  "build_notes": "The tub is a large open-top box (five boxes: bottom, four sides). Two wheel sets: each is a cylinder (wheel) + torus (flange) + cylinder (axle). A box connects the two axles as the chassis. A torus + box is the coupling hook at front. A box + cylinder is the brake lever at rear. The ore load is 6-8 spheres and cubes piled inside. Thin boxes are reinforcement bands around the tub. Small cylinders are rivets on bands.",
+  "created": "2026-12-17T21:59:41Z",
+  "attempts": 0
+}

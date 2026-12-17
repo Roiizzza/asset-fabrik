@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-potion-bandolier",
+  "name": "Hand-Painted Fantasy Potion Bandolier",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Ein lederner Bandolier mit vier Glasphiole, einem Stoffbeutel für Kräuter, einer Metallschnalle und einem Kristallphiole als Highlight. Handbemalte Texturen betonen Magie und Abnutzung.",
+  "tags": [
+    "accessory",
+    "bandolier",
+    "potions",
+    "fantasy",
+    "alchemy"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.55,
+    0.12,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted fantasy leather texture, worn brown leather straps, stitching details, dirt in grooves"
+    },
+    {
+      "name": "glass",
+      "color": "#66aaff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted fantasy glass potion texture, glowing blue liquid inside, cork stopper, magical swirls"
+    },
+    {
+      "name": "metal",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted fantasy steel iron texture, buckle and rivets, scratched polished metal"
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy potion bandolier, wide leather strap with metal buckle, four cylindrical glass vials with corks and colored liquids, one prismatic crystal vial, small canvas pouch with herb bundle, isolated on neutral background, painterly style visible brush strokes",
+  "trellis_prompt": "hand-painted fantasy leather potion bandolier glass vials crystal pouch",
+  "build_notes": "The main strap is a long box bent slightly (or straight for simplicity). A box with a cylinder hole forms the buckle. Four potion vials are cylinders topped with cones (corks). A small box with a folded plane (or scaled box) is the herb pouch. A prism (elongated pyramid) is the crystal vial. Small cylinders are rivets on the strap. A bent cylinder is the carrying hook.",
+  "created": "2026-12-17T21:59:41Z",
+  "attempts": 0
+}

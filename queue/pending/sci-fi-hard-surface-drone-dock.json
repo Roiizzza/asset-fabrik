@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-drone-dock",
+  "name": "Sci-Fi Hard Surface Drone Dock",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine kompakte Ladestation für Wartungsdrohnen mit Einführschienen, induktiven Kontaktpins und einem schützenden Dach aus angewinkelten Paneelen. Statusleuchten und eine Antenne signalisieren Betriebsbereitschaft.",
+  "tags": [
+    "drone",
+    "charging",
+    "station",
+    "hard-surface",
+    "tech"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    1.2,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a3a4a",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal grid lines and edge wear, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan energy strip texture with sharp edges, emissive map ready"
+    },
+    {
+      "name": "contact_pads",
+      "color": "#c0c0c0",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable conductive gold plated connector texture, flat top-down"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface drone docking station, clean metal panels with beveled edges, cyan light strips, inductive charging pins, protective angled canopy, neutral grey background, unreal engine 5 render, sharp focus",
+  "trellis_prompt": "low poly sci-fi drone charging dock metal panels cyan lights",
+  "build_notes": "Base is a large flattened box with recessed panel lines. Four vertical guide rails are long thin boxes at corners. Charging pins are small cylinders on top of base. Canopy is a scaled box with a wedge cutout for entry. Status lights are thin horizontal boxes along rails. Antenna is a thin cylinder on canopy rear. Cable box is a small cube on side. Landing pads are flat cylinders on base corners.",
+  "created": "2026-12-17T22:02:41Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

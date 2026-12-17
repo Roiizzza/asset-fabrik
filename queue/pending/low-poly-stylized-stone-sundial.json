@@ -1,0 +1,41 @@
+{
+  "id": "low-poly-stylized-stone-sundial",
+  "name": "Low-Poly Stylized Stone Sundial",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine geometrische Sonnenuhr aus grob behauenen Steinblöcken mit einer bronzenen Gnomon-Spitze und eingravierten Stundenmarkierungen. Kompakt, klar lesbar und perfekt für Low-Poly-Umgebungen.",
+  "tags": [
+    "nature",
+    "sundial",
+    "stone",
+    "time",
+    "lowpoly"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.7,
+    0.7,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7d7d7d",
+      "roughness": 1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable low-poly stylized stone texture, rough hewn granite blocks, subtle moss in crevices, flat shading friendly"
+    },
+    {
+      "name": "bronze",
+      "color": "#cd7f32",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged bronze metal texture, patina green oxidation spots, polished edges"
+    }
+  ],
+  "image_prompt": "concept art of a low-poly stylized stone sundial, square stepped base, cylindrical pedestal, flat circular dial plate with triangular prism gnomon, 12 small cube hour markers, bronze metal gnomon contrasting grey stone, isolated on neutral background, orthographic view",
+  "trellis_prompt": "low-poly stylized stone sundial bronze gnomon hour markers stepped base",
+  "build_notes": "A large cube forms the stepped base (three scaled cubes stacked). A cylinder serves as the pedestal. A thin cylinder is the dial plate. A triangular prism (wedge) is the gnomon, angled at 45 degrees. Twelve small cubes are placed radially on the dial plate as hour markers. A thin torus sits at the base of the pedestal as a decorative ring. A small cylinder acts as the center pivot pin.",
+  "created": "2026-12-17T21:59:41Z",
+  "attempts": 0
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fantasy-rune-plaque",
+  "name": "Fantasy Rune Plaque",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "A rectangular stone plaque carved with glowing runes, framed in wrought iron and mounted on a wooden backing.",
+  "tags": [
+    "plaque",
+    "rune",
+    "stone",
+    "iron",
+    "wood"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.6,
+    0.05,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#6b5b4f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carved rune stone texture, top-down, faint luminous lines in grooves"
+    },
+    {
+      "name": "iron",
+      "color": "#2b2b2b",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark wrought iron texture, top-down, subtle hammered pattern"
+    },
+    {
+      "name": "wood",
+      "color": "#4e342e",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak plank texture, top-down, visible grain and knots"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy rune plaque with iron frame and wooden back, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy rune plaque with iron frame",
+  "build_notes": "Start with a thin box for the stone slab. Carve rune grooves by subtracting narrow boxes from the slab surface. Surround the slab with a rectangular iron frame built from four thin boxes. Add corner brackets as small prisms at each frame junction. Attach a wooden backing box behind the slab. Place two torus loops on the top edge for hanging. Scatter tiny cylinder rivets along the frame. Finish with a central cylindrical boss as a decorative focal point.",
+  "created": "2026-12-17T22:01:18Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

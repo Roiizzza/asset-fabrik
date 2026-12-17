@@ -1,0 +1,48 @@
+{
+  "id": "ironbound-keg",
+  "name": "Ironbound Keg",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "A wooden keg reinforced with iron hoops, featuring a spigot and carrying handles, ideal for ale or potions.",
+  "tags": [
+    "keg",
+    "wood",
+    "iron",
+    "container"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.55,
+    0.55,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.78,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical stave wood texture, top-down, pronounced grain and weathering"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable aged iron band texture, top-down, rust flecks and hammer marks"
+    },
+    {
+      "name": "leather",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather strap texture, top-down, subtle creases"
+    }
+  ],
+  "image_prompt": "Medieval ironbound wooden keg with spigot and leather handles, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "low-poly medieval ironbound keg with wooden staves",
+  "build_notes": "Model the barrel body as a vertical cylinder segmented into staves using thin boxes. Wrap two torus hoops around the middle and near the top. Add a flat circular lid as a short cylinder with a central spigot made from a thin cylinder and a cone tip. Attach two leather handle loops as torus shapes on opposite sides of the upper hoop. Place a base ring torus at the bottom. Scatter small cylinder rivets along the hoops. Finish with a decorative iron band around the lid edge.",
+  "created": "2026-12-17T22:01:18Z",
+  "attempts": 0,
+  "theme": "medieval"
+}
