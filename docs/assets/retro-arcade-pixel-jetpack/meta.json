@@ -1,0 +1,196 @@
+{
+  "id": "retro-arcade-pixel-jetpack",
+  "name": "Retro Arcade Pixel Jetpack",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein blockiger Jetpack im 80er-Jahre-Arcade-Look mit zwei Treibstofftanks, Düsen und Pixel-Display.",
+  "tags": [
+    "jetpack",
+    "retro",
+    "arcade",
+    "sci-fi",
+    "accessory"
+  ],
+  "size_m": [
+    0.45,
+    0.25,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#F5F5F5",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth white plastic texture with subtle injection molding marks, top-down"
+    },
+    {
+      "name": "red_accent",
+      "color": "#E05555",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red plastic texture, top-down"
+    },
+    {
+      "name": "dark_screen",
+      "color": "#3D1A1A",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable black glass screen texture with pixel grid, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:33:11Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7472,
+  "verts": 4643,
+  "dims": [
+    0.132,
+    0.513,
+    0.55
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein blockiger Jetpack mit seitlichen Armen und falsch platziertem Oberteil, der nur grob an die kompakte Referenz erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein komplexer, überwiegend grauer Block mit vielen vertikalen Streben und roten Akzenten, der nicht wie der einfache weiße Retro-Jetpack-Rucksack aus der Referenz aussieht.",
+      "geometry_problems": [
+        "Hauptkorpus: Vereinfachen zu einem massiven weißen Quader ohne vertikale Streben und Platten, ca. 0,45 m breit, 0,25 m tief, 0,55 m hoch.",
+        "Oberteil links: Roter Quader hinten-links aufsetzen, statt aktueller schwarzer/roter Aufbauten.",
+        "Füße: Unten links einfachen roten Quader und unten rechts stufige rote Blockstruktur nach Referenz modellieren, statt aktueller grauer Basis.",
+        "Front: Drei rote horizontale Streifen vorne mittig vertikal gestaffelt hinzufügen, statt aktueller grauer Frontplatte."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein sci-fi-Jetpack mit zwei großen seitlichen Tanks und zylindrischen Düsen statt des kompakten pixeligen Retro-Rucksacks.",
+      "geometry_problems": [
+        "Seitliche Tankstrukturen entfernen und Hauptkorpus auf kompakte würfelförmige Maße (ca. 0.45 x 0.25 x 0.55 m) reduzieren.",
+        "Roten Quader hinten-links auf den Hauptkorpus aufsetzen (fehlt oder falsch ausgeführt).",
+        "Unten links und rechts rote blockige Füße (Quader bzw. stufige Struktur) statt zylindrischer Düsen anbringen.",
+        "Drei rote horizontale Streifen vorne mittig vertikal gestaffelt hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein zylindrischer Jetpack mit roten Seitentanks und schwarzem Mittelteil statt des blockigen weißen Pixel-Designs der Referenz.",
+      "geometry_problems": [
+        "Hauptkorpus: Ersetze die zylindrischen Seitentanks durch einen zentralen weißen Quader als Hauptkorpus mit den Zielproportionen 0.45m Breite, 0.25m Tiefe, 0.55m Hoehe.",
+        "Fuesse: Ersetze die runden Enden unten durch blockige rote Fuesse, links ein einfacher Quader, rechts eine stufenförmige Struktur.",
+        "Frontstreifen: Fuege vorne mittig drei rote horizontale Streifen vertikal gestaffelt auf die weisse Front hinzu.",
+        "Oberteil rechts: Platziere oben rechts einen flachen weissen Quader auf dem Hauptkorpus."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger Jetpack mit seitlichen Armen und falsch platziertem Oberteil, der nur grob an die kompakte Referenz erinnert.",
+      "geometry_problems": [
+        "Seitliche Blockvorsprungen (Arme) an linker und rechter Seite entfernen, um die Gesamtbreite auf ca. 0.45 m zu reduzieren und die kompakte Silhouette der Referenz wiederherzustellen.",
+        "Oberteil rechts vom hohen zentralen Aufsatz in einen flachen weißen Quader (ca. 0.1 m hoch) oben rechts am Hauptkorpus umbauen.",
+        "Fuß links als roten Quader (ca. 0.1 m Kantenlänge) unten links ausbilden.",
+        "Fuß rechts als stufige rote Blockstruktur (ca. 0.15 m breit, 0.1 m hoch) unten rechts gestalten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein weißer Block mit rotem Kreuzmuster und grauen Füßen, der eher an ein Geschenkpaket als an den asymmetrischen Pixel-Jetpack erinnert.",
+      "geometry_problems": [
+        "Frontstreifen: Ersetze den dicken roten vertikalen Streifen vorne durch drei schmale rote horizontale Streifen, vertikal gestaffelt, ca. 0.02 m dick, auf dem weißen Hauptkorpus.",
+        "Füße: Ersetze die grauen Fußblöcke unten links und unten rechts durch rote Quader (red_accent), ca. 0.05 m hoch und 0.1 m breit, passend zur Referenz.",
+        "Detail: Füge unten links auf der weißen Front ein kleines dunkles Rechteck (dark_screen) hinzu, ca. 0.03 x 0.02 m groß.",
+        "Oberteil rechts: Platziere den flachen weißen Quader oben rechts auf dem Hauptkorpus, statt das rote Kreuzmuster darüber zu legen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 833368,
+    "model.fbx": 1570220
+  }
+}

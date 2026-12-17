@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-17T00:36:10Z",
-  "count": 207,
+  "generated": "2026-12-17T00:38:23Z",
+  "count": 210,
   "usable": 27,
-  "triangles": 1812865,
+  "triangles": 1835859,
   "by_pack": {
     "Allrounder": {
-      "count": 128,
+      "count": 131,
       "categories": {
+        "characters-accessories": 16,
+        "food": 16,
         "vehicles": 16,
-        "characters-accessories": 15,
-        "food": 15,
         "nature": 13,
         "furniture": 12,
         "containers": 11,
         "decoration": 10,
         "props": 10,
-        "weapons": 9,
+        "weapons": 10,
         "tools": 8,
         "architecture": 7,
         "sci-fi": 2
@@ -768,6 +768,41 @@
       "bytes": {
         "model.glb": 1094144,
         "model.fbx": 1686156
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-jetpack",
+      "name": "Retro Arcade Pixel Jetpack",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "tris": 7472,
+      "dims": [
+        0.132,
+        0.513,
+        0.55
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T00:33:11Z",
+      "method": "trellis",
+      "tags": [
+        "jetpack",
+        "retro",
+        "arcade",
+        "sci-fi",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-jetpack/model.glb",
+        "preview": "assets/retro-arcade-pixel-jetpack/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-jetpack/model.fbx",
+        "concept": "assets/retro-arcade-pixel-jetpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 833368,
+        "model.fbx": 1570220
       }
     },
     {
@@ -1961,6 +1996,41 @@
       "bytes": {
         "model.glb": 1092256,
         "model.fbx": 1721260
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-donut",
+      "name": "Retro Arcade Pixel Donut",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.519,
+        0.519,
+        0.15
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-17T00:37:24Z",
+      "method": "trellis",
+      "tags": [
+        "donut",
+        "pixel-art",
+        "dessert",
+        "arcade",
+        "glazed"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-donut/model.glb",
+        "preview": "assets/retro-arcade-pixel-donut/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-donut/model.fbx",
+        "concept": "assets/retro-arcade-pixel-donut/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1123100,
+        "model.fbx": 1764972
       }
     },
     {
@@ -4259,6 +4329,41 @@
       "bytes": {
         "model.glb": 486196,
         "model.fbx": 1597372
+      }
+    },
+    {
+      "id": "low-poly-stylized-great-maul",
+      "name": "Low-Poly Stylized Great Maul",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "tris": 5522,
+      "dims": [
+        0.41,
+        0.707,
+        1.15
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T00:33:13Z",
+      "method": "trellis",
+      "tags": [
+        "maul",
+        "hammer",
+        "two-handed",
+        "blunt",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-great-maul/model.glb",
+        "preview": "assets/low-poly-stylized-great-maul/preview.webp",
+        "fbx": "assets/low-poly-stylized-great-maul/model.fbx",
+        "concept": "assets/low-poly-stylized-great-maul/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 635220,
+        "model.fbx": 1534988
       }
     },
     {

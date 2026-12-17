@@ -1,0 +1,195 @@
+{
+  "id": "low-poly-stylized-great-maul",
+  "name": "Low-Poly Stylized Great Maul",
+  "category": "weapons",
+  "style": "low-poly stylized",
+  "description": "Ein massiver Zweihänder-Kriegshammer mit klobigem, quadratischem Kopf, vier Eckenzacken, kurzem Griff und Lederwickelung.",
+  "tags": [
+    "maul",
+    "hammer",
+    "two-handed",
+    "blunt",
+    "fantasy"
+  ],
+  "size_m": [
+    0.22,
+    0.22,
+    1.15
+  ],
+  "materials": [
+    {
+      "name": "hardwood",
+      "color": "#C19A6B",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark hardwood grain texture, straight fibers, top-down"
+    },
+    {
+      "name": "forged_steel",
+      "color": "#555555",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hammered steel texture, subtle dimples, top-down"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather strap texture, stitching holes, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:33:13Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 5522,
+  "verts": 3640,
+  "dims": [
+    0.41,
+    0.707,
+    1.15
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein klobiger, kurzstieliger Kriegshammer mit steinartigem Kopf und überdimensioniertem Griff, der die lange diagonale Silhouette der Referenz nicht trifft.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      2,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein brauner Stiefel oder Schaft ohne erkennbaren Hammerkopf, Zacken, Griff oder Lederwicklung.",
+      "geometry_problems": [
+        "Hammerkopf: Ersetzen durch massiven dunkelgrauen Quader (ca. 0.22 x 0.22 x 0.26 m) mit vier Eckenzacken, oben mittig am Stiel befestigt.",
+        "Stiel: Ersetzen durch diagonalen zylindrischen Holzgriff (Länge ca. 0.85 m, Durchmesser ca. 0.04 m, leicht konisch), der Kopf und Griff verbindet.",
+        "Lederwicklung: Hinzufügen als dunkle braune Manschette (ca. 0.1 m hoch) am unteren Stielende mit zwei silbernen Metallringen.",
+        "Spitzen: Hinzufügen kleiner Kegel (ca. 0.03 m hoch) an den vier Ecken des Hammerkopfs."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie ein massiver Holzklotz mit Lederriemen, nicht wie ein diagonal ausgerichteter Kriegshammer mit Stahlkopf.",
+      "geometry_problems": [
+        "Hammerkopf (forged_steel) fehlt komplett; füge einen massiven grauen Stahl-Quader ca. 0.22x0.22x0.26m oben am Stiel hinzu, diagonal geneigt wie in der Referenz.",
+        "Stiel (hardwood) ist ein massiver Holzblock statt zylindrischer/conischer Stiel; forme ihn zu einem Zylinder/Prisma um, ca. 2,5x Kopfhöhe, leicht konisch.",
+        "Lederwicklung (leather_wrap) umwickelt den gesamten Körper statt nur das untere Stielende; versetze sie ans untere Ende des Griffs.",
+        "Metallringe (forged_steel) sitzen am falschen Körperteil; setze sie als oberen und unteren Abschluss der Lederwicklung am Griff ein."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein stacheliger Helm oder Monsterkopf statt eines diagonal ausgerichteten Kriegshammers mit Stiel und Lederwicklung.",
+      "geometry_problems": [
+        "Hammerkopf: Ersetzen Sie den stacheligen, helmartigen Körper durch einen massiven, leicht nach oben verjüngten Quader (ca. 1:1:1.2) in der oberen Mitte, diagonal von unten links nach oben rechts ausgerichtet.",
+        "Stiel: Fügen Sie einen zylindrischen, leicht konischen Holzstiel hinzu, der ca. 2,5x so hoch wie der Kopf ist und den Kopf mit dem unteren Griff verbindet.",
+        "Lederwicklung: Ersetzen Sie die unteren Riemen/Stacheln durch eine dunkle braune Lederwicklung am unteren Stielende mit zwei Metallringen und einer abgerundeten Endkappe.",
+        "Spitzen: Reduzieren Sie die zahlreichen Stacheln auf vier Eckenzacken am Hammerkopf (oben, rechts, unten, links)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, kurzstieliger Kriegshammer mit steinartigem Kopf und überdimensioniertem Griff, der die lange diagonale Silhouette der Referenz nicht trifft.",
+      "geometry_problems": [
+        "Hammerkopf: Aktueller unregelmäßiger Felsblock in massiven, leicht nach oben verjüngten Quader (ca. 0.22 x 0.22 x 0.26 m) mit vier Eckenzacken umformen.",
+        "Stiel: Zu kurzen, dicken Griff in langen, zylindrischen Stiel (Länge ca. 0.65 m, Durchmesser ca. 0.04 m) diagonal nach oben rechts ausrichten.",
+        "Lederwicklung: Dicke Manschette in schmale Wicklung am unteren Stielende (Länge ca. 0.1 m) umformen.",
+        "Endkappe: Flache Holzspitze in abgerundete Holzspitze am untersten Stielende umformen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein stumpfer grauer Holzhammer-Klotz ohne Eckenzacken, Lederwicklung, Metallringe oder Endkappe, der nur grob an den Great Maul erinnert.",
+      "geometry_problems": [
+        "Hammerkopf: Fehlende vier Eckenzacken/Spitzen an den Kopfkanten hinzufügen, kleine Kegel ca. 0.06 m hoch an den oberen und seitlichen Ecken.",
+        "Griffunterteil: Fehlende Lederwicklung und zwei Metallringe am unteren Stielende hinzufügen, dunkle Manschette ca. 0.12 m lang mit zwei silbernen Ringen.",
+        "Stielende: Fehlende abgerundete Holz-Endkappe am untersten Stielende hinzufügen, ca. 0.03 m Durchmesser."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 635220,
+    "model.fbx": 1534988
+  }
+}

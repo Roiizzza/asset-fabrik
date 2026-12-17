@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T00:36:10Z",
-  "count": 207,
+  "generated": "2026-12-17T00:38:23Z",
+  "count": 210,
   "categories": {
     "containers": 21,
     "decoration": 20,
@@ -9,10 +9,10 @@
     "props": 18,
     "tools": 18,
     "furniture": 17,
+    "food": 16,
+    "weapons": 16,
+    "characters-accessories": 16,
     "nature": 16,
-    "weapons": 15,
-    "characters-accessories": 15,
-    "food": 15,
     "sci-fi": 14
   },
   "license": {
@@ -20,6 +20,177 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-donut",
+      "name": "Retro Arcade Pixel Donut",
+      "category": "food",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein riesiger, leuchtender Donut im Pixel-Art-Look mit dicker Glasur und bunten Streuseln, serviert auf einem einfachen Teller.",
+      "tags": [
+        "donut",
+        "pixel-art",
+        "dessert",
+        "arcade",
+        "glazed"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.519,
+        0.519,
+        0.15
+      ],
+      "created": "2026-12-17T00:37:24Z",
+      "method": "trellis",
+      "materials": [
+        "dough",
+        "glaze",
+        "sprinkles"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-donut/model.glb",
+        "preview": "assets/retro-arcade-pixel-donut/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-donut/model.fbx",
+        "concept": "assets/retro-arcade-pixel-donut/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1123100,
+        "model.fbx": 1764972
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein voxelartiger Donut mit rosa Glasur und bunten Streuseln auf einem flachen Teller, im Retro-Pixel-Art-Stil.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          7
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 8,
+          "proportionen": 8,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-great-maul",
+      "name": "Low-Poly Stylized Great Maul",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein massiver Zweihänder-Kriegshammer mit klobigem, quadratischem Kopf, vier Eckenzacken, kurzem Griff und Lederwickelung.",
+      "tags": [
+        "maul",
+        "hammer",
+        "two-handed",
+        "blunt",
+        "fantasy"
+      ],
+      "tris": 5522,
+      "dims": [
+        0.41,
+        0.707,
+        1.15
+      ],
+      "created": "2026-12-17T00:33:13Z",
+      "method": "trellis",
+      "materials": [
+        "hardwood",
+        "forged_steel",
+        "leather_wrap"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-great-maul/model.glb",
+        "preview": "assets/low-poly-stylized-great-maul/preview.webp",
+        "fbx": "assets/low-poly-stylized-great-maul/model.fbx",
+        "concept": "assets/low-poly-stylized-great-maul/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 635220,
+        "model.fbx": 1534988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein klobiger, kurzstieliger Kriegshammer mit steinartigem Kopf und überdimensioniertem Griff, der die lange diagonale Silhouette der Referenz nicht trifft.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          2,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-jetpack",
+      "name": "Retro Arcade Pixel Jetpack",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein blockiger Jetpack im 80er-Jahre-Arcade-Look mit zwei Treibstofftanks, Düsen und Pixel-Display.",
+      "tags": [
+        "jetpack",
+        "retro",
+        "arcade",
+        "sci-fi",
+        "accessory"
+      ],
+      "tris": 7472,
+      "dims": [
+        0.132,
+        0.513,
+        0.55
+      ],
+      "created": "2026-12-17T00:33:11Z",
+      "method": "trellis",
+      "materials": [
+        "white_plastic",
+        "red_accent",
+        "dark_screen"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-jetpack/model.glb",
+        "preview": "assets/retro-arcade-pixel-jetpack/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-jetpack/model.fbx",
+        "concept": "assets/retro-arcade-pixel-jetpack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 833368,
+        "model.fbx": 1570220
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blockiger Jetpack mit seitlichen Armen und falsch platziertem Oberteil, der nur grob an die kompakte Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "stackable-hazard-container",
       "name": "Stackable Hazard Container",
@@ -927,62 +1098,6 @@
       }
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -1034,6 +1149,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true

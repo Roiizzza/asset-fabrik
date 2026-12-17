@@ -1,0 +1,189 @@
+{
+  "id": "retro-arcade-pixel-donut",
+  "name": "Retro Arcade Pixel Donut",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "Ein riesiger, leuchtender Donut im Pixel-Art-Look mit dicker Glasur und bunten Streuseln, serviert auf einem einfachen Teller.",
+  "tags": [
+    "donut",
+    "pixel-art",
+    "dessert",
+    "arcade",
+    "glazed"
+  ],
+  "size_m": [
+    0.35,
+    0.35,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "dough",
+      "color": "#C19A6B",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked dough texture, subtle pores, top-down"
+    },
+    {
+      "name": "glaze",
+      "color": "#FF8FC2",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy icing texture, slight drips, top-down"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#FF4500",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable colorful candy sprinkles texture, cylindrical bits, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:37:24Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9006,
+  "dims": [
+    0.519,
+    0.519,
+    0.15
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein voxelartiger Donut mit rosa Glasur und bunten Streuseln auf einem flachen Teller, im Retro-Pixel-Art-Stil.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      7
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 8,
+      "proportionen": 8,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein rosa glasierter Donut mit Streuseln auf einer flachen Platte, der die Grundform trifft, aber keinen echten Pixel-Art-Stil und keine detaillierten Oberflächentexturen zeigt.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein flacher Donut auf einem Teller mit rosa Glasur und Streuseln, der jedoch nicht im gewünschten Pixel-Art-Stil ausgeführt ist und zu geringe Proportionen aufweist.",
+      "geometry_problems": [
+        "Glasur: Dicke und Seitenüberhang erhöhen, da die Glasur im Vergleich zur Referenz zu dünn ist und kaum über den Teigrand überhängt (ca. +0.02 m in Z-Richtung und Seitenausdehnung).",
+        "Teig: Torus in Z-Richtung vergrößern, da das Modell im Verhältnis zur Breite zu flach ist (Referenz ca. 2.5:1, Modell eher 4:1; ca. +0.03 m Höhe).",
+        "Streusel: Als separate kleine Zylinder/Quader auf der Glasur platzieren und leicht anheben, da sie aktuell nur als flache Punkte wirken und keine erkennbare 3D-Geometrie bilden (ca. 0.005 m hoch)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger Low-Poly-Donut ohne Teller und ohne erkennbare separate Glasur- oder Streusel-Geometrie.",
+      "geometry_problems": [
+        "Teller: Fehlt komplett; flachen weißen Zylinder/Scheibe unter den Donut-Torus setzen (ca. 0.35 m breit, 0.02 m hoch).",
+        "Glasur: Kein separater Torus mit Überhang und Tropfen an den Seiten; Glasur als eigenen Torus über dem Teig modellieren, der an den Seiten herunterhängt (ca. 0.03 m Überstand).",
+        "Streusel: Keine separaten kleinen Quader/Zylinder auf der Glasur; verteilte Streusel-Geometrie hinzufügen.",
+        "Teig: Torus-Proportionen falsch, zu hoch im Verhältnis zur Breite; Breite auf ca. 0.35 m erhöhen oder Höhe auf ca. 0.14 m reduzieren (Ziel 2.5:1)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein blockiger, rosa Pixel-Torus ohne Teller, ohne erkennbare Trennung von Teig und Glasur und ohne Streusel-Geometrie.",
+      "geometry_problems": [
+        "Teller fehlt komplett: Füge einen flachen weißen Zylinder/Scheibe unter den Donut hinzu (ca. 0.35 m Durchmesser, ca. 0.02 m Höhe).",
+        "Teig und Glasur sind nicht als getrennte Teile erkennbar: Teile das Modell in einen braunen Teig-Torus (Basis) und einen rosa Glasur-Torus (obere Auflage mit Seitenüberhang).",
+        "Streusel fehlen als Geometrie: Füge kleine bunte Zylinder/Quader auf der Glasuroberfläche hinzu.",
+        "Gesamthöhe zu hoch und Kanten stark getreppt: Reduziere die Höhe auf ca. 0.15 m und weiche die Treppenkanten ab für einen runderen Torus-Umriss."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein voxelartiger Donut mit rosa Glasur und bunten Streuseln auf einem flachen Teller, im Retro-Pixel-Art-Stil.",
+      "geometry_problems": [
+        "streusel: Verteile kleine 3D-Zylinder/Quader als Streusel auf der Glasuroberfläche statt flacher Farbpixel, Höhe ca. 0.02 m.",
+        "glaze: Modelle an den Außenseiten leichte Glasur-Tropfen/Überhänge statt nur stufenförmiger Voxel-Kanten, Überstand ca. 0.01-0.02 m.",
+        "teller: Mache den Teller als flache weiße Scheibe unter dem Donut deutlicher erkennbar, Dicke ca. 0.01-0.02 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 8,
+        "proportionen": 8,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1123100,
+    "model.fbx": 1764972
+  }
+}

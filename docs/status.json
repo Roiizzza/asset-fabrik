@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:36:10Z",
-  "pending": 38,
+  "updated": "2026-12-17T00:38:23Z",
+  "pending": 35,
   "failed": 112,
-  "today": 7,
+  "today": 10,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 7,
-    "trixie": 7,
-    "vera": 29,
-    "ida": 38
+    "flo": 10,
+    "trixie": 10,
+    "vera": 44,
+    "ida": 35
   },
   "themes": [
     {
@@ -30,8 +30,29 @@
       "pending": 8
     }
   ],
-  "total": 207,
+  "total": 210,
   "recent": [
+    {
+      "id": "retro-arcade-pixel-donut",
+      "name": "Retro Arcade Pixel Donut",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-17T00:37:24Z"
+    },
+    {
+      "id": "low-poly-stylized-great-maul",
+      "name": "Low-Poly Stylized Great Maul",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:33:13Z"
+    },
+    {
+      "id": "retro-arcade-pixel-jetpack",
+      "name": "Retro Arcade Pixel Jetpack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:33:11Z"
+    },
     {
       "id": "stackable-hazard-container",
       "name": "Stackable Hazard Container",
@@ -66,27 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:01:41Z"
-    },
-    {
-      "id": "medieval-arming-sword",
-      "name": "Medieval Arming Sword",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T00:00:22Z"
-    },
-    {
-      "id": "hand-painted-fantasy-mechanical-bracer",
-      "name": "Hand-Painted Fantasy Mechanical Bracer",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:00:13Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-bulkhead-door",
-      "name": "Sci-Fi Hard Surface Bulkhead Door",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:59:12Z"
     }
   ]
 }
