@@ -1,0 +1,195 @@
+{
+  "id": "long-range-sensor-array",
+  "name": "Long-Range Sensor Array",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine schwenkbare Sensoranlage mit Haupt- und Sekundärspiegel, Wellenleiterhörnern und Kühlrippen für orbitalen oder bodenbasierten Einsatz.",
+  "tags": [
+    "sensor",
+    "array",
+    "communication",
+    "dish",
+    "hard-surface"
+  ],
+  "size_m": [
+    2.5,
+    2.5,
+    3.2
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#8A8A8A",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed titanium alloy texture with fine machining marks and subtle dirt in recesses"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#151515",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark tinted glass texture with subtle hexagonal grid pattern for sensor surface"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#FF8C00",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing indicator light texture, sharp square shape, warm orange emission"
+    }
+  ],
+  "created": "2026-12-17T01:11:30Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10662,
+  "dims": [
+    2.674,
+    2.674,
+    3.2
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein grob erkennbares Long-Range Sensor Array mit parabolischer Schüssel auf Sockel, Feed-Horn und Lichtring, das jedoch an feinen Details wie Nieten, Schriftzug und gebürsteter Oberfläche mangelt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      2,
+      7
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 8,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grün-braunes, camo-artiges Objekt mit flacher Kuppel statt einer schwenkbaren parabolischen Sensor-Schüssel auf zylindrischem Sockel.",
+      "geometry_problems": [
+        "Schüssel: Zu flach und fast horizontal statt 45 Grad nach oben-rechts geneigt; Parabolik vertiefen und Neigung korrigieren.",
+        "Sockel: Fehlender zylindrischer Sockel auf breiter Basisplatte; aktuellen Aufbau durch zylindrischen Sockel mit Höhe ca. 1.5x Breite ersetzen.",
+        "Feed-Horn: Zentrales Feed-Horn vor der Schüssel fehlt komplett; als Zylinder vor Schüsselmitte hinzufügen.",
+        "Randdetails: Schwarzer Lichtring, Kabel zum Sockel und Kühlblock am Schüsselrand fehlen vollständig; am Rand bzw. Sockel anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein schwarzer zylindrischer Roboter mit seitlichen Rädern und orange Lichtern, der keinerlei Ähnlichkeit mit einer Satellitenschüssel auf Sockel hat.",
+      "geometry_problems": [
+        "Ersetze den zylindrischen Hauptkorpus durch eine große parabolische Schüssel auf einem zylindrischen Sockel, geneigt ca. 45 Grad nach oben-rechts (Referenzmasse ca. 2.5m breit, 3.2m hoch).",
+        "Entferne die seitlichen Rad- und Kettenstrukturen und baue stattdessen einen dicken Metallring um den Schüsselrand mit Nieten.",
+        "Füge ein zentrales Feed-Horn vor der Schüssel hinzu und verbinde es mit dünnen Streben zum Schüsselrand.",
+        "Füge eine flache Basisplatte unter den Sockel und einen Kegelstumpf als Gelenk zwischen Sockel und Schüsselhalterung ein."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein zylindrisches Triebwerk-ähnliches Objekt mit spitzen Anhängseln statt einer parabolischen Schüssel auf zylindrischem Sockel.",
+      "geometry_problems": [
+        "Schüssel fehlt komplett: großes parabolisches Scheiben-Segment oben-links am Sockel hinzufügen, ca. 45 Grad geneigt nach oben-rechts, Durchmesser ca. 1.8 m.",
+        "Sockel und Basisplatte fehlen: zylindrischer Sockel (Breite:Höhe ca. 1:1.5) mit breiter flacher Basisplatte unten ergänzen, aktuell steht das Objekt ohne Fundament.",
+        "Feed-Horn und Streben fehlen: zentraler Zylinder (Feed-Horn) vor der Schüssel platzieren und mit dünnen Streben zum Schüsselrand verbinden.",
+        "Falsche Seitenflügel und fehlende Ringe/Blöcke: aktuelle spitze Flügel entfernen oder umbauen zu gebogenen Schalen hinten rechts; schwarzen Zylinderring (Lichtring) rechts außen am Schüsselrand und rechteckigen Kühlblock mit Rippen links unten am Rand hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein flacher, schüsselartiger Teller auf einem hohen Gitterfuß mit einem Henkel oben, der kaum an ein Sci-Fi-Sensor-Array erinnert.",
+      "geometry_problems": [
+        "Sockel: Ersetzen Sie den Gitter-/Lattice-Sockel durch einen massiven Zylinder mit ca. 1,0 m Durchmesser und 1,5 m Höhe (Breite:Höhe 1:1,5), mittig auf der Basisplatte.",
+        "Schüssel: Formen Sie die flache Schüssel zu einem tiefen parabolischen Reflektor mit ca. 2,0 m Durchmesser und neigen Sie sie 45 Grad nach oben-rechts.",
+        "Feed-Horn: Fügen Sie ein zentrales Zylinder-Feed-Horn (ca. 0,3 m Durchmesser, 0,5 m Länge) vor der Schüssel hinzu und verbinden Sie es mit dünnen Streben zum Schüsselrand.",
+        "Lichtring: Fügen Sie einen schwarzen Zylinderring (ca. 0,2 m breit) mit leuchtenden Punkten rechts außen am Schüsselrand hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein grob erkennbares Long-Range Sensor Array mit parabolischer Schüssel auf Sockel, Feed-Horn und Lichtring, das jedoch an feinen Details wie Nieten, Schriftzug und gebürsteter Oberfläche mangelt.",
+      "geometry_problems": [
+        "Sockel: Höhe um ca. 0.4 m erhöhen, damit Breite:Höhe ca. 1:1.5 zur Referenz passt.",
+        "Kühlblock: Rippenstruktur auf der Oberseite hinzufügen, aktuell zu glatt im Vergleich zur Referenz.",
+        "Schüsselrand: Erhabene Nieten am äußeren Metallring hinzufügen, aktuell glatt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1143704,
+    "model.fbx": 2063164
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T00:54:51Z",
-  "count": 215,
+  "generated": "2026-12-17T01:14:38Z",
+  "count": 216,
   "categories": {
     "containers": 21,
     "props": 20,
@@ -13,13 +13,70 @@
     "food": 16,
     "characters-accessories": 16,
     "nature": 16,
-    "sci-fi": 14
+    "sci-fi": 15
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "long-range-sensor-array",
+      "name": "Long-Range Sensor Array",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine schwenkbare Sensoranlage mit Haupt- und Sekundärspiegel, Wellenleiterhörnern und Kühlrippen für orbitalen oder bodenbasierten Einsatz.",
+      "tags": [
+        "sensor",
+        "array",
+        "communication",
+        "dish",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.674,
+        2.674,
+        3.2
+      ],
+      "created": "2026-12-17T01:11:30Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "sensor_glass",
+        "accent_lights"
+      ],
+      "files": {
+        "glb": "assets/long-range-sensor-array/model.glb",
+        "preview": "assets/long-range-sensor-array/preview.webp",
+        "fbx": "assets/long-range-sensor-array/model.fbx",
+        "concept": "assets/long-range-sensor-array/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143704,
+        "model.fbx": 2063164
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein grob erkennbares Long-Range Sensor Array mit parabolischer Schüssel auf Sockel, Feed-Horn und Lichtring, das jedoch an feinen Details wie Nieten, Schriftzug und gebürsteter Oberfläche mangelt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          2,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 8,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
     {
       "id": "heavy-trestle-table",
       "name": "Heavy Trestle Table",
@@ -9560,61 +9617,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -9667,6 +9669,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

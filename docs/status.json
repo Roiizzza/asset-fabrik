@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:54:51Z",
-  "pending": 30,
-  "failed": 112,
-  "today": 15,
+  "updated": "2026-12-17T01:14:39Z",
+  "pending": 28,
+  "failed": 113,
+  "today": 16,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 15,
-    "trixie": 15,
-    "vera": 67,
-    "ida": 30
+    "flo": 16,
+    "trixie": 16,
+    "vera": 72,
+    "ida": 28
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 29,
-      "pending": 8
+      "assets": 30,
+      "pending": 6
     }
   ],
-  "total": 215,
+  "total": 216,
   "recent": [
+    {
+      "id": "long-range-sensor-array",
+      "name": "Long-Range Sensor Array",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-17T01:11:30Z"
+    },
     {
       "id": "heavy-trestle-table",
       "name": "Heavy Trestle Table",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:33:13Z"
-    },
-    {
-      "id": "retro-arcade-pixel-jetpack",
-      "name": "Retro Arcade Pixel Jetpack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:33:11Z"
     }
   ]
 }

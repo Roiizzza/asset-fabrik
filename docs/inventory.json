@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T00:54:51Z",
-  "count": 215,
+  "generated": "2026-12-17T01:14:39Z",
+  "count": 216,
   "usable": 27,
-  "triangles": 1869265,
+  "triangles": 1879265,
   "by_pack": {
     "Allrounder": {
       "count": 132,
@@ -36,9 +36,9 @@
       }
     },
     "Sci-Fi": {
-      "count": 29,
+      "count": 30,
       "categories": {
-        "sci-fi": 12,
+        "sci-fi": 13,
         "architecture": 5,
         "containers": 3,
         "tools": 3,
@@ -6870,6 +6870,41 @@
       "bytes": {
         "model.glb": 1152524,
         "model.fbx": 1999980
+      }
+    },
+    {
+      "id": "long-range-sensor-array",
+      "name": "Long-Range Sensor Array",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.674,
+        2.674,
+        3.2
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-17T01:11:30Z",
+      "method": "trellis",
+      "tags": [
+        "sensor",
+        "array",
+        "communication",
+        "dish",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/long-range-sensor-array/model.glb",
+        "preview": "assets/long-range-sensor-array/preview.webp",
+        "fbx": "assets/long-range-sensor-array/model.fbx",
+        "concept": "assets/long-range-sensor-array/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143704,
+        "model.fbx": 2063164
       }
     },
     {
