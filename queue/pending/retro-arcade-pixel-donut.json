@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-pixel-donut",
+  "name": "Retro Arcade Pixel Donut",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "Ein riesiger, leuchtender Donut im Pixel-Art-Look mit dicker Glasur und bunten Streuseln, serviert auf einem einfachen Teller.",
+  "tags": [
+    "donut",
+    "pixel-art",
+    "dessert",
+    "arcade",
+    "glazed"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.35,
+    0.35,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "dough",
+      "color": "#d4a86b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked dough texture, subtle pores, top-down"
+    },
+    {
+      "name": "glaze",
+      "color": "#ff6ec7",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy icing texture, slight drips, top-down"
+    },
+    {
+      "name": "sprinkles",
+      "color": "#ffffff",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable colorful candy sprinkles texture, cylindrical bits, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style giant pixel donut, thick pink glaze, colorful sprinkles, on white plate, isolated on neutral grey background, vibrant 8-bit aesthetic, orthographic view",
+  "trellis_prompt": "retro arcade pixel donut with pink glaze and sprinkles on plate",
+  "build_notes": "The donut base is a large torus primitive. The glaze is a slightly larger torus with a flattened top section modeled from a scaled cylinder. Eight sprinkle pieces are thin vertical cylinders scattered on top. The plate is a flat wide cylinder with a thin torus rim. All parts align to a blocky voxel grid.",
+  "created": "2026-12-17T00:00:08Z",
+  "attempts": 0
+}

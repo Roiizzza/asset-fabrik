@@ -1,0 +1,43 @@
+{
+  "id": "firewood-log-rack",
+  "name": "Firewood Log Rack",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein robustes, offenes Gestell aus schwerem Eichenholz und Schmiedeeisen zum Stapeln von Brennholz neben dem Herd. Vier massive Beine tragen zwei seitliche Rahmenelemente mit eingehängten Querstreben, verziert mit einfachen Schmiedenägeln.",
+  "tags": [
+    "firewood",
+    "rack",
+    "storage",
+    "hearth",
+    "oak",
+    "ironwork"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.1,
+    0.55,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#7d5a3a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse oak wood texture, visible pores and knots, weathered grey-brown patina, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#2b2b2b",
+      "roughness": 0.6,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-forged iron texture, hammer facets, dark oxide scale, subtle rust in crevices, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval fantasy firewood log rack, isolated on neutral grey background, hand-painted stylized texture, heavy oak beams with wrought iron brackets and nails, warm earth tones, sturdy utilitarian design, game asset render",
+  "trellis_prompt": "stylized hand-painted medieval firewood rack oak wood wrought iron brackets",
+  "build_notes": "Four legs are tall boxes with chamfered bottom cones as feet. Two side frames are constructed from three horizontal boxes (top, middle, bottom) connected by two vertical boxes. Three log-resting crossbars are cylinders spanning between side frames. Eight decorative nail heads are flat cylinders on frame joints. Two diagonal brace boxes add rigidity. Total primitive count exceeds ten.",
+  "created": "2026-12-17T00:02:42Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

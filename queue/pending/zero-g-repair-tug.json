@@ -1,0 +1,46 @@
+{
+  "id": "zero-g-repair-tug",
+  "name": "Zero-G Repair Tug",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter Reparatur-Schlepper für Schwerelosigkeit mit Titan-Rumpf, Zwillings-Triebwerken und weißen Akzentlichtern.",
+  "tags": [
+    "vehicle",
+    "tug",
+    "zero-g",
+    "sci-fi"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    2.5,
+    1.2,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#b0b0b0",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed titanium texture, top-down"
+    },
+    {
+      "name": "thruster_glow",
+      "color": "#0066ff",
+      "roughness": 0,
+      "metallic": 0
+    },
+    {
+      "name": "accent_lights",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 0.5
+    }
+  ],
+  "image_prompt": "isolated concept art of a zero-g repair tug, brushed titanium hull with twin blue thrusters and white accent lights, neutral background, hard-surface sci-fi vehicle",
+  "trellis_prompt": "zero-g repair tug with twin thrusters and hull panels",
+  "build_notes": "The tug hull is a rounded box 2.5×1.2×1.0 m built from a main box and two tapered boxes for the nose and rear. Two large cylindrical thrusters attach at the rear corners. Four box-shaped maneuvering fins extend from the sides. A central box holds the repair arm mount. Small boxes form control panels on the top deck. White accent lights are thin boxes along the hull edges. The arm itself is a series of three linked boxes with a cylindrical gripper.",
+  "created": "2026-12-17T00:04:11Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

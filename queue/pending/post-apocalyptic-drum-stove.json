@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-drum-stove",
+  "name": "Post-Apocalyptic Drum Stove",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisierter Ofen aus einem alten Ölfass mit Lüftungsschlitzen, Schornstein, klappbarer Tür und drei Beinen aus Schrottmetall.",
+  "tags": [
+    "stove",
+    "oil-drum",
+    "scrap",
+    "survival",
+    "heating"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.6,
+    0.6,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#4a3528",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted corrugated steel texture, flaking paint, top-down"
+    },
+    {
+      "name": "soot_black",
+      "color": "#101010",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable charred soot texture, matte black carbon buildup, top-down"
+    },
+    {
+      "name": "fire_clay",
+      "color": "#c05020",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable refractory fire brick texture, cracked ceramic, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap stove made from rusted oil drum, three angled legs, hinged door with latch, vertical chimney pipe with cone cap, air vent slots, isolated on neutral background, gritty realism",
+  "trellis_prompt": "post-apocalyptic rusted oil drum stove with chimney and legs",
+  "build_notes": "The main body is a large vertical cylinder. Three legs are angled boxes welded to the bottom rim. The door is a box cut from the cylinder side, attached with two small cylinder hinges and a box latch. The chimney is a thin cylinder topped with a cone cap. An air vent is a box with a grid of thin cylinder holes. A handle is a bent torus segment. Interior floor uses a scaled box for fire clay lining.",
+  "created": "2026-12-17T00:00:08Z",
+  "attempts": 0
+}

@@ -1,0 +1,40 @@
+{
+  "id": "quantum-torque-wrench",
+  "name": "Quantum Torque Wrench",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter, hochtechnisierter Drehmomentschlüssel mit dunklem Metallkorpus und cyanfarbenen Leuchtakzenten.",
+  "tags": [
+    "tool",
+    "wrench",
+    "sci-fi",
+    "hard-surface"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.4,
+    0.15,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "body_metal",
+      "color": "#2b2b2b",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed dark steel texture, top-down"
+    },
+    {
+      "name": "accent_glow",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isolated concept art of a sci-fi hard surface torque wrench, dark brushed metal body with cyan glowing accents, neutral gray background, high detail, orthographic view",
+  "trellis_prompt": "hard-surface sci-fi torque wrench with glowing accents",
+  "build_notes": "The wrench consists of a long rectangular box for the handle, a cylindrical socket at the end, and a boxy head with two flat jaws. Two thin cylindrical rods run along the handle as reinforcement ribs. A torus forms the pivot joint near the head. Small box-shaped control panels sit on the handle sides. Cyan emissive strips are added as thin boxes along the handle edges. All parts align to a 0.4 m total length.",
+  "created": "2026-12-17T00:04:11Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

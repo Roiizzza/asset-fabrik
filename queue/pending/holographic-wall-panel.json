@@ -1,0 +1,40 @@
+{
+  "id": "holographic-wall-panel",
+  "name": "Holographic Wall Panel",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine flache Wandverkleidung mit integrierten Hologramm-Streifen in Cyan auf matter Anthrazit-Oberfläche.",
+  "tags": [
+    "decoration",
+    "wall-panel",
+    "hologram",
+    "sci-fi"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.2,
+    0.05,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "panel_base",
+      "color": "#1a1a1a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable matte anthracite metal texture, top-down"
+    },
+    {
+      "name": "holo_strip",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "isolated concept art of a thin holographic wall panel, matte anthracite base with bright cyan light strips, neutral background, sci-fi hard surface",
+  "trellis_prompt": "thin holographic wall panel with cyan light strips",
+  "build_notes": "The panel is a thin box 1.2 m wide, 0.8 m tall, 0.05 m thick. Two long boxes run vertically as side frames. Three horizontal boxes create a grid of display slots. Six thin cylinders act as mounting bolts at the corners. Cyan emissive strips are narrow boxes inset along the grid lines. A central torus serves as a holographic projector housing. All parts are aligned flush for a seamless look.",
+  "created": "2026-12-17T00:04:11Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
