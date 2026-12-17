@@ -45,5 +45,6 @@
   "build_notes": "The hammer head is a box. The beak is a long cone attached to the rear. The eye socket is a cylinder hole (boolean or modeled around). Two langets are thin boxes running down the shaft. The haft is a long cylinder. The grip is a series of 12 small toruses stacked. The pommel is a stacked sphere and cone (pear shape). Rivets are cylinders through langets and haft. A metal ferrule (cylinder) caps the haft bottom.",
   "created": "2026-12-16T17:12:35Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
