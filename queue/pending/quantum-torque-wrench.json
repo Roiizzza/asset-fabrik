@@ -35,7 +35,7 @@
   "trellis_prompt": "hard-surface sci-fi torque wrench with glowing accents",
   "build_notes": "The wrench consists of a long rectangular box for the handle, a cylindrical socket at the end, and a boxy head with two flat jaws. Two thin cylindrical rods run along the handle as reinforcement ribs. A torus forms the pivot joint near the head. Small box-shaped control panels sit on the handle sides. Cyan emissive strips are added as thin boxes along the handle edges. All parts align to a 0.4 m total length.",
   "created": "2026-12-17T00:04:11Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

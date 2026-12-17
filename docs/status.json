@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T01:39:33Z",
-  "pending": 25,
-  "failed": 113,
-  "today": 19,
+  "updated": "2026-12-17T01:47:47Z",
+  "pending": 23,
+  "failed": 114,
+  "today": 20,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 19,
-    "trixie": 19,
-    "vera": 83,
-    "ida": 25
+    "flo": 20,
+    "trixie": 20,
+    "vera": 88,
+    "ida": 23
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 30,
-      "pending": 6
+      "assets": 31,
+      "pending": 4
     }
   ],
-  "total": 219,
+  "total": 220,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-patrol-drone",
+      "name": "Sci-Fi Hard Surface Patrol Drone",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T01:46:59Z"
+    },
     {
       "id": "post-apocalyptic-concrete-planter",
       "name": "Post-Apocalyptic Concrete Planter",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:44:33Z"
-    },
-    {
-      "id": "firewood-log-rack",
-      "name": "Firewood Log Rack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:43:57Z"
     }
   ]
 }

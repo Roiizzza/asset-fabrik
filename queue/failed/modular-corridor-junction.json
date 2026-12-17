@@ -37,7 +37,7 @@
   "trellis_prompt": "sci-fi modular corridor junction, metal panels, glowing cyan strips, hard sur",
   "build_notes": "Create a central cubic hub. Extrude four large flange boxes on each side for door connections. Add a thin ceiling box with an emissive face for the light strip. Build floor grating from thin crossed boxes. Attach vertical pipe cylinders in corners. Add horizontal cable tray boxes along walls. Detail with small bolt cylinders and panel line insets.",
   "created": "2026-12-16T22:55:43Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

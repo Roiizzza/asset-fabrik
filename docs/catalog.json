@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T01:39:33Z",
-  "count": 219,
+  "generated": "2026-12-17T01:47:47Z",
+  "count": 220,
   "categories": {
     "containers": 21,
+    "vehicles": 20,
     "architecture": 20,
     "props": 20,
     "decoration": 20,
     "tools": 19,
-    "vehicles": 19,
     "weapons": 18,
     "furniture": 18,
     "nature": 17,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-patrol-drone",
+      "name": "Sci-Fi Hard Surface Patrol Drone",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine kompakte Überwachungsdrohne mit vier Vektor-Triebwerken, zentralem Sensorkuppel, klappbaren Flügelstabilisatoren und Landekufen.",
+      "tags": [
+        "drone",
+        "patrol",
+        "surveillance",
+        "vtol",
+        "autonomous"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.5,
+        1.499,
+        0.55
+      ],
+      "created": "2026-12-17T01:46:59Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "thruster_metal",
+        "sensor_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-patrol-drone/model.glb",
+        "preview": "assets/sci-fi-hard-surface-patrol-drone/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-patrol-drone/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-patrol-drone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144980,
+        "model.fbx": 2006972
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob erkennbare Sci-Fi-Patrouillendrohne in X-Form, jedoch mit zu hohem Rumpf, kurzen Armen und fehlenden Hard-Surface-Oberflächendetails.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-concrete-planter",
       "name": "Post-Apocalyptic Concrete Planter",

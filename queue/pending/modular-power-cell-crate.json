@@ -36,7 +36,7 @@
   "trellis_prompt": "modular sci-fi power cell crate with illuminated panels",
   "build_notes": "The crate base is a large box 0.8×0.6×0.5 m. Six thinner boxes form a grid of panel frames on each face. Four cylindrical corner posts reinforce the corners. A central box houses the power cell socket. Eight small boxes represent latch mechanisms on the lid. Orange emissive strips are thin boxes recessed into the panel frames. The lid is a separate box hinged by a cylindrical pin.",
   "created": "2026-12-17T00:04:11Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

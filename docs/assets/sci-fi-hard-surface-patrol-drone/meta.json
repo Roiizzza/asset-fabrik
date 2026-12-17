@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-hard-surface-patrol-drone",
+  "name": "Sci-Fi Hard Surface Patrol Drone",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Eine kompakte Überwachungsdrohne mit vier Vektor-Triebwerken, zentralem Sensorkuppel, klappbaren Flügelstabilisatoren und Landekufen.",
+  "tags": [
+    "drone",
+    "patrol",
+    "surveillance",
+    "vtol",
+    "autonomous"
+  ],
+  "size_m": [
+    1.3,
+    1.3,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable drone chassis metal, matte dark grey, subtle carbon fiber weave pattern, panel lines, screw heads"
+    },
+    {
+      "name": "thruster_metal",
+      "color": "#525252",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable engine nozzle metal, high temp alloy, concentric rings, soot stains near exhaust"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#f5f5f5",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sensor dome glass, clear with subtle hex grid, internal iris mechanism visible, refractive"
+    }
+  ],
+  "created": "2026-12-17T01:46:59Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9933,
+  "dims": [
+    1.5,
+    1.499,
+    0.55
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob erkennbare Sci-Fi-Patrouillendrohne in X-Form, jedoch mit zu hohem Rumpf, kurzen Armen und fehlenden Hard-Surface-Oberflächendetails.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, kuppelförmiger Quadcopter mit großen ringförmigen Propellerabdeckungen statt der flachen X-Form mit schmalen Armen und weißen Sensoren der Referenz.",
+      "geometry_problems": [
+        "Zentraler Rumpf: Zu hoch und kuppelförmig statt flache Zylinder-Scheibe; auf ca. 0.15 m Höhe abflachen bei 1.3 m Breite.",
+        "Arme: Zu kurz und dick statt flacher verjüngter Rechteck-Prismen; auf ca. 0.5 m Länge verlängern und deutlich abflachen.",
+        "Motor-Gondeln: Große ringförmige Abdeckungen durch kurze Zylinder mit weißen Sensor-Kugeln oben ersetzen.",
+        "Lüftungsgitter: Fehlt vollständig an der Unterseite des Rumpfs; rechteckiges Gitter mit Schlitzen hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine dunkle, spinnenartige Drohne mit kuppelförmigem Rumpf und langen spitzen Beinen statt eines kompakten X-Quadcopters mit flachem Rumpf und weißen Sensoren.",
+      "geometry_problems": [
+        "zentraler_rumpf: Ersetze die kuppelförmige Oberseite durch eine flache Zylinder-Scheibe, reduziere die Gesamthöhe des Rumpfs auf ca. 0.1 m und setze den Durchmesser auf ca. 0.45 m.",
+        "landebeine: Ersetze die vier langen spitzen Stacheln durch dünne Zylinder-Streben nach unten mit kleinen flachen Füßen, Länge ca. 0.25 m pro Bein.",
+        "arme: Verbreitere die vier dünnen spitzen Arme zu flachen Rechteck-Prismen, leicht verjüngt nach außen, Breite ca. 0.12 m, Dicke ca. 0.04 m.",
+        "propeller_abdeckungen: Füge unter den vier Motor-Gondeln flache Keilplatten als Propeller-Abdeckungen hinzu, ca. 0.2 m breit und 0.03 m dick."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare Sci-Fi-Patrouillendrohne in X-Form, jedoch mit zu hohem Rumpf, kurzen Armen und fehlenden Hard-Surface-Oberflächendetails.",
+      "geometry_problems": [
+        "Zentraler Rumpf: Höhe reduzieren auf ca. 0.18 m, damit das Breite:Höhe-Verhältnis ca. 3:1 zur Referenz passt (aktuell zu hoch und zu dick).",
+        "Vier Arme: Länge um ca. 0.15 m erhöhen und Breite verringern, um die ausladende X-Silhouette der Referenz zu treffen.",
+        "Vier Landebeine: Länge um ca. 0.1 m erhöhen, um die angemessene Bodenfreiheit wie in der Referenz herzustellen.",
+        "Unterseite Rumpf: Lüftungsgitter als Rechteck mit Schlitzen hinzufügen, da in der Referenz vorhanden und im Modell nicht sichtbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine rundliche Sci-Fi-Drohne mit zentraler blauer Kuppel, vier Ringen und dünnen Beinen, die nicht wie ein Quadcopter mit ausladenden Armen und Motor-Gondeln aussieht.",
+      "geometry_problems": [
+        "Zentraler Rumpf: Reduziere die Höhe der zentralen Kuppel auf eine flache Zylinder-Scheibe von ca. 0,15 m Höhe und 0,45 m Durchmesser (ca. 1/3 der Gesamtbreite 1,3 m), statt der aktuellen hohen Kuppel.",
+        "Vier Arme: Ersetze die zentralen Ringe durch vier flache, leicht verjüngte Rechteck-Prismen als Arme in X-Form, Länge ca. 0,45 m pro Seite vom Rumpf, Breite ca. 0,1 m, dunkelgrau.",
+        "Motor-Gondeln und Sensoren: Füge an jedem Armende eine kurze Zylinder-Gondel (ca. 0,15 m hoch, 0,1 m Durchmesser) mit einer weißen Sensor-Kugel (ca. 0,08 m Durchmesser) oben hinzu; entferne die falsch platzierten zentralen Ringe.",
+        "Landebeine und Lüftungsgitter: Modelle die vier Landebeine als dünne Zylinder (ca. 0,2 m lang) mit kleinen Füßen am Rumpf und füge unter dem Rumpf ein rechteckiges Lüftungsgitter mit Schlitzen hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine flache, graue Drohnenplattform mit vier kurzen, dicken Stützen, die den ausladenden X-Armen und weißen Sensor-Kugeln der Referenz fehlt.",
+      "geometry_problems": [
+        "Arme verlängern und verjüngen: Die vier Arme sind zu kurz und zu dick; sie müssen als flache Rechteck-Prismen ca. 0,5 m lang und deutlich weiter nach außen ausladend sowie zum Ende hin verjüngt werden.",
+        "Motor-Gondeln und Sensor-Kugeln hinzufügen: An den Armenden fehlen kurze Zylinder (Motor-Gondeln, ca. 0,15 m hoch) mit darauf gesetzten weißen Sensor-Kugeln (ca. 0,1 m Durchmesser); diese müssen als getrennte Teile angebracht werden.",
+        "Landebeine ersetzen: Die aktuellen dicken Stützen müssen durch dünne Zylinder-Streben (ca. 0,15 m lang, 0,03 m Durchmesser) ersetzt werden, die vom Rumpf nach unten zu kleinen Füßen führen.",
+        "Propeller-Abdeckungen hinzufügen: Unter den Motorpositionen fehlen flache Keilplatten als Propeller-Abdeckungen (ca. 0,2 x 0,1 m); diese müssen unter den Gondeln angebracht werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1144980,
+    "model.fbx": 2006972
+  }
+}
