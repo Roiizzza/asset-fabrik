@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T13:45:23Z",
-  "pending": 28,
+  "updated": "2026-12-17T13:47:50Z",
+  "pending": 27,
   "failed": 139,
-  "today": 47,
+  "today": 48,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 47,
-    "trixie": 47,
-    "vera": 197,
-    "ida": 28
+    "flo": 48,
+    "trixie": 48,
+    "vera": 199,
+    "ida": 27
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 33,
-      "pending": 10
+      "assets": 34,
+      "pending": 9
     }
   ],
-  "total": 247,
+  "total": 248,
   "recent": [
+    {
+      "id": "sci-fi-maglev-cargo-sled",
+      "name": "Sci-Fi Maglev Cargo Sled",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T13:47:24Z"
+    },
     {
       "id": "medieval-heavy-bookshelf",
       "name": "Medieval Heavy Bookshelf",
@@ -80,13 +87,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-17T11:21:46Z"
-    },
-    {
-      "id": "medieval-belt-pouch-set",
-      "name": "Medieval Belt Pouch Set",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T11:04:12Z"
     }
   ]
 }

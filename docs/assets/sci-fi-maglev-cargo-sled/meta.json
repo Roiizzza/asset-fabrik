@@ -1,0 +1,131 @@
+{
+  "id": "sci-fi-maglev-cargo-sled",
+  "name": "Sci-Fi Maglev Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender Lastenschlitten mit Magnetfeld-Generatoren, modularer Ladefläche und seitlichen Manövrierdüsen für Hangar-Logistik. Flaches Profil, hohe Tragkraft.",
+  "tags": [
+    "maglev",
+    "cargo",
+    "hover",
+    "logistics",
+    "drone"
+  ],
+  "size_m": [
+    2.5,
+    1.5,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "frame_alloy",
+      "color": "#4a4f5a",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable matte aluminium alloy texture with anisotropic brushing direction, top-down"
+    },
+    {
+      "name": "emitter_coil",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan emitter coil texture with high emissive intensity, top-down"
+    },
+    {
+      "name": "hazard_stripe",
+      "color": "#ffcc00",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable yellow black diagonal hazard stripe warning texture for industrial edges, top-down"
+    }
+  ],
+  "created": "2026-12-17T13:47:24Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10381,
+  "dims": [
+    0.86,
+    1.871,
+    0.6
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein schwebendes, bootähnliches Sci-Fi-Fahrzeug mit weißem Rumpf, orangefarbenen Akzenten und zentraler Kabine, gesehen aus vier Ansichten.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwebender Lastenschlitten mit seitlichen Triebwerken, aber ohne die spezifischen Sci-Fi-Materialdetails wie Leuchtspulen oder Warnstreifen.",
+      "geometry_problems": [
+        "Die seitlichen Manövrierdüsen sind im Verhältnis zum Rumpf überdimensioniert und ragen zu weit seitlich hervor; Durchmesser und Länge reduzieren.",
+        "Die Oberflächen-Tanks schweben leicht über der Ladefläche und sind nicht fest verbunden; bündig auf dem Deck positionieren.",
+        "Die Heckansicht fehlt an einer eigenständigen Struktur und gleicht der Front zu stark; ein separates Heckteil mit Rampe oder Motorblock hinzufügen.",
+        "Die unteren Stabilisatorplatten sind nicht mit dem Hauptrahmen verbunden und wirken losgelöst; mit dem Rahmen verbinden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwebendes, bootähnliches Sci-Fi-Fahrzeug mit weißem Rumpf, orangefarbenen Akzenten und zentraler Kabine, gesehen aus vier Ansichten.",
+      "geometry_problems": [
+        "Rumpf: Die zentrale Kabine ist zu hoch; um ca. 0.15 m flacher ausformen, um das flache Profil einzuhalten.",
+        "Unterseite: Fehlende Magnetfeld-Generatoren; mittig unter dem Rumpf zwei Spulen-Erhebungen à 0.1 m Höhe hinzufügen.",
+        "Ecken: Fehlende seitliche Manövrierdüsen; an den vier Ecken kleine Düsen-Ansätze à 0.08 m hinzufügen.",
+        "Ladefläche: Nicht modular; die obere Abdeckung sollte als separates, abnehmbares Modul mit Trennfuge ausgeformt werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1121512,
+    "model.fbx": 1820140
+  }
+}

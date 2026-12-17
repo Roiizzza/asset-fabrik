@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T13:45:23Z",
-  "count": 247,
+  "generated": "2026-12-17T13:47:50Z",
+  "count": 248,
   "usable": 27,
-  "triangles": 2174440,
+  "triangles": 2184440,
   "by_pack": {
     "Allrounder": {
       "count": 150,
@@ -36,11 +36,11 @@
       }
     },
     "Sci-Fi": {
-      "count": 33,
+      "count": 34,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
-        "vehicles": 4,
+        "vehicles": 5,
         "containers": 3,
         "tools": 3,
         "decoration": 2,
@@ -8523,6 +8523,40 @@
       "bytes": {
         "model.glb": 1159736,
         "model.fbx": 2103292
+      }
+    },
+    {
+      "id": "sci-fi-maglev-cargo-sled",
+      "name": "Sci-Fi Maglev Cargo Sled",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.86,
+        1.871,
+        0.6
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T13:47:24Z",
+      "method": "trellis",
+      "tags": [
+        "maglev",
+        "cargo",
+        "hover",
+        "logistics",
+        "drone"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-maglev-cargo-sled/model.glb",
+        "preview": "assets/sci-fi-maglev-cargo-sled/preview.webp",
+        "fbx": "assets/sci-fi-maglev-cargo-sled/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121512,
+        "model.fbx": 1820140
       }
     },
     {

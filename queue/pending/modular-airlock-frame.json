@@ -43,6 +43,7 @@
   "trellis_prompt": "sci-fi hard surface modular airlock frame, heavy steel, hydraulic pistons, re",
   "build_notes": "Construct two tall vertical boxes and two horizontal boxes to form a thick rectangular frame outline. Add four cylinder primitives at the inner corners for hydraulic piston housings. Build a thin box on the side for the control console mount. Place small cylinder clusters on the console for pressure gauges. Attach long thin boxes along the inner edges for seal grooves. Add flat box strips on the face for warning light channels. Reinforce corners with triangular prism gussets. Include cable tray boxes running along the outer rear edge.",
   "created": "2026-12-17T12:13:30Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
