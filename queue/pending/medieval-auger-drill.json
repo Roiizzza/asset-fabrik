@@ -44,6 +44,6 @@
   "trellis_prompt": "medieval hand-cranked wood auger drill with iron bit",
   "build_notes": "The auger bit is a long cone 0.02 base radius x 0.5 length with a helical box groove approximated by rotated boxes. The wooden handle is a cylinder 0.04 radius x 0.3 length. A T-shaped box forms the cross handle at the top. Iron reinforcement bands are thin cylinders wrapped at intervals. A box-shaped crank arm extends from the handle side. A small sphere acts as the crank knob. All parts align along the central axis.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
