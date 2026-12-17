@@ -1,0 +1,187 @@
+{
+  "id": "modular-power-cell-crate",
+  "name": "Modular Power Cell Crate",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Eine stapelbare Transportkiste für Energiespeicher, aus Gunmetal-Paneelen mit orangefarbenen Leuchtstreifen.",
+  "tags": [
+    "prop",
+    "crate",
+    "power-cell",
+    "sci-fi"
+  ],
+  "size_m": [
+    0.8,
+    0.6,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "crate_metal",
+      "color": "#7a8288",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gunmetal panel texture, top-down"
+    },
+    {
+      "name": "panel_accent",
+      "color": "#ffb347",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable emissive orange strip texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T02:02:34Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9938,
+  "dims": [
+    0.431,
+    0.349,
+    0.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine dunkle sci-fi Transportkiste mit orangefarbenen Akzenten, die jedoch durch überladene Symbole statt sauberer vertikaler Leuchtstreifen und leicht abweichende Eckverstärkungen von der Referenz abw",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine zu flache und breite Kiste mit zentralem Display-Panel statt der würfelförmigen Transportkiste mit orangefarbenen Leuchtstreifen und Eckbolzen.",
+      "geometry_problems": [
+        "Hauptkorpus: Höhe erhöhen und Breite verringern, um würfelförmige Proportionen (B:H:T ca. 1:1.1:1) der Referenz zu erreichen; aktuell zu flach.",
+        "Fronttür: Großes zentrales Display-Panel entfernen und durch rechteckige Tür links-vorne unten plus schmalen horizontalen Lüftungsschlitz darüber ersetzen.",
+        "Eckverstärkungen: An allen 8 sichtbaren Ecken Quader mit schwarzen Bolzen (Kreisen) hinzufügen.",
+        "Leuchtstreifen: Dünne vertikale orangefarbene Quader an den sichtbaren senkrechten Kanten des Korpus hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob ähnliche sci-fi Transportkiste mit orangefarbenen Akzenten, aber die Fronttür sitzt zentral statt links-vorne unten und der Lüftungsschlitz fehlt.",
+      "geometry_problems": [
+        "Fronttür: Vom Zentrum nach links-vorne unten versetzen und auf ca. 0.3 x 0.2 m verkleinern, damit sie der Referenz entspricht.",
+        "Lüftungsschlitz: Über der versetzten Tür einen schmalen horizontalen Quader (ca. 0.4 x 0.05 m) als separates Teil hinzufügen.",
+        "Leuchtstreifen: An den sichtbaren vertikalen Kanten dünne durchgehende vertikale Quader (ca. 0.02 m Kantenlänge) statt der aktuellen orangefarbenen Dreiecke anlegen.",
+        "Eckverstärkungen: An allen 8 Ecken räumliche Quader-Aufsätze mit sichtbaren schwarzen Bolzen modellieren statt flacher orange/schwarzer Oberflächendetails."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine schwarze, fast würfelförmige Kiste mit grünen Leuchtakzenten statt der vorgesehenen grauen Gunmetal-Kiste mit orangefarbenen Streifen.",
+      "geometry_problems": [
+        "Fronttür: Verschiebe das große rechteckige Panel von der Mitte nach links-vorne, um es der Referenz anzupassen.",
+        "Leuchtstreifen: Ersetze die grünen vertikalen Streifen an den Ecken durch orangefarbene Streifen an den sichtbaren Kanten, ca. 0.05 m breit.",
+        "Eckverstärkungen: Ersetze die grünen Quadrate an den 8 Ecken durch schwarze Bolzen (Kreise) mit ca. 0.03 m Durchmesser.",
+        "Korpus: Streckt den Hauptkorpus in der Höhe um ca. 0.1 m, damit das Verhältnis B:H:T näher an 1:1.1:1 kommt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkle sci-fi Transportkiste mit orangefarbenen Akzenten, die jedoch durch überladene Symbole statt sauberer vertikaler Leuchtstreifen und leicht abweichende Eckverstärkungen von der Referenz abw",
+      "geometry_problems": [
+        "Leuchtstreifen an den vertikalen Kanten des Hauptkorpurs fehlen; füge dünne vertikale Quader (ca. 0.02 m breit) an den sichtbaren Kanten hinzu.",
+        "Entferne die nicht referenzkonformen orangefarbenen Symbole und Muster von Front, Seiten und Rückseite, um saubere Panel-Flächen zu erhalten.",
+        "Füge dem Deckel eine zentrale rechteckige Vertiefung hinzu, wie in der Referenz gezeigt."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkle Sci-Fi-Kiste mit überdimensionalen vertikalen Eckrippen statt Bolzen-Verstärkungen und einer zentral statt links-vorne platzierten Tür.",
+      "geometry_problems": [
+        "Eckverstärkungen: Ersetze die vertikalen Eckrippen an allen 8 Ecken durch glatte Quader mit schwarzen Bolzen (Kreisen), ca. 0.05 m Durchmesser, flach aufgesetzt.",
+        "Fronttür: Verschiebe die große rechteckige Tür von der Mitte nach links-vorne und reduziere sie auf ein Panel im unteren Bereich, ca. 0.3 x 0.2 m.",
+        "Lüftungsschlitz: Füge einen schmalen horizontalen Quader über der Fronttür ein, ca. 0.4 x 0.03 m.",
+        "Deckel: Fräse eine zentrale rechteckige Vertiefung in den Deckel, ca. 0.4 x 0.2 x 0.02 m tief."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1127136,
+    "model.fbx": 1814796
+  }
+}

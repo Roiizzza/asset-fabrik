@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T02:20:20Z",
-  "count": 220,
+  "generated": "2026-12-17T02:20:25Z",
+  "count": 221,
   "usable": 27,
-  "triangles": 1917531,
+  "triangles": 1927531,
   "by_pack": {
     "Allrounder": {
       "count": 134,
@@ -36,7 +36,7 @@
       }
     },
     "Sci-Fi": {
-      "count": 31,
+      "count": 32,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
@@ -44,7 +44,7 @@
         "tools": 3,
         "vehicles": 3,
         "decoration": 2,
-        "props": 1,
+        "props": 2,
         "weapons": 1
       }
     }
@@ -6904,6 +6904,40 @@
       "bytes": {
         "model.glb": 1124476,
         "model.fbx": 1845388
+      }
+    },
+    {
+      "id": "modular-power-cell-crate",
+      "name": "Modular Power Cell Crate",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.431,
+        0.349,
+        0.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T02:02:34Z",
+      "method": "trellis",
+      "tags": [
+        "prop",
+        "crate",
+        "power-cell",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/modular-power-cell-crate/model.glb",
+        "preview": "assets/modular-power-cell-crate/preview.webp",
+        "fbx": "assets/modular-power-cell-crate/model.fbx",
+        "concept": "assets/modular-power-cell-crate/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127136,
+        "model.fbx": 1814796
       }
     },
     {

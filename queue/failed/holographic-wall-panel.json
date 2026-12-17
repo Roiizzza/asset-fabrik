@@ -35,7 +35,7 @@
   "trellis_prompt": "thin holographic wall panel with cyan light strips",
   "build_notes": "The panel is a thin box 1.2 m wide, 0.8 m tall, 0.05 m thick. Two long boxes run vertically as side frames. Three horizontal boxes create a grid of display slots. Six thin cylinders act as mounting bolts at the corners. Cyan emissive strips are narrow boxes inset along the grid lines. A central torus serves as a holographic projector housing. All parts are aligned flush for a seamless look.",
   "created": "2026-12-17T00:04:11Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

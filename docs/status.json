@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T02:20:20Z",
-  "pending": 23,
-  "failed": 114,
-  "today": 20,
+  "updated": "2026-12-17T02:20:25Z",
+  "pending": 20,
+  "failed": 116,
+  "today": 21,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 20,
-    "trixie": 20,
-    "vera": 88,
-    "ida": 23
+    "flo": 21,
+    "trixie": 21,
+    "vera": 93,
+    "ida": 20
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 31,
-      "pending": 4
+      "assets": 32,
+      "pending": 1
     }
   ],
-  "total": 220,
+  "total": 221,
   "recent": [
+    {
+      "id": "modular-power-cell-crate",
+      "name": "Modular Power Cell Crate",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T02:02:34Z"
+    },
     {
       "id": "sci-fi-hard-surface-patrol-drone",
       "name": "Sci-Fi Hard Surface Patrol Drone",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T00:46:29Z"
-    },
-    {
-      "id": "cooper-s-drawknife",
-      "name": "Cooper's Drawknife",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:44:33Z"
     }
   ]
 }
