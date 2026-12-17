@@ -42,5 +42,6 @@
   "trellis_prompt": "retro arcade pixel wristwatch with metal case and rubber strap",
   "build_notes": "Create a square box for the watch case. Add a thin flattened box on the front for the digital display. Place a small cylinder on the right side as the crown. Model the strap as a series of linked rectangular boxes forming a chain. Attach two small boxes on the case sides as lug connectors. Insert a thin box inside the display for the screen bezel. Add a tiny cylinder on the crown for the winding knob. Finish with a small box on the strap end as a buckle.",
   "created": "2026-12-17T08:39:56Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }

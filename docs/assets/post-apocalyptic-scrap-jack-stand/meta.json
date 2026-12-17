@@ -1,0 +1,139 @@
+{
+  "id": "post-apocalyptic-scrap-jack-stand",
+  "name": "Post-Apocalyptic Scrap Jack Stand",
+  "category": "tools",
+  "style": "post-apocalyptic",
+  "description": "Ein zusammengebauter Schrott-Wagenheber aus Rohren, Platten, Schraubspindel, Fußplatten, Verriegelungsbolzen und Griff.",
+  "tags": [
+    "jack",
+    "post-apocalyptic",
+    "tool"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#3a3a3a",
+      "roughness": 0.8,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted scrap metal texture, top-down"
+    },
+    {
+      "name": "paint_accent",
+      "color": "#ff4400",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable chipped paint texture, top-down"
+    },
+    {
+      "name": "rubber_foot",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T09:20:28Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8971,
+  "dims": [
+    1.488,
+    1.176,
+    1.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rostiges Schrott-Gestell mit zentraler Spindel, Hebel und Grundplatte, das eher an eine alte Handpumpe denn an einen Wagenheber erinnert.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiges, selbstgebautes Metallgestell mit vier ausladenden Beinen und zentraler Spindel, das wie ein Schrott-Wagenheber wirkt, jedoch ohne die geforderten orangefarbenen Lackakzente und schwarzen",
+      "geometry_problems": [],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grauer, schrottiger Wagenheber mit Grundplatte, zentraler Spindel und seitlichem Hebel in vier Ansichten.",
+      "geometry_problems": [
+        "Grundplatte: Kanten in Seitenansicht unregelmäßig und zerklüftet, auf einheitliche rechteckige Form glätten und Dicke auf ca. 0.03 m reduzieren.",
+        "Seitlicher Hebel: In 3/4-Ansicht nicht fest mit dem Rahmen verbunden und schwebend wirken, starr am oberen Rahmen verankern und waagerecht ausrichten, Länge ca. 0.25 m.",
+        "Oberer Rahmen: Querstrebe in Seitenansicht nicht als separates Rohr erkennbar und mit Spindel verschmolzen, als eigenes Rohr mit 0.06 m Durchmesser über die vertikalen Stützen spannen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiges Schrott-Gestell mit zentraler Spindel, Hebel und Grundplatte, das eher an eine alte Handpumpe denn an einen Wagenheber erinnert.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1149436,
+    "model.fbx": 2033404
+  }
+}

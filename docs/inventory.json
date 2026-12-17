@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T09:17:49Z",
-  "count": 227,
+  "generated": "2026-12-17T09:22:47Z",
+  "count": 228,
   "usable": 27,
-  "triangles": 1984316,
+  "triangles": 1994315,
   "by_pack": {
     "Allrounder": {
-      "count": 140,
+      "count": 141,
       "categories": {
         "characters-accessories": 17,
         "food": 17,
@@ -16,7 +16,7 @@
         "containers": 11,
         "props": 11,
         "decoration": 10,
-        "tools": 8,
+        "tools": 9,
         "architecture": 7,
         "sci-fi": 3
       }
@@ -3820,6 +3820,38 @@
       "bytes": {
         "model.glb": 357448,
         "model.fbx": 1223212
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-jack-stand",
+      "name": "Post-Apocalyptic Scrap Jack Stand",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        1.488,
+        1.176,
+        1.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T09:20:28Z",
+      "method": "trellis",
+      "tags": [
+        "jack",
+        "post-apocalyptic",
+        "tool"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-jack-stand/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-jack-stand/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-jack-stand/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1149436,
+        "model.fbx": 2033404
       }
     },
     {
