@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T00:17:15Z",
-  "count": 205,
+  "generated": "2026-12-17T00:20:51Z",
+  "count": 206,
   "categories": {
     "containers": 20,
     "decoration": 20,
@@ -13,13 +13,70 @@
     "weapons": 15,
     "characters-accessories": 15,
     "food": 15,
-    "sci-fi": 13
+    "sci-fi": 14
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-jury-rigged-power-cell",
+      "name": "Post-Apocalyptic Jury-Rigged Power Cell",
+      "category": "sci-fi",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Eine notdürftig reparierte Energiezelle mit Kabelwicklungen, Kühlrippen und improvisierten Halterungen.",
+      "tags": [
+        "power-cell",
+        "battery",
+        "jury-rigged",
+        "scrap",
+        "energy"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.68,
+        0.68,
+        0.4
+      ],
+      "created": "2026-12-17T00:20:13Z",
+      "method": "trellis",
+      "materials": [
+        "scrap_metal",
+        "copper_wire",
+        "cooling_fin"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-jury-rigged-power-cell/model.glb",
+        "preview": "assets/post-apocalyptic-jury-rigged-power-cell/preview.webp",
+        "fbx": "assets/post-apocalyptic-jury-rigged-power-cell/model.fbx",
+        "concept": "assets/post-apocalyptic-jury-rigged-power-cell/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1120872,
+        "model.fbx": 1931196
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer bis schwarzer metallischer Würfel mit oben sitzendem Pin und stilisierten kupferfarbenen Gitter-Aussparungen an den Seiten, ohne erkennbare Öse, Kühlrippen oder physische Drahtwicklun",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-cloud-car",
       "name": "Cute Pastel Cloud Car",

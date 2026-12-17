@@ -43,6 +43,6 @@
   "trellis_prompt": "cute pastel sci-fi energy cell rack with six glowing cylinders on metal frame",
   "build_notes": "Build a rectangular frame from four long boxes for the sides and four short boxes for the top and bottom. Add six evenly spaced vertical cylinders inside the frame for the energy cells. Cap each cylinder with a shallow cone to form the cell tip. Place a thin box across the front for a label plate. Attach a small torus on each cell top for the glow ring. Apply pastel metal and glass materials with emissive glow.",
   "created": "2026-12-16T22:46:28Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

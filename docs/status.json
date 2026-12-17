@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:17:15Z",
-  "pending": 42,
-  "failed": 110,
-  "today": 5,
+  "updated": "2026-12-17T00:20:51Z",
+  "pending": 40,
+  "failed": 111,
+  "today": 6,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 5,
-    "trixie": 5,
-    "vera": 20,
-    "ida": 42
+    "flo": 6,
+    "trixie": 6,
+    "vera": 24,
+    "ida": 40
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 205,
+  "total": 206,
   "recent": [
+    {
+      "id": "post-apocalyptic-jury-rigged-power-cell",
+      "name": "Post-Apocalyptic Jury-Rigged Power Cell",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:20:13Z"
+    },
     {
       "id": "cute-pastel-cloud-car",
       "name": "Cute Pastel Cloud Car",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T23:57:09Z"
-    },
-    {
-      "id": "medieval-floor-candelabra",
-      "name": "Medieval Floor Candelabra",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:54:44Z"
     }
   ]
 }

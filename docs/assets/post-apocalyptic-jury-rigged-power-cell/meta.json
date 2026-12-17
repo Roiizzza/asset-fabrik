@@ -1,0 +1,175 @@
+{
+  "id": "post-apocalyptic-jury-rigged-power-cell",
+  "name": "Post-Apocalyptic Jury-Rigged Power Cell",
+  "category": "sci-fi",
+  "style": "post-apocalyptic",
+  "description": "Eine notdürftig reparierte Energiezelle mit Kabelwicklungen, Kühlrippen und improvisierten Halterungen.",
+  "tags": [
+    "power-cell",
+    "battery",
+    "jury-rigged",
+    "scrap",
+    "energy"
+  ],
+  "size_m": [
+    0.25,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#555555",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable scratched dented galvanized steel texture, top-down"
+    },
+    {
+      "name": "copper_wire",
+      "color": "#b87333",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bare copper wire bundle texture, top-down"
+    },
+    {
+      "name": "cooling_fin",
+      "color": "#888888",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable aluminum fin array texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:20:13Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11464,
+  "dims": [
+    0.68,
+    0.68,
+    0.4
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer bis schwarzer metallischer Würfel mit oben sitzendem Pin und stilisierten kupferfarbenen Gitter-Aussparungen an den Seiten, ohne erkennbare Öse, Kühlrippen oder physische Drahtwicklun",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer bis schwarzer metallischer Würfel mit oben sitzendem Pin und stilisierten kupferfarbenen Gitter-Aussparungen an den Seiten, ohne erkennbare Öse, Kühlrippen oder physische Drahtwicklun",
+      "geometry_problems": [
+        "Kupferwicklung: Ersetze die aktuellen Seiten-Aussparungen durch physische Kupferdraht-Bögen, die den zentralen Quader rundum und über die Kanten wickeln; Drahtstärke ca. 0.02 m, Wicklung über alle vier Seiten und Oberkante.",
+        "Seitenschleife: Füge eine große Kupfer-Öse mit ca. 0.08 m Durchmesser an der Vorderseite links am zentralen Quader an.",
+        "Zentraler Quader: Ändere die Proportionen von aktuell ca. würfelförmig auf Zielmaße 0.25 m Breite, 0.15 m Tiefe, 0.4 m Höhe.",
+        "Kühlrippen: Füge Kühlrippen aus cooling_fin an der Unterseite des zentralen Quaders hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zylindrisches, fassähnliches Objekt mit Seilwicklungen statt eines würfelförmigen Post-Apokalyptic Power Cells mit Kupferdraht.",
+      "geometry_problems": [
+        "Zentraler Quader: Vom zylindrischen Korpus in einen würfelförmigen Block umformen, Kanten leicht abrufen, ca. 0.25 x 0.25 x 0.25 m, scrap_metal.",
+        "Kupferwicklung: Seilartige Wicklungen durch starre Kupferdraht-Bögen und Torusse ersetzen, die den Quader rundum und über Kanten wickeln, Drahtstärke ca. 0.01 m.",
+        "Oberer Pin: Kleinen Zylinder oben mittig als Pin hinzufügen, Höhe ca. 0.03 m, Durchmesser ca. 0.04 m, scrap_metal.",
+        "Seitenschleife: Große Öse vorne links als Kupferdraht-Schleife hinzufügen, Durchmesser ca. 0.08 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hoher, einfarbig grauer Kasten mit seitlicher Schublade und oberem Griff, der keinerlei Kupferwicklung oder Kühlrippen der Referenz zeigt.",
+      "geometry_problems": [
+        "Hauptkörper: Von hohem schmalen Kasten zu kompaktem, annähernd würfelförmigen Quader umformen, Breite und Tiefe vergrößern, Höhe reduzieren, um Silhouette der Referenz zu treffen.",
+        "Kupferwicklung: Fehlende Drahtwicklung um den Hauptkörper hinzufügen, Torus- und Zylinderbögen rundum und über Kanten, wie in der Referenz.",
+        "Oberer Zylinder/Pin: Kleinen Zylinder mit ca. 0.04 m Durchmesser und 0.03 m Höhe oben mittig als Pin hinzufügen, aktuellen gebogenen Griff ersetzen.",
+        "Seitenschleife: Große Kupfer-Öse mit ca. 0.06 m Durchmesser vorne links am Hauptkörper befestigen, aktuell nur winzige Drahtschleife hinten sichtbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein heller, langgestreckter Konsole-ähnlicher Kasten mit Antenne, der keinerlei Ähnlichkeit mit der Referenz hat.",
+      "geometry_problems": [
+        "Zentraler Quader: Aktuellen langgestreckten Konsolen-Körper entfernen und durch würfelförmigen Zentralquader (scrap_metal) ersetzen, ca. 0.25 m breit, 0.15 m tief, 0.4 m hoch.",
+        "Kupferwicklung: Kupferwicklung (copper_wire) als umlaufende Torus- und Zylinderbögen um den Zentralquader herum und über Kanten hinzufügen.",
+        "Oberer Zylinder: Kleinen Zylinder (scrap_metal) oben mittig als Pin hinzufügen, ca. 0.05 m Durchmesser und 0.08 m hoch.",
+        "Seitenschleife: Große Kupfer-Öse (copper_wire) vorne links am Quader anbringen, Durchmesser ca. 0.1 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1120872,
+    "model.fbx": 1931196
+  }
+}
