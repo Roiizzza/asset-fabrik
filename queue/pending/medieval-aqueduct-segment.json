@@ -1,0 +1,49 @@
+{
+  "id": "medieval-aqueduct-segment",
+  "name": "Medieval Aqueduct Segment",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein massiver Steinbogen-Aquedukt-Abschnitt mit Wasserrinne, getragen von zwei Pfeilern. Zeigt handbemalte Erosion, Moosansätze und eiserne Spannklammern.",
+  "tags": [
+    "aqueduct",
+    "stone",
+    "modular",
+    "ruin",
+    "waterway"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    4.0,
+    2.0,
+    5.5
+  ],
+  "materials": [
+    {
+      "name": "weathered_stone",
+      "color": "#8a857c",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable medieval stone wall texture, hand-painted style, visible chisel marks, moss in crevices, warm gray beige tones, top-down view"
+    },
+    {
+      "name": "iron_clamp",
+      "color": "#3d3a35",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable wrought iron texture, dark rusted metal, hand-painted scratches and hammer marks, subtle specular variation"
+    },
+    {
+      "name": "moss_accent",
+      "color": "#4a5d3a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable forest moss texture, clumpy green brown, hand-painted stylized, damp organic feel"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy stone aqueduct segment, isolated on neutral gray background, hand-painted stylized look, warm earth tones, visible brush strokes, modular game asset",
+  "trellis_prompt": "low-poly hand-painted medieval stone aqueduct arch with iron clamps and moss",
+  "build_notes": "Two main pillars built from stacked box primitives tapered slightly upward. Each arch composed of 12 wedge-shaped box primitives forming voussoirs plus a central keystone. Water channel is a long inverted box prism with side walls. Capstones are flat boxes atop the arches. Iron clamps are thin flattened cylinders piercing stone joints. Moss patches are small flattened spheres clustered on north-facing surfaces.",
+  "created": "2026-12-17T11:07:07Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

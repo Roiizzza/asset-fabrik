@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-power-crate",
+  "name": "Retro Arcade Power Crate",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Eine schwebende Energie-Kiste mit leuchtenden Kanten, Pixel-Anzeigen an den Seiten und vier Antennen an den Ecken, schwebt über einem kleinen Sockel.",
+  "tags": [
+    "powerup",
+    "energy",
+    "pickup",
+    "glowing",
+    "voxel"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.6,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "crate_metal",
+      "color": "#1a1a2e",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark sci-fi panel texture, recessed hex bolts, subtle carbon fiber weave"
+    },
+    {
+      "name": "energy_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable animated energy field texture, cyan grid lines, emissive glow, alpha mask for edges"
+    },
+    {
+      "name": "pixel_screen",
+      "color": "#ff00aa",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable pixel art display texture, scrolling binary numbers, magenta on black"
+    }
+  ],
+  "image_prompt": "Retro arcade sci-fi power crate, floating dark metal cube, glowing cyan edges and corners, magenta pixel screens on each face, four thin antenna rods on top corners, small hexagonal base plate, neon wireframe outline, isometric, dark background",
+  "trellis_prompt": "low poly retro arcade floating power crate glowing cyan edges magenta screens",
+  "build_notes": "The core is a cube (box). Glowing edges are 12 thin boxes scaled long and flat along the cube edges. Corner antennas are thin cylinders on the 8 top/bottom corners (only top 4 visible). The floating base is a flat hexagonal prism (cylinder 6 sides). Pixel screens are 6 flat boxes (one per face) slightly offset outward. Bolts are small cylinders at face corners. A central internal core is a small octahedron (approximated by two pyramids/cones base-to-base) visible through the energy glass.",
+  "created": "2026-12-17T11:03:52Z",
+  "attempts": 0
+}

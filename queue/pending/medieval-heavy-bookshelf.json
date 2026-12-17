@@ -1,0 +1,49 @@
+{
+  "id": "medieval-heavy-bookshelf",
+  "name": "Medieval Heavy Bookshelf",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein breites, hohes Regal aus dunklem Eichenholz mit vier festen Böden, geschnitzten Konsolen und einer Rückwand. Enthält fest integrierte Buchblöcke als Deko.",
+  "tags": [
+    "bookshelf",
+    "library",
+    "oak",
+    "storage",
+    "interior"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.3,
+    0.45,
+    2.1
+  ],
+  "materials": [
+    {
+      "name": "dark_oak_wood",
+      "color": "#3b2a1f",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood grain texture, hand-painted stylized, deep brown with subtle red undertones, visible knots and plank seams"
+    },
+    {
+      "name": "wrought_iron_bracket",
+      "color": "#2c2c2c",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable blackened wrought iron texture, hand-painted hammered finish, dark metallic sheen"
+    },
+    {
+      "name": "leather_book_spine",
+      "color": "#5c3a21",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, embossed patterns, faded colors red blue green, hand-painted stylized"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy heavy wooden bookshelf, isolated on neutral background, hand-painted style, dark oak wood with iron brackets, dummy books on shelves, warm lighting",
+  "trellis_prompt": "stylized hand-painted medieval oak bookshelf with iron corbels and leather bo",
+  "build_notes": "Two tall side panels are large boxes with chamfered edges. Four shelf boards are thick boxes slotted between panels. Top crown and base plinth are wider boxes with decorative bevels. Back panel is a thin box. Four corbels under top shelf are wedge primitives. Six dummy book blocks are varied boxes with spine details. Two vertical stiles are thin boxes centered on front edges.",
+  "created": "2026-12-17T11:07:07Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

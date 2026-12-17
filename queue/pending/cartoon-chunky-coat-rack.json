@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-coat-rack",
+  "name": "Cartoon Chunky Coat Rack",
+  "category": "furniture",
+  "style": "cartoon chunky",
+  "description": "Ein massiver Garderobenständer mit dickem Stamm, vier kräftigen Hakenarmen und einer breiten, gewichteten Basis, alles in kräftigen Primärfarben.",
+  "tags": [
+    "furniture",
+    "hallway",
+    "storage",
+    "colorful",
+    "exaggerated"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "wood_primary",
+      "color": "#2e86de",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized painted wood texture, thick brush strokes, solid blue, subtle grain"
+    },
+    {
+      "name": "wood_secondary",
+      "color": "#f9ca24",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized painted wood texture, thick brush strokes, solid yellow"
+    },
+    {
+      "name": "wood_accent",
+      "color": "#eb4d4b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized painted wood texture, thick brush strokes, solid red"
+    }
+  ],
+  "image_prompt": "Cartoon chunky style coat rack, thick blue central pole, yellow conical base, four red curved hook arms (box segments), red spherical knobs on hook ends, wide stance, vibrant colors, isometric view, clean background",
+  "trellis_prompt": "low poly cartoon chunky coat rack thick pole colorful hooks heavy base",
+  "build_notes": "The base is a wide, low cone (or stacked cylinders tapering down). The central pole is a thick cylinder (radius ~0.08m). Four hook arms are long boxes attached at 90-degree intervals near the top, bent upwards at the ends using two rotated boxes per arm (L-shape). Each hook tip ends in a sphere (knob). Two lower rings (torus) act as scarf holders mid-pole. A top cap is a flattened sphere. Color coding: Base yellow, Pole blue, Arms red, Knobs red, Rings blue.",
+  "created": "2026-12-17T11:03:52Z",
+  "attempts": 0
+}

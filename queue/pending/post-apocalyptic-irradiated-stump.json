@@ -1,0 +1,48 @@
+{
+  "id": "post-apocalyptic-irradiated-stump",
+  "name": "Post-Apocalyptic Irradiated Stump",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Ein abgestorbener Baumstumpf mit strahlend grünen Rissen, umwickelt von rostigen Metallbändern und verankert in einem Betonsockel mit Warnschildern.",
+  "tags": [
+    "wasteland",
+    "radiation",
+    "environment",
+    "prop",
+    "hard-surface"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "dead_wood",
+      "color": "#3b2a1f",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable charred dead wood bark texture, deep vertical cracks, blackened edges, top-down"
+    },
+    {
+      "name": "rusty_metal",
+      "color": "#6b3f2a",
+      "roughness": 0.85,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable corroded iron band texture, rust streaks, pitted surface, bolt heads visible"
+    },
+    {
+      "name": "glow_radiation",
+      "color": "#00ff33",
+      "roughness": 0.05,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable glowing radioactive crack texture, vibrant toxic green, subtle pulse animation mask"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic irradiated tree stump, charred dark wood, glowing toxic green cracks, rusted iron bands with bolts, concrete base with yellow black warning stripes, isometric view, harsh daylight, unreal engine 5 render",
+  "trellis_prompt": "low poly post apocalyptic tree stump glowing green cracks rusty bands concret",
+  "build_notes": "The main trunk is a large tapered cylinder with a boolean-subtracted top for a jagged look (approximated by rotated cones). Three rusty bands are thick torus primitives encircling the trunk. Glowing cracks are thin, long boxes scaled flat and wedged into the trunk geometry. The base is a wide, low box (concrete) with a chamfered edge (beveled box). Four warning signs are thin boxes with cylinders as posts attached to the base corners. Root chunks are flattened spheres and boxes protruding from the base bottom.",
+  "created": "2026-12-17T11:03:52Z",
+  "attempts": 0
+}
