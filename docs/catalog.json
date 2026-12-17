@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17T14:29:35Z",
-  "count": 251,
+  "generated": "2026-12-17T14:30:16Z",
+  "count": 252,
   "categories": {
+    "decoration": 24,
     "furniture": 23,
-    "decoration": 23,
     "containers": 23,
     "vehicles": 22,
     "tools": 22,
@@ -186,6 +186,63 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-wall-tactical-display",
+      "name": "Sci-Fi Wall Tactical Display",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein rahmenloses Wand-Display für taktische Kartendaten mit umlaufendem Sensorkranz und Hardlight-Projektoren. Dient als Briefing-Station oder Überwachungsmonitor.",
+      "tags": [
+        "display",
+        "tactical",
+        "hologram",
+        "wall-mounted",
+        "command"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.78,
+        0.134,
+        1.0
+      ],
+      "created": "2026-12-17T14:00:53Z",
+      "method": "trellis",
+      "materials": [
+        "composite_frame",
+        "hardlight_emitter",
+        "sensor_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-wall-tactical-display/model.glb",
+        "preview": "assets/sci-fi-wall-tactical-display/preview.webp",
+        "fbx": "assets/sci-fi-wall-tactical-display/model.fbx",
+        "concept": "assets/sci-fi-wall-tactical-display/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1120620,
+        "model.fbx": 1735548
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein hochformatiges schwarzes Wanddisplay mit cyan Leuchtakzenten, jedoch mit überdimensionalen seitlichen Klammern, fehlenden Eckschrauben und Eckkappen sowie einem nicht vorgesehenen vertikalen Strei",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

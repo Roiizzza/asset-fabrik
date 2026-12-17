@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-wall-tactical-display",
+  "name": "Sci-Fi Wall Tactical Display",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Ein rahmenloses Wand-Display für taktische Kartendaten mit umlaufendem Sensorkranz und Hardlight-Projektoren. Dient als Briefing-Station oder Überwachungsmonitor.",
+  "tags": [
+    "display",
+    "tactical",
+    "hologram",
+    "wall-mounted",
+    "command"
+  ],
+  "size_m": [
+    1.6,
+    0.15,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "composite_frame",
+      "color": "#1a1a1a",
+      "roughness": 0.25,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable carbon fiber composite texture with subtle weave pattern, top-down"
+    },
+    {
+      "name": "hardlight_emitter",
+      "color": "#8fffd4",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bright mint green hardlight emitter texture for sci-fi hologram projector, top-down"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#0a0a0a",
+      "roughness": 0.02,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable ultra-clear optical glass texture with anti-reflective coating, top-down"
+    }
+  ],
+  "created": "2026-12-17T14:00:53Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7442,
+  "dims": [
+    0.78,
+    0.134,
+    1.0
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein hochformatiges schwarzes Wanddisplay mit cyan Leuchtakzenten, jedoch mit überdimensionalen seitlichen Klammern, fehlenden Eckschrauben und Eckkappen sowie einem nicht vorgesehenen vertikalen Strei",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, fast würfelförmiger schwarzer Kasten mit dicken Kanten, der kein flaches Wand-Display ist und keine Leuchtstreifen oder seitlichen Klammern zeigt.",
+      "geometry_problems": [
+        "Gesamtmodell: Reduziere die Tiefe auf ca. 0.15 m und forme das Objekt zu einer flachen Wandtafel im Hochformat (Breite 1.6 m, Höhe 1.0 m) statt des aktuellen klobigen Würfel-Profils.",
+        "Rahmen: Verringere die Rahmenstärke auf einen schmalen Perimeter-Rand mit abgerundeten Ecken, statt des aktuellen massiven Block-Rahmens.",
+        "Leuchtstreifen: Füge einen dünnen, leuchtenden Cyan-Streifen im Innenrand des Rahmens hinzu, parallel zur Glasplatte.",
+        "Seitliche Klammern und Eckkappen: Füge zwei vertikale Rechteckklammern links und rechts mittig sowie kleine abgerundete Eckkappen an den vier äußeren Rahmenecken hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hochformatiges schwarzes Wanddisplay mit cyan Leuchtakzenten, jedoch mit überdimensionalen seitlichen Klammern, fehlenden Eckschrauben und Eckkappen sowie einem nicht vorgesehenen vertikalen Strei",
+      "geometry_problems": [
+        "Seitenklammern: Zu breit und durchgehend um die Ecken geführt; auf zwei schmale vertikale Klammern mittig links und rechts reduzieren (Breite ca. 0.04 m), ohne die Ecken zu berühren.",
+        "Eckschrauben: Fehlen an den vier Ecken der Glasplatte; vier kleine runde Schraubenköpfe hinzufügen (Durchmesser ca. 0.02 m).",
+        "Eckkappen: Fehlen als separate Teile an den vier äußeren Rahmenecken; abgerundete Kappen hinzufügen (Höhe ca. 0.03 m).",
+        "Zentraler Streifen: Ein vertikaler cyan Streifen in der Glasmitte ist nicht in der Referenz enthalten; entfernen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, quadratisches Tablett mit vier Vertiefungen und teal-farbenem Rand statt eines hochformatigen schwarzen Wand-Displays mit cyanem Leuchtstreifen.",
+      "geometry_problems": [
+        "Grundform ändern: Von einer flachen quadratischen Platte mit vier Mulden zu einem hochformatigen Rechteck (Breite:Höhe ca. 1:1.6, ca. 1,6 m breit x 1,0 m hoch).",
+        "Schwarzen Außenrahmen mit abgerundeten Ecken und dünnem cyan leuchtenden Innenrand hinzufügen, der den Perimeter umschließt.",
+        "Große zentrale dunkle Glasplatte einfügen, die den Großteil der Fläche einnimmt, statt der vier aktuellen Mulden.",
+        "Vier Eckschrauben an der Glasplatte und zwei vertikale seitliche Klammern mit je zwei Schrauben links und rechts mittig hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein tiefer, hohler schwarzer Rahmen mit cyan Leuchtstreifen und dunkler Mitte, der eher wie ein Fenster oder Kasten denn wie ein flaches Wand-Display wirkt.",
+      "geometry_problems": [
+        "Rahmen: Tiefe auf ca. 0.15 m reduzieren, um flaches Wandprofil statt tiefem Kasten zu erzeugen.",
+        "Seitenklammern: Zwei vertikale Rechteckklammern links und rechts mittig hinzufügen, jeweils mit zwei Schrauben.",
+        "Eckkappen: Kleine abgerundete Kappen an den vier äußeren Rahmenecken hinzufügen.",
+        "Glasplatte: Bündig in den Rahmen einlassen, nicht als tiefer Hohlraum mit sichtbarem Innenraum."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schwarzes, stark abgerundetes Wanddisplay mit cyan-leuchtender Mitte, das jedoch die seitlichen Klammern, Eckschrauben, Eckkappen und den dünnen Cyan-Innenrand der Referenz vermisst.",
+      "geometry_problems": [
+        "Seitenklammern: Füge zwei vertikale Rechteckklammern links und rechts mittig am Rahmen hinzu, ca. 0.05 m breit und 0.2 m hoch, mit je zwei Schrauben.",
+        "Eckschrauben: Platziere vier runde Schraubenköpfe (Ø ca. 0.03 m) an den Ecken der zentralen Glasplatte.",
+        "Eckkappen: Setze kleine abgerundete Kappen (ca. 0.04 m) an die vier äußeren Rahmenecken.",
+        "Leuchtstreifen: Ersetze die flächige blaue Emission durch einen dünnen Cyan-Leuchtstreifen (ca. 0.02 m breit) im Innenrand des Rahmens, parallel zum Perimeter."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1120620,
+    "model.fbx": 1735548
+  }
+}

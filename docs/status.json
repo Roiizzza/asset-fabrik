@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T14:29:35Z",
-  "pending": 34,
+  "updated": "2026-12-17T14:30:16Z",
+  "pending": 33,
   "failed": 141,
-  "today": 51,
+  "today": 52,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 51,
-    "trixie": 51,
-    "vera": 210,
-    "ida": 34
+    "flo": 52,
+    "trixie": 52,
+    "vera": 215,
+    "ida": 33
   },
   "themes": [
     {
@@ -26,11 +26,11 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 34,
-      "pending": 12
+      "assets": 35,
+      "pending": 11
     }
   ],
-  "total": 251,
+  "total": 252,
   "recent": [
     {
       "id": "medieval-longsword",
@@ -52,6 +52,13 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T14:14:01Z"
+    },
+    {
+      "id": "sci-fi-wall-tactical-display",
+      "name": "Sci-Fi Wall Tactical Display",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T14:00:53Z"
     },
     {
       "id": "sci-fi-maglev-cargo-sled",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T13:26:34Z"
-    },
-    {
-      "id": "medieval-stone-gargoyle",
-      "name": "Medieval Stone Gargoyle",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T13:25:37Z"
     }
   ]
 }

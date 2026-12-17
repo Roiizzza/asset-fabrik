@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T14:29:35Z",
-  "count": 251,
+  "generated": "2026-12-17T14:30:16Z",
+  "count": 252,
   "usable": 27,
-  "triangles": 2205746,
+  "triangles": 2215745,
   "by_pack": {
     "Allrounder": {
       "count": 150,
@@ -36,14 +36,14 @@
       }
     },
     "Sci-Fi": {
-      "count": 34,
+      "count": 35,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
         "vehicles": 5,
         "containers": 3,
+        "decoration": 3,
         "tools": 3,
-        "decoration": 2,
         "props": 2,
         "weapons": 1
       }
@@ -7835,6 +7835,41 @@
       "bytes": {
         "model.glb": 1133332,
         "model.fbx": 1914828
+      }
+    },
+    {
+      "id": "sci-fi-wall-tactical-display",
+      "name": "Sci-Fi Wall Tactical Display",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.78,
+        0.134,
+        1.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T14:00:53Z",
+      "method": "trellis",
+      "tags": [
+        "display",
+        "tactical",
+        "hologram",
+        "wall-mounted",
+        "command"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-wall-tactical-display/model.glb",
+        "preview": "assets/sci-fi-wall-tactical-display/preview.webp",
+        "fbx": "assets/sci-fi-wall-tactical-display/model.fbx",
+        "concept": "assets/sci-fi-wall-tactical-display/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1120620,
+        "model.fbx": 1735548
       }
     },
     {

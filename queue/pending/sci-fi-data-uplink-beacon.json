@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi hard surface portable data beacon with cyan lights and antenna array",
   "build_notes": "Base is a chamfered box with recessed panel lines. Four corner cylinders act as mounting feet. Central column is a tapered cylinder stack housing the processor. Four rectangular boxes form the folding antenna arms hinged near top. Thin torus rings serve as cable guides along the column. Long thin boxes create cooling fin arrays on two sides. Emissive boxes form light strips on the front panel. A flat cone tops the column as the primary directional antenna.",
   "created": "2026-12-17T13:00:02Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
