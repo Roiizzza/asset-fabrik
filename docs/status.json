@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T00:38:23Z",
-  "pending": 35,
+  "updated": "2026-12-17T00:52:07Z",
+  "pending": 31,
   "failed": 112,
-  "today": 10,
+  "today": 14,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 10,
-    "trixie": 10,
-    "vera": 44,
-    "ida": 35
+    "flo": 14,
+    "trixie": 14,
+    "vera": 62,
+    "ida": 31
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 50,
-      "pending": 8
+      "assets": 54,
+      "pending": 4
     },
     {
       "slot": "B",
@@ -30,8 +30,36 @@
       "pending": 8
     }
   ],
-  "total": 210,
+  "total": 214,
   "recent": [
+    {
+      "id": "heavy-trestle-table",
+      "name": "Heavy Trestle Table",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:49:34Z"
+    },
+    {
+      "id": "cooper-s-drawknife",
+      "name": "Cooper's Drawknife",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:44:33Z"
+    },
+    {
+      "id": "firewood-log-rack",
+      "name": "Firewood Log Rack",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:43:57Z"
+    },
+    {
+      "id": "guard-s-halberd",
+      "name": "Guard's Halberd",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T00:40:33Z"
+    },
     {
       "id": "retro-arcade-pixel-donut",
       "name": "Retro Arcade Pixel Donut",
@@ -59,34 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T00:28:32Z"
-    },
-    {
-      "id": "post-apocalyptic-jury-rigged-power-cell",
-      "name": "Post-Apocalyptic Jury-Rigged Power Cell",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:20:13Z"
-    },
-    {
-      "id": "cute-pastel-cloud-car",
-      "name": "Cute Pastel Cloud Car",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:11:40Z"
-    },
-    {
-      "id": "medieval-pottery-jar",
-      "name": "Medieval Pottery Jar",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T00:10:55Z"
-    },
-    {
-      "id": "medieval-ironbound-strongbox",
-      "name": "Medieval Ironbound Strongbox",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:01:41Z"
     }
   ]
 }

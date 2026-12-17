@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T00:38:23Z",
-  "count": 210,
+  "generated": "2026-12-17T00:52:07Z",
+  "count": 214,
   "categories": {
     "containers": 21,
     "decoration": 20,
+    "tools": 19,
+    "props": 19,
     "vehicles": 19,
     "architecture": 19,
-    "props": 18,
-    "tools": 18,
-    "furniture": 17,
+    "furniture": 18,
+    "weapons": 17,
     "food": 16,
-    "weapons": 16,
     "characters-accessories": 16,
     "nature": 16,
     "sci-fi": 14
@@ -20,6 +20,239 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "heavy-trestle-table",
+      "name": "Heavy Trestle Table",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein massiver Bocktisch aus grob gehobelten Bohlen, wie er in Tavernen oder Werkstätten steht. Zwei stabile Bocke aus je vier Beinen, Querriegel und Diagonalstreben tragen eine dicke Tischplatte aus drei nebeneinanderliegenden Dielenbrettern.",
+      "tags": [
+        "trestle",
+        "table",
+        "tavern",
+        "workshop",
+        "oak",
+        "joinery",
+        "heavy"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.209,
+        1.037,
+        0.78
+      ],
+      "created": "2026-12-17T00:49:34Z",
+      "method": "trellis",
+      "materials": [
+        "table_wood",
+        "iron_brackets"
+      ],
+      "files": {
+        "glb": "assets/heavy-trestle-table/model.glb",
+        "preview": "assets/heavy-trestle-table/preview.webp",
+        "fbx": "assets/heavy-trestle-table/model.fbx",
+        "concept": "assets/heavy-trestle-table/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1106256,
+        "model.fbx": 1759772
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher Holztisch mit gespreizten Beinen, aber ohne die charakteristischen Eisenbeschläge und Nieten und mit zu dicker Tischplatte.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cooper-s-drawknife",
+      "name": "Cooper's Drawknife",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein klassisches Ziehmesser mit breiter, leicht gekrümmter Klinge und zwei gewinkelten Holzgriffen, genutzt von Böttchern und Zimmerleuten zum Entrinden und Formen von Holz. Die Klinge zeigt feine Hammerschlagspuren und eine angedeutete Schärfe.",
+      "tags": [
+        "drawknife",
+        "cooper",
+        "carpentry",
+        "hand-tool",
+        "iron",
+        "wood"
+      ],
+      "tris": 1472,
+      "dims": [
+        0.771,
+        0.062,
+        0.08
+      ],
+      "created": "2026-12-17T00:44:33Z",
+      "method": "trellis",
+      "materials": [
+        "blade_steel",
+        "handle_wood",
+        "ferrule_iron"
+      ],
+      "files": {
+        "glb": "assets/cooper-s-drawknife/model.glb",
+        "preview": "assets/cooper-s-drawknife/preview.webp",
+        "fbx": "assets/cooper-s-drawknife/model.fbx",
+        "concept": "assets/cooper-s-drawknife/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 228848,
+        "model.fbx": 926860
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Ziehmesser mit zu dünner Klinge, zu kurzem Griff und fehlenden Oberflächendetails.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "firewood-log-rack",
+      "name": "Firewood Log Rack",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein robustes, offenes Gestell aus schwerem Eichenholz und Schmiedeeisen zum Stapeln von Brennholz neben dem Herd. Vier massive Beine tragen zwei seitliche Rahmenelemente mit eingehängten Querstreben, verziert mit einfachen Schmiedenägeln.",
+      "tags": [
+        "firewood",
+        "rack",
+        "storage",
+        "hearth",
+        "oak",
+        "ironwork"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.098,
+        1.101,
+        1.05
+      ],
+      "created": "2026-12-17T00:43:57Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/firewood-log-rack/model.glb",
+        "preview": "assets/firewood-log-rack/preview.webp",
+        "fbx": "assets/firewood-log-rack/model.fbx",
+        "concept": "assets/firewood-log-rack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1119180,
+        "model.fbx": 1863980
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein leerer hölzerner Rahmen ohne eiserne Beschläge und ohne gestapelte Holzscheite, der eher einem einfachen Holzkäfig als einem Feuerholzregal ähnelt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "guard-s-halberd",
+      "name": "Guard's Halberd",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine repräsentative Hellebarde der Stadtwache mit langem Eschenschaft, breiter Axtklinge, spitzem Dorn und hakigem Rückenbart. Der Schaft wird von zwei metallenen Langetten verstärkt und endet in einem eisenbeschlagenen Fuß.",
+      "tags": [
+        "halberd",
+        "polearm",
+        "guard",
+        "axe",
+        "spike",
+        "hook",
+        "ash",
+        "steel"
+      ],
+      "tris": 1936,
+      "dims": [
+        0.844,
+        0.222,
+        2.3
+      ],
+      "created": "2026-12-17T00:40:33Z",
+      "method": "trellis",
+      "materials": [
+        "head_steel",
+        "shaft_wood",
+        "langets_iron"
+      ],
+      "files": {
+        "glb": "assets/guard-s-halberd/model.glb",
+        "preview": "assets/guard-s-halberd/preview.webp",
+        "fbx": "assets/guard-s-halberd/model.fbx",
+        "concept": "assets/guard-s-halberd/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 276588,
+        "model.fbx": 1069948
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob erkennbare Hellebarde, die jedoch den zentralen Dorn, das mittlere Eisenband, Nieten und Holzmaserung vermisst und stilistisch nicht hand-painted wirkt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 3
+        },
+        "draft": false
+      }
+    },
     {
       "id": "retro-arcade-pixel-donut",
       "name": "Retro Arcade Pixel Donut",
@@ -1098,6 +1331,62 @@
       }
     },
     {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -1149,62 +1438,6 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
           "details": 4
         },
         "draft": true

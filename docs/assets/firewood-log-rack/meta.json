@@ -1,0 +1,190 @@
+{
+  "id": "firewood-log-rack",
+  "name": "Firewood Log Rack",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein robustes, offenes Gestell aus schwerem Eichenholz und Schmiedeeisen zum Stapeln von Brennholz neben dem Herd. Vier massive Beine tragen zwei seitliche Rahmenelemente mit eingehängten Querstreben, verziert mit einfachen Schmiedenägeln.",
+  "tags": [
+    "firewood",
+    "rack",
+    "storage",
+    "hearth",
+    "oak",
+    "ironwork"
+  ],
+  "size_m": [
+    1.1,
+    0.55,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8D5A2C",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse oak wood texture, visible pores and knots, weathered grey-brown patina, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3E4246",
+      "roughness": 0.6,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-forged iron texture, hammer facets, dark oxide scale, subtle rust in crevices, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:43:57Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13486,
+  "dims": [
+    1.098,
+    1.101,
+    1.05
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein leerer hölzerner Rahmen ohne eiserne Beschläge und ohne gestapelte Holzscheite, der eher einem einfachen Holzkäfig als einem Feuerholzregal ähnelt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Holzrahmen mit vereinfachten Holzscheiten, dem die charakteristischen eisernen Eckbeschläge, überstehenden Eckpfosten und der Zapfen fehlen.",
+      "geometry_problems": [
+        "Eckpfosten: Verlängere die vier senkrechten Eckpfosten so dass sie ca. 0.08 m über die Oberkante des Rahmens ragen, wie in der Referenz.",
+        "Eckbeschläge: Füge an allen vier Holzverbindungen oben und unten gebogene wrought_iron Eckbeschläge mit Nieten hinzu, passend zur Referenz.",
+        "Zapfen: Füge am vorderen rechten oberen Querbalken einen waagerechten Zylinder-Zapfen hinzu, ca. 0.15 m lang und 0.04 m Durchmesser.",
+        "Holzscheite: Ersetze die stilisierten Holzklumpen innen durch echte Zylinder mit sichtbaren Querschnitten, gestapelt wie in der Referenz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein gewölbtes, fassartiges Holzkonstrukt mit vertikalen Latten und eisernen Bändern, kein offenes Feuerholzregal.",
+      "geometry_problems": [
+        "Ersetze die gesamte gewölbte Lattenkonstruktion durch einen offenen kubusartigen Rahmen mit 4 senkrechten Eckpfosten und oberen sowie unteren Querbalken (ca. 1.1 m breit, 0.55 m tief, 1.05 m hoch).",
+        "Fuege gestapelte Holzscheite als Zylinder im Innenraum des Rahmens hinzu.",
+        "Fuege eiserne Eckbeschlaege als gebogene Streben an den Holzverbindungen oben und unten hinzu.",
+        "Entferne die vertikalen Holzlatten und den Bogen, die nicht zur Referenz gehoeren."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hölzerner Sitz mit runden Stäben statt eines offenen Feuerholzregals mit Eckpfosten und gestapelten Scheiten.",
+      "geometry_problems": [
+        "Eckpfosten: Ersetze die aktuellen Stützen durch vier senkrechte rechteckige Eckpfosten (ca. 0.15 x 0.15 m Querschnitt, 1.05 m hoch) an den vier Ecken des 1.1 x 0.55 m Grundrisses.",
+        "Querbalken: Füge obere und untere rechteckige Querbalken hinzu, die die Eckpfosten verbinden (Breite 1.1 m, Tiefe 0.55 m, Querschnitt ca. 0.1 x 0.1 m).",
+        "Ablagebalken: Füge zwei mittlere waagerechte rechteckige Ablagebalken im Innenraum hinzu (Länge ca. 0.9 m, Querschnitt ca. 0.1 x 0.1 m).",
+        "Holzscheite: Füge gestapelte Holzscheite als Zylinder (Durchmesser ca. 0.15-0.25 m) im Innenraum des Rahmens hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein leerer hölzerner Rahmen ohne eiserne Beschläge und ohne gestapelte Holzscheite, der eher einem einfachen Holzkäfig als einem Feuerholzregal ähnelt.",
+      "geometry_problems": [
+        "An allen vier Ecken oben und unten gebogene eiserne Eckbeschläge hinzufügen, ca. 0.15 m hoch, dunkelgrau, mit Nieten an den Holzverbindungen.",
+        "Im Innenraum mehrere Holzscheite als Zylinder stapeln, Durchmesser ca. 0.15-0.2 m, sichtbare Querschnitte, mittig platziert.",
+        "Am vorderen rechten oberen Balken einen waagerechten Zapfen (Zylinder) hinzufügen, Länge ca. 0.1 m, Durchmesser ca. 0.05 m.",
+        "Die runden inneren Querstreben durch zwei rechteckige Ablagebalken ersetzen, waagerecht innen, ca. 0.05 m dick, aus Eichenholz."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein runder Holzkorb mit Stabfüllung statt des eckigen, massiven Eichenholzrahmens mit Eisenbeschlägen.",
+      "geometry_problems": [
+        "Eckpfosten: Von runden Zylindern zu massiven rechteckigen Prismen an den 4 Ecken ändern, leicht über die Oberkante ragend.",
+        "Querbalken: Von runden Stäben zu rechteckigen Prismen für obere, untere und mittlere Ablagebalken ändern.",
+        "Eiserne Eckbeschläge: Gebogene dunkle Metallstreben an allen 4 Holzverbindungen oben und unten hinzufügen.",
+        "Zapfen: Waagerechten Zylinder-Zapfen am vorderen rechten oberen Balken hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1119180,
+    "model.fbx": 1863980
+  }
+}

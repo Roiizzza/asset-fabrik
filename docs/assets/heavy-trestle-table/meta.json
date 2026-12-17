@@ -1,0 +1,191 @@
+{
+  "id": "heavy-trestle-table",
+  "name": "Heavy Trestle Table",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein massiver Bocktisch aus grob gehobelten Bohlen, wie er in Tavernen oder Werkstätten steht. Zwei stabile Bocke aus je vier Beinen, Querriegel und Diagonalstreben tragen eine dicke Tischplatte aus drei nebeneinanderliegenden Dielenbrettern.",
+  "tags": [
+    "trestle",
+    "table",
+    "tavern",
+    "workshop",
+    "oak",
+    "joinery",
+    "heavy"
+  ],
+  "size_m": [
+    2.0,
+    0.85,
+    0.78
+  ],
+  "materials": [
+    {
+      "name": "table_wood",
+      "color": "#A0522D",
+      "roughness": 0.82,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough sawn pine oak mix texture, tool marks, stains, wax buildup, top-down"
+    },
+    {
+      "name": "iron_brackets",
+      "color": "#505050",
+      "roughness": 0.65,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable rustic iron bracket texture, forged holes, blackened steel, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:49:34Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8767,
+  "dims": [
+    1.209,
+    1.037,
+    0.78
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher Holztisch mit gespreizten Beinen, aber ohne die charakteristischen Eisenbeschläge und Nieten und mit zu dicker Tischplatte.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schmaler Lattenrost-Tisch mit vier geraden Beinen und ohne Beschläge, der nicht wie ein massiver mittelalterlicher Bocktisch wirkt.",
+      "geometry_problems": [
+        "Tischplatte: Ersetze die vielen schmalen Latten mit Zwischenräumen durch drei dicke, bündige Dielenbretter (je ca. 0,2 m breit, 0,05 m dick) ohne Lücken, grob gehobelt.",
+        "Beine: Ersetze die vier geraden Beine durch zwei stabile Bocke mit je vier nach außen gespreizten Beinen (Spreizung ca. 15 Grad, Fußbreite ca. 0,4 m pro Bock).",
+        "Querstreben: Füge untere Querriegel und Diagonalstreben zwischen den Beinen jedes Bockes hinzu (ca. 0,08 m dick), sichtbar von vorne und Seite.",
+        "Eisenbeschläge: Füge flache Metallplatten (ca. 0,15 x 0,1 m) mit runden Nieten (Ø ca. 0,02 m) an allen Gelenken von Platte zu Beinen und Beinen zu Streben hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein niedriger Tisch mit Lattenrost-Platte und fehlenden Eisenbeschlägen, der nur grob an einen massiven mittelalterlichen Bocktisch erinnert.",
+      "geometry_problems": [
+        "Tischplatte: Ersetze das offene Latten-Gitter durch drei massive, bündige Dielenbretter ohne Zwischenraeume, ca. 0.05 m dick.",
+        "Beine: Neige die vier Standbeine staerker nach außen (Trestle-Bau) und verbinde sie oben massiv mit der Tischplatte.",
+        "Eisenbeschläge: Fuege an allen vier Bein-Platten-Verbindungen und an den Querstreben-Gelenken flache Metallplatten mit runden Nieten hinzu.",
+        "Querstreben: Passe die unteren Querstreben an die gespreizte Beinstellung an, sodass sie vorne und seitlich die Beine stabil verbinden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein niedriger Holztisch mit vier Beinen und geschwungenen Streben, der die massiven Bohlen, die gespreizten Beine und die Eisenbeschläge der Referenz nicht aufweist.",
+      "geometry_problems": [
+        "Tischplatte: Teile die glatte Platte in drei nebeneinanderliegende Dielenbretter auf, füge sichtbare Fugen und unregelmäßige, abgeplatzte Kanten hinzu und reduziere die Stärke auf ca. 0.04 m.",
+        "Beine: Neige die vier Eckenbeine stärker nach außen (Trestle-Bau), sodass sie im unteren Bereich weiter auseinanderstehen als oben.",
+        "Querstreben: Ersetze die geschwungenen dekorativen Streben durch gerade Holzleisten (Boxen), die die Beine im unteren Bereich vorne und seitlich verbinden.",
+        "Eisenbeschläge: Füge flache Metallplatten an den Gelenken Platte/Bein und Bein/Querstrebe hinzu und befestige sie mit runden Nieten (Kugeln)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein gewöhnlicher Holztisch mit vier senkrechten Beinen und dünner Platte, ohne die charakteristischen gespreizten Trestle-Bocke, massiven Eisenbeschläge und Nieten der Referenz.",
+      "geometry_problems": [
+        "Beine: Die vier Beine stehen senkrecht und parallel statt als zwei nach außen gespreizte Trestle-Bocke; Beine an den Ecken um ca. 15 Grad nach außen geneigt ausrichten und als Paare verbinden.",
+        "Eisenbeschläge: Fehlende massive Metallplatten an den Gelenken Platte/Bein und Bein/Querstrebe mit Nieten; flache Eisenplatten (ca. 0.15 x 0.15 x 0.02 m) an den vier oberen und unteren Gelenken hinzufügen.",
+        "Querstreben: Fehlende Diagonalstreben und massiver Querriegel zwischen den Beinen der Bocke; Holzleisten (ca. 0.08 x 0.08 m) als Quer- und Diagonalstreben im unteren Bereich hinzufügen.",
+        "Tischplatte: Zu dünn und ohne sichtbare Bohlenfugen; Platte auf ca. 0.08 m Dicke verdicken und als drei nebeneinanderliegende Dielenbretter mit Fugen ausbilden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Holztisch mit gespreizten Beinen, aber ohne die charakteristischen Eisenbeschläge und Nieten und mit zu dicker Tischplatte.",
+      "geometry_problems": [
+        "Eisenbeschläge: Füge flache Metallplatten an den Gelenken zwischen Tischplatte und Beinen sowie zwischen Beinen und Querstreben hinzu, ca. 0,15 m hoch und 0,08 m breit, mit sichtbaren Nieten.",
+        "Querstreben: Ersetze die volle untere Latten-Ablage durch schmale Holzleisten zwischen den Beinen, wie in der Referenz, ohne vollständige Ablageplatte.",
+        "Tischplatte: Reduziere die Anzahl der Bohlen auf drei breite Dielenbretter und verringere die Plattenstärke auf ca. 0,04 m, um das dünne Verhältnis zur Beinhöhe zu erreichen.",
+        "Beine: Verringere die Breite der Beine an der Oberseite auf ca. 0,12 m und sorge für eine klarere nach außen gespreizte Form, aktuell zu klobig."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1106256,
+    "model.fbx": 1759772
+  }
+}

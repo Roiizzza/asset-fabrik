@@ -1,0 +1,174 @@
+{
+  "id": "cooper-s-drawknife",
+  "name": "Cooper's Drawknife",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassisches Ziehmesser mit breiter, leicht gekrümmter Klinge und zwei gewinkelten Holzgriffen, genutzt von Böttchern und Zimmerleuten zum Entrinden und Formen von Holz. Die Klinge zeigt feine Hammerschlagspuren und eine angedeutete Schärfe.",
+  "tags": [
+    "drawknife",
+    "cooper",
+    "carpentry",
+    "hand-tool",
+    "iron",
+    "wood"
+  ],
+  "size_m": [
+    0.55,
+    0.12,
+    0.08
+  ],
+  "materials": [
+    {
+      "name": "blade_steel",
+      "color": "#7A6E60",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable forged steel texture, subtle hammer marks, dark iron patina, top-down"
+    },
+    {
+      "name": "handle_wood",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn hardwood texture, distinct grain, darkened by oil and use, top-down"
+    },
+    {
+      "name": "ferrule_iron",
+      "color": "#707070",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron texture, rough surface, rust speckles, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:44:33Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1472,
+  "verts": 1002,
+  "dims": [
+    0.771,
+    0.062,
+    0.08
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Ziehmesser mit zu dünner Klinge, zu kurzem Griff und fehlenden Oberflächendetails.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein langer, gerader Holzstab mit einem Klotz am Ende, der keinerlei Ähnlichkeit mit einem Ziehmesser aufweist.",
+      "geometry_problems": [
+        "Klinge fehlt komplett: als langes, flaches Keil-Prisma unten links hinzufügen, das zur Spitze spitz zuläuft und ca. 1,4x so lang ist wie der Griff.",
+        "Griff falsch ausgeführt: einzelner langer Stab statt zwei gewinkelter Holzgriffe mit konischer Form und gerundetem Kopfende oben rechts.",
+        "Mittelkragen fehlt: breiter, zweiringiger Zylinder zwischen Griff und Klinge einfügen.",
+        "Endkappe oben fehlt: flacher Zylinder/Ring über dem Griffende oben rechts anbringen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Ziehmesser mit zu dünner Klinge, zu kurzem Griff und fehlenden Oberflächendetails.",
+      "geometry_problems": [
+        "Klinge: Breite und Dicke erhöhen, als flaches Keil-Prisma mit zentraler Längsnut ausformen, Spitze stärker verjüngen (Zielbreite ca. 0.08 m).",
+        "Griff: Länge erhöhen und leicht konisch ausformen mit gerundetem Kopfende, aktuell zu kurz und zylindrisch.",
+        "Mittelkragen: Als breiter, zweiringiger Zylinder zwischen Griff und Klinge ausarbeiten, nicht als einfacher Ring.",
+        "Endkappe: Als flacher Zylinder/Ring über dem Griffende oben rechts deutlicher herausarbeiten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Ziehmesser mit viel zu schmaler, nadelartiger Klinge und fehlendem Mittelkragen, Details und Texturen sind kaum vorhanden.",
+      "geometry_problems": [
+        "Klinge (blade_steel): Verbreitern von einer nadelartigen Form zu einem breiten Keil-Prisma, Breite ca. 0.08 m im Mittelteil, leichte Krümmung und zentrale Längsnut hinzufügen.",
+        "Mittelkragen (ferrule_iron): Fehlenden breiten Zylinder zwischen Griff und Klinge einfügen, Breite ca. 0.04 m, zweiringig, passend zur Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein langes, dünnes Stäbchen mit mittig angebrachtem Holzgriff und einseitiger Nadelspitze, das kein Ziehmesser darstellt.",
+      "geometry_problems": [
+        "Klinge: Verbreitere die Klinge von nadeldünn auf ca. 0.08 m Breite und forme sie als flaches Keil-Prisma mit zentraler Längsnur statt als einseitige Spitze.",
+        "Griff: Verschiebe den Holzgriff von der Mitte nach oben rechts und forme ihn als konischen Zylinder mit gerundetem Kopfende statt als mittlere Stange.",
+        "Mittelkragen: Forme den Metallkragen zwischen Griff und Klinge als breiten zweiringigen Zylinder statt als schmale Ringe.",
+        "Gesamtausrichtung: Richte das Objekt diagonal aus (oben rechts nach unten links) statt horizontal."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 228848,
+    "model.fbx": 926860
+  }
+}

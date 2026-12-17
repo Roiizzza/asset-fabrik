@@ -37,7 +37,7 @@
   "trellis_prompt": "hand-painted medieval stone staircase with iron railing",
   "build_notes": "The staircase is built from a series of box primitives for each step, tapered slightly upward. A long vertical box forms the central stringer, with smaller boxes attached as risers. Cylinder primitives create the iron balusters spaced evenly along the sides. A thin torus forms the handrail running along the top of the balusters. All parts are scaled to match a 2.5 m wide, 3 m deep, 4 m high stairwell.",
   "created": "2026-12-16T22:54:26Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "medieval",
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

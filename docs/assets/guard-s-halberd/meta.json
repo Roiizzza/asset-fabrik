@@ -1,0 +1,175 @@
+{
+  "id": "guard-s-halberd",
+  "name": "Guard's Halberd",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine repräsentative Hellebarde der Stadtwache mit langem Eschenschaft, breiter Axtklinge, spitzem Dorn und hakigem Rückenbart. Der Schaft wird von zwei metallenen Langetten verstärkt und endet in einem eisenbeschlagenen Fuß.",
+  "tags": [
+    "halberd",
+    "polearm",
+    "guard",
+    "axe",
+    "spike",
+    "hook",
+    "ash",
+    "steel"
+  ],
+  "size_m": [
+    0.35,
+    0.06,
+    2.3
+  ],
+  "materials": [
+    {
+      "name": "head_steel",
+      "color": "#4a4a4a",
+      "roughness": 0.35,
+      "metallic": 0.98,
+      "texture_prompt": "seamless tileable polished weapon steel texture, subtle grind marks, cold bluish tint, clean edges, top-down"
+    },
+    {
+      "name": "shaft_wood",
+      "color": "#5d4037",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable straight-grained ash wood texture, smooth polished finish, warm honey tone, top-down"
+    },
+    {
+      "name": "langets_iron",
+      "color": "#3d3d3d",
+      "roughness": 0.55,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable blackened mild steel texture, rivet holes, matte finish, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:40:33Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1936,
+  "verts": 1488,
+  "dims": [
+    0.844,
+    0.222,
+    2.3
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob erkennbare Hellebarde, die jedoch den zentralen Dorn, das mittlere Eisenband, Nieten und Holzmaserung vermisst und stilistisch nicht hand-painted wirkt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Hellebarde mit erkennbarem Kopf, aber der Schaft trägt unpassende gedrechselte Ornamente und zu viele Eisenbänder, wodurch die Silhouette gestört ist.",
+      "geometry_problems": [
+        "shaft_wood: Entferne alle gedrechselten Ringe und Knollen am Schaft; forme ihn zu einem glatten, zylindrischen Stab mit leichter Verjüngung nach oben (Länge ca. 2.0 m, Durchmesser ca. 0.06 m).",
+        "langets_iron: Reduziere auf genau drei schmale, gerade Eisenbänder (oben unter Kopf, Mitte, unten am Fuß); entferne zusätzliche Bänder und Verzierungen.",
+        "shaft_wood: Füge am unteren Ende eine leicht verbreiterte Eisenkappe hinzu, die ca. 0.08 m übersteht.",
+        "head_steel: Passe die Axtklinge an, sodass der Rückenbart deutlicher hakig nach unten gebogen ist und der zentrale Dorn spitzer nach oben links zeigt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine kurzschaftige Streitaxt mit übergroßem Kopf statt einer langen Hellebarde mit Dorn und Haken.",
+      "geometry_problems": [
+        "shaft_wood: Der Schaft ist viel zu kurz und zu dick und fehlt die untere Endkappe; auf ca. 2,0 m Länge verlängern, leicht nach oben verjüngen und eine verbreiterte eisenbeschlagene Fußkappe am unteren Ende hinzufügen.",
+        "head_steel: Der Kopf fehlt den langen zentralen Dorn (nach oben-links) und den gebogenen Haken/Rückenbart (nach rechts); stattdessen nur eine breite Platte; Kopfform an Referenz anpassen und auf ca. 20% der Gesamthöhe reduzieren.",
+        "langets_iron: Drei Eisenbänder (oben, Mitte, unten) mit Nieten fehlen komplett am Schaft; Bänder in passender Position hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine stark vereinfachte Stangenwaffe mit übergroßem, klobigem Kopf ohne Hellebarden-Haken, die nur grob an eine Hellebarde erinnert.",
+      "geometry_problems": [
+        "head_steel: Der Kopf fehlt die gebogene Axtklinge, der hakige Rückenbart und der lange zentrale Dorn; den Kopf neu formen mit breiter Klinge nach rechts (ca. 0.35m), Haken nach hinten und spitzem Dorn nach oben-links (ca. 0.3m Länge).",
+        "langets_iron: Das untere Eisenband mit Nieten und Endkappe fehlt am Schaftfuß; ein drittes Band ca. 0.1m über dem unteren Ende hinzufügen.",
+        "shaft_wood: Der Schaft ist zu kurz und zu dick im Verhältnis zum Kopf; auf ca. 1.8m Länge und 0.04m Durchmesser strecken und leicht nach oben verjüngen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare Hellebarde, die jedoch den zentralen Dorn, das mittlere Eisenband, Nieten und Holzmaserung vermisst und stilistisch nicht hand-painted wirkt.",
+      "geometry_problems": [
+        "head_steel: Zentraler Dorn fehlt oder ist zu kurz (Referenz: ca. 0.15 m nach oben-links); Axtklinge muss stärker nach rechts gebogen und der Rückenbart ausgeprägter werden.",
+        "langets_iron: Mittleres Eisenband fehlt am Schaft oder ist nicht sichtbar; muss in Schaftmitte (ca. 1.15 m Höhe) als Band mit Nieten angebracht werden.",
+        "shaft_wood: Untere Endkappe ist zu schmal (Referenz: leicht verbreitert); muss am Schaftende verbreitert werden (ca. 0.04 m Durchmesser)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 276588,
+    "model.fbx": 1069948
+  }
+}
