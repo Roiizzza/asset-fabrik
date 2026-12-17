@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-17T14:34:59Z",
-  "count": 252,
+  "generated": "2026-12-17T14:42:40Z",
+  "count": 253,
   "usable": 27,
-  "triangles": 2215745,
+  "triangles": 2219333,
   "by_pack": {
     "Allrounder": {
-      "count": 150,
+      "count": 151,
       "categories": {
         "characters-accessories": 20,
-        "food": 18,
+        "food": 19,
         "nature": 16,
         "vehicles": 16,
         "furniture": 13,
@@ -2031,6 +2031,41 @@
       "bytes": {
         "model.glb": 1074728,
         "model.fbx": 1608972
+      }
+    },
+    {
+      "id": "low-poly-stylized-watermelon-slice",
+      "name": "Low-Poly Stylized Watermelon Slice",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "low-poly stylized",
+      "tris": 3588,
+      "dims": [
+        0.29,
+        0.131,
+        0.15
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T14:25:08Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "fruit",
+        "low-poly",
+        "stylized",
+        "summer"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-watermelon-slice/model.glb",
+        "preview": "assets/low-poly-stylized-watermelon-slice/preview.webp",
+        "fbx": "assets/low-poly-stylized-watermelon-slice/model.fbx",
+        "concept": "assets/low-poly-stylized-watermelon-slice/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 420544,
+        "model.fbx": 1381484
       }
     },
     {

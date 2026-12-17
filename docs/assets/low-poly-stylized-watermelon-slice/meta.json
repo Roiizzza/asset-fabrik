@@ -1,0 +1,190 @@
+{
+  "id": "low-poly-stylized-watermelon-slice",
+  "name": "Low-Poly Stylized Watermelon Slice",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Wassermelonenkeil mit klarer geometrischer Form, grüner Schale, rotem Fruchtfleisch und schwarzen Kernen als Zylinder.",
+  "tags": [
+    "food",
+    "fruit",
+    "low-poly",
+    "stylized",
+    "summer"
+  ],
+  "size_m": [
+    0.3,
+    0.2,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "rind",
+      "color": "#2E7D32",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable watermelon rind texture, dark green stripes on light green, top-down view"
+    },
+    {
+      "name": "flesh",
+      "color": "#E53935",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable watermelon flesh texture, pink red with subtle grain, top-down view"
+    },
+    {
+      "name": "seeds",
+      "color": "#000000",
+      "roughness": 0.5,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-17T14:25:08Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 3588,
+  "verts": 2124,
+  "dims": [
+    0.29,
+    0.131,
+    0.15
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob erkennbare Low-Poly-Wassermelonenscheibe mit falschen Farben (rosa Fruchtfleisch, braune Kerne, mittlere Schale) und zu spitzem, flachem Querschnitt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zu dicker, blockiger Wassermelonenkeil mit einem einzigen übergroßen zentralen schwarzen Kern statt mehrerer kleiner Kerne und zu hellem rosa Fruchtfleisch.",
+      "geometry_problems": [
+        "Kerne: Den einzelnen großen zentralen schwarzen Kern durch mehrere kleine schwarze ovale Kerne ersetzen, unregelmäßig auf dem Fruchtfleisch verteilt, wie in der Referenz.",
+        "Fruchtfleisch: Das Fruchtfleisch flacher und keilförmiger gestalten, mit einer flachen Schnittfläche vorne und Breite:Höhe ca. 2:1, statt des aktuellen blockigen Klotzes.",
+        "Schale: Die grüne Schale auf ein dünnes Außenband reduzieren, das das Fruchtfleisch gleichmäßig umschließt, statt des aktuellen zu dicken Blocks.",
+        "Zwischenhaut: Den hellgrünen Streifen zwischen Fruchtfleisch und Schale auf einen dünnen, gleichmäßigen Streifen reduzieren."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine stilisierte Wassermelonenscheibe, die jedoch zu hoch und spitz ist und eine konkave statt flache Vorderseite aufweist.",
+      "geometry_problems": [
+        "Fruchtfleisch: Die vordere Schnittfläche ist konkav vertieft statt flach; Geometrie an der Vorderseite um ca. 0.02 m nach vorne ausrichten und flach gestalten.",
+        "Gesamtobjekt: Zu hoch und spitz statt breit-flacher Keil; Höhe um ca. 0.05 m reduzieren und Breite um ca. 0.05 m erhöhen für Verhältnis 2:1.",
+        "Schale: Untere Kante ist spitz V-förmig statt abgerundet und flach; untere Schalenkante mit Radius ca. 0.03 m abrunden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine halbkugelförmige grüne Schale mit rotem Innenleben und Samen-Textur, keine keilförmige Wassermelonenscheibe.",
+      "geometry_problems": [
+        "Grundform: Modell ist eine Halbkugel/Schüssel statt keilförmiges Segment; in ein Dreiecks-Keil mit flacher Schnittfläche vorne und leichter Abwärtsbiegung umbauen (Breite:Höhe ca. 2:1).",
+        "Kerne: Schwarze Zylinder als Einschnitte auf dem Fruchtfleisch hinzufügen, unregelmäßig verteilt.",
+        "Zwischenhaut: Dünnen hellgrünen Streifen zwischen Fruchtfleisch und Schale als eigenes Band modellieren.",
+        "Fruchtfleisch: Als großes flaches Polygon zentral vorne ausbilden, nicht als runde Innenfläche einer Schale."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein flacher Wassermelonenscheiben-Keil mit rotem Fruchtfleisch, grünem Rand und fehlenden schwarzen Kernen.",
+      "geometry_problems": [
+        "Füge schwarze, ovale Kerne als separate Zylinder auf dem Fruchtfleisch hinzu, unregelmäßig verteilt, ca. 0.02 m groß.",
+        "Verstärke die keilförmige Extrusion des Fruchtfleischs in Tiefenrichtung auf ca. 0.15 m gemäß Zielgröße."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob erkennbare Low-Poly-Wassermelonenscheibe mit falschen Farben (rosa Fruchtfleisch, braune Kerne, mittlere Schale) und zu spitzem, flachem Querschnitt.",
+      "geometry_problems": [
+        "Die Wassermelonenscheibe ist im Seitenprofil zu spitz und zu flach; die Außenschale soll eine sanftere, nach unten gebogene Kurve mit ca. 0.15 m Gesamthöhe statt des aktuellen spitzen Profils erhalten.",
+        "Die Kerne sind als flache Punkte auf dem Fruchtfleisch ausgeführt; sie sollen als schwarze Zylinder oder tiefe Einschnitte mit ca. 0.01 m Durchmesser modelliert werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 420544,
+    "model.fbx": 1381484
+  }
+}

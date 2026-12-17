@@ -44,6 +44,6 @@
   "trellis_prompt": "low poly cartoon chunky coat rack thick pole colorful hooks heavy base",
   "build_notes": "The base is a wide, low cone (or stacked cylinders tapering down). The central pole is a thick cylinder (radius ~0.08m). Four hook arms are long boxes attached at 90-degree intervals near the top, bent upwards at the ends using two rotated boxes per arm (L-shape). Each hook tip ends in a sphere (knob). Two lower rings (torus) act as scarf holders mid-pole. A top cap is a flattened sphere. Color coding: Base yellow, Pole blue, Arms red, Knobs red, Rings blue.",
   "created": "2026-12-17T11:03:52Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

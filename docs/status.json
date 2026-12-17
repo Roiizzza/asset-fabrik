@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T14:34:59Z",
-  "pending": 33,
-  "failed": 141,
-  "today": 52,
+  "updated": "2026-12-17T14:42:40Z",
+  "pending": 31,
+  "failed": 142,
+  "today": 53,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 52,
-    "trixie": 52,
-    "vera": 215,
-    "ida": 33
+    "flo": 53,
+    "trixie": 53,
+    "vera": 220,
+    "ida": 31
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 11
     }
   ],
-  "total": 252,
+  "total": 253,
   "recent": [
+    {
+      "id": "low-poly-stylized-watermelon-slice",
+      "name": "Low-Poly Stylized Watermelon Slice",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T14:25:08Z"
+    },
     {
       "id": "medieval-longsword",
       "name": "Medieval Longsword",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T13:26:59Z"
-    },
-    {
-      "id": "cartoon-chunky-cordless-drill",
-      "name": "Cartoon Chunky Cordless Drill",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T13:26:34Z"
     }
   ]
 }

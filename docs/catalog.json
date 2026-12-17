@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T14:34:59Z",
-  "count": 252,
+  "generated": "2026-12-17T14:42:40Z",
+  "count": 253,
   "categories": {
     "decoration": 24,
     "furniture": 23,
@@ -11,15 +11,72 @@
     "props": 21,
     "weapons": 20,
     "characters-accessories": 20,
+    "food": 19,
     "sci-fi": 19,
-    "nature": 19,
-    "food": 18
+    "nature": 19
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-watermelon-slice",
+      "name": "Low-Poly Stylized Watermelon Slice",
+      "category": "food",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wassermelonenkeil mit klarer geometrischer Form, grüner Schale, rotem Fruchtfleisch und schwarzen Kernen als Zylinder.",
+      "tags": [
+        "food",
+        "fruit",
+        "low-poly",
+        "stylized",
+        "summer"
+      ],
+      "tris": 3588,
+      "dims": [
+        0.29,
+        0.131,
+        0.15
+      ],
+      "created": "2026-12-17T14:25:08Z",
+      "method": "trellis",
+      "materials": [
+        "rind",
+        "flesh",
+        "seeds"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-watermelon-slice/model.glb",
+        "preview": "assets/low-poly-stylized-watermelon-slice/preview.webp",
+        "fbx": "assets/low-poly-stylized-watermelon-slice/model.fbx",
+        "concept": "assets/low-poly-stylized-watermelon-slice/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 420544,
+        "model.fbx": 1381484
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob erkennbare Low-Poly-Wassermelonenscheibe mit falschen Farben (rosa Fruchtfleisch, braune Kerne, mittlere Schale) und zu spitzem, flachem Querschnitt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-longsword",
       "name": "Medieval Longsword",
@@ -3462,6 +3519,62 @@
       }
     },
     {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -3513,62 +3626,6 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
           "details": 4
         },
         "draft": true
