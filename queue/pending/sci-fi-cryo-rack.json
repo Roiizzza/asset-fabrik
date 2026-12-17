@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-cryo-rack",
+  "name": "Sci-Fi Cryo Rack",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein vertikales Lagerregal für drei Kryo-Kanister mit Verriegelungsmechanik, Druckanzeigen und Kühlleitungen. Industrielles Design mit gebürsteten Paneellen und orangefarbenen Warnstreifen.",
+  "tags": [
+    "cryo",
+    "storage",
+    "rack",
+    "canister",
+    "cooling"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.5,
+    0.8,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3a3f4a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel panel texture with bolt holes, top-down"
+    },
+    {
+      "name": "canister_body",
+      "color": "#e8e8e8",
+      "roughness": 0.2,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable frosted white composite material texture, subtle scratches"
+    },
+    {
+      "name": "warning_strip",
+      "color": "#ff6600",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable glowing orange hazard stripe texture, emissive map"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface vertical cryo canister rack, three frosted white cylinders locked in dark metal frame, orange warning lights, coolant pipes, pressure gauges, industrial clean look, neutral background, octane render",
+  "trellis_prompt": "sci-fi hard surface vertical cryo canister rack metal frame orange lights",
+  "build_notes": "Main frame is a tall box with four corner cylinder posts. Three horizontal shelf boxes hold the canisters. Canisters are tall cylinders with hemispherical caps (top/bottom spheres). Locking clamps are U-shaped boxes on shelves. Coolant pipes are thin cylinders running vertically along the back. Pressure gauges are small boxes with a cylinder on front. Warning lights are flat boxes on the frame corners. Base is a wide flat box for stability.",
+  "created": "2026-12-17T09:48:28Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

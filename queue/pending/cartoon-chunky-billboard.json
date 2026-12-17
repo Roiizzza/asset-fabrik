@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-billboard",
+  "name": "Cartoon Chunky Billboard",
+  "category": "architecture",
+  "style": "cartoon chunky",
+  "description": "Eine große Werbetafel auf stämmigem Pfosten mit Leiter, Wartungsplattform, Beleuchtung und verschraubtem Rahmen, bunt und massiv.",
+  "tags": [
+    "architecture",
+    "billboard",
+    "sign",
+    "outdoor",
+    "advertising"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    3.0,
+    0.5,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#e84d4d",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable painted metal sheet texture, bolt rows, faint scratches, top-down"
+    },
+    {
+      "name": "wood_pole",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable treated timber pole texture, knots, grain, top-down"
+    },
+    {
+      "name": "glass_light",
+      "color": "#fff8d0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted glass lens texture, subtle grid, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a cartoon chunky billboard, thick wooden pole, massive rectangular sign face with chunky red metal frame, catwalk platform with railing, ladder rungs on pole, four boxy floodlights, isolated on neutral background, stylized game asset",
+  "trellis_prompt": "cartoon chunky billboard thick wooden pole rectangular sign frame platform la",
+  "build_notes": "A tall thick cylinder forms the main wooden pole. A large flat box is the sign face. Four long boxes form a chunky frame around the sign. A platform box sits below the sign. A railing is made of horizontal cylinders on vertical box posts. A ladder consists of two vertical boxes with cylinder rungs. Four light fixture boxes with cone hoods attach under the platform. Diagonal support braces are long boxes connecting pole to sign. Bolt cylinders cover frame corners.",
+  "created": "2026-12-17T09:47:22Z",
+  "attempts": 0
+}

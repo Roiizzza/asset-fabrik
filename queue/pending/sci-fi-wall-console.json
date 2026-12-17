@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-wall-console",
+  "name": "Sci-Fi Wall Console",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine wandmontierte Steuerkonsole mit ausklappbarem Tastatur-Panel, Hologramm-Projektor und Statusleisten. Flaches Gehäuse mit scharfen Kanten und RGB-Akzentbeleuchtung.",
+  "tags": [
+    "console",
+    "wall-mounted",
+    "interface",
+    "hologram",
+    "control-panel"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.0,
+    0.2,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "casing_metal",
+      "color": "#252a33",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable matte dark grey metal panel texture with fine linear brushing, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#ffcc00",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold trim edge texture for sci-fi panels"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#001122",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark tinted glass texture with subtle reflection"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface wall mounted control console, flat dark metal housing, fold-down keyboard panel, top mounted hologram projector lens, yellow gold trim lines, rgb status leds, clean sharp edges, neutral background, unity hdrp render",
+  "trellis_prompt": "sci-fi hard surface wall console fold keyboard holo projector gold trim",
+  "build_notes": "Main housing is a flat box mounted on a backplate box. Fold-down keyboard is a thinner box connected via a small cylinder hinge. Hologram projector on top is a cylinder with a cone tip. Status light bars are long thin boxes along the top and bottom edges. Side vents are arrays of thin tall boxes. Central screen is a recessed box with a glass plane. Decorative corner brackets are small triangular prisms. Cable ports on bottom are small cylinders.",
+  "created": "2026-12-17T09:48:28Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
