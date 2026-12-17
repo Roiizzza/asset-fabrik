@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T01:49:04Z",
+  "generated": "2026-12-17T02:04:43Z",
   "count": 220,
   "categories": {
     "containers": 21,
@@ -1669,62 +1669,6 @@
       }
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -1776,6 +1720,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true
@@ -9842,61 +9842,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -9949,6 +9894,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {
