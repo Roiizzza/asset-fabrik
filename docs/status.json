@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-17T14:09:47Z",
-  "pending": 26,
-  "failed": 140,
-  "today": 48,
+  "updated": "2026-12-17T14:29:35Z",
+  "pending": 34,
+  "failed": 141,
+  "today": 51,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 48,
-    "trixie": 48,
-    "vera": 199,
-    "ida": 26
+    "flo": 51,
+    "trixie": 51,
+    "vera": 210,
+    "ida": 34
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 64,
+      "assets": 67,
       "pending": 8
     },
     {
@@ -27,11 +27,32 @@
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 34,
-      "pending": 9
+      "pending": 12
     }
   ],
-  "total": 248,
+  "total": 251,
   "recent": [
+    {
+      "id": "medieval-longsword",
+      "name": "Medieval Longsword",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T14:16:57Z"
+    },
+    {
+      "id": "cartographer-s-desk",
+      "name": "Cartographer's Desk",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T14:14:46Z"
+    },
+    {
+      "id": "brass-armillary-sphere",
+      "name": "Brass Armillary Sphere",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T14:14:01Z"
+    },
     {
       "id": "sci-fi-maglev-cargo-sled",
       "name": "Sci-Fi Maglev Cargo Sled",
@@ -66,27 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T13:25:37Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-wall-medbay-unit",
-      "name": "Sci-Fi Hard Surface Wall Medbay Unit",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T12:52:58Z"
-    },
-    {
-      "id": "retro-arcade-pixel-chocolate-bar",
-      "name": "Retro Arcade Pixel Chocolate Bar",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T11:32:00Z"
-    },
-    {
-      "id": "cute-pastel-heart-purse",
-      "name": "Cute Pastel Heart Purse",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-17T11:21:46Z"
     }
   ]
 }

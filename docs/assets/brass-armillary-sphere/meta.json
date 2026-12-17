@@ -1,0 +1,194 @@
+{
+  "id": "brass-armillary-sphere",
+  "name": "Brass Armillary Sphere",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein astronomisches Messinstrument aus ineinander gefügten Messingringen auf einem hölzernen Sockel. Zeigt Himmelskreise wie Äquator, Ekliptik und Meridian – ein Schmuckstück für Gelehrte und Magier.",
+  "tags": [
+    "astronomy",
+    "arcane",
+    "scholar",
+    "navigation"
+  ],
+  "size_m": [
+    0.45,
+    0.45,
+    0.65
+  ],
+  "materials": [
+    {
+      "name": "wood_base",
+      "color": "#9C6644",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark stained walnut wood texture, fine grain, polished but worn, top-down view"
+    },
+    {
+      "name": "brass_rings",
+      "color": "#C8A25B",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished brass metal texture, subtle engravings lines, warm golden yellow, top-down view"
+    },
+    {
+      "name": "iron_stand",
+      "color": "#2B2B2B",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable blackened steel texture, matte finish, slight pitting, top-down view"
+    }
+  ],
+  "created": "2026-12-17T14:14:01Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9552,
+  "dims": [
+    0.519,
+    0.519,
+    0.65
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine Armillarsphäre mit Messingringen und Holzsockel, aber der Sockel ist rund statt oktogonal und fehlt das Ranken-Ornament sowie feine Details wie Nieten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu breiter, zu niedriger Messingkäfig mit kleiner Kugel auf einem flachen Holzsockel ohne zentralen Ständer und ohne Rankenornamente.",
+      "geometry_problems": [
+        "iron_stand: Fehlenden zentralen dunkelgrauen Zylinder zwischen Sockel und Kugel hinzufügen, ca. 0.18 m hoch und 0.05 m Durchmesser, vertikal zentriert.",
+        "wood_base: Sockel ist zu flach und nicht oktogonal mit Rankenring; auf oktogonale Platte mit schmalem Ranken-Ornament-Ring umarbeiten, Gesamthöhe ca. 0.14 m.",
+        "brass_rings: Ringe sind als senkrechter Käfig zu groß und falsch angeordnet; Durchmesser reduzieren und diagonal kreuzend über die Kugel legen, max. Außenmaß ca. 0.40 m.",
+        "sphere: Kugel ist zu klein im Verhältnis zu den Ringen; Durchmesser auf ca. 0.30 m erhöhen und zentral positionieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine Armillarsphäre mit Messingringen und Holzsockel, aber der Sockel ist rund statt oktogonal und fehlt das Ranken-Ornament sowie feine Details wie Nieten.",
+      "geometry_problems": [
+        "wood_base (Platte): Oktogonale Grundplatte statt aktueller runder gedrehter Basis modellieren, Breite ca. 0.45 m.",
+        "wood_base (Ring): Schmalkeren Ring mit Ranken-Ornament über der Holzplatte hinzufügen, wie in der Referenz am Sockelrand sichtbar.",
+        "brass_rings: Ringanordnung an die diagonal gekreuzten Reifen der Referenz anpassen, damit sie die Kugel korrekt umschließen.",
+        "iron_stand: Zentraler Stab wirkt zu dünn und zu kurz im Vergleich zur Kugel, Durchmesser und Länge an Referenz anpassen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob modellierte Armillarsphäre mit dünnen Draht-ähnlichen Ringen, rundem statt oktogonalem Sockel und fehlenden Oberflächendetails wie Nieten oder Ranken.",
+      "geometry_problems": [
+        "wood_base: Sockel ist rund statt oktogonal; auf Oktogon mit Außendurchmesser ca. 0.45 m und Höhe ca. 0.04 m ändern, oberen schmalen Ring mit Ranken-Ornament hinzufügen.",
+        "brass_rings: Ringe sind zu dünn und wirken wie Drähte; auf massive Reifen mit Stärke ca. 0.02 m und äußerem Durchmesser ca. 0.35 m vergrößern.",
+        "sphere: Kugeloberfläche ist rau und uneben; auf glatte metallische Kugel mit Teilungslinien und Durchmesser ca. 0.25 m glätten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Armillarsphäre mit dunkel gefärbten Ringen und einer gitterartigen Kugel auf einem runden Sockel, die der Referenz nur grob ähnelt.",
+      "geometry_problems": [
+        "wood_base: Sockel ist rund statt oktogonal; in eine oktogonale Platte mit ca. 0,45 m Breite umformen und Kanten abflachen.",
+        "brass_rings: Fehlende kleine Haltearme zwischen Ringen und Kugel; ca. 0,02 m dicke Haltearme an den Kreuzungspunkten hinzufügen.",
+        "kugel: Oberfläche ist ein offenes Gitter statt glatte Kugel; Kugel glatt modellieren und Teilungslinien als Vertiefungen oder Textur anbringen.",
+        "iron_stand: Zentraler Stab nicht als separates dunkelgraues Eisen-Teil erkennbar; Stab als eigenen Zylinder aus dunkelgrauem Metall ausführen, ca. 0,04 m Durchmesser."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine filigrane, rankenartige Armillarsphäre auf rundem Sockel statt der oktogonalen Basis mit sichtbarer Messingkugel und klaren Ringen.",
+      "geometry_problems": [
+        "wood_base (Platte): Von rund in Oktogon ändern, Seitenlänge ca. 0.32 m bei Breite 0.45 m.",
+        "brass_rings: Von filigranem Ranken-Gewirr in glatte, breitere Messingreifen (Stärke ca. 0.02 m) mit variierendem Durchmesser umwandeln, die diagonal über die Kugel kreuzen.",
+        "Kugel: Als separate, sichtbare graue Metallkugel mit Teilungslinien hinzufügen, Durchmesser ca. 0.28 m, zentral platziert.",
+        "iron_stand: Als dunkelgrauer, matte Zylinder zwischen Sockel und Kugel einfügen, Höhe ca. 0.15 m, Durchmesser ca. 0.04 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1167748,
+    "model.fbx": 2132604
+  }
+}

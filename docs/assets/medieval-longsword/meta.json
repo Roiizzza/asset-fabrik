@@ -1,0 +1,111 @@
+{
+  "id": "medieval-longsword",
+  "name": "Medieval Longsword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassisches Anderthalbhänder-Schwert mit breiter Klinge, Hohlkehle, geradem Parierstab, gewickeltem Griff und Birnenknauf. Inklusive passender Holz-Lederscheide.",
+  "tags": [
+    "longsword",
+    "bastard-sword",
+    "scabbard",
+    "steel",
+    "leather"
+  ],
+  "size_m": [
+    1.25,
+    0.1,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "polished_steel",
+      "color": "#C0C0C0",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches, hand-painted highlights, clean metallic surface"
+    },
+    {
+      "name": "brown_leather_wrap",
+      "color": "#5D4037",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, diagonal stitching pattern, worn dark brown, hand-painted stylized"
+    },
+    {
+      "name": "scabbard_wood_core",
+      "color": "#5d4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough wood texture, pine or poplar, hand-painted grain, covered partially by leather"
+    }
+  ],
+  "created": "2026-12-17T14:16:57Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1307,
+  "verts": 941,
+  "dims": [
+    1.116,
+    0.236,
+    0.06
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbares Langschwert mit spitzem statt birnenförmigem Knauf, fehlender Scheide und fehlenden Oberflächendetails wie Gravuren oder Lederstichung.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbares Langschwert mit spitzem statt birnenförmigem Knauf, fehlender Scheide und fehlenden Oberflächendetails wie Gravuren oder Lederstichung.",
+      "geometry_problems": [
+        "Knauf: Von aktueller spitzer Keilform in birnenförmige Zylinderkappe umformen, Höhe ca. 0.04 m, oben abgerundet.",
+        "Parierstab: Zu einem geraden, rechtwinkligen Querbalken zur Klinge umformen, Stärke ca. 0.02 m, keine unregelmäßigen Auswüchse.",
+        "Klinge: Breite auf ca. 0.05 m reduzieren, mittige Längsrille/Hohlkehle einarbeiten, Spitze feiner auslaufen lassen.",
+        "Scabbard: Fehlende Holz-Lederscheide hinzufügen, Länge ca. 0.9 m, teilweise mit braunem Leder bedeckt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 201684,
+    "model.fbx": 973452
+  }
+}

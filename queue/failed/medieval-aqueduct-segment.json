@@ -44,7 +44,7 @@
   "trellis_prompt": "low-poly hand-painted medieval stone aqueduct arch with iron clamps and moss",
   "build_notes": "Two main pillars built from stacked box primitives tapered slightly upward. Each arch composed of 12 wedge-shaped box primitives forming voussoirs plus a central keystone. Water channel is a long inverted box prism with side walls. Capstones are flat boxes atop the arches. Iron clamps are thin flattened cylinders piercing stone joints. Moss patches are small flattened spheres clustered on north-facing surfaces.",
   "created": "2026-12-17T11:07:07Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

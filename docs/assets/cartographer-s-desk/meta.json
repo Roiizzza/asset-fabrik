@@ -1,0 +1,195 @@
+{
+  "id": "cartographer-s-desk",
+  "name": "Cartographer's Desk",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein schräger Kartographentisch mit integrierter Tintenfasshalterung, Kerzenleuchter, Linealrand und einer Schublade für Messinstrumente. Unverzichtbar für die Kartenzeichnung auf Reisen oder im Büro.",
+  "tags": [
+    "mapping",
+    "scribe",
+    "travel",
+    "writing"
+  ],
+  "size_m": [
+    1.2,
+    0.8,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "wood_main",
+      "color": "#5C4033",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable maple wood texture, smooth finish, subtle figure, warm honey tone, top-down view"
+    },
+    {
+      "name": "brass_fittings",
+      "color": "#C5A059",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable engraved brass hardware texture, decorative floral patterns, polished antique gold, top-down view"
+    },
+    {
+      "name": "iron_parts",
+      "color": "#3A3A3A",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark iron hardware texture, simple forged look, matte grey, top-down view"
+    }
+  ],
+  "created": "2026-12-17T14:14:46Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10385,
+  "dims": [
+    1.744,
+    1.221,
+    1.0
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler Holztisch mit Schublade und gedrechselten Beinen, dem jedoch alle charakteristischen Aufsätze wie Kerzenleuchter, Lineale und Karte fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkler Holztisch mit Schublade und gedrechselten Beinen, dem jedoch fast alle kartographenspezifischen Details wie Karte, Kerzenleuchter, Lineale und Beschläge fehlen.",
+      "geometry_problems": [
+        "Schubladengriff: Die beiden runden Knöpfe durch einen einzelnen bügelförmigen Griff ersetzen, zentriert auf der Schubladenfront, ca. 0.15 m breit.",
+        "Beine: Diagonale Streben zwischen den unteren Beinenden hinzufügen, ca. 0.03 m dick, passend zur Referenz.",
+        "Eckapplikationen: Rautenförmige Beschläge an den oberen Ecken der vier Beine hinzufügen, ca. 0.07 m groß.",
+        "Tischplatte: Einen erhöhten Rand hinten auf die Platte setzen, ca. 0.05 m hoch, als Basis für das Lineal."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein Schreibtisch mit hoher geschwungener Rueckenlehne, dem Kerzenleuchter, Lineale, Eckbeschlage und Streben fehlen.",
+      "geometry_problems": [
+        "Hohe geschwungene Rueckenlehne oben entfernen; Tischplatte flach ausfuehren mit leicht erhoehtem Rand (ca. 0.02 m) und Lineal-Quader (0.2 x 0.05 x 0.01 m mit Loch) hinten mittig aufsetzen.",
+        "Zwei Kerzenleuchter links und rechts auf der Tischplatte hinzufügen: Zylinder-Fuss (0.05 m Durchmesser, 0.03 m hoch), schmaler Stiel (0.01 m Durchmesser, 0.1 m hoch), weisser Kerzen-Zylinder oben (0.03 m Durchmesser, 0.15 m hoch).",
+        "Zweites Lineal (0.3 x 0.04 x 0.01 m) diagonal auf der Karte rechts platzieren; Karte mit Kompassrose-Textur versehen.",
+        "Vier rautenfoermige Messing-Beschläge (je ca. 0.08 m hoch) an den unteren Ecken der vier Beine anbringen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein niedriger, breiter Beistelltisch mit zylindrischen Säulenbeinen in einheitlichem Beige, der keinerlei Ähnlichkeit mit einem mittelalterlichen Kartographentisch hat.",
+      "geometry_problems": [
+        "Beine: Die vier zylindrischen Säulenbeine durch gedrechselte Beine mit quadratischen Füßen ersetzen, Höhe ca. 0.75 m, an den vier Ecken positionieren.",
+        "Tischplatte: Die flache breite Platte durch eine schräge, dickere Quaderplatte ersetzen, Breite ca. 1.2 m, Tiefe 0.8 m, mit erhöhtem Rand.",
+        "Schublade: Eine zentrale Schublade vorne unten mit bügelförmigem Griff hinzufügen, ca. 0.15 m hoch.",
+        "Streben: Diagonale Quader-Streben zwischen den Beinen hinzufügen, um die Referenz-Struktur abzubilden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Schreibtisch mit zentraler Schublade, aber ohne die charakteristischen Leuchter, Kerzen, Lineale und gedrechselten Beine der Referenz.",
+      "geometry_problems": [
+        "Leuchter links und rechts: Füge an der linken und rechten Vorderkante der Tischplatte je einen Leuchter mit Zylinder-Fuß (Ø 0.08 m), schmalem Stiel (0.12 m hoch) und weißer Kerze (0.2 m hoch) hinzu.",
+        "Lineal oben: Füge hinten mittig auf der Tischplatte einen rechteckigen Quader mit Loch hinzu (0.3 m breit, 0.04 m hoch, 0.02 m tief).",
+        "Beine: Ersetze die vier klobigen Beine durch gedrechselte Zylinder mit quadratischen Füßen (Beinhöhe 0.7 m, Fuß 0.15 x 0.15 m).",
+        "Streben: Füge diagonale Quader zwischen den Beinen auf Vorder- und Rückseite hinzu (je 0.6 m lang, 0.05 m breit)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler Holztisch mit Schublade und gedrechselten Beinen, dem jedoch alle charakteristischen Aufsätze wie Kerzenleuchter, Lineale und Karte fehlen.",
+      "geometry_problems": [
+        "Füge zwei Kerzenleuchter (Zylinder-Fuß, schmaler Stiel, weiße Kerze oben) links und rechts auf die Tischplatte hinzu, positioniert wie in der Referenz.",
+        "Füge ein Lineal oben (rechteckiger Quader mit Loch) hinten mittig auf die Tischplatte hinzu.",
+        "Füge ein Lineal rechts (rechteckiger Quader) diagonal auf die Kartenfläche hinzu.",
+        "Füge rautenförmige Eckapplikationen aus Metall an den vier Beinansätzen hinzu."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1129560,
+    "model.fbx": 1853324
+  }
+}
