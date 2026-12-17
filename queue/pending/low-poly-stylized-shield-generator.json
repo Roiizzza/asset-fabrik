@@ -43,5 +43,6 @@
   "trellis_prompt": "low-poly stylized sci-fi shield generator with dish",
   "build_notes": "The base is a large box. A central cylinder forms the core column. A cone primitive creates the emitter dish on top. Four boxes attached mid-height are capacitor banks. Four triangular prisms act as cooling fins around the base. A thin cylinder and cone form an antenna. A small box on the front is a control panel. Two thin cylinders represent cable conduits.",
   "created": "2026-12-17T12:55:14Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

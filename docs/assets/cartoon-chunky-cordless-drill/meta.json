@@ -1,0 +1,175 @@
+{
+  "id": "cartoon-chunky-cordless-drill",
+  "name": "Cartoon Chunky Cordless Drill",
+  "category": "tools",
+  "style": "cartoon chunky",
+  "description": "Ein klobiger, bunter Akku-Bohrer mit großem Griff, markantem Bohrfutter, auswechselbarem Akku und überdimensioniertem Auslöser.",
+  "tags": [
+    "drill",
+    "tool",
+    "cordless",
+    "cartoon",
+    "construction"
+  ],
+  "size_m": [
+    0.2,
+    0.08,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "plastic_body",
+      "color": "#7FC8C8",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth cartoon plastic texture, bright teal, subtle injection molding marks"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#55606A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft rubber grip texture, diamond pattern, dark grey, matte"
+    },
+    {
+      "name": "metal_chuck",
+      "color": "#B8B8B8",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel chuck texture, three jaw grooves, shiny metallic"
+    }
+  ],
+  "created": "2026-12-17T13:26:34Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7664,
+  "dims": [
+    0.092,
+    0.251,
+    0.25
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrüner Low-Poly-Bohrer mit grober L-Form, der die Basisstruktur trifft, aber orange Akzente, LEDs, Aufkleber und die korrekte teale Körperfarbe vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfarbig grauer Low-Poly-Bohrer-Klotz, dem fast alle Referenz-Teile, Farben und Details fehlen.",
+      "geometry_problems": [
+        "Bohrfutter: Bohrspirale fehlt; Metallstab muss links aus dem Futter ca. 0.05 m herausragen.",
+        "Griff: Abzug fehlt; gebogener Hebel im Griffvorderbereich hinzufügen.",
+        "Futtervorderseite: 3 LEDs fehlen; kleine leuchtende Kreise hinzufügen.",
+        "Akku-Basis: Zu eckig und zu hoch; in abgerundeten Quader umformen, flacher und breiter gestalten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell zeigt einen grob klobigen teal Bohrer auf Sockel mit schwarzem Futter, dem jedoch die typischen Cartoon-Details wie orange Abzug, silbernes 3-Backen-Futter, LEDs und Aufkleber fehlen.",
+      "geometry_problems": [
+        "Bohrfutter: Ersetze den schwarzen Zylinder durch ein silber-metallisches 3-Backen-Futter mit schwarzem Ring, vorne-links am Korpus, ca. 0.04 m Durchmesser.",
+        "Bohrspirale: Füge einen kurzen Metallstab hinzu, der links aus dem Bohrfutter herausragt, ca. 0.03 m lang.",
+        "Abzug: Füge einen orangefarbenen gebogenen Hebel im vorderen Griffbereich hinzu.",
+        "Schalter: Füge einen rechteckigen orangefarbenen Hebel auf der rechten Korpusseite hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grob angedeuteter Akkubohrer mit zu kurzem Griff, schwarzem statt silbernem Bohrfutter und fehlenden Details wie LEDs, orangefarbenen Akzenten und Aufkleber.",
+      "geometry_problems": [
+        "Bohrfutter: Durchmesser von ca. 0.08 m auf ca. 0.04 m reduzieren und von schwarz auf silber-metall ändern, sodass nur ein schmaler schwarzer Ring am Rand verbleibt.",
+        "Griff: Länge von ca. 0.06 m auf ca. 0.12 m erhöhen und ergonomisch nach hinten krümmen, um die Pistolengriff-Silhouette der Referenz zu treffen.",
+        "LEDs: Drei kleine weiße leuchtende Kreise (Durchmesser ca. 0.005 m) auf der Vorderseite des Bohrfutters hinzufügen.",
+        "Abzug und Schalter: Orangefarbenen gebogenen Abzug im Griffvorderbereich und rechteckigen Schalter auf der rechten Korpusseite hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrüner Low-Poly-Bohrer mit grober L-Form, der die Basisstruktur trifft, aber orange Akzente, LEDs, Aufkleber und die korrekte teale Körperfarbe vermissen lässt.",
+      "geometry_problems": [
+        "Abzug: Füge einen gebogenen, orangefarbenen Hebel im Griffvorderbereich hinzu, ca. 0.02 m dick und 0.04 m lang.",
+        "Schalter: Füge einen rechteckigen, orangefarbenen Hebel auf der rechten Korpusseite hinzu, ca. 0.03 x 0.015 m groß.",
+        "LEDs: Füge 3 kleine leuchtende weiße Kreise auf der Vorderseite des Bohrfutters hinzu, Durchmesser je ca. 0.01 m.",
+        "Aufkleber: Füge ein kleines gelb-schwarzes Rechteck oben auf dem Korpus hinzu, ca. 0.02 x 0.01 m groß."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1096976,
+    "model.fbx": 1714044
+  }
+}

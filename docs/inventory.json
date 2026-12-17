@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:13:41Z",
-  "count": 243,
+  "generated": "2026-12-17T13:35:19Z",
+  "count": 244,
   "usable": 27,
-  "triangles": 2134440,
+  "triangles": 2144440,
   "by_pack": {
     "Allrounder": {
-      "count": 149,
+      "count": 150,
       "categories": {
         "characters-accessories": 20,
         "food": 18,
@@ -16,7 +16,7 @@
         "containers": 11,
         "props": 11,
         "decoration": 10,
-        "tools": 9,
+        "tools": 10,
         "architecture": 7,
         "sci-fi": 6
       }
@@ -3920,6 +3920,41 @@
       "bytes": {
         "model.glb": 1101156,
         "model.fbx": 1715068
+      }
+    },
+    {
+      "id": "cartoon-chunky-cordless-drill",
+      "name": "Cartoon Chunky Cordless Drill",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.092,
+        0.251,
+        0.25
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T13:26:34Z",
+      "method": "trellis",
+      "tags": [
+        "drill",
+        "tool",
+        "cordless",
+        "cartoon",
+        "construction"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-cordless-drill/model.glb",
+        "preview": "assets/cartoon-chunky-cordless-drill/preview.webp",
+        "fbx": "assets/cartoon-chunky-cordless-drill/model.fbx",
+        "concept": "assets/cartoon-chunky-cordless-drill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1096976,
+        "model.fbx": 1714044
       }
     },
     {

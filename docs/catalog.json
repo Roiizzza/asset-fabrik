@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:13:41Z",
-  "count": 243,
+  "generated": "2026-12-17T13:35:18Z",
+  "count": 244,
   "categories": {
+    "tools": 22,
     "containers": 22,
     "decoration": 21,
     "furniture": 21,
-    "tools": 21,
     "vehicles": 21,
     "architecture": 21,
     "props": 21,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-cordless-drill",
+      "name": "Cartoon Chunky Cordless Drill",
+      "category": "tools",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein klobiger, bunter Akku-Bohrer mit großem Griff, markantem Bohrfutter, auswechselbarem Akku und überdimensioniertem Auslöser.",
+      "tags": [
+        "drill",
+        "tool",
+        "cordless",
+        "cartoon",
+        "construction"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.092,
+        0.251,
+        0.25
+      ],
+      "created": "2026-12-17T13:26:34Z",
+      "method": "trellis",
+      "materials": [
+        "plastic_body",
+        "rubber_grip",
+        "metal_chuck"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-cordless-drill/model.glb",
+        "preview": "assets/cartoon-chunky-cordless-drill/preview.webp",
+        "fbx": "assets/cartoon-chunky-cordless-drill/model.fbx",
+        "concept": "assets/cartoon-chunky-cordless-drill/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1096976,
+        "model.fbx": 1714044
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrüner Low-Poly-Bohrer mit grober L-Form, der die Basisstruktur trifft, aber orange Akzente, LEDs, Aufkleber und die korrekte teale Körperfarbe vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-wall-medbay-unit",
       "name": "Sci-Fi Hard Surface Wall Medbay Unit",
@@ -2959,62 +3016,6 @@
       }
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -3066,6 +3067,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true

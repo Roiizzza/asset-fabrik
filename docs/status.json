@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T13:13:41Z",
-  "pending": 32,
+  "updated": "2026-12-17T13:35:19Z",
+  "pending": 31,
   "failed": 139,
-  "today": 43,
+  "today": 44,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 43,
-    "trixie": 43,
-    "vera": 180,
-    "ida": 32
+    "flo": 44,
+    "trixie": 44,
+    "vera": 184,
+    "ida": 31
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 243,
+  "total": 244,
   "recent": [
+    {
+      "id": "cartoon-chunky-cordless-drill",
+      "name": "Cartoon Chunky Cordless Drill",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T13:26:34Z"
+    },
     {
       "id": "sci-fi-hard-surface-wall-medbay-unit",
       "name": "Sci-Fi Hard Surface Wall Medbay Unit",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T10:23:03Z"
-    },
-    {
-      "id": "medieval-hand-grindstone",
-      "name": "Medieval Hand Grindstone",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T10:22:21Z"
     }
   ]
 }
