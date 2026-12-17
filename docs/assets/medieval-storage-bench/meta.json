@@ -1,0 +1,166 @@
+{
+  "id": "medieval-storage-bench",
+  "name": "Medieval Storage Bench",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Truhenbank mit klappbarem Deckel, eisenbeschlagenen Ecken und geschnitzten Vorderfüßen, dient als Sitz und Stauraum.",
+  "tags": [
+    "chest",
+    "seat",
+    "storage",
+    "hallway",
+    "domestic"
+  ],
+  "size_m": [
+    1.2,
+    0.5,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8D5A2B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted aged oak planks texture, warm brown, visible grain and tool marks, stylized medieval fantasy"
+    },
+    {
+      "name": "iron",
+      "color": "#556065",
+      "roughness": 0.55,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron bands texture, riveted, slightly rusted edges, stylized"
+    }
+  ],
+  "created": "2026-12-17T10:21:32Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7119,
+  "dims": [
+    0.705,
+    0.366,
+    0.5
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine mittelalterliche Truhenbank mit gewölbtem Deckel und Eisenbeschlägen, die der Referenz grob ähnelt, aber mehrere charakteristische Teile und Details vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      6,
+      1
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkelgraue Truhe mit gewölbtem Deckel, die die geschnitzten Holzfuesse, die diagonale Seitenverstrebung und den Ringgriff der Referenz vermissen lässt und farblich stark abweicht.",
+      "geometry_problems": [
+        "Fuesse: Ersetze die 4 glatten Holzklötze durch geschnitzte Fuesse mit Spiralmuster, Höhe ca. 0.12 m, an den Ecken.",
+        "Seitenwand links: Füge eine diagonale Holzverstrebungsplanke hinzu, von unten-links nach oben-rechts, Länge ca. 0.4 m.",
+        "Verschluss vorne: Ersetze den aktuellen Riegel durch einen Eisenhaken mit Ringgriff, zentriert, Höhe ca. 0.15 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine mittelalterliche Truhenbank mit gewölbtem Deckel und Eisenbeschlägen, die der Referenz grob ähnelt, aber mehrere charakteristische Teile und Details vermissen lässt.",
+      "geometry_problems": [
+        "Fuesse: Ersetze die vier einfachen klotzigen Holzklötze durch gedrechselte Fuesse mit Spiralschnitzerei, pro Fuss ca. 0.10 m hoch und 0.12 m breit, an allen vier Ecken unten am Korpus.",
+        "Deckel: Fuege zwei lange Eisenbaender laengs ueber den gewoelbten Deckel hinzu, symmetrisch links und rechts der Mitte, Breite ca. 0.04 m, laengs ueber die gesamte Deckellaenge.",
+        "Linke Seitenwand: Fuege eine diagonale Holzverstrebung als Planke hinzu, von der unteren linken Ecke zur oberen rechten Ecke der Seitenwand, Dicke ca. 0.02 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine graue, untexturierte Truhenbank mit falschen Proportionen und fehlenden Holzeisen-Details.",
+      "geometry_problems": [
+        "Skaliere das gesamte Modell auf Zielmaße 1.2 m Breite x 0.5 m Tiefe x 0.5 m Höhe, da es aktuell zu hoch und zu kurz wirkt.",
+        "Füge an allen 4 Ecken vertikale Eisenplatten als Eckbeschläge hinzu (oben und unten am Korpus), statt aktueller abgerundeter Kanten.",
+        "Füge 2 lange Eisenbänder längs über den gewölbten Deckel hinzu, parallel zur Längsachse.",
+        "Füge eine diagonale Holzplanke auf der linken Seitenwand als Verstrebung ein."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Eine Gartenbank mit Rückenlehne und Armlehnen statt einer mittelalterlichen Truhenbank mit gewölbtem Deckel.",
+      "geometry_problems": [
+        "Korpus/Deckel: Ersetze die gesamte Bank-Struktur durch einen rechteckigen Holzkorpus mit gewölbtem Deckel oben auf (ca. 1.2 x 0.5 x 0.5 m), statt Sitzfläche und Rückenlehne.",
+        "Rückenlehne: Entferne die vertikale Rückenlehne mit Latten, da sie in der Referenz nicht existiert.",
+        "Armlehnen: Entferne die beiden seitlichen Armlehnen mit Ringgriffen.",
+        "Beschläge: Füge vertikale Eisen-Eckbeschläge an allen 4 Ecken und 2 lange Eisenbänder längs über den Deckel hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1112836,
+    "model.fbx": 1702668
+  }
+}

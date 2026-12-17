@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T10:39:59Z",
-  "pending": 28,
+  "updated": "2026-12-17T10:41:29Z",
+  "pending": 23,
   "failed": 127,
-  "today": 34,
+  "today": 39,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 34,
-    "trixie": 34,
-    "vera": 142,
-    "ida": 28
+    "flo": 39,
+    "trixie": 39,
+    "vera": 161,
+    "ida": 23
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 56,
-      "pending": 9
+      "assets": 61,
+      "pending": 4
     },
     {
       "slot": "B",
@@ -30,8 +30,43 @@
       "pending": 10
     }
   ],
-  "total": 234,
+  "total": 239,
   "recent": [
+    {
+      "id": "medieval-sundial",
+      "name": "Medieval Sundial",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T10:40:27Z"
+    },
+    {
+      "id": "medieval-wash-stand",
+      "name": "Medieval Wash Stand",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T10:35:37Z"
+    },
+    {
+      "id": "medieval-iron-bound-keg",
+      "name": "Medieval Iron-Bound Keg",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T10:23:03Z"
+    },
+    {
+      "id": "medieval-hand-grindstone",
+      "name": "Medieval Hand Grindstone",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T10:22:21Z"
+    },
+    {
+      "id": "medieval-storage-bench",
+      "name": "Medieval Storage Bench",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T10:21:32Z"
+    },
     {
       "id": "sci-fi-mag-lift-mover",
       "name": "Sci-Fi Mag-Lift Mover",
@@ -52,41 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T10:04:33Z"
-    },
-    {
-      "id": "post-apocalyptic-generator-set",
-      "name": "Post-Apocalyptic Generator Set",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T09:59:36Z"
-    },
-    {
-      "id": "retro-arcade-pixel-wristwatch",
-      "name": "Retro Arcade Pixel Wristwatch",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T09:41:24Z"
-    },
-    {
-      "id": "medieval-dovecote-tower",
-      "name": "Medieval Dovecote Tower",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T09:35:16Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-jack-stand",
-      "name": "Post-Apocalyptic Scrap Jack Stand",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T09:20:28Z"
-    },
-    {
-      "id": "low-poly-stylized-tower-shield",
-      "name": "Low-Poly Stylized Tower Shield",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T09:01:17Z"
     }
   ]
 }

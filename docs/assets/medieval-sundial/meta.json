@@ -1,0 +1,170 @@
+{
+  "id": "medieval-sundial",
+  "name": "Medieval Sundial",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine steinerne Sonnenuhr auf ornamentiertem Sockel mit bronzener Gnomon-Spitze, Ziffernring und Kompassrose auf dem Zifferblatt.",
+  "tags": [
+    "sundial",
+    "gnomon",
+    "timekeeping",
+    "garden",
+    "stone",
+    "bronze",
+    "ornamental"
+  ],
+  "size_m": [
+    0.45,
+    0.45,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "weathered_limestone",
+      "color": "#C9B896",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered limestone texture, fine grain, lichen spots, eroded edges, hand-painted style, top-down"
+    },
+    {
+      "name": "patinated_bronze",
+      "color": "#7B4B2A",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable patinated bronze metal texture, greenish verdigris in recesses, polished highlights, hand-painted style, top-down"
+    }
+  ],
+  "created": "2026-12-17T10:40:27Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8026,
+  "dims": [
+    0.923,
+    0.925,
+    0.85
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine grob modellierte Sonnenuhr auf Sockel mit fehlenden römischen Ziffern, fehlendem Mittelstern und zu kurzem Gnomon; Oberflächen wirken unstrukturiert und farblos.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein bronzener Pokal oder Kelch auf Sockel, keine erkennbare Sonnenuhr mit Gnomon, Zifferblatt oder römischen Ziffern.",
+      "geometry_problems": [
+        "Gnomon fehlt komplett; langen Metallstab mit abgerundetem Knopf schräg nach oben-links aus der Zifferblattmitte hinzufügen, ca. 1,5× Zifferblattdurchmesser hoch.",
+        "Zifferblatt ist trichterförmig statt flache oktonale Platte; in flache, leicht überstehende oktonale Platte umformen.",
+        "Römische Ziffern und 8-zackiger Stern fehlen auf dem Zifferblatt; in die Zifferblattmitte und den Rand einfügen.",
+        "Säule ist pokalartig eingezogen statt tonnenförmig; in tonnenförmige Säule mit breiter Mitte umformen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob modellierte Sonnenuhr auf Sockel mit fehlenden römischen Ziffern, fehlendem Mittelstern und zu kurzem Gnomon; Oberflächen wirken unstrukturiert und farblos.",
+      "geometry_problems": [
+        "Zifferblatt: Römische Ziffernring am äußeren Rand hinzufügen, da komplett fehlend.",
+        "Zifferblattzentrum: 8-zackigen Metallstern einfügen, da nicht vorhanden.",
+        "Gnomon: Länge auf ca. 0,35 m erhöhen und Neigung nach oben-links stärker ausprägen, da aktuell zu kurz und zu steil.",
+        "Sockel: Grob behauene Steinblöckestruktur und erodierte Kanten statt glatter Quader-Oberfläche modellieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder Steinsockel mit einer vertikalen Platte und einer abgerundeten Säule, der eher an ein Grabmal denn an eine mittelalterliche Sonnenuhr erinnert.",
+      "geometry_problems": [
+        "Sockel: Runde Grundplatte durch quadratischen Block ersetzen, Breite ca. 0,36 m, Kanten grob behauen statt glatt.",
+        "Säule: Aktuelle Platte mit rundem Abschluss zu tonnenförmiger Säule umformen, Mitte am breitesten, nach oben und unten verjüngt.",
+        "Zifferblatt: Fehlende flache oktonale Platte oben hinzufügen, leicht überstehend, ca. 0,35 m Durchmesser.",
+        "Gnomon: Vertikale Platte durch schrägen Metallstab ersetzen, nach oben-links geneigt, ca. 0,5 m hoch, mit abgerundetem Knopf oben."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine runde Steinplatte mit einer vertikalen Tafel und einem dünnen Metallstab, die keinerlei Ähnlichkeit mit der Referenz-Sonnenuhr hat.",
+      "geometry_problems": [
+        "Sockel: Runde Platte in quadratischen Block ändern, Breite/Tiefe ca. 0.45 m, unten grob behauene Steinblöcke.",
+        "Säule: Vertikale Platte in tonnenförmige Säule ändern, Mitte am breitesten, verbindet Sockel und Zifferblatt.",
+        "Zifferblatt: Fehlendes flaches oktonales Zifferblatt oben hinzufügen, leicht überstehend, wetterte Kante mit Rissen.",
+        "Gnomon: Dünnen senkrechten Stab durch langen schrägen Metallstab mit abgerundetem Kugelknopf ersetzen, ca. 1,5× Zifferblattdurchmesser hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1116060,
+    "model.fbx": 1808588
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "medieval-hand-grindstone",
+  "name": "Medieval Hand Grindstone",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein handbetriebener Nassschleifstein mit Holzgestell, Tretkurbel und Wasserrinne zum Schärfen von Klingen und Werkzeugen.",
+  "tags": [
+    "grindstone",
+    "whetstone",
+    "carpentry",
+    "sharpening",
+    "hand-cranked"
+  ],
+  "size_m": [
+    0.85,
+    0.55,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "aged_oak",
+      "color": "#795548",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood texture, visible grain, knots, weathered, hand-painted style, top-down"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3E3E3E",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron metal texture, hammered surface, dark rust patches, hand-painted style, top-down"
+    },
+    {
+      "name": "gritstone",
+      "color": "#757575",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sandstone gritstone texture, coarse porous surface, hand-painted style, top-down"
+    }
+  ],
+  "created": "2026-12-17T10:22:21Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9583,
+  "dims": [
+    0.634,
+    0.435,
+    1.05
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob erkennbarer Mahlstein auf A-Gestell, aber ohne Handkurbel, Trichter und vordere Holzstrebe, mit falschem oberen Bügel.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      1
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob erkennbarer Mahlstein auf A-Gestell, aber ohne Handkurbel, Trichter und vordere Holzstrebe, mit falschem oberen Bügel.",
+      "geometry_problems": [
+        "Handkurbel: Oben rechts eine waagerechte Kurbel mit rundem Knauf hinzufügen, ca. 0.25 m lang, waagerecht nach rechts ragend.",
+        "Seitlicher Trichter: Rechtsseitig mittig am Korpus einen offenen flachen Holzkasten als Trichter hinzufügen, ca. 0.2 x 0.15 x 0.1 m.",
+        "Oberer Bügel: Den gebogenen Bügel oben entfernen und durch eine vertikale Metallachse mit Kurbelansatz ersetzen.",
+        "Vertikale Holzstrebe: Vorne am Korpus eine breite Holzplatte von oben bis unten hinzufügen, ca. 0.15 m breit, mit Nieten."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein niedriges Holzgestell mit A-Füßen ohne Mahlstein, Kurbel oder Trichter; es ähnelt nicht einem Medieval Hand Grindstone.",
+      "geometry_problems": [
+        "Mahlstein fehlt komplett: Zylindrischen barrel-förmigen Stein (ca. 0.5m Durchmesser, 0.8m Höhe) zentral auf das Gestell setzen.",
+        "Handkurbel fehlt: Oberen Holzgriff mit rundem Knauf horizontal rechts oben am Achsende anbringen.",
+        "Seitlicher Trichter fehlt: Flachen offenen Holzkasten rechtsseitig mittig am Korpus anbringen.",
+        "Eisenbänder fehlen: Dunkle Metallbänder mit Nieten um Holzumrandung und Stein vertikal und horizontal hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein liegendes Holzfass mit Metallbändern und kleiner Kurbel statt eines vertikalen Schleifsteins auf A-Gestell.",
+      "geometry_problems": [
+        "Komplette Neuausrichtung nötig: Modell ist ein liegendes Holzfass statt vertikaler Mahlstein-Korpus auf A-füssigem Holzgestell (Referenz: breit 0.85m, hoch 1.05m, vertikal).",
+        "A-füssiges Holzgestell fehlt komplett; stattdessen nur kleiner Ständer unten rechts. Gestell muss unter den Korpus mit zwei A-Füßen links und rechts gebaut werden.",
+        "Seitlicher Holztrichter fehlt rechtsseitig mittig am Korpus; offener Holzkasten zum Einfüllen muss hinzugefügt werden.",
+        "Handkurbel falsch: Oben rechts nur kleiner Hebel statt großer Holzgriff mit rundem Knauf auf vertikaler Metallachse durch Korpusmitte."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Eine Drehbank-ähnliche Holzkonstruktion mit horizontaler Welle statt eines zylindrischen Mahlsteins auf A-Gestell.",
+      "geometry_problems": [
+        "Mahlstein-Korpus: Fehlenden großen zylindrischen Mahlstein zentral hinzufügen, barrel-förmig, dunkelgrau, ca. 0,5 m Durchmesser und 0,8 m hoch, vertikal ausgerichtet.",
+        "Holzumrandung: Holzplanken-Umrandung rundum den Mahlstein hinzufügen, seitlich, passend zur Referenz.",
+        "Seitlicher Trichter: Flachen offenen Holzkasten rechtsseitig mittig am Mahlstein-Korpus hinzufügen.",
+        "Eisenbänder: Dunkle Metallbänder mit Nieten vertikal und horizontal um Holz und Stein legen, rundum."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1137732,
+    "model.fbx": 1968428
+  }
+}

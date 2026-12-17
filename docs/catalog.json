@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T10:39:59Z",
-  "count": 234,
+  "generated": "2026-12-17T10:41:29Z",
+  "count": 239,
   "categories": {
+    "containers": 22,
+    "decoration": 21,
+    "furniture": 21,
+    "tools": 21,
     "vehicles": 21,
     "architecture": 21,
     "props": 21,
-    "containers": 21,
-    "tools": 20,
-    "decoration": 20,
     "nature": 19,
     "weapons": 19,
-    "furniture": 19,
     "sci-fi": 18,
     "characters-accessories": 18,
     "food": 17
@@ -20,6 +20,292 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-sundial",
+      "name": "Medieval Sundial",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine steinerne Sonnenuhr auf ornamentiertem Sockel mit bronzener Gnomon-Spitze, Ziffernring und Kompassrose auf dem Zifferblatt.",
+      "tags": [
+        "sundial",
+        "gnomon",
+        "timekeeping",
+        "garden",
+        "stone",
+        "bronze",
+        "ornamental"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.923,
+        0.925,
+        0.85
+      ],
+      "created": "2026-12-17T10:40:27Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_limestone",
+        "patinated_bronze"
+      ],
+      "files": {
+        "glb": "assets/medieval-sundial/model.glb",
+        "preview": "assets/medieval-sundial/preview.webp",
+        "fbx": "assets/medieval-sundial/model.fbx",
+        "concept": "assets/medieval-sundial/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1116060,
+        "model.fbx": 1808588
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob modellierte Sonnenuhr auf Sockel mit fehlenden römischen Ziffern, fehlendem Mittelstern und zu kurzem Gnomon; Oberflächen wirken unstrukturiert und farblos.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-wash-stand",
+      "name": "Medieval Wash Stand",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein hölzerner Waschtisch mit Keramikbecken, Wasserkrug, Handtuchstange und Seifenschale für die tägliche Körperpflege.",
+      "tags": [
+        "washstand",
+        "basin",
+        "ewer",
+        "hygiene",
+        "bedroom",
+        "ceramic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.519,
+        0.519,
+        0.95
+      ],
+      "created": "2026-12-17T10:35:37Z",
+      "method": "trellis",
+      "materials": [
+        "walnut_wood",
+        "glazed_ceramic",
+        "black_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-wash-stand/model.glb",
+        "preview": "assets/medieval-wash-stand/preview.webp",
+        "fbx": "assets/medieval-wash-stand/model.fbx",
+        "concept": "assets/medieval-wash-stand/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1124412,
+        "model.fbx": 1838988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rötlich getönter Waschtisch mit rundem Becken, fehlendem Krug und ohne seitliche Griffe oder Eckbeschläge.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-iron-bound-keg",
+      "name": "Medieval Iron-Bound Keg",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein kleines, bauchiges Holzfass mit drei Eisenreifen, Zapfhahn und Tragbügel, für Bier oder Met auf Taverne und Reise.",
+      "tags": [
+        "barrel",
+        "keg",
+        "ale",
+        "tavern",
+        "liquid",
+        "cooperage"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.339,
+        0.341,
+        0.55
+      ],
+      "created": "2026-12-17T10:23:03Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "iron",
+        "brass"
+      ],
+      "files": {
+        "glb": "assets/medieval-iron-bound-keg/model.glb",
+        "preview": "assets/medieval-iron-bound-keg/preview.webp",
+        "fbx": "assets/medieval-iron-bound-keg/model.fbx",
+        "concept": "assets/medieval-iron-bound-keg/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1126656,
+        "model.fbx": 1885916
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkles Fass mit zwei oberen Griffen statt Deckel, ohne Zapfhahn und Beschlagplatte.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-hand-grindstone",
+      "name": "Medieval Hand Grindstone",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein handbetriebener Nassschleifstein mit Holzgestell, Tretkurbel und Wasserrinne zum Schärfen von Klingen und Werkzeugen.",
+      "tags": [
+        "grindstone",
+        "whetstone",
+        "carpentry",
+        "sharpening",
+        "hand-cranked"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.634,
+        0.435,
+        1.05
+      ],
+      "created": "2026-12-17T10:22:21Z",
+      "method": "trellis",
+      "materials": [
+        "aged_oak",
+        "wrought_iron",
+        "gritstone"
+      ],
+      "files": {
+        "glb": "assets/medieval-hand-grindstone/model.glb",
+        "preview": "assets/medieval-hand-grindstone/preview.webp",
+        "fbx": "assets/medieval-hand-grindstone/model.fbx",
+        "concept": "assets/medieval-hand-grindstone/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1137732,
+        "model.fbx": 1968428
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer Mahlstein auf A-Gestell, aber ohne Handkurbel, Trichter und vordere Holzstrebe, mit falschem oberen Bügel.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          1
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-storage-bench",
+      "name": "Medieval Storage Bench",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine schwere Truhenbank mit klappbarem Deckel, eisenbeschlagenen Ecken und geschnitzten Vorderfüßen, dient als Sitz und Stauraum.",
+      "tags": [
+        "chest",
+        "seat",
+        "storage",
+        "hallway",
+        "domestic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.705,
+        0.366,
+        0.5
+      ],
+      "created": "2026-12-17T10:21:32Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-storage-bench/model.glb",
+        "preview": "assets/medieval-storage-bench/preview.webp",
+        "fbx": "assets/medieval-storage-bench/model.fbx",
+        "concept": "assets/medieval-storage-bench/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1112836,
+        "model.fbx": 1702668
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine mittelalterliche Truhenbank mit gewölbtem Deckel und Eisenbeschlägen, die der Referenz grob ähnelt, aber mehrere charakteristische Teile und Details vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          1
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "sci-fi-mag-lift-mover",
       "name": "Sci-Fi Mag-Lift Mover",
@@ -2448,62 +2734,6 @@
       }
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -2555,6 +2785,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true

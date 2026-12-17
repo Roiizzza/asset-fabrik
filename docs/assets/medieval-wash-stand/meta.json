@@ -1,0 +1,197 @@
+{
+  "id": "medieval-wash-stand",
+  "name": "Medieval Wash Stand",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Waschtisch mit Keramikbecken, Wasserkrug, Handtuchstange und Seifenschale für die tägliche Körperpflege.",
+  "tags": [
+    "washstand",
+    "basin",
+    "ewer",
+    "hygiene",
+    "bedroom",
+    "ceramic"
+  ],
+  "size_m": [
+    0.55,
+    0.45,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "walnut_wood",
+      "color": "#4b3621",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark walnut wood texture, fine grain, polished but worn edges, hand-painted style, top-down"
+    },
+    {
+      "name": "glazed_ceramic",
+      "color": "#f0ebe0",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable off-white glazed ceramic texture, subtle crackle glaze, hand-painted style, top-down"
+    },
+    {
+      "name": "black_iron",
+      "color": "#222222",
+      "roughness": 0.5,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable blackened iron texture, smooth forged surface, slight pitting, hand-painted style, top-down"
+    }
+  ],
+  "created": "2026-12-17T10:35:37Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8086,
+  "dims": [
+    0.519,
+    0.519,
+    0.95
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rötlich getönter Waschtisch mit rundem Becken, fehlendem Krug und ohne seitliche Griffe oder Eckbeschläge.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, untexturierter Waschtisch-Prototyp auf vier Beinen mit unterer Ablage, der grob an die Referenz erinnert, aber keine mittelalterlichen Details, Materialien oder den Keramikkrug aufweist.",
+      "geometry_problems": [
+        "Waschbecken: von rund/oval auf quadratisch mit abgerundeten Ecken ändern und eingelassen in die Platte bringen, Bezug Referenzmitte.",
+        "Krug: fehlenden Keramikkrug mit Henkel und Tülle auf dem Becken hinzufügen, statt des aktuellen Wasserhahn-Objekts.",
+        "Seitliche Griffe: zwei schwarze Eisengriffe links und rechts am Tischplattenrahmen hinzufügen, Bezug Referenzseitenansicht.",
+        "Ecknieten/Beschläge: schwarze Eisennieten und Eckbänder an Holzstößen und Beinanschlüssen hinzufügen, Bezug Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler, geschlossener mittelalterlicher Nachtschrank mit einer schwarzen Schale auf der Platte statt eines offenen Waschtischs mit vier Säulen und weißem Becken.",
+      "geometry_problems": [
+        "Korpus: Geschlossener Schrankkorpus mit Tür muss zu offenem Rahmen mit vier vertikalen, leicht verjüngten Holzbeinen an den Ecken und quadratischer unterer Ablage zwischen den Beinen umgebaut werden (Referenz: offene Säulenstruktur, ca. 0.95 m hoch).",
+        "Waschbecken: Schwarze lose Schale auf der Platte muss durch eingelassenes weißes quadratisches Keramikbecken mit abgerundeten Ecken in der Mitte der Platte ersetzt werden.",
+        "Krug: Fehlender weißer Keramikkrug mit Henkel und Tülle muss auf dem Waschbecken platziert werden.",
+        "Eisenbeschläge: Fehlende seitliche Metallgriffe links und rechts, Ecknieten/Bänder an Rahmen und Beinanschlüssen sowie Abflussrohr unter der Mitte müssen hinzugefügt werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hoher, grauer Standwaschständer mit zentraler Säule, rundem Becken und Podest statt eines kompakten hölzernen mittelalterlichen Waschstands mit vier Beinen und quadratischem Becken.",
+      "geometry_problems": [
+        "Beine: Ersetze die zentrale Säule durch vier zylindrische Holzbeine an den Ecken, ca. 0,9 m hoch, leicht verjüngt, senkrecht aufgestellt.",
+        "Becken/Tischplatte: Ersetze das runde Becken durch ein quadratisches Keramikbecken mit abgerundeten Ecken, eingelassen in eine dicke Holzplatte oben.",
+        "Krug: Platziere einen weißen Keramikkrug mit Henkel und Tülle in der Mitte auf dem Becken.",
+        "Beschläge: Füge seitliche schwarze Metallgriffe links und rechts am Rahmen sowie Ecknieten/Bänder an den Holzverbindungen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rötlich getönter Waschtisch mit rundem Becken, fehlendem Krug und ohne seitliche Griffe oder Eckbeschläge.",
+      "geometry_problems": [
+        "Waschbecken: Aktuell rund/oval, muss quadratisch mit abgerundeten Ecken und eingelassen in die Platte sein, ca. 0.30 x 0.30 m.",
+        "Krug: Fehlt komplett; schwarzen Wasserhahn und Flasche entfernen, weißen Keramikkrug mit Henkel und Tülle auf dem Becken platzieren.",
+        "Seitliche Griffe: Fehlen links und rechts am Rahmen; schwarze Eisengriffe ca. 0.10 m lang hinzufügen.",
+        "Untere Ablage: Aktuell runde Aussparung, muss quadratische Holzplatte zwischen den Beinen in ca. 0.30 m Höhe sein."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer Kasten mit runder Oberplatte und seitlichen Aussparungen, der kaum an einen mittelalterlichen Waschtisch erinnert.",
+      "geometry_problems": [
+        "Beine: Geschlossenen Mittelkasten durch vier separate zylindrische Holzbeine an den Ecken ersetzen, leicht verjüngt, Höhe ca. 0.75 m, mit quadratischer unterer Ablage dazwischen.",
+        "Tischplatte: Runde Oberplatte durch quadratische Holzplatte ersetzen (ca. 0.55 x 0.55 m), Waschbecken quadratisch mit abgerundeten Ecken in die Mitte einlassen.",
+        "Waschbecken: Rundes Becken durch quadratisches cremeweißes Keramikbecken ersetzen, Abflussloch in der Mitte anbringen.",
+        "Krug: Keramikkrug mit Henkel und Tülle auf dem Waschbecken platzieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1124412,
+    "model.fbx": 1838988
+  }
+}

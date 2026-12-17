@@ -1,0 +1,133 @@
+{
+  "id": "medieval-iron-bound-keg",
+  "name": "Medieval Iron-Bound Keg",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein kleines, bauchiges Holzfass mit drei Eisenreifen, Zapfhahn und Tragbügel, für Bier oder Met auf Taverne und Reise.",
+  "tags": [
+    "barrel",
+    "keg",
+    "ale",
+    "tavern",
+    "liquid",
+    "cooperage"
+  ],
+  "size_m": [
+    0.4,
+    0.4,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8B5A2B",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted vertical oak stave texture, curved planks, warm honey brown, stylized medieval fantasy"
+    },
+    {
+      "name": "iron",
+      "color": "#546E7A",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted wrought iron hoop texture, dark metal, riveted overlaps, weathered"
+    },
+    {
+      "name": "brass",
+      "color": "#D4AF37",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm gold, subtle scratches"
+    }
+  ],
+  "created": "2026-12-17T10:23:03Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8067,
+  "dims": [
+    0.339,
+    0.341,
+    0.55
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkles Fass mit zwei oberen Griffen statt Deckel, ohne Zapfhahn und Beschlagplatte.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkles Fass mit zwei oberen Griffen statt Deckel, ohne Zapfhahn und Beschlagplatte.",
+      "geometry_problems": [
+        "Deckel fehlt und wird durch zwei Griffe oben ersetzt; einen kreisförmigen Holzdeckel auf die Oberseite setzen.",
+        "Zapfhahn fehlt komplett; rechtsseitig in mittlerer Höhe einen Messing-Zapfhahn mit Hebel und Kappe hinzufügen.",
+        "Beschlagplatte oben rechts fehlt; eine rechteckige Eisenplatte hinzufügen, die den oberen Reifen überlappt.",
+        "Kette am Zapfhahn fehlt; eine Messingkette vom Zapfhahn herabhängend hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein schwarzer, zylindrischer Behälter ohne Deckel und Zapfhahn, der kein mittelalterliches Fass darstellt.",
+      "geometry_problems": [
+        "Korpus: Von zylindrischer Form in bauchige Fassform ändern, Mitte breiter als Ober- und Unterkante, oben und unten leicht verjüngt.",
+        "Oberteil: Offene Oberseite durch kreisförmigen Holzdeckel aus Planken ersetzen.",
+        "Zapfhahn: Fehlenden Messing-Zapfhahn rechtsseitig in mittlerer Höhe mit Hebel und Kappe hinzufügen.",
+        "Beschlagplatte: Fehlende rechteckige eiserne Platte oben rechts über dem oberen Reifen hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1126656,
+    "model.fbx": 1885916
+  }
+}
