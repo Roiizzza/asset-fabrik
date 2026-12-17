@@ -44,5 +44,6 @@
   "trellis_prompt": "sci-fi hard surface nutrient ration block with data strip",
   "build_notes": "The nutrient block is a primary box 0.15x0.05x0.04 meters. Five thin box segments divide the top face into equal portions. A narrow box along one long edge forms the data strip. Two small cylinders on the bottom act as grip pads. A flat box on the side serves as a label panel. Rounded corners are achieved by beveling the main box edges. All parts share a common center axis.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

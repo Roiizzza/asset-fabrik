@@ -43,5 +43,6 @@
   "trellis_prompt": "sci-fi hard surface matter fabricator dark metal cyan glow",
   "build_notes": "Base chassis is a large box with beveled edges. Print chamber is a box frame with a transparent scaled cylinder inside for the force field. Filament holder is a vertical cylinder on the back. Spool is a flat cylinder on the holder. Cooling fans are an array of small boxes with internal cylinders. Control panel is a flat box on front with button cylinders. Status light bar is a long thin box on top. Cable conduit is a torus segment running from back to bottom.",
   "created": "2026-12-16T14:46:38Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
