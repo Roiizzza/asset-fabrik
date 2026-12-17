@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T12:53:45Z",
-  "pending": 24,
+  "updated": "2026-12-17T12:53:55Z",
+  "pending": 23,
   "failed": 139,
-  "today": 42,
+  "today": 43,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 9
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 42,
-    "trixie": 42,
-    "vera": 175,
-    "ida": 24
+    "flo": 43,
+    "trixie": 43,
+    "vera": 180,
+    "ida": 23
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 6
     }
   ],
-  "total": 242,
+  "total": 243,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-wall-medbay-unit",
+      "name": "Sci-Fi Hard Surface Wall Medbay Unit",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T12:52:58Z"
+    },
     {
       "id": "retro-arcade-pixel-chocolate-bar",
       "name": "Retro Arcade Pixel Chocolate Bar",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T10:22:21Z"
-    },
-    {
-      "id": "medieval-storage-bench",
-      "name": "Medieval Storage Bench",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T10:21:32Z"
     }
   ]
 }

@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-hard-surface-wall-medbay-unit",
+  "name": "Sci-Fi Hard Surface Wall Medbay Unit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine wandmontierte medizinische Station mit Diagnosebildschirm, Medikamentenanschlüssen, Bedienfeld und Notfallbeleuchtung, clean und modular.",
+  "tags": [
+    "medbay",
+    "wall",
+    "sci-fi",
+    "hard-surface",
+    "medical"
+  ],
+  "size_m": [
+    0.5,
+    0.3,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "white_panel",
+      "color": "#E8EAED",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable sci-fi white plastic panel texture, subtle hex grid, clean panels, recessed lines"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#0A0A0A",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark glass screen texture, slight reflection, HUD grid lines, emissive cyan accents"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00F2FF",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable cyan anodized aluminum trim texture, sharp bevels, glowing edge lines"
+    }
+  ],
+  "created": "2026-12-17T12:52:58Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 5347,
+  "verts": 4010,
+  "dims": [
+    0.443,
+    0.119,
+    0.6
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein weißer, abgerundeter Sci-Fi-Kasten mit zwei Antennen, schwarzem Bildschirm und grünen Akzenten, dem viele feinere Details und die korrekte Cyan-Farbe fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, kantiger Wandschrank mit Lüftungsgitter und Antenne, der keinerlei Medbay-Details wie Bildschirm, Buchsen oder Griff aufweist.",
+      "geometry_problems": [
+        "Hauptkorpus: Kanten abrunden (Radius ca. 0.02 m), aktuell zu scharfkantig.",
+        "Bildschirm: Großes schwarzes Rechteck mit dunkelgrauem Rahmen oberhalb der Mitte am Hauptkorpus hinzufügen.",
+        "Seitenbuchsen: Drei gestapelte Zylinder mit Öffnungen nach rechts an der rechten Seite hinzufügen.",
+        "Bedienfeld: Grauer Streifen mit Tasten unter dem Bildschirm hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein weißer, abgerundeter Sci-Fi-Kasten mit zwei Antennen, schwarzem Bildschirm und grünen Akzenten, dem viele feinere Details und die korrekte Cyan-Farbe fehlen.",
+      "geometry_problems": [
+        "Antenne: Entferne die rechte der beiden Antennen, belasse nur eine einzelne Antenne mittig oben am Korpus.",
+        "Kabelanschlüsse: Füge unten links zwei schwarze Kabel mit Steckern neben die bestehenden Metallbuchsen hinzu.",
+        "Leuchtfeld: Ersetze den langen grünen Streifen unten rechts durch ein quadratisches Leuchtfeld mit grünem Leuchtrand und embossed Inschrift 'DC'.",
+        "Schrauben: Füge kleine silberne Schraubenköpfe an den vier Ecken des Hauptkorpus hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flacher, horizontaler grauer Kasten mit leuchtenden Streifen und gelben Eckakzenten, der keinerlei Ähnlichkeit mit der vertikalen Medstation-Referenz hat.",
+      "geometry_problems": [
+        "Hauptkorpus: Von horizontalem Flachbau in vertikalen Quader umformen, ca. 0.5 m breit, 0.3 m tief, 0.6 m hoch, mit abgerundeten Ecken.",
+        "Antenne: Fehlt komplett; mittig oben einen dünnen metallischen Zylinder (ca. 0.02 m Durchmesser, 0.05 m hoch) hinzufügen.",
+        "Seitenbuchsen: Auf der rechten Seite fehlen drei gestapelte Zylinder; diese mit Öffnungen nach rechts in Abständen von ca. 0.05 m hinzufügen.",
+        "Griff: Unter den Seitenbuchsen fehlt der schwarze Rechteckbügel; als Griff ca. 0.1 m breit und 0.03 m tief hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein weißes, zu tiefes Gerät mit Lüftergitter und Antenne, das nicht die flache wandmontierte Medbay-Einheit der Referenz wiedergibt.",
+      "geometry_problems": [
+        "Hauptkorpus: Tiefe von aktuell ca. 0.4 m auf 0.3 m reduzieren und Vorderseite flacher gestalten, um die wandmontierte Silhouette der Referenz (0.5 x 0.3 x 0.6 m) zu erreichen.",
+        "Bildschirm: Großes schwarzes Rechteck mit dunkelgrauem Rahmen oberhalb der Mitte des Korpus hinzufügen (Referenz: oberhalb Mitte, breit).",
+        "Bedienfeld: Direkt unter dem Bildschirm einen horizontalen grauen Streifen mit drei Tasten (grün, rot, orange) hinzufügen.",
+        "Seitenbuchsen: Auf der rechten Seite drei gestapelte zylindrische Anschlüsse mit Öffnungen nach rechts hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein untexturierter, weißer abgerundeter Quader mit Antenne und einem leuchtenden Feld, dem fast alle charakteristischen Details und Bauteile der Sci-Fi Medbay Unit fehlen.",
+      "geometry_problems": [
+        "Bildschirm: Das große schwarze Rechteck sitzt in der Frontansicht unten statt oben; vertikale Anordnung korrigieren, Bildschirm in oberen Drittel (ca. 0.2 m unter Oberkante) verschieben.",
+        "Seitenbuchsen: Drei gestapelte Zylinder auf der rechten Seite fehlen komplett; an der rechten Gehäuseseite in Höhe 0.25-0.45 m hinzufügen, Durchmesser ca. 0.03 m.",
+        "Griff: Schwarzer Rechteckbügel unter den rechten Seitenbuchsen fehlt; unterhalb der Buchsen anbringen, Breite ca. 0.06 m.",
+        "Kabelanschlüsse: Zwei schwarze Kabel mit Steckern an den unteren linken Buchsen fehlen; an den Buchsen befestigen, Kabellänge ca. 0.08 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 612816,
+    "model.fbx": 1511420
+  }
+}
