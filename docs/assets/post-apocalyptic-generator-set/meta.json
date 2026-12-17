@@ -1,0 +1,190 @@
+{
+  "id": "post-apocalyptic-generator-set",
+  "name": "Post-Apocalyptic Generator Set",
+  "category": "sci-fi",
+  "style": "post-apocalyptic",
+  "description": "Ein notdürftig zusammengebauter Dieselgenerator mit Rahmen, Motorblock, Tank, Auspuff, Bedienfeld, Luftfilter und Rädern, rough und funktional.",
+  "tags": [
+    "sci-fi",
+    "generator",
+    "power",
+    "survival",
+    "diesel"
+  ],
+  "size_m": [
+    0.6,
+    0.4,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "rusty_metal",
+      "color": "#8b4513",
+      "roughness": 0.9,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable heavy rusted iron texture, flaking paint, pitting, oil stains, top-down"
+    },
+    {
+      "name": "rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tire tread texture, worn rubber, cracks, top-down"
+    },
+    {
+      "name": "glass_gauge",
+      "color": "#224455",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cracked glass texture, scratches, grime, top-down"
+    }
+  ],
+  "created": "2026-12-17T09:59:36Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13574,
+  "dims": [
+    0.364,
+    0.601,
+    0.5
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein klobiger, niedrig-poly Dieselgenerator auf vier Rädern mit rostigem Oberteil, gesehen aus vier Ansichten, aber ohne klare Bedienfeld- oder Auspuffdetails.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober, fast einfarbig grauer Generator-Rahmen mit Motorblock und Basisplatte, der kaum rostige, gummierte oder glasige Details zeigt.",
+      "geometry_problems": [
+        "Räder: Vier funktionale Räder (Ø ca. 0.08 m) an den Ecken der Basisplatte fehlen oder sind nicht erkennbar; als runde Rollen hinzufügen.",
+        "Bedienfeld: Auf der Oberseite des Motorblocks fehlt ein erkennbares Bedienfeld; ein flaches Panel (ca. 0.2 x 0.1 m) aufsetzen.",
+        "Luftfilter: Das runde Bauteil vorne wirkt wie ein ungebildeter Klumpen; zu einem zylindrischen Luftfilter (Ø ca. 0.15 m, Höhe 0.2 m) ausformen.",
+        "Rahmenstreben: Die seitlichen Rahmenstreben sind zu dick und unregelmäßig; auf gleichmäßige Rohrprofile (ca. 0.04 m Durchmesser) glätten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer, kontrastarmer Low-Poly-Generator auf einem Stahlrahmen mit Rädern, gesehen aus vier Ansichten.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein post-apokalyptischer Generator auf einem Stahlrahmen mit Tank und Dachaufbau, der aus vier Ansichten gezeigt wird, aber an Detailreichtum und klarer Teileabgrenzung mangelt.",
+      "geometry_problems": [
+        "Rahmen: Die Eckstreben sind zu dünn und wirken instabil; verbreitere sie auf ca. 0.04 m und richte sie rechtwinklig zum Boden aus.",
+        "Tank: Der zylindrische Tank sitzt nicht bündig im Rahmen und ragt ungleichmäßig hervor; zentriere ihn mit maximal 0.02 m Überstand.",
+        "Räder: Die Räder sind zu klein und kaum sichtbar; vergrößere sie auf ca. 0.1 m Durchmesser und platziere sie unter den Rahmenecken.",
+        "Bedienfeld: Die Dachaufbauten bilden einen undefinierten Klumpen; trenne Bedienfeld und Auspuff deutlich mit mind. 0.05 m Abstand."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein klobiger, niedrig-poly Dieselgenerator auf vier Rädern mit rostigem Oberteil, gesehen aus vier Ansichten, aber ohne klare Bedienfeld- oder Auspuffdetails.",
+      "geometry_problems": [
+        "Oberes Gehäuse (Tank/Motorblock): Erhabene Bedienfeld-Platte und Luftfilter-Ansatz hinzufügen, ca. 0.05 m hoch, zentriert auf der Oberseite, da derzeit zu glatt und ohne funktionale Details.",
+        "Alle vier Räder: Durchmesser und Breite um ca. 0.05 m reduzieren, da sie im Verhältnis zum Rahmen überdimensioniert wirken.",
+        "Unterer Querrahmen: Zwischen den Achsen ausrichten und starr mit den Radnaben verbinden, da er durchhängt und lose wirkt.",
+        "Rechte Seite des Motorblocks: Gebogenes Auspuffrohr anbringen, ca. 0.1 m lang, nach oben gerichtet, da der geforderte Auspuff fehlt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rostiges Kettenfahrzeug mit Motorblock und Rahmen, das eher wie ein kleiner Panzer denn wie ein Dieselgenerator mit Rädern wirkt.",
+      "geometry_problems": [
+        "Ersetze das Kettenlaufwerk durch vier separate Räder an den Ecken des Rahmens, jedes mit Durchmesser ca. 0.15 m und Breite ca. 0.08 m, statt der aktuellen durchgehenden Ketten.",
+        "Füge ein Bedienfeld auf der Oberseite des Motorblocks hinzu, ca. 0.2 m breit und 0.15 m tief, mit einfachen Schaltern und Anzeigen.",
+        "Füge einen Luftfilter an der Seite des Motorblocks hinzu, zylindrisch, ca. 0.1 m Durchmesser und 0.15 m Höhe.",
+        "Verkürze den Tank auf ca. 0.3 m Länge und reduziere den Durchmesser auf ca. 0.15 m, da er aktuell zu lang und zu dick im Verhältnis zum Rahmen ist."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1153940,
+    "model.fbx": 2152716
+  }
+}

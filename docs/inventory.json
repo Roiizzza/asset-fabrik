@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T09:54:43Z",
-  "count": 230,
+  "generated": "2026-12-17T10:03:31Z",
+  "count": 231,
   "usable": 27,
-  "triangles": 2014314,
+  "triangles": 2024314,
   "by_pack": {
     "Allrounder": {
-      "count": 142,
+      "count": 143,
       "categories": {
         "characters-accessories": 18,
         "food": 17,
@@ -18,7 +18,7 @@
         "decoration": 10,
         "tools": 9,
         "architecture": 7,
-        "sci-fi": 3
+        "sci-fi": 4
       }
     },
     "Mittelalter-Fantasy": {
@@ -3579,6 +3579,40 @@
       "bytes": {
         "model.glb": 1132900,
         "model.fbx": 1909452
+      }
+    },
+    {
+      "id": "post-apocalyptic-generator-set",
+      "name": "Post-Apocalyptic Generator Set",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.364,
+        0.601,
+        0.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T09:59:36Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "generator",
+        "power",
+        "survival",
+        "diesel"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-generator-set/model.glb",
+        "preview": "assets/post-apocalyptic-generator-set/preview.webp",
+        "fbx": "assets/post-apocalyptic-generator-set/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1153940,
+        "model.fbx": 2152716
       }
     },
     {

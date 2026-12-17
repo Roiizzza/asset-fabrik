@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T09:54:43Z",
-  "pending": 32,
+  "updated": "2026-12-17T10:03:31Z",
+  "pending": 31,
   "failed": 127,
-  "today": 30,
+  "today": 31,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 2
+    "affected": 0
   },
   "ai_today": {
-    "flo": 30,
-    "trixie": 30,
-    "vera": 125,
-    "ida": 32
+    "flo": 31,
+    "trixie": 31,
+    "vera": 130,
+    "ida": 31
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 11
     }
   ],
-  "total": 230,
+  "total": 231,
   "recent": [
+    {
+      "id": "post-apocalyptic-generator-set",
+      "name": "Post-Apocalyptic Generator Set",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T09:59:36Z"
+    },
     {
       "id": "retro-arcade-pixel-wristwatch",
       "name": "Retro Arcade Pixel Wristwatch",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T03:37:23Z"
-    },
-    {
-      "id": "retro-arcade-power-glove",
-      "name": "Retro Arcade Power Glove",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T02:49:19Z"
     }
   ]
 }
