@@ -43,6 +43,6 @@
   "trellis_prompt": "cartoon chunky turkey leg with thick bone, stylized meat, game asset",
   "build_notes": "The main meat volume is a large tapered cylinder scaled wider at the top. A shorter, thicker cylinder forms the bone protruding from the bottom. Two flattened spheres create the knobby cartilage ends on the bone. Four flattened boxes are rotated around the bone base to simulate meat tapering. Three small flattened cones add gristle detail near the joint. The whole assembly is scaled to roughly 40cm height.",
   "created": "2026-12-17T14:14:15Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
