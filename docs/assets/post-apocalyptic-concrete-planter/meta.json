@@ -1,0 +1,196 @@
+{
+  "id": "post-apocalyptic-concrete-planter",
+  "name": "Post-Apocalyptic Concrete Planter",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Ein schwerer, rissiger Betonpflanzer mit vertrocknetem Busch, freiliegender Bewehrung und Graffiti.",
+  "tags": [
+    "planter",
+    "concrete",
+    "dead-plant",
+    "wasteland",
+    "ruin"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "concrete",
+      "color": "#a8a8a8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered concrete texture with cracks, stains and aggregate exposure, top-down"
+    },
+    {
+      "name": "rebar_rust",
+      "color": "#8b4513",
+      "roughness": 0.6,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusty corroded steel rebar texture, top-down"
+    },
+    {
+      "name": "dead_wood",
+      "color": "#5d4037",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dry cracked dark bark texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T01:29:07Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 15548,
+  "dims": [
+    0.727,
+    0.722,
+    0.7
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein glatter, rissfreier Betonpflanzer mit grünem Bewuchs, dem die charakteristischen Risse, die rostige Bewehrung und das Graffiti fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer Betonkübel mit horizontalen Rillen und Sockel, ohne Risse, tote Äste oder Substrat, der der Referenz nur grob ähnelt.",
+      "geometry_problems": [
+        "Aussenkorpus: Horizontale Rillen entfernen und stattdessen spinnenetzartige Risse auf allen Außenflächen hinzufügen (Rissbreite ca. 0.01 m, Tiefe ca. 0.005 m).",
+        "Innenöffnung: Zentrale tote Holzstäbe (dead_wood) hinzufügen, senkrecht, ragen ca. 0.15 m aus der Öffnung heraus, Durchmesser ca. 0.015 m.",
+        "Innenboden: Substrat/Kies innen unten hinzufügen, Höhe ca. 0.05 m.",
+        "Oberrand: Oberrand uneben gestalten, Abweichung von der Geraden ca. 0.01-0.02 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder, dunkelgrauer Blumentopf mit grünen Pflanzen statt eines kubischen, rissigen Betonpflanzers mit vertrocknetem Busch und freiliegender Bewehrung.",
+      "geometry_problems": [
+        "Aussenkorpus: Von runder, konischer Tonnenform in kubusförmigen Quader mit scharfen Kanten ändern, Breite 0.6 m, Tiefe 0.6 m, Höhe 0.7 m.",
+        "Öffnung: Von runder Öffnung in quadratische Öffnung oben ändern, Innenrand abgeschrägt ausführen.",
+        "Stäbe: Dünne vertikale Holzstäbe (totes Holz) zentral aus der Öffnung ragen lassen, statt grünem Laub.",
+        "Oberfläche: Spinnenetzartige Risse und poröse Struktur auf allen Aussenflächen hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, tonnenförmiger Behälter mit schuppiger Oberfläche statt eines kubischen Betonpflanzers mit senkrechten Holzstäben.",
+      "geometry_problems": [
+        "Aussenkorpus: Von runder Tonne zu kubischem Quader mit quadratischer Öffnung umformen, Kanten schärfen, Zielmasse ca. 0.6m x 0.6m x 0.7m.",
+        "Stäbe: Fünf dünne senkrechte Holzstäbe zentral in die Öffnung setzen, ca. 0.2m über den Rand ragen lassen.",
+        "Innenrand: Abgeschrägten Betonrand an der Öffnung hinzufügen, statt offener runder Kante.",
+        "Substrat: Kies/Erde im Inneren unten hinzufügen, ca. 0.1m hoch."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober, stark poröser Betonblock mit quadratischer Öffnung und einigen herausragenden Holzstäben, der die Grundform eines Pflanzers andeutet, aber keine klaren Risse oder Bewehrung zeigt.",
+      "geometry_problems": [
+        "Aussenkorpus: Kanten zu abgerundet und unregelmäßig; auf sauberen Kubus mit scharfen Kanten und quadratischer Öffnung oben zurückformen, Seitenlänge ca. 0.6 m, Höhe ca. 0.7 m.",
+        "Innenrand: Oberer Innenrand fehlt als abgeschrägte Kante; als abgeschrägte Betonkante ausarbeiten, Einfassungstiefe ca. 0.05 m.",
+        "Aussenflächen: Keine spinnenetzartigen Risse sichtbar; als schmale Vertiefungen in alle Aussenseiten einarbeiten, Rissbreite ca. 0.01 m.",
+        "Stäbe: Zu wenige und zu kurze Holzstäbe; mehrere dünne Zylinder (Durchmesser ca. 0.02 m, Länge ca. 0.15 m) zentral und senkrecht aus der Öffnung ragen lassen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein glatter, rissfreier Betonpflanzer mit grünem Bewuchs, dem die charakteristischen Risse, die rostige Bewehrung und das Graffiti fehlen.",
+      "geometry_problems": [
+        "Aussenkorpus: Füge spinnenetzartige Risse auf allen Aussenflächen hinzu, Rissentiefe ca. 0.02 m, basierend auf der Referenz.",
+        "Innenrand: Mache den Innenrand abgeschrägt und uneben statt glatt, Abweichung ca. 0.04 m von der aktuellen Kante.",
+        "Stäbe: Ersetze das grüne Gebüsch durch zentrale, senkrechte tote Holzstäbe, die ca. 0.15 m aus der Öffnung ragen.",
+        "Oberrand: Gestalte den oberen Rand uneben und ausgebrochen statt glatt, Unebenheiten ca. 0.03 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1156180,
+    "model.fbx": 2123948
+  }
+}

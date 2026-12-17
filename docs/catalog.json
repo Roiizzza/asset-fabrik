@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T01:33:31Z",
-  "count": 217,
+  "generated": "2026-12-17T01:39:33Z",
+  "count": 219,
   "categories": {
     "containers": 21,
     "architecture": 20,
@@ -8,11 +8,11 @@
     "decoration": 20,
     "tools": 19,
     "vehicles": 19,
+    "weapons": 18,
     "furniture": 18,
-    "weapons": 17,
+    "nature": 17,
     "food": 16,
     "characters-accessories": 16,
-    "nature": 16,
     "sci-fi": 15
   },
   "license": {
@@ -20,6 +20,118 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-concrete-planter",
+      "name": "Post-Apocalyptic Concrete Planter",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein schwerer, rissiger Betonpflanzer mit vertrocknetem Busch, freiliegender Bewehrung und Graffiti.",
+      "tags": [
+        "planter",
+        "concrete",
+        "dead-plant",
+        "wasteland",
+        "ruin"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.727,
+        0.722,
+        0.7
+      ],
+      "created": "2026-12-17T01:29:07Z",
+      "method": "trellis",
+      "materials": [
+        "concrete",
+        "rebar_rust",
+        "dead_wood"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-concrete-planter/model.glb",
+        "preview": "assets/post-apocalyptic-concrete-planter/preview.webp",
+        "fbx": "assets/post-apocalyptic-concrete-planter/model.fbx",
+        "concept": "assets/post-apocalyptic-concrete-planter/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156180,
+        "model.fbx": 2123948
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein glatter, rissfreier Betonpflanzer mit grünem Bewuchs, dem die charakteristischen Risse, die rostige Bewehrung und das Graffiti fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "fantasy-crossbow",
+      "name": "Fantasy Crossbow",
+      "category": "weapons",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Eine handbemalte Fantasy-Armbrust mit Holzschaft, Stahlbogen, Sehne und aufgesetztem Köcher für Bolzen.",
+      "tags": [
+        "crossbow",
+        "ranged-weapon",
+        "fantasy",
+        "wood-steel",
+        "quiver"
+      ],
+      "tris": 8267,
+      "dims": [
+        1.496,
+        1.359,
+        0.5
+      ],
+      "created": "2026-12-17T01:26:16Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "forged_steel",
+        "leather_wrap"
+      ],
+      "files": {
+        "glb": "assets/fantasy-crossbow/model.glb",
+        "preview": "assets/fantasy-crossbow/preview.webp",
+        "fbx": "assets/fantasy-crossbow/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 973488,
+        "model.fbx": 1912572
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine handbemalte Low-Poly Fantasy-Armbrust mit Holzschaft, Stahlbogen und Köcher, die grob erkennbar ist aber klobige Formen und Verbindungsprobleme aufweist.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 1,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "medieval-stone-staircase",
       "name": "Medieval Stone Staircase",

@@ -1,0 +1,110 @@
+{
+  "id": "fantasy-crossbow",
+  "name": "Fantasy Crossbow",
+  "category": "weapons",
+  "style": "hand-painted fantasy",
+  "description": "Eine handbemalte Fantasy-Armbrust mit Holzschaft, Stahlbogen, Sehne und aufgesetztem Köcher für Bolzen.",
+  "tags": [
+    "crossbow",
+    "ranged-weapon",
+    "fantasy",
+    "wood-steel",
+    "quiver"
+  ],
+  "size_m": [
+    0.8,
+    0.2,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted oak wood grain texture, stylized planks, warm brown tones, visible brush strokes, top-down"
+    },
+    {
+      "name": "forged_steel",
+      "color": "#4a4a4a",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted dark steel texture, hammered finish, subtle rust edges, fantasy style, top-down"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#3d2b1f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted leather texture, stitched seams, worn dark brown, fantasy style, top-down"
+    }
+  ],
+  "created": "2026-12-17T01:26:16Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8267,
+  "verts": 7024,
+  "dims": [
+    1.496,
+    1.359,
+    0.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine handbemalte Low-Poly Fantasy-Armbrust mit Holzschaft, Stahlbogen und Köcher, die grob erkennbar ist aber klobige Formen und Verbindungsprobleme aufweist.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine handbemalte Low-Poly Fantasy-Armbrust mit Holzschaft, Stahlbogen und Köcher, die grob erkennbar ist aber klobige Formen und Verbindungsprobleme aufweist.",
+      "geometry_problems": [
+        "Köcher: Zu hoch am Schaft positioniert und wirkt lose, soll flacher aufgesetzt und 0.05 m tiefer sitzen.",
+        "Sehne: In der Seitenansicht unterbrochen und nicht durchgängig zwischen den Bogenenden gespannt, soll durchgehend verlaufen.",
+        "Abzugsbügel: Steckt teilweise im Holzschaft und ist nicht klar erkennbar, soll 0.02 m herausragen.",
+        "Bogenenden: Asymmetrisch zum Schaft ausgerichtet, sollen symmetrisch und parallel zur Schussrichtung stehen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 973488,
+    "model.fbx": 1912572
+  }
+}

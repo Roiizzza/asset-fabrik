@@ -44,5 +44,6 @@
   "trellis_prompt": "retro arcade sci-fi teleport beacon glowing rings antenna hazard stripes",
   "build_notes": "A square box base plate anchors the structure. A tall central box column forms the core. Three torus rings float at intervals around the column for the teleport effect. A cylinder antenna tops the column with a cone tip. Four box fins attach at the base for stability. Cylinder conduits run up the sides. A front box panel holds a pixel display. Yellow-black hazard stripes wrap the base.",
   "created": "2026-12-16T21:33:21Z",
-  "attempts": 1
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

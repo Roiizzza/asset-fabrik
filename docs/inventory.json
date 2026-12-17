@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-17T01:33:31Z",
-  "count": 217,
+  "generated": "2026-12-17T01:39:33Z",
+  "count": 219,
   "usable": 27,
-  "triangles": 1889264,
+  "triangles": 1907531,
   "by_pack": {
     "Allrounder": {
-      "count": 132,
+      "count": 134,
       "categories": {
         "characters-accessories": 16,
         "food": 16,
         "vehicles": 16,
-        "nature": 13,
+        "nature": 14,
         "furniture": 12,
         "containers": 11,
         "props": 11,
+        "weapons": 11,
         "decoration": 10,
-        "weapons": 10,
         "tools": 8,
         "architecture": 7,
         "sci-fi": 2
@@ -2892,6 +2892,41 @@
       }
     },
     {
+      "id": "post-apocalyptic-concrete-planter",
+      "name": "Post-Apocalyptic Concrete Planter",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.727,
+        0.722,
+        0.7
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T01:29:07Z",
+      "method": "trellis",
+      "tags": [
+        "planter",
+        "concrete",
+        "dead-plant",
+        "wasteland",
+        "ruin"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-concrete-planter/model.glb",
+        "preview": "assets/post-apocalyptic-concrete-planter/preview.webp",
+        "fbx": "assets/post-apocalyptic-concrete-planter/model.fbx",
+        "concept": "assets/post-apocalyptic-concrete-planter/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156180,
+        "model.fbx": 2123948
+      }
+    },
+    {
       "id": "post-apocalyptic-geometric-succulent",
       "name": "Post-Apocalyptic Geometric Succulent",
       "theme": null,
@@ -4363,6 +4398,40 @@
       "bytes": {
         "model.glb": 486196,
         "model.fbx": 1597372
+      }
+    },
+    {
+      "id": "fantasy-crossbow",
+      "name": "Fantasy Crossbow",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "hand-painted fantasy",
+      "tris": 8267,
+      "dims": [
+        1.496,
+        1.359,
+        0.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T01:26:16Z",
+      "method": "trellis",
+      "tags": [
+        "crossbow",
+        "ranged-weapon",
+        "fantasy",
+        "wood-steel",
+        "quiver"
+      ],
+      "files": {
+        "glb": "assets/fantasy-crossbow/model.glb",
+        "preview": "assets/fantasy-crossbow/preview.webp",
+        "fbx": "assets/fantasy-crossbow/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 973488,
+        "model.fbx": 1912572
       }
     },
     {
