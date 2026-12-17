@@ -44,5 +44,6 @@
   "trellis_prompt": "post-apocalyptic scrap metal shelving unit with wooden planks",
   "build_notes": "The shelving unit uses four vertical box posts 0.05x0.05x1.8 meters. Horizontal box shelves 1.0x0.4x0.03 meters sit at three heights. Scavenged pipes are cylinders 0.03 radius running front-to-back as side rails. Wooden planks are boxes 1.0x0.4x0.02 on each shelf level. Diagonal box braces reinforce the back corners. A box base plate 1.0x0.4x0.05 sits on the floor. Total 8+ distinct primitives.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 6 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
