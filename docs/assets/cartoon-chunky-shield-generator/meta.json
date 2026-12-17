@@ -1,0 +1,154 @@
+{
+  "id": "cartoon-chunky-shield-generator",
+  "name": "Cartoon Chunky Shield Generator",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Ein kompakter, bunter Schild-Generator mit großem Emissionsring, Kühlrippen und Kapazitätsbatterien. Klare Formen, übertriebene Proportionen.",
+  "tags": [
+    "shield",
+    "generator",
+    "sci-fi",
+    "cartoon",
+    "energy"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "bright_plastic",
+      "color": "#FF9F1C",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glossy plastic texture, vibrant orange, top-down"
+    },
+    {
+      "name": "glowing_energy",
+      "color": "#FFF176",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive energy field texture, animated cyan glow, top-down"
+    },
+    {
+      "name": "metal_accent",
+      "color": "#4DB6AC",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T02:23:28Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8131,
+  "dims": [
+    1.16,
+    0.511,
+    1.2
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein orangefarbener Torus mit cyanem Kern und Antennen, aber der linke rechteckige Block und der cyan Aufsatz mit Schlitzen fehlen oder sind nicht erkennbar, und die Farben sind zu dunkel/braun statt v",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      2,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein dunkelgrauer, beiniger Generator mit gepanzerter Rundform statt des orangefarbenen Ring-Generators mit Cyan-Kern.",
+      "geometry_problems": [
+        "Ersetze den dunkelgrauen, runden Körper durch einen dominanten orangefarbenen Torus-Ring (ca. 0.6 m Durchmesser) mit einem seitlich angebrachten orangefarbenen Quader-Block (ca. 0.3 x 0.2 x 0.4 m) links daran.",
+        "Füge einen cyanfarbenen, prismatischen Kern (ca. 0.2 m) in die Mitte des Rings vorn ein.",
+        "Füge dünne dunkel-türkise Antennen-Stangen (ca. 0.15 m) oben und seitlich schräg nach außen hinzu.",
+        "Setze einen cyanfarbenen Quader-Aufsatz (ca. 0.15 x 0.15 x 0.2 m) mit horizontalen Lüftungsschlitzen auf den linken Block."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein schwarzer, dünner Sci-Fi-Ring mit gelbem Kern statt eines orangefarbenen, klobigen Schild-Generators mit linkem Block und Antennen.",
+      "geometry_problems": [
+        "Hauptring: Ersetzen Sie den schwarzen Ring durch einen klobigen, orangefarbenen Torus mit ca. 0.6 m Durchmesser und 0.2 m Dicke, zentriert im Objekt.",
+        "Linker Block: Fügen Sie linksseitig am Ring einen rechteckigen orangefarbenen Quader (ca. 0.3 m breit, 0.2 m tief, 0.4 m hoch) hinzu, der mit dem Ring verbunden ist.",
+        "Zentraler Kern: Platzieren Sie einen leuchtenden, cyanfarbenen prismatischen Kern (ca. 0.2 m Durchmesser) in der Mitte des Rings.",
+        "Antennen und Aufsatz: Bringen Sie oben und seitlich dünne dunkel-türkise Antennen an sowie einen cyanfarbenen Quader-Aufsatz mit horizontalen Schlitzen auf dem linken Block an."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein orangefarbener Torus mit cyanem Kern und Antennen, aber der linke rechteckige Block und der cyan Aufsatz mit Schlitzen fehlen oder sind nicht erkennbar, und die Farben sind zu dunkel/braun statt v",
+      "geometry_problems": [
+        "Rechter Block fehlt: Füge links am Ring einen rechteckigen Quader hinzu, schmaler als der Ringdurchmesser, ca. 0,3 m breit, 0,6 m hoch, 0,4 m tief, rechtwinklig und abgesetzt.",
+        "Cyaner Aufsatz fehlt: Setze oben auf den linken Block einen cyanen Quader mit horizontalen Lüftungsschlitzen, ca. 0,2 m x 0,2 m x 0,1 m.",
+        "Zentraler Kern falsch: Ersetze den Kern durch einen prismatischen cyan Körper mit heller gelb-weißer Leuchtmitte.",
+        "Ring zu klobig: Reduziere den Querschnitt des orangefarbenen Rings, damit Breite und Höhe ca. 1:1 sind und der Ring nicht wie ein dicker Donut wirkt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132900,
+    "model.fbx": 1909452
+  }
+}

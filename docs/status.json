@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T02:20:25Z",
-  "pending": 20,
-  "failed": 116,
-  "today": 21,
+  "updated": "2026-12-17T02:24:19Z",
+  "pending": 16,
+  "failed": 119,
+  "today": 22,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 21,
-    "trixie": 21,
-    "vera": 93,
-    "ida": 20
+    "flo": 22,
+    "trixie": 22,
+    "vera": 96,
+    "ida": 16
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 1
     }
   ],
-  "total": 221,
+  "total": 222,
   "recent": [
+    {
+      "id": "cartoon-chunky-shield-generator",
+      "name": "Cartoon Chunky Shield Generator",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T02:23:28Z"
+    },
     {
       "id": "modular-power-cell-crate",
       "name": "Modular Power Cell Crate",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:49:34Z"
-    },
-    {
-      "id": "post-apocalyptic-drum-stove",
-      "name": "Post-Apocalyptic Drum Stove",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T00:46:29Z"
     }
   ]
 }

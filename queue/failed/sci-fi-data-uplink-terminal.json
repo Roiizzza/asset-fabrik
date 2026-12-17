@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly sci-fi hard surface data terminal with antenna array, titanium hull,",
   "build_notes": "The base is a large box primitive. A central cylinder forms the antenna mast. Four corner stabilizers are thin boxes angled outward. The top antenna array uses three scaled boxes and a sphere tip. A front panel box holds the screen glass material. A sliding keyboard tray is a thin box on rails. Cable ports are small cylinders on the rear. Status lights are small spheres embedded in the hull.",
   "created": "2026-12-16T15:47:34Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

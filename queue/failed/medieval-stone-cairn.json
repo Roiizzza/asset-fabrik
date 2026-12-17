@@ -36,6 +36,6 @@
   "trellis_prompt": "medieval stone cairn stacked rough stones with moss",
   "build_notes": "The cairn consists of nine irregular boxes of varying sizes stacked in a tapered pile. Each stone is a box with slight random scaling. Four prisms serve as angular capstones at the top. Thin flattened boxes represent moss patches on the upper surfaces. Small cylinders act as pebbles lodged in gaps. The base stones are wider boxes for stability. The overall silhouette remains blocky and geometric.",
   "created": "2026-12-16T15:45:25Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

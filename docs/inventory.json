@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T02:20:25Z",
-  "count": 221,
+  "generated": "2026-12-17T02:24:19Z",
+  "count": 222,
   "usable": 27,
-  "triangles": 1927531,
+  "triangles": 1937531,
   "by_pack": {
     "Allrounder": {
-      "count": 134,
+      "count": 135,
       "categories": {
         "characters-accessories": 16,
         "food": 16,
@@ -18,7 +18,7 @@
         "decoration": 10,
         "tools": 8,
         "architecture": 7,
-        "sci-fi": 2
+        "sci-fi": 3
       }
     },
     "Mittelalter-Fantasy": {
@@ -3371,6 +3371,41 @@
       "bytes": {
         "model.glb": 1062128,
         "model.fbx": 1715148
+      }
+    },
+    {
+      "id": "cartoon-chunky-shield-generator",
+      "name": "Cartoon Chunky Shield Generator",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.16,
+        0.511,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T02:23:28Z",
+      "method": "trellis",
+      "tags": [
+        "shield",
+        "generator",
+        "sci-fi",
+        "cartoon",
+        "energy"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-shield-generator/model.glb",
+        "preview": "assets/cartoon-chunky-shield-generator/preview.webp",
+        "fbx": "assets/cartoon-chunky-shield-generator/model.fbx",
+        "concept": "assets/cartoon-chunky-shield-generator/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132900,
+        "model.fbx": 1909452
       }
     },
     {
