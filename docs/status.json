@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T12:55:39Z",
-  "pending": 23,
+  "updated": "2026-12-17T13:02:34Z",
+  "pending": 32,
   "failed": 139,
   "today": 43,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 2
   },
   "ai_today": {
     "flo": 43,
     "trixie": 43,
     "vera": 180,
-    "ida": 23
+    "ida": 32
   },
   "themes": [
     {
@@ -20,14 +20,14 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 61,
-      "pending": 9
+      "pending": 11
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 33,
-      "pending": 6
+      "pending": 10
     }
   ],
   "total": 243,
