@@ -43,7 +43,7 @@
   "trellis_prompt": "sci-fi reactor cooling unit cylinder radial fins teal glow pipes metal",
   "build_notes": "A large vertical cylinder forms the core. A hollow cylinder on top acts as the intake manifold. A similar one at the bottom is the outlet. 12 long thin boxes radiate outwards as cooling fins. Two thick torus sections at top and bottom connect the fins. Two large cylinders on the side are pipe connectors. A helical thin torus wraps the core for the coolant glow. Small boxes on the casing are sensor clusters. Flat cylinders on the ends are maintenance hatches.",
   "created": "2026-12-17T14:19:48Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
