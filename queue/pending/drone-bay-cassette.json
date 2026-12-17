@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi hard surface drone cassette container sliding door mint lights gold po",
   "build_notes": "The main hull is a large hollow box with wall thickness. The sliding door is a thinner box moving on cylindrical rail guides at top and bottom. Four corner boxes act as magnetic locking clamps with cylinder pistons. Internal drone rails are long thin boxes with triangular prism stops. A front panel box houses gold contact cylinders for data/power. Status light arrays are rows of flat cylinders along the side panels. A recessed carry handle is a half-torus cut into the top face.",
   "created": "2026-12-17T08:44:14Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

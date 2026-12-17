@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T11:22:50Z",
-  "pending": 26,
-  "failed": 129,
+  "updated": "2026-12-17T11:24:04Z",
+  "pending": 25,
+  "failed": 130,
   "today": 41,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 0
+    "affected": 2
   },
   "ai_today": {
     "flo": 41,
     "trixie": 41,
     "vera": 170,
-    "ida": 26
+    "ida": 25
   },
   "themes": [
     {
@@ -27,7 +27,7 @@
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 33,
-      "pending": 10
+      "pending": 9
     }
   ],
   "total": 241,

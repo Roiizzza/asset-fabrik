@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi hard surface portable sensor array tripod deployable metal cyan lights",
   "build_notes": "The tripod base uses three tapered boxes for legs with cylinder hinges. A central vertical box forms the mast. The sensor head is a large flattened box with a front-facing cylinder lens. Four thin box antennas protrude from the head corners. A rectangular box on the mast houses the control panel with extruded button cylinders. Coolant pipes are thin cylinders running along the mast. Accent strips are thin flattened boxes along panel edges.",
   "created": "2026-12-17T08:44:14Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

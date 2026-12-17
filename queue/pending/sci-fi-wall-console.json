@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi hard surface wall console fold keyboard holo projector gold trim",
   "build_notes": "Main housing is a flat box mounted on a backplate box. Fold-down keyboard is a thinner box connected via a small cylinder hinge. Hologram projector on top is a cylinder with a cone tip. Status light bars are long thin boxes along the top and bottom edges. Side vents are arrays of thin tall boxes. Central screen is a recessed box with a glass plane. Decorative corner brackets are small triangular prisms. Cable ports on bottom are small cylinders.",
   "created": "2026-12-17T09:48:28Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
