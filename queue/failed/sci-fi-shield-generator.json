@@ -44,6 +44,6 @@
   "trellis_prompt": "sci-fi hard surface cylindrical shield generator with emitter rings",
   "build_notes": "The generator base is a flat cylinder 0.6 diameter x 0.1 height. A central cylinder 0.3 diameter x 1.0 height forms the core. Three thin torus rings at 0.25, 0.5, 0.75 heights act as emitters. Four box-shaped cooling fins radiate from the core mid-section. A box mount at the bottom connects to floor. Small spheres detail bolt heads on fins. The emitter rings are slightly larger than core diameter.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T11:26:02Z",
-  "pending": 25,
-  "failed": 130,
-  "today": 41,
+  "updated": "2026-12-17T11:36:17Z",
+  "pending": 23,
+  "failed": 131,
+  "today": 42,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 41,
-    "trixie": 41,
-    "vera": 170,
-    "ida": 25
+    "flo": 42,
+    "trixie": 42,
+    "vera": 175,
+    "ida": 23
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 9
     }
   ],
-  "total": 241,
+  "total": 242,
   "recent": [
+    {
+      "id": "retro-arcade-pixel-chocolate-bar",
+      "name": "Retro Arcade Pixel Chocolate Bar",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T11:32:00Z"
+    },
     {
       "id": "cute-pastel-heart-purse",
       "name": "Cute Pastel Heart Purse",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T10:21:32Z"
-    },
-    {
-      "id": "sci-fi-mag-lift-mover",
-      "name": "Sci-Fi Mag-Lift Mover",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T10:18:21Z"
     }
   ]
 }

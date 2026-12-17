@@ -1,0 +1,193 @@
+{
+  "id": "retro-arcade-pixel-chocolate-bar",
+  "name": "Retro Arcade Pixel Chocolate Bar",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "Ein pixelartiger Schokoriegel in Retro-Arcade-Optik, bestehend aus Blocksegmenten, Verpackungsfalten und Etikett.",
+  "tags": [
+    "chocolate",
+    "retro",
+    "pixel"
+  ],
+  "size_m": [
+    0.12,
+    0.05,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "chocolate",
+      "color": "#A66A3A",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark chocolate texture, top-down"
+    },
+    {
+      "name": "foil_wrapper",
+      "color": "#5C3A2A",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable metallic foil wrapper texture, top-down"
+    },
+    {
+      "name": "label",
+      "color": "#8B2525",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable paper label texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T11:32:00Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7446,
+  "verts": 3938,
+  "dims": [
+    0.4,
+    0.535,
+    0.06
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein flacher pixelierter Quader in Beige-Braun ohne abgebrochene vordere-rechte Ecke und ohne schwarze Kontur, der nur grob an einen Schokoriegel erinnert.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein flacher, einfarbig pixelig texturierter Quader ohne abgebrochene Ecke und ohne schwarze Kontur, der nur grob an einen Schokoriegel erinnert.",
+      "geometry_problems": [
+        "Abgebrochene Ecke vorn rechts fehlt: Entferne an der vorderen-rechten Ecke einen ca. 0.02 x 0.02 x 0.03 m großen Quader-Bereich, um die abgebrochene Ecke mit sichtbarer Bruchfläche zu erzeugen.",
+        "Schwarze Kontur fehlt: Füge an allen Geometriekanten eine schwarze Umrandung (Linie oder dünne Geometrie, ca. 0.002 m stark) hinzu.",
+        "Separate Oberplatte fehlt: Modelliere eine separate, hellbraune Oberplatte als dünnen Quader (ca. 0.005 m hoch), die leicht kleiner als der Grundriss ist und auf dem Hauptkörper aufliegt.",
+        "Rasterung auf Oberseite fehlt: Fräse auf der Oberplatte eingesenkte Linien, die die Fläche in 6 Segmente (2x3) unterteilen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, gestapelter Pixel-Block mit seitlichen Stufen und einem Gesichts-Muster vorne, der nicht an einen flachen Schokoriegel erinnert.",
+      "geometry_problems": [
+        "Hauptkörper: Reduziere die Gesamthöhe auf ca. 0.06 m und entferne die seitlichen Stufen/Kanten, sodass ein flacher Quader entsteht.",
+        "Oberplatte: Füge eine 2x3 Rasterung (eingesenkte Linien) auf die Oberplatte hinzu, die die Fläche in 6 Segmente teilt.",
+        "Vordere-rechte Ecke: Entferne das Material an der vorderen-rechten Ecke, sodass eine abgebrochene Ecke mit sichtbarer Bruchfläche entsteht.",
+        "Vorderseite: Entferne die roten und weißen Pixel-Muster (Gesicht) an der Vorderseite, die nicht zur Referenz gehören."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein flacher pixelierter Quader in Beige-Braun ohne abgebrochene vordere-rechte Ecke und ohne schwarze Kontur, der nur grob an einen Schokoriegel erinnert.",
+      "geometry_problems": [
+        "Teil Hauptkörper: Modelle die abgebrochene vordere-rechte Ecke als fehlenden Quader mit sichtbarer Bruchfläche, ca. 0.02 m tief, Referenz beachten.",
+        "Teil Oberplatte: Füge eingesenkte Rasterlinien in 2x3 Segmente auf der Oberseite hinzu, ca. 0.005 m tief, Referenz beachten.",
+        "Teil Gesamtmodell: Füge schwarze Konturumrandung an allen sichtbaren Kanten hinzu, ca. 0.002 m stark."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu hoher, gleichmäßiger brauner Block ohne abgebrochene Ecke, ohne schwarze Kontur und ohne erkennbare dünne Oberplatte oder 2x3-Rasterung.",
+      "geometry_problems": [
+        "Gesamthöhe reduzieren auf ca. 0.06 m bei Länge 0.12 m, um das flache 3:2:0.5-Verhältnis der Referenz zu erreichen",
+        "Abgebrochene Ecke vorn rechts als fehlenden Quader mit sichtbarer Bruchfläche modellieren",
+        "Oberplatte als separate, dünne Platte über dem Hauptkörper anbringen, leicht kleiner als Grundriss",
+        "Schwarze Kontur an allen Kanten hinzufügen, um den Retro-Arcade-Look zu erzeugen"
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein grünes, pixeliges Monster- oder Creeper-ähnliches Objekt mit gestuften Seiten und Gesichtsmerkmalen, kein Schokoriegel.",
+      "geometry_problems": [
+        "Hauptkörper: Vom aktuellen grünen gestuften Monster-Gehäuse zu einem flachen rechteckigen Quader ummodellieren, Maße ca. 0.12 m Länge x 0.05 m Breite x 0.06 m Höhe, vorn-rechte Ecke abgebrochen.",
+        "Oberplatte: Als hellbrauner, leicht kleinerer Quader auf dem Hauptkörper platzieren, die Oberseite vollständig bedeckend.",
+        "Rasterung: Auf der Oberplatte eingesenkte Linien in 2x3 Segmente (6 Felder) einarbeiten.",
+        "Abgebrochene Ecke: Die vorn-rechte Ecke des Hauptkörpers als Bruchfläche freilegen, nicht als abgerundete Kante."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 799724,
+    "model.fbx": 1457260
+  }
+}

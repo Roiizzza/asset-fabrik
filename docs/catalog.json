@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T11:26:02Z",
-  "count": 241,
+  "generated": "2026-12-17T11:36:17Z",
+  "count": 242,
   "categories": {
     "containers": 22,
     "decoration": 21,
@@ -12,14 +12,69 @@
     "characters-accessories": 20,
     "nature": 19,
     "weapons": 19,
-    "sci-fi": 18,
-    "food": 17
+    "food": 18,
+    "sci-fi": 18
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-chocolate-bar",
+      "name": "Retro Arcade Pixel Chocolate Bar",
+      "category": "food",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein pixelartiger Schokoriegel in Retro-Arcade-Optik, bestehend aus Blocksegmenten, Verpackungsfalten und Etikett.",
+      "tags": [
+        "chocolate",
+        "retro",
+        "pixel"
+      ],
+      "tris": 7446,
+      "dims": [
+        0.4,
+        0.535,
+        0.06
+      ],
+      "created": "2026-12-17T11:32:00Z",
+      "method": "trellis",
+      "materials": [
+        "chocolate",
+        "foil_wrapper",
+        "label"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-chocolate-bar/model.glb",
+        "preview": "assets/retro-arcade-pixel-chocolate-bar/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-chocolate-bar/model.fbx",
+        "concept": "assets/retro-arcade-pixel-chocolate-bar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 799724,
+        "model.fbx": 1457260
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein flacher pixelierter Quader in Beige-Braun ohne abgebrochene vordere-rechte Ecke und ohne schwarze Kontur, der nur grob an einen Schokoriegel erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "cute-pastel-heart-purse",
       "name": "Cute Pastel Heart Purse",
