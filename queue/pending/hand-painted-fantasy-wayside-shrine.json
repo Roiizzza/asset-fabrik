@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-wayside-shrine",
+  "name": "Hand-Painted Fantasy Wayside Shrine",
+  "category": "architecture",
+  "style": "hand-painted fantasy",
+  "description": "Ein kleiner, verzierter Wegschrein mit Steinsockel, Holzgiebel, Nische für eine Statue, Kerzenhaltern und Opferkästchen, bemalt im Fantasy-Stil.",
+  "tags": [
+    "shrine",
+    "fantasy",
+    "building",
+    "prop",
+    "religious"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.0,
+    0.6,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#9e9e9e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted fantasy stone wall texture, mossy cracks, stylized blocks, grey green tones"
+    },
+    {
+      "name": "wood_roof",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wooden shingle roof texture, overlapping planks, dark brown, fantasy style"
+    },
+    {
+      "name": "gold_trim",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold filigree trim texture, ornate edges, shiny metallic"
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy wayside shrine, isolated on neutral grey background, stone block base, four corner columns, gabled wooden roof, central arched niche with simple statue shape, two candle holders with flames, donation box, three stone steps, vibrant painterly textures, soft magical lighting",
+  "trellis_prompt": "hand-painted fantasy wayside shrine stone base wood roof niche candles steps",
+  "build_notes": "A large box forms the stone base. Four cylinders stand at corners as columns. A prism roof sits atop. A recessed box niche holds a statue made of a cylinder and sphere. Two thin cylinders with sphere tops act as candle holders. A small box with a slot is the donation box. Three prism steps lead up. Gold trim boxes outline the roof edges.",
+  "created": "2026-12-17T12:09:19Z",
+  "attempts": 0
+}

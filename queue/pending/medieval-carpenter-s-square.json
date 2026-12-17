@@ -1,0 +1,42 @@
+{
+  "id": "medieval-carpenter-s-square",
+  "name": "Medieval Carpenter's Square",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassischer Zimmermannswinkel aus Holz mit Eisenniete und Messskala, unverzichtbar für den Bau von Fachwerkhäusern.",
+  "tags": [
+    "carpenter",
+    "square",
+    "tool",
+    "wood",
+    "iron"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.6,
+    0.05,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood grain, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#4a4a4a",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark forged iron surface, top-down"
+    }
+  ],
+  "image_prompt": "isolated concept art of a medieval carpenter's square with wooden arms and iron rivet, hand-painted fantasy style, neutral background",
+  "trellis_prompt": "hand-painted medieval carpenter square wood and iron",
+  "build_notes": "Model the long arm as a thin elongated box (60 cm) and the short arm as a thinner box (30 cm) intersecting at a right angle. Place a small cylinder at the junction as the rivet (iron). Add a series of thin boxes along the inner edges of both arms to represent measurement markings. Attach a short cylindrical grip at the end of the long arm for handling. Finish with two small conical caps on the outer ends of each arm and a thin torus near the rivet as a hanging loop.",
+  "created": "2026-12-17T12:10:57Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

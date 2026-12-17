@@ -1,0 +1,48 @@
+{
+  "id": "modular-data-cassette-rack",
+  "name": "Modular Data Cassette Rack",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein schrankartiger Rack für sechs Datencassetten mit versiegelten Schubladen, aktiver Kühlung und Statusdisplay. Stapelbar und vibrationsgedämpft montiert.",
+  "tags": [
+    "data-storage",
+    "server-rack",
+    "modular",
+    "cooling"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.6,
+    0.45,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#1e2d3d",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture with hexagonal perforation pattern for vents, top-down"
+    },
+    {
+      "name": "drawer_front",
+      "color": "#2c3e50",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed steel panel texture with recessed handle groove and thin status line, top-down"
+    },
+    {
+      "name": "ui_glow",
+      "color": "#ffaa00",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable amber monospace font display texture, glowing numbers and bars on black, top-down"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface modular data cassette rack, rectangular chassis with six horizontal drawer slots, front vent grilles, top-mounted cooling fan array, amber status display panel, side cable management arm, four mounting feet, clean technical aesthetic, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface data cassette rack, 6 slots, dark gunmetal, amber display",
+  "build_notes": "Build a large hollow box for the main chassis frame. Insert six thin box partitions horizontally to create drawer rails. Create six drawer front boxes with recessed handle grooves. Add a row of small cylinder holes on the top face for the cooling fan array. Attach a flat box on the front upper section for the status display. Place a hinged arm box on the side for cable management. Add four short cylinder feet at the bottom corners. Detail the front with thin torus rings as locking bolts per drawer.",
+  "created": "2026-12-17T12:13:30Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

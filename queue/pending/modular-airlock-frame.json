@@ -1,0 +1,48 @@
+{
+  "id": "modular-airlock-frame",
+  "name": "Modular Airlock Frame",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwerer, rechteckiger Türrahmen für Druckschleusen mit sichtbaren Hydraulikzylindern, Dichtungsgehäusen und integrierten Warnleuchten. Für den modularen Stationsbau konzipiert.",
+  "tags": [
+    "airlock",
+    "door-frame",
+    "modular",
+    "station-structure"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    3.0,
+    0.5,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "heavy_steel_frame",
+      "color": "#2c3e50",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable heavy steel plate texture with rivet rows and welded seam details, dark grey, top-down"
+    },
+    {
+      "name": "hydraulic_chrome",
+      "color": "#bdc3c7",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome cylinder texture with subtle reflection blur, top-down"
+    },
+    {
+      "name": "hazard_glow",
+      "color": "#ff3300",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable animated hazard stripe emissive texture, alternating red and black glowing bars, top-down"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface modular airlock frame, thick rectangular steel structure, four hydraulic piston housings at corners, red hazard light strips along edges, pressure gauge cluster, heavy industrial look, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface modular airlock frame, heavy steel, hydraulic pistons, re",
+  "build_notes": "Construct two tall vertical boxes and two horizontal boxes to form a thick rectangular frame outline. Add four cylinder primitives at the inner corners for hydraulic piston housings. Build a thin box on the side for the control console mount. Place small cylinder clusters on the console for pressure gauges. Attach long thin boxes along the inner edges for seal grooves. Add flat box strips on the face for warning light channels. Reinforce corners with triangular prism gussets. Include cable tray boxes running along the outer rear edge.",
+  "created": "2026-12-17T12:13:30Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
