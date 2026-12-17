@@ -38,6 +38,6 @@
   "trellis_prompt": "hand-painted fantasy stone cairn with moss patches",
   "build_notes": "The cairn uses six flattened sphere primitives of decreasing size stacked vertically with slight random offsets. A flat box serves as a stable base plate. Two moss patches are modeled as small flattened boxes on lower stones. The top stone is a box with a cylindrical indent for a rune. All stones have hand-painted vertex color variation.",
   "created": "2026-12-17T12:55:14Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

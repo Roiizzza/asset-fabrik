@@ -43,6 +43,6 @@
   "trellis_prompt": "post-apocalyptic scrap welding mask dark visor leather straps game asset",
   "build_notes": "The face shield is a curved box (arched top) made from 3 scaled boxes welded together. The visor is a thin inset box with dark glass material. Two cylindrical bolts hold the visor frame. The headband is a thick torus flattened on top/bottom. Two leather straps are flattened boxes wrapping around the torus. A small cylinder on top serves as a pivot hinge. A flattened cone acts as a nose guard.",
   "created": "2026-12-17T14:14:15Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 2,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
