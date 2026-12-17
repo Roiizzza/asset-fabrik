@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T10:58:31Z",
-  "count": 239,
+  "generated": "2026-12-17T11:05:08Z",
+  "count": 240,
   "categories": {
     "containers": 22,
     "decoration": 21,
@@ -9,10 +9,10 @@
     "vehicles": 21,
     "architecture": 21,
     "props": 21,
+    "characters-accessories": 19,
     "nature": 19,
     "weapons": 19,
     "sci-fi": 18,
-    "characters-accessories": 18,
     "food": 17
   },
   "license": {
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-belt-pouch-set",
+      "name": "Medieval Belt Pouch Set",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Drei Lederbeutel mit Eisenbeschlägen und Nieten, an einem Gürtel befestigt, im handbemalten Fantasy-Look.",
+      "tags": [
+        "medieval",
+        "leather",
+        "pouch",
+        "belt",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.241,
+        0.067,
+        0.15
+      ],
+      "created": "2026-12-17T11:04:12Z",
+      "method": "trellis",
+      "materials": [
+        "leather",
+        "iron",
+        "cloth"
+      ],
+      "files": {
+        "glb": "assets/medieval-belt-pouch-set/model.glb",
+        "preview": "assets/medieval-belt-pouch-set/preview.webp",
+        "fbx": "assets/medieval-belt-pouch-set/model.fbx",
+        "concept": "assets/medieval-belt-pouch-set/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1108328,
+        "model.fbx": 1685212
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grober Lederbeutel mit Riemen, der dem mittelalterlichen Beutel nur entfernt ähnelt und wichtige Beschläge sowie Nieten vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "medieval-sundial",
       "name": "Medieval Sundial",
@@ -2734,62 +2791,6 @@
       }
     },
     {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -2841,6 +2842,62 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
           "details": 4
         },
         "draft": true

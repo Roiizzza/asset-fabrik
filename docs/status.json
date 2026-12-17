@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T10:58:31Z",
-  "pending": 22,
-  "failed": 128,
-  "today": 39,
+  "updated": "2026-12-17T11:05:08Z",
+  "pending": 20,
+  "failed": 129,
+  "today": 40,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 39,
-    "trixie": 39,
-    "vera": 161,
-    "ida": 22
+    "flo": 40,
+    "trixie": 40,
+    "vera": 165,
+    "ida": 20
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 239,
+  "total": 240,
   "recent": [
+    {
+      "id": "medieval-belt-pouch-set",
+      "name": "Medieval Belt Pouch Set",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T11:04:12Z"
+    },
     {
       "id": "medieval-sundial",
       "name": "Medieval Sundial",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T10:08:31Z"
-    },
-    {
-      "id": "low-poly-stylized-navigation-beacon",
-      "name": "Low-Poly Stylized Navigation Beacon",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T10:04:33Z"
     }
   ]
 }

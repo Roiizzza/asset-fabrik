@@ -1,0 +1,175 @@
+{
+  "id": "medieval-belt-pouch-set",
+  "name": "Medieval Belt Pouch Set",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Drei Lederbeutel mit Eisenbeschlägen und Nieten, an einem Gürtel befestigt, im handbemalten Fantasy-Look.",
+  "tags": [
+    "medieval",
+    "leather",
+    "pouch",
+    "belt",
+    "accessory"
+  ],
+  "size_m": [
+    0.5,
+    0.1,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#6b4226",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable leather texture, worn brown, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#9aa0a5",
+      "roughness": 0.7,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark iron metal texture, scratched, top-down"
+    },
+    {
+      "name": "cloth",
+      "color": "#1a120a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse linen fabric, dark brown, top-down"
+    }
+  ],
+  "created": "2026-12-17T11:04:12Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8749,
+  "dims": [
+    0.241,
+    0.067,
+    0.15
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grober Lederbeutel mit Riemen, der dem mittelalterlichen Beutel nur entfernt ähnelt und wichtige Beschläge sowie Nieten vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zu breiter und flacher einteiliger Lederbeutel mit mehreren Riemen, der nicht die kompakte, gewölbte Silhouette und die dreiteilige Anordnung der Referenz widerspiegelt.",
+      "geometry_problems": [
+        "Korpus: Reduziere Breite und erhöhe Höhe auf kompakte Beutelproportionen (Breite:Höhe ca. 1.5:1, Tiefe ca. 1/3 der Breite).",
+        "Oberklappe: Füge oben eine rundliche Lederklappe hinzu, die den Korpus überlappt, statt der aktuellen flachen Oberseite.",
+        "Eckbeschläge: Füge unten links und rechts dreieckige Eisen-Prismen als Eckverstärkungen hinzu.",
+        "Seitenschlaufe: Füge außen links eine flache Leder-Schlaufe für die Gürtelbefestigung hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Zwei zylindrische Lederbeutel nebeneinander statt eines einzelnen kompakten Beutels mit überlappender Klappe und Gürtelschlaufe.",
+      "geometry_problems": [
+        "Zweiter Beutel rechts entfernen; Modell soll nur einen einzelnen Beutel-Korpus zeigen mit Zielgröße 0.5m Breite x 0.1m Tiefe x 0.15m Höhe.",
+        "Oberklappe umformen: aktuell flach/zylindrisch, soll rundliche überlappende Platte sein, ca. 0.05m über den Korpus ragend, zentriert oben.",
+        "Zwei obere Riemen drehen: aktuell vertikal, sollen quer horizontal über die Klappe verlaufen, links und rechts, je ca. 0.02m dick und 0.1m lang.",
+        "Seitenschlaufe hinzufügen: fehlt komplett, soll flacher Leder-Quader außen links am Korpus sein, ca. 0.08m hoch, 0.03m breit, 0.02m tief."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Das Modell zeigt ein breites Gürtel-Set mit drei Beuteln statt des einzelnen kompakten Lederbeutels mit überlappender Klappe aus der Referenz.",
+      "geometry_problems": [
+        "Korpus: Reduziere die drei nebeneinander angeordneten Beutel auf einen einzelnen kompakten Lederkorpus mit abgerundeten Kanten, Breite ca. 0.5 m, Höhe ca. 0.15 m, Tiefe ca. 0.1 m.",
+        "Oberklappe: Ersetze die aktuelle Oberseite durch eine gebogene Lederplatte, die den Korpus zentral überlappt, statt der offenen oder anders geformten Öffnung.",
+        "Seitenschlaufe: Füge außen links eine flache Lederschlaufe für die Gürtelbefestigung hinzu.",
+        "Eckbeschläge: Platziere dreieckige Eisenbeschläge an den unteren linken und rechten Ecken des Korpus."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grober Lederbeutel mit Riemen, der dem mittelalterlichen Beutel nur entfernt ähnelt und wichtige Beschläge sowie Nieten vermissen lässt.",
+      "geometry_problems": [
+        "Schnalle fehlen: Füge mittig auf den Mittelriemen einen rechteckigen Eisenrahmen mit Zunge hinzu (ca. 0.04 x 0.02 m).",
+        "Eckbeschläge fehlen: Setze unten links und rechts am Korpus dreieckige Eisen-Prismen als Verstärkung (je ca. 0.03 x 0.03 m).",
+        "Nieten fehlen: Platziere kleine Eisen-Zylinder an den Riemen und Ecken (Durchmesser ca. 0.01 m, Höhe ca. 0.005 m).",
+        "Oberklappe zu flach: Mache die Leder-Klappe runder und stärker gewölbt, damit sie den Korpus wie in der Referenz überlappt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1108328,
+    "model.fbx": 1685212
+  }
+}
