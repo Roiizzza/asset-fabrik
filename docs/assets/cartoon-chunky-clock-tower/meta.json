@@ -1,0 +1,194 @@
+{
+  "id": "cartoon-chunky-clock-tower",
+  "name": "Cartoon Chunky Clock Tower",
+  "category": "architecture",
+  "style": "cartoon chunky",
+  "description": "A squat clock tower with a broad base, tapered shaft, oversized clock face, and a steep conical roof topped by a weather vane. Constructed from boxes, cylinders, cones, and a torus for the clock rim.",
+  "tags": [
+    "clock-tower",
+    "architecture",
+    "cartoon",
+    "landmark"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    9.0
+  ],
+  "materials": [
+    {
+      "name": "stone_blocks",
+      "color": "#A8A8A8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough stone block texture, top-down"
+    },
+    {
+      "name": "metal_roof",
+      "color": "#454545",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark metal roofing texture, top-down"
+    },
+    {
+      "name": "clock_face",
+      "color": "#FFFFFF",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white clock face with black numerals, top-down"
+    }
+  ],
+  "created": "2026-12-16T23:50:35Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11218,
+  "dims": [
+    4.424,
+    4.426,
+    9.0
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler, schlanker Uhrturm mit Zifferblättern an mehreren Seiten, fehlender Wetterfahne, zu schmalem Sockel und falscher Uhrgehäuse-Form.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Das Modell sieht aus wie eine riesige Standuhr mit vier Beinen, nicht wie ein verjüngter Uhrenturm mit breitem Sockel, Schaft und spitzem Dach.",
+      "geometry_problems": [
+        "Turm fehlt komplett: Ersetze das Uhr-Gehäuse auf Ständer durch einen breiten steinernen Sockel (Quader, ca. 1,5 m hoch) und einen darauf gesetzten, nach oben verjüngten Schaft aus gestapelten Quadern (Stumpfpyramide, ca. 6 m hoch, obere Breite ca. 1,5 m).",
+        "Dach fehlt: Setze ein steiles dunkles Metalldach (Pyramide oder Kegel, ca. 1,5 m hoch) auf den Turm auf.",
+        "Wetterfahne fehlt: Befestige eine Wetterfahne (Stange mit Pfeil, ca. 0,5 m) auf der Dachspitze.",
+        "Zifferblatt-Position falsch: Verschiebe die beiden Zifferblätter von der riesigen Front auf die Seiten des oberen Turmkörpers, mittig angebracht."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer Steinturm mit spitzem Dach, dem aber das oversized Zifferblatt fehlt und der durch zusätzliche runde Ecktürmchen verfremdet wird.",
+      "geometry_problems": [
+        "Zifferblatt: Ersetze das große schwarze Loch an Vorder- und Seitenansicht durch ein flaches, weißes, oversized Zifferblatt mit schwarzen Ziffern und Zeigern, mittig auf den beiden sichtbaren Seiten des Uhrgeschosses platziert.",
+        "Ecktürmchen: Entferne die vier runden Ecktürmchen an den Ecken des Uhrgeschosses, da sie in der Referenz nicht vorkommen und die oktogonale Form stören.",
+        "Sockel: Verbreitere den unteren Sockel um ca. 0,5 m pro Seite, damit er im Verhältnis zum Turm breiter ausladend ist.",
+        "Firstabschluss: Füge unter dem Dach einen klaren, breiten Firstabschluss/Gesims hinzu, der das Uhrgeschoss vom Dach trennt."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein kurzer, brauner klobiger Turm mit kleinem Aufsatz, der kaum an den steinernen Cartoon-Uhrturm mit breitem Sockel und spitzem Dach erinnert.",
+      "geometry_problems": [
+        "Turmkörper: Ersetze den kurzen braunen Quaderblock durch einen breiten steinernen Sockel (ca. 1.0 m hoch, 3.0 m breit) und einen darüber gestapelten, nach oben verjüngten Schaft (Stumpfpyramide, ca. 5.0 m hoch).",
+        "Dach: Setze ein steiles dunkles Pyramidendach (Metall, ca. 1.5 m hoch) auf den Turm und füge oben eine Wetterfahne mit Stange und Pfeil hinzu.",
+        "Uhrgehäuse: Füge zwei große weiße Uhrzifferblätter (Ø ca. 1.2 m) seitlich mittig am Turm oberhalb des Schafts ein, mit schwarzen Ziffern und dicken Zeigern."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler, schlanker Uhrturm mit Zifferblättern an mehreren Seiten, fehlender Wetterfahne, zu schmalem Sockel und falscher Uhrgehäuse-Form.",
+      "geometry_problems": [
+        "Wetterfahne am Dachspitze hinzufügen: Stange ca. 0.3 m hoch mit Pfeil, senkrecht auf dem First.",
+        "Sockel verbreitern: Breite und Tiefe auf ca. 3.0 m, Höhe ca. 1.5 m, damit er deutlich breiter als der Turm darüber ist.",
+        "Turmkörper als Stumpfpyramide umbauen: Untere Breite ca. 2.5 m, obere Breite ca. 1.8 m, damit er nach oben verjüngt.",
+        "Uhrgehäuse auf oktogonalen Aufbau mit zwei sichtbaren Zifferblattseiten (vorne und rechts) ändern, nicht als Kasten mit Zifferblättern an allen vier Seiten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein breites, niedriges braunes Gebäude mit großem Dach und Bögen statt eines schlanken grauen Uhrenturms mit großen seitlichen Zifferblättern.",
+      "geometry_problems": [
+        "Turmkörper: Auf Zielhöhe 9.0 m verlängern und zur Dachspitze hin verjüngen, aktuell zu kurz und zu breit.",
+        "Zifferblätter: Zwei große runde Zifferblätter mittig auf gegenüberliegenden Seiten hinzufügen, aktuell fehlen oder sind nur kleine Öffnungen.",
+        "Sockel: Zu einem massiven breiten Quader vereinfachen, aktuell offene Bögen und Fundamentstruktur.",
+        "Dach: Zur einfachen steilen Pyramide umformen, aktuell komplexes mehrseitiges Hausdach."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1134236,
+    "model.fbx": 1902476
+  }
+}

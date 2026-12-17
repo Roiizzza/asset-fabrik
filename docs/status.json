@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:01:20Z",
-  "pending": 38,
+  "updated": "2026-12-17T00:12:26Z",
+  "pending": 46,
   "failed": 110,
-  "today": 0,
+  "today": 2,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 0,
-    "trixie": 0,
-    "vera": 0,
-    "ida": 38
+    "flo": 2,
+    "trixie": 2,
+    "vera": 9,
+    "ida": 46
   },
   "themes": [
     {
@@ -20,18 +20,32 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 46,
-      "pending": 8
+      "pending": 12
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 28,
-      "pending": 6
+      "pending": 10
     }
   ],
-  "total": 197,
+  "total": 201,
   "recent": [
+    {
+      "id": "cute-pastel-cloud-car",
+      "name": "Cute Pastel Cloud Car",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:11:40Z"
+    },
+    {
+      "id": "hand-painted-fantasy-mechanical-bracer",
+      "name": "Hand-Painted Fantasy Mechanical Bracer",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:00:13Z"
+    },
     {
       "id": "sci-fi-hard-surface-bulkhead-door",
       "name": "Sci-Fi Hard Surface Bulkhead Door",
@@ -47,6 +61,20 @@
       "created": "2026-12-16T23:57:09Z"
     },
     {
+      "id": "cartoon-chunky-clock-tower",
+      "name": "Cartoon Chunky Clock Tower",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:50:35Z"
+    },
+    {
+      "id": "cartoon-chunky-popcorn-box",
+      "name": "Cartoon Chunky Popcorn Box",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-16T23:49:57Z"
+    },
+    {
       "id": "post-apocalyptic-scrap-floor-lamp",
       "name": "Post-Apocalyptic Scrap Floor Lamp",
       "score": 5,
@@ -59,34 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T23:35:18Z"
-    },
-    {
-      "id": "low-poly-stylized-coat-rack",
-      "name": "Low-Poly Stylized Coat Rack",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:09:32Z"
-    },
-    {
-      "id": "medieval-armor-stand",
-      "name": "Medieval Armor Stand",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:29:36Z"
-    },
-    {
-      "id": "medieval-craftsman-chest",
-      "name": "Medieval Craftsman Chest",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:28:35Z"
-    },
-    {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:28:35Z"
     }
   ]
 }

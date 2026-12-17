@@ -1,0 +1,175 @@
+{
+  "id": "cute-pastel-cloud-car",
+  "name": "Cute Pastel Cloud Car",
+  "category": "vehicles",
+  "style": "cute pastel",
+  "description": "Ein kleines, wolkenförmiges Auto mit runden Rädern, Lenkrad und Pastell-Lackierung im Cartoon-Look.",
+  "tags": [
+    "car",
+    "cloud",
+    "cute",
+    "vehicle",
+    "pastel"
+  ],
+  "size_m": [
+    1.2,
+    0.7,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "pastel_blue",
+      "color": "#B8C4D8",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel blue car paint texture with subtle orange peel, top-down"
+    },
+    {
+      "name": "pastel_pink",
+      "color": "#F4C2D7",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte pastel pink plastic texture, top-down"
+    },
+    {
+      "name": "white_tire",
+      "color": "#F5F0E6",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white rubber tire texture with shallow tread pattern, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:11:40Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8198,
+  "dims": [
+    0.929,
+    0.479,
+    0.6
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein rundes, pastellfarbenes Low-Poly-Auto ohne Fenster, Spiegel, Ruecklicht und mit uebergrossen Raedern, das nur entfernt an die Wolken-Referenz erinnert.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rundes, pastellfarbenes Auto mit zu großem durchgehendem Fenster und fehlenden Details wie Spiegel und Rücklicht, das nicht die spezifische Wolken-Silhouette der Referenz trifft.",
+      "geometry_problems": [
+        "Karosserie: Modelle das Heck und die Front bauchiger und unregelmäßiger mit wolkenartigen Aufwölbungen (ca. 0.1 m Ausladung) statt der aktuellen symmetrischen Auto-Form.",
+        "Fenster: Reduziere die seitliche Fensterfläche auf eine kleinere, ovale mintgrüne Scheibe (ca. 0.3 x 0.2 m) und positioniere sie rechtsseitig an der Karosserie.",
+        "Spiegel/Griff: Füge einen kleinen rosa Kreis (Durchmesser ca. 0.05 m) an der Karosserieseite neben dem Fenster hinzu.",
+        "Rücklicht: Füge einen kleinen runden weißen Punkt (Durchmesser ca. 0.04 m) an der linken Heckseite hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rundes, pastellblaues Spielzeugauto mit großen rosa Rädern, das die wolkenartige Silhouette, das mintgruene Seitenfenster, das weisse Ruecklicht und den rosa Außenspiegel der Referenz nicht aufwei",
+      "geometry_problems": [
+        "Karosserie: Modelle die Karosserie als bauchige, wolkenartige Form mit verschmolzenen Kugeln und stark abgerundeten Kanten (Breite ca. 1.2 m, Hoehe ca. 0.6 m, Breite:Hoehe 1.5:1) statt als glattes Auto.",
+        "Reifen: Ersetze die rosa Reifen durch dicke, weisse Zylinder mit ca. 0.12 m Durchmesser und flachem Profil an allen vier Radpositionen.",
+        "Seitenfenster: Setze an der rechten Fahrzeugseite eine ovale, mintgruene Scheibe (ca. 0.2 x 0.15 m) ein statt der aktuellen dunklen Oeffnung.",
+        "Heck links: Fuege hinten links am Kofferraum ein kleines, rundes, weisses Ruecklicht (ca. 0.04 m Durchmesser) hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rundes, pastellfarbenes Low-Poly-Auto ohne Fenster, Spiegel, Ruecklicht und mit uebergrossen Raedern, das nur entfernt an die Wolken-Referenz erinnert.",
+      "geometry_problems": [
+        "Fenster: Ein ovales, mintgruenes Fenster auf der rechten Karosserieseite hinzufuegen, ca. 0.2 m hoch und 0.3 m breit.",
+        "Spiegel/Griff: Einen kleinen rosa Kreis (Durchmesser ca. 0.05 m) an der Karosserieseite neben der Fensterposition anbringen.",
+        "Ruecklicht: Einen kleinen weissen runden Punkt (Durchmesser ca. 0.04 m) hinten links am Heck anbringen.",
+        "Raeder: Die Reifen sind uebergross, Durchmesser um ca. 30% reduzieren, sodass sie zur Karosserie passen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blockiges, tealgrünes Auto mit zwei großen runden Aufbauten auf dem Dach statt einer pastelligen Wolkenform.",
+      "geometry_problems": [
+        "Dachaufbauten: Die zwei großen runden Aufbauten auf dem Dach entfernen oder auf ca. 0.05 m Durchmesser verkleinern und an die Fahrzeugseite neben das Fenster versetzen (Referenz: kleiner rosa Kreis).",
+        "Karosserie: Die eckige, blockige Grundform in eine glatte, bauchige Wolkenform ohne scharfe Kanten umarbeiten (Breite:Höhe ca. 1.5:1, Höhe ca. 0.6 m).",
+        "Fenster: Das große runde Dachfenster durch eine seitliche, ovale, mintgrüne Fensterscheibe ersetzen und das Dach kuelförmig gewölbt gestalten.",
+        "Heck: Eine wolkenartige Aufwölbung am Heck hinzufügen, um die Referenzsilhouette zu erreichen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1128340,
+    "model.fbx": 1894764
+  }
+}

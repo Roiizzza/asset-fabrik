@@ -1,0 +1,195 @@
+{
+  "id": "hand-painted-fantasy-mechanical-bracer",
+  "name": "Hand-Painted Fantasy Mechanical Bracer",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "A forearm bracer composed of overlapping metal plates, rivets, and a glowing rune inset, all built from boxes, cylinders, and cones. Hand‑painted textures give a weathered fantasy feel.",
+  "tags": [
+    "bracer",
+    "forearm",
+    "fantasy",
+    "armor"
+  ],
+  "size_m": [
+    0.15,
+    0.12,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "steel_plates",
+      "color": "#4a5568",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hammered steel texture, top-down"
+    },
+    {
+      "name": "bronze_rivets",
+      "color": "#a67c52",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished bronze texture, top-down"
+    },
+    {
+      "name": "glowing_rune",
+      "color": "#00e5ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable emissive rune pattern, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:00:13Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11205,
+  "dims": [
+    0.251,
+    0.302,
+    0.35
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein untexturiertes graues Low-Poly-Helm-Modell mit überlappenden Platten, das der Referenz grob ähnelt, aber Bronze-Beschläge, Nieten und die leuchtende Rune fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein untexturiertes graues Low-Poly-Helm-Modell mit überlappenden Platten, das der Referenz grob ähnelt, aber Bronze-Beschläge, Nieten und die leuchtende Rune fehlen.",
+      "geometry_problems": [
+        "Seitliche spitzen Ohren/Flügel zu lang und spitz; kürzer und flacher gestalten, ca. 0.02 m weniger Höhe.",
+        "Kinn-/Nackenschutz zu lang und spitz; kürzer und breiter ausführen, ca. 0.05 m weniger Länge.",
+        "Großer runder bronzener Beschlag auf der rechten Wange fehlt; als zylindrisch gewölbtes Teil hinzufügen, ca. 0.03 m Durchmesser.",
+        "Nieten entlang der Plattenkanten fehlen; kleine zylindrische Nieten an den Kanten der Stahlplatten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein glatter, helmähnlicher Gegenstand mit breitem Rand und leuchtender Rune, dem die überlappenden Stahlplatten, Nieten, der bronzene Wangenbeschlag und der spitze Kinnschutz der Referenz fehlen.",
+      "geometry_problems": [
+        "Kinn-/Nackenschutz: Füge unten vorne einen spitz zulaufenden Stahlplatten-Schutz hinzu, ca. 0.05 m nach unten ragend und 0.03 m breit.",
+        "Wangenplatten und Seitenflügel: Füge seitlich asymmetrisch überlappende Stahlplatten hinzu, ca. 0.04 m überlappend, mit unregelmäßigen Kanten.",
+        "Großer runder bronzer Beschlag: Füge rechts auf der Wange einen zylindrisch gewölbten bronzenen Beschlag hinzu, ca. 0.03 m Durchmesser.",
+        "Nieten: Füge zahlreiche kleine bronzene Nieten (Zylinder, ca. 0.005 m) entlang aller Plattenkanten und auf den Stahlplatten hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein handbemalter Fantasy-Helm mit Kuppel und Nieten statt des geplanten Unterarmsschutzes (Bracer).",
+      "geometry_problems": [
+        "Die Nieten sind zu groß und zu sparsam; verkleinere sie auf ca. 0.01 m Durchmesser und verteile dichter entlang der Plattenkanten.",
+        "Die leuchtende Rune ist flach aufgemalt statt als Inset; forme sie als eingeschnittene, leicht erhabene Rune auf der Stirnplatte, ca. 0.04 m groß.",
+        "Der große runde Bronzebeschlag auf der Wange fehlt oder ist zu klein; füge einen zylindrisch gewölbten Beschlag hinzu, ca. 0.03 m Durchmesser.",
+        "Die Stahlplatten überlappen nicht sauber; passe die Überlappung der Stirnplatte auf die Kuppel an, ca. 0.02 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober Fantasy-Helm ohne leuchtende Rune, ohne großen bronzenen Wangenbeschlag und ohne erkennbare Nietenreihen.",
+      "geometry_problems": [
+        "Stirngesichtplatte: Fehlendes geometrisches Inset für die leuchtende Rune zentral vorne hinzufügen, ca. 0.04 m im Durchmesser, flach eingesenkt.",
+        "Großer runder bronzener Beschlag: Zylindrisch gewölbtes Bronze-Teil rechts auf der Wange hinzufügen, ca. 0.03 m Durchmesser, vor die Stahlplatte gesetzt.",
+        "Nieten: Kleine bronzene Zylinder entlang der Plattenkanten hinzufügen, ca. 0.005 m Durchmesser, statt aktueller oberflächlicher Erhebungen.",
+        "Kinn-/Nackenschutz: Nach unten spitz zulaufend verlängern, ca. 0.05 m länger, um der Referenzsilhouette zu entsprechen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grob vereinfachter Helm mit breitem Rand, dem die asymmetrischen Überlappungsplatten, die bronzene Wangenplatte und die leuchtende Rune fehlen.",
+      "geometry_problems": [
+        "Helmrand: Den durchgehenden breiten Rand um den Helm entfernen und durch asymmetrisch überlappende Stahlplatten ersetzen, die nach unten spitz zulaufen (Referenz hat keine Krempe).",
+        "Stirnplatte: Eine zentrale vordere Platte hinzufügen, die die Kuppel überlappt, ca. 0.08 m breit, mit Einschnitt für die Rune.",
+        "Wangenplatte rechts: Eine große runde bronzene Platte hinzufügen, zylindrisch gewölbt, ca. 0.05 m Durchmesser, auf der rechten Wange.",
+        "Nieten: Zahlreiche kleine bronzene Zylinder entlang aller Plattenkanten verteilen, ca. 0.01 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1106332,
+    "model.fbx": 1854380
+  }
+}

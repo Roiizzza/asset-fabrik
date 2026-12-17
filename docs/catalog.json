@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-17T00:01:20Z",
-  "count": 197,
+  "generated": "2026-12-17T00:12:26Z",
+  "count": 201,
   "categories": {
+    "vehicles": 19,
+    "architecture": 19,
     "decoration": 19,
-    "architecture": 18,
     "containers": 18,
-    "vehicles": 18,
     "props": 18,
     "tools": 18,
     "furniture": 17,
     "nature": 16,
+    "characters-accessories": 15,
+    "food": 15,
     "weapons": 14,
-    "food": 14,
-    "characters-accessories": 14,
     "sci-fi": 13
   },
   "license": {
@@ -20,6 +20,119 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-cloud-car",
+      "name": "Cute Pastel Cloud Car",
+      "category": "vehicles",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein kleines, wolkenförmiges Auto mit runden Rädern, Lenkrad und Pastell-Lackierung im Cartoon-Look.",
+      "tags": [
+        "car",
+        "cloud",
+        "cute",
+        "vehicle",
+        "pastel"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.929,
+        0.479,
+        0.6
+      ],
+      "created": "2026-12-17T00:11:40Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_blue",
+        "pastel_pink",
+        "white_tire"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-cloud-car/model.glb",
+        "preview": "assets/cute-pastel-cloud-car/preview.webp",
+        "fbx": "assets/cute-pastel-cloud-car/model.fbx",
+        "concept": "assets/cute-pastel-cloud-car/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1128340,
+        "model.fbx": 1894764
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein rundes, pastellfarbenes Low-Poly-Auto ohne Fenster, Spiegel, Ruecklicht und mit uebergrossen Raedern, das nur entfernt an die Wolken-Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-mechanical-bracer",
+      "name": "Hand-Painted Fantasy Mechanical Bracer",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "A forearm bracer composed of overlapping metal plates, rivets, and a glowing rune inset, all built from boxes, cylinders, and cones. Hand‑painted textures give a weathered fantasy feel.",
+      "tags": [
+        "bracer",
+        "forearm",
+        "fantasy",
+        "armor"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.251,
+        0.302,
+        0.35
+      ],
+      "created": "2026-12-17T00:00:13Z",
+      "method": "trellis",
+      "materials": [
+        "steel_plates",
+        "bronze_rivets",
+        "glowing_rune"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-mechanical-bracer/model.glb",
+        "preview": "assets/hand-painted-fantasy-mechanical-bracer/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-mechanical-bracer/model.fbx",
+        "concept": "assets/hand-painted-fantasy-mechanical-bracer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1106332,
+        "model.fbx": 1854380
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein untexturiertes graues Low-Poly-Helm-Modell mit überlappenden Platten, das der Referenz grob ähnelt, aber Bronze-Beschläge, Nieten und die leuchtende Rune fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-bulkhead-door",
       "name": "Sci-Fi Hard Surface Bulkhead Door",
@@ -131,6 +244,117 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-clock-tower",
+      "name": "Cartoon Chunky Clock Tower",
+      "category": "architecture",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "A squat clock tower with a broad base, tapered shaft, oversized clock face, and a steep conical roof topped by a weather vane. Constructed from boxes, cylinders, cones, and a torus for the clock rim.",
+      "tags": [
+        "clock-tower",
+        "architecture",
+        "cartoon",
+        "landmark"
+      ],
+      "tris": 10000,
+      "dims": [
+        4.424,
+        4.426,
+        9.0
+      ],
+      "created": "2026-12-16T23:50:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone_blocks",
+        "metal_roof",
+        "clock_face"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-clock-tower/model.glb",
+        "preview": "assets/cartoon-chunky-clock-tower/preview.webp",
+        "fbx": "assets/cartoon-chunky-clock-tower/model.fbx",
+        "concept": "assets/cartoon-chunky-clock-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134236,
+        "model.fbx": 1902476
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler, schlanker Uhrturm mit Zifferblättern an mehreren Seiten, fehlender Wetterfahne, zu schmalem Sockel und falscher Uhrgehäuse-Form.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-popcorn-box",
+      "name": "Cartoon Chunky Popcorn Box",
+      "category": "food",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "A stylized popcorn box with a bold red-and-white striped body, a hinged lid, and an exaggerated popcorn overflow. Designed from simple boxes, cylinders, and cones for a chunky cartoon look.",
+      "tags": [
+        "popcorn",
+        "box",
+        "cartoon",
+        "snack"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.363,
+        0.305,
+        0.5
+      ],
+      "created": "2026-12-16T23:49:57Z",
+      "method": "trellis",
+      "materials": [
+        "cardboard",
+        "metal_hinge"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-popcorn-box/model.glb",
+        "preview": "assets/cartoon-chunky-popcorn-box/preview.webp",
+        "fbx": "assets/cartoon-chunky-popcorn-box/model.fbx",
+        "concept": "assets/cartoon-chunky-popcorn-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1138388,
+        "model.fbx": 1809148
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine rot-weiße Streifen-Popcornbox mit gezacktem Oberrand und offenem Deckel, die grob der Referenz entspricht, aber mit unregelmäßiger Textur und vereinfachtem Popcorn.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
       }
     },
     {
