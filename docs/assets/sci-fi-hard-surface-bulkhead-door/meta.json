@@ -1,0 +1,175 @@
+{
+  "id": "sci-fi-hard-surface-bulkhead-door",
+  "name": "Sci-Fi Hard Surface Bulkhead Door",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Eine schwere, druckdichte Schiebetür für Raumschiffe mit hydraulischen Verriegelungen, integriertem Kontrollpanel und rotierendem Warnlichtbalken.",
+  "tags": [
+    "door",
+    "bulkhead",
+    "airlock",
+    "sliding",
+    "ship-interior"
+  ],
+  "size_m": [
+    3.0,
+    0.4,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "heavy_plate",
+      "color": "#222222",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable heavy steel plate texture, riveted seams, industrial bolts, subtle rust streaks, brushed finish, top-down"
+    },
+    {
+      "name": "frame_metal",
+      "color": "#333333",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark structural steel texture, sharp panel lines, recessed screws, clean machined surface"
+    },
+    {
+      "name": "warning_lights",
+      "color": "#ff0000",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red orange warning light bar texture, segmented LED strips, glowing intensity variation"
+    }
+  ],
+  "created": "2026-12-16T23:59:12Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9737,
+  "dims": [
+    2.062,
+    1.543,
+    2.5
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine klobige, zu tiefe Sci-Fi-Tür mit roter Warnleiste oben, aber die Proportionen und die massive Basis weichen stark von der schmalen Referenz ab.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger Sci-Fi-Türblock mit seitlichen Vorsprüngen, unterer Plattform und blauen Akzenten, der die schlanke Referenztür kaum wiedergibt.",
+      "geometry_problems": [
+        "Gesamtform: Entferne die seitlichen Flanken und die untere Plattform/Rampe, um die flache, schmale Tür-Silhouette der Referenz (Tiefe ca. 0.4 m) wiederherzustellen.",
+        "Warnleiste: Ersetze die obere dunkle Box durch einen langflachen, horizontalen roten Quader als Warnlichtbalken im oberen Rahmen.",
+        "Eckplatten: Füge 4 dicke Quadrate an den Rahmen-Ecken (oben/unten links/rechts) mit Nieten hinzu, die aktuellen Ecken sind zu filigran.",
+        "Türflügel: Vereinfache die Mittelstreben zu 2 erhabenen rechteckigen Streben, die das Feld in 4 Felder mit gerundeten Ecken unterteilen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein tiefer, kastiger Sci-Fi-Block mit seitlichen Vorsprüngen und blauem Akzent, der kaum an eine flache Bulkhead-Tür erinnert.",
+      "geometry_problems": [
+        "Seitliche breite Gehäuse-Kästen links und rechts entfernen und durch schmale vertikale Seitenführungen (Quader, ca. 0.1 m breit, 0.4 m tief) im Rahmen ersetzen.",
+        "Oben den kleinen grauen Block entfernen und einen langflachen roten Warnlichtbalken (ca. 2.8 m breit, 0.1 m hoch, 0.05 m tief) im oberen Rahmen einfügen.",
+        "Türflügel umarbeiten: Mittigen Kreis entfernen und erhabene rechteckige Streben zur 2x2-Unterteilung mit gerundeten Ecken hinzufügen.",
+        "Vier dicke Eckplatten mit Nieten an den Rahmen-Ecken (oben/unten links/rechts) hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grober, zu tiefer Sci-Fi-Block in Türform mit fehlenden Details und ohne rote Warnleiste.",
+      "geometry_problems": [
+        "Rahmen: Tiefe stark reduzieren auf ca. 0.4 m, aktuell zu massiv und tief wie ein Block statt flacher Türrahmen.",
+        "Eckplatten: An den vier Rahmen-Ecken als flache, dicke Quadrate mit Nieten anbringen, aktuell zu stark abgeschrägt und hervorstehend.",
+        "Warnleiste: Oben horizontal im Rahmen einen langflachen Quader als separate Warnleiste hinzufügen.",
+        "Verschlussbolzen: Hervorragende Zylinder links/rechts in der Mitte und unten am Rahmen hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine klobige, zu tiefe Sci-Fi-Tür mit roter Warnleiste oben, aber die Proportionen und die massive Basis weichen stark von der schmalen Referenz ab.",
+      "geometry_problems": [
+        "Tiefe des gesamten Tür-Rahmens auf 0.4 m reduzieren; die massive untere Basisplatte entfernen, da sie in der Referenz nicht vorkommt.",
+        "Breite auf 3.0 m und Höhe auf 2.5 m anpassen, sodass das Breite-Höhe-Verhältnis ca. 1:1.3 entspricht.",
+        "Warnleiste oben auf einen langflachen Quader reduzieren; Höhe und Dicke deutlich verringern.",
+        "Seitenführungen links und rechts auf schmale vertikale Quader reduzieren; aktuelle klobige Blöcke entfernen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1127468,
+    "model.fbx": 1858924
+  }
+}

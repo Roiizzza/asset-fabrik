@@ -1,25 +1,82 @@
 {
-  "generated": "2026-12-16T23:57:47Z",
-  "count": 195,
+  "generated": "2026-12-17T00:01:20Z",
+  "count": 197,
   "categories": {
     "decoration": 19,
+    "architecture": 18,
     "containers": 18,
     "vehicles": 18,
     "props": 18,
     "tools": 18,
     "furniture": 17,
-    "architecture": 17,
     "nature": 16,
     "weapons": 14,
     "food": 14,
     "characters-accessories": 14,
-    "sci-fi": 12
+    "sci-fi": 13
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-bulkhead-door",
+      "name": "Sci-Fi Hard Surface Bulkhead Door",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine schwere, druckdichte Schiebetür für Raumschiffe mit hydraulischen Verriegelungen, integriertem Kontrollpanel und rotierendem Warnlichtbalken.",
+      "tags": [
+        "door",
+        "bulkhead",
+        "airlock",
+        "sliding",
+        "ship-interior"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.062,
+        1.543,
+        2.5
+      ],
+      "created": "2026-12-16T23:59:12Z",
+      "method": "trellis",
+      "materials": [
+        "heavy_plate",
+        "frame_metal",
+        "warning_lights"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-bulkhead-door/model.glb",
+        "preview": "assets/sci-fi-hard-surface-bulkhead-door/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-bulkhead-door/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-bulkhead-door/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127468,
+        "model.fbx": 1858924
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine klobige, zu tiefe Sci-Fi-Tür mit roter Warnleiste oben, aber die Proportionen und die massive Basis weichen stark von der schmalen Referenz ab.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "hand-painted-fantasy-tree-stump",
       "name": "Hand-Painted Fantasy Tree Stump",
@@ -127,6 +184,63 @@
           "teile": 6,
           "proportionen": 6,
           "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-sensor-cluster",
+      "name": "Sci-Fi Hard Surface Sensor Cluster",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein hochauflösender Sensor-Array für orbitalen Einsatz, bestehend aus einem zentralen Mast, einer parabolischen Antenne und umgebenden Kühlrippen mit pulsierenden Statuslichtern.",
+      "tags": [
+        "sensor",
+        "antenna",
+        "orbital",
+        "hard-surface",
+        "military"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.099,
+        3.222,
+        3.2
+      ],
+      "created": "2026-12-16T23:35:18Z",
+      "method": "trellis",
+      "materials": [
+        "panel_metal",
+        "emissive_lens",
+        "accent_trim"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sensor-cluster/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sensor-cluster/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-sensor-cluster/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sensor-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111692,
+        "model.fbx": 1774188
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer sci-fi Würfel mit abgerundeten Ecken und cyan/orange Akzenten, aber mit einer falschen großen runden Öffnung in der Mitte statt der referenzkonformen vertikalen Bedienpanels und Regle",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
         },
         "draft": true
       }

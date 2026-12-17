@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-16T23:57:47Z",
-  "count": 195,
+  "generated": "2026-12-17T00:01:20Z",
+  "count": 197,
   "usable": 27,
-  "triangles": 1700828,
+  "triangles": 1720828,
   "by_pack": {
     "Allrounder": {
       "count": 123,
@@ -36,10 +36,10 @@
       }
     },
     "Sci-Fi": {
-      "count": 26,
+      "count": 28,
       "categories": {
-        "sci-fi": 11,
-        "architecture": 4,
+        "sci-fi": 12,
+        "architecture": 5,
         "tools": 3,
         "containers": 2,
         "decoration": 2,
@@ -5891,6 +5891,41 @@
       }
     },
     {
+      "id": "sci-fi-hard-surface-bulkhead-door",
+      "name": "Sci-Fi Hard Surface Bulkhead Door",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.062,
+        1.543,
+        2.5
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T23:59:12Z",
+      "method": "trellis",
+      "tags": [
+        "door",
+        "bulkhead",
+        "airlock",
+        "sliding",
+        "ship-interior"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-bulkhead-door/model.glb",
+        "preview": "assets/sci-fi-hard-surface-bulkhead-door/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-bulkhead-door/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-bulkhead-door/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127468,
+        "model.fbx": 1858924
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-cargo-bay-door",
       "name": "Sci-Fi Hard Surface Cargo Bay Door",
       "theme": "scifi",
@@ -6369,6 +6404,41 @@
       "bytes": {
         "model.glb": 1126724,
         "model.fbx": 2028348
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-sensor-cluster",
+      "name": "Sci-Fi Hard Surface Sensor Cluster",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.099,
+        3.222,
+        3.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-16T23:35:18Z",
+      "method": "trellis",
+      "tags": [
+        "sensor",
+        "antenna",
+        "orbital",
+        "hard-surface",
+        "military"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-sensor-cluster/model.glb",
+        "preview": "assets/sci-fi-hard-surface-sensor-cluster/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-sensor-cluster/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-sensor-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1111692,
+        "model.fbx": 1774188
       }
     },
     {

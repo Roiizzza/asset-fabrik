@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hazard container, yellow metal, black stripes, lifting lugs, pressure ",
   "build_notes": "Model a main hollow box for the hull. Add an inner liner box slightly smaller. Create a locking lid box with a rubber seal torus around the rim. Attach eight corner reinforcement bracket boxes. Place four lifting lug toruses on top corners. Add a pressure valve cylinder on the lid. Build a data port panel box on the side with an emissive face. Add stacking receptor cylinders on bottom matching top lugs.",
   "created": "2026-12-16T22:55:43Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

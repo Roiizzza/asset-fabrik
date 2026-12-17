@@ -1,0 +1,196 @@
+{
+  "id": "sci-fi-hard-surface-sensor-cluster",
+  "name": "Sci-Fi Hard Surface Sensor Cluster",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein hochauflösender Sensor-Array für orbitalen Einsatz, bestehend aus einem zentralen Mast, einer parabolischen Antenne und umgebenden Kühlrippen mit pulsierenden Statuslichtern.",
+  "tags": [
+    "sensor",
+    "antenna",
+    "orbital",
+    "hard-surface",
+    "military"
+  ],
+  "size_m": [
+    1.8,
+    1.8,
+    3.2
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2d2d2d",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi metal panel texture, brushed dark gunmetal, subtle hexagonal grid lines, scratched edges, top-down view"
+    },
+    {
+      "name": "emissive_lens",
+      "color": "#00e5e5",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing cyan energy field texture, pulsating hexagons, bloom effect, dark background"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#ff8c00",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable orange warning stripe hazard tape texture, diagonal lines, worn edges, industrial"
+    }
+  ],
+  "created": "2026-12-16T23:35:18Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 14568,
+  "dims": [
+    2.099,
+    3.222,
+    3.2
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelgrauer sci-fi Würfel mit abgerundeten Ecken und cyan/orange Akzenten, aber mit einer falschen großen runden Öffnung in der Mitte statt der referenzkonformen vertikalen Bedienpanels und Regle",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      2
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schwarzer, würfelförmiger Kasten mit zwei vertikalen cyan Leuchtstreifen vorne und seitlich, der viele Details des Referenz-Designs vermissen lässt.",
+      "geometry_problems": [
+        "Oberseite: Als geschlossene Box ausführen statt offener Mulde; Höhe ca. 0.1 m, mit diagonalen Cyan-Streifen und Belüftungsschlitzen versehen.",
+        "Eckverstärkungen: 8 Boxen/Prismen an allen Ecken hinzufügen, je ca. 0.15 m hervorstehend und 0.2 m hoch.",
+        "Frontseite: Ein zentrales vertikales Cyan-Leuchtfeld (ca. 0.1 m breit, 1.0 m hoch) mit orange Einfassung statt zwei breiter Streifen umsetzen.",
+        "Bedienseite: 2 große Zylinder als Regler (Durchmesser ca. 0.15 m) mittig und vertikale orange Akzentstreifen hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelgrauer sci-fi Würfel mit abgerundeten Ecken und cyan/orange Akzenten, aber mit einer falschen großen runden Öffnung in der Mitte statt der referenzkonformen vertikalen Bedienpanels und Regle",
+      "geometry_problems": [
+        "Frontseite: Große runde Öffnung (ca. 0.6 m Durchmesser) entfernen. Stattdessen zentrale vertikale Box mit cyan Leuchtfeld (ca. 0.4 x 1.2 m) und orange Einfassung hinzufügen.",
+        "Linke Seite: 4 kleine Zylinder (Nieten, ca. 0.05 m Durchmesser) in die vier Ecken der flachen Box setzen.",
+        "Bedienseite (vorne links): 2 große Zylinder (Regler, ca. 0.15 m Durchmesser) mittig auf die vertikale Box setzen.",
+        "Oberseite: Diagonale cyan Streifen und Belüftungsschlitze auf die obere Box aufbringen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfacher, zu hoher blauer Block ohne Eckverstärkungen, Nieten, Regler oder Cyan-Leuchtfelder, der kaum an das Referenzmodell erinnert.",
+      "geometry_problems": [
+        "Hauptgehäuse: Füge 8 Eckverstärkungen an allen Ecken hinzu, leicht hervorstehend, ca. 0.15 m überstehend, dunkelgrau.",
+        "Frontseite: Füge zentrales vertikales Cyan-Leuchtfeld mit orange Einfassung hinzu, ca. 0.4 m hoch und 0.1 m breit.",
+        "Linke Seite: Füge 4 kleine Zylinder (Nieten) in die Ecken und einen Cyan-Leuchtstreifen am rechten Rand hinzu.",
+        "Bedienseite: Füge 2 große Zylinder (Regler) mittig und vertikale orange Akzentstreifen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 2,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grauer Block mit einer dominanten schwarzen Kuppel und orangefarbener Einfassung, der nicht an den kompakten würfelförmigen Sensor-Cluster der Referenz erinnert.",
+      "geometry_problems": [
+        "Große schwarze Kuppel an der Vorderseite entfernen oder stark verkleinern; stattdessen kompakten würfelförmigen Hauptkörper nach Referenz modellieren (ca. 1:1:1 Proportionen).",
+        "Acht Eckverstärkungen (leicht hervorstehende Boxen/Prismen) an allen Ecken des Hauptgehäuses hinzufügen.",
+        "Vertikales Cyan-Leuchtfeld mit orangefarbener Einfassung an der rechten Frontseite hinzufügen.",
+        "Zwei große Zylinder (Regler) mittig an der Bedienseite (vorne links) hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein schwarzes Flightcase mit Rollen und Audio-Bedienfeld statt eines kompakten Sci-Fi-Sensor-Clusters.",
+      "geometry_problems": [
+        "Unterseite/Räder: Entferne die vier Rollen an der Unterseite, das Referenzobjekt steht fest auf einer Fläche.",
+        "Frontseite: Ersetze das gesamte Audio-Bedienfeld (Regler, Slider, Meter) durch eine vertikale Box mit zentralem Cyan-Leuchtfeld und orange Einfassung.",
+        "Ecken: Ersetze die flachen Flightcase-Ecken durch 8 hervortretende Eckverstärkungen (Boxen/Prismen) an allen Ecken.",
+        "Oberseite: Ersetze die flache Oberfläche mit Logo durch eine Box mit diagonalen Cyan-Streifen und Belüftungsschlitzen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1111692,
+    "model.fbx": 1774188
+  }
+}

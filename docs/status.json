@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T23:57:47Z",
-  "pending": 40,
+  "updated": "2026-12-17T00:01:20Z",
+  "pending": 38,
   "failed": 110,
-  "today": 165,
+  "today": 0,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 165,
-    "trixie": 165,
-    "vera": 747,
-    "ida": 40
+    "flo": 0,
+    "trixie": 0,
+    "vera": 0,
+    "ida": 38
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 26,
-      "pending": 8
+      "assets": 28,
+      "pending": 6
     }
   ],
-  "total": 195,
+  "total": 197,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-bulkhead-door",
+      "name": "Sci-Fi Hard Surface Bulkhead Door",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:59:12Z"
+    },
     {
       "id": "hand-painted-fantasy-tree-stump",
       "name": "Hand-Painted Fantasy Tree Stump",
@@ -45,6 +52,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T23:37:55Z"
+    },
+    {
+      "id": "sci-fi-hard-surface-sensor-cluster",
+      "name": "Sci-Fi Hard Surface Sensor Cluster",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-16T23:35:18Z"
     },
     {
       "id": "low-poly-stylized-coat-rack",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T22:28:35Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-patrol-hovercraft",
-      "name": "Sci-Fi Hard Surface Patrol Hovercraft",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:27:32Z"
-    },
-    {
-      "id": "medieval-stone-water-trough",
-      "name": "Medieval Stone Water Trough",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T22:20:06Z"
     }
   ]
 }
