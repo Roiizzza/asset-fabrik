@@ -1,0 +1,48 @@
+{
+  "id": "brass-armillary-sphere",
+  "name": "Brass Armillary Sphere",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein astronomisches Messinstrument aus ineinander gefügten Messingringen auf einem hölzernen Sockel. Zeigt Himmelskreise wie Äquator, Ekliptik und Meridian – ein Schmuckstück für Gelehrte und Magier.",
+  "tags": [
+    "astronomy",
+    "arcane",
+    "scholar",
+    "navigation"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.45,
+    0.45,
+    0.65
+  ],
+  "materials": [
+    {
+      "name": "wood_base",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark stained walnut wood texture, fine grain, polished but worn, top-down view"
+    },
+    {
+      "name": "brass_rings",
+      "color": "#c9a84c",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished brass metal texture, subtle engravings lines, warm golden yellow, top-down view"
+    },
+    {
+      "name": "iron_stand",
+      "color": "#2c2c2c",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable blackened steel texture, matte finish, slight pitting, top-down view"
+    }
+  ],
+  "image_prompt": "Concept art of a fantasy hand-painted armillary sphere, nested brass rings representing celestial circles, central sphere, on decorative turned wooden base with iron central rod, isolated on neutral background, stylized low-poly game asset, warm lighting",
+  "trellis_prompt": "stylized brass armillary sphere on wooden base hand-painted fantasy",
+  "build_notes": "A square box plinth supports a turned cylindrical pedestal. The central axis is a thin cylinder. Four thick torus primitives form the major rings (horizon, meridian, equator, ecliptic) rotated at specific angles. A small sphere sits at the very center. Decorative cones cap the axis ends. A flat box ring base stabilizes the structure. All rings share the same tube diameter for consistency.",
+  "created": "2026-12-17T12:58:07Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

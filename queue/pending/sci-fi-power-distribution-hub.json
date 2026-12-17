@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-power-distribution-hub",
+  "name": "Sci-Fi Power Distribution Hub",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontiertes Energieverteiler-Modul mit Schalttafeln, Sicherungsmodulen und Kabelmanagement für Stations-Infrastruktur. Massives Gehäuse mit Belüftung und Diagnose-Display.",
+  "tags": [
+    "power",
+    "distribution",
+    "wall-mounted",
+    "infrastructure",
+    "industrial"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.2,
+    0.4,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "steel_casing",
+      "color": "#2c2f36",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal steel plate texture with bolt holes and welded seams, top-down"
+    },
+    {
+      "name": "copper_busbar",
+      "color": "#b87333",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished copper busbar texture with subtle oxidation near edges, top-down"
+    },
+    {
+      "name": "ui_glass",
+      "color": "#001f33",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark transparent display glass texture with faint circuit trace pattern, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface wall-mounted power distribution hub, freestanding on neutral background, heavy industrial steel casing, exposed copper busbars, circuit breaker rows, ventilation grilles, amber and cyan status lights, technical schematic details, octane render",
+  "trellis_prompt": "wall mounted sci-fi power hub with breakers copper bars and vents",
+  "build_notes": "Main chassis is a large box with beveled edges and recessed face. Front panel is a thinner box inset with boolean cutouts for breakers. Twelve small boxes represent circuit breaker switches in a 3x4 grid. Three thick cylinders run horizontally as main busbars behind the panel. A row of thin boxes forms the ventilation grille at the bottom. A rectangular box at the top center holds the diagnostic display glass. Four corner cylinders are heavy mounting bolts. Thin torus shapes are cable entry glands on the sides.",
+  "created": "2026-12-17T13:00:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

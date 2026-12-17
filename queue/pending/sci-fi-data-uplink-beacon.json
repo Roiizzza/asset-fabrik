@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-data-uplink-beacon",
+  "name": "Sci-Fi Data Uplink Beacon",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer, hochfrequenter Daten-Uplink mit ausfahrbaren Antennen und Kühlrippen für Feld-Einsätze. Kompakte Basis mit modularen Anschlussplatten und Status-Leuchtstreifen.",
+  "tags": [
+    "beacon",
+    "communication",
+    "deployable",
+    "hard-surface",
+    "field-ops"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.6,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "titanium_hull",
+      "color": "#3a3f4a",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed titanium metal texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00bfff",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan emissive strip texture for sci-fi edge lighting, top-down"
+    },
+    {
+      "name": "glass_sensor",
+      "color": "#1a2a3a",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark sci-fi sensor glass texture with subtle hexagonal grid pattern, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface portable data uplink beacon, freestanding on neutral grey background, sharp angular metal panels, cyan glow strips, extendable antenna array, cooling fins, technical clean look, unreal engine 5 render, 8k",
+  "trellis_prompt": "sci-fi hard surface portable data beacon with cyan lights and antenna array",
+  "build_notes": "Base is a chamfered box with recessed panel lines. Four corner cylinders act as mounting feet. Central column is a tapered cylinder stack housing the processor. Four rectangular boxes form the folding antenna arms hinged near top. Thin torus rings serve as cable guides along the column. Long thin boxes create cooling fin arrays on two sides. Emissive boxes form light strips on the front panel. A flat cone tops the column as the primary directional antenna.",
+  "created": "2026-12-17T13:00:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

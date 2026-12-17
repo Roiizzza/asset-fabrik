@@ -1,0 +1,42 @@
+{
+  "id": "hand-painted-fantasy-stone-cairn",
+  "name": "Hand-Painted Fantasy Stone Cairn",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein ausgewogener Steinhaufen aus fünf flachen, runden Steinen mit Moosflecken und einem Runenstein obenauf.",
+  "tags": [
+    "nature",
+    "cairn",
+    "stone",
+    "fantasy",
+    "hand-painted",
+    "landmark"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7a7a7a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered stone texture, grey with lichen spots and cracks, top-down view"
+    },
+    {
+      "name": "moss",
+      "color": "#4a6b3a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable moss patch texture, clumpy green forest moss, top-down view"
+    }
+  ],
+  "image_prompt": "hand-painted fantasy stone cairn, isolated on neutral background, stacked flat rounded stones with green moss patches, top stone has glowing rune carving, stylized painterly textures, game asset",
+  "trellis_prompt": "hand-painted fantasy stone cairn with moss patches",
+  "build_notes": "The cairn uses six flattened sphere primitives of decreasing size stacked vertically with slight random offsets. A flat box serves as a stable base plate. Two moss patches are modeled as small flattened boxes on lower stones. The top stone is a box with a cylindrical indent for a rune. All stones have hand-painted vertex color variation.",
+  "created": "2026-12-17T12:55:14Z",
+  "attempts": 0
+}
