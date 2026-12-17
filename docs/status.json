@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T01:17:31Z",
+  "updated": "2026-12-17T01:33:31Z",
   "pending": 27,
   "failed": 113,
   "today": 17,
   "cap": 192,
   "trellis": {
-    "state": "ok",
-    "affected": 0
+    "state": "stoerung",
+    "affected": 3
   },
   "ai_today": {
     "flo": 17,
