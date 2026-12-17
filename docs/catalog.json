@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T15:32:15Z",
-  "count": 254,
+  "generated": "2026-12-17T15:32:19Z",
+  "count": 255,
   "categories": {
     "decoration": 24,
+    "tools": 23,
     "furniture": 23,
     "containers": 23,
     "vehicles": 22,
-    "tools": 22,
     "weapons": 21,
     "architecture": 21,
     "props": 21,
@@ -74,6 +74,62 @@
           "details": 5
         },
         "draft": false
+      }
+    },
+    {
+      "id": "multi-frequency-scanner",
+      "name": "Multi-Frequency Scanner",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein handliches Scan-Geraet mit Pistolengriff, parabolischem Sensorhead, seitlichem Display und modularen Antennenaufsaetzen.",
+      "tags": [
+        "scanner",
+        "handheld",
+        "sensor",
+        "survey"
+      ],
+      "tris": 6299,
+      "dims": [
+        0.135,
+        0.74,
+        0.35
+      ],
+      "created": "2026-12-17T14:56:04Z",
+      "method": "trellis",
+      "materials": [
+        "body_plastic",
+        "sensor_array",
+        "ui_accent"
+      ],
+      "files": {
+        "glb": "assets/multi-frequency-scanner/model.glb",
+        "preview": "assets/multi-frequency-scanner/preview.webp",
+        "fbx": "assets/multi-frequency-scanner/model.fbx",
+        "concept": "assets/multi-frequency-scanner/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 732772,
+        "model.fbx": 1581532
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher Sci-Fi-Scanner mit Pistolengriff, aber der Sensorkopf ist zylindrisch statt achteckig und viele Kleindetails fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

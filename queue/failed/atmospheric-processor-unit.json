@@ -36,7 +36,7 @@
   "trellis_prompt": "sci-fi hard surface atmospheric processor unit, titanium hull, cyan neon acce",
   "build_notes": "Create a main vertical cylinder for the core body. Add two rectangular duct boxes on opposite sides at mid-height for intake and exhaust. Build a flattened cylinder on top for the fan housing with radial fin primitives. Attach a thin box to the front for the control panel with small button cylinders. Place four corner bracket boxes at the base for mounting. Add thin torus rings around the cylinder as panel seams. Insert long thin boxes vertically as cable conduits. Finish with emissive strip boxes along the panel edges.",
   "created": "2026-12-17T12:13:30Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

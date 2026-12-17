@@ -1,0 +1,195 @@
+{
+  "id": "multi-frequency-scanner",
+  "name": "Multi-Frequency Scanner",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handliches Scan-Geraet mit Pistolengriff, parabolischem Sensorhead, seitlichem Display und modularen Antennenaufsaetzen.",
+  "tags": [
+    "scanner",
+    "handheld",
+    "sensor",
+    "survey"
+  ],
+  "size_m": [
+    0.25,
+    0.18,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "body_plastic",
+      "color": "#454545",
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable matte dark composite polymer texture, subtle carbon fiber weave, sci-fi tool grip"
+    },
+    {
+      "name": "sensor_array",
+      "color": "#4a6fa5",
+      "roughness": 0.1,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable phased array sensor surface, hexagonal lens pattern, dark metallic blue"
+    },
+    {
+      "name": "ui_accent",
+      "color": "#c5a059",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable amber warning strip texture, emissive lines"
+    }
+  ],
+  "created": "2026-12-17T14:56:04Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 6299,
+  "verts": 4601,
+  "dims": [
+    0.135,
+    0.74,
+    0.35
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher Sci-Fi-Scanner mit Pistolengriff, aber der Sensorkopf ist zylindrisch statt achteckig und viele Kleindetails fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher Sci-Fi-Scanner mit Pistolengriff, aber der Sensorkopf ist zylindrisch statt achteckig und viele Kleindetails fehlen.",
+      "geometry_problems": [
+        "sensor_array: Zylindrischer Sensorkopf in achteckiges Prisma umformen, ca. 0.08 m breit und 0.1 m vorstehend, vorne links am Gehäuse.",
+        "body_plastic: Hauptgehäuse nach vorne stärker verjüngen und auf ca. 0.2 m Länge reduzieren, aktuell zu lang und zu flach.",
+        "griff: Kleine Bodenkappe am Griffende hinzufügen, ca. 0.03 m hoch.",
+        "gehäuse: Erhabene Schrift „MULTI-FREQ“ und verteilte Schrauben seitlich am Gehäuse hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein flaches, rechteckiges Handgerät mit zwei runden Oberflächenelementen, das keinerlei Ähnlichkeit mit einem pistolenförmigen Multi-Frequency Scanner hat.",
+      "geometry_problems": [
+        "Hauptgehäuse: Vom flachen Rechteck zu einem pistolenförmigen Quader umbauen, Länge ca. 0.25 m, Höhe ca. 0.35 m, nach vorne leicht verjüngen.",
+        "Sensorhead: Achteckiges Prisma mit blauem Lochgitter vorne links am Gehäuse anbringen, ca. 0.08 m breit.",
+        "Griff: Ergonomisch gekrümmten Pistolengriff unten hinten am Gehäuse anbringen, ca. 0.12 m hoch.",
+        "Abzug: Kleinen gebogenen Hebel mittig im Griffbügel hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein flaches, rechteckiges Tablet-ähnliches Objekt mit blauer Gitteroberfläche, das keinerlei Ähnlichkeit mit einem Pistolengriff-Scan-Gerät hat.",
+      "geometry_problems": [
+        "Hauptgehäuse: Vom aktuellen flachen Plattenkörper in einen pistoligen Quader umbauen, ca. 0.25 m lang, 0.35 m hoch, 0.18 m tief, nach vorne leicht verjüngt und nach oben zentriert.",
+        "Sensorhead: An der Vorderseite links ein achteckiges Prisma als Vorsatz hinzufügen, das ca. 0.08 m vor dem Gehäuse ragt, mit blauem Lochgitter auf der Front.",
+        "Griff: Unten hinten einen ergonomisch gekrümmten Pistolengriff mit Abzugsbügel modellieren, ca. 0.12 m hoch und nach hinten gebogen.",
+        "Display: Auf der rechten Gehäuseseite eine versenkte rechteckige Fläche für das Display einfügen, ca. 0.06 m x 0.04 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine schwarze Pistole statt des beschriebenen Sci-Fi-Scanners mit Sensorhead, Display und Kupferakzenten.",
+      "geometry_problems": [
+        "Sensorfront: Achtkantiges Prisma mit blauem Lochgitter vorne links am Hauptgehäuse hinzufügen, ca. 0.08 m breit und 0.06 m tief.",
+        "Display: Rechteckige versenkte Fläche rechtsseitig am Gehäuse hinzufügen, ca. 0.06 m x 0.04 m.",
+        "Griff: Ergonomisch gekrümmten Griff nach hinten unten formen, ca. 0.12 m hoch, statt aktueller gerader Pistolengriff.",
+        "Kupferstreifen: Dünne Streifen oben und rechtsseitig am Gehäuse anbringen, ca. 0.005 m dick."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein generisches Pistolenmodell ohne Scanner-Sensorhead, seitliches Display oder Kupferakzente.",
+      "geometry_problems": [
+        "Sensorfront fehlt: Füge ein achteckiges Prisma mit blauem Lochgitter vorne links am Hauptgehäuse hinzu, ca. 0.08 m breit, 0.06 m tief und 0.05 m hoch.",
+        "Display fehlt: Füge eine rechteckige, versenkte Fläche rechtsseitig am Gehäuse ein, ca. 0.06 m breit und 0.04 m hoch.",
+        "Kupferstreifen fehlen: Füge dünne Kupferstreifen oben und rechtsseitig am Gehäuse an, ca. 0.005 m dick.",
+        "Vorderer Schlitten und Lauf sind waffenähnlich und nicht im Referenzdesign: Ersetze den vorderen Aufbau durch den verjüngten Scanner-Vorsatz der Referenz, ca. 0.15 m lang."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 732772,
+    "model.fbx": 1581532
+  }
+}

@@ -43,6 +43,7 @@
   "trellis_prompt": "sci-fi hard surface wall mounted medkit dispenser metal cyan lights",
   "build_notes": "The main body is a large rounded box. A thinner box sits on top as a cover. Cylindrical bolts secure the corners. A horizontal slit with a hinged box flap serves as the dispenser. Thin torus rings frame the slit. Long thin boxes form the cyan glow strips along the vertical edges. A flat box on the front acts as the display screen. Small cylinders act as status LEDs. A curved box on the bottom houses the mechanism.",
   "created": "2026-12-17T14:19:48Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

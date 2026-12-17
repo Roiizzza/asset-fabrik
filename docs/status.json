@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T15:32:15Z",
-  "pending": 28,
-  "failed": 144,
-  "today": 54,
+  "updated": "2026-12-17T15:32:19Z",
+  "pending": 24,
+  "failed": 147,
+  "today": 55,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 54,
-    "trixie": 54,
-    "vera": 224,
-    "ida": 28
+    "flo": 55,
+    "trixie": 55,
+    "vera": 229,
+    "ida": 24
   },
   "themes": [
     {
@@ -26,11 +26,11 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 35,
-      "pending": 11
+      "assets": 36,
+      "pending": 7
     }
   ],
-  "total": 254,
+  "total": 255,
   "recent": [
     {
       "id": "fantasy-halberd",
@@ -38,6 +38,13 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T15:02:07Z"
+    },
+    {
+      "id": "multi-frequency-scanner",
+      "name": "Multi-Frequency Scanner",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T14:56:04Z"
     },
     {
       "id": "low-poly-stylized-watermelon-slice",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T13:47:24Z"
-    },
-    {
-      "id": "medieval-heavy-bookshelf",
-      "name": "Medieval Heavy Bookshelf",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T13:44:19Z"
     }
   ]
 }
