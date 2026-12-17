@@ -42,5 +42,6 @@
   "trellis_prompt": "retro arcade holographic visor with neon accents",
   "build_notes": "Main frame built from a flattened torus for the brow and two boxes for side arms. Lens is a thin flattened cylinder. Projector pods are cylinders on temples. Antenna is a thin cylinder on top. Battery pack is a box at rear. Buttons are small cylinders. Ear hooks are bent from cylinders and boxes. All parts align to a head width of 22cm.",
   "created": "2026-12-16T20:17:41Z",
-  "attempts": 2
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }
