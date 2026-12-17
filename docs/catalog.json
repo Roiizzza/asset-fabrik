@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T00:20:51Z",
-  "count": 206,
+  "generated": "2026-12-17T00:36:10Z",
+  "count": 207,
   "categories": {
-    "containers": 20,
+    "containers": 21,
     "decoration": 20,
     "vehicles": 19,
     "architecture": 19,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "stackable-hazard-container",
+      "name": "Stackable Hazard Container",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein stapelbarer, versiegelter Container für gefährliche Materialien mit Druckventil, Dataport, Kranösen und Verstärkungsecken.",
+      "tags": [
+        "container",
+        "hazardous",
+        "storage",
+        "stackable",
+        "hard-surface"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.348,
+        1.206,
+        1.5
+      ],
+      "created": "2026-12-17T00:28:32Z",
+      "method": "trellis",
+      "materials": [
+        "container_hull",
+        "seal_rubber",
+        "display_glass"
+      ],
+      "files": {
+        "glb": "assets/stackable-hazard-container/model.glb",
+        "preview": "assets/stackable-hazard-container/preview.webp",
+        "fbx": "assets/stackable-hazard-container/model.fbx",
+        "concept": "assets/stackable-hazard-container/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1119672,
+        "model.fbx": 1643900
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein gelber Gefahrgutcontainer mit Bedienfeld, aber ohne Deckelkuppel, Tragegriffe und vordere Warnstreifen; der Deckel ist falsch grau.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "post-apocalyptic-jury-rigged-power-cell",
       "name": "Post-Apocalyptic Jury-Rigged Power Cell",

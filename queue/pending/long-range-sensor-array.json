@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi sensor array, dual dishes, waveguide horns, brushed metal, hard surfac",
   "build_notes": "Build a sturdy base box with a vertical azimuth cylinder. Mount an elevation housing box on top. Construct the main dish from a large flattened cone or stacked rings. Add a smaller secondary dish cone near the focal point. Attach three waveguide horn cones around the center. Create cooling fin boxes radiating from the rear housing. Add cable cylinders and status light spheres.",
   "created": "2026-12-16T22:55:43Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

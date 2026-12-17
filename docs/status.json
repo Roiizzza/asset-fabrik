@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:20:51Z",
-  "pending": 40,
-  "failed": 111,
-  "today": 6,
+  "updated": "2026-12-17T00:36:10Z",
+  "pending": 38,
+  "failed": 112,
+  "today": 7,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 6,
-    "trixie": 6,
-    "vera": 24,
-    "ida": 40
+    "flo": 7,
+    "trixie": 7,
+    "vera": 29,
+    "ida": 38
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 28,
-      "pending": 10
+      "assets": 29,
+      "pending": 8
     }
   ],
-  "total": 206,
+  "total": 207,
   "recent": [
+    {
+      "id": "stackable-hazard-container",
+      "name": "Stackable Hazard Container",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T00:28:32Z"
+    },
     {
       "id": "post-apocalyptic-jury-rigged-power-cell",
       "name": "Post-Apocalyptic Jury-Rigged Power Cell",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-16T23:59:12Z"
-    },
-    {
-      "id": "hand-painted-fantasy-tree-stump",
-      "name": "Hand-Painted Fantasy Tree Stump",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:57:09Z"
     }
   ]
 }

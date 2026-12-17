@@ -1,0 +1,196 @@
+{
+  "id": "stackable-hazard-container",
+  "name": "Stackable Hazard Container",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbarer, versiegelter Container für gefährliche Materialien mit Druckventil, Dataport, Kranösen und Verstärkungsecken.",
+  "tags": [
+    "container",
+    "hazardous",
+    "storage",
+    "stackable",
+    "hard-surface"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "container_hull",
+      "color": "#D4C47A",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable yellow industrial metal texture with black hazard stripes, panel bolts, and weathering scratches"
+    },
+    {
+      "name": "seal_rubber",
+      "color": "#1A1A1A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber seal texture with ribbed profile and subtle dust"
+    },
+    {
+      "name": "display_glass",
+      "color": "#00BFFF",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable green holographic display texture with data readout lines and grid"
+    }
+  ],
+  "created": "2026-12-17T00:28:32Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8700,
+  "dims": [
+    1.348,
+    1.206,
+    1.5
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein gelber Gefahrgutcontainer mit Bedienfeld, aber ohne Deckelkuppel, Tragegriffe und vordere Warnstreifen; der Deckel ist falsch grau.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein blau-grauer, glatter Block mit flachem Deckel, der keinerlei Warnstreifen, Griffe, Eckverstärkungen oder Bedienfeld aufweist.",
+      "geometry_problems": [
+        "Hauptkorpus: Fehlende silberne Eckverstärkungen an allen 8 senkrechten Ecken als rechteckige Platten hinzufügen.",
+        "Deckel: Fehlende zentrale silber-metall Zylinder-Kuppel oben hinzufügen.",
+        "Oberseite: Fehlende 2 gelb-metall Torus-Tragegriffe links und rechts hinzufügen.",
+        "Unterseite: Fehlende 4 gelbe L-förmige Bodenfüße an den unteren Eckkanten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 2,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein gelber sci-fi Container mit Deckel und Kuppel, aber mit einem falschen schwarzen Sockel statt L-Füßen und fehlenden Warnstreifen.",
+      "geometry_problems": [
+        "Bodenfuesse: Der massive schwarze Sockel unter dem Korpus entfernen und an den 4 unteren Ecken gelbe L-förmige Füße ca. 0.1 m hoch hinzufügen.",
+        "Warnstreifen: Auf linker und vorderer Seite des gelben Korpuss 6 schwarze diagonale Warnstreifen hinzufügen.",
+        "Bedienfeld: Am Bedienfeld vorne rechts die fehlenden kleinen Bedienelemente (rot, grün, schwarz) und den großen silbernen Drehknopf hinzufügen.",
+        "Proportionen: Die Gesamthöhe des gelben Korpuss erhöhen, um das Zielverhältnis 1.2 x 1.2 x 1.5 m (B x T x H) einzuhalten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkelgraues, zylindrisches Fass mit Kuppel statt eines gelben, kubischen Stapelcontainers.",
+      "geometry_problems": [
+        "Hauptkorpus: Von zylindrischer Form zu Kuboid (1.2 x 1.2 x 1.5 m) umbauen und gelb einfärben.",
+        "Deckel: Kuppelförmigen Aufbau durch flachen gelben Quader mit zentralem silbernem Zylinder ersetzen.",
+        "Eckbleche: Silberne rechteckige Verstärkungsplatten an allen 8 senkrechten Ecken hinzufügen.",
+        "Warnstreifen: 6 schwarze Diagonalstreifen auf linker und vorderer Seite hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 1,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein gelber, stark trapezförmiger Behälter mit grauem Deckel, dem fast alle Referenz-Teile wie Griffe, Eckbleche, Füße und Warnstreifen fehlen.",
+      "geometry_problems": [
+        "Hauptkorpus: Die aktuelle starke Trapezform (nach oben deutlich schmaler) in einen fast parallelen Kuboid mit ca. 1.2 m Breite/Tiefe und ca. 1.5 m Höhe überarbeiten; nur die obere Kante leicht verjüngen.",
+        "Eckbleche: An allen 8 senkrechten Ecken massive silber-metallene Rechteckplatten als Eckverstärkung anbringen.",
+        "Tragegriffe: Zwei gelb-metallene Torus-Ringe oben links und rechts auf dem Deckel hinzufügen.",
+        "Bodenfüße: Vier L-förmige gelbe Prismen an den unteren Eckkanten als Standfüße hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein gelber Gefahrgutcontainer mit Bedienfeld, aber ohne Deckelkuppel, Tragegriffe und vordere Warnstreifen; der Deckel ist falsch grau.",
+      "geometry_problems": [
+        "Deckelkuppel: Silber-metallenen Zylinder oben zentral auf dem Deckel hinzufügen, Durchmesser ca. 0.3 m, Hoehe ca. 0.2 m.",
+        "Tragegriffe: Zwei gelb-metallene Torus-Ringe oben links und rechts am Deckel anbringen, Aussen-Durchmesser ca. 0.15 m.",
+        "Warnstreifen: Sechs schwarze Diagonalstreifen auf der Vorderseite des Korpus hinzufügen, parallel zu den vorhandenen Streifen auf der linken Seite.",
+        "Bodenfuesse: Die vier L-förmigen Fuesse an den unteren Eckkanten vergrössern auf ca. 0.1 m Hoehe und Breite, damit sie zur Referenz passen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1119672,
+    "model.fbx": 1643900
+  }
+}

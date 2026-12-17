@@ -45,6 +45,5 @@
   "build_notes": "Create a flat central chassis box. Attach four cylindrical nacelles at 45-degree corners, each capped with a cone for the nozzle. Place a hemisphere on top for the sensor dome. Add two thin winglet boxes on sides, angled slightly up. Model an antenna stalk (thin cylinder + small box) on rear. Add two arched landing skids (torus segments) on bottom. Detail nacelles with intake boxes. Bevel chassis edges for paneling.",
   "created": "2026-12-16T22:50:30Z",
   "attempts": 1,
-  "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "theme": "scifi"
 }

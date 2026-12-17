@@ -44,7 +44,7 @@
   "trellis_prompt": "sci-fi maglev cargo sled, 4 levitation pods, rear thrusters, cargo rails, har",
   "build_notes": "Create a long flat deck box with raised edge boxes for cargo rails. Build a tapered front cowl box. Construct four mag-lev pod housings using vertical cylinders with flattened bottom boxes. Detail pods with intake slit boxes. Add a rear thruster housing box with an emissive rear face. Place a small control console box near the front. Add landing skid boxes underneath the deck. Finish with antenna mast cylinder and cooling vent boxes.",
   "created": "2026-12-16T22:55:43Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

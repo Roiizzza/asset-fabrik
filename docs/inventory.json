@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T00:20:51Z",
-  "count": 206,
+  "generated": "2026-12-17T00:36:10Z",
+  "count": 207,
   "usable": 27,
-  "triangles": 1802866,
+  "triangles": 1812865,
   "by_pack": {
     "Allrounder": {
       "count": 128,
@@ -36,12 +36,12 @@
       }
     },
     "Sci-Fi": {
-      "count": 28,
+      "count": 29,
       "categories": {
         "sci-fi": 12,
         "architecture": 5,
+        "containers": 3,
         "tools": 3,
-        "containers": 2,
         "decoration": 2,
         "vehicles": 2,
         "props": 1,
@@ -6410,6 +6410,41 @@
       "bytes": {
         "model.glb": 1139388,
         "model.fbx": 1916892
+      }
+    },
+    {
+      "id": "stackable-hazard-container",
+      "name": "Stackable Hazard Container",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        1.348,
+        1.206,
+        1.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T00:28:32Z",
+      "method": "trellis",
+      "tags": [
+        "container",
+        "hazardous",
+        "storage",
+        "stackable",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/stackable-hazard-container/model.glb",
+        "preview": "assets/stackable-hazard-container/preview.webp",
+        "fbx": "assets/stackable-hazard-container/model.fbx",
+        "concept": "assets/stackable-hazard-container/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1119672,
+        "model.fbx": 1643900
       }
     },
     {
