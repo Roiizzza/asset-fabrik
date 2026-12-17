@@ -1,0 +1,49 @@
+{
+  "id": "magnetic-cargo-sled",
+  "name": "Magnetic Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender Lastenschlitten mit Magnetsuspension für schwere Fracht in Hangars. Flacher Rahmen, vier Spulenmodule, Steuerkonsole und Zurrpunkte.",
+  "tags": [
+    "vehicle",
+    "cargo",
+    "maglev",
+    "sled",
+    "industrial"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    2.2,
+    1.1,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#252b36",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable heavy duty sci-fi vehicle frame metal texture with weld seams and plate rivets, top-down"
+    },
+    {
+      "name": "coil_casing",
+      "color": "#0d1520",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark sci-fi electromagnetic coil housing texture with cooling fin grooves"
+    },
+    {
+      "name": "hazard_stripes",
+      "color": "#ffcc00",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable yellow black diagonal hazard stripe texture for industrial sci-fi vehicle edges"
+    }
+  ],
+  "image_prompt": "Side perspective view of a sci-fi hard surface magnetic cargo sled, low flat deck, four large cylindrical maglev coils at corners, control console box, yellow hazard stripes, clean industrial look, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface magnetic cargo sled flat deck four maglev coils hazard st",
+  "build_notes": "The deck is a large flat box with rounded corner chamfers. Four tall cylinders at corners form the maglev coil housings with internal torus windings implied by texture. A rectangular box at the front serves as the control console with cylinder knobs. Tow hitches front and rear are box beams with cylinder pins. Cargo tie-down points are flattened boxes with torus rings along the deck perimeter. Side skirts are thin boxes covering the coil undersides. Cooling vents are arrays of thin box slots on coil housings.",
+  "created": "2026-12-17T08:44:14Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

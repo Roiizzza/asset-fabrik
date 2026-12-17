@@ -1,0 +1,49 @@
+{
+  "id": "zero-g-rivet-gun",
+  "name": "Zero-G Rivet Gun",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein schweres, magazingespeistes Nietwerkzeug für hullreparaturen im Vakuum. Kompakter Korpus mit Lauf, Gasdrucksystem und ergonomischem Griff.",
+  "tags": [
+    "tool",
+    "construction",
+    "rivet",
+    "zero-g",
+    "industrial"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.12,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3d4450",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gunmetal grey sci-fi tool body texture with fine machining marks, top-down"
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carbon fiber grip texture for sci-fi tool handle, dark matte"
+    },
+    {
+      "name": "accent_energy",
+      "color": "#ff8800",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing orange warning stripe texture for industrial sci-fi tools"
+    }
+  ],
+  "image_prompt": "Side view of a sci-fi hard surface zero-g rivet gun, boxy receiver, cylindrical barrel, box magazine, pistol grip, orange accent lines, clean technical design, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface zero-g rivet gun boxy magazine barrel orange accents",
+  "build_notes": "The main receiver is a large box with beveled edges. A forward cylinder forms the barrel assembly. A detachable box magazine inserts into the bottom well. The pistol grip is an angled box with rounded cylinder edges. A trigger guard is a thin torus. The gas reservoir is a cylinder at the rear with a conical valve. Exhaust ports are arrays of small cylinders on the barrel shroud. A carrying handle box sits atop the receiver.",
+  "created": "2026-12-17T08:44:14Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

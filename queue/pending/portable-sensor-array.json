@@ -1,0 +1,49 @@
+{
+  "id": "portable-sensor-array",
+  "name": "Portable Sensor Array",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbares, aufklappbares Sensormodul auf Dreibeinstativ für planetare Aufklärung. Besteht aus geometrischem Sensorhead, Antennenarray und kompakter Steuereinheit.",
+  "tags": [
+    "sensor",
+    "reconnaissance",
+    "deployable",
+    "tripod",
+    "hard-surface"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.6,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#2a2e39",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hex grid pattern, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan edge strip texture for sci-fi hard surface, emissive line pattern"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#0a1a2a",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark tinted sci-fi sensor glass texture with faint hexagonal grid reflection"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface portable sensor array on tripod, deployed state, metal panels cyan glow strips, technical clean look, neutral grey background, 8k render",
+  "trellis_prompt": "sci-fi hard surface portable sensor array tripod deployable metal cyan lights",
+  "build_notes": "The tripod base uses three tapered boxes for legs with cylinder hinges. A central vertical box forms the mast. The sensor head is a large flattened box with a front-facing cylinder lens. Four thin box antennas protrude from the head corners. A rectangular box on the mast houses the control panel with extruded button cylinders. Coolant pipes are thin cylinders running along the mast. Accent strips are thin flattened boxes along panel edges.",
+  "created": "2026-12-17T08:44:14Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

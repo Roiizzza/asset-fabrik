@@ -1,0 +1,49 @@
+{
+  "id": "drone-bay-cassette",
+  "name": "Drone Bay Cassette",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Eine versiegelte Transport- und Startkassette für einen faltbaren Aufklärungsdrohnen-Schwarm. Modulares Schienensystem, Verriegelung und Statusanzeigen.",
+  "tags": [
+    "container",
+    "drone",
+    "storage",
+    "launch",
+    "modular"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.85,
+    0.45,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "casing_metal",
+      "color": "#1e242e",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark sci-fi container panel texture with recessed bolt holes and panel lines, top-down"
+    },
+    {
+      "name": "trim_lights",
+      "color": "#00ffaa",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing mint green status light strip texture for sci-fi containers"
+    },
+    {
+      "name": "interface_gold",
+      "color": "#c8a951",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable gold plated electrical contact texture for sci-fi data ports"
+    }
+  ],
+  "image_prompt": "Top-down angled view of a sci-fi hard surface drone bay cassette, rectangular sealed case, sliding door rails, magnetic locking clamps, mint green status lights, gold data ports, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface drone cassette container sliding door mint lights gold po",
+  "build_notes": "The main hull is a large hollow box with wall thickness. The sliding door is a thinner box moving on cylindrical rail guides at top and bottom. Four corner boxes act as magnetic locking clamps with cylinder pistons. Internal drone rails are long thin boxes with triangular prism stops. A front panel box houses gold contact cylinders for data/power. Status light arrays are rows of flat cylinders along the side panels. A recessed carry handle is a half-torus cut into the top face.",
+  "created": "2026-12-17T08:44:14Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

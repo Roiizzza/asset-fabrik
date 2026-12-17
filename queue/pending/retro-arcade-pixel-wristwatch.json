@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-pixel-wristwatch",
+  "name": "Retro Arcade Pixel Wristwatch",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein pixeliger Armbanduhren-Prototyp im Arcade-Look mit quadratischem Gehäuse, digitalem Display, Krone und Gliederarmband.",
+  "tags": [
+    "watch",
+    "retro",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "case",
+      "color": "#222222",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "strap",
+      "color": "#111111",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber strap texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, top-down"
+    }
+  ],
+  "image_prompt": "retro arcade pixel wristwatch, isolated, neon glow",
+  "trellis_prompt": "retro arcade pixel wristwatch with metal case and rubber strap",
+  "build_notes": "Create a square box for the watch case. Add a thin flattened box on the front for the digital display. Place a small cylinder on the right side as the crown. Model the strap as a series of linked rectangular boxes forming a chain. Attach two small boxes on the case sides as lug connectors. Insert a thin box inside the display for the screen bezel. Add a tiny cylinder on the crown for the winding knob. Finish with a small box on the strap end as a buckle.",
+  "created": "2026-12-17T08:39:56Z",
+  "attempts": 0
+}
