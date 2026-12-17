@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-17T00:12:26Z",
-  "count": 201,
+  "generated": "2026-12-17T00:17:15Z",
+  "count": 205,
   "categories": {
+    "containers": 20,
+    "decoration": 20,
     "vehicles": 19,
     "architecture": 19,
-    "decoration": 19,
-    "containers": 18,
     "props": 18,
     "tools": 18,
     "furniture": 17,
     "nature": 16,
+    "weapons": 15,
     "characters-accessories": 15,
     "food": 15,
-    "weapons": 14,
     "sci-fi": 13
   },
   "license": {
@@ -75,6 +75,178 @@
           "details": 3
         },
         "draft": true
+      }
+    },
+    {
+      "id": "medieval-pottery-jar",
+      "name": "Medieval Pottery Jar",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein großer glasierter Tonkrug mit Deckel, Seilhenkeln und abgenutzter Oberfläche.",
+      "tags": [
+        "containers",
+        "pottery",
+        "jar",
+        "ceramic",
+        "rope",
+        "hand-painted"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.398,
+        0.402,
+        0.7
+      ],
+      "created": "2026-12-17T00:10:55Z",
+      "method": "trellis",
+      "materials": [
+        "ceramic",
+        "rope",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-pottery-jar/model.glb",
+        "preview": "assets/medieval-pottery-jar/preview.webp",
+        "fbx": "assets/medieval-pottery-jar/model.fbx",
+        "concept": "assets/medieval-pottery-jar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1121172,
+        "model.fbx": 1813868
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein bauchiger Tonkrug mit Henkeln, aber die Henkel wirken wie einfache Griffe statt Seile und die Oberfläche ist rissig statt glasiert.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 3
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "medieval-ironbound-strongbox",
+      "name": "Medieval Ironbound Strongbox",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine schwere Truhe aus Eichenholz mit dicken Eisenbändern, Beschlägen, einem komplexen Schnappschloss und Tragegriffen. Unknackbar und wetterfest.",
+      "tags": [
+        "strongbox",
+        "chest",
+        "lockbox",
+        "ironbound",
+        "storage",
+        "valuables"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.484,
+        0.369,
+        0.4
+      ],
+      "created": "2026-12-17T00:01:41Z",
+      "method": "trellis",
+      "materials": [
+        "aged_oak",
+        "black_iron",
+        "brass_lock"
+      ],
+      "files": {
+        "glb": "assets/medieval-ironbound-strongbox/model.glb",
+        "preview": "assets/medieval-ironbound-strongbox/preview.webp",
+        "fbx": "assets/medieval-ironbound-strongbox/model.fbx",
+        "concept": "assets/medieval-ironbound-strongbox/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147976,
+        "model.fbx": 1983852
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine Truhe mit gewölbtem Deckel statt flachem Deckel, fehlenden grünen Ranken und zentralem statt front-rechtem Schloss.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-arming-sword",
+      "name": "Medieval Arming Sword",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein klassisches einhändiges Ritterschwert mit breiter Klinge, Hohlkehle, geradem Parierstab, Ledergriff und scheibenförmigem Knauf. Inklusive Holz-Lederscheide.",
+      "tags": [
+        "sword",
+        "arming-sword",
+        "knight",
+        "weapon",
+        "scabbard",
+        "medieval"
+      ],
+      "tris": 2040,
+      "dims": [
+        0.21,
+        0.098,
+        1.05
+      ],
+      "created": "2026-12-17T00:00:22Z",
+      "method": "trellis",
+      "materials": [
+        "steel_blade",
+        "leather_grip",
+        "iron_fittings"
+      ],
+      "files": {
+        "glb": "assets/medieval-arming-sword/model.glb",
+        "preview": "assets/medieval-arming-sword/preview.webp",
+        "fbx": "assets/medieval-arming-sword/model.fbx",
+        "concept": "assets/medieval-arming-sword/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 290836,
+        "model.fbx": 938060
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein Low-Poly-Schwert mit korrekter Grundsilhouette, aber schwarzer Klinge, klobiger Parierstange und fehlenden Oberflächendetails wie Fuller, Gravuren und Griffverzierungen.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {
@@ -240,6 +412,64 @@
         "criteria": {
           "silhouette": 5,
           "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-floor-candelabra",
+      "name": "Medieval Floor Candelabra",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein großer, schmiedeeiserner Standleuchter mit sechs Armen, Tropfschalen und dicken Wachskerzen. Reich verziert mit gedrehten Stäben.",
+      "tags": [
+        "candelabra",
+        "lighting",
+        "iron",
+        "candle",
+        "dungeon",
+        "atmosphere"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.552,
+        1.551,
+        1.85
+      ],
+      "created": "2026-12-16T23:54:44Z",
+      "method": "trellis",
+      "materials": [
+        "dark_iron",
+        "brass_accent",
+        "wax_candle"
+      ],
+      "files": {
+        "glb": "assets/medieval-floor-candelabra/model.glb",
+        "preview": "assets/medieval-floor-candelabra/preview.webp",
+        "fbx": "assets/medieval-floor-candelabra/model.fbx",
+        "concept": "assets/medieval-floor-candelabra/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1158964,
+        "model.fbx": 2059596
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob vereinfachter mittelalterlicher Standleuchter mit fünf Armen, dem die ornamentierte Basis, die Krallenfüße und die meisten Kleindetails fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
           "proportionen": 5,
           "details": 4
         },

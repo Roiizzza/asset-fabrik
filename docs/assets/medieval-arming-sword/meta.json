@@ -1,0 +1,154 @@
+{
+  "id": "medieval-arming-sword",
+  "name": "Medieval Arming Sword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassisches einhändiges Ritterschwert mit breiter Klinge, Hohlkehle, geradem Parierstab, Ledergriff und scheibenförmigem Knauf. Inklusive Holz-Lederscheide.",
+  "tags": [
+    "sword",
+    "arming-sword",
+    "knight",
+    "weapon",
+    "scabbard",
+    "medieval"
+  ],
+  "size_m": [
+    0.22,
+    0.06,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "steel_blade",
+      "color": "#A8A8A8",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished steel texture, subtle scratches, cool silver tone, stylized clean look"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#7B4B2E",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown, stitched binding pattern, stylized"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#505050",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted dark iron texture, crossguard and pommel, slightly pitted surface, stylized"
+    }
+  ],
+  "created": "2026-12-17T00:00:22Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 2040,
+  "verts": 1530,
+  "dims": [
+    0.21,
+    0.098,
+    1.05
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein Low-Poly-Schwert mit korrekter Grundsilhouette, aber schwarzer Klinge, klobiger Parierstange und fehlenden Oberflächendetails wie Fuller, Gravuren und Griffverzierungen.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein Low-Poly-Schwert mit korrekter Grundsilhouette, aber schwarzer Klinge, klobiger Parierstange und fehlenden Oberflächendetails wie Fuller, Gravuren und Griffverzierungen.",
+      "geometry_problems": [
+        "Parierstange: Leicht gebogen und mit wirbelartiger Gravur versehen, aktuell ein einfacher klobiger Quader ohne Verzierung, Dicke auf ca. 0.04 m reduzieren und an Referenz anpassen.",
+        "Klinge: Zwei parallele Fuller (Lauffurchen) längs einarbeiten, aktuell glatte Oberfläche ohne Vertiefungen, Furchentiefe ca. 0.005 m.",
+        "Knauf: Als verzierte Halbkugel/Kugel ausführen, aktuell zu schlicht und klein, Durchmesser ca. 0.04 m.",
+        "Griff: Blaue und rote Einlagen hinzufügen, aktuell nur braun ohne Farbakzente, entlang des Griffs positionieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein stark stilisiertes Schwert mit zu schmaler Klinge, falschem Parierstab als Holzblock und fehlenden Griffdetails wie Bändern oder Nieten.",
+      "geometry_problems": [
+        "Parierstab: Er ist als breiter, flacher Holzblock ausgeführt; ersetze ihn durch einen schmalen, waagerechten Metallquerbalken (ca. 0.02 m dick, 0.1 m breit), der die Klinge quert.",
+        "Klinge: Sie ist zu schmal und nadelartig; verbreitere sie auf ca. 0.05 m am Parierstab und forme sie als breites, flaches Prisma mit spitzer Spitze.",
+        "Griff: Er fehlt an Lederumwicklung und ist zu kurz; forme ihn als zylindrischen Griff von ca. 0.15 m Länge mit Ledertextur.",
+        "Knauf: Er wirkt holzfarben und zu klein; forme ihn als metallische, scheibenförmige Kugel von ca. 0.04 m Durchmesser."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob blockiges, niedrig aufgelöstes Schwert ohne feine Details wie Fuller, Gravuren oder Griffbänder, das nur sehr entfernt an ein mittelalterliches Arming Sword erinnert.",
+      "geometry_problems": [
+        "Klinge: Zu dick und blockig, verjüngt sich nicht zur spitzen Spitze; Spitze ist stumpf/abgerundet. Klinge auf ca. 0.03 m Stärke reduzieren und zur Spitze hin auf ca. 0.02 m Breite zulaufen lassen.",
+        "Parierstab: Zu klobig und breit, nicht waagerecht zur Klinge und ohne leichte Biegung. Parierstab flacher gestalten, Breite auf ca. 0.08 m reduzieren und leicht nach oben biegen.",
+        "Knauf: Zu kugelig und überdimensioniert statt scheibenförmig. Knauf flacher und scheibenartiger ausformen, Durchmesser um ca. 30 % reduzieren.",
+        "Griff: Zu kurz und dick im Verhältnis zur Klinge. Griff zylindrischer und länger ausformen, Länge um ca. 0.05 m erhöhen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 290836,
+    "model.fbx": 938060
+  }
+}

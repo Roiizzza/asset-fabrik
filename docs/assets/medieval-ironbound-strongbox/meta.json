@@ -1,0 +1,197 @@
+{
+  "id": "medieval-ironbound-strongbox",
+  "name": "Medieval Ironbound Strongbox",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Truhe aus Eichenholz mit dicken Eisenbändern, Beschlägen, einem komplexen Schnappschloss und Tragegriffen. Unknackbar und wetterfest.",
+  "tags": [
+    "strongbox",
+    "chest",
+    "lockbox",
+    "ironbound",
+    "storage",
+    "valuables"
+  ],
+  "size_m": [
+    0.7,
+    0.45,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "aged_oak",
+      "color": "#9C663E",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted aged oak wood texture, dark warm brown, visible grain, iron stains around edges, stylized"
+    },
+    {
+      "name": "black_iron",
+      "color": "#2B2B2B",
+      "roughness": 0.45,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted blackened iron bands texture, rivet heads visible, rough forged look, stylized dark grey"
+    },
+    {
+      "name": "brass_lock",
+      "color": "#B8860B",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm gold, keyhole detail, stylized"
+    }
+  ],
+  "created": "2026-12-17T00:01:41Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10147,
+  "dims": [
+    0.484,
+    0.369,
+    0.4
+  ],
+  "poly_budget": 5200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine Truhe mit gewölbtem Deckel statt flachem Deckel, fehlenden grünen Ranken und zentralem statt front-rechtem Schloss.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 4,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine grob ähnliche Holzkiste mit Eisenbändern, die jedoch den Tragegriff, das große Messingschloss und die grünen Ranken vermisst und stattdessen falsch platzierte Verschlüsse zeigt.",
+      "geometry_problems": [
+        "griff: Fehlenden gebogenen Bügelgriff linksseitig am Korpus hinzufügen, auf einer Eisenplatte montiert, ca. 0.1 m hoch und 0.05 m tief.",
+        "schloss: Das große messingfarbene Schloss front-rechts fehlt; stattdessen zwei kleine Verschlüsse vorne. Ein großes Schloss (ca. 0.15 m x 0.1 m) an der Front rechts hinzufügen.",
+        "fuesse: Die eckigen Eisenfuesse sind zu klobig und nicht nach aussen gebogen; auf 4 schmale, nach aussen gebogene Fuesse an den unteren Ecken umformen, ca. 0.05 m hoch.",
+        "baender: Vertikale Eisenbaender fehlen oder laufen nicht ueberlappend an den Ecken; vertikale Baender an allen vier Ecken hinzufügen, die ueber die Eckbeschlaege reichen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu würfeliger Holzkasten mit grünen Bändern, falsch platziertem Schloss und fehlenden Standfüßen, der nur grob an eine mittelalterliche Truhe erinnert.",
+      "geometry_problems": [
+        "Korpus: Breite auf 0.7 m und Höhe auf 0.4 m setzen (Verhältnis ca. 2:1), aktuell zu würfelig und kompakt.",
+        "Deckel: Als separates, flaches Teil oben aufsetzen, das leicht über den Korpus übersteht (aktuell nicht als eigenständiger überstehender Deckel erkennbar).",
+        "Schloss: Von der Frontmitte nach front-rechts versetzen und als großes messingfarbenes Schloss mit Riegelknopf ausführen.",
+        "Füsse: Vier eckige Eisenfüsse an den unteren Ecken hinzufügen, die nach außen gebogen sind (aktuell fehlen)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Ein breiter, flacher Kasten mit vier zylindrischen Rohren an den Ecken und roten Baendern, der keinerlei Aehnlichkeit mit der Referenz-Truhe aufweist.",
+      "geometry_problems": [
+        "Eckfuesse: Die vier zylindrischen Rohre an den Ecken entfernen und durch 4 eckige Eisenfuesse ersetzen, die an den unteren Ecken nach aussen gebogen sind (ca. 0.05 m x 0.05 m x 0.1 m).",
+        "Baender: Die aktuellen roten Baender entfernen und durch schwarze Eisenbaender ersetzen, die horizontal und vertikal verlaufen und an den Ecken ueberlappen (Breite ca. 0.04 m).",
+        "Schloss: Das Schloss vergrössern und front-rechts positionieren, messingfarben, mit gezackter Platte und Riegelknopf (ca. 0.15 m hoch).",
+        "Griff: Einen gebogenen Buegelgriff linksseitig auf einer Eisenplatte hinzufügen (Buegelhoehe ca. 0.08 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine dunkelbraune Truhe mit falschem gewölbtem Deckel, fehlendem Seitengriff und mittig statt rechts platziertem Schloss.",
+      "geometry_problems": [
+        "Deckel: Von gewölbt/tonnenförmig auf flachen Quader mit leichtem Überstand ändern, Breite ca. 0.7 m, Tiefe 0.45 m, Höhe nur wenige Zentimeter.",
+        "Griff: Gebogenen Bügelgriff linksseitig auf eiserne Befestigungsplatte setzen, wie in der Referenz.",
+        "Schloss: Großes messingfarbenes Schloss front-rechts statt klein mittig anbringen, mit gezackter Platte und Riegelknopf.",
+        "Bänder: Vertikale Eisenbänder an den Ecken und 8 quadratische Eckbeschläge hinzufügen, überlappend wie in der Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Truhe mit gewölbtem Deckel statt flachem Deckel, fehlenden grünen Ranken und zentralem statt front-rechtem Schloss.",
+      "geometry_problems": [
+        "Deckel: von gewölbtem Runddeckel in flachen Quader ändern, der leicht über den Korpus übersteht (ca. 0.03 m).",
+        "Schloss: von front-mittig nach front-rechts versetzen und als gezackte Messingplatte mit Riegelknopf ausformen.",
+        "Eckbeschläge: 8 quadratische Eisenplatten an allen oberen und unteren Ecken hinzufügen, aktuell fehlen oder sind abgerundet.",
+        "Griff: von rechts nach linksseitig versetzen und auf separate Eisenplatte befestigen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1147976,
+    "model.fbx": 1983852
+  }
+}

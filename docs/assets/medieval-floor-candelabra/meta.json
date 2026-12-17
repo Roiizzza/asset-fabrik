@@ -1,0 +1,197 @@
+{
+  "id": "medieval-floor-candelabra",
+  "name": "Medieval Floor Candelabra",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer, schmiedeeiserner Standleuchter mit sechs Armen, Tropfschalen und dicken Wachskerzen. Reich verziert mit gedrehten Stäben.",
+  "tags": [
+    "candelabra",
+    "lighting",
+    "iron",
+    "candle",
+    "dungeon",
+    "atmosphere"
+  ],
+  "size_m": [
+    0.65,
+    0.65,
+    1.85
+  ],
+  "materials": [
+    {
+      "name": "dark_iron",
+      "color": "#2c2c2c",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted dark wrought iron texture, subtle hammer marks, dark grey almost black, stylized fantasy look"
+    },
+    {
+      "name": "brass_accent",
+      "color": "#b08d57",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished brass texture, warm golden yellow, slight patina in recesses, stylized"
+    },
+    {
+      "name": "wax_candle",
+      "color": "#f8f8f8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wax texture, off-white cream color, vertical drip lines, stylized subtle noise"
+    }
+  ],
+  "created": "2026-12-16T23:54:44Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8577,
+  "dims": [
+    1.552,
+    1.551,
+    1.85
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob vereinfachter mittelalterlicher Standleuchter mit fünf Armen, dem die ornamentierte Basis, die Krallenfüße und die meisten Kleindetails fehlen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein überladener Leuchter mit wurzelartiger Basis und zu vielen Armen, der stilistisch und formal nicht an das Referenzobjekt erinnert.",
+      "geometry_problems": [
+        "Basis: Die wurzelartige Basis mit vielen Füßen entfernen und durch ein ornamentiertes Kreuz-Prisma mit 4 Krallenfüßen (Kugeln/Prismen) an den Ecken und Blattrelief mittig ersetzen, Breite ca. 0.65 m.",
+        "Arme: Die Anzahl der Arme von ca. 8-10 auf 5 reduzieren und als gebogene Zylinder nach oben geschwungen vom zentralen Stiel aus anordnen.",
+        "Stiel: Den aktuellen gestapelten Stiel durch einen gedrehten Zylinder (Seiloptik) mit zentraler vertikaler Ausrichtung und mittlerer Verdickung ersetzen, Höhe ca. 1.2 m.",
+        "Halter/Kerzen: Die überzähligen Kerzenhalter entfernen, sodass nur 5 flache Messingschalen mit weißen Kerzen und kleinen Flammen-Kegeln übrig bleiben."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein fünfarmiger mittelalterlicher Kerzenleuchter mit gedrehtem Stiel und Messingakzenten, aber die Basis ist eine falsche runde Platte statt des ornamentierten Kreuzfußes mit Krallenfüßen und die Kerz",
+      "geometry_problems": [
+        "Basis: Flache runde Platte entfernen und durch ornamentiertes Kreuz-Prisma mit vier Krallenfüßen an den Ecken (je ca. 0,08 m groß) und Blattrelief in der Mitte ersetzen; Gesamtbreite ca. 0,65 m, Höhe ca. 0,15 m.",
+        "Kerzen: An den fünf weißen Kerzen vertikale Wachtropfen-Linien und unregelmäßige Schmelzränder hinzufügen (Tiefe ca. 0,005 m).",
+        "Arme: Fünf gebogene Arme stärker nach außen und oben schwingen lassen sowie Länge um ca. 0,1 m erhöhen, um die ausladende Silhouette der Referenz zu treffen.",
+        "Stiel: Gleichmäßige gedrehte Seiloptik über die gesamte Stiellänge (ca. 1,2 m) durchführen, derzeit zu unregelmäßig und glatt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein dunkler Standleuchter mit gedrehtem Stiel und ornamentierter Basis, aber ohne erkennbare weiße Kerzen, Messingschalen oder Messingringe, wobei die Arme starr und spitz statt nach oben geschwungen ",
+      "geometry_problems": [
+        "Kerzen: Fehlende weiße Zylinder-Kerzen (ca. 0.30 m hoch, 0.05 m Durchmesser) und kleine Flammen-Kegel an den Armenden; stattdessen dunkle spitze Aufsätze. Füge pro Arm eine flache Messingschale und darauf eine weiße Kerze hinzu.",
+        "Arme: Die 5 Arme sind nicht als gebogene Zylinder nach oben geschwungen (ca. 0.30 m lang), sondern starr und spitz nach außen gerichtet. Biege die Arme als Zylinder nach oben und oben aus.",
+        "Messing-Ringe: Fehlende Messing-Torusse (ca. 0.05 m Durchmesser) am Stiel bei den Armansätzen. Füge goldene Torusse am Stiel hinzu.",
+        "Basis-Füße: Fehlende 4 Krallenfüße (Kugeln/Prismen, ca. 0.10 m hoch) an den Ecken der Basis; die Basis ist rund und ohne Füße. Füge 4 Eckfüße hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein filigraner Kandelaber mit zu vielen dünnen Armen und einer falschen, zu schlanken Basis, der nicht der Referenz entspricht.",
+      "geometry_problems": [
+        "Basis: Das ornamentierte Kreuz-Prisma mit 4 Krallenfüßen und Blattrelief fehlt; ersetze die aktuelle filigrane Basis durch ein breites, massives Fundament mit 4 kräftigen Eckenfüßen (ca. 0.3 m Durchmesser) und mittigem Blattdekor.",
+        "Arme: Es sind deutlich mehr als 5 Arme vorhanden; reduziere auf 5 gebogene Zylinderarme, die seitlich vom Stiel ausgehen und nach oben schwingen.",
+        "Stiel: Der gedrehte Zylinder (Seiloptik) ist kaum erkennbar; forme den zentralen Stiel als starken gedrehten Stab mit mittlerer Verdickung um.",
+        "Halter: Die 5 flachen Messingschalen an den Armenden fehlen oder sind zu klein; füge an jedem Armende eine flache, kurze Zylinderschale aus Messing hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob vereinfachter mittelalterlicher Standleuchter mit fünf Armen, dem die ornamentierte Basis, die Krallenfüße und die meisten Kleindetails fehlen.",
+      "geometry_problems": [
+        "Basis: Ornamentiertes Kreuz-Prisma mit 4 Krallenfüßen an den Ecken und Blattrelief mittig hinzufügen; aktuelle Basis ist zu glatt und nur ca. 0.3 m breit, Zielbreite ca. 0.65 m.",
+        "Arme: 5 Arme ausladender und massiver gestalten; aktuell zu dünn und kurz, Zielbreite der Ausladung ca. 0.65 m.",
+        "Stiel: Gedrehte Seiloptik am zentralen Stiel verstärken; aktuell zu schwach ausgeprägt.",
+        "Ringe: Messing-Torusse am Stiel bei den Armansätzen hinzufügen; aktuell nicht sichtbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1158964,
+    "model.fbx": 2059596
+  }
+}

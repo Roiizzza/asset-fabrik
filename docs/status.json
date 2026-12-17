@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T00:12:26Z",
-  "pending": 46,
+  "updated": "2026-12-17T00:17:15Z",
+  "pending": 42,
   "failed": 110,
-  "today": 2,
+  "today": 5,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 2,
-    "trixie": 2,
-    "vera": 9,
-    "ida": 46
+    "flo": 5,
+    "trixie": 5,
+    "vera": 20,
+    "ida": 42
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 46,
-      "pending": 12
+      "assets": 50,
+      "pending": 8
     },
     {
       "slot": "B",
@@ -30,7 +30,7 @@
       "pending": 10
     }
   ],
-  "total": 201,
+  "total": 205,
   "recent": [
     {
       "id": "cute-pastel-cloud-car",
@@ -38,6 +38,27 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:11:40Z"
+    },
+    {
+      "id": "medieval-pottery-jar",
+      "name": "Medieval Pottery Jar",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T00:10:55Z"
+    },
+    {
+      "id": "medieval-ironbound-strongbox",
+      "name": "Medieval Ironbound Strongbox",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T00:01:41Z"
+    },
+    {
+      "id": "medieval-arming-sword",
+      "name": "Medieval Arming Sword",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T00:00:22Z"
     },
     {
       "id": "hand-painted-fantasy-mechanical-bracer",
@@ -61,32 +82,11 @@
       "created": "2026-12-16T23:57:09Z"
     },
     {
-      "id": "cartoon-chunky-clock-tower",
-      "name": "Cartoon Chunky Clock Tower",
+      "id": "medieval-floor-candelabra",
+      "name": "Medieval Floor Candelabra",
       "score": 5,
       "method": "trellis",
-      "created": "2026-12-16T23:50:35Z"
-    },
-    {
-      "id": "cartoon-chunky-popcorn-box",
-      "name": "Cartoon Chunky Popcorn Box",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-16T23:49:57Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-floor-lamp",
-      "name": "Post-Apocalyptic Scrap Floor Lamp",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:37:55Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-sensor-cluster",
-      "name": "Sci-Fi Hard Surface Sensor Cluster",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-16T23:35:18Z"
+      "created": "2026-12-16T23:54:44Z"
     }
   ]
 }

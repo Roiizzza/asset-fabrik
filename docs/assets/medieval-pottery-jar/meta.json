@@ -1,0 +1,152 @@
+{
+  "id": "medieval-pottery-jar",
+  "name": "Medieval Pottery Jar",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer glasierter Tonkrug mit Deckel, Seilhenkeln und abgenutzter Oberfläche.",
+  "tags": [
+    "containers",
+    "pottery",
+    "jar",
+    "ceramic",
+    "rope",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "ceramic",
+      "color": "#3d3222",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed medieval pottery texture, top-down"
+    },
+    {
+      "name": "rope",
+      "color": "#8c7350",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable natural hemp rope texture, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#251a0e",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark iron texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:10:55Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7988,
+  "dims": [
+    0.398,
+    0.402,
+    0.7
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein bauchiger Tonkrug mit Henkeln, aber die Henkel wirken wie einfache Griffe statt Seile und die Oberfläche ist rissig statt glasiert.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein bauchiger Tonkrug mit Henkeln, aber die Henkel wirken wie einfache Griffe statt Seile und die Oberfläche ist rissig statt glasiert.",
+      "geometry_problems": [
+        "Henkel links/rechts als gedrehtes Seil (Torus-ähnlich) neu modellieren, seitlich unterhalb des Randes befestigen, Seildurchmesser ca. 0.05 m, statt aktueller einfacher Griffe.",
+        "Rand als glatte, gleichmäßige dicke Ringform (Torus) oben modellieren, Höhe ca. 0.03 m, gleichmäßige Dicke, statt aktueller unebener klobiger Form."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein mattbrauner, kugelförmiger Krug mit kurzen, glatten Bügelhenkeln und ohne ausladenden Rand oder Glasur, der nur grob an einen Tonkrug erinnert.",
+      "geometry_problems": [
+        "Henkel ummodeln von glatten Bügeln zu gedrehtem Seil (Torus-ähnlich), seitlich unterhalb des Randes befestigt, ca. 0.05 m dick",
+        "Rand als dicker Torus ausbilden, oben leicht nach außen gebogen, ca. 0.04 m hoch und 0.03 m dick",
+        "Hals als kurzen Zylinder oberhalb des Körpers verlängern, ca. 0.08 m hoch",
+        "Körper bauchiger und birnenförmiger gestalten statt kugelig, Breite ca. 0.5 m, Gesamthöhe ca. 0.7 m"
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hellbeiger, matter Tonkrug mit rissiger Oberfläche und einfachen Ringhenkeln, der farblich und materiallich stark von der Referenz abweicht.",
+      "geometry_problems": [
+        "Henkel: Ersetze die einfachen Ringhenkel durch größere, seilartige Henkel (ca. 0.08 m Durchmesser), die unterhalb des Randes befestigt sind.",
+        "Rand: Mache den oberen Rand dicker und ausladender (Torus, ca. 0.04 m hoch), leicht nach außen gebogen.",
+        "Körper: Mache den Körper bauchiger (Ellipsoid) statt zylindrisch, maximale Breite ca. 0.5 m.",
+        "Hals: Verkürze den Hals und lasse ihn nach oben leicht verjüngen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1121172,
+    "model.fbx": 1813868
+  }
+}
