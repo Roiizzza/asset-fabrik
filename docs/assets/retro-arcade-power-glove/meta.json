@@ -1,0 +1,194 @@
+{
+  "id": "retro-arcade-power-glove",
+  "name": "Retro Arcade Power Glove",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger Retro-Arcade Power-Handschuh mit sichtbaren Gelenken, Knöpfen und Kabelansatz für Highscore-Action.",
+  "tags": [
+    "power-glove",
+    "controller",
+    "retro-gaming",
+    "wearable",
+    "accessory"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#222222",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte dark plastic texture, subtle injection molding marks, dark navy blue, top-down"
+    },
+    {
+      "name": "chrome_accents",
+      "color": "#a0a0a0",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished chrome metal texture, mirror reflection, clean edges, top-down"
+    },
+    {
+      "name": "red_buttons",
+      "color": "#cc0000",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glossy red plastic button texture, raised center, slight wear, top-down"
+    }
+  ],
+  "created": "2026-12-17T02:49:19Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10193,
+  "dims": [
+    0.245,
+    0.231,
+    0.4
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grobes, untexturiertes graues Low-Poly-Modell eines Retro-Arcade-Handschuhs, das die Grundsilhouette trifft, aber Materialien, Farben und Kleindetails weitgehend vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      2
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grobes, untexturiertes graues Low-Poly-Modell eines Retro-Arcade-Handschuhs, das die Grundsilhouette trifft, aber Materialien, Farben und Kleindetails weitgehend vermissen lässt.",
+      "geometry_problems": [
+        "Fingerspitzen: Fehlen als separate kleine Chrom-Zylinder an den Enden der vier Fingersegmente, sollen als eigene Teile angebracht werden.",
+        "Daumen: Zu klein und nicht deutlich nach oben geneigt, soll oben am Hauptgehäuse angesetzt sein."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger schwarzer Handschuh mit roten Tasten und chromenen Fingerspitzen, dem jedoch das Kabel, der Riemen und die klare Vier-Finger-Segmentierung fehlen.",
+      "geometry_problems": [
+        "Kabel: Füge ein schwarzes Rundkabel am unteren Handgelenk hinzu, das am Boden in eine gewundene Spirale endet.",
+        "Fingersegmente: Modelle die vier kurzen, abgerundeten Zylinder rechtsseitig als separate, parallel angeordnete Teile mit ca. 60% der Hauptkörperlänge.",
+        "Riemen: Füge einen schwarzen Riemen quer über den Handrücken hinzu, getrennt erkennbar vom Hauptgehäuse.",
+        "Chrom-Ringe: Füge Chrom-Ringe an den Fingergelenken zwischen den Segmenten hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger schwarzer Quader mit seitlicher Klappe und kleinen roten Akzenten, der keinen Handschuh mit Fingern, Daumen oder Kabel darstellt.",
+      "geometry_problems": [
+        "Fingersegmente fehlen komplett; vier abgerundete Zylinder rechtsseitig hinzufügen, Länge ca. 60% des Hauptkörpers.",
+        "Daumen fehlt; kleiner Zylinder oben am Hauptgehäuse hinzufügen, nach oben geneigt.",
+        "Anschlusskabel fehlt; schwarzes Rundkabel unten am Handgelenk mit gewundener Spirale am Boden hinzufügen.",
+        "Riemen fehlt; schwarzer Riemen quer über den Handrücken hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 1,
+      "looks_like": "Es sieht aus wie eine schwarze Arcade-Spielautomat-Maschine mit Bildschirm und Tastenfeld, nicht wie ein Retro Arcade Power Glove.",
+      "geometry_problems": [
+        "Hauptgehäuse: Ersetze die aktuelle Arcade-Automaten-Form durch einen bulky, abgerundeten Quader für Handrücken und Unterarm, ca. 0.2m breit, 0.15m tief, 0.4m hoch, zentriert.",
+        "Fingersegmente: Füge vier abgerundete Zylinder rechtsseitig am Hauptgehäuse an, Länge ca. 0.12m, parallel angeordnet.",
+        "Daumen-Abdeckung: Füge einen kleineren Zylinder oben am Hauptgehäuse an, nach oben geneigt, ca. 0.08m lang.",
+        "Kabel: Füge ein schwarzes Rundkabel unten am Handgelenk an, das in eine gewundene Spirale am Boden endet."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 1,
+        "teile": 1,
+        "proportionen": 1,
+        "details": 1
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie ein retro-futuristisches Handgerät mit Bildschirm und Seitenteilen, nicht wie ein Power-Handschuh.",
+      "geometry_problems": [
+        "Hauptgehäuse: Zum abgerundeten Quader/Zylinder für Handrücken und Unterarm umformen, dunkel, zentral, Breite ca. 0.2 m, Höhe ca. 0.4 m.",
+        "Fingersegmente: Vier abgerundete Zylinder rechtsseitig hinzufügen, parallel, Länge ca. 0.24 m (60% des Hauptkörpers).",
+        "Daumen: Kleinen Zylinder oben am Hauptgehäuse ansetzen, nach oben geneigt.",
+        "Kabel: Schwarzes Rundkabel unten am Handgelenk hinzufügen, mit gewundener Spirale am Boden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1107228,
+    "model.fbx": 1731468
+  }
+}

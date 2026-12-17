@@ -37,6 +37,6 @@
   "trellis_prompt": "low-poly stylized wood plane metal blade knob adjustment lever",
   "build_notes": "The sole is a long box with a rectangular hole cut via boolean (modeled as 4 boxes around void). The iron blade is a thin wide box protruding from the mouth. The wedge is a triangular prism locking the blade. The front knob is a cylinder with a flattened top. The rear handle is a shaped box with a cylinder grip. Chip breaker is a thin box on blade. Adjustment lever is a small box on side. Depth adjustment wheel is a thin cylinder at rear.",
   "created": "2026-12-16T19:07:07Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

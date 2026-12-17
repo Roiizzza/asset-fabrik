@@ -40,6 +40,6 @@
   "trellis_prompt": "low-poly stylized space probe satellite gold foil solar panels dish antenna",
   "build_notes": "The main bus is a single box primitive. Two solar array wings attach to opposite sides of the bus, each wing consists of three rectangular box panels hinged together. A high-gain antenna is a cone primitive (dish) mounted on a thin cylinder boom extending from the bus top. Four thruster nozzles are short cylinders recessed into the bus bottom. A magnetometer boom (long thin cylinder) and a star tracker (small box) extend from the bus sides. All components align to a central Cartesian grid.",
   "created": "2026-12-16T18:58:05Z",
-  "attempts": 2,
+  "attempts": 3,
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T02:52:51Z",
-  "pending": 16,
-  "failed": 119,
-  "today": 22,
+  "updated": "2026-12-17T03:07:52Z",
+  "pending": 11,
+  "failed": 123,
+  "today": 23,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 4
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 22,
-    "trixie": 22,
-    "vera": 96,
-    "ida": 16
+    "flo": 23,
+    "trixie": 23,
+    "vera": 101,
+    "ida": 11
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 1
     }
   ],
-  "total": 222,
+  "total": 223,
   "recent": [
+    {
+      "id": "retro-arcade-power-glove",
+      "name": "Retro Arcade Power Glove",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T02:49:19Z"
+    },
     {
       "id": "cartoon-chunky-shield-generator",
       "name": "Cartoon Chunky Shield Generator",
@@ -80,13 +87,6 @@
       "score": 7,
       "method": "trellis",
       "created": "2026-12-17T01:11:30Z"
-    },
-    {
-      "id": "heavy-trestle-table",
-      "name": "Heavy Trestle Table",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T00:49:34Z"
     }
   ]
 }
