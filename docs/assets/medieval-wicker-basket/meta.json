@@ -1,0 +1,166 @@
+{
+  "id": "medieval-wicker-basket",
+  "name": "Medieval Wicker Basket",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein handgeflochtener Korb aus Weidenruten mit einem stabilen Lederhenkel, ideal für Ernte oder Marktstände.",
+  "tags": [
+    "basket",
+    "wicker",
+    "container",
+    "leather-handle"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "wicker",
+      "color": "#A67C52",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable woven wicker pattern, top-down"
+    },
+    {
+      "name": "leather",
+      "color": "#5C3A2A",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T13:26:59Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12794,
+  "dims": [
+    0.535,
+    0.53,
+    0.6
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkelbrauner geflochtener Korb mit einem dünnen, astähnlichen Henkel, dem jedoch die charakteristischen Lederlaschen und Nieten der Referenz fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob korbförmiges Objekt mit einem falsch konstruierten Griff in Seitenansicht und fehlenden Lederlaschen sowie Nieten, das nicht wie ein mittelalterlicher Weidenkorb aussieht.",
+      "geometry_problems": [
+        "Griff: In der Seitenansicht ist der Griff ein einzelner vertikaler Stab in der Mitte statt eines hohen Bogens über der Korböffnung; ändere ihn zu einem breiten Lederbogen über dem Rand.",
+        "Lederlaschen: Fehlen komplett links und rechts am oberen Rand; füge zwei rechteckige Lederplatten an den Korbseiten hinzu.",
+        "Korbgeflecht: Wirkt wie gestapelte Ringe statt eines deutlichen Über-Unter-Geflechts; forme den Korbkörper als geflochtenen Zylinder um.",
+        "Nieten: Fehlen auf den Lederlaschen; füge kleine runde Metallnieten auf den Laschen hinzu."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob gemittelalterlicher Weidenkorb mit zu dickem Lederhenkel, fehlenden Nieten und einem falschen vertikalen Stiel in der Mitte.",
+      "geometry_problems": [
+        "Griff: Seitlich ragt ein vertikaler Stab aus der Korbmitte hervor, der in der Referenz nicht existiert. Entfernen und den Henkel als schmalen Bogen über den Rand spannen.",
+        "Griff: Der Lederhenkel ist zu dick und wirkt wie ein Polster statt schmaler Riemen. Durchmesser auf ca. 0.02 m reduzieren.",
+        "Laschen: Die beiden Lederlaschen links und rechts am oberen Rand sind kaum sichtbar und zu klein. Als rechteckige Platten ca. 0.08 x 0.04 m am Rand anbringen.",
+        "Nieten: Kleine runde Metallnieten auf den Lederlaschen fehlen vollständig. Als kleine Zylinder auf den Laschen hinzufügen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkelbrauner geflochtener Korb mit einem dünnen, astähnlichen Henkel, dem jedoch die charakteristischen Lederlaschen und Nieten der Referenz fehlen.",
+      "geometry_problems": [
+        "Henkel: Ersetzen Sie den dünnen, astähnlichen Griff durch einen breiten, glatten Lederbügel (ca. 0,08 m breit), der den Korbrand hoch überspannt.",
+        "Korb: Fügen Sie zwei rechteckige Lederlaschen (je ca. 0,1 x 0,06 m) mit kleinen runden Metallnieten am oberen linken und rechten Rand hinzu.",
+        "Korb: Ersetzen Sie die grobe Strick-Oberfläche durch ein deutliches Über-Unter-Weidengeflecht."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zylindrischer geflochtener Behälter ohne Henkel, Lederlaschen oder Nieten, der eher wie ein Topf denn wie ein mittelalterlicher Korb wirkt.",
+      "geometry_problems": [
+        "griff: Fehlenden hohen, breiten Lederbogen über der Öffnung hinzufügen, der den Rand überspannt und ca. 0.3 m über dem Korbkörper aufragt.",
+        "laschen: Zwei rechteckige Lederplatten (ca. 0.1 x 0.05 m) links und rechts am oberen Rand des Korbs befestigen.",
+        "nieten: Kleine runde Metallnieten auf den Lederlaschen anbringen.",
+        "korpus: Korbkörper leicht konisch nach unten verjüngen, sodass Breite:Höhe ca. 1:0.9 entspricht statt aktuell zylindrisch."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1204484,
+    "model.fbx": 2301804
+  }
+}

@@ -37,6 +37,7 @@
   "trellis_prompt": "hand-painted medieval carpenter square wood and iron",
   "build_notes": "Model the long arm as a thin elongated box (60 cm) and the short arm as a thinner box (30 cm) intersecting at a right angle. Place a small cylinder at the junction as the rivet (iron). Add a series of thin boxes along the inner edges of both arms to represent measurement markings. Attach a short cylindrical grip at the end of the long arm for handling. Finish with two small conical caps on the outer ends of each arm and a thin torus near the rivet as a hanging loop.",
   "created": "2026-12-17T12:10:57Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

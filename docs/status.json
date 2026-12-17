@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T13:44:17Z",
-  "pending": 31,
+  "updated": "2026-12-17T13:45:23Z",
+  "pending": 28,
   "failed": 139,
-  "today": 44,
+  "today": 47,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 4
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 44,
-    "trixie": 44,
-    "vera": 184,
-    "ida": 31
+    "flo": 47,
+    "trixie": 47,
+    "vera": 197,
+    "ida": 28
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 61,
-      "pending": 11
+      "assets": 64,
+      "pending": 8
     },
     {
       "slot": "B",
@@ -30,14 +30,35 @@
       "pending": 10
     }
   ],
-  "total": 244,
+  "total": 247,
   "recent": [
+    {
+      "id": "medieval-heavy-bookshelf",
+      "name": "Medieval Heavy Bookshelf",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T13:44:19Z"
+    },
+    {
+      "id": "medieval-wicker-basket",
+      "name": "Medieval Wicker Basket",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T13:26:59Z"
+    },
     {
       "id": "cartoon-chunky-cordless-drill",
       "name": "Cartoon Chunky Cordless Drill",
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T13:26:34Z"
+    },
+    {
+      "id": "medieval-stone-gargoyle",
+      "name": "Medieval Stone Gargoyle",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T13:25:37Z"
     },
     {
       "id": "sci-fi-hard-surface-wall-medbay-unit",
@@ -66,27 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T11:04:12Z"
-    },
-    {
-      "id": "medieval-sundial",
-      "name": "Medieval Sundial",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T10:40:27Z"
-    },
-    {
-      "id": "medieval-wash-stand",
-      "name": "Medieval Wash Stand",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T10:35:37Z"
-    },
-    {
-      "id": "medieval-iron-bound-keg",
-      "name": "Medieval Iron-Bound Keg",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T10:23:03Z"
     }
   ]
 }

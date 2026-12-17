@@ -1,0 +1,180 @@
+{
+  "id": "medieval-stone-gargoyle",
+  "name": "Medieval Stone Gargoyle",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein grimmiger Steingargoyle mit ausgebreiteten Flügeln, Hörnern und einem Wasserspeier, der als Dachwasserspeier dient.",
+  "tags": [
+    "gargoyle",
+    "stone",
+    "decoration",
+    "water-spout"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#8a9a8f",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval stone surface with moss patches, top-down"
+    }
+  ],
+  "created": "2026-12-17T13:25:37Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10640,
+  "dims": [
+    1.246,
+    0.943,
+    1.2
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein fast schwarzer Gargoyle auf rundem Sockel, der die grüne steinerne Referenz nur grob andeutet.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, unbemalter Low-Poly-Gargoyle mit stark verkleinerten, herabhängenden Flügeln und fehlendem Wasserstrahl.",
+      "geometry_problems": [
+        "Flügel vergrößern und nach oben/außen ausbreiten, sodass die Flügelspannweite die Körperlänge übertrifft (Referenz ca. 1.2 m Breite).",
+        "Dünnen Wasserstrahl-Zylinder aus dem offenen Maul nach unten hinzufügen (ca. 0.1 m lang, 0.02 m Durchmesser).",
+        "Augen als hervortretende Kugeln seitlich am Kopf modellieren.",
+        "Stachelkamm am Rücken als Kegel-Serie hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein runder, cartoonhafter Gargoyle mit übermäßig dickem Rumpf, zu kleinem Kopf und kaum sichtbarem Schwanz, der nur grob an die Referenz erinnert.",
+      "geometry_problems": [
+        "Rumpf: Zu rund und bauchig, muss flacher und segmentierter werden, maximale Breite 0.4 m statt aktuell ca. 0.5 m.",
+        "Kopf: Zu klein und hochgesetzt, muss größer und nach vorne geneigt werden, ca. 0.25 m breit.",
+        "Beine: Zu kurz und stubbig, müssen länger und dicker werden, ca. 0.15 m lang statt 0.05 m.",
+        "Schwanz: Kaum sichtbar, muss als kurzer Kegel hinten links hinzugefügt werden, ca. 0.15 m lang."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein dunkelgrauer, klumpiger Gargoyle mit Flügeln, der an Details und Farbgebung stark von der Referenz abweicht.",
+      "geometry_problems": [
+        "Wasserstrahl: Füge einen dünnen Zylinder aus dem offenen Maul nach unten hinzu, Länge ca. 0.15 m, Durchmesser ca. 0.02 m.",
+        "Augen: Platziere zwei Kugeln seitlich am Kopf, Durchmesser ca. 0.04 m, Farbe gelb-orange.",
+        "Flügel: Modelle die Membran über fingerartigen Zylindern statt als breite undefinierte Fläche, Gesamtspannweite ca. 0.8 m.",
+        "Körper: Trenne Kopf, Rumpf und Beine als erkennbare Blöcke statt als verschmolzenen Klumpen, Rumpfhöhe ca. 0.4 m."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein fast schwarzer Gargoyle auf rundem Sockel, der die grüne steinerne Referenz nur grob andeutet.",
+      "geometry_problems": [
+        "Runde Basis unter dem Modell entfernen und Gargoyle direkt auf vier Pfoten stellen, da Referenz keine runde Basis hat.",
+        "Wasserstrahl aus dem Maul als dünnen Zylinder ca. 0.05m Durchmesser und 0.2m Länge nach unten hinzufügen.",
+        "Schwanz hinten links als kurzen Kegel ca. 0.15m Länge hinzufügen, da in Referenz vorhanden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein kompakter, grob modellierter Gargoyle auf rundem Sockel mit Fledermausflügeln, der der Referenz nur entfernt ähnelt.",
+      "geometry_problems": [
+        "Entfernen Sie den runden Sockel unter dem Gargoyle; die Füße sollen direkt auf dem Boden stehen wie in der Referenz.",
+        "Strecken Sie den Rumpf um ca. 0.2 m und machen Sie ihn weniger kugelförmig, um die kauernde, längliche Haltung der Referenz zu erreichen.",
+        "Fügen Sie einen dünnen Wasserzylinder (Ø ca. 0.02 m, Länge ca. 0.15 m) aus dem offenen Maul nach unten hinzu.",
+        "Modellieren Sie die Flügelmembranen als durchgehende Fläche zwischen den Fingerstäben statt als lose, eckige Platten."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1136200,
+    "model.fbx": 2010668
+  }
+}
