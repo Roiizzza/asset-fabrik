@@ -42,7 +42,7 @@
   "trellis_prompt": "sci-fi hard surface data core cylinder rotating rings cyan lights metal panel",
   "build_notes": "Main body is a tall cylinder primitive. Three torus primitives form rotating rings around the mid-section. Box primitives create rectangular cooling fins radiating outward. Small cylinders serve as connector ports on top and bottom. Thin boxes form mounting brackets. Small spheres or boxes act as status LEDs. A cone primitive tops the core as an antenna. All parts aligned to center axis.",
   "created": "2026-12-17T05:45:01Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

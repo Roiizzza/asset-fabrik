@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T10:22:00Z",
-  "count": 233,
+  "generated": "2026-12-17T10:33:56Z",
+  "count": 234,
   "categories": {
+    "vehicles": 21,
     "architecture": 21,
     "props": 21,
     "containers": 21,
     "tools": 20,
-    "vehicles": 20,
     "decoration": 20,
     "nature": 19,
     "weapons": 19,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-mag-lift-mover",
+      "name": "Sci-Fi Mag-Lift Mover",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein schwebender Schwerlast-Transporter mit vier Magnetsuspensions-Modulen, flacher Ladeplattform und seitlichen Steuerkonsolen. Komplett ohne Räder, rein geometrisch und technisch.",
+      "tags": [
+        "hover",
+        "transporter",
+        "maglev",
+        "industrial",
+        "logistics"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.787,
+        1.235,
+        0.6
+      ],
+      "created": "2026-12-17T10:18:21Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "emitter_glow",
+        "console_screen"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-mag-lift-mover/model.glb",
+        "preview": "assets/sci-fi-mag-lift-mover/preview.webp",
+        "fbx": "assets/sci-fi-mag-lift-mover/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1159736,
+        "model.fbx": 2103292
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein schwebender blauer Frachttransporter mit vier Eckantriebsmodulen und seitlichen Aufbauten, der grob einem Sci-Fi Mag-Lift Mover ähnelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "low-poly-stone-lantern",
       "name": "Low-Poly Stone Lantern",

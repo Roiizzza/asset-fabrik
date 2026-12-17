@@ -42,7 +42,7 @@
   "trellis_prompt": "sci-fi holo projector wall mount gimbal lens cyan lights metal grilles",
   "build_notes": "Base mount is a flat box primitive. Gimbal housing uses a sphere primitive intersecting a box yoke. Projector barrel is a cylinder primitive. Cooling grilles are arrays of thin box primitives. Torus primitive forms the light ring around lens. Cylinder for data/power conduit entry. Small boxes for adjustment knobs. Thin boxes for decorative corner trims. Pivot points aligned for animation.",
   "created": "2026-12-17T05:45:01Z",
-  "attempts": 1,
+  "attempts": 2,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

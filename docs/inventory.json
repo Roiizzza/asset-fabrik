@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T10:22:00Z",
-  "count": 233,
+  "generated": "2026-12-17T10:33:56Z",
+  "count": 234,
   "usable": 27,
-  "triangles": 2041649,
+  "triangles": 2051649,
   "by_pack": {
     "Allrounder": {
       "count": 145,
@@ -36,13 +36,13 @@
       }
     },
     "Sci-Fi": {
-      "count": 32,
+      "count": 33,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
+        "vehicles": 4,
         "containers": 3,
         "tools": 3,
-        "vehicles": 3,
         "decoration": 2,
         "props": 2,
         "weapons": 1
@@ -8035,6 +8035,40 @@
       "bytes": {
         "model.glb": 1130352,
         "model.fbx": 1922348
+      }
+    },
+    {
+      "id": "sci-fi-mag-lift-mover",
+      "name": "Sci-Fi Mag-Lift Mover",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.787,
+        1.235,
+        0.6
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T10:18:21Z",
+      "method": "trellis",
+      "tags": [
+        "hover",
+        "transporter",
+        "maglev",
+        "industrial",
+        "logistics"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-mag-lift-mover/model.glb",
+        "preview": "assets/sci-fi-mag-lift-mover/preview.webp",
+        "fbx": "assets/sci-fi-mag-lift-mover/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1159736,
+        "model.fbx": 2103292
       }
     },
     {

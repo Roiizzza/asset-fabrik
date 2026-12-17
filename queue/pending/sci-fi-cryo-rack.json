@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface vertical cryo canister rack metal frame orange lights",
   "build_notes": "Main frame is a tall box with four corner cylinder posts. Three horizontal shelf boxes hold the canisters. Canisters are tall cylinders with hemispherical caps (top/bottom spheres). Locking clamps are U-shaped boxes on shelves. Coolant pipes are thin cylinders running vertically along the back. Pressure gauges are small boxes with a cylinder on front. Warning lights are flat boxes on the frame corners. Base is a wide flat box for stability.",
   "created": "2026-12-17T09:48:28Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

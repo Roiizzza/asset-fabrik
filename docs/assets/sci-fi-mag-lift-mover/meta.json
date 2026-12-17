@@ -1,0 +1,189 @@
+{
+  "id": "sci-fi-mag-lift-mover",
+  "name": "Sci-Fi Mag-Lift Mover",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender Schwerlast-Transporter mit vier Magnetsuspensions-Modulen, flacher Ladeplattform und seitlichen Steuerkonsolen. Komplett ohne Räder, rein geometrisch und technisch.",
+  "tags": [
+    "hover",
+    "transporter",
+    "maglev",
+    "industrial",
+    "logistics"
+  ],
+  "size_m": [
+    1.2,
+    2.0,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#1e2228",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture with recessed screw heads, top-down"
+    },
+    {
+      "name": "emitter_glow",
+      "color": "#0088ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable blue plasma emitter texture, high emissive intensity"
+    },
+    {
+      "name": "console_screen",
+      "color": "#002244",
+      "roughness": 0.1,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable dark sci-fi screen texture with subtle grid lines"
+    }
+  ],
+  "created": "2026-12-17T10:18:21Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11351,
+  "dims": [
+    0.787,
+    1.235,
+    0.6
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein schwebender blauer Frachttransporter mit vier Eckantriebsmodulen und seitlichen Aufbauten, der grob einem Sci-Fi Mag-Lift Mover ähnelt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein klobiger, radgebundener futuristischer Transporter mit Kanonenaufbau statt eines schwebenden Mag-Lift Movers ohne Räder.",
+      "geometry_problems": [
+        "Entferne die vier radähnlichen Rollen an den Ecken und ersetze sie durch flache Magnetsuspensions-Module am Unterboden, ca. 0.1 m über dem Boden.",
+        "Ersetze die geschlossene obere Kanonenstruktur durch eine flache, offene Ladeplattform mit seitlichen Steuerkonsolen an den Längsseiten.",
+        "Füge an beiden Längsseiten der Ladeplattform rechteckige Steuerkonsolen mit Screen-Flächen hinzu, ca. 0.3 m x 0.2 m groß.",
+        "Reduziere die Gesamthöhe auf ca. 0.6 m, da das Objekt aktuell zu hoch und klobig für einen flachen Schwerlast-Transporter ist."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein klobiger, low-poly schwebender Transporter mit vier vertikalen Eckmodulen und zwei unteren Stützfüßen, der eher wie ein geländegängiges Fahrzeug als wie ein flacher Mag-Lift Mover wirkt.",
+      "geometry_problems": [
+        "Entferne die beiden unteren klobigen Stützfüße an Vorder- und Rückseite, da das Asset schwebend und ohne Räder sein soll.",
+        "Reduziere die Höhe der vier vertikalen Eckmodule auf insgesamt ca. 0,4 m, damit das Asset zur geplanten Gesamthöhe von 0,6 m passt und flach wirkt.",
+        "Forme die zentrale obere Fläche zu einer flachen, offenen Ladeplattform um, statt einer geschlossenen, gewölbten Karosserie."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein schwebender blauer Frachttransporter mit vier Eckantriebsmodulen und seitlichen Aufbauten, der grob einem Sci-Fi Mag-Lift Mover ähnelt.",
+      "geometry_problems": [],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hochklobiger, hellgrauer sci-fi Rahmen mit vier Eckenstützen und blauen Akzenten, der eher einem statischen Tor als einem flachen Schwebetransporter ähnelt.",
+      "geometry_problems": [
+        "chassis: Die zentrale Ladeplattform fehlt als eigenständige, flache Fläche; sie muss als ebene Plattform von ca. 1.2m Breite x 2.0m Tiefe und nur 0.1m Dicke unter dem oberen Rahmen liegen, aktuell ist sie mit dem Rahmen zu einer hohen Box verschmolzen.",
+        "suspension_modules: Die vier Eckenstützen sind als feste, bodenberührende Beine ausgebildet statt als schwebende Module; sie müssen als separate Einheiten ca. 0.15m unter der Plattform positioniert werden und dürfen nicht bis zum Boden reichen.",
+        "side_consoles: Die seitlichen Steuerkonsolen sind nicht als vorspringende Konsolen erkennbar, sondern flach in den Seitenrahmen integriert; sie müssen als separate, ca. 0.2m tiefe Konsolen an den Außenseiten hervortreten.",
+        "top_module: Der obere Aufsatz ist zu massiv und hoch; er muss flacher und schmaler werden, maximal 0.3m hoch statt aktuell ca. 0.5m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein sci-fi Tor oder eine Schleuse mit seitlichen Konsolen und rundem Zentralelement, kein schwebender Schwerlast-Transporter.",
+      "geometry_problems": [
+        "Hauptgehäuse: Ersetze das torartige Gebilde durch ein flaches Fahrzeugchassis, 1,2 m breit, 2,0 m tief und 0,4 m hoch.",
+        "Ladeplattform: Füge eine flache Plattform auf dem Chassis hinzu, 1,2 m x 2,0 m x 0,1 m, zentriert.",
+        "Magnetsuspensions-Module: Füge vier Module an den Ecken unter der Plattform hinzu, je 0,3 x 0,3 x 0,2 m.",
+        "Steuerkonsolen: Versetze die seitlichen Konsolen an die Längsseiten des Chassis, je 0,4 x 0,2 x 0,3 m."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1159736,
+    "model.fbx": 2103292
+  }
+}

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T10:22:00Z",
-  "pending": 29,
+  "updated": "2026-12-17T10:33:56Z",
+  "pending": 28,
   "failed": 127,
-  "today": 33,
+  "today": 34,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 33,
-    "trixie": 33,
-    "vera": 137,
-    "ida": 29
+    "flo": 34,
+    "trixie": 34,
+    "vera": 142,
+    "ida": 28
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 32,
-      "pending": 11
+      "assets": 33,
+      "pending": 10
     }
   ],
-  "total": 233,
+  "total": 234,
   "recent": [
+    {
+      "id": "sci-fi-mag-lift-mover",
+      "name": "Sci-Fi Mag-Lift Mover",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T10:18:21Z"
+    },
     {
       "id": "low-poly-stone-lantern",
       "name": "Low-Poly Stone Lantern",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T09:01:17Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-shelving-unit",
-      "name": "Post-Apocalyptic Scrap Shelving Unit",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T07:32:08Z"
     }
   ]
 }
