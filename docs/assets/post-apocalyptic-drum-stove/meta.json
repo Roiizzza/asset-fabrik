@@ -1,0 +1,195 @@
+{
+  "id": "post-apocalyptic-drum-stove",
+  "name": "Post-Apocalyptic Drum Stove",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisierter Ofen aus einem alten Ölfass mit Lüftungsschlitzen, Schornstein, klappbarer Tür und drei Beinen aus Schrottmetall.",
+  "tags": [
+    "stove",
+    "oil-drum",
+    "scrap",
+    "survival",
+    "heating"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "rusted_steel",
+      "color": "#4a3528",
+      "roughness": 0.9,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted corrugated steel texture, flaking paint, top-down"
+    },
+    {
+      "name": "soot_black",
+      "color": "#101010",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable charred soot texture, matte black carbon buildup, top-down"
+    },
+    {
+      "name": "fire_clay",
+      "color": "#c05020",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable refractory fire brick texture, cracked ceramic, top-down"
+    }
+  ],
+  "created": "2026-12-17T00:46:29Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8178,
+  "dims": [
+    0.735,
+    0.55,
+    1.05
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rostiges Ölfass auf einem vierbeinigen Metallgestell mit Schornstein und runder Tür, das grob einem Post-Apokalyptic Drum Stove ähnelt, aber mit inkonsistenten Details und abweichender Farbgebung.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      6,
+      4
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiges Ölfass auf einem Metallgestell mit zwei Schornsteinrohren und einer Ofentür, aus vier Ansichten gezeigt.",
+      "geometry_problems": [
+        "Fasskörper: Fehlende Lüftungsschlitze; rechteckige Lüftungsöffnungen (je ca. 0,1 m breit, 0,05 m hoch) in einer Reihe am unteren Drittel des Fasses hinzufügen.",
+        "Untergestell/Beine: Zu niedrig und filigran; die vier Standfüße auf ca. 0,35 m Länge verlängern und die Querstreben verstärken.",
+        "Schornsteinrohre: Zu kurz und zu dick; beide Rohre auf dem Deckel auf ca. 0,15 m Länge verlängern und Durchmesser auf ca. 0,04 m reduzieren.",
+        "Ofentür: Kein Griff oder Scharnier sichtbar; an der vorderen Tür einen Griff (ca. 0,08 m) und ein Scharnier an der linken Seite hinzufügen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rostiges Ölfass auf einem vierbeinigen Metallgestell mit Schornstein und runder Tür, das grob einem Post-Apokalyptic Drum Stove ähnelt, aber mit inkonsistenten Details und abweichender Farbgebung.",
+      "geometry_problems": [
+        "Tür: Form ist in der Seitenansicht rechteckig und flach, in der 3/4- und Frontansicht rund; auf ein rundes Fass-Format mit ca. 0.3 m Durchmesser vereinheitlichen.",
+        "Beine: Vier sehr dünne Beine (ca. 0.02 m) wirken instabil; Durchmesser auf ca. 0.04 m erhöhen und als stabile Schrottmetall-Beine ausführen.",
+        "Schornstein: Übermäßig lang und dünn im Verhältnis zum Fass; Länge auf ca. 0.3 m und Durchmesser auf ca. 0.1 m anpassen.",
+        "Gestell: Fehlende oder nicht erkennbare Querstreben zwischen den Beinen; stabile Verbindungselemente unter dem Fass hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein hellgrauer, inkonsistent modellierter Trommelofen mit Schornstein und Beinen auf einer Betonplatte, der kaum Rost- oder Detailstrukturen zeigt.",
+      "geometry_problems": [
+        "Schornstein sitzt bei der Ansicht 'hinten' vorne am Fass statt konsistent auf dem Deckel; an allen Ansichten auf die Mitte des Fassdeckels setzen (Höhe ca. 0.3 m, Durchmesser ca. 0.15 m).",
+        "Beine variieren in Anzahl und Position zwischen den Ansichten; auf drei gleichmäßig verteilte Schrottmetall-Beine festlegen, die ca. 0.25 m über dem Boden enden.",
+        "Klappbare Tür fehlt als erkennbares bewegliches Teil mit Scharnieren und Griff; an der Vorderseite des Fasses als separate Tür hinzufügen (ca. 0.3 x 0.4 m).",
+        "Lüftungsschlitze am Ofenkörper fehlen vollständig; ausgesparte Lüftungsschlitze am Fass hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein runder, sandsteinfarbener Ofen mit Schornstein auf einer Betonplatte, ohne erkennbare Beine oder Tür.",
+      "geometry_problems": [
+        "Fass: Drei fehlende Schrottmetall-Beine an der Unterseite hinzufügen, jeweils ca. 0.25 m hoch und nach außen geneigt, sodass das Fass auf ca. 1.05 m Gesamthöhe steht.",
+        "Fass: Fehlende klappbare Tür an der Vorderseite als abstehendes Element mit Griff und Scharnier hinzufügen, ca. 0.3 m hoch.",
+        "Fass: Fehlende Lüftungsschlitze am Zylinderkörper als Aussparungen oder aufgesetzte Gitter anbringen, verteilt über die Seiten.",
+        "Basis: Betonplatte entfernen, da sie nicht zum Asset gehört; Fass soll direkt auf den Beinen stehen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein rostiges Ölfass mit Schornstein und wechselnden Öffnungen, das weder drei Beine noch eine klare Ofentür zeigt.",
+      "geometry_problems": [
+        "Fasskörper: Setze drei schrottmetall-Beine unter den Boden, verteilt im Kreis, je ca. 0.25 m lang und 0.04 m dick.",
+        "Ofentür: Ersetze die inkonsistenten Seitenöffnungen durch eine klappbare Tür an der Vorderseite, ca. 0.35 m hoch, 0.25 m breit, mit sichtbarem Griff und Scharnieren.",
+        "Lüftungsschlitze: Füge gleichmäßige rechteckige Lüftungsschlitze am oberen und unteren Drittel des Fasses hinzu, statt der aktuellen willkürlichen Löcher.",
+        "Schornstein: Verlängere den Schornstein um ca. 0.15 m nach oben, damit die Gesamthöhe näher an 1.05 m kommt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1123304,
+    "model.fbx": 1835084
+  }
+}

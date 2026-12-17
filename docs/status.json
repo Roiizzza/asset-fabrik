@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T00:52:07Z",
-  "pending": 31,
+  "updated": "2026-12-17T00:54:51Z",
+  "pending": 30,
   "failed": 112,
-  "today": 14,
+  "today": 15,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 14,
-    "trixie": 14,
-    "vera": 62,
-    "ida": 31
+    "flo": 15,
+    "trixie": 15,
+    "vera": 67,
+    "ida": 30
   },
   "themes": [
     {
@@ -30,7 +30,7 @@
       "pending": 8
     }
   ],
-  "total": 214,
+  "total": 215,
   "recent": [
     {
       "id": "heavy-trestle-table",
@@ -38,6 +38,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:49:34Z"
+    },
+    {
+      "id": "post-apocalyptic-drum-stove",
+      "name": "Post-Apocalyptic Drum Stove",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T00:46:29Z"
     },
     {
       "id": "cooper-s-drawknife",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T00:33:11Z"
-    },
-    {
-      "id": "stackable-hazard-container",
-      "name": "Stackable Hazard Container",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T00:28:32Z"
     }
   ]
 }

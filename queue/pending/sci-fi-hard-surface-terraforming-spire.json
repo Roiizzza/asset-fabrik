@@ -43,5 +43,6 @@
   "trellis_prompt": "sci-fi hard surface terraforming spire cone fins glowing rings",
   "build_notes": "The base is a hexagonal prism (6-sided cylinder). The central core is a tall cone. Four cooling fins are tall triangular prisms attached radially. Three pipe cylinders run vertically along the edges. Two glowing rings are tori encircling the core. The tip of the cone is a small octahedron (pyramid). Access panels are inset boxes on the base.",
   "created": "2026-12-17T00:00:08Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

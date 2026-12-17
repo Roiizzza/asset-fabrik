@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T00:52:07Z",
-  "count": 214,
+  "generated": "2026-12-17T00:54:51Z",
+  "count": 215,
   "usable": 27,
-  "triangles": 1859266,
+  "triangles": 1869265,
   "by_pack": {
     "Allrounder": {
-      "count": 131,
+      "count": 132,
       "categories": {
         "characters-accessories": 16,
         "food": 16,
@@ -13,8 +13,8 @@
         "nature": 13,
         "furniture": 12,
         "containers": 11,
+        "props": 11,
         "decoration": 10,
-        "props": 10,
         "weapons": 10,
         "tools": 8,
         "architecture": 7,
@@ -3234,6 +3234,40 @@
       "bytes": {
         "model.glb": 1123252,
         "model.fbx": 1821244
+      }
+    },
+    {
+      "id": "post-apocalyptic-drum-stove",
+      "name": "Post-Apocalyptic Drum Stove",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "post-apocalyptic",
+      "tris": 9999,
+      "dims": [
+        0.735,
+        0.55,
+        1.05
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T00:46:29Z",
+      "method": "trellis",
+      "tags": [
+        "stove",
+        "oil-drum",
+        "scrap",
+        "survival",
+        "heating"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-drum-stove/model.glb",
+        "preview": "assets/post-apocalyptic-drum-stove/preview.webp",
+        "fbx": "assets/post-apocalyptic-drum-stove/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123304,
+        "model.fbx": 1835084
       }
     },
     {

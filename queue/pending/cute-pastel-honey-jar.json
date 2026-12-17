@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly cute pastel honey jar wooden lid dipper",
   "build_notes": "The jar body is a tapered cylinder. The lid is a flat cylinder with a thin torus rim. The label is a thin scaled box wrapped around the upper body. The dipper stick is a long thin cylinder. The dipper head is a sphere flattened on top with a torus groove. A small tag hangs from the lid via a thin cylinder string. Tiny air bubbles are small spheres inside the honey volume.",
   "created": "2026-12-16T22:52:51Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

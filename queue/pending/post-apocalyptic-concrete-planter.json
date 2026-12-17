@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly post-apocalyptic concrete planter dead bush rebar",
   "build_notes": "The planter base is a large truncated pyramid box. Vertical wall segments are boxes with boolean-subtracted crack grooves. Exposed rebar rods are cylinders protruding from the top rim and cracks. The dead bush is a cluster of thin cones and cylinders branching upward. Soil fill is a flat box at the top interior. Graffiti is a thin box floating on one side. Drainage hole is a cylinder boolean at the bottom. Moss patches are small flattened spheres on the rim.",
   "created": "2026-12-16T22:52:51Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
