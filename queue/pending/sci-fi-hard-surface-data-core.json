@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-hard-surface-data-core",
+  "name": "Sci-Fi Hard Surface Data Core",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein zylindrischer Datenspeicher-Kern mit rotierenden Ringen, Kühlrippen und leuchtenden Statusanzeigen. Typisch für Server-Racks oder Schiffskerne.",
+  "tags": [
+    "data",
+    "core",
+    "server",
+    "rotating",
+    "lights"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a2e39",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagon grid, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00bfff",
+      "roughness": 0.05,
+      "metallic": 1
+    },
+    {
+      "name": "glass_lens",
+      "color": "#e0f7ff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface data core, cylindrical shape with rotating rings, cooling fins, cyan glow strips, clean technical look, isolated on neutral grey background, unreal engine 5 render style",
+  "trellis_prompt": "sci-fi hard surface data core cylinder rotating rings cyan lights metal panel",
+  "build_notes": "Main body is a tall cylinder primitive. Three torus primitives form rotating rings around the mid-section. Box primitives create rectangular cooling fins radiating outward. Small cylinders serve as connector ports on top and bottom. Thin boxes form mounting brackets. Small spheres or boxes act as status LEDs. A cone primitive tops the core as an antenna. All parts aligned to center axis.",
+  "created": "2026-12-17T05:45:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

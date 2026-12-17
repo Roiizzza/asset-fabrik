@@ -1,0 +1,48 @@
+{
+  "id": "medieval-auger-drill",
+  "name": "Medieval Auger Drill",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Handkurbel-Bohrer mit Eisenspitze, Holzgriff und Stahlverstärkungsbändern.",
+  "tags": [
+    "medieval",
+    "tool",
+    "auger",
+    "drill",
+    "hand-crank"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.1,
+    0.1,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood texture, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_bit",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable forged iron texture, dark, top-down"
+    },
+    {
+      "name": "steel_band",
+      "color": "#707070",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel band texture, top-down"
+    }
+  ],
+  "image_prompt": "medieval hand-cranked auger drill with iron bit and wooden handle, hand-painted fantasy style, isolated neutral background",
+  "trellis_prompt": "medieval hand-cranked wood auger drill with iron bit",
+  "build_notes": "The auger bit is a long cone 0.02 base radius x 0.5 length with a helical box groove approximated by rotated boxes. The wooden handle is a cylinder 0.04 radius x 0.3 length. A T-shaped box forms the cross handle at the top. Iron reinforcement bands are thin cylinders wrapped at intervals. A box-shaped crank arm extends from the handle side. A small sphere acts as the crank knob. All parts align along the central axis.",
+  "created": "2026-12-17T05:41:13Z",
+  "attempts": 0
+}

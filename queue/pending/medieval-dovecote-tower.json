@@ -1,0 +1,50 @@
+{
+  "id": "medieval-dovecote-tower",
+  "name": "Medieval Dovecote Tower",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein freistehender Taubenturm aus Stein und Holz mit kegelförmigem Ziegeldach, Einflugloch, Sitzleiter und Nistkastenreihen im Inneren.",
+  "tags": [
+    "dovecote",
+    "pigeon-tower",
+    "columbarium",
+    "rural",
+    "stone",
+    "thatch"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    2.2,
+    2.2,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "fieldstone_walls",
+      "color": "#8a847a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fieldstone masonry texture, irregular stones, lime mortar, moss in crevices, hand-painted style, top-down"
+    },
+    {
+      "name": "clay_tiles",
+      "color": "#b85c3a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable curved clay roof tile texture, overlapping rows, weathered terracotta, hand-painted style, top-down"
+    },
+    {
+      "name": "oak_timber",
+      "color": "#6b4a2a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough sawn oak timber texture, visible grain, greyed weathering, hand-painted style, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval stone dovecote tower, isolated on neutral grey background, hand-painted fantasy style, fieldstone walls, conical terracotta tile roof, wooden entry platform, round flight hole, vertical ladder, warm earth tones",
+  "trellis_prompt": "hand-painted medieval dovecote pigeon tower stone wood tile",
+  "build_notes": "The main tower is a large cylinder or square prism of fieldstone with a hollow interior. A steep cone primitive forms the roof, covered in overlapping tile rows. A landing platform (box) projects below a circular entry hole (cylindrical cutout). A vertical ladder (two cylinder rails, box rungs) climbs the exterior to the platform. Rows of nesting boxes (array of small boxes) line the interior walls. A central rotating potence (cylinder pole with box arms) allows access to upper nests. A decorative finial (sphere/cone) caps the roof peak.",
+  "created": "2026-12-17T05:43:47Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

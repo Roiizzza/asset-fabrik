@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-hard-surface-holo-projector",
+  "name": "Sci-Fi Hard Surface Holo Projector",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Ein wand- oder deckenmontierter Hologramm-Projektor mit Cardanic-Aufhängung, Projektorlinse, Kühlgitter und Datenanschlüssen. Dekoratives Tech-Element.",
+  "tags": [
+    "hologram",
+    "projector",
+    "wall-mount",
+    "gimbal",
+    "decoration"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#3a3f4e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable medium grey sci-fi panel texture with recessed bolts and panel lines, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#88ccff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "trim_light",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface hologram projector, boxy base mount, spherical gimbal housing, cylindrical lens barrel, cyan light ring, cooling grilles, technical clean aesthetic, isolated on neutral grey background",
+  "trellis_prompt": "sci-fi holo projector wall mount gimbal lens cyan lights metal grilles",
+  "build_notes": "Base mount is a flat box primitive. Gimbal housing uses a sphere primitive intersecting a box yoke. Projector barrel is a cylinder primitive. Cooling grilles are arrays of thin box primitives. Torus primitive forms the light ring around lens. Cylinder for data/power conduit entry. Small boxes for adjustment knobs. Thin boxes for decorative corner trims. Pivot points aligned for animation.",
+  "created": "2026-12-17T05:45:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

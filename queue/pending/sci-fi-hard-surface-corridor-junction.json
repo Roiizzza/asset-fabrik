@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-corridor-junction",
+  "name": "Sci-Fi Hard Surface Corridor Junction",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein modulares Korridoreck-Element mit Boden-, Decken- und Wandpaneelen, integrierter Beleuchtung, Kabelkanälen und Lüftungsschächten. Für Level-Design.",
+  "tags": [
+    "modular",
+    "corridor",
+    "junction",
+    "architecture",
+    "level-design"
+  ],
+  "poly_budget": 7500,
+  "size_m": [
+    3.0,
+    3.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2c313c",
+      "roughness": 0.45,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi corridor metal panel texture with recessed seams and non-slip floor pattern, top-down"
+    },
+    {
+      "name": "light_diffuser",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted glass diffuser texture for linear lights, top-down"
+    },
+    {
+      "name": "accent_strip",
+      "color": "#00ffaa",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface modular corridor junction corner, 3x3 meters, floor ceiling wall panels, linear ceiling lights, floor cable trenches, wall pipe runs, clean technical sci-fi style, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "sci-fi modular corridor junction corner panels lights pipes 3m metal grilles",
+  "build_notes": "Floor and ceiling are large scaled box primitives. Two wall panels are large boxes forming the corner. A vertical box pillar sits at the corner intersection. Long thin boxes form linear light housings in ceiling. Floor conduit covers are flattened boxes. Cylinder primitives run as pipes along wall-ceiling seam. Small boxes create wall panel detailing (doors/lockers). Torus segments for rounded pipe corners. All dimensions snap to 1m grid.",
+  "created": "2026-12-17T05:45:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-nutrient-block",
+  "name": "Sci-Fi Nutrient Block",
+  "category": "food",
+  "style": "sci-fi hard surface",
+  "description": "Kompakter rechteckiger Nährstoffriegel mit segmentierten Schlitzen und einem leuchtenden Datenstreifen.",
+  "tags": [
+    "sci-fi",
+    "food",
+    "ration",
+    "hard-surface",
+    "primitive"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.15,
+    0.05,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "plastic",
+      "color": "#e0e0e0",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth white plastic texture, subtle scratches, top-down"
+    },
+    {
+      "name": "metal_strip",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan metal strip texture, emissive, top-down"
+    },
+    {
+      "name": "rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber texture, matte, top-down"
+    }
+  ],
+  "image_prompt": "sci-fi hard surface nutrient block, geometric rectangular bar with glowing data strip, isolated neutral background",
+  "trellis_prompt": "sci-fi hard surface nutrient ration block with data strip",
+  "build_notes": "The nutrient block is a primary box 0.15x0.05x0.04 meters. Five thin box segments divide the top face into equal portions. A narrow box along one long edge forms the data strip. Two small cylinders on the bottom act as grip pads. A flat box on the side serves as a label panel. Rounded corners are achieved by beveling the main box edges. All parts share a common center axis.",
+  "created": "2026-12-17T05:41:13Z",
+  "attempts": 0
+}
