@@ -42,5 +42,6 @@
   "build_notes": "The tug hull is a rounded box 2.5×1.2×1.0 m built from a main box and two tapered boxes for the nose and rear. Two large cylindrical thrusters attach at the rear corners. Four box-shaped maneuvering fins extend from the sides. A central box holds the repair arm mount. Small boxes form control panels on the top deck. White accent lights are thin boxes along the hull edges. The arm itself is a series of three linked boxes with a cylindrical gripper.",
   "created": "2026-12-17T00:04:11Z",
   "attempts": 0,
-  "theme": "scifi"
+  "theme": "scifi",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: HTTP 500: Internal Server Error"
 }
