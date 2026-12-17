@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky comms satellite cube solar panels dish antenna game asset",
   "build_notes": "The bus is a 1m cube (white panel). Two large flat boxes (1.5x0.8m) attach to left/right faces via thin cylinder hinges as solar arrays. A thin cylinder extends from front face (1m) as boom. A shallow cone (base 0.8m) on boom end is the dish. Four small boxes on bus corners are thrusters. A flat cylinder on top is an omnidirectional antenna. Gold foil material covers three bus faces.",
   "created": "2026-12-17T14:14:15Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

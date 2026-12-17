@@ -42,5 +42,6 @@
   "trellis_prompt": "sci-fi hard surface hazmat cylinder yellow rings digital display game asset",
   "build_notes": "The main body is a tall cylinder (1.2m high, 0.6m diameter). Three thin torus rings are placed at top, middle, bottom as reinforcement bands. The lid is a flat cylinder with a chamfered edge (another cylinder). Four rectangular boxes on the sides serve as lifting lugs. A flat box on the front holds the display screen (thin box with emissive glass). Eight small cylinders are bolts around the lid rim. A thin torus at the base is a sealing gasket.",
   "created": "2026-12-17T14:14:15Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

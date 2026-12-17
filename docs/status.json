@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T15:58:22Z",
-  "pending": 24,
+  "updated": "2026-12-17T16:05:24Z",
+  "pending": 23,
   "failed": 147,
-  "today": 55,
+  "today": 56,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 55,
-    "trixie": 55,
-    "vera": 229,
-    "ida": 24
+    "flo": 56,
+    "trixie": 56,
+    "vera": 232,
+    "ida": 23
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 7
     }
   ],
-  "total": 255,
+  "total": 256,
   "recent": [
+    {
+      "id": "low-poly-stylized-iceberg",
+      "name": "Low-Poly Stylized Iceberg",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T15:32:34Z"
+    },
     {
       "id": "fantasy-halberd",
       "name": "Fantasy Halberd",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T14:00:53Z"
-    },
-    {
-      "id": "sci-fi-maglev-cargo-sled",
-      "name": "Sci-Fi Maglev Cargo Sled",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T13:47:24Z"
     }
   ]
 }

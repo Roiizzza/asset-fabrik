@@ -1,0 +1,146 @@
+{
+  "id": "low-poly-stylized-iceberg",
+  "name": "Low-Poly Stylized Iceberg",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine facettierte Eisberg-Spitze aus geometrischen Prismen und Keilen, die im Wasser treibt, optimiert für Low-Poly-Umgebungen.",
+  "tags": [
+    "nature",
+    "ice",
+    "arctic",
+    "environment",
+    "lowpoly"
+  ],
+  "size_m": [
+    6.0,
+    5.0,
+    4.5
+  ],
+  "materials": [
+    {
+      "name": "ice",
+      "color": "#A8D0E6",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable low-poly ice texture, subtle crystalline facets, translucent blue-white, top-down"
+    },
+    {
+      "name": "snow_cap",
+      "color": "#FFFFFF",
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-17T15:32:34Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8838,
+  "verts": 6219,
+  "dims": [
+    7.377,
+    7.376,
+    4.5
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein kompakter, klobiger Low-Poly-Eisberg auf zu dicker Basis mit vereinfachten Schneehauben, der den spitzen Pyramiden-Cluster der Referenz nicht wiedergibt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 4,
+      "details": 6
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, steinartiger Low-Poly-Kristallcluster ohne Schneehauben und in falschen Farben, der nur entfernt an einen Eisberg erinnert.",
+      "geometry_problems": [
+        "Zentrale Pyramide: Erhöhe die Höhe der zentralen Spitze um ca. 1.5m auf insgesamt 4.5m, damit sie 1,5× so hoch ist wie die Basis breit ist (Referenz).",
+        "Basisplatte: Flache die Basis auf ca. 0.5m Gesamthöhe ab und forme sie unregelmäßiger, damit sie flacher und breiter wirkt wie in der Referenz.",
+        "Seitliche Pyramiden: Vergrößere die mittleren seitlichen Pyramiden auf ca. 2.7m Höhe (60% der Gesamthöhe), damit sie zur Referenz passen.",
+        "Schneehauben: Füge weiße Schneehauben als separate Geometrie auf alle Hauptspitzen hinzu, da sie in der Referenz auf fast allen Spitzen vorhanden sind."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein grauer, runder Felsklumpen ohne erkennbare Eisberg-Pyramiden, blaue Eis-Farben oder weiße Schneehauben.",
+      "geometry_problems": [
+        "Gesamtform: Aufbau als Cluster aus spitzen Pyramiden mit dominanter Zentralspitze neu erstellen, statt eines runden Grauklumpens; Zielmaße ca. 6.0 m Breite, 5.0 m Tiefe, 4.5 m Höhe.",
+        "Basisplatte: Runde Basis durch breite, flache, unregelmäßige Basisplatte ersetzen, die alle Spitzen trägt und ca. 6.0 x 5.0 m misst.",
+        "Schneehauben: Weiße Schneehauben als separate Teile auf fast allen Spitzen hinzufügen, kontrastierend zum blauen Eis.",
+        "Seitliche Zacken: Kleine spitze Zacken an vorderem und hinterem Rand ergänzen, um die Referenz-Silhouette zu treffen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein kompakter, klobiger Low-Poly-Eisberg auf zu dicker Basis mit vereinfachten Schneehauben, der den spitzen Pyramiden-Cluster der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Basisplatte: Verringere die Höhe der Basisplatte auf ca. 0,4 m und mache sie breiter und flacher, damit sie wie eine tragende Eisplatte wirkt.",
+        "Zentrale Pyramide: Füge eine einzelne, dominante zentrale Pyramide hinzu, die ca. 4,5 m hoch ist und ca. 1,5× so hoch wie die Basisbreite.",
+        "Seitliche Pyramiden: Platziere mittlere Pyramiden (ca. 60% Gesamthöhe) seitlich um die Zentralspitze, getrennt erkennbar statt als verschmolzener Klumpen.",
+        "Randzacken: Füge kleine spitze Zacken am vorderen und hinteren Rand hinzu, die nach außen verjüngen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 967292,
+    "model.fbx": 1659788
+  }
+}
