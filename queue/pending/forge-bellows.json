@@ -1,0 +1,48 @@
+{
+  "id": "forge-bellows",
+  "name": "Forge Bellows",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer handbetriebener Blasebalg für die Schmiede, bestehend aus einem hölzernen Kastenrahmen, einem Lederbalg und einer Metalldüse. Ein simpler Hebelmechanismus ermöglicht das Pumpen.",
+  "tags": [
+    "blacksmith",
+    "forge",
+    "bellows",
+    "crafting"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.65,
+    0.45,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#6b4423",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted rough wood planks texture, visible grain and knots, warm mid-brown, stylized edges"
+    },
+    {
+      "name": "leather_bag",
+      "color": "#4a2c1a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted thick leather texture, folded bellows shape suggestion, dark brown, subtle stitching seams"
+    },
+    {
+      "name": "metal_nozzle",
+      "color": "#7a7a7a",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable hand-painted cast iron texture, dark grey, rough surface with pores, rust hints at edges"
+    }
+  ],
+  "image_prompt": "concept art of medieval forge bellows, isolated on neutral grey background, hand-painted style, wooden box frame with leather accordion bag, metal nozzle pipe, simple lever handle, warm earth colors, game ready asset",
+  "trellis_prompt": "hand-painted medieval forge bellows wood leather metal nozzle",
+  "build_notes": "Base and top are flattened boxes forming the chamber frames. The leather bag is a scaled box with a tapered middle (achieved by scaling a cylinder or box non-uniformly) connecting top and bottom. The nozzle is a cylinder extruding from the front bottom. The handle is a long box attached to the top frame with a cylinder hinge. Metal corner brackets are thin boxes. A simple valve flap is a thin box inside the nozzle.",
+  "created": "2026-12-17T14:17:40Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

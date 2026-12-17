@@ -1,0 +1,48 @@
+{
+  "id": "leather-scroll-case",
+  "name": "Leather Scroll Case",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein zylindrischer Pergamentbehälter aus gehärtetem Leder mit Metallkappen und einem Trageriemen. Verschlossen wird er durch einen Deckel mit Wachssiegel und Schnalle.",
+  "tags": [
+    "scroll",
+    "case",
+    "documents",
+    "adventure"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "leather_body",
+      "color": "#4e3422",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted hardened leather texture, cylindrical mapping, subtle tooling patterns, dark brown, worn edges"
+    },
+    {
+      "name": "metal_fittings",
+      "color": "#b8860b",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted brass or bronze texture, polished but scratched, warm golden hue, fantasy ornamentation"
+    },
+    {
+      "name": "wax_seal",
+      "color": "#c0392b",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted sealing wax texture, deep red, smooth with slight drips, impression of a crest"
+    }
+  ],
+  "image_prompt": "concept art of a leather scroll case, isolated on neutral grey background, hand-painted fantasy style, cylindrical leather tube with brass caps and rings, leather shoulder strap with buckle, red wax seal on lid, warm earth tones",
+  "trellis_prompt": "hand-painted leather scroll case metal caps strap wax seal",
+  "build_notes": "Main body is a cylinder. Top and bottom caps are short cylinders with larger radius (flanges). The lid is a slightly taller cylinder fitting over the top cap. A carrying strap is a long flattened box passing through two torus rings on the body. The buckle is a small box with a cylinder pin. The wax seal is a flattened sphere on the lid center. A small cylinder loop on the lid allows tying shut.",
+  "created": "2026-12-17T14:17:40Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

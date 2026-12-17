@@ -1,0 +1,47 @@
+{
+  "id": "post-apocalyptic-welding-mask",
+  "name": "Post-Apocalyptic Welding Mask",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Eine improvisierte Schweißmaske aus Blechplatten, einem dunklen Sichtfenster und Lederriemen, zusammengeschweißt aus Schrottmetall.",
+  "tags": [
+    "accessory",
+    "headgear",
+    "welding",
+    "scrap",
+    "protection"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.3,
+    0.25,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "scrap_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.85,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted scratched metal plate, bolts, weld seams, dark grey iron, top-down"
+    },
+    {
+      "name": "dark_glass",
+      "color": "#1a1a2e",
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "name": "leather_strap",
+      "color": "#3d2b1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather strap, stitching holes, cracks, dark brown, top-down"
+    }
+  ],
+  "image_prompt": "post-apocalyptic welding mask, riveted scrap metal plates, rectangular dark tinted visor, thick leather head straps with metal buckles, rust and dirt weathering, isolated on neutral background, game asset render",
+  "trellis_prompt": "post-apocalyptic scrap welding mask dark visor leather straps game asset",
+  "build_notes": "The face shield is a curved box (arched top) made from 3 scaled boxes welded together. The visor is a thin inset box with dark glass material. Two cylindrical bolts hold the visor frame. The headband is a thick torus flattened on top/bottom. Two leather straps are flattened boxes wrapping around the torus. A small cylinder on top serves as a pivot hinge. A flattened cone acts as a nose guard.",
+  "created": "2026-12-17T14:14:15Z",
+  "attempts": 0
+}

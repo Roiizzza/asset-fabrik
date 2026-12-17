@@ -1,0 +1,47 @@
+{
+  "id": "cartoon-chunky-turkey-leg",
+  "name": "Cartoon Chunky Turkey Leg",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter, comic-hafter Truthahnschenkel mit dickem Knochen und saftigem Fleisch, typisch für Videospiel-Verpflegung.",
+  "tags": [
+    "food",
+    "drumstick",
+    "meat",
+    "comic",
+    "powerup"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.25,
+    0.15,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "meat",
+      "color": "#d67b5a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized cooked meat texture, subtle fiber lines, greasy sheen, top-down"
+    },
+    {
+      "name": "bone",
+      "color": "#f0e6d2",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean bone material, slight porosity, matte finish, top-down"
+    },
+    {
+      "name": "cartilage",
+      "color": "#e8a890",
+      "roughness": 0.6,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "cartoon chunky style turkey leg, exaggerated proportions, thick bone end, juicy meat, vibrant colors, isolated on neutral grey background, orthographic view, game asset render",
+  "trellis_prompt": "cartoon chunky turkey leg with thick bone, stylized meat, game asset",
+  "build_notes": "The main meat volume is a large tapered cylinder scaled wider at the top. A shorter, thicker cylinder forms the bone protruding from the bottom. Two flattened spheres create the knobby cartilage ends on the bone. Four flattened boxes are rotated around the bone base to simulate meat tapering. Three small flattened cones add gristle detail near the joint. The whole assembly is scaled to roughly 40cm height.",
+  "created": "2026-12-17T14:14:15Z",
+  "attempts": 0
+}

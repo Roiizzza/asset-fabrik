@@ -1,0 +1,48 @@
+{
+  "id": "automated-medkit-dispenser",
+  "name": "Automated Medkit Dispenser",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontierter, quaderfoermiger Spender mit abgerundeten Kanten, beleuchteten Statusanzeigen und einer automatischen Ausgabeklappe fuer Medikamente.",
+  "tags": [
+    "medical",
+    "wall-mounted",
+    "hard-surface",
+    "glow-strips"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.35,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2a2e39",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal grid pattern, cool tones, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan energy strip texture, emissive, sharp edges"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#0a1018",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark glass screen texture with faint scanlines"
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface automated medical dispenser, dark grey brushed metal hull, cyan glow strips, glass display screen, clean technical design, neutral grey background, studio lighting",
+  "trellis_prompt": "sci-fi hard surface wall mounted medkit dispenser metal cyan lights",
+  "build_notes": "The main body is a large rounded box. A thinner box sits on top as a cover. Cylindrical bolts secure the corners. A horizontal slit with a hinged box flap serves as the dispenser. Thin torus rings frame the slit. Long thin boxes form the cyan glow strips along the vertical edges. A flat box on the front acts as the display screen. Small cylinders act as status LEDs. A curved box on the bottom houses the mechanism.",
+  "created": "2026-12-17T14:19:48Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

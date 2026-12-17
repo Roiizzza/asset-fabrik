@@ -1,0 +1,48 @@
+{
+  "id": "reactor-cooling-unit",
+  "name": "Reactor Cooling Unit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein zylindrischer Kuehlturm mit radialen Lamellen, zentralen Rohranschluesen und umlaufenden Statusleuchten fuer Reaktor-Kuehlsysteme.",
+  "tags": [
+    "cooling",
+    "reactor",
+    "industrial",
+    "cylindrical"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    1.0,
+    1.0,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "casing_metal",
+      "color": "#1e222c",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark sci-fi reactor casing metal, subtle panel lines, bolt heads, cool dark grey"
+    },
+    {
+      "name": "fin_metal",
+      "color": "#556677",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable heat sink fin metal texture, aluminum like, parallel grooves"
+    },
+    {
+      "name": "coolant_glow",
+      "color": "#00ffaa",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing teal coolant pipe texture, emissive pulse lines"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface reactor cooling unit, tall vertical cylinder, radial box fins around circumference, large pipe connectors top and bottom, teal glowing coolant lines spiraling up, panel details, bolts, industrial clean look, neutral background",
+  "trellis_prompt": "sci-fi reactor cooling unit cylinder radial fins teal glow pipes metal",
+  "build_notes": "A large vertical cylinder forms the core. A hollow cylinder on top acts as the intake manifold. A similar one at the bottom is the outlet. 12 long thin boxes radiate outwards as cooling fins. Two thick torus sections at top and bottom connect the fins. Two large cylinders on the side are pipe connectors. A helical thin torus wraps the core for the coolant glow. Small boxes on the casing are sensor clusters. Flat cylinders on the ends are maintenance hatches.",
+  "created": "2026-12-17T14:19:48Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

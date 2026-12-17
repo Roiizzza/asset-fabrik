@@ -1,0 +1,48 @@
+{
+  "id": "grindstone-wheel",
+  "name": "Grindstone Wheel",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer handbetriebener Schleifstein auf Holzgestell mit Kurbel, Wasserrinne und Trittbrett. Unverzichtbar zum Schärfen von Klingen und Werkzeugen in jeder Siedlung.",
+  "tags": [
+    "grindstone",
+    "sharpening",
+    "workshop",
+    "village"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.85,
+    0.65,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#5c3d21",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted rough timber texture, heavy beams, visible axe marks, greyish brown aged wood"
+    },
+    {
+      "name": "stone_wheel",
+      "color": "#6d6d6d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted sandstone or gritstone texture, porous rough surface, grey beige tones, stylized grain"
+    },
+    {
+      "name": "iron_parts",
+      "color": "#4a4a4a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey, hammer marks, rust streaks near joints"
+    }
+  ],
+  "image_prompt": "concept art of a medieval grindstone, isolated on neutral grey background, hand-painted style, large sandstone wheel on wooden A-frame with iron axle, crank handle, water trough, foot pedal, warm earth colors, game asset",
+  "trellis_prompt": "hand-painted medieval grindstone wood frame stone wheel iron crank",
+  "build_notes": "The frame uses four angled boxes for legs, two horizontal boxes for cross beams, and one top box for the axle mount. The wheel is a thick cylinder (or torus) with a central cylindrical hole. The axle is a long cylinder passing through the wheel and frame mounts. The crank is a bent box (handle) on a short cylinder (hub). The water trough is a hollowed box (box with inverted box boolean or 5 boxes) on top. The foot pedal is a flat box connected via a cylinder rod to the axle. A small box holds the dressing tool.",
+  "created": "2026-12-17T14:17:40Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

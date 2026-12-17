@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-comms-satellite",
+  "name": "Cartoon Chunky Comms Satellite",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Ein quadratischer Satellitenkörper mit zwei großen, faltbaren Solarflügeln und einer überdimensionierten Schüsselantenne im Comic-Look.",
+  "tags": [
+    "satellite",
+    "space",
+    "communication",
+    "solar",
+    "cartoon"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.5,
+    1.5,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "white_panel",
+      "color": "#f0f0f0",
+      "roughness": 0.4,
+      "metallic": 0.6
+    },
+    {
+      "name": "solar_blue",
+      "color": "#3a7bd5",
+      "roughness": 0.2,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable solar panel grid, hexagonal cells, dark blue reflective, top-down"
+    },
+    {
+      "name": "gold_foil",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "cartoon chunky communications satellite, cube main body white panels gold foil accents, two large rectangular solar array wings folded flat, large parabolic dish antenna on boom, chunky simple shapes, vibrant colors, isolated on neutral background, game asset render",
+  "trellis_prompt": "cartoon chunky comms satellite cube solar panels dish antenna game asset",
+  "build_notes": "The bus is a 1m cube (white panel). Two large flat boxes (1.5x0.8m) attach to left/right faces via thin cylinder hinges as solar arrays. A thin cylinder extends from front face (1m) as boom. A shallow cone (base 0.8m) on boom end is the dish. Four small boxes on bus corners are thrusters. A flat cylinder on top is an omnidirectional antenna. Gold foil material covers three bus faces.",
+  "created": "2026-12-17T14:14:15Z",
+  "attempts": 0
+}
