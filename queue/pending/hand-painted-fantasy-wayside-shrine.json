@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy wayside shrine stone base wood roof niche candles steps",
   "build_notes": "A large box forms the stone base. Four cylinders stand at corners as columns. A prism roof sits atop. A recessed box niche holds a statue made of a cylinder and sphere. Two thin cylinders with sphere tops act as candle holders. A small box with a slot is the donation box. Three prism steps lead up. Gold trim boxes outline the roof edges.",
   "created": "2026-12-17T12:09:19Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
