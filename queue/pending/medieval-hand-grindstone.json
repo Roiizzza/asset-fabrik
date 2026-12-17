@@ -44,6 +44,7 @@
   "trellis_prompt": "hand-painted medieval hand-cranked grindstone wood iron stone",
   "build_notes": "The base frame uses four vertical box legs connected by horizontal box stretchers. A thick stone cylinder sits centrally on a metal axle cylinder passing through the frame. A crank handle is built from a bent cylinder rod with a wooden box grip. A treadle board (box) connects to the axle via a pitman arm (thin box). A shallow water trough (hollowed box) sits beneath the stone. Metal brackets (thin boxes) reinforce the axle bearings. A tool rest (flat box) adjusts in front of the wheel.",
   "created": "2026-12-17T05:43:47Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

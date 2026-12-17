@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-17T09:42:16Z",
-  "count": 229,
+  "generated": "2026-12-17T09:52:46Z",
+  "count": 230,
   "categories": {
+    "architecture": 21,
     "props": 21,
     "containers": 21,
     "tools": 20,
     "vehicles": 20,
-    "architecture": 20,
     "decoration": 20,
     "weapons": 19,
     "furniture": 19,
@@ -68,6 +68,64 @@
         "criteria": {
           "silhouette": 6,
           "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-dovecote-tower",
+      "name": "Medieval Dovecote Tower",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein freistehender Taubenturm aus Stein und Holz mit kegelförmigem Ziegeldach, Einflugloch, Sitzleiter und Nistkastenreihen im Inneren.",
+      "tags": [
+        "dovecote",
+        "pigeon-tower",
+        "columbarium",
+        "rural",
+        "stone",
+        "thatch"
+      ],
+      "tris": 9999,
+      "dims": [
+        4.011,
+        3.145,
+        4.0
+      ],
+      "created": "2026-12-17T09:35:16Z",
+      "method": "trellis",
+      "materials": [
+        "fieldstone_walls",
+        "clay_tiles",
+        "oak_timber"
+      ],
+      "files": {
+        "glb": "assets/medieval-dovecote-tower/model.glb",
+        "preview": "assets/medieval-dovecote-tower/preview.webp",
+        "fbx": "assets/medieval-dovecote-tower/model.fbx",
+        "concept": "assets/medieval-dovecote-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142676,
+        "model.fbx": 2010172
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zylindrischer Steinturm mit spitzem Dach, dem jedoch die charakteristische Leiter, das Vordach, die korrekten Fensteröffnungen und der überstehende Sockel fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
           "proportionen": 5,
           "details": 4
         },
@@ -10342,61 +10400,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -10449,6 +10452,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

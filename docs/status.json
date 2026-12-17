@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-17T09:42:16Z",
-  "pending": 27,
+  "updated": "2026-12-17T09:52:46Z",
+  "pending": 32,
   "failed": 127,
-  "today": 29,
+  "today": 30,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 29,
-    "trixie": 29,
-    "vera": 120,
-    "ida": 27
+    "flo": 30,
+    "trixie": 30,
+    "vera": 125,
+    "ida": 32
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 55,
-      "pending": 10
+      "assets": 56,
+      "pending": 9
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 32,
-      "pending": 8
+      "pending": 11
     }
   ],
-  "total": 229,
+  "total": 230,
   "recent": [
     {
       "id": "retro-arcade-pixel-wristwatch",
@@ -38,6 +38,13 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T09:41:24Z"
+    },
+    {
+      "id": "medieval-dovecote-tower",
+      "name": "Medieval Dovecote Tower",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T09:35:16Z"
     },
     {
       "id": "post-apocalyptic-scrap-jack-stand",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T02:49:19Z"
-    },
-    {
-      "id": "cartoon-chunky-shield-generator",
-      "name": "Cartoon Chunky Shield Generator",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T02:23:28Z"
     }
   ]
 }

@@ -45,6 +45,7 @@
   "trellis_prompt": "hand-painted medieval wash stand wood ceramic basin iron",
   "build_notes": "Four tapered box legs are joined by lower and upper box stretchers forming a rigid frame. The top frame (box) holds a circular hole fitted with a ceramic basin (hemisphere). A matching pitcher (cylinder body, cone neck, torus handle) sits on the left shelf area. A horizontal cylinder serves as a towel bar between the rear legs. A small rectangular soap dish (box with recessed top) sits on the right. Simple iron brackets (thin boxes) reinforce the leg joints.",
   "created": "2026-12-17T05:43:47Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

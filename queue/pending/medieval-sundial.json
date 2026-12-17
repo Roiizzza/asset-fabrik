@@ -39,6 +39,7 @@
   "trellis_prompt": "hand-painted medieval stone sundial bronze gnomon",
   "build_notes": "A square base plinth (box) supports a tapering octagonal pedestal (prism). A flat cylinder forms the horizontal dial plate on top. A thick triangular prism (wedge) acts as the gnomon, aligned north-south on the plate. A decorative torus molding separates pedestal and plate. A small sphere or cone finial caps the gnomon tip. The chapter ring and numerals are painted details on the plate texture. A compass rose is painted at the center.",
   "created": "2026-12-17T05:43:47Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

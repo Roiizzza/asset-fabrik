@@ -1,0 +1,197 @@
+{
+  "id": "medieval-dovecote-tower",
+  "name": "Medieval Dovecote Tower",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein freistehender Taubenturm aus Stein und Holz mit kegelförmigem Ziegeldach, Einflugloch, Sitzleiter und Nistkastenreihen im Inneren.",
+  "tags": [
+    "dovecote",
+    "pigeon-tower",
+    "columbarium",
+    "rural",
+    "stone",
+    "thatch"
+  ],
+  "size_m": [
+    2.2,
+    2.2,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "fieldstone_walls",
+      "color": "#C9B89A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable fieldstone masonry texture, irregular stones, lime mortar, moss in crevices, hand-painted style, top-down"
+    },
+    {
+      "name": "clay_tiles",
+      "color": "#C06030",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable curved clay roof tile texture, overlapping rows, weathered terracotta, hand-painted style, top-down"
+    },
+    {
+      "name": "oak_timber",
+      "color": "#8D5A2C",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough sawn oak timber texture, visible grain, greyed weathering, hand-painted style, top-down"
+    }
+  ],
+  "created": "2026-12-17T09:35:16Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8475,
+  "dims": [
+    4.011,
+    3.145,
+    4.0
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein zylindrischer Steinturm mit spitzem Dach, dem jedoch die charakteristische Leiter, das Vordach, die korrekten Fensteröffnungen und der überstehende Sockel fehlen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      4
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, zylindrischer Turm mit konischem Dach, der der Referenz stark abweicht und wesentliche Elemente wie Leiter, Vordach, Sockel und farbliche Gestaltung vermissen lässt.",
+      "geometry_problems": [
+        "sockel: Fehlender überstehender Sockel aus größeren Quadersteinen an der Basis; ca. 0.3 m überstehend und 0.5 m hoch hinzufügen.",
+        "holz_leiter: Fehlende Holzleiter an der Vorderseite rechts; senkrecht an der Wand anbringen, ca. 1.2 m hoch und 0.3 m breit.",
+        "vordach: Fehlendes kleines Satteldach aus Holz über der Leiter; ca. 0.6 m breit, 0.4 m tief und 0.3 m hoch positionieren.",
+        "oeffnungen: Falsche rechteckige Öffnung vorne statt Bogenöffnung links und Rundöffnung rechts; Öffnungen an den Seitenpositionen der Referenz anbringen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein mehrstöckiger hölzerner Wachturm mit umlaufendem Geländer und pagodenartigem Dach, kein steinerner Taubenturm.",
+      "geometry_problems": [
+        "Turmkörper: Aktueller mehrstöckiger eckiger Aufbau durch zylindrischen Feldsteinturm ersetzen, Durchmesser ca. 1.2 m, Höhe ca. 3.0 m, leicht nach oben verjüngt.",
+        "Sockel: Überstehenden Feldsteinsockel unter den Turm setzen, ca. 0.4 m hoch und 0.3 m überstehend.",
+        "Dach: Pagodenartiges mehrstufiges Dach durch einfachen kegelförmigen Ziegelkegel ersetzen, Höhe ca. 0.8 m.",
+        "Leiter: Umlaufendes Geländer durch senkrechte Holzleiter an Vorderseite rechts ersetzen, Höhe ca. 2.5 m, mit kleinem Satteldach-Vordach darüber."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zylindrischer Steinturm mit spitzem Dach, dem jedoch die charakteristische Leiter, das Vordach, die korrekten Fensteröffnungen und der überstehende Sockel fehlen.",
+      "geometry_problems": [
+        "Leiter: Fehlt komplett; senkrechte Holzleiter vorne rechts an der Wand hinzufügen, ca. 1.8 m hoch.",
+        "Vordach: Fehlt komplett; kleines Satteldach aus Holz über der Leiter mittig rechts hinzufügen, ca. 0.6 m breit.",
+        "Fenster: Bogenöffnung links und Rundöffnung rechts fehlen oder sind nicht erkennbar; entsprechende Öffnungen in der Wand an den Referenzpositionen anbringen.",
+        "Sockel: Fehlt; Basis aus größeren Quadersteinen als leicht überstehenden Sockel am Turmfuß modellieren, ca. 0.3 m hoch."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein zylindrischer Stein Turm mit Zinnen statt kegelförmigem Dach und ohne Holzleiter, der eher einem Wachturm als einem Taubenturm ähnelt.",
+      "geometry_problems": [
+        "Dach: Zinnen-Kranz entfernen und kegelförmiges Ziegeldach (Durchmesser ca. 2.2 m, Höhe ca. 1.0 m) auf den Turmkörper setzen.",
+        "Leiter: Holzleiter (Höhe ca. 2.5 m, Breite ca. 0.3 m) senkrecht an der Vorderseite rechts an der Wand befestigen.",
+        "Vordach: Kleines Satteldach aus Holz (ca. 0.6 m breit, 0.4 m tief, 0.3 m hoch) über der Leiter anbringen.",
+        "Fenster: Linke Öffnung zu bogenförmigem Flugloch und rechte Öffnung zu rundem Flugloch umgestalten."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer steinerner Turm mit spitzem Helm und Zinnen-Galerie, der kein Ziegeldach, keine Holzleiter und kein Vordach aufweist.",
+      "geometry_problems": [
+        "Dach: Ersetze den spitzen grauen Helm durch ein kegelförmiges Ziegeldach in Terrakotta, Höhe ca. 1.0 m, passend zum Turmdurchmesser.",
+        "Leiter: Füge eine senkrechte Holzleiter an der rechten Vorderwand hinzu, Höhe ca. 2.0 m, Breite 0.3 m.",
+        "Vordach: Setze ein kleines Holzsatteldach über der Leiterposition an, Breite ca. 0.8 m, Tiefe 0.4 m.",
+        "Öffnungen: Gestalte die linke Öffnung bogenförmig und die rechte Öffnung rund, beide dunkel hinterlegt, statt der aktuellen zwei bogenförmigen Öffnungen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1142676,
+    "model.fbx": 2010172
+  }
+}

@@ -43,6 +43,7 @@
   "trellis_prompt": "hand-painted medieval frame saw wood iron twine",
   "build_notes": "The frame consists of two long rectangular box arms connected by a central stretcher box. A thin tapered box forms the saw blade slotted into the arms. A cylinder represents the wooden toggle for the twine. The twine is a torus wrapped around the toggle and upper frame tips. Two cylindrical handles are attached to the frame ends. Rivets are small cylinders at the blade joints. Proportions favor a wide shallow U-shape.",
   "created": "2026-12-17T08:41:54Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
