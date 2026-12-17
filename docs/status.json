@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T21:56:19Z",
-  "pending": 18,
+  "updated": "2026-12-17T22:10:53Z",
+  "pending": 26,
   "failed": 151,
   "today": 57,
   "cap": 192,
@@ -12,7 +12,7 @@
     "flo": 57,
     "trixie": 57,
     "vera": 236,
-    "ida": 18
+    "ida": 26
   },
   "themes": [
     {
@@ -20,14 +20,14 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 68,
-      "pending": 6
+      "pending": 10
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 37,
-      "pending": 2
+      "pending": 3
     }
   ],
   "total": 257,
