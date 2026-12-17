@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-17T11:09:54Z",
-  "count": 240,
+  "generated": "2026-12-17T11:22:50Z",
+  "count": 241,
   "usable": 27,
-  "triangles": 2111648,
+  "triangles": 2121647,
   "by_pack": {
     "Allrounder": {
-      "count": 146,
+      "count": 147,
       "categories": {
-        "characters-accessories": 19,
+        "characters-accessories": 20,
         "food": 17,
         "nature": 16,
         "vehicles": 16,
@@ -427,6 +427,40 @@
       "bytes": {
         "model.glb": 1117168,
         "model.fbx": 1869628
+      }
+    },
+    {
+      "id": "cute-pastel-heart-purse",
+      "name": "Cute Pastel Heart Purse",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.289,
+        0.208,
+        0.22
+      ],
+      "score": 7,
+      "usable": false,
+      "created": "2026-12-17T11:21:46Z",
+      "method": "trellis",
+      "tags": [
+        "accessory",
+        "handbag",
+        "kawaii",
+        "pastel",
+        "fashion"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-heart-purse/model.glb",
+        "preview": "assets/cute-pastel-heart-purse/preview.webp",
+        "fbx": "assets/cute-pastel-heart-purse/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1111204,
+        "model.fbx": 1855692
       }
     },
     {

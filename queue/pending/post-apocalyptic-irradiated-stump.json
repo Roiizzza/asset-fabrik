@@ -44,5 +44,6 @@
   "trellis_prompt": "low poly post apocalyptic tree stump glowing green cracks rusty bands concret",
   "build_notes": "The main trunk is a large tapered cylinder with a boolean-subtracted top for a jagged look (approximated by rotated cones). Three rusty bands are thick torus primitives encircling the trunk. Glowing cracks are thin, long boxes scaled flat and wedged into the trunk geometry. The base is a wide, low box (concrete) with a chamfered edge (beveled box). Four warning signs are thin boxes with cylinders as posts attached to the base corners. Root chunks are flattened spheres and boxes protruding from the base bottom.",
   "created": "2026-12-17T11:03:52Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

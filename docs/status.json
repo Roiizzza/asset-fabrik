@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T11:09:54Z",
-  "pending": 27,
+  "updated": "2026-12-17T11:22:50Z",
+  "pending": 26,
   "failed": 129,
-  "today": 40,
+  "today": 41,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 40,
-    "trixie": 40,
-    "vera": 165,
-    "ida": 27
+    "flo": 41,
+    "trixie": 41,
+    "vera": 170,
+    "ida": 26
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 240,
+  "total": 241,
   "recent": [
+    {
+      "id": "cute-pastel-heart-purse",
+      "name": "Cute Pastel Heart Purse",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-17T11:21:46Z"
+    },
     {
       "id": "medieval-belt-pouch-set",
       "name": "Medieval Belt Pouch Set",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T10:18:21Z"
-    },
-    {
-      "id": "low-poly-stone-lantern",
-      "name": "Low-Poly Stone Lantern",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T10:08:31Z"
     }
   ]
 }

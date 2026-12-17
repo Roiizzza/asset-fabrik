@@ -1,0 +1,195 @@
+{
+  "id": "cute-pastel-heart-purse",
+  "name": "Cute Pastel Heart Purse",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Eine herzförmige Handtasche in zartem Rosa mit einem großen Schleifen-Verschluss, kurzem Tragegriff und niedlichen Metallfüßchen.",
+  "tags": [
+    "accessory",
+    "handbag",
+    "kawaii",
+    "pastel",
+    "fashion"
+  ],
+  "size_m": [
+    0.25,
+    0.1,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "pastel_fabric",
+      "color": "#ffb3d9",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft plush fabric texture, subtle woven loops, pastel pink, top-down"
+    },
+    {
+      "name": "metal_gold",
+      "color": "#f0d48a",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished gold metal texture, subtle scratches, reflective"
+    },
+    {
+      "name": "plastic_feet",
+      "color": "#ffcccc",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable smooth matte plastic texture, pale pink"
+    }
+  ],
+  "created": "2026-12-17T11:21:46Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8218,
+  "dims": [
+    0.289,
+    0.208,
+    0.22
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Eine klobige, niedrig polygonale rosa Herz-Tasche mit weißen Bändern, goldenen Akzenten und weißen Füßchen, die grob eine Handtasche darstellt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      7,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob gearbeitete, herzförmige Low-Poly-Tasche in Pastellrosa mit goldenen Akzenten, die nur annähernd an eine Cute Pastel Heart Purse erinnert.",
+      "geometry_problems": [
+        "Tragegriff: Verlängere den kurzen Griff am oberen Rand und mache ihn schmaler, damit er als Handgriff erkennbar ist (ca. 0.05 m lang, 0.02 m breit).",
+        "Metallfüßchen: Füge vier kleine goldene Füßchen an der Unterseite der Tasche hinzu (je ca. 0.01 x 0.01 x 0.01 m).",
+        "Schleifen-Verschluss: Modelle den Verschluss vorne als deutliches Schleifendetail am oberen Zentrum aus (ca. 0.03 m hoch, 0.04 m breit).",
+        "Herzform: Mache die oberen Herzbuchten und die untere Spitze stärker ausgeprägt, damit die Silhouette herzförmiger wirkt (Breite ca. 0.25 m, Höhe ca. 0.22 m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Eine klobige, niedrig polygonale rosa Herz-Tasche mit weißen Bändern, goldenen Akzenten und weißen Füßchen, die grob eine Handtasche darstellt.",
+      "geometry_problems": [
+        "Fuesse: Reduziere die Hoehe der vier Fuesse an der Unterseite auf ca. 0.02 m und platziere sie direkt unter dem Korpus, sodass sie nur minimal hervorstehen.",
+        "Tragegriff: Füge die beiden oberen Schlaufen zu einem kurzen, durchgehenden Griff zusammen, Breite ca. 0.08 m, Hoehe ca. 0.03 m, zentriert oben.",
+        "Schleife: Reduziere die Dicke des goldenen Schleifen-Verschlusses in der Mitte auf ca. 0.01 m und druecke ihn flacher an den Korpus an.",
+        "Baender: Kuerze die herunterhaengenden weissen Baender auf ca. 0.05 m Laenge und befestige sie straffer am Korpus, ohne dass sie ineinandergreifen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein weißer Hut mit großer Schleife und langen herabhängenden Bändern statt einer herzförmigen Handtasche.",
+      "geometry_problems": [
+        "Gesamtform: Von der aktuellen Hut-ähnlichen Silhouette in eine herzförmige Handtasche umformen, Breite ca. 0.25 m, Tiefe ca. 0.1 m, Höhe ca. 0.22 m.",
+        "Tragegriff: Oben an der Tasche einen kurzen, gebogenen Griff hinzufügen (ca. 0.08 m lang, 0.05 m hoch).",
+        "Metallfüßchen: Unten an der Tasche vier kleine goldene Füße hinzufügen (je ca. 0.01 m hoch).",
+        "Lange Bänder: Die langen herabhängenden Seitenbänder entfernen oder auf kleine Schleifendetails reduzieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine pastellrosa, herzförmige Handtasche mit großer Schleife und kurzem Henkel, jedoch ohne sichtbare Metallfüßchen und mit braunen statt goldenen Metallakzenten.",
+      "geometry_problems": [
+        "Füge vier kleine Metallfüßchen an der Unterseite der Tasche hinzu, ca. 0.02 m hoch und goldfarben, da sie fehlen.",
+        "Reduziere die Höhe der großen Schleife um ca. 0.03 m und platziere sie flacher auf der Oberkante der Tasche.",
+        "Modelliere den kurzen Tragegriff oben als separates, deutlich erkennbares Teil mit ca. 0.05 m Länge.",
+        "Glätte die Seitenkontur in der Seitenansicht zur symmetrischen Herzform mit ca. 0.25 m Gesamtbreite."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine sehr blockige, niedrigpolygonale rosa Handtasche in grober Herzform mit Schleife und Henkel, ohne erkennbare Texturen oder metallische Füßchen.",
+      "geometry_problems": [
+        "Körper: Glätten Sie die stark facettierte Herzform zu einem sauberen, runden Herzumriss mit abgerundeten Spitzen (ca. 0,25 m breit, 0,22 m hoch).",
+        "Metallfüßchen: Ersetzen Sie die rosa Bodenausbuchtungen durch vier separate kleine goldene Füße (je ca. 0,02 m hoch, 0,015 m breit) an den Ecken der Unterseite.",
+        "Tragegriff: Formen Sie den Henkel als schlanken Bogen (ca. 0,08 m hoch, 0,03 m dick) über der Taschenmitte.",
+        "Schleife: Modellieren Sie die Schleife symmetrischer mit zwei Schlaufen und herabhängenden Enden (ca. 0,06 m breit)."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1111204,
+    "model.fbx": 1855692
+  }
+}
