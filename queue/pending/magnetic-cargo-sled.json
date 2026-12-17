@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface magnetic cargo sled flat deck four maglev coils hazard st",
   "build_notes": "The deck is a large flat box with rounded corner chamfers. Four tall cylinders at corners form the maglev coil housings with internal torus windings implied by texture. A rectangular box at the front serves as the control console with cylinder knobs. Tow hitches front and rear are box beams with cylinder pins. Cargo tie-down points are flattened boxes with torus rings along the deck perimeter. Side skirts are thin boxes covering the coil undersides. Cooling vents are arrays of thin box slots on coil housings.",
   "created": "2026-12-17T08:44:14Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

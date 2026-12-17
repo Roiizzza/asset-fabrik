@@ -43,6 +43,7 @@
   "trellis_prompt": "sci-fi modular corridor junction corner panels lights pipes 3m metal grilles",
   "build_notes": "Floor and ceiling are large scaled box primitives. Two wall panels are large boxes forming the corner. A vertical box pillar sits at the corner intersection. Long thin boxes form linear light housings in ceiling. Floor conduit covers are flattened boxes. Cylinder primitives run as pipes along wall-ceiling seam. Small boxes create wall panel detailing (doors/lockers). Torus segments for rounded pipe corners. All dimensions snap to 1m grid.",
   "created": "2026-12-17T05:45:01Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
