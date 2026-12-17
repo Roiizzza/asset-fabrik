@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T09:32:55Z",
-  "pending": 28,
+  "updated": "2026-12-17T09:42:16Z",
+  "pending": 27,
   "failed": 127,
-  "today": 28,
+  "today": 29,
   "cap": 192,
   "trellis": {
     "state": "ok",
-    "affected": 1
+    "affected": 0
   },
   "ai_today": {
-    "flo": 28,
-    "trixie": 28,
-    "vera": 117,
-    "ida": 28
+    "flo": 29,
+    "trixie": 29,
+    "vera": 120,
+    "ida": 27
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 228,
+  "total": 229,
   "recent": [
+    {
+      "id": "retro-arcade-pixel-wristwatch",
+      "name": "Retro Arcade Pixel Wristwatch",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T09:41:24Z"
+    },
     {
       "id": "post-apocalyptic-scrap-jack-stand",
       "name": "Post-Apocalyptic Scrap Jack Stand",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T02:23:28Z"
-    },
-    {
-      "id": "modular-power-cell-crate",
-      "name": "Modular Power Cell Crate",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T02:02:34Z"
     }
   ]
 }

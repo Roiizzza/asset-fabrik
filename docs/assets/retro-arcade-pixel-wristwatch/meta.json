@@ -1,0 +1,149 @@
+{
+  "id": "retro-arcade-pixel-wristwatch",
+  "name": "Retro Arcade Pixel Wristwatch",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein pixeliger Armbanduhren-Prototyp im Arcade-Look mit quadratischem Gehäuse, digitalem Display, Krone und Gliederarmband.",
+  "tags": [
+    "watch",
+    "retro",
+    "accessory"
+  ],
+  "size_m": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "case",
+      "color": "#2d2d35",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    },
+    {
+      "name": "strap",
+      "color": "#22222a",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber strap texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#000000",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T09:41:24Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7989,
+  "dims": [
+    0.033,
+    0.043,
+    0.05
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine dunkelgraue oktogonale Armbanduhr, die die seitliche Taste, den blauen Neonrand und die Pixel-Details des Displays vermissen lässt und dessen Armband wie eine einzelne Schlaufe wirkt.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine dunkelgraue oktogonale Armbanduhr, die die seitliche Taste, den blauen Neonrand und die Pixel-Details des Displays vermissen lässt und dessen Armband wie eine einzelne Schlaufe wirkt.",
+      "geometry_problems": [
+        "Case: Seitliche zylindrische Krone rechtsseitig mittig am Gehäuse hinzufügen und Gehäusedicke für massiveren Look um ca. 0.01 m erhöhen.",
+        "Strap: Armband als verbundenes Gliederband oben und unten am Gehäuse befestigen, nicht als einzelne offene Schlaufe.",
+        "Glass: Display-Glas als erhabenes Element im Gehäuse ausführen, nicht bündig, um Lünette-Tiefe zu erzeugen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein geschwungenes, bananenartiges Gehäuse mit blauer Marmor-Oberfläche statt einer klobigen pixeligen Arcade-Uhr.",
+      "geometry_problems": [
+        "case: Das Gehäuse ist stark geschwungen und nicht oktogonal/quadratisch; es muss in eine klobige, quadratische Form mit abgeschrägten Ecken und einer seitlichen Zylinder-Krone geändert werden (ca. 0.05 m Breite x 0.05 m Höhe).",
+        "strap: Das Gliederarmband fehlt komplett oder ist nicht als separates Band oben und unten am Gehäuse befestigt; es muss als dunkles Band hinzugefügt werden.",
+        "glass: Das Display fehlt die charakteristischen Pixel-Elemente (rotes Quadrat oben links, graues Quadrat, winziger roter Punkt); es muss als schwarzes Rechteck mit diesen Details gestaltet werden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein runder, ringförmiger Metallkörper mit einer vorderen Platte, der keinerlei Ähnlichkeit mit einer quadratischen Pixel-Armbanduhr hat.",
+      "geometry_problems": [
+        "Gehäuse: Von aktuell rund/oval auf oktogonal mit abgeschrägten Ecken ändern, Breite ca. 0.05 m.",
+        "Armband: Den durchgehenden Ring entfernen und durch zwei separate Gliederarmband-Stücke oben und unten ersetzen, befestigt am Gehäuse.",
+        "Display: Ein schwarzes Rechteck mit blauem Neonrand in die Gehäusemitte einfügen, aktuell komplett fehlend.",
+        "Taste: Einen zylindrischen Knopf rechtsseitig am Gehäuse hinzufügen, aktuell nicht vorhanden."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 1,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1108868,
+    "model.fbx": 1750364
+  }
+}

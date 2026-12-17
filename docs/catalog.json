@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T09:32:55Z",
-  "count": 228,
+  "generated": "2026-12-17T09:42:16Z",
+  "count": 229,
   "categories": {
     "props": 21,
     "containers": 21,
@@ -10,9 +10,9 @@
     "decoration": 20,
     "weapons": 19,
     "furniture": 19,
+    "characters-accessories": 18,
     "nature": 18,
     "food": 17,
-    "characters-accessories": 17,
     "sci-fi": 16
   },
   "license": {
@@ -20,6 +20,60 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-pixel-wristwatch",
+      "name": "Retro Arcade Pixel Wristwatch",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein pixeliger Armbanduhren-Prototyp im Arcade-Look mit quadratischem Gehäuse, digitalem Display, Krone und Gliederarmband.",
+      "tags": [
+        "watch",
+        "retro",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.033,
+        0.043,
+        0.05
+      ],
+      "created": "2026-12-17T09:41:24Z",
+      "method": "trellis",
+      "materials": [
+        "case",
+        "strap",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-wristwatch/model.glb",
+        "preview": "assets/retro-arcade-pixel-wristwatch/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-wristwatch/model.fbx",
+        "concept": "assets/retro-arcade-pixel-wristwatch/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1108868,
+        "model.fbx": 1750364
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine dunkelgraue oktogonale Armbanduhr, die die seitliche Taste, den blauen Neonrand und die Pixel-Details des Displays vermissen lässt und dessen Armband wie eine einzelne Schlaufe wirkt.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-scrap-jack-stand",
       "name": "Post-Apocalyptic Scrap Jack Stand",
