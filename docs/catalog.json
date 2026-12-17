@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-17T17:03:40Z",
-  "count": 256,
+  "generated": "2026-12-17T17:14:59Z",
+  "count": 257,
   "categories": {
     "decoration": 24,
     "tools": 23,
     "furniture": 23,
     "containers": 23,
+    "props": 22,
     "vehicles": 22,
     "weapons": 21,
     "architecture": 21,
-    "props": 21,
     "nature": 20,
     "characters-accessories": 20,
     "food": 19,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "automated-medkit-dispenser",
+      "name": "Automated Medkit Dispenser",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein wandmontierter, quaderfoermiger Spender mit abgerundeten Kanten, beleuchteten Statusanzeigen und einer automatischen Ausgabeklappe fuer Medikamente.",
+      "tags": [
+        "medical",
+        "wall-mounted",
+        "hard-surface",
+        "glow-strips"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.877,
+        0.431,
+        0.9
+      ],
+      "created": "2026-12-17T16:06:15Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "screen_glass"
+      ],
+      "files": {
+        "glb": "assets/automated-medkit-dispenser/model.glb",
+        "preview": "assets/automated-medkit-dispenser/preview.webp",
+        "fbx": "assets/automated-medkit-dispenser/model.fbx",
+        "concept": "assets/automated-medkit-dispenser/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1115004,
+        "model.fbx": 1804332
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher, aber zu kubiger Sci-Fi-Spender mit fehlender schräger Front und unvollständigen Details wie Anschlussring und Belüftungen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "low-poly-stylized-iceberg",
       "name": "Low-Poly Stylized Iceberg",

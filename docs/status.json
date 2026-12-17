@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T17:03:40Z",
-  "pending": 23,
-  "failed": 147,
-  "today": 56,
+  "updated": "2026-12-17T17:14:59Z",
+  "pending": 19,
+  "failed": 150,
+  "today": 57,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 3
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 56,
-    "trixie": 56,
-    "vera": 232,
-    "ida": 23
+    "flo": 57,
+    "trixie": 57,
+    "vera": 236,
+    "ida": 19
   },
   "themes": [
     {
@@ -26,12 +26,19 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 36,
-      "pending": 7
+      "assets": 37,
+      "pending": 3
     }
   ],
-  "total": 256,
+  "total": 257,
   "recent": [
+    {
+      "id": "automated-medkit-dispenser",
+      "name": "Automated Medkit Dispenser",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T16:06:15Z"
+    },
     {
       "id": "low-poly-stylized-iceberg",
       "name": "Low-Poly Stylized Iceberg",
@@ -80,13 +87,6 @@
       "score": 6,
       "method": "trellis",
       "created": "2026-12-17T14:14:01Z"
-    },
-    {
-      "id": "sci-fi-wall-tactical-display",
-      "name": "Sci-Fi Wall Tactical Display",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T14:00:53Z"
     }
   ]
 }

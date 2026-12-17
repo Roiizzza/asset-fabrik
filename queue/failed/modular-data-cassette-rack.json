@@ -43,7 +43,7 @@
   "trellis_prompt": "sci-fi hard surface data cassette rack, 6 slots, dark gunmetal, amber display",
   "build_notes": "Build a large hollow box for the main chassis frame. Insert six thin box partitions horizontally to create drawer rails. Create six drawer front boxes with recessed handle grooves. Add a row of small cylinder holes on the top face for the cooling fan array. Attach a flat box on the front upper section for the status display. Place a hinged arm box on the side for cable management. Add four short cylinder feet at the bottom corners. Detail the front with thin torus rings as locking bolts per drawer.",
   "created": "2026-12-17T12:13:30Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

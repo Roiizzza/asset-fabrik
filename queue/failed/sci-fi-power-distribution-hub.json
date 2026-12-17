@@ -44,7 +44,7 @@
   "trellis_prompt": "wall mounted sci-fi power hub with breakers copper bars and vents",
   "build_notes": "Main chassis is a large box with beveled edges and recessed face. Front panel is a thinner box inset with boolean cutouts for breakers. Twelve small boxes represent circuit breaker switches in a 3x4 grid. Three thick cylinders run horizontally as main busbars behind the panel. A row of thin boxes forms the ventilation grille at the bottom. A rectangular box at the top center holds the diagnostic display glass. Four corner cylinders are heavy mounting bolts. Thin torus shapes are cable entry glands on the sides.",
   "created": "2026-12-17T13:00:02Z",
-  "attempts": 2,
+  "attempts": 3,
   "theme": "scifi",
   "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

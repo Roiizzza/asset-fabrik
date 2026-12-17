@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T17:03:40Z",
-  "count": 256,
+  "generated": "2026-12-17T17:14:59Z",
+  "count": 257,
   "usable": 27,
-  "triangles": 2236698,
+  "triangles": 2246697,
   "by_pack": {
     "Allrounder": {
       "count": 152,
@@ -36,7 +36,7 @@
       }
     },
     "Sci-Fi": {
-      "count": 36,
+      "count": 37,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
@@ -44,7 +44,7 @@
         "tools": 4,
         "containers": 3,
         "decoration": 3,
-        "props": 2,
+        "props": 3,
         "weapons": 1
       }
     }
@@ -8009,6 +8009,40 @@
       "bytes": {
         "model.glb": 1124476,
         "model.fbx": 1845388
+      }
+    },
+    {
+      "id": "automated-medkit-dispenser",
+      "name": "Automated Medkit Dispenser",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.877,
+        0.431,
+        0.9
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T16:06:15Z",
+      "method": "trellis",
+      "tags": [
+        "medical",
+        "wall-mounted",
+        "hard-surface",
+        "glow-strips"
+      ],
+      "files": {
+        "glb": "assets/automated-medkit-dispenser/model.glb",
+        "preview": "assets/automated-medkit-dispenser/preview.webp",
+        "fbx": "assets/automated-medkit-dispenser/model.fbx",
+        "concept": "assets/automated-medkit-dispenser/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1115004,
+        "model.fbx": 1804332
       }
     },
     {

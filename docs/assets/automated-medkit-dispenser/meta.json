@@ -1,0 +1,174 @@
+{
+  "id": "automated-medkit-dispenser",
+  "name": "Automated Medkit Dispenser",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein wandmontierter, quaderfoermiger Spender mit abgerundeten Kanten, beleuchteten Statusanzeigen und einer automatischen Ausgabeklappe fuer Medikamente.",
+  "tags": [
+    "medical",
+    "wall-mounted",
+    "hard-surface",
+    "glow-strips"
+  ],
+  "size_m": [
+    0.6,
+    0.35,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#3a3a40",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal grid pattern, cool tones, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00e5e5",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan energy strip texture, emissive, sharp edges"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#2b3a42",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark glass screen texture with faint scanlines"
+    }
+  ],
+  "created": "2026-12-17T16:06:15Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8678,
+  "dims": [
+    0.877,
+    0.431,
+    0.9
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob ähnlicher, aber zu kubiger Sci-Fi-Spender mit fehlender schräger Front und unvollständigen Details wie Anschlussring und Belüftungen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hoher, brauner, kastenförmiger Safe ohne geneigte Front, Cyan-Akzente oder Seitenarm.",
+      "geometry_problems": [
+        "Hauptgehaeuse: Von hohem braunem Quader in kompakten, nach vorne geneigten Quader umformen (ca. 0.6 x 0.35 x 0.9 m).",
+        "Frontblende: Geneigte Platte mit zwei rechteckigen Fenstern (oben und unten) an der Front hinzufügen.",
+        "Seitenarm: Rechten Vorsprung mit kreisrundem Anschlussring (cyan eingefasst) an der rechten Seite hinzufügen.",
+        "Akzentleisten: Dünne leuchtende Cyan-Streifen entlang beider Fenster und unterer Frontkante hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 1
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein hoher, flaschenähnlicher Behälter mit aufgesetztem gestuftem Deckel statt eines kompakten, wandmontierten Spenders mit geneigter Front und rechtsseitigem Anschlussarm.",
+      "geometry_problems": [
+        "Hauptgehäuse: Umformen zu kompaktem Quader (Breite 0.6 m, Tiefe 0.35 m, Höhe 0.9 m) mit nach oben geneigter Frontseite statt aktueller hoher, vertikaler Flaschenform.",
+        "Frontblende: Nach oben geneigt ausführen mit zwei gestapelten rechteckigen Fenstern (je ca. 0.2 m hoch) statt zwei langer vertikaler Fenster auf flacher Fläche.",
+        "Seitenarm: Rechtsseitigen Vorsprung mit kreisrundem Anschlussring (Durchmesser ca. 0.1 m, cyan eingefasst) in Höhe der Mitte hinzufügen.",
+        "Belüftung links: Horizontale Lamellen (ca. 0.15 m breit) unten links an der Front hinzufügen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hoher, schmaler, aufrechter Graukasten ohne geneigte Front, ohne rechten Anschlussarm und ohne die charakteristischen cyan leuchtenden Akzente der Referenz.",
+      "geometry_problems": [
+        "Seitenarm: Der rechtsseitige Vorsprung mit kreisrundem Anschluss fehlt komplett. Füge rechts am Gehäuse einen Quader/Zylinder (ca. 0.15 m x 0.1 m x 0.1 m) mit einem kreisrunden Anschlussring (Durchmesser ca. 0.1 m, cyan eingefasst) hinzu.",
+        "Frontblende: Die Frontseite ist vertikal statt nach oben geneigt. Neige die Frontblende um ca. 15 Grad nach hinten, sodass sie der schrägen Front der Referenz entspricht.",
+        "Fenster: Statt eines einzigen großen Fensters müssen zwei getrennte rechteckige Glasscheiben (oben und unten) mit dazwischenliegender Blende vorhanden sein. Teile das Frontfenster entsprechend auf.",
+        "Belüftung links: Unten links an der Front fehlen horizontale Lamellen. Füge ein Belüftungsgitter mit ca. 0.2 m Breite und 0.05 m Höhe hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob ähnlicher, aber zu kubiger Sci-Fi-Spender mit fehlender schräger Front und unvollständigen Details wie Anschlussring und Belüftungen.",
+      "geometry_problems": [
+        "Frontblende: Starkere Aufwärtsgeneigung nach hinten um ca. 15 Grad herstellen, damit die Oberkante weiter hinten liegt als in der aktuellen senkrechten Ausführung.",
+        "Seitenarm rechts: Am Arm-Ende einen kreisrunden Anschlussring mit cyan Einfassung (Durchmesser ca. 0.06 m) hinzufügen, statt des aktuellen flachen Vorsprungs.",
+        "Belüftung links: Unterhalb des unteren Fensters an der Front horizontale Lamellen (ca. 0.15 m breit, 0.04 m hoch) hinzufügen, aktuell glatte Fläche.",
+        "Belüftung rechts: An der rechten Seitenwand vertikale Lamellenstruktur hinzufügen, aktuell nicht erkennbar."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1115004,
+    "model.fbx": 1804332
+  }
+}
