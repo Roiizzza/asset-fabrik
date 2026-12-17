@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-17T15:14:45Z",
-  "count": 253,
+  "generated": "2026-12-17T15:32:15Z",
+  "count": 254,
   "categories": {
     "decoration": 24,
     "furniture": 23,
     "containers": 23,
     "vehicles": 22,
     "tools": 22,
+    "weapons": 21,
     "architecture": 21,
     "props": 21,
-    "weapons": 20,
     "characters-accessories": 20,
     "food": 19,
     "sci-fi": 19,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "fantasy-halberd",
+      "name": "Fantasy Halberd",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine langstielige Hellebarde mit breitem Axtblatt, Rückenspieß und Hakenschnabel, typisch für Fußvolk im Fantasy-Setting. Der Schaft ist mit Leder umwickelt und durch Langeten verstärkt.",
+      "tags": [
+        "polearms",
+        "halberd",
+        "infantry",
+        "guard"
+      ],
+      "tris": 2228,
+      "dims": [
+        0.924,
+        0.182,
+        2.2
+      ],
+      "created": "2026-12-17T15:02:07Z",
+      "method": "trellis",
+      "materials": [
+        "wood_shaft",
+        "steel_head",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/fantasy-halberd/model.glb",
+        "preview": "assets/fantasy-halberd/preview.webp",
+        "fbx": "assets/fantasy-halberd/model.fbx",
+        "concept": "assets/fantasy-halberd/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 311816,
+        "model.fbx": 1014524
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob modellierte Fantasy-Hellebarde mit Axtklinge und langem Schaft, die jedoch den linken Stachel und den unteren Haken des Kopfes vermissen lässt und vereinfachte Details aufweist.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
     {
       "id": "low-poly-stylized-watermelon-slice",
       "name": "Low-Poly Stylized Watermelon Slice",

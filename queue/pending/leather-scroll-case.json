@@ -43,6 +43,7 @@
   "trellis_prompt": "hand-painted leather scroll case metal caps strap wax seal",
   "build_notes": "Main body is a cylinder. Top and bottom caps are short cylinders with larger radius (flanges). The lid is a slightly taller cylinder fitting over the top cap. A carrying strap is a long flattened box passing through two torus rings on the body. The buckle is a small box with a cylinder pin. The wax seal is a flattened sphere on the lid center. A small cylinder loop on the lid allows tying shut.",
   "created": "2026-12-17T14:17:40Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

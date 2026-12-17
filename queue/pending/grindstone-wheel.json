@@ -43,6 +43,7 @@
   "trellis_prompt": "hand-painted medieval grindstone wood frame stone wheel iron crank",
   "build_notes": "The frame uses four angled boxes for legs, two horizontal boxes for cross beams, and one top box for the axle mount. The wheel is a thick cylinder (or torus) with a central cylindrical hole. The axle is a long cylinder passing through the wheel and frame mounts. The crank is a bent box (handle) on a short cylinder (hub). The water trough is a hollowed box (box with inverted box boolean or 5 boxes) on top. The foot pedal is a flat box connected via a cylinder rod to the axle. A small box holds the dressing tool.",
   "created": "2026-12-17T14:17:40Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

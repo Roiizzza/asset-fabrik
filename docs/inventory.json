@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T15:14:45Z",
-  "count": 253,
+  "generated": "2026-12-17T15:32:15Z",
+  "count": 254,
   "usable": 27,
-  "triangles": 2219333,
+  "triangles": 2221561,
   "by_pack": {
     "Allrounder": {
       "count": 151,
@@ -22,7 +22,7 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 67,
+      "count": 68,
       "categories": {
         "decoration": 11,
         "furniture": 10,
@@ -30,7 +30,7 @@
         "containers": 9,
         "tools": 9,
         "props": 8,
-        "weapons": 7,
+        "weapons": 8,
         "nature": 3,
         "vehicles": 1
       }
@@ -7312,6 +7312,40 @@
       "bytes": {
         "model.glb": 1164040,
         "model.fbx": 2177180
+      }
+    },
+    {
+      "id": "fantasy-halberd",
+      "name": "Fantasy Halberd",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 2228,
+      "dims": [
+        0.924,
+        0.182,
+        2.2
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T15:02:07Z",
+      "method": "trellis",
+      "tags": [
+        "polearms",
+        "halberd",
+        "infantry",
+        "guard"
+      ],
+      "files": {
+        "glb": "assets/fantasy-halberd/model.glb",
+        "preview": "assets/fantasy-halberd/preview.webp",
+        "fbx": "assets/fantasy-halberd/model.fbx",
+        "concept": "assets/fantasy-halberd/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 311816,
+        "model.fbx": 1014524
       }
     },
     {

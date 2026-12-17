@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-17T15:14:45Z",
-  "pending": 30,
-  "failed": 143,
-  "today": 53,
+  "updated": "2026-12-17T15:32:15Z",
+  "pending": 28,
+  "failed": 144,
+  "today": 54,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 53,
-    "trixie": 53,
-    "vera": 220,
-    "ida": 30
+    "flo": 54,
+    "trixie": 54,
+    "vera": 224,
+    "ida": 28
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 67,
-      "pending": 8
+      "assets": 68,
+      "pending": 6
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 11
     }
   ],
-  "total": 253,
+  "total": 254,
   "recent": [
+    {
+      "id": "fantasy-halberd",
+      "name": "Fantasy Halberd",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T15:02:07Z"
+    },
     {
       "id": "low-poly-stylized-watermelon-slice",
       "name": "Low-Poly Stylized Watermelon Slice",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T13:44:19Z"
-    },
-    {
-      "id": "medieval-wicker-basket",
-      "name": "Medieval Wicker Basket",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T13:26:59Z"
     }
   ]
 }

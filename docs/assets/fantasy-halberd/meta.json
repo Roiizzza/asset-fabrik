@@ -1,0 +1,173 @@
+{
+  "id": "fantasy-halberd",
+  "name": "Fantasy Halberd",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine langstielige Hellebarde mit breitem Axtblatt, Rückenspieß und Hakenschnabel, typisch für Fußvolk im Fantasy-Setting. Der Schaft ist mit Leder umwickelt und durch Langeten verstärkt.",
+  "tags": [
+    "polearms",
+    "halberd",
+    "infantry",
+    "guard"
+  ],
+  "size_m": [
+    0.35,
+    0.06,
+    2.2
+  ],
+  "materials": [
+    {
+      "name": "wood_shaft",
+      "color": "#8B5A2B",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wood grain texture, vertical orientation, warm brown tones, stylized brush strokes"
+    },
+    {
+      "name": "steel_head",
+      "color": "#8C7B6E",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted brushed steel texture, subtle scratches and dents, dark iron edges, stylized fantasy look"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#6B3E2E",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown, visible stitching lines, soft specular highlights"
+    }
+  ],
+  "created": "2026-12-17T15:02:07Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 2228,
+  "verts": 1754,
+  "dims": [
+    0.924,
+    0.182,
+    2.2
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine grob modellierte Fantasy-Hellebarde mit Axtklinge und langem Schaft, die jedoch den linken Stachel und den unteren Haken des Kopfes vermissen lässt und vereinfachte Details aufweist.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      5,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Eine übergroße, blockige Axt auf dünnem Stiel mit fehlendem Haken und fehlendem seitlichen Stachel, die nur grob an eine Fantasy-Hellebarde erinnert.",
+      "geometry_problems": [
+        "Axtklinge stark verkleinern und sichelartig biegen (max. Breite 0.25 m, Höhe 0.3 m, bezogen auf Referenz).",
+        "Haken unter der Klinge fehlt: Halbmondförmigen Haken hinzufügen, gebogen, zeigt nach unten-links (ca. 0.1 m lang).",
+        "Seitlicher Stachel links fehlt: Kleinen dreieckigen Stachel am Kopf links hinzufügen, zeigt nach links (ca. 0.05 m).",
+        "Metallkragen oben fehlt: Zylindrischen Kragen am Schaftansatz unter der Spitze hinzufügen (Höhe ca. 0.08 m, umschließt Schaft)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine erkennbare Hellebarde, aber mit stark zu dünnem Schaft, übergroßer gebogener Klinge und fehlendem linken Stachel.",
+      "geometry_problems": [
+        "Schaft: Durchmesser von ca. 0.02 m auf ca. 0.06 m erhöhen und leicht konisch nach unten verjüngen.",
+        "Axtklinge: Übertriebenen Haken-Bogen reduzieren und Breite auf ca. 0.15 m verringern, sichelartig gestalten.",
+        "Kleiner Stachel links: Dreieckigen Stachel links am Kopf hinzufügen, ca. 0.05 m lang, zeigt nach links.",
+        "Lederbänder: Glatte Ringe durch umwickelte Lederbänder mit Struktur ersetzen, oberhalb und unterhalb der Schaftmitte positionieren."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine grob modellierte Fantasy-Hellebarde mit Axtklinge und langem Schaft, die jedoch den linken Stachel und den unteren Haken des Kopfes vermissen lässt und vereinfachte Details aufweist.",
+      "geometry_problems": [
+        "Stahlkopf: Fehlenden dreieckigen Stachel links am Kopf hinzufügen, zeigt nach links, ca. 0.04 m lang.",
+        "Stahlkopf: Fehlenden halbmondförmigen Haken unter der Axtklinge hinzufügen, zeigt nach unten-links, ca. 0.06 m breit.",
+        "Axtklinge: Klinge stärker sichelartig biegen, Schneide nach unten, Krümmung der Referenz anpassen."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Eine breitklingige Fantasy-Axt mit viel zu kurzem und dickem Schaft, keine Hellebarde mit Spitze, Haken und Stachel.",
+      "geometry_problems": [
+        "Waffenkopf: Ersetzen Sie die zwei symmetrischen Axtflügel durch einen Hellebarde-Kopf mit zentraler konisch-pyramidaler Spitze (oben), breiter sichelartiger Axtklinge (rechts), kleinem dreieckigem Stachel (links) und halbmondförmigem Haken (unten), bezogen auf die Referenz.",
+        "Schaft: Verlängern Sie den Schaft auf ca. 2.0 m Länge und reduzieren Sie den Durchmesser auf ca. 0.06 m mit leichter Konizität nach unten, statt aktuell zu kurzem und zu dickem Stab.",
+        "Lederbänder: Fügen Sie zwei quer umwickelte Lederbänder am Schaft hinzu (eine oberhalb, eine unterhalb der Mitte), die in der Referenz fehlen.",
+        "Endkappe und Metallkragen: Fügen Sie unten eine kurze zylindrische Endkappe und oben einen zylindrischen Metallkragen am Schaftansatz hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 311816,
+    "model.fbx": 1014524
+  }
+}

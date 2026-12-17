@@ -43,6 +43,7 @@
   "trellis_prompt": "hand-painted medieval forge bellows wood leather metal nozzle",
   "build_notes": "Base and top are flattened boxes forming the chamber frames. The leather bag is a scaled box with a tapered middle (achieved by scaling a cylinder or box non-uniformly) connecting top and bottom. The nozzle is a cylinder extruding from the front bottom. The handle is a long box attached to the top frame with a cylinder hinge. Metal corner brackets are thin boxes. A simple valve flap is a thin box inside the nozzle.",
   "created": "2026-12-17T14:17:40Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
