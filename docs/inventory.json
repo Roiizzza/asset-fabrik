@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T10:03:31Z",
-  "count": 231,
+  "generated": "2026-12-17T10:20:25Z",
+  "count": 233,
   "usable": 27,
-  "triangles": 2024314,
+  "triangles": 2041649,
   "by_pack": {
     "Allrounder": {
-      "count": 143,
+      "count": 145,
       "categories": {
         "characters-accessories": 18,
         "food": 17,
+        "nature": 16,
         "vehicles": 16,
-        "nature": 15,
         "furniture": 13,
         "weapons": 12,
         "containers": 11,
@@ -18,7 +18,7 @@
         "decoration": 10,
         "tools": 9,
         "architecture": 7,
-        "sci-fi": 4
+        "sci-fi": 5
       }
     },
     "Mittelalter-Fantasy": {
@@ -2753,6 +2753,39 @@
       }
     },
     {
+      "id": "low-poly-stone-lantern",
+      "name": "Low-Poly Stone Lantern",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 7336,
+      "dims": [
+        0.649,
+        0.65,
+        1.8
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T10:08:31Z",
+      "method": "trellis",
+      "tags": [
+        "stone",
+        "lantern",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stone-lantern/model.glb",
+        "preview": "assets/low-poly-stone-lantern/preview.webp",
+        "fbx": "assets/low-poly-stone-lantern/model.fbx",
+        "concept": "assets/low-poly-stone-lantern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 836324,
+        "model.fbx": 1689708
+      }
+    },
+    {
       "id": "low-poly-stylized-basalt-column-cluster",
       "name": "Low-Poly Stylized Basalt Column Cluster",
       "theme": null,
@@ -3579,6 +3612,39 @@
       "bytes": {
         "model.glb": 1132900,
         "model.fbx": 1909452
+      }
+    },
+    {
+      "id": "low-poly-stylized-navigation-beacon",
+      "name": "Low-Poly Stylized Navigation Beacon",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        3.625,
+        3.622,
+        4.0
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T10:04:33Z",
+      "method": "trellis",
+      "tags": [
+        "beacon",
+        "sci-fi",
+        "low-poly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-navigation-beacon/model.glb",
+        "preview": "assets/low-poly-stylized-navigation-beacon/preview.webp",
+        "fbx": "assets/low-poly-stylized-navigation-beacon/model.fbx",
+        "concept": "assets/low-poly-stylized-navigation-beacon/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087112,
+        "model.fbx": 1737660
       }
     },
     {

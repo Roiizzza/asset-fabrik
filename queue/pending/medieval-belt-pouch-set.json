@@ -44,6 +44,6 @@
   "trellis_prompt": "low-poly medieval leather belt pouches with iron buckles",
   "build_notes": "The set consists of three box-shaped pouch bodies scaled to 0.15x0.08x0.12 meters. Each pouch has a cylinder flap on top attached by a thin torus hinge. Iron buckles are modeled from flattened torus primitives on the front face. Studs are small spheres distributed along edges. A long box forms the belt loop on the back of each pouch. A cylindrical roll represents the folded top closure. All parts are aligned to a common belt axis.",
   "created": "2026-12-17T05:41:13Z",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

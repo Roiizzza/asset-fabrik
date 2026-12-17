@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17T10:03:31Z",
-  "pending": 31,
+  "updated": "2026-12-17T10:20:25Z",
+  "pending": 29,
   "failed": 127,
-  "today": 31,
+  "today": 33,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 31,
-    "trixie": 31,
-    "vera": 130,
-    "ida": 31
+    "flo": 33,
+    "trixie": 33,
+    "vera": 137,
+    "ida": 29
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 11
     }
   ],
-  "total": 231,
+  "total": 233,
   "recent": [
+    {
+      "id": "low-poly-stone-lantern",
+      "name": "Low-Poly Stone Lantern",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-17T10:08:31Z"
+    },
+    {
+      "id": "low-poly-stylized-navigation-beacon",
+      "name": "Low-Poly Stylized Navigation Beacon",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-17T10:04:33Z"
+    },
     {
       "id": "post-apocalyptic-generator-set",
       "name": "Post-Apocalyptic Generator Set",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T07:32:08Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-terraforming-spire",
-      "name": "Sci-Fi Hard Surface Terraforming Spire",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T03:52:35Z"
-    },
-    {
-      "id": "cute-pastel-honey-jar",
-      "name": "Cute Pastel Honey Jar",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T03:37:23Z"
     }
   ]
 }

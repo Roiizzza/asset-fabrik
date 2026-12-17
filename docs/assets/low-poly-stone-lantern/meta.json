@@ -1,0 +1,130 @@
+{
+  "id": "low-poly-stone-lantern",
+  "name": "Low-Poly Stone Lantern",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Eine niedrig-polygonale Steinlaterne mit quadratischem Sockel, säulenförmigem Schaft, Kapitell, Dach und Glasfenstern.",
+  "tags": [
+    "stone",
+    "lantern",
+    "low-poly"
+  ],
+  "size_m": [
+    0.5,
+    0.5,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#B0B0B0",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered stone texture, top-down"
+    },
+    {
+      "name": "metal_bands",
+      "color": "#6E5E5E",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable rusted iron band texture, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#2A2A2A",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T10:08:31Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7336,
+  "verts": 5090,
+  "dims": [
+    0.649,
+    0.65,
+    1.8
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Eine pagodenartige Low-Poly-Steinlaterne mit korrekter Teileanordnung, aber zu schlanken Proportionen und fehlenden Oberflächendetails wie Rissen oder Gitter.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Eine pagodenartige Low-Poly-Steinlaterne mit korrekter Teileanordnung, aber zu schlanken Proportionen und fehlenden Oberflächendetails wie Rissen oder Gitter.",
+      "geometry_problems": [
+        "Säule: um 0.15 m verkürzen und um 0.04 m verbreitern, um zur Referenz-Proportion zu passen.",
+        "Dach: um 0.06 m verbreitern und Überhang um 0.03 m vergrößern, um pagodenartige Silhouette zu treffen.",
+        "Fuß: Basisbreite um 0.05 m vergrößern, um stabileren Sockel zu erhalten.",
+        "Lichterhaus: um 0.05 m erhöhen, damit Gesims und Öffnung besser zur Referenz passen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine grob erkennbare Low-Poly-Steinlaterne mit korrekter Gesamtform, aber falscher Dachspitze (Kugel statt Quader), fehlendem Gitter am Lichterhaus und fehlenden Materialdetails wie Rissen, Metallbänd",
+      "geometry_problems": [
+        "Dachspitze: Ersetze die Kugel oben durch einen kleinen Quader (ca. 0.05 m Kantenlänge), mittig auf dem Dach platziert, wie in der Referenz.",
+        "Lichterhaus: Füge an einer Seite ein geometrisches Gitter/Rahmen in die Öffnung ein, statt einer leeren dunklen Fläche.",
+        "Sockel und Säule: Reduziere die Höhe des breiten Sockels um ca. 0.1 m und verlängere die taperte Säule um ca. 0.2 m, um das Referenz-Verhältnis (Höhe ca. 2,5x Basisbreite) zu erreichen.",
+        "Dach: Vergrößere den Dachüberhang und forme das Dach als facettierte Pyramide mit stärkerem Vorsprung, nicht als flacher Plattenaufsatz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 836324,
+    "model.fbx": 1689708
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "low-poly-stylized-navigation-beacon",
+  "name": "Low-Poly Stylized Navigation Beacon",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein niedrig-polygonaler Navigationsbake mit Sockel, Mast, Solarflügeln, Antenne, Lichtkuppel und Befestigungsstreben.",
+  "tags": [
+    "beacon",
+    "sci-fi",
+    "low-poly"
+  ],
+  "size_m": [
+    1.2,
+    1.2,
+    4.0
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#808080",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable sci-fi panel metal texture, top-down"
+    },
+    {
+      "name": "solar_panel",
+      "color": "#a0a0a0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable solar cell texture, top-down"
+    },
+    {
+      "name": "light_dome",
+      "color": "#c0c0c0",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing glass texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T10:04:33Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8302,
+  "dims": [
+    3.625,
+    3.622,
+    4.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grauer, gestufter Turm auf achteckigem Sockel, dem jedoch die pyramidenförmige Spitze fehlt und stattdessen ein offener Ring oben sitzt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      3
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grauer, zu schlanker Turm mit Kuppel und braunen Sockelplatten, der die gestufte Pyramidenform der Referenz nicht wiedergibt.",
+      "geometry_problems": [
+        "Spitze: Die aktuelle Kuppel mit kleinem Aufsatz durch eine flache 8-seitige Pyramide ersetzen; Höhe ca. 0.3 m, Unterkante passend zum oberen Turm.",
+        "Sockel: Breite auf 1.2 m vergrößern und die vier braunen Platten entfernen, um den breiten, fundamentartigen Sockel der Referenz zu treffen.",
+        "Mittelteil: Als separates achteckiges Prisma (ca. 2/3 der Sockelbreite) zwischen Sockel und oberem Turm einfügen; vorhandene vertikale Aussparungen im Schaft schließen.",
+        "Oberer Turm: Als separater achteckiger Frustum ausführen, leicht nach oben verjüngt, ca. halbe Sockelbreite, statt des aktuellen einteiligen Schafts."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grauer, gestufter Turm auf achteckigem Sockel, dem jedoch die pyramidenförmige Spitze fehlt und stattdessen ein offener Ring oben sitzt.",
+      "geometry_problems": [
+        "Spitze: Fehlende Pyramide – setze oben auf den Oberen Turm eine flache 4- oder 8-seitige Pyramide mit ca. 0.3 m Höhe.",
+        "Oberer Turm: Forme den oberen Turm als leicht nach oben verjüngten Frustum um und verlängere ihn, damit die Gesamthöhe bei 1.2 m Breite ca. 4.0 m beträgt.",
+        "Mittelsegment: Entferne die zusätzlichen horizontalen Ringe/Bänder am Schaft; nur die Stufungen zwischen den Segmenten sollen sichtbar bleiben."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein zu kurzer, breiter und einfarbig grauer Low-Poly-Turm mit flacher Spitze und unpassenden seitlichen Streben, der nicht an die schlanke, gestufte Referenz mit Pyramidenspitze erinnert.",
+      "geometry_problems": [
+        "Gesamtes Modell: Hoehe von ca. 1.5 m auf 4.0 m erhoehen und Breite/Tiefe auf 1.2 m reduzieren, um das Breite:Hoehe-Verhaeltnis 1:2,5 der Referenz zu erreichen.",
+        "Spitze: Flache Oberseite durch eine 4- oder 8-seitige Pyramide ersetzen, die auf dem Oberen Turm sitzt.",
+        "Oberer Turm: Zu einem hohen achteckigen Frustum umformen, das zur Spitze hin verjüngt und ca. halbe Sockelbreite (0.6 m) hat.",
+        "Seitliche Plattformen und zentrale Oeffnung entfernen, da Referenz keine Halter, Griffe oder Luken zeigt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 3,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein einfarbiges, glockenförmiges Low-Poly-Objekt mit Antenne statt eines gestuften Turms mit Sockel, Mittelteil, Oberem Turm und Pyramidenspitze.",
+      "geometry_problems": [
+        "Gesamte Form: Durchgehende verjüngte Glocke in gestuften Turm mit breitem Sockel, schmalerem Mittelteil und verjüngtem Oberem Turm umbauen; klare horizontale Stufen zwischen den Segmenten einarbeiten.",
+        "Spitze: Antenne-Halterung entfernen und durch flache 4- oder 8-seitige Pyramide auf dem Oberen Turm ersetzen.",
+        "Proportionen: Breite auf 1.2 m und Höhe auf 4.0 m anpassen (Verhältnis ca. 1:2,5), sodass der Turm schlanker und höher wirkt.",
+        "Sockel: Breite Basis als eigenständiges achteckiges Segment ausarbeiten, das klar vom Mittelteil abgesetzt ist."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Das Modell sieht aus wie eine stilisierte Schachfigur mit breitem Sockel und dünnem Mast mit Kugel und Kreuz, nicht wie ein gestufter Navigationsbake.",
+      "geometry_problems": [
+        "Oberer Turm fehlt: Ersetze den dünnen zentralen Mast durch einen hohen achteckigen Frustum, der leicht nach oben verjüngt ist und ca. halbe Sockelbreite misst.",
+        "Mittelsegment fehlt: Füge zwischen Sockel und Oberem Turm ein achteckiges Prisma ein, ca. 2/3 der Sockelbreite.",
+        "Spitze falsch: Ersetze die Kugel mit Kreuz durch eine flache 4- oder 8-seitige Pyramide auf dem Oberen Turm.",
+        "Mast/Antenne entfernt: Entferne den dünnen zylindrischen Mast mit Querbalken und Kugel, da er nicht zur Referenz gehört."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 2,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1087112,
+    "model.fbx": 1737660
+  }
+}

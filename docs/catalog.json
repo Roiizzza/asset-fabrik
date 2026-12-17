@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T10:03:31Z",
-  "count": 231,
+  "generated": "2026-12-17T10:20:25Z",
+  "count": 233,
   "categories": {
     "architecture": 21,
     "props": 21,
@@ -8,11 +8,11 @@
     "tools": 20,
     "vehicles": 20,
     "decoration": 20,
+    "nature": 19,
     "weapons": 19,
     "furniture": 19,
+    "sci-fi": 18,
     "characters-accessories": 18,
-    "nature": 18,
-    "sci-fi": 17,
     "food": 17
   },
   "license": {
@@ -20,6 +20,115 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stone-lantern",
+      "name": "Low-Poly Stone Lantern",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Eine niedrig-polygonale Steinlaterne mit quadratischem Sockel, säulenförmigem Schaft, Kapitell, Dach und Glasfenstern.",
+      "tags": [
+        "stone",
+        "lantern",
+        "low-poly"
+      ],
+      "tris": 7336,
+      "dims": [
+        0.649,
+        0.65,
+        1.8
+      ],
+      "created": "2026-12-17T10:08:31Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "metal_bands",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stone-lantern/model.glb",
+        "preview": "assets/low-poly-stone-lantern/preview.webp",
+        "fbx": "assets/low-poly-stone-lantern/model.fbx",
+        "concept": "assets/low-poly-stone-lantern/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 836324,
+        "model.fbx": 1689708
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine pagodenartige Low-Poly-Steinlaterne mit korrekter Teileanordnung, aber zu schlanken Proportionen und fehlenden Oberflächendetails wie Rissen oder Gitter.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-navigation-beacon",
+      "name": "Low-Poly Stylized Navigation Beacon",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein niedrig-polygonaler Navigationsbake mit Sockel, Mast, Solarflügeln, Antenne, Lichtkuppel und Befestigungsstreben.",
+      "tags": [
+        "beacon",
+        "sci-fi",
+        "low-poly"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.625,
+        3.622,
+        4.0
+      ],
+      "created": "2026-12-17T10:04:33Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "solar_panel",
+        "light_dome"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-navigation-beacon/model.glb",
+        "preview": "assets/low-poly-stylized-navigation-beacon/preview.webp",
+        "fbx": "assets/low-poly-stylized-navigation-beacon/model.fbx",
+        "concept": "assets/low-poly-stylized-navigation-beacon/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1087112,
+        "model.fbx": 1737660
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grauer, gestufter Turm auf achteckigem Sockel, dem jedoch die pyramidenförmige Spitze fehlt und stattdessen ein offener Ring oben sitzt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
     {
       "id": "post-apocalyptic-generator-set",
       "name": "Post-Apocalyptic Generator Set",

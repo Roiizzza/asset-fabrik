@@ -42,5 +42,6 @@
   "trellis_prompt": "retro arcade pixel chocolate bar with foil wrapper",
   "build_notes": "Model the chocolate core as a long rectangular box divided into three equal segments. Wrap the core with a thin box layer representing the foil, adding folded edge boxes at both ends. Attach a small rectangular box on the top surface for the label. Add tiny cylindrical studs on the foil to suggest printed pattern. Create two thin boxes on each side as wrapper seams. Include a small box at each corner for the wrapper crimps. Finish with a tiny cylinder on the label for a logo rivet.",
   "created": "2026-12-17T08:39:56Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }
