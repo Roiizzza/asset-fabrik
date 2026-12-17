@@ -44,6 +44,7 @@
   "trellis_prompt": "hand-painted medieval longsword with fuller leather grip steel pommel and sca",
   "build_notes": "Blade is a long tapered box with a central thinner box subtracted for the fuller. Crossguard is a flattened box with chamfered ends. Grip core is a cylinder. Leather wrap simulated by 6 thin torus primitives stacked. Pommel is a scaled sphere flattened top/bottom. Pommel rivet is a small cylinder. Scabbard body is a tapered box. Throat and chape are flattened boxes. Belt attachment loop is a thin box folded.",
   "created": "2026-12-17T11:07:07Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

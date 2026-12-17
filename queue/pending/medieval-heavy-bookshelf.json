@@ -44,6 +44,7 @@
   "trellis_prompt": "stylized hand-painted medieval oak bookshelf with iron corbels and leather bo",
   "build_notes": "Two tall side panels are large boxes with chamfered edges. Four shelf boards are thick boxes slotted between panels. Top crown and base plinth are wider boxes with decorative bevels. Back panel is a thin box. Four corbels under top shelf are wedge primitives. Six dummy book blocks are varied boxes with spine details. Two vertical stiles are thin boxes centered on front edges.",
   "created": "2026-12-17T11:07:07Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
