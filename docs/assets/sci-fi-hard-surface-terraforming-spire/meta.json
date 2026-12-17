@@ -1,0 +1,174 @@
+{
+  "id": "sci-fi-hard-surface-terraforming-spire",
+  "name": "Sci-Fi Hard Surface Terraforming Spire",
+  "category": "nature",
+  "style": "sci-fi hard surface",
+  "description": "Ein technischer Terraforming-Turm mit hexagonaler Basis, zentraler Konus-Spitze, seitlichen Kühlfinnen, Rohrleitungen und leuchtenden Ringen.",
+  "tags": [
+    "terraforming",
+    "spire",
+    "atmosphere",
+    "processor",
+    "scifi-nature"
+  ],
+  "size_m": [
+    2.2,
+    2.2,
+    6.5
+  ],
+  "materials": [
+    {
+      "name": "white_composite",
+      "color": "#4a4a4a",
+      "roughness": 0.35,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable smooth white composite panel texture, subtle hex grid, top-down"
+    },
+    {
+      "name": "dark_metal",
+      "color": "#1a1a1a",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture, recessed bolts, top-down"
+    },
+    {
+      "name": "emissive_blue",
+      "color": "#00ccff",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-17T03:52:35Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8122,
+  "dims": [
+    4.15,
+    4.152,
+    6.5
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein sci-fi Terraforming-Turm mit spitzer Kegelspitze und oktogonaler Basis, jedoch mit senkrechten Eckpfeilern statt geneigten Stacheln und fehlenden Strahlern am Kragen.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein dunkelgrüner, nach oben offener Trichter mit gestufter Basis und kleinen Stacheln am Rand, kein spitzer Sci-Fi-Turm mit Beinen und Leuchtringen.",
+      "geometry_problems": [
+        "Spitze: Der zentrale Kegel ist abgeflacht und trichterförmig statt spitz und hoch; muss zu einem spitzen, facettierten Kegel verlängert werden (Referenz: ca. 4-5 m hoch).",
+        "Beine: Die 4 langen, schrägen Stacheln fehlen komplett; müssen an der Basis angebracht und nach unten außen geneigt werden (je ca. 1 m lang).",
+        "Basis: Die Basis ist ein schmaler gestufter Zylinder statt breite Oktagon-Platte mit Nuten; muss verbreitert und als oktogonale Platte mit Nuten umgeformt werden (ca. 2.2 m breit).",
+        "Strahler: Die 4 Zylinder mit leuchtenden Ringen am Kragen fehlen; müssen seitlich am Kragen unter der Spitze angebracht werden."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 2,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein umgedrehter Trichter mit vier breiten Stützbeinen und blauer Innenbeleuchtung, ohne die geforderte spitze Turmspitze.",
+      "geometry_problems": [
+        "Spitze: Eine zentrale, hoch verjüngte Turmspitze hinzufügen, ca. 3,5 m hoch, oben spitz, facettiert und horizontal segmentiert, anstelle der aktuellen offenen Trichteröffnung.",
+        "Kragen: Unter der neuen Spitze einen kurzen zylindrischen Kragen einfügen, ca. 0,4 m hoch und mittig platziert.",
+        "Strahler: Vier Zylinder mit leuchtenden blauen Ringen am Kragen anbringen, seitlich im 90-Grad-Abstand, ca. 0,3 m hoch.",
+        "Beine: Die vier breiten Stützbeine umformen zu langen, schmalen, nach unten geneigten Stacheln, ca. 1,2 m lang, an der Basis angebracht."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Eine stufenförmige, oktogonale graue Pyramide mit spitzer Spitze, die die charakteristischen seitlichen Beine, Strahler mit Leuchtringen und blauen Emissive-Details der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Fehlende 4 schräge Stachel-Beine an der Basis: an den Ecken der oktogonalen Basis anbringen, nach außen und unten geneigt, Länge ca. 1.5 m, Breite ca. 0.15 m.",
+        "Fehlende 4 Strahler mit Leuchtringen am Kragen: seitlich am Kragen unter der Spitze anbringen, je ein Zylinder mit blauem leuchtendem Ring, Durchmesser ca. 0.3 m.",
+        "Basis zu stufenförmig und zu hoch: in breite flache Oktagon-Platte mit Nuten umarbeiten, Höhe ca. 0.6 m, Breite ca. 2.2 m.",
+        "Spitze zu kurz und zu stumpf: Höhe auf ca. 3.5 m erhöhen und stärker verjüngen, Breite:Höhe-Verhältnis ca. 1:2.8 einhalten."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein sci-fi Terraforming-Turm mit spitzer Kegelspitze und oktogonaler Basis, jedoch mit senkrechten Eckpfeilern statt geneigten Stacheln und fehlenden Strahlern am Kragen.",
+      "geometry_problems": [
+        "Beine: Umforme die 4 Beine von senkrechten Eckpfeilern zu langen, schmalen Stacheln, die nach außen und unten geneigt sind (ca. 40 Grad Neigung) und seitlich an der Basis ansetzen; Länge ca. 1.2 m.",
+        "Strahler: Füge am Kragen unter der Spitze 4 seitliche Zylinder-Strahler mit leuchtenden blauen Ringen hinzu, die in der Referenz vorhanden sind.",
+        "Basis: Reduziere die Basisbreite und passe die Gesamthöhe an, damit das Breite:Höhe-Verhältnis ca. 1:2.8 entspricht (Ziel: 2.2 m x 2.2 m x 6.5 m).",
+        "Kegel: Füge feinere horizontale Segmentlinien auf dem zentralen Kegel hinzu, um die facettierte Segmentierung der Referenz abzubilden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 6
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1139040,
+    "model.fbx": 1921164
+  }
+}

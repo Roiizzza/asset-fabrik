@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T03:44:14Z",
-  "count": 223,
+  "generated": "2026-12-17T03:53:19Z",
+  "count": 225,
   "categories": {
     "props": 21,
     "containers": 21,
@@ -8,18 +8,132 @@
     "architecture": 20,
     "decoration": 20,
     "tools": 19,
+    "nature": 18,
     "weapons": 18,
     "furniture": 18,
+    "food": 17,
     "characters-accessories": 17,
-    "nature": 17,
-    "sci-fi": 16,
-    "food": 16
+    "sci-fi": 16
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-terraforming-spire",
+      "name": "Sci-Fi Hard Surface Terraforming Spire",
+      "category": "nature",
+      "style": "sci-fi hard surface",
+      "theme": null,
+      "description": "Ein technischer Terraforming-Turm mit hexagonaler Basis, zentraler Konus-Spitze, seitlichen Kühlfinnen, Rohrleitungen und leuchtenden Ringen.",
+      "tags": [
+        "terraforming",
+        "spire",
+        "atmosphere",
+        "processor",
+        "scifi-nature"
+      ],
+      "tris": 10000,
+      "dims": [
+        4.15,
+        4.152,
+        6.5
+      ],
+      "created": "2026-12-17T03:52:35Z",
+      "method": "trellis",
+      "materials": [
+        "white_composite",
+        "dark_metal",
+        "emissive_blue"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-terraforming-spire/model.glb",
+        "preview": "assets/sci-fi-hard-surface-terraforming-spire/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-terraforming-spire/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-terraforming-spire/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139040,
+        "model.fbx": 1921164
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein sci-fi Terraforming-Turm mit spitzer Kegelspitze und oktogonaler Basis, jedoch mit senkrechten Eckpfeilern statt geneigten Stacheln und fehlenden Strahlern am Kragen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cute-pastel-honey-jar",
+      "name": "Cute Pastel Honey Jar",
+      "category": "food",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein rundes Honigglas mit Holzdeckel, Etikett und einem darin liegenden Honiglöffel in sanften Pastelltönen.",
+      "tags": [
+        "honey",
+        "jar",
+        "dipper",
+        "sweet",
+        "kitchen"
+      ],
+      "tris": 6786,
+      "dims": [
+        0.129,
+        0.129,
+        0.18
+      ],
+      "created": "2026-12-17T03:37:23Z",
+      "method": "trellis",
+      "materials": [
+        "glass",
+        "wood_lid",
+        "honey"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-honey-jar/model.glb",
+        "preview": "assets/cute-pastel-honey-jar/preview.webp",
+        "fbx": "assets/cute-pastel-honey-jar/model.fbx",
+        "concept": "assets/cute-pastel-honey-jar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 745284,
+        "model.fbx": 1485372
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein rosa-beiges oktogonales Honigglas mit Deckel, jedoch ohne den schrägen Holzlöffel und ohne Glasdurchsichtigkeit oder Farbverlauf im Inhalt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "retro-arcade-power-glove",
       "name": "Retro Arcade Power Glove",

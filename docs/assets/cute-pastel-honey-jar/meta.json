@@ -1,0 +1,169 @@
+{
+  "id": "cute-pastel-honey-jar",
+  "name": "Cute Pastel Honey Jar",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein rundes Honigglas mit Holzdeckel, Etikett und einem darin liegenden Honiglöffel in sanften Pastelltönen.",
+  "tags": [
+    "honey",
+    "jar",
+    "dipper",
+    "sweet",
+    "kitchen"
+  ],
+  "size_m": [
+    0.12,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "glass",
+      "color": "#F0F0F0",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture with subtle refraction noise, top-down"
+    },
+    {
+      "name": "wood_lid",
+      "color": "#D2B48C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light wood grain texture, top-down"
+    },
+    {
+      "name": "honey",
+      "color": "#FFDAB9",
+      "roughness": 0.2,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable viscous amber liquid texture with bubble clusters, top-down"
+    }
+  ],
+  "created": "2026-12-17T03:37:23Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 6786,
+  "verts": 4458,
+  "dims": [
+    0.129,
+    0.129,
+    0.18
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein rosa-beiges oktogonales Honigglas mit Deckel, jedoch ohne den schrägen Holzlöffel und ohne Glasdurchsichtigkeit oder Farbverlauf im Inhalt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      6,
+      5
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein braunes, oktogonales Holzgefäß mit Deckel, dem Glas, dem Inhalt und dem Strohhalm fehlen.",
+      "geometry_problems": [
+        "Strohhalm hinzufügen: dünner Zylinder (ca. 0.02 m Durchmesser), geneigt links-oben durch den Deckel, Länge ca. 0.15 m.",
+        "Glasrand hinzufügen: dünner Ring direkt unter dem Deckel, ca. 0.005 m hoch, um den Korpus.",
+        "Inhalt hinzufügen: Flüssigkeit im unteren 40 % des Korpus, flache Oberfläche, Höhe ca. 0.07 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein rosa-beiges oktogonales Honigglas mit Deckel, jedoch ohne den schrägen Holzlöffel und ohne Glasdurchsichtigkeit oder Farbverlauf im Inhalt.",
+      "geometry_problems": [
+        "Strohhalm/Löffel fehlt: Füge einen dünnen Holz-Zylinder hinzu, der durch den Deckel geneigt links-oben ragt, Durchmesser ca. 0.02 m, Länge ca. 0.1 m, Bezug Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein rosafarbenes Oktogon-Glas mit Holzdeckel, dem der schräge Holzlöffel fehlt und dessen Inhalt das ganze Glas statt nur 40% füllt.",
+      "geometry_problems": [
+        "Strohhalm: Füge einen dünnen Holz-Zylinder hinzu, der schräg durch den Deckel nach links-oben ragt (ca. 0.02 m Durchmesser, 0.1 m Länge), wie in der Referenz.",
+        "Inhalt: Reduziere die Flüssigkeit auf den unteren 40% des Korpus und forme die Oberfläche flach, statt das ganze Glas zu füllen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein oktogonales Einmachglas mit Holzdeckel, das jedoch den Honiglöffel vermisst und durch dunkle, nicht-pastellige Farben sowie einen zu dichten Glasrand stark von der Referenz abweicht.",
+      "geometry_problems": [
+        "Fehlender Honiglöffel: Füge einen dünnen zylindrischen Holzlöffel hinzu, der schräg durch den Deckel nach links-oben ragt (Länge ca. 0.08 m, Durchmesser ca. 0.005 m).",
+        "Zu dicker Glasrand unter dem Deckel: Reduziere den Ring unter dem Deckel auf einen dünnen Glasrand (Höhe ca. 0.005 m) und mache ihn klar/transparent.",
+        "Zu hoher Deckel: Flache den Holzdeckel ab auf ca. 0.02 m Höhe, damit er nicht klobig wirkt.",
+        "Falsche untere Korpus-Hälfte: Entferne die dunkle schwarze Zone am unteren Korpus und stelle das Glas durchgängig als matt-weißes/transparentes Glas her."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 745284,
+    "model.fbx": 1485372
+  }
+}

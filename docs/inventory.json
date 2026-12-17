@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T03:44:14Z",
-  "count": 223,
+  "generated": "2026-12-17T03:53:19Z",
+  "count": 225,
   "usable": 27,
-  "triangles": 1947531,
+  "triangles": 1964317,
   "by_pack": {
     "Allrounder": {
-      "count": 136,
+      "count": 138,
       "categories": {
         "characters-accessories": 17,
-        "food": 16,
+        "food": 17,
         "vehicles": 16,
-        "nature": 14,
+        "nature": 15,
         "furniture": 12,
         "containers": 11,
         "props": 11,
@@ -1793,6 +1793,41 @@
       }
     },
     {
+      "id": "cute-pastel-honey-jar",
+      "name": "Cute Pastel Honey Jar",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 6786,
+      "dims": [
+        0.129,
+        0.129,
+        0.18
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T03:37:23Z",
+      "method": "trellis",
+      "tags": [
+        "honey",
+        "jar",
+        "dipper",
+        "sweet",
+        "kitchen"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-honey-jar/model.glb",
+        "preview": "assets/cute-pastel-honey-jar/preview.webp",
+        "fbx": "assets/cute-pastel-honey-jar/model.fbx",
+        "concept": "assets/cute-pastel-honey-jar/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 745284,
+        "model.fbx": 1485372
+      }
+    },
+    {
       "id": "cute-pastel-pancake-stack",
       "name": "Cute Pastel Pancake Stack",
       "theme": null,
@@ -2995,6 +3030,41 @@
       "bytes": {
         "model.glb": 1123380,
         "model.fbx": 1917500
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-terraforming-spire",
+      "name": "Sci-Fi Hard Surface Terraforming Spire",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        4.15,
+        4.152,
+        6.5
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-17T03:52:35Z",
+      "method": "trellis",
+      "tags": [
+        "terraforming",
+        "spire",
+        "atmosphere",
+        "processor",
+        "scifi-nature"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-terraforming-spire/model.glb",
+        "preview": "assets/sci-fi-hard-surface-terraforming-spire/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-terraforming-spire/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-terraforming-spire/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1139040,
+        "model.fbx": 1921164
       }
     },
     {
