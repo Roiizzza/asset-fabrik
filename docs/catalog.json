@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-17T07:21:32Z",
-  "count": 225,
+  "generated": "2026-12-17T07:33:05Z",
+  "count": 226,
   "categories": {
     "props": 21,
     "containers": 21,
     "vehicles": 20,
     "architecture": 20,
     "decoration": 20,
+    "furniture": 19,
     "tools": 19,
     "nature": 18,
     "weapons": 18,
-    "furniture": 18,
     "food": 17,
     "characters-accessories": 17,
     "sci-fi": 16
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-scrap-shelving-unit",
+      "name": "Post-Apocalyptic Scrap Shelving Unit",
+      "category": "furniture",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Modulares Regal aus rostigen Metallrahmen, Holzbohlen und gesammelten Rohren.",
+      "tags": [
+        "post-apocalyptic",
+        "furniture",
+        "shelving",
+        "storage",
+        "scrap"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.884,
+        0.536,
+        1.8
+      ],
+      "created": "2026-12-17T07:32:08Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "wood_plank",
+        "pipe_metal"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-shelving-unit/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-shelving-unit/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-shelving-unit/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-shelving-unit/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117020,
+        "model.fbx": 1913772
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein zu breites und massives Regal aus dunkelgrauem Metall und Holz, das die schlanken 1:2.2-Proportionen und den rostigen Schrott-Look der Referenz vermissen lässt.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "sci-fi-hard-surface-terraforming-spire",
       "name": "Sci-Fi Hard Surface Terraforming Spire",

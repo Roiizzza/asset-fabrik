@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-17T07:21:32Z",
-  "count": 225,
+  "generated": "2026-12-17T07:33:05Z",
+  "count": 226,
   "usable": 27,
-  "triangles": 1964317,
+  "triangles": 1974317,
   "by_pack": {
     "Allrounder": {
-      "count": 138,
+      "count": 139,
       "categories": {
         "characters-accessories": 17,
         "food": 17,
         "vehicles": 16,
         "nature": 15,
-        "furniture": 12,
+        "furniture": 13,
         "containers": 11,
         "props": 11,
         "weapons": 11,
@@ -2411,6 +2411,41 @@
       "bytes": {
         "model.glb": 1116380,
         "model.fbx": 1829468
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-shelving-unit",
+      "name": "Post-Apocalyptic Scrap Shelving Unit",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.884,
+        0.536,
+        1.8
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-17T07:32:08Z",
+      "method": "trellis",
+      "tags": [
+        "post-apocalyptic",
+        "furniture",
+        "shelving",
+        "storage",
+        "scrap"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-shelving-unit/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-shelving-unit/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-shelving-unit/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-shelving-unit/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117020,
+        "model.fbx": 1913772
       }
     },
     {

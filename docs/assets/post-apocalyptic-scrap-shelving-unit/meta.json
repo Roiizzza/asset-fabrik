@@ -1,0 +1,132 @@
+{
+  "id": "post-apocalyptic-scrap-shelving-unit",
+  "name": "Post-Apocalyptic Scrap Shelving Unit",
+  "category": "furniture",
+  "style": "post-apocalyptic",
+  "description": "Modulares Regal aus rostigen Metallrahmen, Holzbohlen und gesammelten Rohren.",
+  "tags": [
+    "post-apocalyptic",
+    "furniture",
+    "shelving",
+    "storage",
+    "scrap"
+  ],
+  "size_m": [
+    1.0,
+    0.4,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8B4513",
+      "roughness": 0.85,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture, top-down"
+    },
+    {
+      "name": "wood_plank",
+      "color": "#5D4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered wooden plank texture, greyed, top-down"
+    },
+    {
+      "name": "pipe_metal",
+      "color": "#A9A9A9",
+      "roughness": 0.7,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable scratched steel pipe texture, top-down"
+    }
+  ],
+  "created": "2026-12-17T07:32:08Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10339,
+  "dims": [
+    0.884,
+    0.536,
+    1.8
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein zu breites und massives Regal aus dunkelgrauem Metall und Holz, das die schlanken 1:2.2-Proportionen und den rostigen Schrott-Look der Referenz vermissen lässt.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 4,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zu breites und massives Regal aus dunkelgrauem Metall und Holz, das die schlanken 1:2.2-Proportionen und den rostigen Schrott-Look der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "Gesamtabmessungen: Breite auf 1.0 m und Höhe auf 1.8 m anpassen, damit Breite:Höhe ca. 1:2.2 entspricht (aktuell zu breit und zu kurz).",
+        "Vier vertikale Eckpfeiler: Durchmesser auf ca. 0.05 m reduzieren, um schlankere Rohre statt massiver Pfeiler zu erhalten.",
+        "Fünf Holzbohlen: Tiefe auf 0.4 m und Dicke auf ca. 0.03 m reduzieren, um dünne Regalbretter statt tiefer Platten zu erhalten.",
+        "Diagonale X-Streben: Nur seitlich links anbringen und von Vorder- sowie Rückseite entfernen, entsprechend der Referenz."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein geschlossener Holzkasten mit Regalböden statt eines offenen Schrott-Regals mit Rohren und X-Streben.",
+      "geometry_problems": [
+        "Diagonale Metallstreben (X-Form) seitlich links zwischen den Regalbrettern hinzufügen, ca. 0.3 m breit und 0.4 m hoch, schräg verlaufend.",
+        "4 vertikale Metallrohre an den vier Ecken als klare Pfeiler ausarbeiten, Durchmesser ca. 0.05 m, Höhe 1.8 m, senkrecht an den Ecken positioniert.",
+        "Geschlossene Holzpaneele durch 5 offene Regalbretter (Holzbohlen) ersetzen, Breite 1.0 m, Tiefe 0.4 m, Dicke ca. 0.02 m, horizontal gestapelt von unten nach oben.",
+        "Rohrverbinder/Muffen seitlich rechts auf den vertikalen Rohren hinzufügen, zylindrisch, Durchmesser ca. 0.08 m, Höhe ca. 0.1 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1117020,
+    "model.fbx": 1913772
+  }
+}
