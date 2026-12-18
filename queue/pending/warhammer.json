@@ -46,5 +46,6 @@
   "build_notes": "The hammer head is a scaled box with a conical spike on the rear face. Two long thin boxes run down the shaft sides as langets, attached with small cylinder rivets. The shaft is a long tapered cylinder. The grip area uses stacked flattened tori for leather wrapping. A pommel cylinder caps the end. The head socket is a hollow cylinder boolean-subtracted from the shaft top.",
   "created": "2026-12-18T19:16:45Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

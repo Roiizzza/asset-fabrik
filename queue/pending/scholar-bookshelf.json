@@ -39,5 +39,6 @@
   "build_notes": "Two tall boxes form the side panels. Four horizontal boxes serve as shelves, inset slightly. Eight small L-shaped prism brackets (two per shelf) connect shelves to sides. A top cornice uses a box with a chamfered edge (beveled box). A base plinth box sits at bottom. Back panel is a thin box. Decorative finials are cones on top corners.",
   "created": "2026-12-18T19:16:45Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
