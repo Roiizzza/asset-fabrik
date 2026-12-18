@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T14:23:53Z",
-  "count": 258,
+  "generated": "2026-12-18T14:24:08Z",
+  "count": 259,
   "usable": 27,
-  "triangles": 2256696,
+  "triangles": 2264485,
   "by_pack": {
     "Allrounder": {
-      "count": 153,
+      "count": 154,
       "categories": {
         "characters-accessories": 20,
         "food": 19,
         "nature": 17,
         "vehicles": 16,
         "furniture": 13,
-        "weapons": 12,
+        "weapons": 13,
         "containers": 11,
         "props": 11,
         "decoration": 10,
@@ -5253,6 +5253,40 @@
       "bytes": {
         "model.glb": 846524,
         "model.fbx": 1680508
+      }
+    },
+    {
+      "id": "retro-arcade-plasma-rifle",
+      "name": "Retro Arcade Plasma Rifle",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "retro arcade",
+      "tris": 7789,
+      "dims": [
+        0.585,
+        0.111,
+        0.25
+      ],
+      "score": 6,
+      "usable": false,
+      "created": "2026-12-18T14:23:11Z",
+      "method": "trellis",
+      "tags": [
+        "sci-fi",
+        "weapon",
+        "plasma",
+        "retro",
+        "prop"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-plasma-rifle/model.glb",
+        "preview": "assets/retro-arcade-plasma-rifle/preview.webp",
+        "fbx": "assets/retro-arcade-plasma-rifle/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 922680,
+        "model.fbx": 1853372
       }
     },
     {

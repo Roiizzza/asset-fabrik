@@ -1,0 +1,132 @@
+{
+  "id": "retro-arcade-plasma-rifle",
+  "name": "Retro Arcade Plasma Rifle",
+  "category": "weapons",
+  "style": "retro arcade",
+  "description": "Ein klobiger, pixeliger Plasmagewehr-Prop mit Energiezelle, Laufkühlung, Pistolengriff und Mündungsbremse im 80er-Jahre-Look.",
+  "tags": [
+    "sci-fi",
+    "weapon",
+    "plasma",
+    "retro",
+    "prop"
+  ],
+  "size_m": [
+    0.85,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#2d2d3a",
+      "roughness": 0.4,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable matte dark grey plastic, subtle grid texture, injection mold seams"
+    },
+    {
+      "name": "energy_core",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing energy cell texture, cyan pulsing lines, sci-fi panel"
+    },
+    {
+      "name": "gunmetal_accents",
+      "color": "#5a5a6e",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal steel, fine brushed lines, wear on edges"
+    }
+  ],
+  "created": "2026-12-18T14:23:11Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7789,
+  "verts": 6674,
+  "dims": [
+    0.585,
+    0.111,
+    0.25
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein glattes, cyan-schwarzes Sci-Fi-Gewehr mit segmentiertem Lauf und Pistolengriff, das jedoch keine klaren Retro-Arcade- oder Low-Poly-Merkmale zeigt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 2,
+    "scores": [
+      3,
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 7,
+      "proportionen": 5,
+      "details": 4
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein klobiger, pastellfarbener Retro-Apparatus auf rosa Sockel ohne erkennbare Gewehrform, Lauf oder Pistolengriff.",
+      "geometry_problems": [
+        "Die rosa Sockelplatte unter dem Objekt entfernen, da sie nicht zum Asset gehört.",
+        "Einen zylindrischen Lauf an der Vorderseite hinzufügen, Länge ca. 0.2 m, Durchmesser 0.05 m.",
+        "Einen Pistolengriff unter dem Hauptkörper nach unten hinzufügen, Höhe ca. 0.15 m.",
+        "Eine Mündungsbremse am vorderen Laufende anbringen, Breite ca. 0.05 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein glattes, cyan-schwarzes Sci-Fi-Gewehr mit segmentiertem Lauf und Pistolengriff, das jedoch keine klaren Retro-Arcade- oder Low-Poly-Merkmale zeigt.",
+      "geometry_problems": [
+        "Mündungsbremse am Laufende ist nur eine flache Scheibe; füge eine mehrkammerige Mündungsbremse mit ca. 0.02 m radialem Überstand hinzu.",
+        "Energiezelle ist nicht als separate leuchtende Zelle erkennbar; forme einen zylindrischen Energiebehälter mit ca. 0.08 m Durchmesser am Unterlauf aus.",
+        "Pistolengriff ist zu flach und klein; vergrößere ihn vertikal um ca. 0.05 m und verbreitere ihn.",
+        "Lauf und Griff überlappen sich unsauber; trenne die Geometrien sauber an der Verbindung ohne ineinandersteckende Teile."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 922680,
+    "model.fbx": 1853372
+  }
+}

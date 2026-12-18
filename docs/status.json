@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T14:23:53Z",
-  "pending": 41,
+  "updated": "2026-12-18T14:24:08Z",
+  "pending": 40,
   "failed": 151,
-  "today": 1,
+  "today": 2,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 1,
-    "trixie": 1,
-    "vera": 5,
-    "ida": 41
+    "flo": 2,
+    "trixie": 2,
+    "vera": 7,
+    "ida": 40
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 258,
+  "total": 259,
   "recent": [
+    {
+      "id": "retro-arcade-plasma-rifle",
+      "name": "Retro Arcade Plasma Rifle",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-18T14:23:11Z"
+    },
     {
       "id": "cute-pastel-doghouse",
       "name": "Cute Pastel Doghouse",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T14:16:57Z"
-    },
-    {
-      "id": "cartographer-s-desk",
-      "name": "Cartographer's Desk",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T14:14:46Z"
     }
   ]
 }

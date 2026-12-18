@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-18T14:23:53Z",
-  "count": 258,
+  "generated": "2026-12-18T14:24:08Z",
+  "count": 259,
   "categories": {
     "decoration": 24,
     "tools": 23,
     "furniture": 23,
     "containers": 23,
+    "weapons": 22,
     "architecture": 22,
     "props": 22,
     "vehicles": 22,
-    "weapons": 21,
     "nature": 20,
     "characters-accessories": 20,
     "food": 19,
@@ -20,6 +20,62 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-plasma-rifle",
+      "name": "Retro Arcade Plasma Rifle",
+      "category": "weapons",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein klobiger, pixeliger Plasmagewehr-Prop mit Energiezelle, Laufkühlung, Pistolengriff und Mündungsbremse im 80er-Jahre-Look.",
+      "tags": [
+        "sci-fi",
+        "weapon",
+        "plasma",
+        "retro",
+        "prop"
+      ],
+      "tris": 7789,
+      "dims": [
+        0.585,
+        0.111,
+        0.25
+      ],
+      "created": "2026-12-18T14:23:11Z",
+      "method": "trellis",
+      "materials": [
+        "dark_plastic",
+        "energy_core",
+        "gunmetal_accents"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-plasma-rifle/model.glb",
+        "preview": "assets/retro-arcade-plasma-rifle/preview.webp",
+        "fbx": "assets/retro-arcade-plasma-rifle/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 922680,
+        "model.fbx": 1853372
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein glattes, cyan-schwarzes Sci-Fi-Gewehr mit segmentiertem Lauf und Pistolengriff, das jedoch keine klaren Retro-Arcade- oder Low-Poly-Merkmale zeigt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          3,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
     {
       "id": "cute-pastel-doghouse",
       "name": "Cute Pastel Doghouse",
@@ -11973,61 +12029,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -12080,6 +12081,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
