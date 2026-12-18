@@ -11,7 +11,6 @@
     "fantasy",
     "alchemy"
   ],
-  "poly_budget": 5000,
   "size_m": [
     0.55,
     0.12,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted fantasy steel iron texture, buckle and rivets, scratched polished metal"
     }
   ],
-  "image_prompt": "concept art of a hand-painted fantasy potion bandolier, wide leather strap with metal buckle, four cylindrical glass vials with corks and colored liquids, one prismatic crystal vial, small canvas pouch with herb bundle, isolated on neutral background, painterly style visible brush strokes",
-  "trellis_prompt": "hand-painted fantasy leather potion bandolier glass vials crystal pouch",
-  "build_notes": "The main strap is a long box bent slightly (or straight for simplicity). A box with a cylinder hole forms the buckle. Four potion vials are cylinders topped with cones (corks). A small box with a folded plane (or scaled box) is the herb pouch. A prism (elongated pyramid) is the crystal vial. Small cylinders are rivets on the strap. A bent cylinder is the carrying hook.",
-  "created": "2026-12-17T21:59:41Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "created": "2026-12-18T16:22:10Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8926,
+  "dims": [
+    0.271,
+    0.302,
+    0.28
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1146108,
+    "model.fbx": 1979068
+  }
 }

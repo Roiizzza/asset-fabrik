@@ -11,7 +11,6 @@
     "celebration",
     "sweet"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.35,
     0.35,
@@ -39,10 +38,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Concept art of a cute pastel layer cake, 3 tiers, thick frosting drips, colorful sprinkles, single candle on top, isolated on neutral grey background, soft studio lighting, high detail, game asset style",
-  "trellis_prompt": "cute pastel low poly layer cake with frosting and sprinkles",
-  "build_notes": "The base is a flat cylinder for the cake board. Three cylindrical tiers of decreasing diameter stack vertically. A torus ring sits on each tier top as thick frosting drips. Small cylinders scattered on top represent sprinkles. A tall thin cylinder with a small cone on top forms the candle. A flattened sphere crowns the candle as the flame.",
-  "created": "2026-12-18T12:38:44Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "created": "2026-12-18T16:33:54Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8764,
+  "verts": 5529,
+  "dims": [
+    0.975,
+    0.975,
+    0.45
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 946796,
+    "model.fbx": 1507228
+  }
 }

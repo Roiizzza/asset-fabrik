@@ -1,25 +1,101 @@
 {
-  "generated": "2026-12-18T16:37:38Z",
-  "count": 285,
+  "generated": "2026-12-18T16:41:43Z",
+  "count": 291,
   "categories": {
+    "architecture": 27,
+    "props": 26,
     "decoration": 26,
     "containers": 26,
-    "architecture": 26,
-    "props": 25,
     "furniture": 25,
     "tools": 25,
     "vehicles": 24,
     "weapons": 24,
-    "sci-fi": 22,
-    "characters-accessories": 21,
-    "nature": 21,
-    "food": 20
+    "sci-fi": 23,
+    "nature": 22,
+    "characters-accessories": 22,
+    "food": 21
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hand-painted-fantasy-wayside-shrine",
+      "name": "Hand-Painted Fantasy Wayside Shrine",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein kleiner, verzierter Wegschrein mit Steinsockel, Holzgiebel, Nische für eine Statue, Kerzenhaltern und Opferkästchen, bemalt im Fantasy-Stil.",
+      "tags": [
+        "shrine",
+        "fantasy",
+        "building",
+        "prop",
+        "religious"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.311,
+        0.975,
+        1.5
+      ],
+      "created": "2026-12-18T16:40:58Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "wood_roof",
+        "gold_trim"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-wayside-shrine/model.glb",
+        "preview": "assets/hand-painted-fantasy-wayside-shrine/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-wayside-shrine/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1133472,
+        "model.fbx": 1973500
+      },
+      "review": null
+    },
+    {
+      "id": "retro-arcade-power-crate",
+      "name": "Retro Arcade Power Crate",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Eine schwebende Energie-Kiste mit leuchtenden Kanten, Pixel-Anzeigen an den Seiten und vier Antennen an den Ecken, schwebt über einem kleinen Sockel.",
+      "tags": [
+        "powerup",
+        "energy",
+        "pickup",
+        "glowing",
+        "voxel"
+      ],
+      "tris": 9542,
+      "dims": [
+        0.228,
+        0.249,
+        0.6
+      ],
+      "created": "2026-12-18T16:37:19Z",
+      "method": "trellis",
+      "materials": [
+        "crate_metal",
+        "energy_glass",
+        "pixel_screen"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-power-crate/model.glb",
+        "preview": "assets/retro-arcade-power-crate/preview.webp",
+        "fbx": "assets/retro-arcade-power-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1089564,
+        "model.fbx": 1796524
+      },
+      "review": null
+    },
     {
       "id": "grindstone-wheel",
       "name": "Grindstone Wheel",
@@ -96,6 +172,44 @@
       "review": null
     },
     {
+      "id": "cute-pastel-layer-cake",
+      "name": "Cute Pastel Layer Cake",
+      "category": "food",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein mehrstöckiger Geburtstagskuchen in zarten Pastellfarben mit dicker Glasur, bunten Streuseln und einer Kerze obenauf. Wirkt wie ein niedliches Spielzeug-Modell.",
+      "tags": [
+        "cake",
+        "birthday",
+        "dessert",
+        "celebration",
+        "sweet"
+      ],
+      "tris": 8764,
+      "dims": [
+        0.975,
+        0.975,
+        0.45
+      ],
+      "created": "2026-12-18T16:33:54Z",
+      "method": "trellis",
+      "materials": [
+        "sponge_cake",
+        "frosting",
+        "sprinkles_candle"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-layer-cake/model.glb",
+        "preview": "assets/cute-pastel-layer-cake/preview.webp",
+        "fbx": "assets/cute-pastel-layer-cake/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 946796,
+        "model.fbx": 1507228
+      },
+      "review": null
+    },
+    {
       "id": "leather-scroll-case",
       "name": "Leather Scroll Case",
       "category": "containers",
@@ -129,6 +243,43 @@
       "bytes": {
         "model.glb": 1065452,
         "model.fbx": 1723532
+      },
+      "review": null
+    },
+    {
+      "id": "low-poly-stylized-stone-sundial",
+      "name": "Low-Poly Stylized Stone Sundial",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Eine geometrische Sonnenuhr aus grob behauenen Steinblöcken mit einer bronzenen Gnomon-Spitze und eingravierten Stundenmarkierungen. Kompakt, klar lesbar und perfekt für Low-Poly-Umgebungen.",
+      "tags": [
+        "nature",
+        "sundial",
+        "stone",
+        "time",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.157,
+        2.169,
+        1.1
+      ],
+      "created": "2026-12-18T16:31:26Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "bronze"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-stone-sundial/model.glb",
+        "preview": "assets/low-poly-stylized-stone-sundial/preview.webp",
+        "fbx": "assets/low-poly-stylized-stone-sundial/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1107100,
+        "model.fbx": 1841916
       },
       "review": null
     },
@@ -204,6 +355,44 @@
       "bytes": {
         "model.glb": 839632,
         "model.fbx": 2042060
+      },
+      "review": null
+    },
+    {
+      "id": "hand-painted-fantasy-potion-bandolier",
+      "name": "Hand-Painted Fantasy Potion Bandolier",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein lederner Bandolier mit vier Glasphiole, einem Stoffbeutel für Kräuter, einer Metallschnalle und einem Kristallphiole als Highlight. Handbemalte Texturen betonen Magie und Abnutzung.",
+      "tags": [
+        "accessory",
+        "bandolier",
+        "potions",
+        "fantasy",
+        "alchemy"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.271,
+        0.302,
+        0.28
+      ],
+      "created": "2026-12-18T16:22:10Z",
+      "method": "trellis",
+      "materials": [
+        "leather",
+        "glass",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-potion-bandolier/model.glb",
+        "preview": "assets/hand-painted-fantasy-potion-bandolier/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-potion-bandolier/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1146108,
+        "model.fbx": 1979068
       },
       "review": null
     },
@@ -318,6 +507,44 @@
       "bytes": {
         "model.glb": 1153292,
         "model.fbx": 2016748
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-hard-surface-hazmat-container",
+      "name": "Sci-Fi Hard Surface Hazmat Container",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "theme": null,
+      "description": "Ein versiegelter, zylindrischer Gefahrgutbehälter mit Verstärkungsringen, digitalen Anzeigen und Hebegurten für den Transport radioaktiver Materialien.",
+      "tags": [
+        "container",
+        "hazmat",
+        "storage",
+        "scifi",
+        "industrial"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.521,
+        0.522,
+        1.2
+      ],
+      "created": "2026-12-18T16:13:16Z",
+      "method": "trellis",
+      "materials": [
+        "container_body",
+        "hazard_trim",
+        "display_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-hazmat-container/model.glb",
+        "preview": "assets/sci-fi-hard-surface-hazmat-container/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-hazmat-container/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139988,
+        "model.fbx": 2002860
       },
       "review": null
     },
@@ -13195,61 +13422,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -13302,6 +13474,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

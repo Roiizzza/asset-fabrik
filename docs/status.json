@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T16:37:38Z",
-  "pending": 25,
+  "updated": "2026-12-18T16:41:43Z",
+  "pending": 19,
   "failed": 152,
-  "today": 28,
+  "today": 34,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 28,
-    "trixie": 28,
-    "vera": 56,
-    "ida": 25
+    "flo": 34,
+    "trixie": 34,
+    "vera": 62,
+    "ida": 19
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 5
     }
   ],
-  "total": 285,
+  "total": 291,
   "recent": [
+    {
+      "id": "hand-painted-fantasy-wayside-shrine",
+      "name": "Hand-Painted Fantasy Wayside Shrine",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:40:58Z"
+    },
+    {
+      "id": "retro-arcade-power-crate",
+      "name": "Retro Arcade Power Crate",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:37:19Z"
+    },
     {
       "id": "grindstone-wheel",
       "name": "Grindstone Wheel",
@@ -47,6 +61,13 @@
       "created": "2026-12-18T16:34:00Z"
     },
     {
+      "id": "cute-pastel-layer-cake",
+      "name": "Cute Pastel Layer Cake",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:33:54Z"
+    },
+    {
       "id": "leather-scroll-case",
       "name": "Leather Scroll Case",
       "score": null,
@@ -54,39 +75,18 @@
       "created": "2026-12-18T16:33:29Z"
     },
     {
+      "id": "low-poly-stylized-stone-sundial",
+      "name": "Low-Poly Stylized Stone Sundial",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:31:26Z"
+    },
+    {
       "id": "sci-fi-hard-surface-holo-table-projector",
       "name": "Sci-Fi Hard Surface Holo-Table Projector",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:25:18Z"
-    },
-    {
-      "id": "orbital-comms-array",
-      "name": "Orbital Comms Array",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:22:12Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-drone-dock",
-      "name": "Sci-Fi Hard Surface Drone Dock",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:15:18Z"
-    },
-    {
-      "id": "maglev-cargo-sled",
-      "name": "Maglev Cargo Sled",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:15:11Z"
-    },
-    {
-      "id": "deployable-hardlight-barrier",
-      "name": "Deployable Hardlight Barrier",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:13:26Z"
     }
   ]
 }

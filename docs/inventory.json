@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-18T16:37:38Z",
-  "count": 285,
+  "generated": "2026-12-18T16:41:43Z",
+  "count": 291,
   "usable": 27,
-  "triangles": 2495823,
+  "triangles": 2554128,
   "by_pack": {
     "Allrounder": {
-      "count": 162,
+      "count": 168,
       "categories": {
-        "characters-accessories": 21,
-        "food": 20,
-        "nature": 18,
+        "characters-accessories": 22,
+        "food": 21,
+        "nature": 19,
         "vehicles": 17,
         "weapons": 14,
         "furniture": 13,
-        "props": 12,
+        "props": 13,
         "containers": 11,
+        "architecture": 10,
         "decoration": 10,
         "tools": 10,
-        "architecture": 9,
-        "sci-fi": 7
+        "sci-fi": 8
       }
     },
     "Mittelalter-Fantasy": {
@@ -153,6 +153,40 @@
       "bytes": {
         "model.glb": 1109404,
         "model.fbx": 1655388
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-wayside-shrine",
+      "name": "Hand-Painted Fantasy Wayside Shrine",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        1.311,
+        0.975,
+        1.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:40:58Z",
+      "method": "trellis",
+      "tags": [
+        "shrine",
+        "fantasy",
+        "building",
+        "prop",
+        "religious"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-wayside-shrine/model.glb",
+        "preview": "assets/hand-painted-fantasy-wayside-shrine/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-wayside-shrine/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1133472,
+        "model.fbx": 1973500
       }
     },
     {
@@ -704,6 +738,40 @@
       "bytes": {
         "model.glb": 1106332,
         "model.fbx": 1854380
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-potion-bandolier",
+      "name": "Hand-Painted Fantasy Potion Bandolier",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.271,
+        0.302,
+        0.28
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:22:10Z",
+      "method": "trellis",
+      "tags": [
+        "accessory",
+        "bandolier",
+        "potions",
+        "fantasy",
+        "alchemy"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-potion-bandolier/model.glb",
+        "preview": "assets/hand-painted-fantasy-potion-bandolier/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-potion-bandolier/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1146108,
+        "model.fbx": 1979068
       }
     },
     {
@@ -2033,6 +2101,40 @@
       "bytes": {
         "model.glb": 745284,
         "model.fbx": 1485372
+      }
+    },
+    {
+      "id": "cute-pastel-layer-cake",
+      "name": "Cute Pastel Layer Cake",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 8764,
+      "dims": [
+        0.975,
+        0.975,
+        0.45
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:33:54Z",
+      "method": "trellis",
+      "tags": [
+        "cake",
+        "birthday",
+        "dessert",
+        "celebration",
+        "sweet"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-layer-cake/model.glb",
+        "preview": "assets/cute-pastel-layer-cake/preview.webp",
+        "fbx": "assets/cute-pastel-layer-cake/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 946796,
+        "model.fbx": 1507228
       }
     },
     {
@@ -3375,6 +3477,40 @@
       }
     },
     {
+      "id": "low-poly-stylized-stone-sundial",
+      "name": "Low-Poly Stylized Stone Sundial",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        2.157,
+        2.169,
+        1.1
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:31:26Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "sundial",
+        "stone",
+        "time",
+        "lowpoly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-stone-sundial/model.glb",
+        "preview": "assets/low-poly-stylized-stone-sundial/preview.webp",
+        "fbx": "assets/low-poly-stylized-stone-sundial/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1107100,
+        "model.fbx": 1841916
+      }
+    },
+    {
       "id": "medieval-stone-water-trough",
       "name": "Medieval Stone Water Trough",
       "theme": null,
@@ -3963,6 +4099,40 @@
       }
     },
     {
+      "id": "sci-fi-hard-surface-hazmat-container",
+      "name": "Sci-Fi Hard Surface Hazmat Container",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.521,
+        0.522,
+        1.2
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:13:16Z",
+      "method": "trellis",
+      "tags": [
+        "container",
+        "hazmat",
+        "storage",
+        "scifi",
+        "industrial"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-hazmat-container/model.glb",
+        "preview": "assets/sci-fi-hard-surface-hazmat-container/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-hazmat-container/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139988,
+        "model.fbx": 2002860
+      }
+    },
+    {
       "id": "cartoon-chunky-shield-generator",
       "name": "Cartoon Chunky Shield Generator",
       "theme": null,
@@ -4166,6 +4336,40 @@
       "bytes": {
         "model.glb": 1133288,
         "model.fbx": 1800044
+      }
+    },
+    {
+      "id": "retro-arcade-power-crate",
+      "name": "Retro Arcade Power Crate",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "tris": 9542,
+      "dims": [
+        0.228,
+        0.249,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:37:19Z",
+      "method": "trellis",
+      "tags": [
+        "powerup",
+        "energy",
+        "pickup",
+        "glowing",
+        "voxel"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-power-crate/model.glb",
+        "preview": "assets/retro-arcade-power-crate/preview.webp",
+        "fbx": "assets/retro-arcade-power-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1089564,
+        "model.fbx": 1796524
       }
     },
     {

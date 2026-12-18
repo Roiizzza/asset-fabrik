@@ -11,7 +11,6 @@
     "time",
     "lowpoly"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.7,
     0.7,
@@ -33,10 +32,33 @@
       "texture_prompt": "seamless tileable aged bronze metal texture, patina green oxidation spots, polished edges"
     }
   ],
-  "image_prompt": "concept art of a low-poly stylized stone sundial, square stepped base, cylindrical pedestal, flat circular dial plate with triangular prism gnomon, 12 small cube hour markers, bronze metal gnomon contrasting grey stone, isolated on neutral background, orthographic view",
-  "trellis_prompt": "low-poly stylized stone sundial bronze gnomon hour markers stepped base",
-  "build_notes": "A large cube forms the stepped base (three scaled cubes stacked). A cylinder serves as the pedestal. A thin cylinder is the dial plate. A triangular prism (wedge) is the gnomon, angled at 45 degrees. Twelve small cubes are placed radially on the dial plate as hour markers. A thin torus sits at the base of the pedestal as a decorative ring. A small cylinder acts as the center pivot pin.",
-  "created": "2026-12-17T21:59:41Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "created": "2026-12-18T16:31:26Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8126,
+  "dims": [
+    2.157,
+    2.169,
+    1.1
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1107100,
+    "model.fbx": 1841916
+  }
 }
