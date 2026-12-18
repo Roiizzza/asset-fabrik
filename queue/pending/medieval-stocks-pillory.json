@@ -1,0 +1,42 @@
+{
+  "id": "medieval-stocks-pillory",
+  "name": "Medieval Stocks Pillory",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein klassischer Pranger aus schwerem Eichenholz und Eisenbändern, klappbarer Oberteil, Schlossvorrichtung und stufenweiser Fußplatte. Historisch korrekt, aber low-poly.",
+  "tags": [
+    "stocks",
+    "pillory",
+    "punishment",
+    "medieval",
+    "wood",
+    "iron"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.6,
+    0.6,
+    1.3
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#8b5e3c",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood planks texture, visible grain, knots, medieval construction"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3a3a3a",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron bands texture, rivets, dark rusted metal"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval wooden stocks pillory, two horizontal beams with semi-circular holes for neck and wrists, iron hinges and lock, heavy timber construction, iron bands, step platform, isolated on neutral background",
+  "trellis_prompt": "medieval wooden stocks pillory iron hinges lock low poly",
+  "build_notes": "Two long cubes form the base sills. Two vertical cubes are the uprights. A top cube connects the uprights. The lower beam is a cube with three cylindrical holes subtracted (simulated by gap). The upper beam is two cubes hinged (represented by cylinders) to the uprights. A cube with a cylinder latch forms the lock. Iron bands are thin flattened tori around beams. A flat cube serves as the step.",
+  "created": "2026-12-18T12:38:44Z",
+  "attempts": 0
+}

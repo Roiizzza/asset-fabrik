@@ -1,0 +1,47 @@
+{
+  "id": "cute-pastel-layer-cake",
+  "name": "Cute Pastel Layer Cake",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein mehrstöckiger Geburtstagskuchen in zarten Pastellfarben mit dicker Glasur, bunten Streuseln und einer Kerze obenauf. Wirkt wie ein niedliches Spielzeug-Modell.",
+  "tags": [
+    "cake",
+    "birthday",
+    "dessert",
+    "celebration",
+    "sweet"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.35,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "sponge_cake",
+      "color": "#f5d6b8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft sponge cake texture, subtle porous surface, top-down view"
+    },
+    {
+      "name": "frosting",
+      "color": "#ffb3de",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth buttercream frosting texture, slight swirls, pastel pink"
+    },
+    {
+      "name": "sprinkles_candle",
+      "color": "#ffffff",
+      "roughness": 0.2,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a cute pastel layer cake, 3 tiers, thick frosting drips, colorful sprinkles, single candle on top, isolated on neutral grey background, soft studio lighting, high detail, game asset style",
+  "trellis_prompt": "cute pastel low poly layer cake with frosting and sprinkles",
+  "build_notes": "The base is a flat cylinder for the cake board. Three cylindrical tiers of decreasing diameter stack vertically. A torus ring sits on each tier top as thick frosting drips. Small cylinders scattered on top represent sprinkles. A tall thin cylinder with a small cone on top forms the candle. A flattened sphere crowns the candle as the flame.",
+  "created": "2026-12-18T12:38:44Z",
+  "attempts": 0
+}

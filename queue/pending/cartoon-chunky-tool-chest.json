@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-tool-chest",
+  "name": "Cartoon Chunky Tool Chest",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine rollbare Werkzeugkiste im Cartoon-Look: massiver Korpus, schwere Griffe, große Räder, drei Schubladenfronten und ein Deckel mit Schnappverschlüssen. Sehr robust wirkend.",
+  "tags": [
+    "toolbox",
+    "workshop",
+    "storage",
+    "cartoon",
+    "mobile"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.7,
+    0.35,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "sheet_metal",
+      "color": "#c0c0c0",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sheet metal texture, subtle rolling marks, rivet lines, industrial"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "name": "red_plastic",
+      "color": "#cc0000",
+      "roughness": 0.4,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a cartoon chunky rolling tool chest, large metal box shape, three drawer fronts, flip-top lid with two latches, big side handle, two large wheels on axle, red accents, thick outlines, isolated on neutral background",
+  "trellis_prompt": "cartoon chunky rolling tool chest metal drawers wheels handle",
+  "build_notes": "A large cube forms the lower chest body. A slightly smaller cube on top is the upper chest. A flattened cube on top of that is the lid. Two large cylinders on the bottom sides are wheels connected by a cylinder axle. A thick torus on the lid top is the main handle. Two small cubes on the lid front are latches. Three flat cubes on the lower chest front are drawer fronts. Two cylinders on the upper chest sides are side handles.",
+  "created": "2026-12-18T12:38:44Z",
+  "attempts": 0
+}

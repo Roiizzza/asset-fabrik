@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-hard-surface-pressure-bulkhead",
+  "name": "Sci-Fi Hard Surface Pressure Bulkhead",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein massiver Korridor-Schott-Rahmen mit hydraulischem Verschlussmechanismus. Schwere Panzerung, sichtbare Bolzen und rote Warnleuchten signalisieren druckdichte Abdichtung.",
+  "tags": [
+    "bulkhead",
+    "door-frame",
+    "corridor",
+    "hydraulic",
+    "heavy-industry"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    3.0,
+    0.6,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "armor_plating",
+      "color": "#2c2f36",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable heavy steel plate texture with welded seams, rivet rows, and subtle scratches, top-down"
+    },
+    {
+      "name": "hydraulic_metal",
+      "color": "#5a5f6b",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished hydraulic cylinder texture with fine longitudinal grooves, top-down"
+    },
+    {
+      "name": "warning_light",
+      "color": "#ff2200",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable emissive warning light lens texture, glowing red, with protective cage pattern, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface pressure bulkhead frame, heavy steel armor plates, hydraulic pistons, red warning lights, industrial clean style, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface pressure bulkhead door frame, heavy steel, hydraulic pist",
+  "build_notes": "Outer frame consists of four large hollow boxes forming a rectangle. Inner door slab is a thick box with recessed panel lines. Four hydraulic pistons are cylinders connecting frame to door slab. Eight locking bolts are cylinders with cone tips protruding from frame into door. Control panel is a box on the side frame. Two warning light housings are boxes with torus lenses on top corners. Cable trays are long thin boxes running along frame sides. Reinforcement ribs are triangular prisms welded inside frame corners.",
+  "created": "2026-12-18T12:40:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

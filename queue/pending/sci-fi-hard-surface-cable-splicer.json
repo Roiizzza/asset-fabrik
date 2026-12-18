@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hard-surface-cable-splicer",
+  "name": "Sci-Fi Hard Surface Cable Splicer",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein schweres Handgerät zum Verschweißen und Prüfen dicker Energiekabel. Ergonomischer Griff, offener Splicing-Kopf mit Keramik-Isolatoren und Diagnose-Display.",
+  "tags": [
+    "tool",
+    "splicer",
+    "cable",
+    "welder",
+    "diagnostic",
+    "handheld"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.25,
+    0.15,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "tool_steel",
+      "color": "#3d4148",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hardened tool steel texture with knurled grip pattern areas and fine machining marks, top-down"
+    },
+    {
+      "name": "ceramic_insulator",
+      "color": "#1a1d21",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable matte ceramic composite texture with subtle speckle and high heat resistance look, top-down"
+    },
+    {
+      "name": "ui_accent",
+      "color": "#00ffaa",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable holographic display glass texture with faint grid lines and glowing green accent edges, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface cable splicer tool, heavy handheld industrial design, ceramic insulator tips, green diagnostic display, knurled grip, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hard surface cable splicer tool, tool steel, ceramic tips, green displ",
+  "build_notes": "Main body is a box with rounded corners (beveled box). Grip is a cylinder attached at an angle to the rear bottom. Splicing head is a box at the front containing two cylinder electrodes with cone tips. Ceramic insulators are cylinders separating the electrodes. Cooling radiator is a box with thin box fins on top of main body. Battery magazine is a detachable box at the grip bottom. Trigger assembly is a curved box (prism) under the grip. Status display is a thin box on the side. Wire guide rollers are two small cylinders at the head entrance.",
+  "created": "2026-12-18T12:40:13Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
