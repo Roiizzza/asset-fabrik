@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T18:16:06Z",
-  "pending": 10,
+  "updated": "2026-12-18T18:17:19Z",
+  "pending": 9,
   "failed": 156,
-  "today": 50,
+  "today": 51,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 50,
-    "trixie": 50,
-    "vera": 78,
-    "ida": 10
+    "flo": 51,
+    "trixie": 51,
+    "vera": 79,
+    "ida": 9
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 82,
-      "pending": 1
+      "assets": 83,
+      "pending": 0
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 4
     }
   ],
-  "total": 307,
+  "total": 308,
   "recent": [
+    {
+      "id": "armillary-sphere-astrolabe",
+      "name": "Armillary Sphere Astrolabe",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:16:37Z"
+    },
     {
       "id": "ceremonial-dagger",
       "name": "Ceremonial Dagger",
@@ -80,13 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:56:06Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-utility-locker",
-      "name": "Sci-Fi Hard Surface Utility Locker",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:55:06Z"
     }
   ]
 }

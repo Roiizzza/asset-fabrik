@@ -1,7 +1,8 @@
 {
-  "generated": "2026-12-18T18:16:06Z",
-  "count": 307,
+  "generated": "2026-12-18T18:17:19Z",
+  "count": 308,
   "categories": {
+    "decoration": 27,
     "weapons": 27,
     "props": 27,
     "tools": 27,
@@ -9,7 +10,6 @@
     "architecture": 27,
     "sci-fi": 26,
     "furniture": 26,
-    "decoration": 26,
     "vehicles": 25,
     "characters-accessories": 24,
     "nature": 24,
@@ -20,6 +20,43 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "armillary-sphere-astrolabe",
+      "name": "Armillary Sphere Astrolabe",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein astronomisches Messinstrument aus ineinanderliegenden Messingringen auf einem gedrehten Holzsockel. Zeigt Himmelskoordinaten und dient als Schmuckstueck in Magiertuermen oder Gelehrtenstuben.",
+      "tags": [
+        "astrolabe",
+        "astronomy",
+        "brass",
+        "scholar",
+        "arcane"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.434,
+        0.434,
+        0.55
+      ],
+      "created": "2026-12-18T18:16:37Z",
+      "method": "trellis",
+      "materials": [
+        "polished_brass",
+        "dark_walnut"
+      ],
+      "files": {
+        "glb": "assets/armillary-sphere-astrolabe/model.glb",
+        "preview": "assets/armillary-sphere-astrolabe/preview.webp",
+        "fbx": "assets/armillary-sphere-astrolabe/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1131404,
+        "model.fbx": 1916268
+      },
+      "review": null
+    },
     {
       "id": "ceremonial-dagger",
       "name": "Ceremonial Dagger",

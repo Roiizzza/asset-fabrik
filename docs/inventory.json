@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T18:16:06Z",
-  "count": 307,
+  "generated": "2026-12-18T18:17:19Z",
+  "count": 308,
   "usable": 27,
-  "triangles": 2687277,
+  "triangles": 2697277,
   "by_pack": {
     "Allrounder": {
       "count": 177,
@@ -22,10 +22,10 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 82,
+      "count": 83,
       "categories": {
+        "decoration": 13,
         "furniture": 13,
-        "decoration": 12,
         "containers": 11,
         "props": 11,
         "tools": 11,
@@ -6852,6 +6852,40 @@
       "bytes": {
         "model.glb": 1169488,
         "model.fbx": 2149948
+      }
+    },
+    {
+      "id": "armillary-sphere-astrolabe",
+      "name": "Armillary Sphere Astrolabe",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.434,
+        0.434,
+        0.55
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:16:37Z",
+      "method": "trellis",
+      "tags": [
+        "astrolabe",
+        "astronomy",
+        "brass",
+        "scholar",
+        "arcane"
+      ],
+      "files": {
+        "glb": "assets/armillary-sphere-astrolabe/model.glb",
+        "preview": "assets/armillary-sphere-astrolabe/preview.webp",
+        "fbx": "assets/armillary-sphere-astrolabe/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1131404,
+        "model.fbx": 1916268
       }
     },
     {

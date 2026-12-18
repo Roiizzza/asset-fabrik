@@ -11,7 +11,6 @@
     "scholar",
     "arcane"
   ],
-  "poly_budget": 5500,
   "size_m": [
     0.4,
     0.4,
@@ -33,10 +32,33 @@
       "texture_prompt": "seamless tileable dark walnut wood texture, fine grain, deep brown, hand-painted style, top-down view"
     }
   ],
-  "image_prompt": "Medieval fantasy hand-painted armillary sphere astrolabe, concentric brass rings (meridian, equator, ecliptic) with central sphere, mounted on turned dark wood base with decorative knobs, intricate but geometric, isolated on neutral background",
-  "trellis_prompt": "stylized hand-painted brass armillary sphere on wooden base, medieval fantasy",
-  "build_notes": "The base is a stack of three cylinders: a wide flat foot, a tapered column, and a decorative capital. The central sphere is a low-poly icosphere. Three major rings (meridian, equator, horizon) are thick torus primitives rotated 90 degrees apart. Two smaller rings (ecliptic, hour) are thinner torus primitives tilted at angles. A thin cylinder forms the axial rod through the center. Small cones cap the rod ends.",
-  "created": "2026-12-18T17:49:12Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T18:16:37Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9025,
+  "dims": [
+    0.434,
+    0.434,
+    0.55
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1131404,
+    "model.fbx": 1916268
+  }
 }
