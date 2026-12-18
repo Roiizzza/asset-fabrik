@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T16:23:18Z",
-  "pending": 19,
+  "updated": "2026-12-18T16:26:16Z",
+  "pending": 13,
   "failed": 152,
-  "today": 22,
+  "today": 28,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 22,
-    "trixie": 22,
-    "vera": 50,
-    "ida": 19
+    "flo": 28,
+    "trixie": 28,
+    "vera": 56,
+    "ida": 13
   },
   "themes": [
     {
@@ -26,18 +26,32 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 39,
-      "pending": 8
+      "assets": 45,
+      "pending": 2
     }
   ],
-  "total": 279,
+  "total": 285,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-holo-table-projector",
+      "name": "Sci-Fi Hard Surface Holo-Table Projector",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:25:18Z"
+    },
     {
       "id": "grindstone-wheel",
       "name": "Grindstone Wheel",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:22:34Z"
+    },
+    {
+      "id": "orbital-comms-array",
+      "name": "Orbital Comms Array",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:22:12Z"
     },
     {
       "id": "leather-scroll-case",
@@ -54,39 +68,25 @@
       "created": "2026-12-18T16:18:55Z"
     },
     {
-      "id": "oak-bookshelf",
-      "name": "Oak Bookshelf",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-18T16:07:57Z"
-    },
-    {
-      "id": "cartoon-chunky-teleporter",
-      "name": "Cartoon Chunky Teleporter",
+      "id": "sci-fi-hard-surface-drone-dock",
+      "name": "Sci-Fi Hard Surface Drone Dock",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T16:03:13Z"
+      "created": "2026-12-18T16:15:18Z"
     },
     {
-      "id": "retro-arcade-cyber-arm",
-      "name": "Retro Arcade Cyber Arm",
+      "id": "maglev-cargo-sled",
+      "name": "Maglev Cargo Sled",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T16:02:17Z"
+      "created": "2026-12-18T16:15:11Z"
     },
     {
-      "id": "cartoon-chunky-tool-chest",
-      "name": "Cartoon Chunky Tool Chest",
+      "id": "deployable-hardlight-barrier",
+      "name": "Deployable Hardlight Barrier",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T16:01:26Z"
-    },
-    {
-      "id": "map-war-table",
-      "name": "Map War Table",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T15:58:39Z"
+      "created": "2026-12-18T16:13:26Z"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T16:23:18Z",
-  "count": 279,
+  "generated": "2026-12-18T16:26:16Z",
+  "count": 285,
   "categories": {
+    "decoration": 26,
+    "architecture": 26,
     "containers": 26,
     "props": 25,
-    "decoration": 25,
     "furniture": 25,
     "tools": 25,
-    "architecture": 24,
+    "vehicles": 24,
     "weapons": 24,
-    "vehicles": 23,
+    "sci-fi": 22,
     "characters-accessories": 21,
     "nature": 21,
-    "sci-fi": 20,
     "food": 20
   },
   "license": {
@@ -20,6 +20,44 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-holo-table-projector",
+      "name": "Sci-Fi Hard Surface Holo-Table Projector",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein kompakter, bodenstehender Hologramm-Projektor für taktische Displays. Zylindrischer Korpus, austauschbare Emitter-Ringe und blaue Akzentbeleuchtung für sterile Sci-Fi-Ästhetik.",
+      "tags": [
+        "hologram",
+        "projector",
+        "tactical",
+        "emitter",
+        "command-center"
+      ],
+      "tris": 9999,
+      "dims": [
+        4.566,
+        5.318,
+        1.4
+      ],
+      "created": "2026-12-18T16:25:18Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "emitter_glass",
+        "accent_trim"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-holo-table-projector/model.glb",
+        "preview": "assets/sci-fi-hard-surface-holo-table-projector/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-holo-table-projector/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1111140,
+        "model.fbx": 1807100
+      },
+      "review": null
+    },
     {
       "id": "grindstone-wheel",
       "name": "Grindstone Wheel",
@@ -54,6 +92,43 @@
       "bytes": {
         "model.glb": 1127104,
         "model.fbx": 1852668
+      },
+      "review": null
+    },
+    {
+      "id": "orbital-comms-array",
+      "name": "Orbital Comms Array",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine große, drehbare Kommunikationsantenne auf einem stabilen Turmgestell mit Solarpaneelen und Kühlrippen. Für Planetenbasen oder Orbitalstationen.",
+      "tags": [
+        "antenna",
+        "communications",
+        "base",
+        "hard-surface"
+      ],
+      "tris": 6741,
+      "dims": [
+        1.248,
+        8.599,
+        8.0
+      ],
+      "created": "2026-12-18T16:22:12Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "solar_glass"
+      ],
+      "files": {
+        "glb": "assets/orbital-comms-array/model.glb",
+        "preview": "assets/orbital-comms-array/preview.webp",
+        "fbx": "assets/orbital-comms-array/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 839632,
+        "model.fbx": 2042060
       },
       "review": null
     },
@@ -129,6 +204,120 @@
       "bytes": {
         "model.glb": 1101868,
         "model.fbx": 1733228
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-hard-surface-drone-dock",
+      "name": "Sci-Fi Hard Surface Drone Dock",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine kompakte Ladestation für Wartungsdrohnen mit Einführschienen, induktiven Kontaktpins und einem schützenden Dach aus angewinkelten Paneelen. Statusleuchten und eine Antenne signalisieren Betriebsbereitschaft.",
+      "tags": [
+        "drone",
+        "charging",
+        "station",
+        "hard-surface",
+        "tech"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.882,
+        1.057,
+        1.8
+      ],
+      "created": "2026-12-18T16:15:18Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "contact_pads"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-drone-dock/model.glb",
+        "preview": "assets/sci-fi-hard-surface-drone-dock/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-drone-dock/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1142852,
+        "model.fbx": 1955516
+      },
+      "review": null
+    },
+    {
+      "id": "maglev-cargo-sled",
+      "name": "Maglev Cargo Sled",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein schwebender Frachtenschlitten mit Magnetspulen, modularen Containerverriegelungen und Manövrierdüsen. Für Hangarboden und Mondoberfläche.",
+      "tags": [
+        "vehicle",
+        "hover",
+        "cargo",
+        "maglev",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.232,
+        2.342,
+        1.5
+      ],
+      "created": "2026-12-18T16:15:11Z",
+      "method": "trellis",
+      "materials": [
+        "frame_metal",
+        "coil_glow",
+        "lock_yellow"
+      ],
+      "files": {
+        "glb": "assets/maglev-cargo-sled/model.glb",
+        "preview": "assets/maglev-cargo-sled/preview.webp",
+        "fbx": "assets/maglev-cargo-sled/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136748,
+        "model.fbx": 2004076
+      },
+      "review": null
+    },
+    {
+      "id": "deployable-hardlight-barrier",
+      "name": "Deployable Hardlight Barrier",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein tragbarer Projektor, der ein festes Lichtschild erzeugt. Basis mit Akku, Emitter-Array und Klappbeinen. Für taktische Deckung im Einsatz.",
+      "tags": [
+        "deployable",
+        "shield",
+        "barrier",
+        "tactical",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.484,
+        1.654,
+        0.6
+      ],
+      "created": "2026-12-18T16:13:26Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "emitter_lens",
+        "battery_green"
+      ],
+      "files": {
+        "glb": "assets/deployable-hardlight-barrier/model.glb",
+        "preview": "assets/deployable-hardlight-barrier/preview.webp",
+        "fbx": "assets/deployable-hardlight-barrier/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1153292,
+        "model.fbx": 2016748
       },
       "review": null
     },
@@ -223,6 +412,44 @@
       "bytes": {
         "model.glb": 1151344,
         "model.fbx": 2003724
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-hard-surface-pressure-bulkhead",
+      "name": "Sci-Fi Hard Surface Pressure Bulkhead",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein massiver Korridor-Schott-Rahmen mit hydraulischem Verschlussmechanismus. Schwere Panzerung, sichtbare Bolzen und rote Warnleuchten signalisieren druckdichte Abdichtung.",
+      "tags": [
+        "bulkhead",
+        "door-frame",
+        "corridor",
+        "hydraulic",
+        "heavy-industry"
+      ],
+      "tris": 9999,
+      "dims": [
+        2.692,
+        2.094,
+        3.0
+      ],
+      "created": "2026-12-18T16:03:03Z",
+      "method": "trellis",
+      "materials": [
+        "armor_plating",
+        "hydraulic_metal",
+        "warning_light"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-pressure-bulkhead/model.glb",
+        "preview": "assets/sci-fi-hard-surface-pressure-bulkhead/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-pressure-bulkhead/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125980,
+        "model.fbx": 1852364
       },
       "review": null
     },
@@ -12968,61 +13195,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -13075,6 +13247,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

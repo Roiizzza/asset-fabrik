@@ -11,7 +11,6 @@
     "emitter",
     "command-center"
   ],
-  "poly_budget": 4000,
   "size_m": [
     0.6,
     0.6,
@@ -40,11 +39,33 @@
       "texture_prompt": "seamless tileable polished chrome trim texture with embedded LED strip indentation, top-down"
     }
   ],
-  "image_prompt": "Isometric concept art of a sci-fi hard surface holo-table projector unit, cylindrical body, glowing emitter ring, blue accent lights, clean sterile look, neutral background, 8k render",
-  "trellis_prompt": "sci-fi hard surface hologram projector unit, anodized metal, cyan emitter rin",
-  "build_notes": "Base unit is a large cylinder with a flattened bottom. Cooling vents are arrays of thin boxes recessed into the cylinder sides. Projector lens assembly is a shorter cylinder on top with a cone tip. Emitter ring is a large torus sitting flush on the lens cylinder. Control surface is a flat box on the front face. Power cell slot is a box-shaped cavity with a sliding box door. Cable conduit is a corrugated cylinder (torus stack) at the rear bottom. Antenna array consists of four thin boxes angled outward from the top rim.",
-  "created": "2026-12-18T12:40:13Z",
-  "attempts": 1,
+  "created": "2026-12-18T16:25:18Z",
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7173,
+  "dims": [
+    4.566,
+    5.318,
+    1.4
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1111140,
+    "model.fbx": 1807100
+  }
 }

@@ -11,7 +11,6 @@
     "hard-surface",
     "tech"
   ],
-  "poly_budget": 4500,
   "size_m": [
     1.2,
     1.2,
@@ -40,11 +39,33 @@
       "texture_prompt": "seamless tileable conductive gold plated connector texture, flat top-down"
     }
   ],
-  "image_prompt": "Isometric view of a sci-fi hard surface drone docking station, clean metal panels with beveled edges, cyan light strips, inductive charging pins, protective angled canopy, neutral grey background, unreal engine 5 render, sharp focus",
-  "trellis_prompt": "low poly sci-fi drone charging dock metal panels cyan lights",
-  "build_notes": "Base is a large flattened box with recessed panel lines. Four vertical guide rails are long thin boxes at corners. Charging pins are small cylinders on top of base. Canopy is a scaled box with a wedge cutout for entry. Status lights are thin horizontal boxes along rails. Antenna is a thin cylinder on canopy rear. Cable box is a small cube on side. Landing pads are flat cylinders on base corners.",
-  "created": "2026-12-17T22:02:41Z",
-  "attempts": 1,
+  "created": "2026-12-18T16:15:18Z",
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9897,
+  "dims": [
+    1.882,
+    1.057,
+    1.8
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1142852,
+    "model.fbx": 1955516
+  }
 }

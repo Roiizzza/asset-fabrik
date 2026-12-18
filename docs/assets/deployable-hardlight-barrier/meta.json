@@ -11,7 +11,6 @@
     "tactical",
     "hard-surface"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.5,
     0.4,
@@ -40,11 +39,33 @@
       "texture_prompt": "seamless tileable glowing green energy cell texture with circuit lines, top-down"
     }
   ],
-  "image_prompt": "Deployable Hardlight Barrier projector, sci-fi hard surface, portable unit with emitter array, folding legs, battery pack, dark metal with cyan and green accents, isolated on neutral grey background, orthographic view, high detail 3d render",
-  "trellis_prompt": "sci-fi hard surface deployable hardlight barrier projector with emitter array",
-  "build_notes": "Base is a flat box. Emitter array is a grid of thin cylinders on a front plate. Folding legs are four boxes hinged at corners. Battery pack is a box on rear with cylinder cells. Handle is a torus on top. Cooling slots are thin boxes on sides. Antenna is a thin cone on top rear.",
-  "created": "2026-12-18T05:05:03Z",
-  "attempts": 1,
+  "created": "2026-12-18T16:13:26Z",
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11079,
+  "dims": [
+    0.484,
+    1.654,
+    0.6
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1153292,
+    "model.fbx": 2016748
+  }
 }

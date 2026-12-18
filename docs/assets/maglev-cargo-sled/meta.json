@@ -11,7 +11,6 @@
     "maglev",
     "hard-surface"
   ],
-  "poly_budget": 5000,
   "size_m": [
     3.0,
     6.0,
@@ -40,11 +39,33 @@
       "texture_prompt": "seamless tileable industrial yellow black hazard stripe texture, top-down"
     }
   ],
-  "image_prompt": "Maglev Cargo Sled, sci-fi hard surface, low flat hover platform with magnetic coils, container locks, maneuvering thrusters, dark metal with orange and yellow accents, isolated on neutral grey background, orthographic view, high detail 3d render",
-  "trellis_prompt": "sci-fi hard surface maglev cargo sled with coils and container locks",
-  "build_notes": "Main hull is a long flat box with beveled edges. Four maglev coils are large toruses under each corner. Container locks are box clusters at corners and mid-sides. Thrusters are cones at rear. Control panel is a small box on top. Cooling vents are thin boxes on sides. Cable runs are cylinders along edges.",
-  "created": "2026-12-18T05:05:03Z",
-  "attempts": 1,
+  "created": "2026-12-18T16:15:11Z",
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10842,
+  "dims": [
+    1.232,
+    2.342,
+    1.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1136748,
+    "model.fbx": 2004076
+  }
 }

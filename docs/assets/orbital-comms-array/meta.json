@@ -10,7 +10,6 @@
     "base",
     "hard-surface"
   ],
-  "poly_budget": 6000,
   "size_m": [
     4.0,
     4.0,
@@ -39,11 +38,33 @@
       "texture_prompt": "seamless tileable dark blue photovoltaic cell texture with grid lines, top-down"
     }
   ],
-  "image_prompt": "Orbital Comms Array, sci-fi hard surface, large parabolic dish on lattice tower, solar panels, cool metal tones with cyan glow strips, isolated on neutral grey background, orthographic view, high detail 3d render",
-  "trellis_prompt": "sci-fi hard surface orbital comms array with dish tower and solar panels",
-  "build_notes": "Base is a large box. Tower uses four tapered boxes forming a pyramid trunk. Dish is a flattened cone approximated by a scaled sphere cut in half. Feed horn is a cylinder on a box arm. Solar panels are thin boxes rotated outward. Cooling fins are thin boxes arrayed on tower sides. Antenna details are small cylinders and cones.",
-  "created": "2026-12-18T05:05:03Z",
-  "attempts": 1,
+  "created": "2026-12-18T16:22:12Z",
   "theme": "scifi",
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 6741,
+  "verts": 6955,
+  "dims": [
+    1.248,
+    8.599,
+    8.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 839632,
+    "model.fbx": 2042060
+  }
 }

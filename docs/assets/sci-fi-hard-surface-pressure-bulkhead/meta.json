@@ -11,7 +11,6 @@
     "hydraulic",
     "heavy-industry"
   ],
-  "poly_budget": 6000,
   "size_m": [
     3.0,
     0.6,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable emissive warning light lens texture, glowing red, with protective cage pattern, top-down"
     }
   ],
-  "image_prompt": "Isometric concept art of a sci-fi hard surface pressure bulkhead frame, heavy steel armor plates, hydraulic pistons, red warning lights, industrial clean style, neutral background, 8k render",
-  "trellis_prompt": "sci-fi hard surface pressure bulkhead door frame, heavy steel, hydraulic pist",
-  "build_notes": "Outer frame consists of four large hollow boxes forming a rectangle. Inner door slab is a thick box with recessed panel lines. Four hydraulic pistons are cylinders connecting frame to door slab. Eight locking bolts are cylinders with cone tips protruding from frame into door. Control panel is a box on the side frame. Two warning light housings are boxes with torus lenses on top corners. Cable trays are long thin boxes running along frame sides. Reinforcement ribs are triangular prisms welded inside frame corners.",
-  "created": "2026-12-18T12:40:13Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T16:03:03Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9036,
+  "dims": [
+    2.692,
+    2.094,
+    3.0
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1125980,
+    "model.fbx": 1852364
+  }
 }

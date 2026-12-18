@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T16:23:18Z",
-  "count": 279,
+  "generated": "2026-12-18T16:26:16Z",
+  "count": 285,
   "usable": 27,
-  "triangles": 2443981,
+  "triangles": 2500720,
   "by_pack": {
     "Allrounder": {
       "count": 162,
@@ -36,14 +36,14 @@
       }
     },
     "Sci-Fi": {
-      "count": 39,
+      "count": 45,
       "categories": {
-        "sci-fi": 13,
-        "architecture": 5,
+        "sci-fi": 15,
+        "architecture": 7,
+        "vehicles": 6,
         "tools": 5,
-        "vehicles": 5,
         "containers": 4,
-        "decoration": 3,
+        "decoration": 4,
         "props": 3,
         "weapons": 1
       }
@@ -8316,6 +8316,39 @@
       }
     },
     {
+      "id": "orbital-comms-array",
+      "name": "Orbital Comms Array",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 6741,
+      "dims": [
+        1.248,
+        8.599,
+        8.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:22:12Z",
+      "method": "trellis",
+      "tags": [
+        "antenna",
+        "communications",
+        "base",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/orbital-comms-array/model.glb",
+        "preview": "assets/orbital-comms-array/preview.webp",
+        "fbx": "assets/orbital-comms-array/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 839632,
+        "model.fbx": 2042060
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-airlock-frame",
       "name": "Sci-Fi Hard Surface Airlock Frame",
       "theme": "scifi",
@@ -8451,6 +8484,40 @@
       "bytes": {
         "model.glb": 1144696,
         "model.fbx": 2017260
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-pressure-bulkhead",
+      "name": "Sci-Fi Hard Surface Pressure Bulkhead",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        2.692,
+        2.094,
+        3.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:03:03Z",
+      "method": "trellis",
+      "tags": [
+        "bulkhead",
+        "door-frame",
+        "corridor",
+        "hydraulic",
+        "heavy-industry"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-pressure-bulkhead/model.glb",
+        "preview": "assets/sci-fi-hard-surface-pressure-bulkhead/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-pressure-bulkhead/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125980,
+        "model.fbx": 1852364
       }
     },
     {
@@ -8661,6 +8728,40 @@
       }
     },
     {
+      "id": "sci-fi-hard-surface-holo-table-projector",
+      "name": "Sci-Fi Hard Surface Holo-Table Projector",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        4.566,
+        5.318,
+        1.4
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:25:18Z",
+      "method": "trellis",
+      "tags": [
+        "hologram",
+        "projector",
+        "tactical",
+        "emitter",
+        "command-center"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-holo-table-projector/model.glb",
+        "preview": "assets/sci-fi-hard-surface-holo-table-projector/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-holo-table-projector/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1111140,
+        "model.fbx": 1807100
+      }
+    },
+    {
       "id": "sci-fi-wall-tactical-display",
       "name": "Sci-Fi Wall Tactical Display",
       "theme": "scifi",
@@ -8831,6 +8932,40 @@
       "bytes": {
         "model.glb": 1093940,
         "model.fbx": 1619708
+      }
+    },
+    {
+      "id": "deployable-hardlight-barrier",
+      "name": "Deployable Hardlight Barrier",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.484,
+        1.654,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:13:26Z",
+      "method": "trellis",
+      "tags": [
+        "deployable",
+        "shield",
+        "barrier",
+        "tactical",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/deployable-hardlight-barrier/model.glb",
+        "preview": "assets/deployable-hardlight-barrier/preview.webp",
+        "fbx": "assets/deployable-hardlight-barrier/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1153292,
+        "model.fbx": 2016748
       }
     },
     {
@@ -9005,6 +9140,40 @@
       "bytes": {
         "model.glb": 1133840,
         "model.fbx": 1900652
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-drone-dock",
+      "name": "Sci-Fi Hard Surface Drone Dock",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.882,
+        1.057,
+        1.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:15:18Z",
+      "method": "trellis",
+      "tags": [
+        "drone",
+        "charging",
+        "station",
+        "hard-surface",
+        "tech"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-drone-dock/model.glb",
+        "preview": "assets/sci-fi-hard-surface-drone-dock/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-drone-dock/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1142852,
+        "model.fbx": 1955516
       }
     },
     {
@@ -9486,6 +9655,40 @@
       "bytes": {
         "model.glb": 1147264,
         "model.fbx": 2011260
+      }
+    },
+    {
+      "id": "maglev-cargo-sled",
+      "name": "Maglev Cargo Sled",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.232,
+        2.342,
+        1.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:15:11Z",
+      "method": "trellis",
+      "tags": [
+        "vehicle",
+        "hover",
+        "cargo",
+        "maglev",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/maglev-cargo-sled/model.glb",
+        "preview": "assets/maglev-cargo-sled/preview.webp",
+        "fbx": "assets/maglev-cargo-sled/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136748,
+        "model.fbx": 2004076
       }
     },
     {
