@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T19:55:01Z",
-  "pending": 29,
+  "updated": "2026-12-18T19:55:15Z",
+  "pending": 25,
   "failed": 156,
-  "today": 95,
+  "today": 99,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 95,
-    "trixie": 95,
-    "vera": 123,
-    "ida": 29
+    "flo": 99,
+    "trixie": 99,
+    "vera": 127,
+    "ida": 25
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 88,
-      "pending": 14
+      "assets": 92,
+      "pending": 10
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 7
     }
   ],
-  "total": 352,
+  "total": 356,
   "recent": [
+    {
+      "id": "war-council-table",
+      "name": "War Council Table",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:53:50Z"
+    },
     {
       "id": "low-poly-stylized-gyrocopter",
       "name": "Low-Poly Stylized Gyrocopter",
@@ -80,13 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:37:45Z"
-    },
-    {
-      "id": "cartoon-chunky-telecom-array",
-      "name": "Cartoon Chunky Telecom Array",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:35:17Z"
     }
   ]
 }

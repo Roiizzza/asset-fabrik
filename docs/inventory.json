@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T19:55:01Z",
-  "count": 352,
+  "generated": "2026-12-18T19:55:15Z",
+  "count": 356,
   "usable": 27,
-  "triangles": 3112859,
+  "triangles": 3152858,
   "by_pack": {
     "Allrounder": {
       "count": 201,
@@ -22,15 +22,15 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 88,
+      "count": 92,
       "categories": {
+        "furniture": 15,
         "decoration": 14,
-        "furniture": 14,
         "containers": 12,
+        "props": 12,
         "tools": 12,
-        "props": 11,
-        "weapons": 11,
-        "architecture": 10,
+        "weapons": 12,
+        "architecture": 11,
         "nature": 3,
         "vehicles": 1
       }
@@ -7277,6 +7277,41 @@
       }
     },
     {
+      "id": "stone-pillory",
+      "name": "Stone Pillory",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "architecture",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9999,
+      "dims": [
+        1.72,
+        0.415,
+        1.85
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:26:28Z",
+      "method": "trellis",
+      "tags": [
+        "pillory",
+        "stocks",
+        "justice",
+        "stone",
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/stone-pillory/model.glb",
+        "preview": "assets/stone-pillory/preview.webp",
+        "fbx": "assets/stone-pillory/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1113704,
+        "model.fbx": 1787836
+      }
+    },
+    {
       "id": "fantasy-spellbook-case",
       "name": "Fantasy Spellbook Case",
       "theme": "medieval",
@@ -8669,6 +8704,41 @@
       }
     },
     {
+      "id": "war-council-table",
+      "name": "War Council Table",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.836,
+        0.517,
+        0.85
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:53:50Z",
+      "method": "trellis",
+      "tags": [
+        "table",
+        "war",
+        "map",
+        "oak",
+        "iron",
+        "command"
+      ],
+      "files": {
+        "glb": "assets/war-council-table/model.glb",
+        "preview": "assets/war-council-table/preview.webp",
+        "fbx": "assets/war-council-table/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1119048,
+        "model.fbx": 1791420
+      }
+    },
+    {
       "id": "fantasy-prism-crystal-cluster",
       "name": "Fantasy Prism Crystal Cluster",
       "theme": "medieval",
@@ -8874,6 +8944,41 @@
       "bytes": {
         "model.glb": 1119180,
         "model.fbx": 1863980
+      }
+    },
+    {
+      "id": "grindstone-pedestal",
+      "name": "Grindstone Pedestal",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.881,
+        0.97,
+        1.1
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:29:40Z",
+      "method": "trellis",
+      "tags": [
+        "grindstone",
+        "sharpening",
+        "workshop",
+        "stone",
+        "wood",
+        "crank"
+      ],
+      "files": {
+        "glb": "assets/grindstone-pedestal/model.glb",
+        "preview": "assets/grindstone-pedestal/preview.webp",
+        "fbx": "assets/grindstone-pedestal/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1131356,
+        "model.fbx": 1947100
       }
     },
     {
@@ -9947,6 +10052,40 @@
       "bytes": {
         "model.glb": 292804,
         "model.fbx": 914076
+      }
+    },
+    {
+      "id": "siege-arbalest",
+      "name": "Siege Arbalest",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.088,
+        0.128,
+        0.18
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:28:52Z",
+      "method": "trellis",
+      "tags": [
+        "crossbow",
+        "siege",
+        "ranged",
+        "steel",
+        "wood"
+      ],
+      "files": {
+        "glb": "assets/siege-arbalest/model.glb",
+        "preview": "assets/siege-arbalest/preview.webp",
+        "fbx": "assets/siege-arbalest/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1132628,
+        "model.fbx": 1972460
       }
     },
     {

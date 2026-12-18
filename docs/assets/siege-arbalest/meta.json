@@ -11,7 +11,6 @@
     "steel",
     "wood"
   ],
-  "poly_budget": 5500,
   "size_m": [
     1.2,
     0.65,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable worn leather texture, cracked, oiled, dark brown, hand-painted style"
     }
   ],
-  "image_prompt": "concept art of a heavy medieval siege arbalest, hand-painted stylized, dark stained wood stock, dark forged steel prod and mechanism, leather grip wrap, crank windlass, isolated on neutral grey background, warm earth tones",
-  "trellis_prompt": "hand-painted heavy siege arbalest wood steel leather worn style",
-  "build_notes": "The stock is a long tapered box with a rounded cheek piece. The steel prod consists of two curved box segments forming a shallow C-shape. A stirrup at the front is a flattened torus. The trigger housing is a blocky box assembly under the stock. A cylindrical windlass with box handles sits at the rear. The bolt groove is a shallow box cut. Iron brackets are thin boxes binding prod to stock. A leather wrap is a flattened cylinder on the grip.",
-  "created": "2026-12-18T19:11:57Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T19:28:52Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8674,
+  "dims": [
+    0.088,
+    0.128,
+    0.18
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1132628,
+    "model.fbx": 1972460
+  }
 }

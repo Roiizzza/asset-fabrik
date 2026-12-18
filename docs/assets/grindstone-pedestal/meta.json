@@ -12,7 +12,6 @@
     "wood",
     "crank"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.85,
     0.55,
@@ -41,10 +40,33 @@
       "texture_prompt": "seamless tileable blackened iron texture, matte, forged, hand-painted style"
     }
   ],
-  "image_prompt": "concept art of a medieval grindstone pedestal, hand-painted stylized, wooden frame with mortise joints, large sandstone wheel, iron axle and crank handle, wooden treadle pedal, integrated water trough box, tool rest, isolated on neutral background",
-  "trellis_prompt": "hand-painted medieval grindstone pedestal wood sandstone iron crank treadle",
-  "build_notes": "Two vertical frame posts are boxes with angled foot boxes. A top beam box connects them. The wheel is a thick cylinder with a beveled torus edge. The axle is a cylinder through the frame. The crank is a bent cylinder with a spherical handle. The treadle is a plank box pivoting on a cylinder axle. The water trough is an open-top box. The tool rest is a horizontal box on a vertical support box.",
-  "created": "2026-12-18T19:11:57Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T19:29:40Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11123,
+  "dims": [
+    0.881,
+    0.97,
+    1.1
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1131356,
+    "model.fbx": 1947100
+  }
 }

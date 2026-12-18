@@ -12,7 +12,6 @@
     "iron",
     "command"
   ],
-  "poly_budget": 6500,
   "size_m": [
     2.0,
     1.2,
@@ -41,10 +40,33 @@
       "texture_prompt": "seamless tileable aged brass texture, tarnished, subtle scratches, hand-painted style"
     }
   ],
-  "image_prompt": "concept art of a massive medieval war council table, hand-painted stylized, thick oak top with carved map grid, heavy turned legs, iron corner brackets and stretchers, two dovetailed drawers with brass ring pulls, integrated candle holder brackets, isolated on neutral background",
-  "trellis_prompt": "stylized heavy oak war council table iron brackets map surface drawers",
-  "build_notes": "The tabletop is a thick box with a shallow inset box for the map area. Four legs are tapered cylinders with box bases and capitals. Four stretchers connect legs as horizontal boxes. Two drawer fronts are boxes with cylindrical ring pulls. Corner brackets are L-shaped thin boxes. Candle holders are boxes with cylindrical cups. Decorative carved edges are thin boxes along the top perimeter.",
-  "created": "2026-12-18T19:11:57Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T19:53:50Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9601,
+  "dims": [
+    0.836,
+    0.517,
+    0.85
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1119048,
+    "model.fbx": 1791420
+  }
 }
