@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-18T19:15:21Z",
+  "generated": "2026-12-18T19:21:18Z",
   "count": 339,
   "categories": {
     "containers": 31,
     "decoration": 30,
+    "furniture": 29,
     "props": 29,
     "sci-fi": 29,
     "tools": 29,
-    "furniture": 29,
     "architecture": 29,
     "vehicles": 28,
     "weapons": 28,
@@ -20,6 +20,81 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-corn-cob",
+      "name": "Low-Poly Stylized Corn Cob",
+      "category": "food",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Maiskolben mit klar definierten Kernreihen und nach unten gewellten Hüllblättern, optimiert für Low-Poly-Darstellung.",
+      "tags": [
+        "food",
+        "vegetable",
+        "harvest",
+        "stylized"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.273,
+        0.256,
+        0.25
+      ],
+      "created": "2026-12-18T19:20:03Z",
+      "method": "trellis",
+      "materials": [
+        "kernels",
+        "husk",
+        "stem"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-corn-cob/model.glb",
+        "preview": "assets/low-poly-stylized-corn-cob/preview.webp",
+        "fbx": "assets/low-poly-stylized-corn-cob/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1106516,
+        "model.fbx": 1709084
+      },
+      "review": null
+    },
+    {
+      "id": "low-poly-stylized-bookshelf",
+      "name": "Low-Poly Stylized Bookshelf",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stabiles, niedrig-polygones Bücherregal mit vier Fächern, seitlichen Rahmen, Rückwand, Sockel und Kranzleiste.",
+      "tags": [
+        "furniture",
+        "bookshelf",
+        "storage",
+        "low-poly",
+        "interior"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.526,
+        0.286,
+        1.85
+      ],
+      "created": "2026-12-18T19:20:02Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "back_panel",
+        "metal_brackets"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-bookshelf/model.glb",
+        "preview": "assets/low-poly-stylized-bookshelf/preview.webp",
+        "fbx": "assets/low-poly-stylized-bookshelf/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1119772,
+        "model.fbx": 1804204
+      },
+      "review": null
+    },
     {
       "id": "low-poly-stylized-fire-hydrant",
       "name": "Low-Poly Stylized Fire Hydrant",
@@ -245,44 +320,6 @@
       "review": null
     },
     {
-      "id": "low-poly-stylized-bookshelf",
-      "name": "Low-Poly Stylized Bookshelf",
-      "category": "furniture",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stabiles, niedrig-polygones Bücherregal mit vier Fächern, seitlichen Rahmen, Rückwand, Sockel und Kranzleiste.",
-      "tags": [
-        "furniture",
-        "bookshelf",
-        "storage",
-        "low-poly",
-        "interior"
-      ],
-      "tris": 9999,
-      "dims": [
-        1.851,
-        0.527,
-        1.85
-      ],
-      "created": "2026-12-18T19:03:49Z",
-      "method": "trellis",
-      "materials": [
-        "wood_frame",
-        "back_panel",
-        "metal_brackets"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-bookshelf/model.glb",
-        "preview": "assets/low-poly-stylized-bookshelf/preview.webp",
-        "fbx": "assets/low-poly-stylized-bookshelf/model.fbx"
-      },
-      "bytes": {
-        "model.glb": 1136000,
-        "model.fbx": 1898716
-      },
-      "review": null
-    },
-    {
       "id": "modular-supply-crate",
       "name": "Modular Supply Crate",
       "category": "containers",
@@ -317,43 +354,6 @@
       "bytes": {
         "model.glb": 1142156,
         "model.fbx": 1860908
-      },
-      "review": null
-    },
-    {
-      "id": "low-poly-stylized-corn-cob",
-      "name": "Low-Poly Stylized Corn Cob",
-      "category": "food",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Maiskolben mit klar definierten Kernreihen und nach unten gewellten Hüllblättern, optimiert für Low-Poly-Darstellung.",
-      "tags": [
-        "food",
-        "vegetable",
-        "harvest",
-        "stylized"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.271,
-        0.255,
-        0.25
-      ],
-      "created": "2026-12-18T19:01:52Z",
-      "method": "trellis",
-      "materials": [
-        "kernels",
-        "husk",
-        "stem"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-corn-cob/model.glb",
-        "preview": "assets/low-poly-stylized-corn-cob/preview.webp",
-        "fbx": "assets/low-poly-stylized-corn-cob/model.fbx"
-      },
-      "bytes": {
-        "model.glb": 1105176,
-        "model.fbx": 1739692
       },
       "review": null
     },

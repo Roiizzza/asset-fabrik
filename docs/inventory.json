@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T19:15:21Z",
+  "generated": "2026-12-18T19:21:18Z",
   "count": 339,
   "usable": 27,
-  "triangles": 2989278,
+  "triangles": 2989279,
   "by_pack": {
     "Allrounder": {
       "count": 192,
@@ -2521,15 +2521,15 @@
       "paket": "Allrounder",
       "category": "food",
       "style": "low-poly stylized",
-      "tris": 9999,
+      "tris": 10000,
       "dims": [
-        0.271,
-        0.255,
+        0.273,
+        0.256,
         0.25
       ],
       "score": null,
       "usable": false,
-      "created": "2026-12-18T19:01:52Z",
+      "created": "2026-12-18T19:20:03Z",
       "method": "trellis",
       "tags": [
         "food",
@@ -2543,8 +2543,8 @@
         "fbx": "assets/low-poly-stylized-corn-cob/model.fbx"
       },
       "bytes": {
-        "model.glb": 1105176,
-        "model.fbx": 1739692
+        "model.glb": 1106516,
+        "model.fbx": 1709084
       }
     },
     {
@@ -3105,13 +3105,13 @@
       "style": "low-poly stylized",
       "tris": 9999,
       "dims": [
-        1.851,
-        0.527,
+        1.526,
+        0.286,
         1.85
       ],
       "score": null,
       "usable": false,
-      "created": "2026-12-18T19:03:49Z",
+      "created": "2026-12-18T19:20:02Z",
       "method": "trellis",
       "tags": [
         "furniture",
@@ -3126,8 +3126,8 @@
         "fbx": "assets/low-poly-stylized-bookshelf/model.fbx"
       },
       "bytes": {
-        "model.glb": 1136000,
-        "model.fbx": 1898716
+        "model.glb": 1119772,
+        "model.fbx": 1804204
       }
     },
     {

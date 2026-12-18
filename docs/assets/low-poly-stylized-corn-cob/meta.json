@@ -37,14 +37,14 @@
       "metallic": 0
     }
   ],
-  "created": "2026-12-18T19:01:52Z",
+  "created": "2026-12-18T19:20:03Z",
   "theme": null,
   "method": "trellis",
-  "tris": 9999,
-  "verts": 8687,
+  "tris": 10000,
+  "verts": 7552,
   "dims": [
-    0.271,
-    0.255,
+    0.273,
+    0.256,
     0.25
   ],
   "poly_budget": 3500,
@@ -63,7 +63,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 1105176,
-    "model.fbx": 1739692
+    "model.glb": 1106516,
+    "model.fbx": 1709084
   }
 }
