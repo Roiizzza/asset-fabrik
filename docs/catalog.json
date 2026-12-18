@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18T14:24:08Z",
-  "count": 259,
+  "generated": "2026-12-18T15:34:11Z",
+  "count": 261,
   "categories": {
     "decoration": 24,
+    "architecture": 23,
     "tools": 23,
     "furniture": 23,
     "containers": 23,
     "weapons": 22,
-    "architecture": 22,
     "props": 22,
     "vehicles": 22,
-    "nature": 20,
+    "nature": 21,
     "characters-accessories": 20,
     "food": 19,
     "sci-fi": 19
@@ -20,6 +20,119 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "medieval-stocks-pillory",
+      "name": "Medieval Stocks Pillory",
+      "category": "architecture",
+      "style": "medieval",
+      "theme": null,
+      "description": "Ein klassischer Pranger aus schwerem Eichenholz und Eisenbändern, klappbarer Oberteil, Schlossvorrichtung und stufenweiser Fußplatte. Historisch korrekt, aber low-poly.",
+      "tags": [
+        "stocks",
+        "pillory",
+        "punishment",
+        "medieval",
+        "wood",
+        "iron"
+      ],
+      "tris": 7205,
+      "dims": [
+        0.557,
+        0.639,
+        1.3
+      ],
+      "created": "2026-12-18T15:22:58Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stocks-pillory/model.glb",
+        "preview": "assets/medieval-stocks-pillory/preview.webp",
+        "fbx": "assets/medieval-stocks-pillory/model.fbx",
+        "concept": "assets/medieval-stocks-pillory/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 842284,
+        "model.fbx": 1747084
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer mittelalterlicher Pranger aus Holz und Eisen, aber mit eckigem statt rundem Pfosten, nicht keilförmig verjüngtem Sockel und fehlenden Lederriemen mit Schnallen.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-bonsai-tree",
+      "name": "Cartoon Chunky Bonsai Tree",
+      "category": "nature",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein stilisierter Bonsai-Baum in einem dicken Keramiktopf mit geschichteten, runden Blätterkugeln und einem gedrehten Stamm.",
+      "tags": [
+        "bonsai",
+        "tree",
+        "plant",
+        "pot",
+        "decor"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.535,
+        0.318,
+        0.5
+      ],
+      "created": "2026-12-18T14:45:39Z",
+      "method": "trellis",
+      "materials": [
+        "ceramic_pot",
+        "trunk",
+        "foliage"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-bonsai-tree/model.glb",
+        "preview": "assets/cartoon-chunky-bonsai-tree/preview.webp",
+        "fbx": "assets/cartoon-chunky-bonsai-tree/model.fbx",
+        "concept": "assets/cartoon-chunky-bonsai-tree/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1158184,
+        "model.fbx": 2225628
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein generischer Bonsai-Baum mit rundem Topf und unregelmäßiger Krone, der die chunky, gedrehte Form und die vier Topf-Füße der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "retro-arcade-plasma-rifle",
       "name": "Retro Arcade Plasma Rifle",
@@ -12029,61 +12142,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -12136,6 +12194,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

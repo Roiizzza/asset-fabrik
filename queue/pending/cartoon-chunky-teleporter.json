@@ -41,5 +41,6 @@
   "trellis_prompt": "cartoon chunky teleporter pad glowing ring four pillars",
   "build_notes": "A thick cube forms the main platform base. Four large cubes at the corners act as pylons, each topped with a cylinder light. A thick torus sits centered on the platform as the emitter ring. A tall cylinder rises from the platform center as the control core. A flat cube on one pylon side serves as a control panel with smaller cube buttons. Thin cylinders connect pylons to base as structural braces.",
   "created": "2026-12-18T12:38:44Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

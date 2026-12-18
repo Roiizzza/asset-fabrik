@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T14:24:08Z",
-  "pending": 40,
-  "failed": 151,
-  "today": 2,
+  "updated": "2026-12-18T15:34:11Z",
+  "pending": 37,
+  "failed": 152,
+  "today": 4,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 2,
-    "trixie": 2,
-    "vera": 7,
-    "ida": 40
+    "flo": 4,
+    "trixie": 4,
+    "vera": 15,
+    "ida": 37
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 10
     }
   ],
-  "total": 259,
+  "total": 261,
   "recent": [
+    {
+      "id": "medieval-stocks-pillory",
+      "name": "Medieval Stocks Pillory",
+      "score": 6,
+      "method": "trellis",
+      "created": "2026-12-18T15:22:58Z"
+    },
+    {
+      "id": "cartoon-chunky-bonsai-tree",
+      "name": "Cartoon Chunky Bonsai Tree",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-18T14:45:39Z"
+    },
     {
       "id": "retro-arcade-plasma-rifle",
       "name": "Retro Arcade Plasma Rifle",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T14:56:04Z"
-    },
-    {
-      "id": "low-poly-stylized-watermelon-slice",
-      "name": "Low-Poly Stylized Watermelon Slice",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T14:25:08Z"
-    },
-    {
-      "id": "medieval-longsword",
-      "name": "Medieval Longsword",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T14:16:57Z"
     }
   ]
 }

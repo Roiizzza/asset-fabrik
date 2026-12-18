@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy wooden apple barrel with iron hoops and red apples",
   "build_notes": "The barrel body is a cylinder segmented into vertical plank boxes. Two torus shapes form the top and bottom iron hoops, two more for middle hoops. The lid is a flat cylinder with a smaller cylinder handle. Apples are spheres clustered inside and spilling out. A rectangular box serves as a wooden stand base. Total distinct parts: barrel staves (8 boxes), 4 hoops (torus), lid base (cylinder), lid handle (cylinder), apples (6 spheres), stand (4 boxes).",
   "created": "2026-12-18T05:03:44Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky rolling tool chest metal drawers wheels handle",
   "build_notes": "A large cube forms the lower chest body. A slightly smaller cube on top is the upper chest. A flattened cube on top of that is the lid. Two large cylinders on the bottom sides are wheels connected by a cylinder axle. A thick torus on the lid top is the main handle. Two small cubes on the lid front are latches. Three flat cubes on the lower chest front are drawer fronts. Two cylinders on the upper chest sides are side handles.",
   "created": "2026-12-18T12:38:44Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

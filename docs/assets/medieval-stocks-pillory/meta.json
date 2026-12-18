@@ -1,0 +1,145 @@
+{
+  "id": "medieval-stocks-pillory",
+  "name": "Medieval Stocks Pillory",
+  "category": "architecture",
+  "style": "medieval",
+  "description": "Ein klassischer Pranger aus schwerem Eichenholz und Eisenbändern, klappbarer Oberteil, Schlossvorrichtung und stufenweiser Fußplatte. Historisch korrekt, aber low-poly.",
+  "tags": [
+    "stocks",
+    "pillory",
+    "punishment",
+    "medieval",
+    "wood",
+    "iron"
+  ],
+  "size_m": [
+    1.6,
+    0.6,
+    1.3
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#6b6056",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable oak wood planks texture, visible grain, knots, medieval construction"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3f3f3f",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable wrought iron bands texture, rivets, dark rusted metal"
+    }
+  ],
+  "created": "2026-12-18T15:22:58Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7205,
+  "verts": 5446,
+  "dims": [
+    0.557,
+    0.639,
+    1.3
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grob erkennbarer mittelalterlicher Pranger aus Holz und Eisen, aber mit eckigem statt rundem Pfosten, nicht keilförmig verjüngtem Sockel und fehlenden Lederriemen mit Schnallen.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 6,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein viereckiger Holzrahmen mit vier Eckpfosten statt eines T-förmigen mittelalterlichen Prangers mit zentralem Pfosten und Fußöffnungen.",
+      "geometry_problems": [
+        "Querbalken: Ersetze den aktuellen offenen Bogen-Rahmen durch einen massiven horizontalen Holzblock (ca. 1.0 m breit, 0.25 m hoch, 0.2 m tief) und füge zwei ovale Fußöffnungen ein.",
+        "Pfosten: Entferne die vier Eckpfosten und setze einen zentralen vertikalen Holzpfosten (Durchmesser ca. 0.25 m) unter den Querbalken auf den Sockel.",
+        "Sockel: Verjünge die Vorderkante des Sockels keilförmig nach rechts um ca. 0.15 m und runde die Ecken leicht ab.",
+        "Eisenbänder: Füge schmale dunkle Eisenbänder um den Querbalken (beidseitig am Pfosten), zwei um den Pfosten und mehrere am Sockel (Ecken/Mitte) mit Nieten hinzu."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grob erkennbarer mittelalterlicher Pranger aus Holz und Eisen, aber mit eckigem statt rundem Pfosten, nicht keilförmig verjüngtem Sockel und fehlenden Lederriemen mit Schnallen.",
+      "geometry_problems": [
+        "Pfosten: Von eckigem Quader zu zylindrischem Holz-Zylinder ändern, Durchmesser ca. 0.25 m, vertikal unter Querbalken zentriert auf Sockel stehend.",
+        "Sockel: Vorderkante nach rechts keilförmig verjüngen wie in der Referenz, Verjüngung ca. 0.15 m, statt aktueller gerader Kante."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 6,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein hölzerner vierbeiniger Rahmen mit Querstreben statt eines T-förmigen Prangers mit zentralem Pfosten und breitem Sockel.",
+      "geometry_problems": [
+        "Pfosten: Ersetze die vier Eckenpfosten durch einen einzelnen zentralen vertikalen Pfosten unter dem Querbalken, der mittig auf dem Sockel steht.",
+        "Sockel: Ersetze den unteren Querbalken durch eine breite rechteckige Holzplatte mit abgeschrägter Vorderkante (ca. 1,6 m breit, 0,6 m tief, 0,15 m hoch).",
+        "Querbalken: Schneide zwei ovale Fußöffnungen nebeneinander in den Querbalken ein (je ca. 0,25 m breit, 0,15 m hoch).",
+        "Querbalken: Füge eine runde Metallplatte zwischen den beiden Fußöffnungen auf dem Querbalken hinzu (ca. 0,12 m Durchmesser)."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 3,
+        "proportionen": 3,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 842284,
+    "model.fbx": 1747084
+  }
+}

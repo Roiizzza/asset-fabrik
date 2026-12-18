@@ -44,6 +44,6 @@
   "trellis_prompt": "cute pastel pocket compass brass case glass cover red needle bail",
   "build_notes": "Main case is a flat cylinder. Front bezel is a thin torus. Back cover is a flat cylinder. Glass lens is a thin cylinder. Needle is a thin flattened cone (red) + cone (white) joined at center on a tiny cylinder pivot. Bail (loop) is a torus segment on top. Directional markers are 4 thin boxes on face. Rim detailing is 8 small cylinders (rivets). Total parts: case, bezel, back, glass, needle red, needle white, pivot, bail, 4 markers, 8 rivets = 19 parts.",
   "created": "2026-12-18T05:03:44Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
+  "attempts": 3,
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

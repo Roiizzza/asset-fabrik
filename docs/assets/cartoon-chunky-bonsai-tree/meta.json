@@ -1,0 +1,191 @@
+{
+  "id": "cartoon-chunky-bonsai-tree",
+  "name": "Cartoon Chunky Bonsai Tree",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein stilisierter Bonsai-Baum in einem dicken Keramiktopf mit geschichteten, runden Blätterkugeln und einem gedrehten Stamm.",
+  "tags": [
+    "bonsai",
+    "tree",
+    "plant",
+    "pot",
+    "decor"
+  ],
+  "size_m": [
+    0.35,
+    0.35,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "ceramic_pot",
+      "color": "#B07A4C",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed ceramic texture, subtle speckles, warm terracotta tone"
+    },
+    {
+      "name": "trunk",
+      "color": "#6B4423",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized bark texture, thick chunky lines, dark brown"
+    },
+    {
+      "name": "foliage",
+      "color": "#7CB342",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon leaf cluster texture, flat shaded green, simple shapes"
+    }
+  ],
+  "created": "2026-12-18T14:45:39Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 14355,
+  "dims": [
+    0.535,
+    0.318,
+    0.5
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein generischer Bonsai-Baum mit rundem Topf und unregelmäßiger Krone, der die chunky, gedrehte Form und die vier Topf-Füße der Referenz vermissen lässt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 5,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein zu flacher Bonsai mit dünnem, kaum gedrehtem Stamm und fehlenden Topf-Füßen, der die runde, top-lastige Silhouette der Referenz nicht erreicht.",
+      "geometry_problems": [
+        "trunk: Durchmesser um ca. 0.05 m erhöhen und gedrehte Säulenform statt gerader Form herstellen.",
+        "foliage: In vier runde wolkenartige Cluster umformen (ein großes zentrales, drei kleinere seitliche) mit beuliger Kugeloberfläche und größerem Gesamtvolumen für top-lastige Silhouette.",
+        "ceramic_pot: Vier kleine Füße an der Basis hinzufügen und Topfhöhe leicht erhöhen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stilisierter Bonsai mit gedrehtem Stamm und grünem Laub, aber der Topf fehlt die vier Füße, der Stamm ist zu dünn und die Krone ist nicht rund und chunky wie in der Referenz.",
+      "geometry_problems": [
+        "ceramic_pot: Füge vier kleine Füße an der Unterseite hinzu und forme den Topf als leicht nach unten verjüngten Block mit abgerundeten Kanten (Höhe ca. 0.12 m).",
+        "trunk: Mache den Stamm deutlich dicker und chunkier als gedrehte Säule (Durchmesser ca. 0.08–0.1 m), damit er zur kompakten Silhouette passt.",
+        "foliage: Forme das Laub zu vier runden, wolkenartigen Clustern (ein großes zentrales oben, drei kleinere seitlich) mit Oberfläche aus vielen kleinen Kugeln statt einzelner flacher Blätter."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein grauer, schneebedeckter Bonsai in einem flachen runden Topf statt eines grünen, chunky Baums in einem rechteckigen Keramiktopf.",
+      "geometry_problems": [
+        "ceramic_pot: Ersetze den runden, flachen Topf durch einen rechteckigen Block mit abgerundeten Kanten, leichter nach unten verjüngter Form und vier kleinen Füßen an der Basis (ca. 0.35 m breit, 0.2 m hoch).",
+        "foliage: Ersetze die glatten, schneeartigen Laubformen durch vier runde, wolkenartige Cluster aus vielen kleinen, zusammengeballten Kugeln (ein großes zentrales oben, drei kleinere seitlich).",
+        "trunk: Modelliere den Stamm als dicke, gedrehte Säule mit Verzweigungen statt als dünnen, geraden Stamm, damit er chunky und im Topf verankert wirkt."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein grob ähnlicher Bonsai-Baum, aber der Stamm ist zu dünn und gerade, die Krone nicht rund/chunky und der Topf hat eine falsche, mehrstufige Form.",
+      "geometry_problems": [
+        "trunk: Stamm ist zu dünn und gerade statt dick und gedreht; Durchmesser an der Basis von ca. 0.04 m auf ca. 0.12 m erhöhen und spiralförmig drehen, Höhe ca. 0.25 m beibehalten.",
+        "foliage: Krone ist unregelmäßig und zu hoch statt vier runder wolkenartiger Cluster; in ein großes zentrales Cluster (ca. 0.15 m Durchmesser) und drei kleinere seitliche Cluster (je ca. 0.1 m Durchmesser) umgestalten, Gesamthöhe der Krone auf ca. 0.25 m reduzieren.",
+        "ceramic_pot: Topf ist zu hoch und mehrstufig statt breiter abgerundeter Block mit vier Füßen; Gesamthöhe von ca. 0.18 m auf ca. 0.12 m reduzieren, Breite auf ca. 0.28 m erhöhen, vier kleine Füße an der Basis modellieren."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein generischer Bonsai-Baum mit rundem Topf und unregelmäßiger Krone, der die chunky, gedrehte Form und die vier Topf-Füße der Referenz vermissen lässt.",
+      "geometry_problems": [
+        "ceramic_pot: Form von rund zu rechteckigem Block mit abgerundeten Kanten ändern, leicht nach unten verjüngen auf ca. 0.35 x 0.35 x 0.2 m, und vier kleine Füße an der Basis hinzufügen (je ca. 0.03 m hoch).",
+        "trunk: Stamm in eine dicke, gedrehte Säule umformen, die sich in Äste verzweigt, Basisdurchmesser ca. 0.15 m.",
+        "foliage: Krone in vier runde, wolkenartige Cluster umbauen (ein großes zentrales oben, drei kleinere seitlich), Oberfläche aus kleinen zusammengeballten Kugeln."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1158184,
+    "model.fbx": 2225628
+  }
+}
