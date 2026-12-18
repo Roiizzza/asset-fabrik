@@ -44,6 +44,7 @@
   "trellis_prompt": "low poly sci-fi drone charging dock metal panels cyan lights",
   "build_notes": "Base is a large flattened box with recessed panel lines. Four vertical guide rails are long thin boxes at corners. Charging pins are small cylinders on top of base. Canopy is a scaled box with a wedge cutout for entry. Status lights are thin horizontal boxes along rails. Antenna is a thin cylinder on canopy rear. Cable box is a small cube on side. Landing pads are flat cylinders on base corners.",
   "created": "2026-12-17T22:02:41Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

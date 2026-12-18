@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface zero-g rivet gun boxy magazine barrel orange accents",
   "build_notes": "The main receiver is a large box with beveled edges. A forward cylinder forms the barrel assembly. A detachable box magazine inserts into the bottom well. The pistol grip is an angled box with rounded cylinder edges. A trigger guard is a thin torus. The gas reservoir is a cylinder at the rear with a conical valve. Exhaust ports are arrays of small cylinders on the barrel shroud. A carrying handle box sits atop the receiver.",
   "created": "2026-12-17T08:44:14Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: TRELLIS fehlerhaft: Inhaltsfilter blockiert den Prompt: FILTER: 200, aber kein Modell erkannt: {\"artifacts\": [{\"base64\": \"\", \"finishReason\": \"CONTENT_FILTERED\", \"seed\": 1838577623}]}"
 }

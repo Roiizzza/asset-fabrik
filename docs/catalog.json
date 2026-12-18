@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T15:34:11Z",
-  "count": 261,
+  "generated": "2026-12-18T15:53:06Z",
+  "count": 263,
   "categories": {
+    "tools": 24,
+    "containers": 24,
     "decoration": 24,
     "architecture": 23,
-    "tools": 23,
     "furniture": 23,
-    "containers": 23,
     "weapons": 22,
     "props": 22,
     "vehicles": 22,
@@ -20,6 +20,46 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-cable-splicer",
+      "name": "Sci-Fi Hard Surface Cable Splicer",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein schweres Handgerät zum Verschweißen und Prüfen dicker Energiekabel. Ergonomischer Griff, offener Splicing-Kopf mit Keramik-Isolatoren und Diagnose-Display.",
+      "tags": [
+        "tool",
+        "splicer",
+        "cable",
+        "welder",
+        "diagnostic",
+        "handheld"
+      ],
+      "tris": 6868,
+      "dims": [
+        0.746,
+        0.125,
+        0.45
+      ],
+      "created": "2026-12-18T15:52:33Z",
+      "method": "trellis",
+      "materials": [
+        "tool_steel",
+        "ceramic_insulator",
+        "ui_accent"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cable-splicer/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cable-splicer/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-cable-splicer/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cable-splicer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 809148,
+        "model.fbx": 1826716
+      },
+      "review": null
+    },
     {
       "id": "medieval-stocks-pillory",
       "name": "Medieval Stocks Pillory",
@@ -74,6 +114,62 @@
           "details": 5
         },
         "draft": false
+      }
+    },
+    {
+      "id": "modular-data-vault",
+      "name": "Modular Data Vault",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein stapelbarer, schwerer Datenspeicherbehälter mit Kühlschlitzen, biometrischem Schloss und Statusanzeigen. Für sensible Schiffsdaten oder Koloniearchive.",
+      "tags": [
+        "container",
+        "storage",
+        "data",
+        "secure",
+        "hard-surface"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.077,
+        1.069,
+        1.2
+      ],
+      "created": "2026-12-18T15:21:30Z",
+      "method": "trellis",
+      "materials": [
+        "case_metal",
+        "vent_blue",
+        "lock_silver"
+      ],
+      "files": {
+        "glb": "assets/modular-data-vault/model.glb",
+        "preview": "assets/modular-data-vault/preview.webp",
+        "fbx": "assets/modular-data-vault/model.fbx",
+        "concept": "assets/modular-data-vault/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134088,
+        "model.fbx": 1862668
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkler sci-fi-Container mit Display und blauen Akzenten, der grob an den Modular Data Vault erinnert, aber das seitliche Lüftungsgitter, die mittige Oberöffnung und das runde Schloss vermissen lä",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

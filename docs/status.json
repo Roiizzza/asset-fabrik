@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T15:34:11Z",
-  "pending": 37,
+  "updated": "2026-12-18T15:53:06Z",
+  "pending": 35,
   "failed": 152,
-  "today": 4,
+  "today": 6,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 4,
-    "trixie": 4,
-    "vera": 15,
-    "ida": 37
+    "flo": 6,
+    "trixie": 6,
+    "vera": 19,
+    "ida": 35
   },
   "themes": [
     {
@@ -26,18 +26,32 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 37,
-      "pending": 10
+      "assets": 39,
+      "pending": 8
     }
   ],
-  "total": 261,
+  "total": 263,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-cable-splicer",
+      "name": "Sci-Fi Hard Surface Cable Splicer",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T15:52:33Z"
+    },
     {
       "id": "medieval-stocks-pillory",
       "name": "Medieval Stocks Pillory",
       "score": 6,
       "method": "trellis",
       "created": "2026-12-18T15:22:58Z"
+    },
+    {
+      "id": "modular-data-vault",
+      "name": "Modular Data Vault",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-18T15:21:30Z"
     },
     {
       "id": "cartoon-chunky-bonsai-tree",
@@ -73,20 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T15:32:34Z"
-    },
-    {
-      "id": "fantasy-halberd",
-      "name": "Fantasy Halberd",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T15:02:07Z"
-    },
-    {
-      "id": "multi-frequency-scanner",
-      "name": "Multi-Frequency Scanner",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T14:56:04Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T15:34:11Z",
-  "count": 261,
+  "generated": "2026-12-18T15:53:06Z",
+  "count": 263,
   "usable": 27,
-  "triangles": 2281690,
+  "triangles": 2298557,
   "by_pack": {
     "Allrounder": {
       "count": 156,
@@ -36,13 +36,13 @@
       }
     },
     "Sci-Fi": {
-      "count": 37,
+      "count": 39,
       "categories": {
         "sci-fi": 13,
         "architecture": 5,
+        "tools": 5,
         "vehicles": 5,
-        "tools": 4,
-        "containers": 3,
+        "containers": 4,
         "decoration": 3,
         "props": 3,
         "weapons": 1
@@ -7977,6 +7977,41 @@
       }
     },
     {
+      "id": "modular-data-vault",
+      "name": "Modular Data Vault",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        1.077,
+        1.069,
+        1.2
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-18T15:21:30Z",
+      "method": "trellis",
+      "tags": [
+        "container",
+        "storage",
+        "data",
+        "secure",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/modular-data-vault/model.glb",
+        "preview": "assets/modular-data-vault/preview.webp",
+        "fbx": "assets/modular-data-vault/model.fbx",
+        "concept": "assets/modular-data-vault/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1134088,
+        "model.fbx": 1862668
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-modular-crate",
       "name": "Sci-Fi Hard Surface Modular Crate",
       "theme": "scifi",
@@ -8802,6 +8837,42 @@
       "bytes": {
         "model.glb": 1012468,
         "model.fbx": 1770428
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-cable-splicer",
+      "name": "Sci-Fi Hard Surface Cable Splicer",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 6868,
+      "dims": [
+        0.746,
+        0.125,
+        0.45
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T15:52:33Z",
+      "method": "trellis",
+      "tags": [
+        "tool",
+        "splicer",
+        "cable",
+        "welder",
+        "diagnostic",
+        "handheld"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cable-splicer/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cable-splicer/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-cable-splicer/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cable-splicer/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 809148,
+        "model.fbx": 1826716
       }
     },
     {

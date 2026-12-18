@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface hologram projector unit, anodized metal, cyan emitter rin",
   "build_notes": "Base unit is a large cylinder with a flattened bottom. Cooling vents are arrays of thin boxes recessed into the cylinder sides. Projector lens assembly is a shorter cylinder on top with a cone tip. Emitter ring is a large torus sitting flush on the lens cylinder. Control surface is a flat box on the front face. Power cell slot is a box-shaped cavity with a sliding box door. Cable conduit is a corrugated cylinder (torus stack) at the rear bottom. Antenna array consists of four thin boxes angled outward from the top rim.",
   "created": "2026-12-18T12:40:13Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

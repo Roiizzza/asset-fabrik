@@ -1,0 +1,153 @@
+{
+  "id": "modular-data-vault",
+  "name": "Modular Data Vault",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein stapelbarer, schwerer Datenspeicherbehälter mit Kühlschlitzen, biometrischem Schloss und Statusanzeigen. Für sensible Schiffsdaten oder Koloniearchive.",
+  "tags": [
+    "container",
+    "storage",
+    "data",
+    "secure",
+    "hard-surface"
+  ],
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "case_metal",
+      "color": "#2a2a2a",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark charcoal metal panel texture with fine hexagonal pattern and bolts, top-down"
+    },
+    {
+      "name": "vent_blue",
+      "color": "#00aaff",
+      "roughness": 0.15,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing blue vent grill texture for sci-fi cooling, top-down"
+    },
+    {
+      "name": "lock_silver",
+      "color": "#a0a0a0",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed aluminum texture with subtle scratches, top-down"
+    }
+  ],
+  "created": "2026-12-18T15:21:30Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10302,
+  "dims": [
+    1.077,
+    1.069,
+    1.2
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein dunkler sci-fi-Container mit Display und blauen Akzenten, der grob an den Modular Data Vault erinnert, aber das seitliche Lüftungsgitter, die mittige Oberöffnung und das runde Schloss vermissen lä",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler, würfelförmiger Sci-Fi-Behälter mit verstärkten Ecken und blauen Akzenten, dem jedoch die charakteristischen Lüftungsgitter, das Schloss, das Display und die Standfüße der Referenz fehlen.",
+      "geometry_problems": [
+        "Frontseite: Runder Schlossmechanismus mit Leuchtring fehlt; unter dem oberen Bereich einen runden silbernen Schlossmechanismus (Durchmesser ca. 0.15 m) mit blauem Leuchtring zentriert einfügen.",
+        "Linke Seite: Große vertikale Lüftungsgitter fehlen; ein großes vertikales Lüftungsgitter (ca. 0.3 m breit, 0.8 m hoch) und ein kleineres rechts davon hinzufügen.",
+        "Oberseite: Mittige kreisrunde Öffnung fehlt; eine kreisrunde Öffnung (Durchmesser ca. 0.2 m) in das Oberseiten-Belüftungsgitter integrieren.",
+        "Unterseite: Kleine Standfüße fehlen; vier kleine Standfüße (je ca. 0.05 m hoch) an den Ecken unter den Korpus setzen."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein dunkler sci-fi-Container mit Display und blauen Akzenten, der grob an den Modular Data Vault erinnert, aber das seitliche Lüftungsgitter, die mittige Oberöffnung und das runde Schloss vermissen lä",
+      "geometry_problems": [
+        "Oberseite: Fehlende mittige kreisrunde Öffnung (ca. 0.2 m Durchmesser) und längliche Belüftungsschlitze hinzufügen, aktuell nur glatte Platte mit rechteckigen Flächen.",
+        "Linke Seite: Großes vertikales Lüftungsgitter (ca. 0.4 x 0.8 m) links und kleineres rechts hinzufügen, aktuell nur blaue Lichtstreifen ohne Gitterstruktur.",
+        "Frontseite: Runder Schlossmechanismus mit Leuchtring (ca. 0.15 m Durchmesser) unter dem Display hinzufügen, aktuell fehlt komplett.",
+        "Ecken: Sichtbare Nieten an den verstärkten Eckprofilen hinzufügen, aktuell glatte Kanten ohne Befestigungsdetails."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein hoher, schmaler dunkler Metallschrank mit Display und Schloss, der nicht würfelförmig ist und hinten eine falsche Doppeltür zeigt.",
+      "geometry_problems": [
+        "Hauptkorpus: Zu hoch und schmal statt würfelförmig (1:1:1), auf Zielgröße 0.8x0.8x1.2 m bringen und breiter gestalten.",
+        "Rückseite: Zeigt eine Doppeltür mit Griffen, die in der Referenz nicht vorkommt; glatt gestalten oder mit Lüftungsgitter/Nieten versehen.",
+        "Oberseite: Fehlende mittige kreisrunde Öffnung und falsch platziertes Belüftungsgitter; kreisrunde Öffnung mittig hinzufügen.",
+        "Kanten: Verstärkte Profile und Nieten an den Ecken fehlen weitgehend; Eckverstärkungen und Nieten hinzufügen."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 4,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1134088,
+    "model.fbx": 1862668
+  }
+}

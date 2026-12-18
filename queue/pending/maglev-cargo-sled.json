@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface maglev cargo sled with coils and container locks",
   "build_notes": "Main hull is a long flat box with beveled edges. Four maglev coils are large toruses under each corner. Container locks are box clusters at corners and mid-sides. Thrusters are cones at rear. Control panel is a small box on top. Cooling vents are thin boxes on sides. Cable runs are cylinders along edges.",
   "created": "2026-12-18T05:05:03Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }

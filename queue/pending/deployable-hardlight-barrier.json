@@ -44,6 +44,7 @@
   "trellis_prompt": "sci-fi hard surface deployable hardlight barrier projector with emitter array",
   "build_notes": "Base is a flat box. Emitter array is a grid of thin cylinders on a front plate. Folding legs are four boxes hinged at corners. Battery pack is a box on rear with cylinder cells. Handle is a torus on top. Cooling slots are thin boxes on sides. Antenna is a thin cone on top rear.",
   "created": "2026-12-18T05:05:03Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

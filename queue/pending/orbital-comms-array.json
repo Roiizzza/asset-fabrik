@@ -43,6 +43,7 @@
   "trellis_prompt": "sci-fi hard surface orbital comms array with dish tower and solar panels",
   "build_notes": "Base is a large box. Tower uses four tapered boxes forming a pyramid trunk. Dish is a flattened cone approximated by a scaled sphere cut in half. Feed horn is a cylinder on a box arm. Solar panels are thin boxes rotated outward. Cooling fins are thin boxes arrayed on tower sides. Antenna details are small cylinders and cones.",
   "created": "2026-12-18T05:05:03Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "attempts": 1,
+  "theme": "scifi",
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
