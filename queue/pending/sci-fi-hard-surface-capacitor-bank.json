@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hard-surface-capacitor-bank",
+  "name": "Sci-Fi Hard Surface Capacitor Bank",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein stehender Energiespeicher mit sechs zylindrischen Kondensatorzellen in einem offenen Rahmen, Flüssigkeitskühlkreislauf, Pumpeinheit und seitlichem Kontrollterminal.",
+  "tags": [
+    "power",
+    "capacitor",
+    "energy-storage",
+    "industrial",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 7500,
+  "size_m": [
+    1.0,
+    0.5,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3d3d3d",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark steel frame texture with welded seams and bolt rivets, top-down"
+    },
+    {
+      "name": "cell_casing",
+      "color": "#004466",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark blue metallic cylinder texture with glowing cyan strip decals and warning labels, top-down"
+    },
+    {
+      "name": "coolant_pipe",
+      "color": "#000000",
+      "roughness": 0.6,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable black rubber hose texture with reinforced rings, top-down"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface capacitor bank floor unit, dark steel open frame, six tall cylindrical capacitor cells with glowing cyan stripes, black coolant pipe loop with pump unit, side control panel with holographic display, industrial heavy duty look, isolated on neutral grey background, product render",
+  "trellis_prompt": "sci-fi capacitor bank floor unit steel frame six cylinders cyan glow coolant ",
+  "build_notes": "Frame base and top are thick boxes. Four corner posts are cylinders connecting base and top. Six capacitor cells are large cylinders standing vertically between posts. Coolant pipe loop uses torus segments and cylinders connecting cells to pump unit. Pump unit is a box with a cylindrical motor on the side. Control panel is a box attached to the frame side with button cubes. Status display is a thin box on the panel. Ventilation grille is an array of thin boxes on the frame back. Cable terminals are cylinders at the base corners. All connections are flanged boxes.",
+  "created": "2026-12-18T19:50:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

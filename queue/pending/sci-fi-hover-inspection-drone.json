@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-hover-inspection-drone",
+  "name": "Sci-Fi Hover Inspection Drone",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Eine kompakte Überwachungsdrohne mit quadratischem Rumpf, vier kanalisierten Lüftern, vorderem Sensorarray und einziehbaren Landekufen für Innenrauminspektionen.",
+  "tags": [
+    "drone",
+    "hover",
+    "inspection",
+    "surveillance",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    0.6,
+    0.6,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "white_composite",
+      "color": "#e0e0e0",
+      "roughness": 0.35,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable matte white composite panel texture with subtle carbon fiber weave and panel seams, top-down"
+    },
+    {
+      "name": "fan_intake",
+      "color": "#1a1a1a",
+      "roughness": 0.2,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark metal grill texture with hexagonal holes, top-down"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#0088ff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable transparent blue sensor glass with embedded circuit pattern, top-down"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface hover inspection drone, square white composite chassis, four ducted fan housings with black grills, front sensor dome with blue glass, retractable landing skids, status lights cyan, isolated on neutral grey background, product render, sharp edges",
+  "trellis_prompt": "sci-fi hover inspection drone white chassis four ducted fans blue sensor",
+  "build_notes": "Central chassis is a flat box with beveled edges. Four fan housings are cylinders at each corner, containing inner cone shapes for blades. Sensor pod is a hemisphere (sphere cut in half) on the front bottom. Landing skids are four bent boxes (L-shape) retracting into chassis slots. Antenna is a thin cylinder on top rear. Battery bay is a box at the rear with a sliding cover. Status lights are small cylinders on the chassis corners. Mounting rails are thin boxes along the sides. All geometry uses 90-degree angles and chamfers.",
+  "created": "2026-12-18T19:50:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

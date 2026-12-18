@@ -1,0 +1,50 @@
+{
+  "id": "sci-fi-modular-wall-light-panel",
+  "name": "Sci-Fi Modular Wall Light Panel",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine lange, wandmontierte Leuchtleiste mit abnehmbarem Diffusor, integrierter Kühlrippung und standardisierten Halterungen für modulare Beleuchtungssysteme in Korridoren.",
+  "tags": [
+    "lighting",
+    "wall-mounted",
+    "modular",
+    "corridor",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.2,
+    0.1,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "brushed_aluminum",
+      "color": "#a0a0a0",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed aluminum texture with horizontal grain and faint scratches, top-down"
+    },
+    {
+      "name": "diffuser_plastic",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable frosted white polycarbonate texture with subtle diffusion pattern, top-down"
+    },
+    {
+      "name": "dark_bracket",
+      "color": "#1a1a2e",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark anodized metal texture with bolt hole impressions, top-down"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface modular wall light panel, long rectangular brushed aluminum housing, frosted white diffuser cover, dark mounting brackets at ends and center, cable conduit on side, cyan glow emitting from seams, isolated on neutral grey background, architectural visualization style",
+  "trellis_prompt": "sci-fi modular wall light panel brushed aluminum frosted diffuser dark bracke",
+  "build_notes": "Base housing is a long box with a longitudinal groove for the diffuser. Diffuser cover is a thin box snapping into the groove. Two end caps are boxes closing the housing ends. Three mounting brackets are L-shaped assemblies of two boxes each. Cable conduit is a cylinder running along the back bottom. Internal LED housing is a thin box inside the base. Cooling fins are an array of thin boxes on the rear face. Access screw covers are small cylinders on the bracket faces. All parts share the same profile height.",
+  "created": "2026-12-18T19:50:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "medieval-petrified-log",
+  "name": "Medieval Petrified Log",
+  "category": "nature",
+  "style": "medieval",
+  "description": "Ein versteinerter Baumstamm mit quarzartigen Einlagerungen, rindenartiger Struktur und flachen Wurzelansätzen.",
+  "tags": [
+    "fossil",
+    "stone",
+    "wood",
+    "quartz",
+    "terrain"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.5,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "stone_bark",
+      "color": "#6b6b6b",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered gray stone bark texture with vertical fissures and lichen patches, top-down"
+    },
+    {
+      "name": "quartz_core",
+      "color": "#d0d0ff",
+      "roughness": 0.2,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable translucent quartz crystal texture with subtle hexagonal facets and pale blue tint, top-down"
+    }
+  ],
+  "image_prompt": "Medieval petrified log, gray stone bark texture, exposed pale blue quartz crystal core at broken ends, flat root flares, isometric view, overcast lighting, mossy ground hints",
+  "trellis_prompt": "medieval petrified log stone bark quartz core low poly",
+  "build_notes": "Main trunk is a large vertical cylinder tapered slightly. Four long box primitives form flared root buttresses at the base. Two flat cylinder end caps show the quartz cross-section. The quartz core is a smaller inner cylinder visible at the ends. Four vertical box slabs simulate bark plates. A split crack is a thin box wedge. Small crystal clusters use octahedrons on the surface.",
+  "created": "2026-12-18T19:47:26Z",
+  "attempts": 0
+}

@@ -1,0 +1,42 @@
+{
+  "id": "medieval-weather-vane",
+  "name": "Medieval Weather Vane",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine Dachwetterfahne in Form eines stilisierten Drachens oder Greifen, montiert auf einem Richtungsanzeiger mit den vier Himmelsrichtungen. Dreht sich frei im Wind auf einem verzierten Lagerbock.",
+  "tags": [
+    "rooftop",
+    "wind-indicator",
+    "heraldry",
+    "dragon",
+    "ironwork"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.6,
+    0.3,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wrought_iron",
+      "color": "#2a2a2c",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-forged wrought iron texture, hammered facets, dark grey, subtle rust along edges, top-down view"
+    },
+    {
+      "name": "gilded_accents",
+      "color": "#c9a84c",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable worn gold leaf texture, flaking patches, aged patina, subtle brush strokes, top-down view"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval iron weather vane with dragon figure and cardinal direction letters N S E W, hand-painted fantasy style, dark wrought iron with worn gold leaf accents, ornate mounting bracket, neutral grey background, game asset render",
+  "trellis_prompt": "low-poly hand-painted medieval iron weather vane dragon figure cardinal direc",
+  "build_notes": "Central vertical pole (cylinder) with rotating collar (short cylinder). Directional cross: four flat boxes (N,S,E,W) welded to collar. Dragon figure: cone body, box head, wing planes (thin boxes), tail cone. Mounting bracket: four angled boxes (feet) with screw holes (cylinders). Counterweight: small sphere on rear. All parts forged iron, dragon wings/tail tips gilded.",
+  "created": "2026-12-18T19:48:58Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

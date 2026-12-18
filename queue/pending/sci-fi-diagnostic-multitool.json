@@ -1,0 +1,49 @@
+{
+  "id": "sci-fi-diagnostic-multitool",
+  "name": "Sci-Fi Diagnostic Multitool",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handliches Diagnosegerät mit eckigem Gehäuse, ausklappbarer Sonde, Touchscreen und modularen Anschlüssen für Wartungsarbeiten an Schiffssystemen.",
+  "tags": [
+    "handheld",
+    "diagnostics",
+    "maintenance",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.25,
+    0.08,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "gunmetal_housing",
+      "color": "#2c3e50",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed gunmetal texture with subtle scratches and panel lines, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic glass texture with faint grid lines, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#ffaa00",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable anodized aluminum texture with bright orange finish, top-down"
+    }
+  ],
+  "image_prompt": "Sci-Fi hard surface diagnostic multitool, angular gunmetal body, cyan holographic screen, orange accent strips, fold-out probe, modular ports, isolated on neutral grey background, sharp focus, product render style",
+  "trellis_prompt": "sci-fi hard surface diagnostic multitool gunmetal cyan screen orange accents",
+  "build_notes": "Main body is a chamfered box. Screen face is a thin inset box on top. Grip section is a cylinder with radial grooves at the rear. Antenna is a thin tapered cylinder on the side. Probe port is a cylindrical recess at the front. Button cluster uses small cubes on the flank. Battery latch is a sliding box at the bottom. Cooling vent is an array of thin boxes on the rear. Wrist strap mount is a flattened torus on the bottom edge. All parts align to a strict 5cm grid.",
+  "created": "2026-12-18T19:50:02Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

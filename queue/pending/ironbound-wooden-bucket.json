@@ -1,0 +1,42 @@
+{
+  "id": "ironbound-wooden-bucket",
+  "name": "Ironbound Wooden Bucket",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein robuster Holzeimer mit drei Eisenbändern und einem geschwungenen Henkel aus Rundstahl. Typisch für Brunnen, Stall oder Brauerei, zeigt er deutliche Spuren von Wasser und Zeit.",
+  "tags": [
+    "water",
+    "storage",
+    "cooperage",
+    "iron-hoops",
+    "utilitarian"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.4,
+    0.4,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "oak_staves",
+      "color": "#6b4f31",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical oak stave texture, narrow planks, wet dark stains, mossy green patches at bottom, rough sawn grain, top-down view"
+    },
+    {
+      "name": "iron_bands_handle",
+      "color": "#2c2c2e",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable wrought iron band texture, riveted joints, hammer marks, dark rust patina, top-down view"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval wooden bucket with three iron hoops and a forged bail handle, hand-painted fantasy style, wet stained oak wood, dark rusty iron, watertight look, neutral grey background, game asset render",
+  "trellis_prompt": "low-poly hand-painted medieval ironbound wooden bucket with bail handle",
+  "build_notes": "Body composed of 12-16 vertical tapered boxes (staves) arranged in circle. Three torus rings (iron hoops) fitted at top, middle, bottom. Bail handle is a thick torus segment attached to two forged lugs (small boxes) on upper hoop. Bottom is a flat cylinder lid fitted into groove. Rivets (small cylinders) on hoop overlaps.",
+  "created": "2026-12-18T19:48:58Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

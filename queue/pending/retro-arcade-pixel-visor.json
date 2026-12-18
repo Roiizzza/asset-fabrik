@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-pixel-visor",
+  "name": "Retro Arcade Pixel Visor",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger, pixeliger Visor im Arcade-Stil mit leuchtenden Linsen und dickem Rahmen, getragen wie eine VR-Brille.",
+  "tags": [
+    "headgear",
+    "sci-fi",
+    "pixel",
+    "visor",
+    "accessory"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.28,
+    0.12,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "plastic_frame",
+      "color": "#2d2d2d",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark gray matte plastic texture with subtle injection molding marks, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing cyan neon glass texture with scanline pattern, emissive, top-down"
+    },
+    {
+      "name": "strap_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber strap texture with woven fabric pattern, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade style pixel visor, chunky dark plastic frame, glowing cyan lenses, black rubber strap, isometric view, clean neutral background, high contrast lighting",
+  "trellis_prompt": "retro arcade chunky pixel visor with glowing cyan lenses and rubber strap",
+  "build_notes": "Main frame is a thick rectangular torus bent around the face. Two large box-shaped lens housings sit inside the frame. Cylindrical vent ports dot the top and sides. A boxy nose bridge connects the lenses. Two strap mounts use flattened cylinders on the temples. The strap itself is a long bent box with buckle cubes. A thick cable cylinder exits the rear mount.",
+  "created": "2026-12-18T19:47:26Z",
+  "attempts": 0
+}

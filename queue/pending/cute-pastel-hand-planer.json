@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-hand-planer",
+  "name": "Cute Pastel Hand Planer",
+  "category": "tools",
+  "style": "cute pastel",
+  "description": "Ein handlicher Hobel in zarten Pastellfarben mit rundem Griff, verstellbarem Eisen und niedlichem Knauf.",
+  "tags": [
+    "woodworking",
+    "carpentry",
+    "handtool",
+    "pastel",
+    "cute"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.3,
+    0.07,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "body_wood",
+      "color": "#ffb3ba",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel pink stained wood texture with fine grain and matte finish, top-down"
+    },
+    {
+      "name": "metal_parts",
+      "color": "#b0e0e6",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable pastel blue brushed steel texture with subtle scratches, top-down"
+    },
+    {
+      "name": "knob_plastic",
+      "color": "#ffffba",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pastel yellow smooth plastic texture, top-down"
+    }
+  ],
+  "image_prompt": "Cute pastel hand planer, pink stained wood body, pastel blue steel blade and adjuster, yellow plastic knob, rounded tote handle, isometric view, soft bright lighting, neutral background",
+  "trellis_prompt": "cute pastel pink wood hand planer with blue steel blade yellow knob",
+  "build_notes": "Main body is a long rounded box with a flat sole. A cylindrical tote handle rises from the rear. A front knob is a sphere on a short cylinder. The blade assembly is a thin box held by a boxy frog. Depth adjustment uses a threaded cylinder with a wheel. Lateral lever is a small box. The mouth opening is a boolean cut. Chip breaker is a thin curved box.",
+  "created": "2026-12-18T19:47:26Z",
+  "attempts": 0
+}

@@ -1,0 +1,41 @@
+{
+  "id": "low-poly-stylized-pretzel",
+  "name": "Low-Poly Stylized Pretzel",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein großzügig proportionierter Brezel mit markanter Verschlingung, grober Salzkristallen und matter Teigoberfläche.",
+  "tags": [
+    "bakery",
+    "snack",
+    "german",
+    "salted",
+    "lowpoly"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.22,
+    0.1,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "dough",
+      "color": "#c98a4a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked bread dough texture with golden brown crust and porous crumb structure, top-down"
+    },
+    {
+      "name": "salt",
+      "color": "#ffffff",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse sea salt crystal texture, sparkling white granules, top-down"
+    }
+  ],
+  "image_prompt": "Low-poly stylized pretzel, golden brown baked dough, thick twisted loops, coarse white salt crystals scattered on top, isometric view, soft studio lighting, neutral gray background",
+  "trellis_prompt": "low-poly stylized golden pretzel with coarse salt crystals",
+  "build_notes": "The dough shape uses three thick torus primitives interlocked to form the classic pretzel knot. Two shorter cylinders connect the loop ends to the center. The main loop is a large torus. Salt crystals are represented by dozens of small scaled cubes randomly distributed on the top surfaces. A flat cylinder serves as a baking tray base.",
+  "created": "2026-12-18T19:47:26Z",
+  "attempts": 0
+}
