@@ -1,0 +1,46 @@
+{
+  "id": "cute-pastel-heart-mace",
+  "name": "Cute Pastel Heart Mace",
+  "category": "weapons",
+  "style": "cute pastel",
+  "description": "Eine niedliche, keulenförmige Waffe mit einem rosa Herz als Schlagkopf, stumpfen goldenen Spikes, einem Perlengriff und einem funkelnden Edelstein am Knauf.",
+  "tags": [
+    "weapon",
+    "magic",
+    "cute",
+    "fantasy"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "pastel_pink",
+      "color": "#ffb3d1",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft matte plastic texture, subtle subsurface scattering look, pastel pink, top-down view"
+    },
+    {
+      "name": "gold_metal",
+      "color": "#ffd700",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny gold metal texture, clean polished surface, top-down view"
+    },
+    {
+      "name": "gem_blue",
+      "color": "#80deff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a cute pastel heart mace, thick cylindrical handle with pink grip, golden pommel sphere, chain link connecting to a large soft heart-shaped head with blunt golden cone spikes, blue gem on top, soft lighting, neutral pastel grey background, front view",
+  "trellis_prompt": "cute pastel heart mace pink gold gems blunt spikes toy weapon",
+  "build_notes": "Handle is a long cylinder. Grip area is a torus scaled flat. Pommel is a sphere. Connection link is a single large torus. Heart head is constructed from two half-spheres (top lobes) merged with a tapered box (bottom point). Six blunt cones (spikes) are arrayed around the heart's equator. A gem (two cones base-to-base) sits at the top center. The handle has a slight flare at the bottom (truncated cone).",
+  "created": "2026-12-18T19:10:22Z",
+  "attempts": 0
+}

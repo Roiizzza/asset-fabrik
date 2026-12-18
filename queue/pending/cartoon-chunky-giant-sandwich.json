@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-giant-sandwich",
+  "name": "Cartoon Chunky Giant Sandwich",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensioniertes Club-Sandwich mit dicken, klar getrennten Schichten aus Brot, Salat, Tomate, Käse und Fleisch, zusammengehalten von einem riesigen Holzspieß mit Fähnchen.",
+  "tags": [
+    "food",
+    "prop",
+    "oversized",
+    "stylized"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.35,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "bread",
+      "color": "#d4a76a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon bread texture, soft crust pores, warm beige brown, top-down view"
+    },
+    {
+      "name": "fillings",
+      "color": "#4a7c2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized lettuce and meat texture, flat color zones, slight noise, top-down view"
+    },
+    {
+      "name": "metal_skewer",
+      "color": "#b0b8c0",
+      "roughness": 0.3,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a cartoon chunky giant club sandwich, distinct thick layers of bread, lettuce, tomato, cheese, meat, held by a large wooden skewer with a triangular flag, exaggerated proportions, vibrant colors, neutral grey background, orthographic view",
+  "trellis_prompt": "cartoon chunky giant club sandwich with wooden skewer, distinct layers",
+  "build_notes": "The base and top bun are flat cylinders scaled on Y. Three filling layers (lettuce, tomato, cheese, patty) are flattened boxes or cylinders with slight random Z-offsets for volume. The tomato is a thin cylinder. The cheese is a box with Boolean-subtracted cylinders for holes. The wooden skewer is a long cylinder through the center. A small flat box on top of the skewer acts as the flag. Sesame seeds on the top bun are tiny flattened spheres.",
+  "created": "2026-12-18T19:10:22Z",
+  "attempts": 0
+}

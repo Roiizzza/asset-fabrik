@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-scrap-tumbleweed",
+  "name": "Post-Apocalyptic Scrap Tumbleweed",
+  "category": "nature",
+  "style": "post-apocalyptic",
+  "description": "Ein kugelförmiges Gestrüpp aus verrosteten Metallstäben, Stacheldraht-Resten, Blechschrott und Schrauben, das als Wüsten-Tumbleweed dient.",
+  "tags": [
+    "nature",
+    "debris",
+    "hazard",
+    "wasteland"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.9,
+    0.9,
+    0.9
+  ],
+  "materials": [
+    {
+      "name": "rusty_iron",
+      "color": "#6b3d2a",
+      "roughness": 0.95,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable heavy rusted iron texture, flaking paint, orange brown pits, scratches, top-down view"
+    },
+    {
+      "name": "scrap_steel",
+      "color": "#4a4f54",
+      "roughness": 0.7,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable scratched dirty steel metal texture, grease stains, dents, top-down view"
+    },
+    {
+      "name": "wire_metal",
+      "color": "#7a7f85",
+      "roughness": 0.5,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Concept art of a post-apocalyptic scrap tumbleweed, spherical cluster of rusty rebar rods, barbed wire loops, sheet metal shards and bolts, jagged silhouette, muted rust and steel colors, neutral grey background, orthographic view",
+  "trellis_prompt": "post-apocalyptic spherical scrap tumbleweed, rusty rebar and barbed wire",
+  "build_notes": "A central sphere acts as the hub. Eight to twelve long boxes radiate outward as main branches, rotated randomly. Each branch splits into two smaller boxes at the end. Barbed wire is represented by tori scaled thin and bent via rotation arrays around branches. Sheet metal scraps are flat boxes with random rotations attached to branches. Bolts are short cylinders with hexagonal heads (prisms) scattered on joints. Overall scale fits a 1m bounding sphere.",
+  "created": "2026-12-18T19:10:22Z",
+  "attempts": 0
+}

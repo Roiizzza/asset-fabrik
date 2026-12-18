@@ -1,0 +1,50 @@
+{
+  "id": "grindstone-pedestal",
+  "name": "Grindstone Pedestal",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Schleifsteinbock mit Sandsteinscheibe, Kurbel, Trittbrett und Wassertrichter. Funktionales Handwerkszeug mit abgenutzten Oberflächen.",
+  "tags": [
+    "grindstone",
+    "sharpening",
+    "workshop",
+    "stone",
+    "wood",
+    "crank"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.85,
+    0.55,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "wood_rough",
+      "color": "#5a3e1c",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough pine wood texture, splintered, weathered, hand-painted style"
+    },
+    {
+      "name": "sandstone",
+      "color": "#b8956a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable sandstone texture, gritty, layered, beige brown, hand-painted style"
+    },
+    {
+      "name": "iron_black",
+      "color": "#1a1a1a",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable blackened iron texture, matte, forged, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval grindstone pedestal, hand-painted stylized, wooden frame with mortise joints, large sandstone wheel, iron axle and crank handle, wooden treadle pedal, integrated water trough box, tool rest, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval grindstone pedestal wood sandstone iron crank treadle",
+  "build_notes": "Two vertical frame posts are boxes with angled foot boxes. A top beam box connects them. The wheel is a thick cylinder with a beveled torus edge. The axle is a cylinder through the frame. The crank is a bent cylinder with a spherical handle. The treadle is a plank box pivoting on a cylinder axle. The water trough is an open-top box. The tool rest is a horizontal box on a vertical support box.",
+  "created": "2026-12-18T19:11:57Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

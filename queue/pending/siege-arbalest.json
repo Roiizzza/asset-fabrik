@@ -1,0 +1,49 @@
+{
+  "id": "siege-arbalest",
+  "name": "Siege Arbalest",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere, handbemalte Armbrust mit Stahlbogen, Holzschaft und Kurbelspannvorrichtung. Grobe Eisenteile und abgenutztes Holz dominieren das Erscheinungsbild.",
+  "tags": [
+    "crossbow",
+    "siege",
+    "ranged",
+    "steel",
+    "wood"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.2,
+    0.65,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "wood_stained",
+      "color": "#4a2f1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn oak wood texture, dark stained, hand-painted style, visible grain, scratches"
+    },
+    {
+      "name": "steel_dark",
+      "color": "#3a3f44",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged steel texture, hammered surface, slight rust pits, hand-painted style"
+    },
+    {
+      "name": "leather_worn",
+      "color": "#2b1b0e",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, cracked, oiled, dark brown, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a heavy medieval siege arbalest, hand-painted stylized, dark stained wood stock, dark forged steel prod and mechanism, leather grip wrap, crank windlass, isolated on neutral grey background, warm earth tones",
+  "trellis_prompt": "hand-painted heavy siege arbalest wood steel leather worn style",
+  "build_notes": "The stock is a long tapered box with a rounded cheek piece. The steel prod consists of two curved box segments forming a shallow C-shape. A stirrup at the front is a flattened torus. The trigger housing is a blocky box assembly under the stock. A cylindrical windlass with box handles sits at the rear. The bolt groove is a shallow box cut. Iron brackets are thin boxes binding prod to stock. A leather wrap is a flattened cylinder on the grip.",
+  "created": "2026-12-18T19:11:57Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

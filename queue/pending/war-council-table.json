@@ -1,0 +1,50 @@
+{
+  "id": "war-council-table",
+  "name": "War Council Table",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein massiver Eichentisch mit eingravierter Karte, Eisenbeschlägen, zwei Schubladen und Kerzenhaltern. Robuste Konstruktion für Feldlager und Burgen.",
+  "tags": [
+    "table",
+    "war",
+    "map",
+    "oak",
+    "iron",
+    "command"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    2.0,
+    1.2,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "oak_heavy",
+      "color": "#6d4c2b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable heavy oak planks texture, rough sawn, warm brown, hand-painted style, knots and cracks"
+    },
+    {
+      "name": "iron_forged",
+      "color": "#2c2c2c",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable forged iron texture, dark, hammer marks, hand-painted style"
+    },
+    {
+      "name": "brass_aged",
+      "color": "#b58600",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged brass texture, tarnished, subtle scratches, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a massive medieval war council table, hand-painted stylized, thick oak top with carved map grid, heavy turned legs, iron corner brackets and stretchers, two dovetailed drawers with brass ring pulls, integrated candle holder brackets, isolated on neutral background",
+  "trellis_prompt": "stylized heavy oak war council table iron brackets map surface drawers",
+  "build_notes": "The tabletop is a thick box with a shallow inset box for the map area. Four legs are tapered cylinders with box bases and capitals. Four stretchers connect legs as horizontal boxes. Two drawer fronts are boxes with cylindrical ring pulls. Corner brackets are L-shaped thin boxes. Candle holders are boxes with cylindrical cups. Decorative carved edges are thin boxes along the top perimeter.",
+  "created": "2026-12-18T19:11:57Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

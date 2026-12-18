@@ -1,0 +1,50 @@
+{
+  "id": "stone-pillory",
+  "name": "Stone Pillory",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein steinerner Pranger auf Podest mit Holzbohlen, Eisenbändern und Schloss. Symbol städtischer Gerichtsbarkeit, wettergegerbt und massiv.",
+  "tags": [
+    "pillory",
+    "stocks",
+    "justice",
+    "stone",
+    "wood",
+    "iron"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.6,
+    0.45,
+    1.85
+  ],
+  "materials": [
+    {
+      "name": "stone_weathered",
+      "color": "#7a7a7a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered limestone blocks texture, mossy patches, eroded edges, hand-painted style"
+    },
+    {
+      "name": "wood_old",
+      "color": "#3d2a14",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable old oak planks texture, greyed, cracked, splintered, hand-painted style"
+    },
+    {
+      "name": "iron_rusted",
+      "color": "#5a3520",
+      "roughness": 0.7,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted iron bands texture, flaky rust, dark metal base, hand-painted style"
+    }
+  ],
+  "image_prompt": "concept art of a medieval stone pillory, hand-painted stylized, square stone base platform, two tall stone pillars with chamfered edges, wooden neck and wrist boards hinged with heavy iron straps, padlock hasp, stone steps, isolated on neutral background",
+  "trellis_prompt": "stylized stone pillory wooden stocks iron hinges lock weathered medieval",
+  "build_notes": "The base is a large flat box. Two pillars are tall boxes with chamfered top boxes. A cross beam box connects pillars at top. The lower stock board is a box with semi-circular cutouts (boolean implied). The upper stock board is a similar box hinged via thin box straps. A hasp box and staple torus form the lock. Three step boxes lead up. Iron bands are thin flattened boxes wrapping pillars and boards.",
+  "created": "2026-12-18T19:11:57Z",
+  "attempts": 0,
+  "theme": "medieval"
+}
