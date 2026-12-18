@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-18T18:35:34Z",
-  "count": 317,
+  "generated": "2026-12-18T18:46:26Z",
+  "count": 319,
   "usable": 27,
-  "triangles": 2785279,
+  "triangles": 2804868,
   "by_pack": {
     "Allrounder": {
-      "count": 182,
+      "count": 184,
       "categories": {
         "characters-accessories": 25,
-        "food": 22,
+        "food": 23,
         "nature": 22,
         "vehicles": 19,
         "weapons": 16,
         "furniture": 13,
         "props": 13,
-        "containers": 11,
+        "containers": 12,
         "decoration": 11,
         "architecture": 10,
         "sci-fi": 10,
@@ -1286,6 +1286,39 @@
       "bytes": {
         "model.glb": 1127264,
         "model.fbx": 1821020
+      }
+    },
+    {
+      "id": "cute-pastel-lunchbox",
+      "name": "Cute Pastel Lunchbox",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "containers",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.078,
+        0.078,
+        0.1
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:45:25Z",
+      "method": "trellis",
+      "tags": [
+        "lunchbox",
+        "pastel",
+        "container",
+        "cute"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-lunchbox/model.glb",
+        "preview": "assets/cute-pastel-lunchbox/preview.webp",
+        "fbx": "assets/cute-pastel-lunchbox/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1111968,
+        "model.fbx": 1816636
       }
     },
     {
@@ -2619,6 +2652,39 @@
       "bytes": {
         "model.glb": 1092256,
         "model.fbx": 1721260
+      }
+    },
+    {
+      "id": "post-apocalyptic-hardtack-biscuit",
+      "name": "Post-Apocalyptic Hardtack Biscuit",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "post-apocalyptic",
+      "tris": 9589,
+      "dims": [
+        0.05,
+        0.014,
+        0.05
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:33:10Z",
+      "method": "trellis",
+      "tags": [
+        "hardtack",
+        "survival",
+        "ration",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-hardtack-biscuit/model.glb",
+        "preview": "assets/post-apocalyptic-hardtack-biscuit/preview.webp",
+        "fbx": "assets/post-apocalyptic-hardtack-biscuit/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1067820,
+        "model.fbx": 1747324
       }
     },
     {

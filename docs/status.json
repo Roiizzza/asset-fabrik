@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T18:35:34Z",
-  "pending": 17,
+  "updated": "2026-12-18T18:46:26Z",
+  "pending": 15,
   "failed": 156,
-  "today": 60,
+  "today": 62,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 60,
-    "trixie": 60,
-    "vera": 88,
-    "ida": 17
+    "flo": 62,
+    "trixie": 62,
+    "vera": 90,
+    "ida": 15
   },
   "themes": [
     {
@@ -30,14 +30,28 @@
       "pending": 7
     }
   ],
-  "total": 317,
+  "total": 319,
   "recent": [
+    {
+      "id": "cute-pastel-lunchbox",
+      "name": "Cute Pastel Lunchbox",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:45:25Z"
+    },
     {
       "id": "scrap-pauldron",
       "name": "Scrap Pauldron",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:34:10Z"
+    },
+    {
+      "id": "post-apocalyptic-hardtack-biscuit",
+      "name": "Post-Apocalyptic Hardtack Biscuit",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:33:10Z"
     },
     {
       "id": "thermal-exchange-unit",
@@ -73,20 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:18:04Z"
-    },
-    {
-      "id": "dockside-directory-pylon",
-      "name": "Dockside Directory Pylon",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:16:58Z"
-    },
-    {
-      "id": "armillary-sphere-astrolabe",
-      "name": "Armillary Sphere Astrolabe",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:16:37Z"
     }
   ]
 }
