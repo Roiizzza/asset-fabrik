@@ -11,7 +11,6 @@
     "ornate",
     "ritual"
   ],
-  "poly_budget": 3000,
   "size_m": [
     0.05,
     0.05,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable wrapped leather grip texture, diamond stitch pattern, dark brown, top-down view"
     }
   ],
-  "image_prompt": "concept art of a hand-painted fantasy ceremonial dagger, wide double-edged blade with fuller, ornate crossguard, wire-wrapped grip, faceted gem pommel, rain guard, gold filigree details, stylized painterly look, isolated on neutral background, orthographic view",
-  "trellis_prompt": "hand-painted fantasy ornate ceremonial dagger gold gem",
-  "build_notes": "The blade is a long thin prism with a central box inset for the fuller. The crossguard is a widened box with tapered ends. The grip consists of three stacked cylinders for the wrapped sections. The pommel cap is a sphere flattened at the top. A prism gem sits inset in the pommel. A thin box at the blade base forms the rain guard. Two small boxes at the crossguard tips act as quillon blocks. The tang is a thin box running through the grip.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:15:12Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 2140,
+  "verts": 1581,
+  "dims": [
+    1.094,
+    3.493,
+    0.45
+  ],
+  "poly_budget": 3000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 328756,
+    "model.fbx": 1081916
+  }
 }

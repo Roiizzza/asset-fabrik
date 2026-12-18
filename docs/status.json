@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T17:44:53Z",
-  "pending": 0,
+  "updated": "2026-12-18T18:16:06Z",
+  "pending": 10,
   "failed": 156,
-  "today": 49,
+  "today": 50,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 49,
-    "trixie": 49,
-    "vera": 77,
-    "ida": 0
+    "flo": 50,
+    "trixie": 50,
+    "vera": 78,
+    "ida": 10
   },
   "themes": [
     {
@@ -20,18 +20,25 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 82,
-      "pending": 0
+      "pending": 1
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 48,
-      "pending": 0
+      "pending": 4
     }
   ],
-  "total": 306,
+  "total": 307,
   "recent": [
+    {
+      "id": "ceremonial-dagger",
+      "name": "Ceremonial Dagger",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:15:12Z"
+    },
     {
       "id": "post-apocalyptic-welding-mask",
       "name": "Post-Apocalyptic Welding Mask",
@@ -80,13 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:55:06Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-nav-beacon",
-      "name": "Sci-Fi Hard Surface Nav Beacon",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:54:33Z"
     }
   ]
 }

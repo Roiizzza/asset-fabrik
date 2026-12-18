@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-18T17:44:53Z",
-  "count": 306,
+  "generated": "2026-12-18T18:16:06Z",
+  "count": 307,
   "usable": 27,
-  "triangles": 2685137,
+  "triangles": 2687277,
   "by_pack": {
     "Allrounder": {
-      "count": 176,
+      "count": 177,
       "categories": {
         "characters-accessories": 24,
         "food": 21,
         "nature": 21,
         "vehicles": 18,
-        "weapons": 15,
+        "weapons": 16,
         "furniture": 13,
         "props": 13,
         "containers": 11,
@@ -5676,6 +5676,40 @@
       "bytes": {
         "model.glb": 601036,
         "model.fbx": 1450988
+      }
+    },
+    {
+      "id": "ceremonial-dagger",
+      "name": "Ceremonial Dagger",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "hand-painted fantasy",
+      "tris": 2140,
+      "dims": [
+        1.094,
+        3.493,
+        0.45
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:15:12Z",
+      "method": "trellis",
+      "tags": [
+        "dagger",
+        "ceremonial",
+        "fantasy",
+        "ornate",
+        "ritual"
+      ],
+      "files": {
+        "glb": "assets/ceremonial-dagger/model.glb",
+        "preview": "assets/ceremonial-dagger/preview.webp",
+        "fbx": "assets/ceremonial-dagger/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 328756,
+        "model.fbx": 1081916
       }
     },
     {
