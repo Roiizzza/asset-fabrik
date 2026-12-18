@@ -11,7 +11,6 @@
     "hard-surface",
     "sci-fi"
   ],
-  "poly_budget": 3800,
   "size_m": [
     0.25,
     0.45,
@@ -39,10 +38,33 @@
       "metallic": 0.8
     }
   ],
-  "image_prompt": "Concept art of a sci-fi hard surface hull welder pistol, floating on neutral background. Blocky pistol grip with rubber texture, rectangular wire feed box on top, cylindrical gas canister at rear, conical nozzle with cooling fins, side-mounted rectangular display, cable port at bottom, industrial clean look, 8k render.",
-  "trellis_prompt": "sci-fi handheld hull welder with wire feed and gas canister",
-  "build_notes": "The main body is a large box housing the transformer. A cylindrical gas canister attaches to the rear via a box bracket. A rectangular wire feed box sits on top. The nozzle is a cone with a cylinder tip, surrounded by four thin box cooling fins. The grip is a box with a rubber overlay box. A small box display sits on the side. A torus-shaped cable port is at the grip bottom.",
-  "created": "2026-12-18T16:32:07Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T16:56:32Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12265,
+  "dims": [
+    0.11,
+    0.223,
+    0.2
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1140548,
+    "model.fbx": 2013548
+  }
 }

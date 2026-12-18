@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18T16:57:05Z",
-  "count": 296,
+  "generated": "2026-12-18T16:57:56Z",
+  "count": 299,
   "categories": {
+    "containers": 27,
     "architecture": 27,
+    "tools": 26,
     "props": 26,
     "decoration": 26,
-    "containers": 26,
+    "sci-fi": 25,
     "vehicles": 25,
     "weapons": 25,
     "furniture": 25,
-    "tools": 25,
-    "sci-fi": 24,
     "characters-accessories": 23,
     "nature": 23,
     "food": 21
@@ -20,6 +20,44 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-hard-surface-hull-welder",
+      "name": "Sci-Fi Hard Surface Hull Welder",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Schweres Handschweißgerät für Rumpfreparaturen im Vakuum. Integrierter Drahtvorschub, Gaspatrone, Kühlrippen und Statusdisplay.",
+      "tags": [
+        "welder",
+        "tool",
+        "repair",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.11,
+        0.223,
+        0.2
+      ],
+      "created": "2026-12-18T16:56:32Z",
+      "method": "trellis",
+      "materials": [
+        "tool_steel",
+        "grip_rubber",
+        "ui_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-hull-welder/model.glb",
+        "preview": "assets/sci-fi-hard-surface-hull-welder/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-hull-welder/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1140548,
+        "model.fbx": 2013548
+      },
+      "review": null
+    },
     {
       "id": "retro-arcade-data-cassette-pack",
       "name": "Retro Arcade Data Cassette Pack",
@@ -57,6 +95,82 @@
       "bytes": {
         "model.glb": 1072864,
         "model.fbx": 1792668
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-hard-surface-utility-locker",
+      "name": "Sci-Fi Hard Surface Utility Locker",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Wandmontierter Spind mit Schiebetür, Tastatur-Schloss, Lüftungsschlitzen und Innenfach. Modular stapelbar für Quartiere oder Werkstätten.",
+      "tags": [
+        "locker",
+        "storage",
+        "wall-mounted",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.025,
+        0.421,
+        0.8
+      ],
+      "created": "2026-12-18T16:55:06Z",
+      "method": "trellis",
+      "materials": [
+        "panel_metal",
+        "accent_light",
+        "keypad_plastic"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-utility-locker/model.glb",
+        "preview": "assets/sci-fi-hard-surface-utility-locker/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-utility-locker/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1095824,
+        "model.fbx": 1624348
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-hard-surface-nav-beacon",
+      "name": "Sci-Fi Hard Surface Nav Beacon",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein hoher, freistehender Navigationspeiler mit drehbarer Antennen-Schale, Solarauslegern und Statusleuchten. Dient als Wegpunkt-Marker in Hangars oder auf Landeplätzen.",
+      "tags": [
+        "navigation",
+        "beacon",
+        "antenna",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.52,
+        3.528,
+        3.5
+      ],
+      "created": "2026-12-18T16:54:33Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "emissive_trim",
+        "solar_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-nav-beacon/model.glb",
+        "preview": "assets/sci-fi-hard-surface-nav-beacon/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-nav-beacon/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123120,
+        "model.fbx": 1944652
       },
       "review": null
     },

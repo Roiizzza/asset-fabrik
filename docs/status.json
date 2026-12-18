@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T16:57:06Z",
-  "pending": 12,
+  "updated": "2026-12-18T16:57:56Z",
+  "pending": 9,
   "failed": 154,
-  "today": 39,
+  "today": 42,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 39,
-    "trixie": 39,
-    "vera": 67,
-    "ida": 12
+    "flo": 42,
+    "trixie": 42,
+    "vera": 70,
+    "ida": 9
   },
   "themes": [
     {
@@ -26,18 +26,39 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 45,
-      "pending": 3
+      "assets": 48,
+      "pending": 0
     }
   ],
-  "total": 296,
+  "total": 299,
   "recent": [
+    {
+      "id": "sci-fi-hard-surface-hull-welder",
+      "name": "Sci-Fi Hard Surface Hull Welder",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:56:32Z"
+    },
     {
       "id": "retro-arcade-data-cassette-pack",
       "name": "Retro Arcade Data Cassette Pack",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:56:06Z"
+    },
+    {
+      "id": "sci-fi-hard-surface-utility-locker",
+      "name": "Sci-Fi Hard Surface Utility Locker",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:55:06Z"
+    },
+    {
+      "id": "sci-fi-hard-surface-nav-beacon",
+      "name": "Sci-Fi Hard Surface Nav Beacon",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:54:33Z"
     },
     {
       "id": "medieval-cannon-on-wheels",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:42:00Z"
-    },
-    {
-      "id": "hand-painted-fantasy-wayside-shrine",
-      "name": "Hand-Painted Fantasy Wayside Shrine",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:40:58Z"
-    },
-    {
-      "id": "retro-arcade-power-crate",
-      "name": "Retro Arcade Power Crate",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:37:19Z"
-    },
-    {
-      "id": "grindstone-wheel",
-      "name": "Grindstone Wheel",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:36:34Z"
     }
   ]
 }

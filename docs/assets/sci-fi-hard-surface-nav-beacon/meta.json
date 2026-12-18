@@ -11,7 +11,6 @@
     "hard-surface",
     "sci-fi"
   ],
-  "poly_budget": 4500,
   "size_m": [
     1.2,
     1.2,
@@ -39,10 +38,33 @@
       "texture_prompt": "seamless tileable dark solar panel texture with hexagonal cell grid, top-down"
     }
   ],
-  "image_prompt": "Concept art of a sci-fi hard surface navigation beacon, freestanding on neutral grey background. Tall tripod base, central column, rotating dish antenna, deployable solar panels, cyan and orange glow strips, clean technical design, high detail, 8k render.",
-  "trellis_prompt": "sci-fi hard surface navigation beacon with dish antenna and solar panels",
-  "build_notes": "The base consists of three angled box legs welded to a central base plate. A tall cylindrical column rises from the center housing the electronics box. A motorized rotating dish (cone frustum) sits on top. Two rectangular solar panel wings fold out from the mid-section. Thin box strips run along edges for glow accents. Antenna mast is a thin cylinder on the dish center.",
-  "created": "2026-12-18T16:32:07Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T16:54:33Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8662,
+  "dims": [
+    3.52,
+    3.528,
+    3.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1123120,
+    "model.fbx": 1944652
+  }
 }

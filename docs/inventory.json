@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T16:57:06Z",
-  "count": 296,
+  "generated": "2026-12-18T16:57:56Z",
+  "count": 299,
   "usable": 27,
-  "triangles": 2597891,
+  "triangles": 2627891,
   "by_pack": {
     "Allrounder": {
       "count": 173,
@@ -36,13 +36,13 @@
       }
     },
     "Sci-Fi": {
-      "count": 45,
+      "count": 48,
       "categories": {
-        "sci-fi": 15,
+        "sci-fi": 16,
         "architecture": 7,
+        "tools": 6,
         "vehicles": 6,
-        "tools": 5,
-        "containers": 4,
+        "containers": 5,
         "decoration": 4,
         "props": 3,
         "weapons": 1
@@ -9042,6 +9042,40 @@
       }
     },
     {
+      "id": "sci-fi-hard-surface-utility-locker",
+      "name": "Sci-Fi Hard Surface Utility Locker",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.025,
+        0.421,
+        0.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:55:06Z",
+      "method": "trellis",
+      "tags": [
+        "locker",
+        "storage",
+        "wall-mounted",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-utility-locker/model.glb",
+        "preview": "assets/sci-fi-hard-surface-utility-locker/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-utility-locker/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1095824,
+        "model.fbx": 1624348
+      }
+    },
+    {
       "id": "stackable-hazard-container",
       "name": "Stackable Hazard Container",
       "theme": "scifi",
@@ -9593,6 +9627,40 @@
       }
     },
     {
+      "id": "sci-fi-hard-surface-nav-beacon",
+      "name": "Sci-Fi Hard Surface Nav Beacon",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        3.52,
+        3.528,
+        3.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:54:33Z",
+      "method": "trellis",
+      "tags": [
+        "navigation",
+        "beacon",
+        "antenna",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-nav-beacon/model.glb",
+        "preview": "assets/sci-fi-hard-surface-nav-beacon/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-nav-beacon/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123120,
+        "model.fbx": 1944652
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-plasma-conduit",
       "name": "Sci-Fi Hard Surface Plasma Conduit",
       "theme": "scifi",
@@ -9969,6 +10037,40 @@
       "bytes": {
         "model.glb": 809148,
         "model.fbx": 1826716
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-hull-welder",
+      "name": "Sci-Fi Hard Surface Hull Welder",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.11,
+        0.223,
+        0.2
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:56:32Z",
+      "method": "trellis",
+      "tags": [
+        "welder",
+        "tool",
+        "repair",
+        "hard-surface",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-hull-welder/model.glb",
+        "preview": "assets/sci-fi-hard-surface-hull-welder/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-hull-welder/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1140548,
+        "model.fbx": 2013548
       }
     },
     {
