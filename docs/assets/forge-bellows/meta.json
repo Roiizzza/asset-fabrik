@@ -10,7 +10,6 @@
     "bellows",
     "crafting"
   ],
-  "poly_budget": 5000,
   "size_m": [
     0.65,
     0.45,
@@ -39,11 +38,33 @@
       "texture_prompt": "seamless tileable hand-painted cast iron texture, dark grey, rough surface with pores, rust hints at edges"
     }
   ],
-  "image_prompt": "concept art of medieval forge bellows, isolated on neutral grey background, hand-painted style, wooden box frame with leather accordion bag, metal nozzle pipe, simple lever handle, warm earth colors, game ready asset",
-  "trellis_prompt": "hand-painted medieval forge bellows wood leather metal nozzle",
-  "build_notes": "Base and top are flattened boxes forming the chamber frames. The leather bag is a scaled box with a tapered middle (achieved by scaling a cylinder or box non-uniformly) connecting top and bottom. The nozzle is a cylinder extruding from the front bottom. The handle is a long box attached to the top frame with a cylinder hinge. Metal corner brackets are thin boxes. A simple valve flap is a thin box inside the nozzle.",
-  "created": "2026-12-17T14:17:40Z",
-  "attempts": 2,
+  "created": "2026-12-18T15:57:09Z",
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 10040,
+  "dims": [
+    0.611,
+    0.402,
+    0.55
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1114452,
+    "model.fbx": 1818812
+  }
 }

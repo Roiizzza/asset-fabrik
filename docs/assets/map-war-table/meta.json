@@ -1,0 +1,64 @@
+{
+  "id": "map-war-table",
+  "name": "Map War Table",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Massiver Eichentisch mit erhöhtem Kartenrand, Eisenbeschlägen an den Ecken und stabilen Zargen. Für Feldherren und Strategen gedacht.",
+  "tags": [
+    "table",
+    "planning",
+    "command",
+    "oak",
+    "iron"
+  ],
+  "size_m": [
+    1.6,
+    1.0,
+    0.78
+  ],
+  "materials": [
+    {
+      "name": "oak_dark",
+      "color": "#4e3428",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak tabletop texture, wide planks, worn smooth in center, knife marks, ink stains, warm dark brown, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_riveted",
+      "color": "#2a2a2a",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable riveted iron bracket texture, flat plates with round rivet heads, dark grey, hand-painted style"
+    }
+  ],
+  "created": "2026-12-18T15:58:39Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10471,
+  "dims": [
+    0.813,
+    0.813,
+    0.78
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1133856,
+    "model.fbx": 1982972
+  }
+}

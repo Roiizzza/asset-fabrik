@@ -1,0 +1,110 @@
+{
+  "id": "ironbound-keg",
+  "name": "Ironbound Keg",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "A wooden keg reinforced with iron hoops, featuring a spigot and carrying handles, ideal for ale or potions.",
+  "tags": [
+    "keg",
+    "wood",
+    "iron",
+    "container"
+  ],
+  "size_m": [
+    0.55,
+    0.55,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#7B4F2E",
+      "roughness": 0.78,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical stave wood texture, top-down, pronounced grain and weathering"
+    },
+    {
+      "name": "iron",
+      "color": "#607D8B",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable aged iron band texture, top-down, rust flecks and hammer marks"
+    },
+    {
+      "name": "leather",
+      "color": "#5D4037",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather strap texture, top-down, subtle creases"
+    }
+  ],
+  "created": "2026-12-18T15:47:17Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7097,
+  "dims": [
+    0.679,
+    0.703,
+    0.85
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 6,
+    "looks_like": "Ein grobes Holzfass mit Eisenbändern, dem jedoch der Henkel, die vertikalen Lederriemen und die ausgeprägte Bauchigkeit fehlen.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      6
+    ],
+    "criteria": {
+      "silhouette": 6,
+      "teile": 5,
+      "proportionen": 6,
+      "details": 5
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grobes Holzfass mit Eisenbändern, dem jedoch der Henkel, die vertikalen Lederriemen und die ausgeprägte Bauchigkeit fehlen.",
+      "geometry_problems": [
+        "Henkel fehlt: Füge seitlich einen gebogenen Lederhenkel mit Metallbeschlägen und Nieten hinzu.",
+        "Vertikale Lederriemen fehlen: Füge zwei Lederriemen seitlich hinzu, die oberen Eisenkranz mit dem Mittelband verbinden.",
+        "Oberer Eisenkranz zu schmal: Verbreitere den oberen Eisenring und forme seine Unterkante gezackt mit Nieten.",
+        "Bauchigkeit unzureichend: Verjünge das Fass nach oben und unten stärker, sodass die Mitte deutlich breiter ist."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1091464,
+    "model.fbx": 1610012
+  }
+}

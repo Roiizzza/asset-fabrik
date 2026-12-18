@@ -1,0 +1,110 @@
+{
+  "id": "medieval-stone-bridge",
+  "name": "Medieval Stone Bridge",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "A sturdy arched stone bridge with iron railings, suitable for crossing a river or moat in a fantasy village.",
+  "tags": [
+    "bridge",
+    "stone",
+    "iron",
+    "hand-painted"
+  ],
+  "size_m": [
+    6.0,
+    3.0,
+    4.5
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7A7065",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered medieval stone texture, top-down, subtle moss in crevices"
+    },
+    {
+      "name": "mortar",
+      "color": "#9A9085",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse mortar texture, top-down, dark grey with fine sand grains"
+    },
+    {
+      "name": "iron",
+      "color": "#3A2E25",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable aged wrought iron texture, top-down, rust speckles and hammer marks"
+    }
+  ],
+  "created": "2026-12-18T15:42:40Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10451,
+  "dims": [
+    3.413,
+    9.286,
+    4.5
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Eine Low-Poly Steinbrücke mit Turm rechts, jedoch mit zwei Bögen statt einem und fehlender linker Rampe/Fundament.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 1,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 5,
+      "details": 5
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine Low-Poly Steinbrücke mit Turm rechts, jedoch mit zwei Bögen statt einem und fehlender linker Rampe/Fundament.",
+      "geometry_problems": [
+        "Fundament links: Ersetze den Bogen durch einen breiten massiven Quader (ca. 1,5 m breit, 1,0 m hoch) und forme die Rampe links ansteigend zur Fahrbahn.",
+        "Bogen rechts: Entferne den zusätzlichen Bogen rechts neben dem Mittelpfeiler und ersetze ihn durch einen massiven rechteckigen Pfeiler unter der Fahrbahn.",
+        "Geländer: Ersetze das Seil-/Kettengeländer durch einzelne dünne Zylinder mit Kegelspitzen in regelmäßigen Abständen auf der Fahrbahn.",
+        "Turm: Verringere die Breite auf ca. 1,5 m und erhöhe die Höhe auf ca. 3,0 m, damit das Verhältnis Breite zu Höhe ca. 1:2 beträgt."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1128188,
+    "model.fbx": 1949180
+  }
+}

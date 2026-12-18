@@ -1,0 +1,152 @@
+{
+  "id": "oak-bookshelf",
+  "name": "Oak Bookshelf",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "A tall oak bookshelf with three shelves, iron brackets, and a carved cornice, perfect for a wizard's study.",
+  "tags": [
+    "bookshelf",
+    "oak",
+    "iron",
+    "furniture"
+  ],
+  "size_m": [
+    1.0,
+    0.35,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "oak",
+      "color": "#8f7253",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak panel texture, top-down, prominent grain and subtle darkening"
+    },
+    {
+      "name": "iron",
+      "color": "#41464a",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable forged iron bracket texture, top-down, hammered finish"
+    },
+    {
+      "name": "dark_stain",
+      "color": "#35312c",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark wood stain texture, top-down, matte finish"
+    }
+  ],
+  "created": "2026-12-18T16:07:57Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 7820,
+  "dims": [
+    1.128,
+    0.491,
+    2.0
+  ],
+  "poly_budget": 6200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grob proportioniertes Eichenbücherschrank-Modell ohne die charakteristischen Eisenbeschläge und Blattreliefs, mit glatter Rückwand statt senkrechter Bretter.",
+    "passes": 1,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 3,
+    "scores": [
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grob proportioniertes Eichenbücherschrank-Modell ohne die charakteristischen Eisenbeschläge und Blattreliefs, mit glatter Rückwand statt senkrechter Bretter.",
+      "geometry_problems": [
+        "Füge fehlende Eisenbeschläge an der Vorderseite hinzu: zentrales Muschel-/Blattornament mit Ranken, obere Eckbeschläge, mittig große Scharnierbeschläge beidseits, Rauten- und Sockelbeschläge sowie Nieten gemäß Referenz.",
+        "Füge unter der abgestuften Kranzplatte ein dunkles Friesband mit Blattrelief hinzu.",
+        "Gebe dem oberen Eichen-Stirnbalken eine geschwungene Unterkante statt der aktuellen geraden Kante.",
+        "Gestalte die Rückwand aus sichtbaren senkrechten Brettern statt der aktuellen glatten Fläche."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein generisches hölzernes Bücherregal ohne überhängenden Kranz, volutenförmige Füße und Eisenbeschläge, mit falscher Innenaufteilung und glatter Rückwand.",
+      "geometry_problems": [
+        "Kranzplatte oben hinzufügen: abgestuft und überhängend um ca. 0.05 m, mit dunklem Friesband und geschwungener Stirnbalken-Unterkante.",
+        "An den unteren Ecken volutenförmig geschnitzte Blockfüße hinzufügen, Höhe ca. 0.1 m.",
+        "Rückwand durch senkrechte Bretter ersetzen statt glatte dunkle Platte.",
+        "Innenaufteilung auf zwei flache Böden und drei offene Fächer anpassen statt vieler kleiner Fächer."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein schlanker Holzschrank mit geschwungenem oberen Abschluss und fehlenden Eisenbeschlägen, der nur grob an ein Bücherregal erinnert.",
+      "geometry_problems": [
+        "Oberer Kranz: Geschwungene Wellenform entfernen und durch abgestufte, flach überhängende Kranzplatte ersetzen, Überhang ca. 0.05 m nach außen.",
+        "Unterer Bereich: Geschlossene Front mit zwei Feldern entfernen und durch offenes Fach mit massivem Boden sowie vorspringender Sockelleiste (ca. 0.03 m) ersetzen.",
+        "Füße: Kleine runde Stummel an den unteren Ecken durch volutenförmige Blockfüße ersetzen, Höhe ca. 0.1 m, Breite ca. 0.1 m.",
+        "Korpus-Tiefe: Seitenwände von schmaler Säulenform auf parallele Wände mit Tiefe ca. 0.35 m erweitern."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1104184,
+    "model.fbx": 1726444
+  }
+}

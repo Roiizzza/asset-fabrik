@@ -1,0 +1,168 @@
+{
+  "id": "hand-painted-fantasy-war-horn",
+  "name": "Hand-Painted Fantasy War Horn",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein reich verziertes Signalhorn aus Hornmaterial mit Eisenbeschlägen, Mundstück und Tragriemen. Wirkt handbemalt mit abgenutzten Kanten und warmen Erdtönen.",
+  "tags": [
+    "horn",
+    "signal",
+    "fantasy",
+    "medieval",
+    "hand-painted"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "horn",
+      "color": "#d4a86b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable polished horn texture, translucent amber and brown bands, subtle growth rings, hand-painted style, top-down view"
+    },
+    {
+      "name": "iron",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron texture, dark grey with hammer marks, slight rust spots, hand-painted stylized, top-down view"
+    },
+    {
+      "name": "leather",
+      "color": "#5c3a21",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, dark brown, visible grain and creases, hand-painted fantasy style, top-down view"
+    }
+  ],
+  "created": "2026-12-18T14:56:21Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 6759,
+  "verts": 4990,
+  "dims": [
+    1.057,
+    0.397,
+    0.55
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein stilisiertes Signalhorn mit Mundstück, Metallbändern und Lederriemen in gedämpften Grau- und Brauntönen.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      7,
+      3
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 6,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein stilisiertes Signalhorn mit Mundstück, Metallbändern und Lederriemen in gedämpften Grau- und Brauntönen.",
+      "geometry_problems": [
+        "Mundstück: um 0.03 m verkürzen und um 0.02 m schmaler machen, um besser zum Hornkörper zu passen",
+        "Metallbänder: gleichmäßiger verteilen und um 0.01 m enger an den Hornkörper anlegen",
+        "Hornöffnung: Durchmesser um 0.02 m reduzieren und Kante schärfen"
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 6
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein türkis-blaues Signalhorn mit braunen Lederriemen und grauen Eisenbeschlägen, das nicht den geplanten warmen Erdtönen entspricht.",
+      "geometry_problems": [],
+      "texture_fixes": 1,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stilisiertes, graublaues Low-Poly-Signalhorn mit metallischen Bändern und langem Griff, das nicht nach handbemaltem Fantasy-Hornmaterial aussieht.",
+      "geometry_problems": [
+        "Griff: Verkürze den Griff um ca. 0.1 m und verdicke ihn, damit er im Verhältnis zum Hornkörper stimmig ist.",
+        "Hornspitze: Verlängere die vordere Hornöffnung um ca. 0.05 m und forme sie konischer aus.",
+        "Metallbänder: Mache die Bänder schmaler und platziere sie gleichmäßiger am Hornkörper.",
+        "Tragegurt: Füge einen sichtbaren Leder-Tragegurt am Hornkörper hinzu, der hinten verläuft."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 7,
+        "proportionen": 5,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 3,
+      "looks_like": "Ein niedrig-polygonales Signalhorn in Rot-Schwarz-Weiß mit gelbem Mundstück und Trichterrand, ohne erkennbare Horn-, Eisen- oder Lederteile.",
+      "geometry_problems": [
+        "Mundstück: Durchmesser um ca. 0.08m verringern und Länge um 0.04m nach vorne erhöhen.",
+        "Rohr: Gesamtlänge um ca. 0.2m nach hinten verlängern, um die Zielgröße von 0.55m zu erreichen.",
+        "Trichter: Öffnung um 0.06m vergrößern und Trichterteil um 0.1m nach vorne ausdehnen.",
+        "Beschläge: Drei separate Eisenringe als Beschläge an den Rohrverbindungen hinzufügen, jeder ca. 0.02m dick."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 4,
+        "details": 2
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 795568,
+    "model.fbx": 1738764
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "bec-de-corbin-war-hammer",
+  "name": "Bec de Corbin War Hammer",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein einhändiger Kriegshammer mit hammerförmigem Schlagkopf und spitzem Schnabel (Bec de Corbin) an langem Stiel. Langetten, Lederwicklung und birnenförmiger Knauf sind klar geometrisch aufgelöst.",
+  "tags": [
+    "hammer",
+    "polearm",
+    "anti-armor",
+    "steel",
+    "ash"
+  ],
+  "size_m": [
+    0.1,
+    0.1,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "hardened_steel",
+      "color": "#c0c0c0",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished steel texture, sharp highlights, subtle hammer marks, battle scratches, top-down view"
+    },
+    {
+      "name": "ash_wood",
+      "color": "#9b8a6f",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted ash wood grain, pale warm tone, straight grain, oil finish, top-down view"
+    },
+    {
+      "name": "brown_leather",
+      "color": "#4a3728",
+      "roughness": 0.88,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wrapped leather grip texture, dark brown, overlapping spirals, worn smooth, top-down view"
+    }
+  ],
+  "created": "2026-12-18T14:45:34Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 2056,
+  "verts": 1559,
+  "dims": [
+    0.273,
+    0.138,
+    0.7
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein stilisierter Kriegshammer mit spitzem Kopf und Stiel, der eher einer Morgenstern- oder Fantasy-Keule als einem spezifischen Bec de Corbin aehnelt.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      4,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 6,
+      "proportionen": 7,
+      "details": 4
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein symmetrischer einhändiger Kriegshammer mit zwei flachen Schlagseiten, aber ohne den charakteristischen spitzen Schnabel (Bec de Corbin).",
+      "geometry_problems": [
+        "Kopf: Fehlender spitzer Schnabel; stattdessen symmetrische zweiseitige Kopfgeometrie. Einen spitzen Schnabel (ca. 0.12–0.15 m lang) an einer Seite hinzufügen und die gegenüberliegende Seite als flachen Schlagkopf ausbilden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 5
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein symmetrischer, doppelköpfiger Streithammer ohne den charakteristischen Schnabel (Beak) eines Bec de Corbin.",
+      "geometry_problems": [
+        "Kopf: Die symmetrische Doppelklinge muss in einen Hammerkopf mit einem spitzen Schnabel (Beak) auf einer Seite geändert werden, ca. 0.15 m lang.",
+        "Kopf: Es fehlt eine obere Spitze auf dem Kopf, ca. 0.1 m lang.",
+        "Kopf: Die Breite des Kopfes ist zu groß und wirkt wie eine Axt, muss auf ca. 0.08 m reduziert werden."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 3,
+        "teile": 5,
+        "proportionen": 5,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stilisierter Kriegshammer mit spitzem Kopf und Stiel, der eher einer Morgenstern- oder Fantasy-Keule als einem spezifischen Bec de Corbin aehnelt.",
+      "geometry_problems": [
+        "Kopf: Umformen zum asymmetrischen Bec-de-Corbin-Profil mit separater Schlagflaeche und langem Schnabel (ca. 0.15m), aktuell symmetrischer Spike-Cluster.",
+        "Schaft: Langetten (Metallstreifen) vom Kopf bis zur Griffmitte hinzufuegen.",
+        "Griff: Durchgehende Lederwicklung modellieren statt isolierter Ringe (Laenge ca. 0.2m).",
+        "Knauf: Birnenfoermigen Knauf am Stielende ausarbeiten (Hoehe ca. 0.05m)."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein symmetrischer einhändiger Kriegshammer mit runden Kopfenden und ohne den charakteristischen langen Schnabel einer Bec de Corbin.",
+      "geometry_problems": [
+        "Hammerkopf: Fehlenden langen spitzen Schnabel (Bec) an einer Seite hinzufügen und Kopf verlängern/flacher gestalten, Gesamtlänge ca. 0.12 m, Schnabel ca. 0.15 m lang nach vorne gerichtet, statt symmetrischer runder Enden.",
+        "Griff: Lederwicklung mit überlappenden Spiralen am Griff modellieren, ca. 0.25 m lang, mittig am Stiel, statt glatter brauner Oberfläche.",
+        "Knauf: Birnenförmigen Knauf am Stielende vergrößern und klarer herausarbeiten, Höhe ca. 0.04 m, statt aktuell zu klein."
+      ],
+      "texture_fixes": 0,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 284980,
+    "model.fbx": 1264492
+  }
+}

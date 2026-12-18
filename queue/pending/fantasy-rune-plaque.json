@@ -44,6 +44,7 @@
   "trellis_prompt": "hand-painted fantasy rune plaque with iron frame",
   "build_notes": "Start with a thin box for the stone slab. Carve rune grooves by subtracting narrow boxes from the slab surface. Surround the slab with a rectangular iron frame built from four thin boxes. Add corner brackets as small prisms at each frame junction. Attach a wooden backing box behind the slab. Place two torus loops on the top edge for hanging. Scatter tiny cylinder rivets along the frame. Finish with a central cylindrical boss as a decorative focal point.",
   "created": "2026-12-17T22:01:18Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 1/10 unter Mindestwert 5 (trellis)"
 }

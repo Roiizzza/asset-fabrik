@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T16:03:46Z",
-  "pending": 29,
+  "updated": "2026-12-18T16:08:42Z",
+  "pending": 22,
   "failed": 152,
-  "today": 12,
+  "today": 19,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 12,
-    "trixie": 12,
-    "vera": 32,
-    "ida": 29
+    "flo": 19,
+    "trixie": 19,
+    "vera": 47,
+    "ida": 22
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 68,
-      "pending": 10
+      "assets": 75,
+      "pending": 3
     },
     {
       "slot": "B",
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 269,
+  "total": 276,
   "recent": [
+    {
+      "id": "oak-bookshelf",
+      "name": "Oak Bookshelf",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-18T16:07:57Z"
+    },
     {
       "id": "cartoon-chunky-teleporter",
       "name": "Cartoon Chunky Teleporter",
@@ -54,6 +61,20 @@
       "created": "2026-12-18T16:01:26Z"
     },
     {
+      "id": "map-war-table",
+      "name": "Map War Table",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T15:58:39Z"
+    },
+    {
+      "id": "forge-bellows",
+      "name": "Forge Bellows",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T15:57:09Z"
+    },
+    {
       "id": "sci-fi-hard-surface-cable-splicer",
       "name": "Sci-Fi Hard Surface Cable Splicer",
       "score": null,
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T15:52:32Z"
-    },
-    {
-      "id": "medieval-stocks-pillory",
-      "name": "Medieval Stocks Pillory",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-18T15:22:58Z"
-    },
-    {
-      "id": "modular-data-vault",
-      "name": "Modular Data Vault",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-18T15:21:30Z"
-    },
-    {
-      "id": "cartoon-chunky-mine-cart",
-      "name": "Cartoon Chunky Mine Cart",
-      "score": 8,
-      "method": "trellis",
-      "created": "2026-12-18T15:08:56Z"
     }
   ]
 }
