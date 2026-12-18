@@ -1,0 +1,46 @@
+{
+  "id": "dockside-directory-pylon",
+  "name": "Dockside Directory Pylon",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Eine schlanke Wegweiser-Stele mit drei versetzten Schildkassetten, geometrischen Pfeilen und leuchtenden Kanten. Sie eignet sich als gut sichtbares Orientierungselement für Docks, Hangars und Stationskorridore.",
+  "tags": [
+    "signage",
+    "pylon",
+    "station"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.72,
+    0.48,
+    2.35
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#263640",
+      "roughness": 0.42,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark blue-gray brushed metal texture with subtle machining lines, fine scratches and minimal clean edge wear, sci-fi industrial finish, top-down"
+    },
+    {
+      "name": "cool_alloy",
+      "color": "#91A3AE",
+      "roughness": 0.34,
+      "metallic": 0.65,
+      "texture_prompt": "seamless tileable pale cool-gray coated metal texture with subtle micrograin, sparse fine scratches and clean technical panel wear, top-down"
+    },
+    {
+      "name": "cyan_light",
+      "color": "#39D7E8",
+      "roughness": 0.24,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a tall dockside directory pylon, isolated on a plain neutral gray background, three-quarter view, narrow armored spine on a heavy rectangular base, three offset layered sign cassettes with simple geometric arrow insets, pale alloy faceplates, dark gunmetal side rails, thin cyan emissive edges, clean technical sci-fi hard surface game asset, no readable writing, no characters, no log",
+  "trellis_prompt": "sci-fi directory pylon, gunmetal sign panels and cyan light strips",
+  "build_notes": "Use a wide flat base box and a shorter beveled plinth to support a tall rectangular spine. Stack three slightly offset sign cassettes on the front, with shallow prism arrow inserts and thin cyan edge strips. Add two side armor rails, a top cap, and a rear access box to give the silhouette depth. Keep the panels blank except for the geometric arrows, and use chunky bevel-ready forms throughout.",
+  "created": "2026-12-18T18:04:59Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "thermal-exchange-unit",
+  "name": "Thermal Exchange Unit",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein freistehender Kühlungsblock mit zwei oberen Lüftern, massiven Kühlrippen und einer cyanfarbenen Statusleiste. Die überschaubaren, wuchtigen Einzelteile vermitteln eine belastbare industrielle Stationstechnik.",
+  "tags": [
+    "cooling",
+    "industrial",
+    "station"
+  ],
+  "poly_budget": 6800,
+  "size_m": [
+    1.35,
+    0.85,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#263640",
+      "roughness": 0.42,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark blue-gray brushed metal texture with subtle machining lines, fine scratches and minimal clean edge wear, sci-fi industrial finish, top-down"
+    },
+    {
+      "name": "cool_alloy",
+      "color": "#91A3AE",
+      "roughness": 0.34,
+      "metallic": 0.65,
+      "texture_prompt": "seamless tileable pale cool-gray coated metal texture with subtle micrograin, sparse fine scratches and clean technical panel wear, top-down"
+    },
+    {
+      "name": "cyan_light",
+      "color": "#39D7E8",
+      "roughness": 0.24,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a freestanding sci-fi thermal exchange unit, isolated on a plain neutral gray background, three-quarter view, tall beveled metal cabinet on four block feet, thick horizontal cooling fins, two large top-mounted fan housings with simple geometric blades, side service covers, short oversized rear pipes, gunmetal and pale cool-gray alloy panels, vertical cyan status strip, clean technic",
+  "trellis_prompt": "sci-fi thermal exchanger, gunmetal cabinet, twin fans, cyan glow",
+  "build_notes": "Build the main cabinet as a tall beveled box on four short block feet, with a separate recessed front panel. Add seven thick horizontal cooling fins, two side service covers, and a vertical cyan status strip. Place two squat cylinder fan housings on the top, using torus rims and four broad box blades in each opening. Finish with a rear manifold made from three oversized cylinders and a flat top cap, keeping the pipework sparse and easy to read.",
+  "created": "2026-12-18T18:04:59Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

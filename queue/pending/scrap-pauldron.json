@@ -1,0 +1,48 @@
+{
+  "id": "scrap-pauldron",
+  "name": "Scrap Pauldron",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Eine schwere Schulterpanzerung aus zusammengeschweißtem Schrottmetall mit Nieten, Lederriemen und einem inneren Polster. Robuste Hard-Surface-Formen dominieren das Design.",
+  "tags": [
+    "armor",
+    "shoulder",
+    "pauldron",
+    "scrap",
+    "wasteland"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.4,
+    0.3,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "rusty_steel",
+      "color": "#4a3b32",
+      "roughness": 0.9,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted heavy steel plate texture, pitted surface, orange brown rust streaks, top-down view"
+    },
+    {
+      "name": "leather_straps",
+      "color": "#2b1b0e",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, visible pores and cracks, dark brown, top-down view"
+    },
+    {
+      "name": "padding_cloth",
+      "color": "#333333",
+      "roughness": 1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dirty canvas fabric texture, coarse weave, dark grey, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a post-apocalyptic scrap metal pauldron, heavy welded plates, visible bolts and rivets, leather straps with metal buckles, weathered rust textures, isolated on neutral background, orthographic view",
+  "trellis_prompt": "post-apocalyptic scrap metal pauldron armor welded plates",
+  "build_notes": "The main shell consists of three large bent boxes angled to form a curved shoulder cap. A row of cylinders acts as rivets along the seams. Two leather straps are flat boxes with buckle boxes at ends. Inner padding is a softer scaled box lining the concave side. A single cone forms a decorative spike on the outer edge. A torus serves as an attachment ring for a cape or pauldron connector. The rear flange is a separate angled box for neck protection.",
+  "created": "2026-12-18T17:48:14Z",
+  "attempts": 0
+}

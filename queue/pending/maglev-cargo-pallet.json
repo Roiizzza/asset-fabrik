@@ -1,0 +1,49 @@
+{
+  "id": "maglev-cargo-pallet",
+  "name": "Maglev Cargo Pallet",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Eine schwebende Frachtpalette mit vier Repulsor-Spulen, Kontrollmodul, Eckenverriegelungen und Antennenmast. Rein geometrisches Hard-Surface-Design für Sci-Fi-Logistik.",
+  "tags": [
+    "maglev",
+    "cargo",
+    "pallet",
+    "hover",
+    "logistics",
+    "sci-fi"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    2.0,
+    1.5,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#aaaacc",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable brushed sci-fi hull metal panel texture, subtle hex grid, cool silver blue, top-down view"
+    },
+    {
+      "name": "coil_emissive",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing energy coil texture, cyan electric arcs, emissive map ready, top-down view"
+    },
+    {
+      "name": "panel_glass",
+      "color": "#88ddff",
+      "roughness": 0,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable transparent sci-fi glass panel texture, faint circuit lines, slight reflection, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a sci-fi hard surface maglev cargo pallet, rectangular deck, four cylindrical repulsor units with glowing coils, corner locking mechanisms, central control panel, antenna mast, clean panel lines, isolated on neutral background, orthographic view",
+  "trellis_prompt": "sci-fi hard surface maglev cargo pallet repulsor coils",
+  "build_notes": "The main deck is a large flat box with beveled edges. Four cylinders at corners house the repulsor coils, each capped with a torus ring. A central box serves as the control unit with a glass panel face. Four smaller boxes at deck corners act as cargo locks. A thin cylinder with a cone top forms the antenna mast. Two rectangular boxes on the sides are battery modules. The underside has four flat boxes as landing skids. Hull plating details are thin boxes on the deck surface.",
+  "created": "2026-12-18T17:48:14Z",
+  "attempts": 0
+}

@@ -1,0 +1,42 @@
+{
+  "id": "armillary-sphere-astrolabe",
+  "name": "Armillary Sphere Astrolabe",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein astronomisches Messinstrument aus ineinanderliegenden Messingringen auf einem gedrehten Holzsockel. Zeigt Himmelskoordinaten und dient als Schmuckstueck in Magiertuermen oder Gelehrtenstuben.",
+  "tags": [
+    "astrolabe",
+    "astronomy",
+    "brass",
+    "scholar",
+    "arcane"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.4,
+    0.4,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "polished_brass",
+      "color": "#c9a84c",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass metal texture, warm golden yellow, subtle scratches, hand-painted highlights, fantasy style"
+    },
+    {
+      "name": "dark_walnut",
+      "color": "#3d2314",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark walnut wood texture, fine grain, deep brown, hand-painted style, top-down view"
+    }
+  ],
+  "image_prompt": "Medieval fantasy hand-painted armillary sphere astrolabe, concentric brass rings (meridian, equator, ecliptic) with central sphere, mounted on turned dark wood base with decorative knobs, intricate but geometric, isolated on neutral background",
+  "trellis_prompt": "stylized hand-painted brass armillary sphere on wooden base, medieval fantasy",
+  "build_notes": "The base is a stack of three cylinders: a wide flat foot, a tapered column, and a decorative capital. The central sphere is a low-poly icosphere. Three major rings (meridian, equator, horizon) are thick torus primitives rotated 90 degrees apart. Two smaller rings (ecliptic, hour) are thinner torus primitives tilted at angles. A thin cylinder forms the axial rod through the center. Small cones cap the rod ends.",
+  "created": "2026-12-18T17:49:12Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

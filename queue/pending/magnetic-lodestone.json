@@ -1,0 +1,48 @@
+{
+  "id": "magnetic-lodestone",
+  "name": "Magnetic Lodestone",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein natürlich gewachsener Magnetstein mit sichtbaren Eisenerzadern, kristallinen Auswüchsen und runischen Gravuren. Eine mystische Naturformation als hartes Oberflächen-Objekt.",
+  "tags": [
+    "lodestone",
+    "magnetite",
+    "crystal",
+    "runic",
+    "magic"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.5,
+    0.4,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "dark_stone",
+      "color": "#3d3d3d",
+      "roughness": 0.9,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark basalt stone texture, rough porous surface, subtle magnetic dust shimmer, top-down view"
+    },
+    {
+      "name": "raw_crystal",
+      "color": "#88ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable raw quartz crystal cluster texture, translucent facets, icy blue tint, top-down view"
+    },
+    {
+      "name": "iron_vein",
+      "color": "#555555",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable raw iron ore vein texture, metallic luster, dark grey, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy magnetic lodestone, irregular prismatic rock shape, glowing blue crystal facets, metallic iron veins running through stone, carved runic symbols, painterly stylized textures, isolated on neutral background, orthographic view",
+  "trellis_prompt": "hand-painted fantasy magnetic lodestone crystal iron veins",
+  "build_notes": "The core rock is a large irregular prism with beveled edges. Three clusters of cones and prisms represent crystal outcroppings on top and sides. Thin boxes embedded in the surface depict iron veins. A flat box base stabilizes the stone. Rune symbols are extruded thin boxes on the main face. Small scattered boxes simulate magnetic particle debris. A torus lies at the base as an ancient chain anchor. Thin vertical boxes represent surface cracks.",
+  "created": "2026-12-18T17:48:14Z",
+  "attempts": 0
+}

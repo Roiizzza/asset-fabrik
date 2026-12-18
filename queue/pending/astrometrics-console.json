@@ -1,0 +1,46 @@
+{
+  "id": "astrometrics-console",
+  "name": "Astrometrics Console",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein freistehendes Navigations- und Kartenterminal mit geneigtem Display, blockigen Tasten und beleuchtetem Sockel. Die klare Silhouette und die zweifarbigen Metallpaneele entsprechen dem technischen Look des Pakets.",
+  "tags": [
+    "console",
+    "navigation",
+    "terminal"
+  ],
+  "poly_budget": 4600,
+  "size_m": [
+    1.2,
+    0.85,
+    1.38
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#263640",
+      "roughness": 0.42,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark blue-gray brushed metal texture with subtle machining lines, fine scratches and minimal clean edge wear, sci-fi industrial finish, top-down"
+    },
+    {
+      "name": "cool_alloy",
+      "color": "#91A3AE",
+      "roughness": 0.34,
+      "metallic": 0.65,
+      "texture_prompt": "seamless tileable pale cool-gray coated metal texture with subtle micrograin, sparse fine scratches and clean technical panel wear, top-down"
+    },
+    {
+      "name": "cyan_light",
+      "color": "#39D7E8",
+      "roughness": 0.24,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a freestanding astrometrics navigation console, isolated on a plain neutral gray background, three-quarter front view, tapered armored pedestal, sloped dark display with a thin cyan luminous border, projecting control shelf with chunky keys, layered cool-gray metal panels and gunmetal side plates, clean technical sci-fi hard surface game asset, restrained cyan accent lighting, studi",
+  "trellis_prompt": "gunmetal sci-fi astrometrics console, sloped screen, cyan glow",
+  "build_notes": "Start with a wide beveled base box and a tapered prism pedestal occupying the lower two-thirds of the object. Mount a sloped box-shaped console housing on top, with a separate dark screen inset and a thin cyan emissive border. Add a projecting keyboard shelf, two side cheek plates, six blocky keys, and a rear service panel. Place narrow light strips on the pedestal and base, keeping the display and controls clearly readable from the front.",
+  "created": "2026-12-18T18:04:59Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

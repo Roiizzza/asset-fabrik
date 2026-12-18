@@ -1,0 +1,48 @@
+{
+  "id": "neon-ramen-bowl",
+  "name": "Neon Ramen Bowl",
+  "category": "food",
+  "style": "retro arcade",
+  "description": "Eine stilisierte Ramen-Schale im Neon-Look mit klobigen Nudelblöcken, Ei-Hälfte und Narutomaki-Scheiben. Alles aus primitiven Formen gebaut für einen retro-arcade-typischen Low-Poly-Look.",
+  "tags": [
+    "ramen",
+    "noodles",
+    "neon",
+    "bowl",
+    "japanese"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.3,
+    0.3,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "ceramic",
+      "color": "#f0f0f0",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white ceramic texture, subtle glossy speckles, top-down view"
+    },
+    {
+      "name": "neon_plastic",
+      "color": "#ffcc00",
+      "roughness": 0.4,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable glowing neon plastic texture, slight voxel grid pattern, top-down view"
+    },
+    {
+      "name": "wood_chopsticks",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable lacquered wood texture, fine grain lines, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a retro arcade style neon ramen bowl, low poly, blocky noodles, sliced egg, narutomaki, chopsticks, bright cyan and magenta rim lighting, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "retro arcade neon ramen bowl low poly blocky noodles",
+  "build_notes": "The bowl is a hollowed cylinder with a thick torus rim. Noodles are long boxes grouped in a wavy block formation. The egg half is a sphere cut in half, topped with a yellow box yolk. Narutomaki is a cylinder with a pink swirl pattern made from thin boxes. Chopsticks are two tapered boxes. Steam puffs are stacked flattened spheres. A base ring is a flat cylinder under the bowl.",
+  "created": "2026-12-18T17:48:14Z",
+  "attempts": 0
+}

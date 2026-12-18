@@ -1,0 +1,46 @@
+{
+  "id": "hull-inspection-drone",
+  "name": "Hull Inspection Drone",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompaktes, unbemanntes Inspektionsfahrzeug mit kantigem Rumpf, vier Hubmodulen und cyanfarbenen Leuchtstreifen. Robuste Metallpaneele und gut lesbare Anbauteile machen es ideal für orbitale Werften und Raumstationen.",
+  "tags": [
+    "drone",
+    "inspection",
+    "hover"
+  ],
+  "poly_budget": 5600,
+  "size_m": [
+    1.65,
+    1.25,
+    0.58
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#263640",
+      "roughness": 0.42,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark blue-gray brushed metal texture with subtle machining lines, fine scratches and minimal clean edge wear, sci-fi industrial finish, top-down"
+    },
+    {
+      "name": "cool_alloy",
+      "color": "#91A3AE",
+      "roughness": 0.34,
+      "metallic": 0.65,
+      "texture_prompt": "seamless tileable pale cool-gray coated metal texture with subtle micrograin, sparse fine scratches and clean technical panel wear, top-down"
+    },
+    {
+      "name": "cyan_light",
+      "color": "#39D7E8",
+      "roughness": 0.24,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Concept art of a compact unmanned hull inspection drone, isolated on a plain neutral gray background, three-quarter view, flat angular central hull, four corner lift pods with downward nozzles, layered gunmetal armor panels, pale alloy edging, cyan emissive strips, front sensor bar and rear service block, clean technical sci-fi hard surface game asset, realistic proportions, studio lighting, no ch",
+  "trellis_prompt": "angular sci-fi inspection drone, gunmetal armor and cyan light strips",
+  "build_notes": "Build the central hull from a low beveled box with a shallow prism nose, approximately 0.9 m long and 0.28 m high. Attach four rectangular thruster pods at the corners, each with a short vertical cylinder nozzle and a thin cyan emissive ring. Add a top service hatch, rear battery block, two side armor strips, and a projecting front sensor bar as separate parts. Finish with two underside landing skids and narrow emissive strips along the hull, keeping every form angular and robust.",
+  "created": "2026-12-18T18:04:59Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "irradiated-warning-totem",
+  "name": "Irradiated Warning Totem",
+  "category": "decoration",
+  "style": "post-apocalyptic",
+  "description": "Ein hoher Warntotem aus Stahlträgern mit drehbaren Warnflügeln, Solarpanel, Antenne und Betonfuß. Blinkt im Wasteland vor Strahlungszonen.",
+  "tags": [
+    "totem",
+    "warning",
+    "radiation",
+    "hazard",
+    "wasteland",
+    "prop"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.4,
+    0.4,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "weathered_steel",
+      "color": "#555555",
+      "roughness": 0.8,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable weathered structural steel texture, peeling paint, rust patches, bolt holes, top-down view"
+    },
+    {
+      "name": "solar_glass",
+      "color": "#1a1a2e",
+      "roughness": 0.1,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable solar panel texture, dark blue photovoltaic cells, grid lines, top-down view"
+    },
+    {
+      "name": "concrete_base",
+      "color": "#999999",
+      "roughness": 1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough concrete texture, aggregate stones, cracks, grey, top-down view"
+    }
+  ],
+  "image_prompt": "concept art of a post-apocalyptic irradiated warning totem, tall steel pole, three rotating hazard fins with yellow black stripes, solar panel box, antenna mast, heavy concrete base, bolt clusters, cable spool, blinking light, isolated on neutral background, orthographic view",
+  "trellis_prompt": "post-apocalyptic irradiated warning totem hazard fins solar",
+  "build_notes": "The central pole is a tall cylinder. Three large boxes are bolted at 120 degrees as warning fins. A flat box on top holds the solar panel. A thin cylinder with a cone extends as the antenna. The base is a wide flat cylinder of concrete. Clusters of small cylinders represent bolt heads on flanges. A torus lies at the base as a cable spool. A small box with emissive material sits atop the pole as the hazard light.",
+  "created": "2026-12-18T17:48:14Z",
+  "attempts": 0
+}
