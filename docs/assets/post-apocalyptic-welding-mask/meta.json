@@ -11,7 +11,6 @@
     "scrap",
     "protection"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.3,
     0.25,
@@ -39,10 +38,33 @@
       "texture_prompt": "seamless tileable worn leather strap, stitching holes, cracks, dark brown, top-down"
     }
   ],
-  "image_prompt": "post-apocalyptic welding mask, riveted scrap metal plates, rectangular dark tinted visor, thick leather head straps with metal buckles, rust and dirt weathering, isolated on neutral background, game asset render",
-  "trellis_prompt": "post-apocalyptic scrap welding mask dark visor leather straps game asset",
-  "build_notes": "The face shield is a curved box (arched top) made from 3 scaled boxes welded together. The visor is a thin inset box with dark glass material. Two cylindrical bolts hold the visor frame. The headband is a thick torus flattened on top/bottom. Two leather straps are flattened boxes wrapping around the torus. A small cylinder on top serves as a pivot hinge. A flattened cone acts as a nose guard.",
-  "created": "2026-12-17T14:14:15Z",
-  "attempts": 2,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "created": "2026-12-18T17:14:47Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10714,
+  "dims": [
+    0.233,
+    0.236,
+    0.22
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1119744,
+    "model.fbx": 1915580
+  }
 }

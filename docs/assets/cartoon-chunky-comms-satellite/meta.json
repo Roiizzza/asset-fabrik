@@ -1,0 +1,69 @@
+{
+  "id": "cartoon-chunky-comms-satellite",
+  "name": "Cartoon Chunky Comms Satellite",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Ein quadratischer Satellitenkörper mit zwei großen, faltbaren Solarflügeln und einer überdimensionierten Schüsselantenne im Comic-Look.",
+  "tags": [
+    "satellite",
+    "space",
+    "communication",
+    "solar",
+    "cartoon"
+  ],
+  "size_m": [
+    1.5,
+    1.5,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "white_panel",
+      "color": "#f0f0f0",
+      "roughness": 0.4,
+      "metallic": 0.6
+    },
+    {
+      "name": "solar_blue",
+      "color": "#3a7bd5",
+      "roughness": 0.2,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable solar panel grid, hexagonal cells, dark blue reflective, top-down"
+    },
+    {
+      "name": "gold_foil",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-18T17:04:30Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11062,
+  "dims": [
+    1.303,
+    1.303,
+    1.0
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1152448,
+    "model.fbx": 2029548
+  }
+}

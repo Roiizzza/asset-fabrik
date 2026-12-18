@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-18T17:01:30Z",
-  "count": 303,
+  "generated": "2026-12-18T17:16:34Z",
+  "count": 306,
   "usable": 27,
-  "triangles": 2655138,
+  "triangles": 2685137,
   "by_pack": {
     "Allrounder": {
-      "count": 173,
+      "count": 176,
       "categories": {
-        "characters-accessories": 23,
+        "characters-accessories": 24,
         "food": 21,
-        "nature": 20,
+        "nature": 21,
         "vehicles": 18,
         "weapons": 15,
         "furniture": 13,
@@ -17,8 +17,8 @@
         "containers": 11,
         "architecture": 10,
         "decoration": 10,
-        "tools": 10,
-        "sci-fi": 9
+        "sci-fi": 10,
+        "tools": 10
       }
     },
     "Mittelalter-Fantasy": {
@@ -942,6 +942,40 @@
       "bytes": {
         "model.glb": 1115408,
         "model.fbx": 1864988
+      }
+    },
+    {
+      "id": "post-apocalyptic-welding-mask",
+      "name": "Post-Apocalyptic Welding Mask",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.233,
+        0.236,
+        0.22
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T17:14:47Z",
+      "method": "trellis",
+      "tags": [
+        "accessory",
+        "headgear",
+        "welding",
+        "scrap",
+        "protection"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-welding-mask/model.glb",
+        "preview": "assets/post-apocalyptic-welding-mask/preview.webp",
+        "fbx": "assets/post-apocalyptic-welding-mask/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1119744,
+        "model.fbx": 1915580
       }
     },
     {
@@ -3170,6 +3204,41 @@
       }
     },
     {
+      "id": "hand-painted-fantasy-stone-cairn",
+      "name": "Hand-Painted Fantasy Stone Cairn",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        1.934,
+        1.944,
+        1.2
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:52:34Z",
+      "method": "trellis",
+      "tags": [
+        "nature",
+        "cairn",
+        "stone",
+        "fantasy",
+        "hand-painted",
+        "landmark"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-stone-cairn/model.glb",
+        "preview": "assets/hand-painted-fantasy-stone-cairn/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-stone-cairn/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1203188,
+        "model.fbx": 2278748
+      }
+    },
+    {
       "id": "hand-painted-fantasy-tree-stump",
       "name": "Hand-Painted Fantasy Tree Stump",
       "theme": null,
@@ -4201,6 +4270,40 @@
       "bytes": {
         "model.glb": 1139988,
         "model.fbx": 2002860
+      }
+    },
+    {
+      "id": "cartoon-chunky-comms-satellite",
+      "name": "Cartoon Chunky Comms Satellite",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.303,
+        1.303,
+        1.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T17:04:30Z",
+      "method": "trellis",
+      "tags": [
+        "satellite",
+        "space",
+        "communication",
+        "solar",
+        "cartoon"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-comms-satellite/model.glb",
+        "preview": "assets/cartoon-chunky-comms-satellite/preview.webp",
+        "fbx": "assets/cartoon-chunky-comms-satellite/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1152448,
+        "model.fbx": 2029548
       }
     },
     {

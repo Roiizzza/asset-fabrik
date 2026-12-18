@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T17:01:30Z",
-  "count": 303,
+  "generated": "2026-12-18T17:16:34Z",
+  "count": 306,
   "categories": {
     "props": 27,
     "tools": 27,
     "containers": 27,
     "architecture": 27,
+    "sci-fi": 26,
     "weapons": 26,
     "furniture": 26,
     "decoration": 26,
-    "sci-fi": 25,
     "vehicles": 25,
-    "characters-accessories": 23,
-    "nature": 23,
+    "characters-accessories": 24,
+    "nature": 24,
     "food": 21
   },
   "license": {
@@ -20,6 +20,82 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "post-apocalyptic-welding-mask",
+      "name": "Post-Apocalyptic Welding Mask",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Eine improvisierte Schweißmaske aus Blechplatten, einem dunklen Sichtfenster und Lederriemen, zusammengeschweißt aus Schrottmetall.",
+      "tags": [
+        "accessory",
+        "headgear",
+        "welding",
+        "scrap",
+        "protection"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.233,
+        0.236,
+        0.22
+      ],
+      "created": "2026-12-18T17:14:47Z",
+      "method": "trellis",
+      "materials": [
+        "scrap_metal",
+        "dark_glass",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-welding-mask/model.glb",
+        "preview": "assets/post-apocalyptic-welding-mask/preview.webp",
+        "fbx": "assets/post-apocalyptic-welding-mask/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1119744,
+        "model.fbx": 1915580
+      },
+      "review": null
+    },
+    {
+      "id": "cartoon-chunky-comms-satellite",
+      "name": "Cartoon Chunky Comms Satellite",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein quadratischer Satellitenkörper mit zwei großen, faltbaren Solarflügeln und einer überdimensionierten Schüsselantenne im Comic-Look.",
+      "tags": [
+        "satellite",
+        "space",
+        "communication",
+        "solar",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.303,
+        1.303,
+        1.0
+      ],
+      "created": "2026-12-18T17:04:30Z",
+      "method": "trellis",
+      "materials": [
+        "white_panel",
+        "solar_blue",
+        "gold_foil"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-comms-satellite/model.glb",
+        "preview": "assets/cartoon-chunky-comms-satellite/preview.webp",
+        "fbx": "assets/cartoon-chunky-comms-satellite/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1152448,
+        "model.fbx": 2029548
+      },
+      "review": null
+    },
     {
       "id": "two-handed-war-maul",
       "name": "Two-Handed War Maul",
@@ -324,6 +400,44 @@
       "bytes": {
         "model.glb": 1132600,
         "model.fbx": 1852924
+      },
+      "review": null
+    },
+    {
+      "id": "hand-painted-fantasy-stone-cairn",
+      "name": "Hand-Painted Fantasy Stone Cairn",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein ausgewogener Steinhaufen aus fünf flachen, runden Steinen mit Moosflecken und einem Runenstein obenauf.",
+      "tags": [
+        "nature",
+        "cairn",
+        "stone",
+        "fantasy",
+        "hand-painted",
+        "landmark"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.934,
+        1.944,
+        1.2
+      ],
+      "created": "2026-12-18T16:52:34Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "moss"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-stone-cairn/model.glb",
+        "preview": "assets/hand-painted-fantasy-stone-cairn/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-stone-cairn/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1203188,
+        "model.fbx": 2278748
       },
       "review": null
     },

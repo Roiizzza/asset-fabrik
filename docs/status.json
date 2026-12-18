@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T17:01:30Z",
-  "pending": 5,
-  "failed": 154,
-  "today": 46,
+  "updated": "2026-12-18T17:16:34Z",
+  "pending": 1,
+  "failed": 155,
+  "today": 49,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 46,
-    "trixie": 46,
-    "vera": 74,
-    "ida": 5
+    "flo": 49,
+    "trixie": 49,
+    "vera": 77,
+    "ida": 1
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 0
     }
   ],
-  "total": 303,
+  "total": 306,
   "recent": [
+    {
+      "id": "post-apocalyptic-welding-mask",
+      "name": "Post-Apocalyptic Welding Mask",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T17:14:47Z"
+    },
+    {
+      "id": "cartoon-chunky-comms-satellite",
+      "name": "Cartoon Chunky Comms Satellite",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T17:04:30Z"
+    },
     {
       "id": "two-handed-war-maul",
       "name": "Two-Handed War Maul",
@@ -73,20 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:54:33Z"
-    },
-    {
-      "id": "medieval-cannon-on-wheels",
-      "name": "Medieval Cannon on Wheels",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:53:53Z"
-    },
-    {
-      "id": "medieval-heavy-sideboard",
-      "name": "Medieval Heavy Sideboard",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:52:42Z"
     }
   ]
 }
