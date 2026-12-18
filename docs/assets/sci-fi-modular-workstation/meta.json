@@ -10,7 +10,6 @@
     "modular",
     "furniture"
   ],
-  "poly_budget": 5000,
   "size_m": [
     1.2,
     0.6,
@@ -32,9 +31,33 @@
       "texture_prompt": "seamless tileable clear glass texture with faint reflections, top-down"
     }
   ],
-  "image_prompt": "Sci-fi modular workstation, clean lines, metal frame, glass tabletop, cable tray, monitor stand, isolated on neutral background",
-  "trellis_prompt": "low-poly sci-fi workstation metal frame glass top cable tray monitor stand",
-  "build_notes": "Make a 1.2x0.6x0.04m box for glass tabletop. Add four tapered cylinders (radius 0.04m base, 0.02m top, height 0.71m) at corners for legs. Connect legs with two horizontal boxes (1.1x0.05x0.05m) as support beams. Add a thin box (1.1x0.1x0.02m) under tabletop for cable tray. Place a small box (0.3x0.2x0.4m) on tabletop for monitor stand.",
-  "created": "2026-12-18T18:19:45Z",
-  "attempts": 0
+  "created": "2026-12-18T18:55:12Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9295,
+  "dims": [
+    1.103,
+    0.474,
+    0.75
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1103948,
+    "model.fbx": 1771564
+  }
 }

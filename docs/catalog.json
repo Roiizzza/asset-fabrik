@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T18:46:38Z",
-  "count": 322,
+  "generated": "2026-12-18T18:56:14Z",
+  "count": 325,
   "categories": {
     "containers": 29,
     "decoration": 29,
+    "furniture": 28,
     "weapons": 28,
     "props": 28,
-    "furniture": 27,
     "vehicles": 27,
     "sci-fi": 27,
     "tools": 27,
     "architecture": 27,
-    "characters-accessories": 25,
-    "nature": 25,
+    "nature": 26,
+    "characters-accessories": 26,
     "food": 23
   },
   "license": {
@@ -20,6 +20,116 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "sci-fi-modular-workstation",
+      "name": "Sci-Fi Modular Workstation",
+      "category": "furniture",
+      "style": "sci-fi",
+      "theme": null,
+      "description": "A sleek modular workstation with a rectangular tabletop, four tapered legs, two support beams, a cable tray, and a monitor stand, all built from boxes and cylinders.",
+      "tags": [
+        "workstation",
+        "sci-fi",
+        "modular",
+        "furniture"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.103,
+        0.474,
+        0.75
+      ],
+      "created": "2026-12-18T18:55:12Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "glass_top"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-modular-workstation/model.glb",
+        "preview": "assets/sci-fi-modular-workstation/preview.webp",
+        "fbx": "assets/sci-fi-modular-workstation/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1103948,
+        "model.fbx": 1771564
+      },
+      "review": null
+    },
+    {
+      "id": "hand-painted-fantasy-arcane-crystal",
+      "name": "Hand-Painted Fantasy Arcane Crystal",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Eine schwebende, geometrische Arkan-Kristallformation auf einem runenverzierten Steinsockel, gehalten von goldenen Metallbändern.",
+      "tags": [
+        "magic",
+        "crystal",
+        "fantasy",
+        "arcane",
+        "prop"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.654,
+        0.654,
+        0.7
+      ],
+      "created": "2026-12-18T18:52:07Z",
+      "method": "trellis",
+      "materials": [
+        "crystal",
+        "metal_bands",
+        "stone_base"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-arcane-crystal/model.glb",
+        "preview": "assets/hand-painted-fantasy-arcane-crystal/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-arcane-crystal/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1117060,
+        "model.fbx": 1948460
+      },
+      "review": null
+    },
+    {
+      "id": "retro-arcade-pixel-cap",
+      "name": "Retro Arcade Pixel Cap",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "A low-poly pixel-art style baseball cap with a flat brim, crown, top button, visor, and four side vent cylinders.",
+      "tags": [
+        "cap",
+        "pixel",
+        "retro",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.181,
+        0.258,
+        0.15
+      ],
+      "created": "2026-12-18T18:46:49Z",
+      "method": "trellis",
+      "materials": [
+        "cap_fabric",
+        "button_metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-cap/model.glb",
+        "preview": "assets/retro-arcade-pixel-cap/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-cap/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1078140,
+        "model.fbx": 1586556
+      },
+      "review": null
+    },
     {
       "id": "ironbound-coffer",
       "name": "Ironbound Coffer",

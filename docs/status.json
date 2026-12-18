@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T18:46:38Z",
-  "pending": 12,
+  "updated": "2026-12-18T18:56:14Z",
+  "pending": 18,
   "failed": 156,
-  "today": 65,
+  "today": 68,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 65,
-    "trixie": 65,
-    "vera": 93,
-    "ida": 12
+    "flo": 68,
+    "trixie": 68,
+    "vera": 96,
+    "ida": 18
   },
   "themes": [
     {
@@ -20,18 +20,39 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 86,
-      "pending": 0
+      "pending": 2
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 52,
-      "pending": 7
+      "pending": 11
     }
   ],
-  "total": 322,
+  "total": 325,
   "recent": [
+    {
+      "id": "sci-fi-modular-workstation",
+      "name": "Sci-Fi Modular Workstation",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:55:12Z"
+    },
+    {
+      "id": "hand-painted-fantasy-arcane-crystal",
+      "name": "Hand-Painted Fantasy Arcane Crystal",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:52:07Z"
+    },
+    {
+      "id": "retro-arcade-pixel-cap",
+      "name": "Retro Arcade Pixel Cap",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:46:49Z"
+    },
     {
       "id": "ironbound-coffer",
       "name": "Ironbound Coffer",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:34:10Z"
-    },
-    {
-      "id": "post-apocalyptic-hardtack-biscuit",
-      "name": "Post-Apocalyptic Hardtack Biscuit",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:33:10Z"
-    },
-    {
-      "id": "thermal-exchange-unit",
-      "name": "Thermal Exchange Unit",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:31:41Z"
-    },
-    {
-      "id": "neon-ramen-bowl",
-      "name": "Neon Ramen Bowl",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:27:31Z"
     }
   ]
 }

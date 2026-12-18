@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T18:46:38Z",
-  "count": 322,
+  "generated": "2026-12-18T18:56:14Z",
+  "count": 325,
   "usable": 27,
-  "triangles": 2826840,
+  "triangles": 2856839,
   "by_pack": {
     "Allrounder": {
-      "count": 184,
+      "count": 187,
       "categories": {
-        "characters-accessories": 25,
+        "characters-accessories": 26,
         "food": 23,
-        "nature": 22,
+        "nature": 23,
         "vehicles": 19,
         "weapons": 16,
-        "furniture": 13,
+        "furniture": 14,
         "props": 13,
         "containers": 12,
         "decoration": 11,
@@ -1047,6 +1047,39 @@
       "bytes": {
         "model.glb": 1072864,
         "model.fbx": 1792668
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-cap",
+      "name": "Retro Arcade Pixel Cap",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.181,
+        0.258,
+        0.15
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:46:49Z",
+      "method": "trellis",
+      "tags": [
+        "cap",
+        "pixel",
+        "retro",
+        "accessory"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-cap/model.glb",
+        "preview": "assets/retro-arcade-pixel-cap/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-cap/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1078140,
+        "model.fbx": 1586556
       }
     },
     {
@@ -3270,6 +3303,39 @@
       }
     },
     {
+      "id": "sci-fi-modular-workstation",
+      "name": "Sci-Fi Modular Workstation",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "sci-fi",
+      "tris": 9999,
+      "dims": [
+        1.103,
+        0.474,
+        0.75
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:55:12Z",
+      "method": "trellis",
+      "tags": [
+        "workstation",
+        "sci-fi",
+        "modular",
+        "furniture"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-modular-workstation/model.glb",
+        "preview": "assets/sci-fi-modular-workstation/preview.webp",
+        "fbx": "assets/sci-fi-modular-workstation/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1103948,
+        "model.fbx": 1771564
+      }
+    },
+    {
       "id": "cartoon-chunky-bonsai-tree",
       "name": "Cartoon Chunky Bonsai Tree",
       "theme": null,
@@ -3370,6 +3436,40 @@
       "bytes": {
         "model.glb": 1174780,
         "model.fbx": 2191228
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-arcane-crystal",
+      "name": "Hand-Painted Fantasy Arcane Crystal",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.654,
+        0.654,
+        0.7
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:52:07Z",
+      "method": "trellis",
+      "tags": [
+        "magic",
+        "crystal",
+        "fantasy",
+        "arcane",
+        "prop"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-arcane-crystal/model.glb",
+        "preview": "assets/hand-painted-fantasy-arcane-crystal/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-arcane-crystal/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1117060,
+        "model.fbx": 1948460
       }
     },
     {

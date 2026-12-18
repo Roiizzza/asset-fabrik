@@ -11,7 +11,6 @@
     "arcane",
     "prop"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.35,
     0.35,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted dark stone texture, mossy cracks, runic carvings, top-down view"
     }
   ],
-  "image_prompt": "Hand-painted fantasy style 3D asset of a large geometric arcane crystal cluster floating above a runic stone base, bound by ornate gold bands, isolated on neutral background, soft painterly lighting, concept art style",
-  "trellis_prompt": "hand-painted fantasy arcane crystal on stone base",
-  "build_notes": "The main crystal is a cluster of 5-7 elongated hexagonal prisms and pyramids intersecting at the center. Three gold torus rings encircle the cluster horizontally. The base is a flattened cube with 4 corner boxes as feet. 3-4 small prism shards float nearby. Rune plates are thin boxes on base faces.",
-  "created": "2026-12-18T18:26:00Z",
-  "attempts": 0
+  "created": "2026-12-18T18:52:07Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11554,
+  "dims": [
+    0.654,
+    0.654,
+    0.7
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1117060,
+    "model.fbx": 1948460
+  }
 }
