@@ -39,14 +39,14 @@
       "texture_prompt": "seamless tileable aged oak plank texture, top-down, visible grain and knots"
     }
   ],
-  "created": "2026-12-18T16:18:55Z",
+  "created": "2026-12-18T16:34:00Z",
   "theme": "medieval",
   "method": "trellis",
-  "tris": 10000,
-  "verts": 10546,
+  "tris": 6172,
+  "verts": 4230,
   "dims": [
-    0.9,
-    0.129,
+    0.899,
+    0.104,
     0.9
   ],
   "poly_budget": 4200,
@@ -65,7 +65,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 1101868,
-    "model.fbx": 1733228
+    "model.glb": 712940,
+    "model.fbx": 1577932
   }
 }

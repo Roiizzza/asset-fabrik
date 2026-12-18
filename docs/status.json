@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T16:26:16Z",
-  "pending": 13,
+  "updated": "2026-12-18T16:37:38Z",
+  "pending": 25,
   "failed": 152,
   "today": 28,
   "cap": 192,
@@ -12,7 +12,7 @@
     "flo": 28,
     "trixie": 28,
     "vera": 56,
-    "ida": 13
+    "ida": 25
   },
   "themes": [
     {
@@ -20,18 +20,39 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 78,
-      "pending": 0
+      "pending": 4
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 45,
-      "pending": 2
+      "pending": 5
     }
   ],
   "total": 285,
   "recent": [
+    {
+      "id": "grindstone-wheel",
+      "name": "Grindstone Wheel",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:36:34Z"
+    },
+    {
+      "id": "fantasy-rune-plaque",
+      "name": "Fantasy Rune Plaque",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:34:00Z"
+    },
+    {
+      "id": "leather-scroll-case",
+      "name": "Leather Scroll Case",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:33:29Z"
+    },
     {
       "id": "sci-fi-hard-surface-holo-table-projector",
       "name": "Sci-Fi Hard Surface Holo-Table Projector",
@@ -40,32 +61,11 @@
       "created": "2026-12-18T16:25:18Z"
     },
     {
-      "id": "grindstone-wheel",
-      "name": "Grindstone Wheel",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:22:34Z"
-    },
-    {
       "id": "orbital-comms-array",
       "name": "Orbital Comms Array",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:22:12Z"
-    },
-    {
-      "id": "leather-scroll-case",
-      "name": "Leather Scroll Case",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:20:28Z"
-    },
-    {
-      "id": "fantasy-rune-plaque",
-      "name": "Fantasy Rune Plaque",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:18:55Z"
     },
     {
       "id": "sci-fi-hard-surface-drone-dock",

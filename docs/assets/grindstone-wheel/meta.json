@@ -38,14 +38,14 @@
       "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey, hammer marks, rust streaks near joints"
     }
   ],
-  "created": "2026-12-18T16:22:34Z",
+  "created": "2026-12-18T16:36:34Z",
   "theme": "medieval",
   "method": "trellis",
-  "tris": 10000,
-  "verts": 9547,
+  "tris": 7592,
+  "verts": 6013,
   "dims": [
-    1.125,
-    0.527,
+    1.055,
+    0.45,
     1.05
   ],
   "poly_budget": 6000,
@@ -64,7 +64,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 1127104,
-    "model.fbx": 1852668
+    "model.glb": 877492,
+    "model.fbx": 1729516
   }
 }

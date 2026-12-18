@@ -38,14 +38,14 @@
       "texture_prompt": "seamless tileable hand-painted sealing wax texture, deep red, smooth with slight drips, impression of a crest"
     }
   ],
-  "created": "2026-12-18T16:20:28Z",
+  "created": "2026-12-18T16:33:29Z",
   "theme": "medieval",
   "method": "trellis",
-  "tris": 8195,
-  "verts": 5627,
+  "tris": 9534,
+  "verts": 7032,
   "dims": [
-    2.592,
-    3.053,
+    2.5,
+    0.905,
     0.75
   ],
   "poly_budget": 3500,
@@ -64,7 +64,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 911208,
-    "model.fbx": 1587420
+    "model.glb": 1065452,
+    "model.fbx": 1723532
   }
 }

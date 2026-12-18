@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T16:26:16Z",
+  "generated": "2026-12-18T16:37:38Z",
   "count": 285,
   "usable": 27,
-  "triangles": 2500720,
+  "triangles": 2495823,
   "by_pack": {
     "Allrounder": {
       "count": 162,
@@ -6060,15 +6060,15 @@
       "paket": "Mittelalter-Fantasy",
       "category": "containers",
       "style": "medieval fantasy hand-painted",
-      "tris": 8195,
+      "tris": 9534,
       "dims": [
-        2.592,
-        3.053,
+        2.5,
+        0.905,
         0.75
       ],
       "score": null,
       "usable": false,
-      "created": "2026-12-18T16:20:28Z",
+      "created": "2026-12-18T16:33:29Z",
       "method": "trellis",
       "tags": [
         "scroll",
@@ -6082,8 +6082,8 @@
         "fbx": "assets/leather-scroll-case/model.fbx"
       },
       "bytes": {
-        "model.glb": 911208,
-        "model.fbx": 1587420
+        "model.glb": 1065452,
+        "model.fbx": 1723532
       }
     },
     {
@@ -6375,15 +6375,15 @@
       "paket": "Mittelalter-Fantasy",
       "category": "decoration",
       "style": "medieval fantasy hand-painted",
-      "tris": 10000,
+      "tris": 6172,
       "dims": [
-        0.9,
-        0.129,
+        0.899,
+        0.104,
         0.9
       ],
       "score": null,
       "usable": false,
-      "created": "2026-12-18T16:18:55Z",
+      "created": "2026-12-18T16:34:00Z",
       "method": "trellis",
       "tags": [
         "plaque",
@@ -6398,8 +6398,8 @@
         "fbx": "assets/fantasy-rune-plaque/model.fbx"
       },
       "bytes": {
-        "model.glb": 1101868,
-        "model.fbx": 1733228
+        "model.glb": 712940,
+        "model.fbx": 1577932
       }
     },
     {
@@ -7385,15 +7385,15 @@
       "paket": "Mittelalter-Fantasy",
       "category": "props",
       "style": "medieval fantasy hand-painted",
-      "tris": 10000,
+      "tris": 7592,
       "dims": [
-        1.125,
-        0.527,
+        1.055,
+        0.45,
         1.05
       ],
       "score": null,
       "usable": false,
-      "created": "2026-12-18T16:22:34Z",
+      "created": "2026-12-18T16:36:34Z",
       "method": "trellis",
       "tags": [
         "grindstone",
@@ -7407,8 +7407,8 @@
         "fbx": "assets/grindstone-wheel/model.fbx"
       },
       "bytes": {
-        "model.glb": 1127104,
-        "model.fbx": 1852668
+        "model.glb": 877492,
+        "model.fbx": 1729516
       }
     },
     {
