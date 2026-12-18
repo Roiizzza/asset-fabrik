@@ -1,25 +1,63 @@
 {
-  "generated": "2026-12-18T18:32:41Z",
-  "count": 312,
+  "generated": "2026-12-18T18:35:33Z",
+  "count": 317,
   "categories": {
+    "decoration": 29,
     "props": 28,
-    "decoration": 28,
+    "vehicles": 27,
     "sci-fi": 27,
     "weapons": 27,
     "tools": 27,
     "containers": 27,
     "architecture": 27,
-    "vehicles": 26,
     "furniture": 26,
-    "characters-accessories": 24,
-    "nature": 24,
-    "food": 21
+    "characters-accessories": 25,
+    "nature": 25,
+    "food": 22
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "scrap-pauldron",
+      "name": "Scrap Pauldron",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Eine schwere Schulterpanzerung aus zusammengeschweißtem Schrottmetall mit Nieten, Lederriemen und einem inneren Polster. Robuste Hard-Surface-Formen dominieren das Design.",
+      "tags": [
+        "armor",
+        "shoulder",
+        "pauldron",
+        "scrap",
+        "wasteland"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.248,
+        0.17,
+        0.25
+      ],
+      "created": "2026-12-18T18:34:10Z",
+      "method": "trellis",
+      "materials": [
+        "rusty_steel",
+        "leather_straps",
+        "padding_cloth"
+      ],
+      "files": {
+        "glb": "assets/scrap-pauldron/model.glb",
+        "preview": "assets/scrap-pauldron/preview.webp",
+        "fbx": "assets/scrap-pauldron/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1129312,
+        "model.fbx": 2007756
+      },
+      "review": null
+    },
     {
       "id": "thermal-exchange-unit",
       "name": "Thermal Exchange Unit",
@@ -57,6 +95,82 @@
       "review": null
     },
     {
+      "id": "neon-ramen-bowl",
+      "name": "Neon Ramen Bowl",
+      "category": "food",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Eine stilisierte Ramen-Schale im Neon-Look mit klobigen Nudelblöcken, Ei-Hälfte und Narutomaki-Scheiben. Alles aus primitiven Formen gebaut für einen retro-arcade-typischen Low-Poly-Look.",
+      "tags": [
+        "ramen",
+        "noodles",
+        "neon",
+        "bowl",
+        "japanese"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.103,
+        0.096,
+        0.15
+      ],
+      "created": "2026-12-18T18:27:31Z",
+      "method": "trellis",
+      "materials": [
+        "ceramic",
+        "neon_plastic",
+        "wood_chopsticks"
+      ],
+      "files": {
+        "glb": "assets/neon-ramen-bowl/model.glb",
+        "preview": "assets/neon-ramen-bowl/preview.webp",
+        "fbx": "assets/neon-ramen-bowl/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123488,
+        "model.fbx": 1808684
+      },
+      "review": null
+    },
+    {
+      "id": "magnetic-lodestone",
+      "name": "Magnetic Lodestone",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein natürlich gewachsener Magnetstein mit sichtbaren Eisenerzadern, kristallinen Auswüchsen und runischen Gravuren. Eine mystische Naturformation als hartes Oberflächen-Objekt.",
+      "tags": [
+        "lodestone",
+        "magnetite",
+        "crystal",
+        "runic",
+        "magic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.719,
+        0.732,
+        0.6
+      ],
+      "created": "2026-12-18T18:19:58Z",
+      "method": "trellis",
+      "materials": [
+        "dark_stone",
+        "raw_crystal",
+        "iron_vein"
+      ],
+      "files": {
+        "glb": "assets/magnetic-lodestone/model.glb",
+        "preview": "assets/magnetic-lodestone/preview.webp",
+        "fbx": "assets/magnetic-lodestone/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123924,
+        "model.fbx": 1925612
+      },
+      "review": null
+    },
+    {
       "id": "hull-inspection-drone",
       "name": "Hull Inspection Drone",
       "category": "vehicles",
@@ -89,6 +203,45 @@
       "bytes": {
         "model.glb": 1122856,
         "model.fbx": 1928828
+      },
+      "review": null
+    },
+    {
+      "id": "maglev-cargo-pallet",
+      "name": "Maglev Cargo Pallet",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": null,
+      "description": "Eine schwebende Frachtpalette mit vier Repulsor-Spulen, Kontrollmodul, Eckenverriegelungen und Antennenmast. Rein geometrisches Hard-Surface-Design für Sci-Fi-Logistik.",
+      "tags": [
+        "maglev",
+        "cargo",
+        "pallet",
+        "hover",
+        "logistics",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.396,
+        0.179,
+        0.4
+      ],
+      "created": "2026-12-18T18:18:04Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "coil_emissive",
+        "panel_glass"
+      ],
+      "files": {
+        "glb": "assets/maglev-cargo-pallet/model.glb",
+        "preview": "assets/maglev-cargo-pallet/preview.webp",
+        "fbx": "assets/maglev-cargo-pallet/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1137100,
+        "model.fbx": 2055356
       },
       "review": null
     },
@@ -198,6 +351,45 @@
       "bytes": {
         "model.glb": 1095452,
         "model.fbx": 1662764
+      },
+      "review": null
+    },
+    {
+      "id": "irradiated-warning-totem",
+      "name": "Irradiated Warning Totem",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein hoher Warntotem aus Stahlträgern mit drehbaren Warnflügeln, Solarpanel, Antenne und Betonfuß. Blinkt im Wasteland vor Strahlungszonen.",
+      "tags": [
+        "totem",
+        "warning",
+        "radiation",
+        "hazard",
+        "wasteland",
+        "prop"
+      ],
+      "tris": 8003,
+      "dims": [
+        0.834,
+        1.41,
+        2.5
+      ],
+      "created": "2026-12-18T18:15:22Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_steel",
+        "solar_glass",
+        "concrete_base"
+      ],
+      "files": {
+        "glb": "assets/irradiated-warning-totem/model.glb",
+        "preview": "assets/irradiated-warning-totem/preview.webp",
+        "fbx": "assets/irradiated-warning-totem/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 904016,
+        "model.fbx": 1636828
       },
       "review": null
     },
@@ -14219,61 +14411,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -14326,6 +14463,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

@@ -11,7 +11,6 @@
     "scrap",
     "wasteland"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.4,
     0.3,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable dirty canvas fabric texture, coarse weave, dark grey, top-down view"
     }
   ],
-  "image_prompt": "concept art of a post-apocalyptic scrap metal pauldron, heavy welded plates, visible bolts and rivets, leather straps with metal buckles, weathered rust textures, isolated on neutral background, orthographic view",
-  "trellis_prompt": "post-apocalyptic scrap metal pauldron armor welded plates",
-  "build_notes": "The main shell consists of three large bent boxes angled to form a curved shoulder cap. A row of cylinders acts as rivets along the seams. Two leather straps are flat boxes with buckle boxes at ends. Inner padding is a softer scaled box lining the concave side. A single cone forms a decorative spike on the outer edge. A torus serves as an attachment ring for a cape or pauldron connector. The rear flange is a separate angled box for neck protection.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:34:10Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11347,
+  "dims": [
+    0.248,
+    0.17,
+    0.25
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1129312,
+    "model.fbx": 2007756
+  }
 }

@@ -11,7 +11,6 @@
     "bowl",
     "japanese"
   ],
-  "poly_budget": 4000,
   "size_m": [
     0.3,
     0.3,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable lacquered wood texture, fine grain lines, top-down view"
     }
   ],
-  "image_prompt": "concept art of a retro arcade style neon ramen bowl, low poly, blocky noodles, sliced egg, narutomaki, chopsticks, bright cyan and magenta rim lighting, isolated on neutral grey background, orthographic view",
-  "trellis_prompt": "retro arcade neon ramen bowl low poly blocky noodles",
-  "build_notes": "The bowl is a hollowed cylinder with a thick torus rim. Noodles are long boxes grouped in a wavy block formation. The egg half is a sphere cut in half, topped with a yellow box yolk. Narutomaki is a cylinder with a pink swirl pattern made from thin boxes. Chopsticks are two tapered boxes. Steam puffs are stacked flattened spheres. A base ring is a flat cylinder under the bowl.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:27:31Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7944,
+  "dims": [
+    0.103,
+    0.096,
+    0.15
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1123488,
+    "model.fbx": 1808684
+  }
 }

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T18:32:41Z",
-  "pending": 22,
+  "updated": "2026-12-18T18:35:34Z",
+  "pending": 17,
   "failed": 156,
-  "today": 55,
+  "today": 60,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 55,
-    "trixie": 55,
-    "vera": 83,
-    "ida": 22
+    "flo": 60,
+    "trixie": 60,
+    "vera": 88,
+    "ida": 17
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 7
     }
   ],
-  "total": 312,
+  "total": 317,
   "recent": [
+    {
+      "id": "scrap-pauldron",
+      "name": "Scrap Pauldron",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:34:10Z"
+    },
     {
       "id": "thermal-exchange-unit",
       "name": "Thermal Exchange Unit",
@@ -40,11 +47,32 @@
       "created": "2026-12-18T18:31:41Z"
     },
     {
+      "id": "neon-ramen-bowl",
+      "name": "Neon Ramen Bowl",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:27:31Z"
+    },
+    {
+      "id": "magnetic-lodestone",
+      "name": "Magnetic Lodestone",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:19:58Z"
+    },
+    {
       "id": "hull-inspection-drone",
       "name": "Hull Inspection Drone",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:18:52Z"
+    },
+    {
+      "id": "maglev-cargo-pallet",
+      "name": "Maglev Cargo Pallet",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:18:04Z"
     },
     {
       "id": "dockside-directory-pylon",
@@ -59,34 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:16:37Z"
-    },
-    {
-      "id": "astrometrics-console",
-      "name": "Astrometrics Console",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:16:03Z"
-    },
-    {
-      "id": "ceremonial-dagger",
-      "name": "Ceremonial Dagger",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:15:12Z"
-    },
-    {
-      "id": "post-apocalyptic-welding-mask",
-      "name": "Post-Apocalyptic Welding Mask",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T17:14:47Z"
-    },
-    {
-      "id": "cartoon-chunky-comms-satellite",
-      "name": "Cartoon Chunky Comms Satellite",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T17:04:30Z"
     }
   ]
 }

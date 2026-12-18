@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-18T18:32:41Z",
-  "count": 312,
+  "generated": "2026-12-18T18:35:34Z",
+  "count": 317,
   "usable": 27,
-  "triangles": 2737277,
+  "triangles": 2785279,
   "by_pack": {
     "Allrounder": {
-      "count": 177,
+      "count": 182,
       "categories": {
-        "characters-accessories": 24,
-        "food": 21,
-        "nature": 21,
-        "vehicles": 18,
+        "characters-accessories": 25,
+        "food": 22,
+        "nature": 22,
+        "vehicles": 19,
         "weapons": 16,
         "furniture": 13,
         "props": 13,
         "containers": 11,
+        "decoration": 11,
         "architecture": 10,
-        "decoration": 10,
         "sci-fi": 10,
         "tools": 10
       }
@@ -1187,6 +1187,40 @@
       }
     },
     {
+      "id": "scrap-pauldron",
+      "name": "Scrap Pauldron",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "tris": 10000,
+      "dims": [
+        0.248,
+        0.17,
+        0.25
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:34:10Z",
+      "method": "trellis",
+      "tags": [
+        "armor",
+        "shoulder",
+        "pauldron",
+        "scrap",
+        "wasteland"
+      ],
+      "files": {
+        "glb": "assets/scrap-pauldron/model.glb",
+        "preview": "assets/scrap-pauldron/preview.webp",
+        "fbx": "assets/scrap-pauldron/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1129312,
+        "model.fbx": 2007756
+      }
+    },
+    {
       "id": "wasteland-goggles",
       "name": "Wasteland Goggles",
       "theme": null,
@@ -1798,6 +1832,41 @@
       "bytes": {
         "model.glb": 1102656,
         "model.fbx": 1755276
+      }
+    },
+    {
+      "id": "irradiated-warning-totem",
+      "name": "Irradiated Warning Totem",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "decoration",
+      "style": "post-apocalyptic",
+      "tris": 8003,
+      "dims": [
+        0.834,
+        1.41,
+        2.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:15:22Z",
+      "method": "trellis",
+      "tags": [
+        "totem",
+        "warning",
+        "radiation",
+        "hazard",
+        "wasteland",
+        "prop"
+      ],
+      "files": {
+        "glb": "assets/irradiated-warning-totem/model.glb",
+        "preview": "assets/irradiated-warning-totem/preview.webp",
+        "fbx": "assets/irradiated-warning-totem/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 904016,
+        "model.fbx": 1636828
       }
     },
     {
@@ -2414,6 +2483,40 @@
       "bytes": {
         "model.glb": 1100540,
         "model.fbx": 1684572
+      }
+    },
+    {
+      "id": "neon-ramen-bowl",
+      "name": "Neon Ramen Bowl",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "retro arcade",
+      "tris": 9999,
+      "dims": [
+        0.103,
+        0.096,
+        0.15
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:27:31Z",
+      "method": "trellis",
+      "tags": [
+        "ramen",
+        "noodles",
+        "neon",
+        "bowl",
+        "japanese"
+      ],
+      "files": {
+        "glb": "assets/neon-ramen-bowl/model.glb",
+        "preview": "assets/neon-ramen-bowl/preview.webp",
+        "fbx": "assets/neon-ramen-bowl/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123488,
+        "model.fbx": 1808684
       }
     },
     {
@@ -3648,6 +3751,40 @@
       "bytes": {
         "model.glb": 1107100,
         "model.fbx": 1841916
+      }
+    },
+    {
+      "id": "magnetic-lodestone",
+      "name": "Magnetic Lodestone",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        0.719,
+        0.732,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:19:58Z",
+      "method": "trellis",
+      "tags": [
+        "lodestone",
+        "magnetite",
+        "crystal",
+        "runic",
+        "magic"
+      ],
+      "files": {
+        "glb": "assets/magnetic-lodestone/model.glb",
+        "preview": "assets/magnetic-lodestone/preview.webp",
+        "fbx": "assets/magnetic-lodestone/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123924,
+        "model.fbx": 1925612
       }
     },
     {
@@ -5299,6 +5436,41 @@
       "bytes": {
         "model.glb": 1137172,
         "model.fbx": 1956348
+      }
+    },
+    {
+      "id": "maglev-cargo-pallet",
+      "name": "Maglev Cargo Pallet",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.396,
+        0.179,
+        0.4
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:18:04Z",
+      "method": "trellis",
+      "tags": [
+        "maglev",
+        "cargo",
+        "pallet",
+        "hover",
+        "logistics",
+        "sci-fi"
+      ],
+      "files": {
+        "glb": "assets/maglev-cargo-pallet/model.glb",
+        "preview": "assets/maglev-cargo-pallet/preview.webp",
+        "fbx": "assets/maglev-cargo-pallet/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1137100,
+        "model.fbx": 2055356
       }
     },
     {

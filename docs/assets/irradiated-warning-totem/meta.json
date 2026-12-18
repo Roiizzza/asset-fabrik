@@ -12,7 +12,6 @@
     "wasteland",
     "prop"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.4,
     0.4,
@@ -41,9 +40,33 @@
       "texture_prompt": "seamless tileable rough concrete texture, aggregate stones, cracks, grey, top-down view"
     }
   ],
-  "image_prompt": "concept art of a post-apocalyptic irradiated warning totem, tall steel pole, three rotating hazard fins with yellow black stripes, solar panel box, antenna mast, heavy concrete base, bolt clusters, cable spool, blinking light, isolated on neutral background, orthographic view",
-  "trellis_prompt": "post-apocalyptic irradiated warning totem hazard fins solar",
-  "build_notes": "The central pole is a tall cylinder. Three large boxes are bolted at 120 degrees as warning fins. A flat box on top holds the solar panel. A thin cylinder with a cone extends as the antenna. The base is a wide flat cylinder of concrete. Clusters of small cylinders represent bolt heads on flanges. A torus lies at the base as a cable spool. A small box with emissive material sits atop the pole as the hazard light.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:15:22Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8003,
+  "verts": 5464,
+  "dims": [
+    0.834,
+    1.41,
+    2.5
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 904016,
+    "model.fbx": 1636828
+  }
 }

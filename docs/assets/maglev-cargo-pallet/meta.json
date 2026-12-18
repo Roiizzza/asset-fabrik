@@ -12,7 +12,6 @@
     "logistics",
     "sci-fi"
   ],
-  "poly_budget": 6000,
   "size_m": [
     2.0,
     1.5,
@@ -41,9 +40,33 @@
       "texture_prompt": "seamless tileable transparent sci-fi glass panel texture, faint circuit lines, slight reflection, top-down view"
     }
   ],
-  "image_prompt": "concept art of a sci-fi hard surface maglev cargo pallet, rectangular deck, four cylindrical repulsor units with glowing coils, corner locking mechanisms, central control panel, antenna mast, clean panel lines, isolated on neutral background, orthographic view",
-  "trellis_prompt": "sci-fi hard surface maglev cargo pallet repulsor coils",
-  "build_notes": "The main deck is a large flat box with beveled edges. Four cylinders at corners house the repulsor coils, each capped with a torus ring. A central box serves as the control unit with a glass panel face. Four smaller boxes at deck corners act as cargo locks. A thin cylinder with a cone top forms the antenna mast. Two rectangular boxes on the sides are battery modules. The underside has four flat boxes as landing skids. Hull plating details are thin boxes on the deck surface.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:18:04Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 14873,
+  "dims": [
+    0.396,
+    0.179,
+    0.4
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1137100,
+    "model.fbx": 2055356
+  }
 }

@@ -11,7 +11,6 @@
     "runic",
     "magic"
   ],
-  "poly_budget": 5000,
   "size_m": [
     0.5,
     0.4,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable raw iron ore vein texture, metallic luster, dark grey, top-down view"
     }
   ],
-  "image_prompt": "concept art of a hand-painted fantasy magnetic lodestone, irregular prismatic rock shape, glowing blue crystal facets, metallic iron veins running through stone, carved runic symbols, painterly stylized textures, isolated on neutral background, orthographic view",
-  "trellis_prompt": "hand-painted fantasy magnetic lodestone crystal iron veins",
-  "build_notes": "The core rock is a large irregular prism with beveled edges. Three clusters of cones and prisms represent crystal outcroppings on top and sides. Thin boxes embedded in the surface depict iron veins. A flat box base stabilizes the stone. Rune symbols are extruded thin boxes on the main face. Small scattered boxes simulate magnetic particle debris. A torus lies at the base as an ancient chain anchor. Thin vertical boxes represent surface cracks.",
-  "created": "2026-12-18T17:48:14Z",
-  "attempts": 0
+  "created": "2026-12-18T18:19:58Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10627,
+  "dims": [
+    0.719,
+    0.732,
+    0.6
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1123924,
+    "model.fbx": 1925612
+  }
 }
