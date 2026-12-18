@@ -37,6 +37,7 @@
   "trellis_prompt": "hand-painted medieval map war table oak raised rim iron brackets legs",
   "build_notes": "The tabletop is a thick box. The raised rim consists of four thinner boxes along the edges. Four legs are tapered cylinders (turned style) with torus details at top and bottom. Four stretchers (boxes) connect legs horizontally. Eight L-shaped corner brackets (boxes) sit at leg-to-top and leg-to-stretcher joints, each with cylinder rivets. A central support column (cylinder) runs from tabletop center to a floor stretcher cross. The surface features a shallow recessed map area (boolean difference or second box layer).",
   "created": "2026-12-16T15:48:37Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "attempts": 1,
+  "theme": "medieval",
+  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
 }
