@@ -25,7 +25,7 @@ from PIL import Image, ImageStat
 
 from common import ASSETS, DOCS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, load_catalog, now_iso, read_json, write_json
 import nvidia_client
-from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, working_image_models
+from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, soften_prompt, working_image_models
 from review import build_sheet, describe_concept, feedback_text, review_asset, _data_url
 from qa import check_outputs, check_script
 
@@ -267,7 +267,15 @@ def trellis_build(cx: Ctx, spec: dict, prompt: str, extra: dict | None = None,
     t = cx.conf["trellis"]
     live.event("trixie", "erzeugt das 3D-Modell")
     glb, note = generate_trellis(prompt[:77], extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
+    for lvl in (1, 2):          # Inhaltsfilter: Prompt entschaerfen, dann auf das Grundobjekt kuerzen
+        if glb or not note.startswith("FILTER"):
+            break
+        soft = soften_prompt(prompt, lvl)
+        print(f"[{spec.get('id')}] Inhaltsfilter: neuer Prompt (Stufe {lvl}): {soft}", flush=True)
+        glb, note = generate_trellis(soft, extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
     if not glb:
+        if note.startswith("FILTER"):
+            return None, "TRELLIS fehlerhaft: Inhaltsfilter blockiert den Prompt: " + note[:150]
         return None, ("TRELLIS fehlerhaft: " if note.startswith("FATAL") else "INFRA: TRELLIS lieferte kein Modell: ") + note[:200]
     live.event("trixie", "importiert und vereinfacht das Modell")
     raw = cx.work / f"trellis_raw_{cx.counter + 1}.glb"

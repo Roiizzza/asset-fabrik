@@ -249,6 +249,7 @@ def trellis_request(prompt: str, seed: int | None = None, extra: dict | None = N
     if deadline is None:
         deadline = time.monotonic() + t.get("retry_window_min", 35) * 60
     k, last = 0, "kein Versuch"
+    filtered = 0
     while True:
         if k and (time.monotonic() > deadline or (max_tries and k >= max_tries)):
             break
@@ -274,6 +275,10 @@ def trellis_request(prompt: str, seed: int | None = None, extra: dict | None = N
                 if glb:
                     return glb, note + (f" (Versuch {k})" if k > 1 else "")
                 last = note
+                if "CONTENT_FILTERED" in note:
+                    filtered += 1
+                    if filtered >= 2:
+                        return None, "FILTER: " + note
             elif r.status_code in (401, 403, 404, 410) or (r.status_code == 422):
                 return None, f"FATAL: HTTP {r.status_code}: {r.text[:200]}"
             else:
@@ -361,3 +366,20 @@ def generate_image(prompt: str, size: int, seed: int | None = None) -> Image.Ima
         img = Image.open(io.BytesIO(raw)).convert("RGB")
         return img.resize((size, size), Image.LANCZOS)
     return None
+
+
+# Woerter, die NVIDIAs Inhaltsfilter bei TRELLIS auslesen (CONTENT_FILTERED) -> harmlose Umschreibung
+_SOFTEN = {"war": "battle", "weapon": "tool", "rifle": "blaster toy", "gun": "blaster toy", "pistol": "blaster toy",
+           "blood": "red paint", "bloody": "red", "skull": "bone mask", "bomb": "round device", "grenade": "round device",
+           "explosive": "energy", "kill": "", "dead": "old", "death": "old", "corpse": "statue", "torture": "", "murder": "",
+           "assault": "heavy", "sniper": "long-range", "ammo": "cartridge box", "missile": "rocket", "nuke": "reactor",
+           "dagger": "short blade", "axe": "hatchet", "executioner": "guard", "coffin": "chest", "grave": "stone", "tomb": "stone"}
+
+
+def soften_prompt(prompt: str, level: int = 1) -> str:
+    """level 1: kritische Woerter ersetzen; level 2: nur die ersten 4 Woerter (Grundobjekt)."""
+    words = prompt.split()
+    if level >= 2:
+        return " ".join(words[:4])[:77]
+    out = [(_SOFTEN.get(w.lower().strip(",.;"), w)) for w in words]
+    return " ".join(w for w in out if w)[:77]

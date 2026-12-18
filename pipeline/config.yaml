@@ -40,7 +40,7 @@ trellis:
   candidates: 3               # TRELLIS-Varianten im ersten Durchlauf; die Pruefer-KI waehlt die beste
   correction_candidates: 2    # Varianten nach der Prompt-Korrektur
   timeout_s: 180              # Lesezeitlimit pro Anfrage (haengende Verbindungen nicht ewig halten)
-  retry_window_min: 12        # so lange wird ein Aufruf bei 500er-Fehlern/Timeouts immer wieder versucht
+  retry_window_min: 30        # so lange wird ein Aufruf bei 500er-Fehlern/Timeouts immer wieder versucht
   script_fallback: false      # true: bei Ausfall/schlechtem Ergebnis zusaetzlich per Blender-Skript bauen
   min_score: 5                # Mindest-Review-Score fuer TRELLIS-Ergebnisse
   target_tris: 10000          # Ziel nach dem automatischen Vereinfachen (Decimate)
