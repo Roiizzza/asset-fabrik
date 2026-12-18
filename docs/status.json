@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:55:15Z",
+  "updated": "2026-12-18T20:13:04Z",
   "pending": 25,
   "failed": 156,
   "today": 99,
@@ -32,6 +32,27 @@
   ],
   "total": 356,
   "recent": [
+    {
+      "id": "hardlight-barrier-emitter",
+      "name": "Hardlight Barrier Emitter",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T20:11:24Z"
+    },
+    {
+      "id": "plasma-arc-welder",
+      "name": "Plasma Arc Welder",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T20:09:28Z"
+    },
+    {
+      "id": "mag-lock-cargo-sled",
+      "name": "Mag-Lock Cargo Sled",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T20:07:47Z"
+    },
     {
       "id": "war-council-table",
       "name": "War Council Table",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:41:25Z"
-    },
-    {
-      "id": "vertical-lift-shaft-segment",
-      "name": "Vertical Lift Shaft Segment",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:40:07Z"
-    },
-    {
-      "id": "cute-pastel-macaron-tower",
-      "name": "Cute Pastel Macaron Tower",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:38:21Z"
-    },
-    {
-      "id": "cute-pastel-heart-mace",
-      "name": "Cute Pastel Heart Mace",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:37:45Z"
     }
   ]
 }

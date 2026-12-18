@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-18T19:55:14Z",
+  "generated": "2026-12-18T20:13:04Z",
   "count": 356,
   "categories": {
+    "props": 31,
     "sci-fi": 31,
     "architecture": 31,
-    "props": 31,
     "containers": 31,
-    "furniture": 30,
-    "vehicles": 30,
-    "weapons": 30,
     "tools": 30,
+    "vehicles": 30,
+    "furniture": 30,
+    "weapons": 30,
     "decoration": 30,
     "nature": 28,
     "food": 27,
@@ -20,6 +20,120 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "hardlight-barrier-emitter",
+      "name": "Hardlight Barrier Emitter",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein tragbarer Projektor für energiereiche Hardlight-Schilde. Zylindrischer Korpus mit drehbaren Emissionsringen und taktischem Display.",
+      "tags": [
+        "shield",
+        "deployable",
+        "defense",
+        "emitter",
+        "tactical"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.319,
+        1.111,
+        1.1
+      ],
+      "created": "2026-12-18T20:11:24Z",
+      "method": "trellis",
+      "materials": [
+        "chassis_metal",
+        "emitter_glass",
+        "ui_panel"
+      ],
+      "files": {
+        "glb": "assets/hardlight-barrier-emitter/model.glb",
+        "preview": "assets/hardlight-barrier-emitter/preview.webp",
+        "fbx": "assets/hardlight-barrier-emitter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1163224,
+        "model.fbx": 2055340
+      },
+      "review": null
+    },
+    {
+      "id": "plasma-arc-welder",
+      "name": "Plasma Arc Welder",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Schweres Handschweissgerät mit Plasmadüse, austauschbarem Energiemagazin und integriertem Kühlkörper. Für Rumpfreparaturen im Vakuum.",
+      "tags": [
+        "welder",
+        "plasma",
+        "repair",
+        "industrial",
+        "vacuum-rated"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.202,
+        0.22,
+        0.22
+      ],
+      "created": "2026-12-18T20:09:28Z",
+      "method": "trellis",
+      "materials": [
+        "tool_body",
+        "heat_sink",
+        "energy_cell"
+      ],
+      "files": {
+        "glb": "assets/plasma-arc-welder/model.glb",
+        "preview": "assets/plasma-arc-welder/preview.webp",
+        "fbx": "assets/plasma-arc-welder/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1150636,
+        "model.fbx": 2086748
+      },
+      "review": null
+    },
+    {
+      "id": "mag-lock-cargo-sled",
+      "name": "Mag-Lock Cargo Sled",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein flacher, schwebender Transportschlitten mit Magnetkufen und modularen Ladungsschienen. Kompakt, industriell, für Hangar- und Schiffseinsätze.",
+      "tags": [
+        "hover",
+        "cargo",
+        "logistics",
+        "maglock",
+        "utility"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.345,
+        0.541,
+        0.55
+      ],
+      "created": "2026-12-18T20:07:47Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "accent_trim",
+        "rubber_grip"
+      ],
+      "files": {
+        "glb": "assets/mag-lock-cargo-sled/model.glb",
+        "preview": "assets/mag-lock-cargo-sled/preview.webp",
+        "fbx": "assets/mag-lock-cargo-sled/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1113808,
+        "model.fbx": 1827612
+      },
+      "review": null
+    },
     {
       "id": "war-council-table",
       "name": "War Council Table",
@@ -361,44 +475,6 @@
       "review": null
     },
     {
-      "id": "plasma-arc-welder",
-      "name": "Plasma Arc Welder",
-      "category": "tools",
-      "style": "sci-fi hard surface",
-      "theme": "scifi",
-      "description": "Schweres Handschweissgerät mit Plasmadüse, austauschbarem Energiemagazin und integriertem Kühlkörper. Für Rumpfreparaturen im Vakuum.",
-      "tags": [
-        "welder",
-        "plasma",
-        "repair",
-        "industrial",
-        "vacuum-rated"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.147,
-        0.229,
-        0.22
-      ],
-      "created": "2026-12-18T19:33:54Z",
-      "method": "trellis",
-      "materials": [
-        "tool_body",
-        "heat_sink",
-        "energy_cell"
-      ],
-      "files": {
-        "glb": "assets/plasma-arc-welder/model.glb",
-        "preview": "assets/plasma-arc-welder/preview.webp",
-        "fbx": "assets/plasma-arc-welder/model.fbx"
-      },
-      "bytes": {
-        "model.glb": 1121260,
-        "model.fbx": 1899916
-      },
-      "review": null
-    },
-    {
       "id": "medieval-drinking-horn",
       "name": "Medieval Drinking Horn",
       "category": "characters-accessories",
@@ -551,44 +627,6 @@
       "review": null
     },
     {
-      "id": "mag-lock-cargo-sled",
-      "name": "Mag-Lock Cargo Sled",
-      "category": "vehicles",
-      "style": "sci-fi hard surface",
-      "theme": "scifi",
-      "description": "Ein flacher, schwebender Transportschlitten mit Magnetkufen und modularen Ladungsschienen. Kompakt, industriell, für Hangar- und Schiffseinsätze.",
-      "tags": [
-        "hover",
-        "cargo",
-        "logistics",
-        "maglock",
-        "utility"
-      ],
-      "tris": 9999,
-      "dims": [
-        1.857,
-        0.918,
-        0.55
-      ],
-      "created": "2026-12-18T19:27:42Z",
-      "method": "trellis",
-      "materials": [
-        "hull_metal",
-        "accent_trim",
-        "rubber_grip"
-      ],
-      "files": {
-        "glb": "assets/mag-lock-cargo-sled/model.glb",
-        "preview": "assets/mag-lock-cargo-sled/preview.webp",
-        "fbx": "assets/mag-lock-cargo-sled/model.fbx"
-      },
-      "bytes": {
-        "model.glb": 1137684,
-        "model.fbx": 1954924
-      },
-      "review": null
-    },
-    {
       "id": "stone-pillory",
       "name": "Stone Pillory",
       "category": "architecture",
@@ -624,44 +662,6 @@
       "bytes": {
         "model.glb": 1113704,
         "model.fbx": 1787836
-      },
-      "review": null
-    },
-    {
-      "id": "hardlight-barrier-emitter",
-      "name": "Hardlight Barrier Emitter",
-      "category": "props",
-      "style": "sci-fi hard surface",
-      "theme": "scifi",
-      "description": "Ein tragbarer Projektor für energiereiche Hardlight-Schilde. Zylindrischer Korpus mit drehbaren Emissionsringen und taktischem Display.",
-      "tags": [
-        "shield",
-        "deployable",
-        "defense",
-        "emitter",
-        "tactical"
-      ],
-      "tris": 6709,
-      "dims": [
-        2.7,
-        3.73,
-        1.1
-      ],
-      "created": "2026-12-18T19:25:55Z",
-      "method": "trellis",
-      "materials": [
-        "chassis_metal",
-        "emitter_glass",
-        "ui_panel"
-      ],
-      "files": {
-        "glb": "assets/hardlight-barrier-emitter/model.glb",
-        "preview": "assets/hardlight-barrier-emitter/preview.webp",
-        "fbx": "assets/hardlight-barrier-emitter/model.fbx"
-      },
-      "bytes": {
-        "model.glb": 902296,
-        "model.fbx": 2199644
       },
       "review": null
     },
@@ -15878,61 +15878,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -15985,6 +15930,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

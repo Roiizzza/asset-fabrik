@@ -39,14 +39,14 @@
       "texture_prompt": "seamless tileable glowing orange plasma cell texture with hexagonal cell structure and emissive veins, top-down"
     }
   ],
-  "created": "2026-12-18T19:33:54Z",
+  "created": "2026-12-18T20:09:28Z",
   "theme": "scifi",
   "method": "trellis",
   "tris": 10000,
-  "verts": 11867,
+  "verts": 13668,
   "dims": [
-    0.147,
-    0.229,
+    0.202,
+    0.22,
     0.22
   ],
   "poly_budget": 3200,
@@ -65,7 +65,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 1121260,
-    "model.fbx": 1899916
+    "model.glb": 1150636,
+    "model.fbx": 2086748
   }
 }

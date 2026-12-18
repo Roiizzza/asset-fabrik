@@ -39,14 +39,14 @@
       "texture_prompt": "seamless tileable carbon fiber reinforced rubber mat texture with fine diamond pattern, top-down"
     }
   ],
-  "created": "2026-12-18T19:27:42Z",
+  "created": "2026-12-18T20:07:47Z",
   "theme": "scifi",
   "method": "trellis",
   "tris": 9999,
-  "verts": 7905,
+  "verts": 8042,
   "dims": [
-    1.857,
-    0.918,
+    1.345,
+    0.541,
     0.55
   ],
   "poly_budget": 4500,
@@ -65,7 +65,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 1137684,
-    "model.fbx": 1954924
+    "model.glb": 1113808,
+    "model.fbx": 1827612
   }
 }

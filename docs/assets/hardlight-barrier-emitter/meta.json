@@ -39,14 +39,14 @@
       "texture_prompt": "seamless tileable sci-fi touchscreen display texture with subtle grid lines and corner brackets, dark background, top-down"
     }
   ],
-  "created": "2026-12-18T19:25:55Z",
+  "created": "2026-12-18T20:11:24Z",
   "theme": "scifi",
   "method": "trellis",
-  "tris": 6709,
-  "verts": 7132,
+  "tris": 10000,
+  "verts": 10647,
   "dims": [
-    2.7,
-    3.73,
+    0.319,
+    1.111,
     1.1
   ],
   "poly_budget": 3800,
@@ -65,7 +65,7 @@
     "fbx": "model.fbx"
   },
   "bytes": {
-    "model.glb": 902296,
-    "model.fbx": 2199644
+    "model.glb": 1163224,
+    "model.fbx": 2055340
   }
 }
