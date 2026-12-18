@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T16:44:08Z",
-  "pending": 17,
+  "updated": "2026-12-18T16:57:06Z",
+  "pending": 12,
   "failed": 154,
-  "today": 34,
+  "today": 39,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 34,
-    "trixie": 34,
-    "vera": 62,
-    "ida": 17
+    "flo": 39,
+    "trixie": 39,
+    "vera": 67,
+    "ida": 12
   },
   "themes": [
     {
@@ -30,8 +30,43 @@
       "pending": 3
     }
   ],
-  "total": 291,
+  "total": 296,
   "recent": [
+    {
+      "id": "retro-arcade-data-cassette-pack",
+      "name": "Retro Arcade Data Cassette Pack",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:56:06Z"
+    },
+    {
+      "id": "medieval-cannon-on-wheels",
+      "name": "Medieval Cannon on Wheels",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:53:53Z"
+    },
+    {
+      "id": "low-poly-stylized-harpoon-gun",
+      "name": "Low-Poly Stylized Harpoon Gun",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:45:46Z"
+    },
+    {
+      "id": "cartoon-chunky-fuel-rod-caddy",
+      "name": "Cartoon Chunky Fuel Rod Caddy",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:43:58Z"
+    },
+    {
+      "id": "low-poly-stylized-lava-tube-entrance",
+      "name": "Low-Poly Stylized Lava Tube Entrance",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:42:00Z"
+    },
     {
       "id": "hand-painted-fantasy-wayside-shrine",
       "name": "Hand-Painted Fantasy Wayside Shrine",
@@ -52,41 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T16:36:34Z"
-    },
-    {
-      "id": "fantasy-rune-plaque",
-      "name": "Fantasy Rune Plaque",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:34:00Z"
-    },
-    {
-      "id": "cute-pastel-layer-cake",
-      "name": "Cute Pastel Layer Cake",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:33:54Z"
-    },
-    {
-      "id": "leather-scroll-case",
-      "name": "Leather Scroll Case",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:33:29Z"
-    },
-    {
-      "id": "low-poly-stylized-stone-sundial",
-      "name": "Low-Poly Stylized Stone Sundial",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:31:26Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-holo-table-projector",
-      "name": "Sci-Fi Hard Surface Holo-Table Projector",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:25:18Z"
     }
   ]
 }

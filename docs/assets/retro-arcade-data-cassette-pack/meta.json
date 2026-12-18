@@ -13,7 +13,6 @@
     "sci-fi",
     "accessory"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.25,
     0.1,
@@ -41,9 +40,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Retro arcade style 3D render of a belt-mounted data cassette pack, boxy black plastic case with neon green grid accents, four rectangular cassette slots visible, cylindrical antenna on top, belt clip on back, small glowing LED spheres on front, isolated on neutral grey background, pixel-art aesthetic lighting",
-  "trellis_prompt": "retro arcade data cassette pack neon green accents belt clip",
-  "build_notes": "The main case is a single rounded box. Four thinner boxes inset on the front face represent cassette slots. Two thin tori on the back are belt loops. A small box with a hooked end is the belt clip. A thin tall cylinder on the top side is the antenna. A flat box on the front is the screen decal. Four tiny spheres on the front are status LEDs. A curved box on top forms a carry handle.",
-  "created": "2026-12-18T16:30:18Z",
-  "attempts": 0
+  "created": "2026-12-18T16:56:06Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9492,
+  "verts": 6878,
+  "dims": [
+    0.05,
+    0.088,
+    0.2
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1072864,
+    "model.fbx": 1792668
+  }
 }

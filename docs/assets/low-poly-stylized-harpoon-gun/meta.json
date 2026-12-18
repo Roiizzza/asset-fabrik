@@ -13,7 +13,6 @@
     "maritime",
     "weapon"
   ],
-  "poly_budget": 4200,
   "size_m": [
     1.2,
     0.2,
@@ -42,9 +41,33 @@
       "texture_prompt": "seamless tileable thick hemp rope coils texture, natural fiber strands, top-down view"
     }
   ],
-  "image_prompt": "Low-poly stylized 3D render of a mounted harpoon gun, angular metal barrel and boxy receiver, cylindrical winch mechanism on side, long spear shaft with conical tip loaded in breech, rope spool cylinder at rear, Picatinny-style sight rail on top, heavy mounting bracket at base, rubber grip panels, isolated on neutral background, crisp hard-surface shading",
-  "trellis_prompt": "low-poly stylized harpoon gun winch spear mounted bracket",
-  "build_notes": "The barrel is a long 12-sided cylinder. The receiver is a box behind the barrel. A torus below the receiver forms the trigger guard. A cylinder on the side is the winch. The spear is a long thin cylinder with a cone tip. A cylinder at the rear of the receiver is the rope spool. A thin box on top is the sight rail. A wide box at the bottom rear is the mounting bracket. Two flattened boxes on the receiver sides are rubber grip panels. A small cylinder connects spear to spool as cable.",
-  "created": "2026-12-18T16:30:18Z",
-  "attempts": 0
+  "created": "2026-12-18T16:45:46Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 4272,
+  "verts": 3545,
+  "dims": [
+    0.211,
+    0.811,
+    0.3
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 509668,
+    "model.fbx": 1534908
+  }
 }

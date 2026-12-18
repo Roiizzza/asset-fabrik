@@ -13,7 +13,6 @@
     "medieval",
     "weapon"
   ],
-  "poly_budget": 6500,
   "size_m": [
     2.5,
     1.2,
@@ -42,9 +41,33 @@
       "texture_prompt": "seamless tileable twisted hemp rope texture, fibrous natural beige-brown, top-down view"
     }
   ],
-  "image_prompt": "Medieval style 3D render of a cannon on wooden carriage, long tapered iron barrel with reinforcing rings, heavy oak carriage base with iron brackets, two large spoked wooden wheels with iron tires, iron trunnions, elevation screw at breech, rope cleats, rear spike, ammo box on side, isolated on neutral background, overcast daylight",
-  "trellis_prompt": "medieval cannon wooden carriage iron wheels elevation screw",
-  "build_notes": "The barrel is a long tapered cylinder with three thicker cylinder rings for reinforcement. The breech is a wider cylinder. The carriage base is a long box. Two wheels are 16-sided cylinders with a torus tire and box spokes. An axle cylinder runs through the carriage. Two blocky boxes on the carriage sides are trunnions. A long cylinder with a threaded box handle is the elevation screw. Small boxes on the rear are rope cleats. A cone at the very rear is the trail spike. A box on the side is the ammo box.",
-  "created": "2026-12-18T16:30:18Z",
-  "attempts": 0
+  "created": "2026-12-18T16:53:53Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8058,
+  "dims": [
+    1.537,
+    3.477,
+    1.5
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1122004,
+    "model.fbx": 1836956
+  }
 }

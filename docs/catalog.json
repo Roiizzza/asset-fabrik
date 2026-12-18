@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T16:44:08Z",
-  "count": 291,
+  "generated": "2026-12-18T16:57:05Z",
+  "count": 296,
   "categories": {
     "architecture": 27,
     "props": 26,
     "decoration": 26,
     "containers": 26,
+    "vehicles": 25,
+    "weapons": 25,
     "furniture": 25,
     "tools": 25,
-    "vehicles": 24,
-    "weapons": 24,
-    "sci-fi": 23,
-    "nature": 22,
-    "characters-accessories": 22,
+    "sci-fi": 24,
+    "characters-accessories": 23,
+    "nature": 23,
     "food": 21
   },
   "license": {
@@ -20,6 +20,205 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-data-cassette-pack",
+      "name": "Retro Arcade Data Cassette Pack",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein kantiger Gürtelbeutel im 80er-Jahre-Arcade-Look, gefüllt mit neon-grün beschrifteten Datenkassetten. Mit Antenne, Clip und blinkenden Status-LEDs.",
+      "tags": [
+        "cassette",
+        "data",
+        "belt",
+        "pouch",
+        "retro",
+        "sci-fi",
+        "accessory"
+      ],
+      "tris": 9492,
+      "dims": [
+        0.05,
+        0.088,
+        0.2
+      ],
+      "created": "2026-12-18T16:56:06Z",
+      "method": "trellis",
+      "materials": [
+        "dark_plastic",
+        "neon_accent",
+        "clear_screen"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-data-cassette-pack/model.glb",
+        "preview": "assets/retro-arcade-data-cassette-pack/preview.webp",
+        "fbx": "assets/retro-arcade-data-cassette-pack/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1072864,
+        "model.fbx": 1792668
+      },
+      "review": null
+    },
+    {
+      "id": "medieval-cannon-on-wheels",
+      "name": "Medieval Cannon on Wheels",
+      "category": "vehicles",
+      "style": "medieval",
+      "theme": null,
+      "description": "Eine schwere Feldschlange auf hölzerner Lafette mit eisenbeschlagenen Rädern, Richtschraube und Munitionskasten. Klassisches Belagerungsgerät für Strategiespiele.",
+      "tags": [
+        "cannon",
+        "artillery",
+        "siege",
+        "wheel",
+        "carriage",
+        "medieval",
+        "weapon"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.537,
+        3.477,
+        1.5
+      ],
+      "created": "2026-12-18T16:53:53Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "oak_wood",
+        "hemp_rope"
+      ],
+      "files": {
+        "glb": "assets/medieval-cannon-on-wheels/model.glb",
+        "preview": "assets/medieval-cannon-on-wheels/preview.webp",
+        "fbx": "assets/medieval-cannon-on-wheels/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1122004,
+        "model.fbx": 1836956
+      },
+      "review": null
+    },
+    {
+      "id": "low-poly-stylized-harpoon-gun",
+      "name": "Low-Poly Stylized Harpoon Gun",
+      "category": "weapons",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Eine kompakte Harpunenkanone mit Seilwinde, Visierschiene und Montagebock. Feuert einen schweren Bolzen mit angeschlagenem Seil – ideal für Jagd- oder Marine-Settings.",
+      "tags": [
+        "harpoon",
+        "gun",
+        "launcher",
+        "rope",
+        "winch",
+        "maritime",
+        "weapon"
+      ],
+      "tris": 4272,
+      "dims": [
+        0.211,
+        0.811,
+        0.3
+      ],
+      "created": "2026-12-18T16:45:46Z",
+      "method": "trellis",
+      "materials": [
+        "gunmetal",
+        "rubber_grip",
+        "rope_fibre"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-harpoon-gun/model.glb",
+        "preview": "assets/low-poly-stylized-harpoon-gun/preview.webp",
+        "fbx": "assets/low-poly-stylized-harpoon-gun/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 509668,
+        "model.fbx": 1534908
+      },
+      "review": null
+    },
+    {
+      "id": "cartoon-chunky-fuel-rod-caddy",
+      "name": "Cartoon Chunky Fuel Rod Caddy",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein gelb-schwarzer Transportbehälter für vier leuchtende Brennstäbe, mit Kühlrippen, Griff, Warnstreifen und Digitalanzeige. Schwerer Hard-Surface-Look für Sci-Fi-Logistik.",
+      "tags": [
+        "fuel",
+        "rod",
+        "nuclear",
+        "caddy",
+        "hazard",
+        "transport",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.642,
+        0.342,
+        0.4
+      ],
+      "created": "2026-12-18T16:43:58Z",
+      "method": "trellis",
+      "materials": [
+        "hazard_plastic",
+        "glowing_rod",
+        "steel_grey"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-fuel-rod-caddy/model.glb",
+        "preview": "assets/cartoon-chunky-fuel-rod-caddy/preview.webp",
+        "fbx": "assets/cartoon-chunky-fuel-rod-caddy/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1146868,
+        "model.fbx": 1952588
+      },
+      "review": null
+    },
+    {
+      "id": "low-poly-stylized-lava-tube-entrance",
+      "name": "Low-Poly Stylized Lava Tube Entrance",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein felsiger Lavatunnel-Eingang mit gebrochenen Basaltsäulen, leuchtendem Magma-Rand und verrosteten Metallstreben. Dient als Level-Transition oder Hazard-Zone in einer Vulkankarte.",
+      "tags": [
+        "lava",
+        "cave",
+        "volcano",
+        "entrance",
+        "hazard",
+        "geology"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.86,
+        3.859,
+        2.5
+      ],
+      "created": "2026-12-18T16:42:00Z",
+      "method": "trellis",
+      "materials": [
+        "basalt_rock",
+        "glowing_magma",
+        "rusted_metal"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-lava-tube-entrance/model.glb",
+        "preview": "assets/low-poly-stylized-lava-tube-entrance/preview.webp",
+        "fbx": "assets/low-poly-stylized-lava-tube-entrance/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1139952,
+        "model.fbx": 1850188
+      },
+      "review": null
+    },
     {
       "id": "hand-painted-fantasy-wayside-shrine",
       "name": "Hand-Painted Fantasy Wayside Shrine",
@@ -13422,61 +13621,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -13529,6 +13673,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
