@@ -1,0 +1,69 @@
+{
+  "id": "sci-fi-atmosphere-scrubber",
+  "name": "Sci-Fi Atmosphere Scrubber",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Eine kompakte Luftreinigungseinheit mit Einlassventilator, Filterkassette, Auslassdüse und Steuerpaneel. Statusleuchten und Montagewinkel ermöglichen Wand- oder Bodenmontage.",
+  "tags": [
+    "life-support",
+    "scrubber",
+    "ventilation",
+    "machinery",
+    "utility"
+  ],
+  "size_m": [
+    1.0,
+    0.5,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "white_panel",
+      "color": "#d0d8e0",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable clean white sci-fi panel metal texture with subtle panel lines and recessed screw holes, top-down view"
+    },
+    {
+      "name": "frame_dark",
+      "color": "#1c2026",
+      "roughness": 0.3,
+      "metallic": 1
+    },
+    {
+      "name": "indicator_light",
+      "color": "#00ff88",
+      "roughness": 0,
+      "metallic": 1
+    }
+  ],
+  "created": "2026-12-18T18:47:21Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 16211,
+  "dims": [
+    0.716,
+    0.475,
+    0.8
+  ],
+  "poly_budget": 4800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1168336,
+    "model.fbx": 2288028
+  }
+}

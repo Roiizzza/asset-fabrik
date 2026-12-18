@@ -1,0 +1,69 @@
+{
+  "id": "sci-fi-hazmat-container",
+  "name": "Sci-Fi Hazmat Container",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Ein versiegelter Gefahrgutbehälter mit Zylinderrumpf, Druckventil, digitalem Statusdisplay und Tragegriffen. Warnstreifen und Verriegelungsmechaniken betonen die technische Funktion.",
+  "tags": [
+    "container",
+    "hazmat",
+    "storage",
+    "barrel",
+    "industrial"
+  ],
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "hazard_yellow_metal",
+      "color": "#e6a800",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable painted yellow industrial metal texture with subtle scratches and wear, top-down view"
+    },
+    {
+      "name": "dark_trim",
+      "color": "#1a1d21",
+      "roughness": 0.4,
+      "metallic": 1
+    },
+    {
+      "name": "display_glass",
+      "color": "#004466",
+      "roughness": 0.1,
+      "metallic": 0.5
+    }
+  ],
+  "created": "2026-12-18T18:47:57Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9987,
+  "dims": [
+    0.908,
+    0.909,
+    1.2
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1121676,
+    "model.fbx": 1775212
+  }
+}

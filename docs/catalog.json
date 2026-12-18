@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18T19:09:33Z",
-  "count": 329,
+  "generated": "2026-12-18T19:13:21Z",
+  "count": 336,
   "categories": {
+    "containers": 31,
     "decoration": 30,
+    "sci-fi": 29,
+    "tools": 29,
     "furniture": 29,
-    "containers": 29,
-    "tools": 28,
+    "architecture": 29,
     "weapons": 28,
     "props": 28,
     "vehicles": 27,
-    "sci-fi": 27,
-    "architecture": 27,
     "nature": 26,
     "characters-accessories": 26,
     "food": 24
@@ -20,6 +20,44 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "shield-generator-unit",
+      "name": "Shield Generator Unit",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Kompakter Schildprojektor mit vier Emissionsspulen, Kondensatorbänken und Kühlrippen für stationären oder mobilen Einsatz.",
+      "tags": [
+        "generator",
+        "shield",
+        "defense",
+        "emitter",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "created": "2026-12-18T19:12:17Z",
+      "method": "trellis",
+      "materials": [
+        "hull_metal",
+        "coil_conductor",
+        "panel_interface"
+      ],
+      "files": {
+        "glb": "assets/shield-generator-unit/model.glb",
+        "preview": "assets/shield-generator-unit/preview.webp",
+        "fbx": "assets/shield-generator-unit/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136404,
+        "model.fbx": 1720764
+      },
+      "review": null
+    },
     {
       "id": "mining-pickaxe",
       "name": "Mining Pickaxe",
@@ -135,6 +173,44 @@
       "review": null
     },
     {
+      "id": "modular-supply-crate",
+      "name": "Modular Supply Crate",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Stapelbarer Frachtcontainer mit Verriegelungsbolzen, integrierten Griffen und Statusanzeige für automatisierte Logistik.",
+      "tags": [
+        "crate",
+        "storage",
+        "modular",
+        "logistics",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.541,
+        0.544,
+        0.6
+      ],
+      "created": "2026-12-18T19:03:25Z",
+      "method": "trellis",
+      "materials": [
+        "frame_metal",
+        "panel_metal",
+        "seal_rubber"
+      ],
+      "files": {
+        "glb": "assets/modular-supply-crate/model.glb",
+        "preview": "assets/modular-supply-crate/preview.webp",
+        "fbx": "assets/modular-supply-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1142156,
+        "model.fbx": 1860908
+      },
+      "review": null
+    },
+    {
       "id": "low-poly-stylized-corn-cob",
       "name": "Low-Poly Stylized Corn Cob",
       "category": "food",
@@ -168,6 +244,82 @@
       "bytes": {
         "model.glb": 1105176,
         "model.fbx": 1739692
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-maglock-breacher",
+      "name": "Sci-Fi Maglock Breacher",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein handgeführtes Brechwerkzeug für Magnetschlösser mit kompaktem Gehäuse, Emitter-Düse, Akkupack und Diagnosebildschirm. Kühlrippen und ergonomischer Griff runden das Design ab.",
+      "tags": [
+        "tool",
+        "breacher",
+        "maglock",
+        "handheld",
+        "security"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.095,
+        0.383,
+        0.35
+      ],
+      "created": "2026-12-18T19:00:10Z",
+      "method": "trellis",
+      "materials": [
+        "gunmetal_body",
+        "accent_cyan",
+        "grip_rubber"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-maglock-breacher/model.glb",
+        "preview": "assets/sci-fi-maglock-breacher/preview.webp",
+        "fbx": "assets/sci-fi-maglock-breacher/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138524,
+        "model.fbx": 1903852
+      },
+      "review": null
+    },
+    {
+      "id": "corridor-junction-segment",
+      "name": "Corridor Junction Segment",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Vierseitiges Korridorkreuzstück mit integrierten Kabelkanälen, Beleuchtungsstreifen und Wartungsklappen für Modulbauweise.",
+      "tags": [
+        "corridor",
+        "junction",
+        "modular",
+        "architecture",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        14.701,
+        14.7,
+        2.5
+      ],
+      "created": "2026-12-18T18:57:39Z",
+      "method": "trellis",
+      "materials": [
+        "bulkhead_metal",
+        "trim_accent",
+        "light_strip"
+      ],
+      "files": {
+        "glb": "assets/corridor-junction-segment/model.glb",
+        "preview": "assets/corridor-junction-segment/preview.webp",
+        "fbx": "assets/corridor-junction-segment/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138628,
+        "model.fbx": 1935836
       },
       "review": null
     },
@@ -246,6 +398,82 @@
       "review": null
     },
     {
+      "id": "sci-fi-hazmat-container",
+      "name": "Sci-Fi Hazmat Container",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein versiegelter Gefahrgutbehälter mit Zylinderrumpf, Druckventil, digitalem Statusdisplay und Tragegriffen. Warnstreifen und Verriegelungsmechaniken betonen die technische Funktion.",
+      "tags": [
+        "container",
+        "hazmat",
+        "storage",
+        "barrel",
+        "industrial"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.908,
+        0.909,
+        1.2
+      ],
+      "created": "2026-12-18T18:47:57Z",
+      "method": "trellis",
+      "materials": [
+        "hazard_yellow_metal",
+        "dark_trim",
+        "display_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hazmat-container/model.glb",
+        "preview": "assets/sci-fi-hazmat-container/preview.webp",
+        "fbx": "assets/sci-fi-hazmat-container/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121676,
+        "model.fbx": 1775212
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-atmosphere-scrubber",
+      "name": "Sci-Fi Atmosphere Scrubber",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Eine kompakte Luftreinigungseinheit mit Einlassventilator, Filterkassette, Auslassdüse und Steuerpaneel. Statusleuchten und Montagewinkel ermöglichen Wand- oder Bodenmontage.",
+      "tags": [
+        "life-support",
+        "scrubber",
+        "ventilation",
+        "machinery",
+        "utility"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.716,
+        0.475,
+        0.8
+      ],
+      "created": "2026-12-18T18:47:21Z",
+      "method": "trellis",
+      "materials": [
+        "white_panel",
+        "frame_dark",
+        "indicator_light"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-atmosphere-scrubber/model.glb",
+        "preview": "assets/sci-fi-atmosphere-scrubber/preview.webp",
+        "fbx": "assets/sci-fi-atmosphere-scrubber/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1168336,
+        "model.fbx": 2288028
+      },
+      "review": null
+    },
+    {
       "id": "retro-arcade-pixel-cap",
       "name": "Retro Arcade Pixel Cap",
       "category": "characters-accessories",
@@ -278,6 +506,44 @@
       "bytes": {
         "model.glb": 1078140,
         "model.fbx": 1586556
+      },
+      "review": null
+    },
+    {
+      "id": "sci-fi-corridor-segment",
+      "name": "Sci-Fi Corridor Segment",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "theme": "scifi",
+      "description": "Ein modulares Korridor-Element mit Boden-, Decken- und Wandpaneellen, integrierten Kabelrinnen und Leuchtstreifen. Entwickelt für nahtlose Verbindung zu weiteren Segmenten.",
+      "tags": [
+        "corridor",
+        "modular",
+        "hard-surface",
+        "sci-fi",
+        "level-design"
+      ],
+      "tris": 10000,
+      "dims": [
+        3.143,
+        1.735,
+        3.0
+      ],
+      "created": "2026-12-18T18:46:11Z",
+      "method": "trellis",
+      "materials": [
+        "panel_metal",
+        "accent_trim",
+        "rubber_seal"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-corridor-segment/model.glb",
+        "preview": "assets/sci-fi-corridor-segment/preview.webp",
+        "fbx": "assets/sci-fi-corridor-segment/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1149944,
+        "model.fbx": 2026124
       },
       "review": null
     },

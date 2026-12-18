@@ -1,0 +1,69 @@
+{
+  "id": "corridor-junction-segment",
+  "name": "Corridor Junction Segment",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Vierseitiges Korridorkreuzstück mit integrierten Kabelkanälen, Beleuchtungsstreifen und Wartungsklappen für Modulbauweise.",
+  "tags": [
+    "corridor",
+    "junction",
+    "modular",
+    "architecture",
+    "hard-surface"
+  ],
+  "size_m": [
+    3.0,
+    3.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "bulkhead_metal",
+      "color": "#3b4250",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable spaceship bulkhead plating with welded seams and recessed panel lines, top-down"
+    },
+    {
+      "name": "trim_accent",
+      "color": "#5e81ac",
+      "roughness": 0.2,
+      "metallic": 1
+    },
+    {
+      "name": "light_strip",
+      "color": "#ffffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-18T18:57:39Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9329,
+  "dims": [
+    14.701,
+    14.7,
+    2.5
+  ],
+  "poly_budget": 7500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1138628,
+    "model.fbx": 1935836
+  }
+}

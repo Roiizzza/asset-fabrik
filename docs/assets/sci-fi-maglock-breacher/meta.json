@@ -1,0 +1,69 @@
+{
+  "id": "sci-fi-maglock-breacher",
+  "name": "Sci-Fi Maglock Breacher",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handgeführtes Brechwerkzeug für Magnetschlösser mit kompaktem Gehäuse, Emitter-Düse, Akkupack und Diagnosebildschirm. Kühlrippen und ergonomischer Griff runden das Design ab.",
+  "tags": [
+    "tool",
+    "breacher",
+    "maglock",
+    "handheld",
+    "security"
+  ],
+  "size_m": [
+    0.2,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "gunmetal_body",
+      "color": "#3a3f47",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal brushed steel texture with fine anisotropic highlights, top-down view"
+    },
+    {
+      "name": "accent_cyan",
+      "color": "#00e5ff",
+      "roughness": 0.1,
+      "metallic": 1
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#101010",
+      "roughness": 0.85,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-18T19:00:10Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8765,
+  "dims": [
+    0.095,
+    0.383,
+    0.35
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1138524,
+    "model.fbx": 1903852
+  }
+}

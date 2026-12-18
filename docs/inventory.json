@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T19:09:33Z",
-  "count": 329,
+  "generated": "2026-12-18T19:13:21Z",
+  "count": 336,
   "usable": 27,
-  "triangles": 2891672,
+  "triangles": 2961670,
   "by_pack": {
     "Allrounder": {
       "count": 189,
@@ -36,13 +36,13 @@
       }
     },
     "Sci-Fi": {
-      "count": 52,
+      "count": 59,
       "categories": {
-        "sci-fi": 17,
-        "architecture": 7,
+        "sci-fi": 19,
+        "architecture": 9,
+        "containers": 7,
+        "tools": 7,
         "vehicles": 7,
-        "tools": 6,
-        "containers": 5,
         "decoration": 5,
         "props": 4,
         "weapons": 1
@@ -9582,6 +9582,40 @@
       }
     },
     {
+      "id": "corridor-junction-segment",
+      "name": "Corridor Junction Segment",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        14.701,
+        14.7,
+        2.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:57:39Z",
+      "method": "trellis",
+      "tags": [
+        "corridor",
+        "junction",
+        "modular",
+        "architecture",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/corridor-junction-segment/model.glb",
+        "preview": "assets/corridor-junction-segment/preview.webp",
+        "fbx": "assets/corridor-junction-segment/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138628,
+        "model.fbx": 1935836
+      }
+    },
+    {
       "id": "orbital-comms-array",
       "name": "Orbital Comms Array",
       "theme": "scifi",
@@ -9612,6 +9646,40 @@
       "bytes": {
         "model.glb": 839632,
         "model.fbx": 2042060
+      }
+    },
+    {
+      "id": "sci-fi-corridor-segment",
+      "name": "Sci-Fi Corridor Segment",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        3.143,
+        1.735,
+        3.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:46:11Z",
+      "method": "trellis",
+      "tags": [
+        "corridor",
+        "modular",
+        "hard-surface",
+        "sci-fi",
+        "level-design"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-corridor-segment/model.glb",
+        "preview": "assets/sci-fi-corridor-segment/preview.webp",
+        "fbx": "assets/sci-fi-corridor-segment/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1149944,
+        "model.fbx": 2026124
       }
     },
     {
@@ -9889,6 +9957,40 @@
       }
     },
     {
+      "id": "modular-supply-crate",
+      "name": "Modular Supply Crate",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.541,
+        0.544,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:03:25Z",
+      "method": "trellis",
+      "tags": [
+        "crate",
+        "storage",
+        "modular",
+        "logistics",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/modular-supply-crate/model.glb",
+        "preview": "assets/modular-supply-crate/preview.webp",
+        "fbx": "assets/modular-supply-crate/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1142156,
+        "model.fbx": 1860908
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-modular-crate",
       "name": "Sci-Fi Hard Surface Modular Crate",
       "theme": "scifi",
@@ -9956,6 +10058,40 @@
       "bytes": {
         "model.glb": 1095824,
         "model.fbx": 1624348
+      }
+    },
+    {
+      "id": "sci-fi-hazmat-container",
+      "name": "Sci-Fi Hazmat Container",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "containers",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.908,
+        0.909,
+        1.2
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:47:57Z",
+      "method": "trellis",
+      "tags": [
+        "container",
+        "hazmat",
+        "storage",
+        "barrel",
+        "industrial"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hazmat-container/model.glb",
+        "preview": "assets/sci-fi-hazmat-container/preview.webp",
+        "fbx": "assets/sci-fi-hazmat-container/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121676,
+        "model.fbx": 1775212
       }
     },
     {
@@ -10539,6 +10675,40 @@
       }
     },
     {
+      "id": "sci-fi-atmosphere-scrubber",
+      "name": "Sci-Fi Atmosphere Scrubber",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        0.716,
+        0.475,
+        0.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:47:21Z",
+      "method": "trellis",
+      "tags": [
+        "life-support",
+        "scrubber",
+        "ventilation",
+        "machinery",
+        "utility"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-atmosphere-scrubber/model.glb",
+        "preview": "assets/sci-fi-atmosphere-scrubber/preview.webp",
+        "fbx": "assets/sci-fi-atmosphere-scrubber/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1168336,
+        "model.fbx": 2288028
+      }
+    },
+    {
       "id": "sci-fi-hard-surface-drone-dock",
       "name": "Sci-Fi Hard Surface Drone Dock",
       "theme": "scifi",
@@ -10881,6 +11051,40 @@
       }
     },
     {
+      "id": "shield-generator-unit",
+      "name": "Shield Generator Unit",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:12:17Z",
+      "method": "trellis",
+      "tags": [
+        "generator",
+        "shield",
+        "defense",
+        "emitter",
+        "hard-surface"
+      ],
+      "files": {
+        "glb": "assets/shield-generator-unit/model.glb",
+        "preview": "assets/shield-generator-unit/preview.webp",
+        "fbx": "assets/shield-generator-unit/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136404,
+        "model.fbx": 1720764
+      }
+    },
+    {
       "id": "mag-lock-torque-wrench",
       "name": "Mag-Lock Torque Wrench",
       "theme": "scifi",
@@ -11084,6 +11288,40 @@
       "bytes": {
         "model.glb": 846284,
         "model.fbx": 1760204
+      }
+    },
+    {
+      "id": "sci-fi-maglock-breacher",
+      "name": "Sci-Fi Maglock Breacher",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.095,
+        0.383,
+        0.35
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:00:10Z",
+      "method": "trellis",
+      "tags": [
+        "tool",
+        "breacher",
+        "maglock",
+        "handheld",
+        "security"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-maglock-breacher/model.glb",
+        "preview": "assets/sci-fi-maglock-breacher/preview.webp",
+        "fbx": "assets/sci-fi-maglock-breacher/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1138524,
+        "model.fbx": 1903852
       }
     },
     {

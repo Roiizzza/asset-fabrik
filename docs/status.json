@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T19:09:33Z",
-  "pending": 14,
+  "updated": "2026-12-18T19:13:21Z",
+  "pending": 15,
   "failed": 156,
-  "today": 72,
+  "today": 79,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 72,
-    "trixie": 72,
-    "vera": 100,
-    "ida": 14
+    "flo": 79,
+    "trixie": 79,
+    "vera": 107,
+    "ida": 15
   },
   "themes": [
     {
@@ -20,18 +20,25 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 88,
-      "pending": 0
+      "pending": 4
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 52,
-      "pending": 11
+      "assets": 59,
+      "pending": 4
     }
   ],
-  "total": 329,
+  "total": 336,
   "recent": [
+    {
+      "id": "shield-generator-unit",
+      "name": "Shield Generator Unit",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:12:17Z"
+    },
     {
       "id": "mining-pickaxe",
       "name": "Mining Pickaxe",
@@ -54,6 +61,13 @@
       "created": "2026-12-18T19:03:49Z"
     },
     {
+      "id": "modular-supply-crate",
+      "name": "Modular Supply Crate",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:03:25Z"
+    },
+    {
       "id": "low-poly-stylized-corn-cob",
       "name": "Low-Poly Stylized Corn Cob",
       "score": null,
@@ -61,32 +75,18 @@
       "created": "2026-12-18T19:01:52Z"
     },
     {
-      "id": "sci-fi-modular-workstation",
-      "name": "Sci-Fi Modular Workstation",
+      "id": "sci-fi-maglock-breacher",
+      "name": "Sci-Fi Maglock Breacher",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T18:55:12Z"
+      "created": "2026-12-18T19:00:10Z"
     },
     {
-      "id": "hand-painted-fantasy-arcane-crystal",
-      "name": "Hand-Painted Fantasy Arcane Crystal",
+      "id": "corridor-junction-segment",
+      "name": "Corridor Junction Segment",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T18:52:07Z"
-    },
-    {
-      "id": "retro-arcade-pixel-cap",
-      "name": "Retro Arcade Pixel Cap",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:46:49Z"
-    },
-    {
-      "id": "ironbound-coffer",
-      "name": "Ironbound Coffer",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:45:28Z"
+      "created": "2026-12-18T18:57:39Z"
     }
   ]
 }

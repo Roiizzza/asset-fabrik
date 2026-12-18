@@ -11,7 +11,6 @@
     "emitter",
     "hard-surface"
   ],
-  "poly_budget": 6000,
   "size_m": [
     0.8,
     0.8,
@@ -39,10 +38,33 @@
       "texture_prompt": "seamless tileable carbon composite panel texture with recessed display cutouts, top-down"
     }
   ],
-  "image_prompt": "Sci-fi hard surface shield generator unit, isolated on neutral grey background, cubic dark metal chassis with four glowing teal toroidal coils on top, capacitor bank boxes on sides, cooling fin arrays, control panel face, sharp angular design, volumetric lighting, product render",
-  "trellis_prompt": "sci-fi shield generator cube with four glowing toroidal emitter coils",
-  "build_notes": "Base is a thick box plate with four corner mounting boxes. Central column is a large cylinder housing the core. Four torus primitives sit atop as emitter coils, connected by cylinder struts. Two rectangular capacitor banks (boxes) flank the column. Radiator fins are thin elongated boxes arrayed radially. Front face holds a flat box control panel with cylinder knobs. Top antenna array uses thin cylinders. Emissive strips are thin boxes along coil edges.",
-  "created": "2026-12-18T18:28:34Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T19:12:17Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 5455,
+  "dims": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1136404,
+    "model.fbx": 1720764
+  }
 }
