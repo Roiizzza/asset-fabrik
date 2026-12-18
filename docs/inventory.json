@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T18:17:19Z",
-  "count": 308,
+  "generated": "2026-12-18T18:32:41Z",
+  "count": 312,
   "usable": 27,
-  "triangles": 2697277,
+  "triangles": 2737277,
   "by_pack": {
     "Allrounder": {
       "count": 177,
@@ -36,15 +36,15 @@
       }
     },
     "Sci-Fi": {
-      "count": 48,
+      "count": 52,
       "categories": {
-        "sci-fi": 16,
+        "sci-fi": 17,
         "architecture": 7,
+        "vehicles": 7,
         "tools": 6,
-        "vehicles": 6,
         "containers": 5,
-        "decoration": 4,
-        "props": 3,
+        "decoration": 5,
+        "props": 4,
         "weapons": 1
       }
     }
@@ -9418,6 +9418,38 @@
       }
     },
     {
+      "id": "dockside-directory-pylon",
+      "name": "Dockside Directory Pylon",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "decoration",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        2.198,
+        2.198,
+        2.35
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:16:58Z",
+      "method": "trellis",
+      "tags": [
+        "signage",
+        "pylon",
+        "station"
+      ],
+      "files": {
+        "glb": "assets/dockside-directory-pylon/model.glb",
+        "preview": "assets/dockside-directory-pylon/preview.webp",
+        "fbx": "assets/dockside-directory-pylon/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1116744,
+        "model.fbx": 1759500
+      }
+    },
+    {
       "id": "hex-wall-sconce",
       "name": "Hex Wall Sconce",
       "theme": "scifi",
@@ -9656,6 +9688,70 @@
       "bytes": {
         "model.glb": 1093940,
         "model.fbx": 1619708
+      }
+    },
+    {
+      "id": "thermal-exchange-unit",
+      "name": "Thermal Exchange Unit",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        1.211,
+        0.761,
+        1.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:31:41Z",
+      "method": "trellis",
+      "tags": [
+        "cooling",
+        "industrial",
+        "station"
+      ],
+      "files": {
+        "glb": "assets/thermal-exchange-unit/model.glb",
+        "preview": "assets/thermal-exchange-unit/preview.webp",
+        "fbx": "assets/thermal-exchange-unit/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1130552,
+        "model.fbx": 1852732
+      }
+    },
+    {
+      "id": "astrometrics-console",
+      "name": "Astrometrics Console",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        7.143,
+        4.673,
+        1.38
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:16:03Z",
+      "method": "trellis",
+      "tags": [
+        "console",
+        "navigation",
+        "terminal"
+      ],
+      "files": {
+        "glb": "assets/astrometrics-console/model.glb",
+        "preview": "assets/astrometrics-console/preview.webp",
+        "fbx": "assets/astrometrics-console/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1095452,
+        "model.fbx": 1662764
       }
     },
     {
@@ -10447,6 +10543,38 @@
       "bytes": {
         "model.glb": 1147264,
         "model.fbx": 2011260
+      }
+    },
+    {
+      "id": "hull-inspection-drone",
+      "name": "Hull Inspection Drone",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.829,
+        0.514,
+        0.58
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:18:52Z",
+      "method": "trellis",
+      "tags": [
+        "drone",
+        "inspection",
+        "hover"
+      ],
+      "files": {
+        "glb": "assets/hull-inspection-drone/model.glb",
+        "preview": "assets/hull-inspection-drone/preview.webp",
+        "fbx": "assets/hull-inspection-drone/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1122856,
+        "model.fbx": 1928828
       }
     },
     {

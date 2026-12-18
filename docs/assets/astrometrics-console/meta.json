@@ -9,7 +9,6 @@
     "navigation",
     "terminal"
   ],
-  "poly_budget": 4600,
   "size_m": [
     1.2,
     0.85,
@@ -37,10 +36,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Concept art of a freestanding astrometrics navigation console, isolated on a plain neutral gray background, three-quarter front view, tapered armored pedestal, sloped dark display with a thin cyan luminous border, projecting control shelf with chunky keys, layered cool-gray metal panels and gunmetal side plates, clean technical sci-fi hard surface game asset, restrained cyan accent lighting, studi",
-  "trellis_prompt": "gunmetal sci-fi astrometrics console, sloped screen, cyan glow",
-  "build_notes": "Start with a wide beveled base box and a tapered prism pedestal occupying the lower two-thirds of the object. Mount a sloped box-shaped console housing on top, with a separate dark screen inset and a thin cyan emissive border. Add a projecting keyboard shelf, two side cheek plates, six blocky keys, and a rear service panel. Place narrow light strips on the pedestal and base, keeping the display and controls clearly readable from the front.",
-  "created": "2026-12-18T18:04:59Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T18:16:03Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 6745,
+  "dims": [
+    7.143,
+    4.673,
+    1.38
+  ],
+  "poly_budget": 4600,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1095452,
+    "model.fbx": 1662764
+  }
 }

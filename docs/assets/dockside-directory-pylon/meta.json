@@ -9,7 +9,6 @@
     "pylon",
     "station"
   ],
-  "poly_budget": 3800,
   "size_m": [
     0.72,
     0.48,
@@ -37,10 +36,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Concept art of a tall dockside directory pylon, isolated on a plain neutral gray background, three-quarter view, narrow armored spine on a heavy rectangular base, three offset layered sign cassettes with simple geometric arrow insets, pale alloy faceplates, dark gunmetal side rails, thin cyan emissive edges, clean technical sci-fi hard surface game asset, no readable writing, no characters, no log",
-  "trellis_prompt": "sci-fi directory pylon, gunmetal sign panels and cyan light strips",
-  "build_notes": "Use a wide flat base box and a shorter beveled plinth to support a tall rectangular spine. Stack three slightly offset sign cassettes on the front, with shallow prism arrow inserts and thin cyan edge strips. Add two side armor rails, a top cap, and a rear access box to give the silhouette depth. Keep the panels blank except for the geometric arrows, and use chunky bevel-ready forms throughout.",
-  "created": "2026-12-18T18:04:59Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T18:16:58Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 10755,
+  "dims": [
+    2.198,
+    2.198,
+    2.35
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1116744,
+    "model.fbx": 1759500
+  }
 }

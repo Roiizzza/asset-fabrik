@@ -9,7 +9,6 @@
     "inspection",
     "hover"
   ],
-  "poly_budget": 5600,
   "size_m": [
     1.65,
     1.25,
@@ -37,10 +36,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Concept art of a compact unmanned hull inspection drone, isolated on a plain neutral gray background, three-quarter view, flat angular central hull, four corner lift pods with downward nozzles, layered gunmetal armor panels, pale alloy edging, cyan emissive strips, front sensor bar and rear service block, clean technical sci-fi hard surface game asset, realistic proportions, studio lighting, no ch",
-  "trellis_prompt": "angular sci-fi inspection drone, gunmetal armor and cyan light strips",
-  "build_notes": "Build the central hull from a low beveled box with a shallow prism nose, approximately 0.9 m long and 0.28 m high. Attach four rectangular thruster pods at the corners, each with a short vertical cylinder nozzle and a thin cyan emissive ring. Add a top service hatch, rear battery block, two side armor strips, and a projecting front sensor bar as separate parts. Finish with two underside landing skids and narrow emissive strips along the hull, keeping every form angular and robust.",
-  "created": "2026-12-18T18:04:59Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T18:18:52Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9104,
+  "dims": [
+    0.829,
+    0.514,
+    0.58
+  ],
+  "poly_budget": 5600,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1122856,
+    "model.fbx": 1928828
+  }
 }

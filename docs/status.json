@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T18:17:19Z",
-  "pending": 9,
+  "updated": "2026-12-18T18:32:41Z",
+  "pending": 22,
   "failed": 156,
-  "today": 51,
+  "today": 55,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 51,
-    "trixie": 51,
-    "vera": 79,
-    "ida": 9
+    "flo": 55,
+    "trixie": 55,
+    "vera": 83,
+    "ida": 22
   },
   "themes": [
     {
@@ -20,24 +20,52 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 83,
-      "pending": 0
+      "pending": 3
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 48,
-      "pending": 4
+      "assets": 52,
+      "pending": 7
     }
   ],
-  "total": 308,
+  "total": 312,
   "recent": [
+    {
+      "id": "thermal-exchange-unit",
+      "name": "Thermal Exchange Unit",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:31:41Z"
+    },
+    {
+      "id": "hull-inspection-drone",
+      "name": "Hull Inspection Drone",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:18:52Z"
+    },
+    {
+      "id": "dockside-directory-pylon",
+      "name": "Dockside Directory Pylon",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:16:58Z"
+    },
     {
       "id": "armillary-sphere-astrolabe",
       "name": "Armillary Sphere Astrolabe",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:16:37Z"
+    },
+    {
+      "id": "astrometrics-console",
+      "name": "Astrometrics Console",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:16:03Z"
     },
     {
       "id": "ceremonial-dagger",
@@ -59,34 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T17:04:30Z"
-    },
-    {
-      "id": "two-handed-war-maul",
-      "name": "Two-Handed War Maul",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T17:00:36Z"
-    },
-    {
-      "id": "medieval-grindstone-wheel",
-      "name": "Medieval Grindstone Wheel",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:58:18Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-hull-welder",
-      "name": "Sci-Fi Hard Surface Hull Welder",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:56:32Z"
-    },
-    {
-      "id": "retro-arcade-data-cassette-pack",
-      "name": "Retro Arcade Data Cassette Pack",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:56:06Z"
     }
   ]
 }
