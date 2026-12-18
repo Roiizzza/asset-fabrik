@@ -11,7 +11,6 @@
     "blunt",
     "war"
   ],
-  "poly_budget": 5500,
   "size_m": [
     0.18,
     0.18,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown with cross-hatch stitching pattern and creases"
     }
   ],
-  "image_prompt": "Concept art of a medieval fantasy two-handed war maul, isolated on neutral grey background, hand-painted stylized texture, warm earth tones, worn steel head with spike and blunt face, long wooden shaft wrapped in dark leather, high quality game asset render",
-  "trellis_prompt": "hand-painted medieval two-handed war maul wood iron leather",
-  "build_notes": "The hammer head is a large box primitive with a cone primitive attached for the spike. Langets are thin boxes extending down the shaft sides. The shaft is a long cylinder. The grip area uses multiple thin torus primitives stacked for leather wrapping. The pommel is a flattened sphere. Metal bands are thin cylinders near the head joint.",
-  "created": "2026-12-18T16:31:17Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T17:00:36Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 3250,
+  "verts": 2529,
+  "dims": [
+    0.119,
+    0.479,
+    1.1
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 409212,
+    "model.fbx": 1149372
+  }
 }

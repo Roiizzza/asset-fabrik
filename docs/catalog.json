@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18T16:57:56Z",
-  "count": 299,
+  "generated": "2026-12-18T17:01:30Z",
+  "count": 303,
   "categories": {
+    "props": 27,
+    "tools": 27,
     "containers": 27,
     "architecture": 27,
-    "tools": 26,
-    "props": 26,
+    "weapons": 26,
+    "furniture": 26,
     "decoration": 26,
     "sci-fi": 25,
     "vehicles": 25,
-    "weapons": 25,
-    "furniture": 25,
     "characters-accessories": 23,
     "nature": 23,
     "food": 21
@@ -20,6 +20,82 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "two-handed-war-maul",
+      "name": "Two-Handed War Maul",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein schwerer, zweihändiger Kampfhammer mit massivem Stahlkopf und langem Holzstiel, umwickelt mit Leder für besseren Halt. Der Kopf besitzt auf einer Seite eine stumpfe Schlagfläche und auf der anderen eine pyramidenförmige Spitze zur Panzerdurchschlagung.",
+      "tags": [
+        "weapon",
+        "hammer",
+        "two-handed",
+        "blunt",
+        "war"
+      ],
+      "tris": 3250,
+      "dims": [
+        0.119,
+        0.479,
+        1.1
+      ],
+      "created": "2026-12-18T17:00:36Z",
+      "method": "trellis",
+      "materials": [
+        "iron_head",
+        "wood_shaft",
+        "leather_grip"
+      ],
+      "files": {
+        "glb": "assets/two-handed-war-maul/model.glb",
+        "preview": "assets/two-handed-war-maul/preview.webp",
+        "fbx": "assets/two-handed-war-maul/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 409212,
+        "model.fbx": 1149372
+      },
+      "review": null
+    },
+    {
+      "id": "medieval-grindstone-wheel",
+      "name": "Medieval Grindstone Wheel",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein großer, von Hand bedienbarer Schleifstein in einem hölzernen Gestell mit Kurbel und Fußtritt. Der Sandstein-Rad ist in einer wassergefüllten Mulde gelagert. Das Gestell besteht aus grob gezimmerten Balken mit Eisennieten und einer verstellbaren Werkzeugauflage.",
+      "tags": [
+        "prop",
+        "grindstone",
+        "sharpening",
+        "workshop",
+        "crank"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.046,
+        0.425,
+        1.05
+      ],
+      "created": "2026-12-18T16:58:18Z",
+      "method": "trellis",
+      "materials": [
+        "sandstone_wheel",
+        "frame_wood",
+        "iron_hardware"
+      ],
+      "files": {
+        "glb": "assets/medieval-grindstone-wheel/model.glb",
+        "preview": "assets/medieval-grindstone-wheel/preview.webp",
+        "fbx": "assets/medieval-grindstone-wheel/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1144856,
+        "model.fbx": 1964844
+      },
+      "review": null
+    },
     {
       "id": "sci-fi-hard-surface-hull-welder",
       "name": "Sci-Fi Hard Surface Hull Welder",
@@ -211,6 +287,81 @@
       "bytes": {
         "model.glb": 1122004,
         "model.fbx": 1836956
+      },
+      "review": null
+    },
+    {
+      "id": "medieval-heavy-sideboard",
+      "name": "Medieval Heavy Sideboard",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine massive, hüfthohe Anrichte aus dunklem Eichenholz mit zwei schweren Flügeltüren und einer oberen Ablagefläche. Beschläge, Scharniere und ein Schloss sind aus grobem Schmiedeeisen gefertigt. Die Fronten zeigen einfache, eingezogene Paneele.",
+      "tags": [
+        "furniture",
+        "storage",
+        "sideboard",
+        "cupboard",
+        "oak"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.437,
+        0.508,
+        1.0
+      ],
+      "created": "2026-12-18T16:52:42Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "iron_fittings"
+      ],
+      "files": {
+        "glb": "assets/medieval-heavy-sideboard/model.glb",
+        "preview": "assets/medieval-heavy-sideboard/preview.webp",
+        "fbx": "assets/medieval-heavy-sideboard/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1132600,
+        "model.fbx": 1852924
+      },
+      "review": null
+    },
+    {
+      "id": "blacksmith-cross-pein-hammer",
+      "name": "Blacksmith Cross-Pein Hammer",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein klassischer Schmiedehammer mit quadratischem Schlagkopf und querliegender, spitzer Bahn (Cross-Pein) zum Strecken von Metall. Der Stiel ist aus Esche, durch einen Holzkeil und einen Eisenring im Kopf gesichert. Der Griff endet in einer leichten Verdickung.",
+      "tags": [
+        "tool",
+        "hammer",
+        "blacksmith",
+        "forging",
+        "cross-pein"
+      ],
+      "tris": 3998,
+      "dims": [
+        0.304,
+        0.069,
+        0.42
+      ],
+      "created": "2026-12-18T16:49:55Z",
+      "method": "trellis",
+      "materials": [
+        "steel_head",
+        "ash_wood",
+        "iron_wedge_ring"
+      ],
+      "files": {
+        "glb": "assets/blacksmith-cross-pein-hammer/model.glb",
+        "preview": "assets/blacksmith-cross-pein-hammer/preview.webp",
+        "fbx": "assets/blacksmith-cross-pein-hammer/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 495336,
+        "model.fbx": 1563244
       },
       "review": null
     },
@@ -13735,61 +13886,6 @@
       }
     },
     {
-      "id": "post-apocalyptic-scrap-motorcycle",
-      "name": "Post-Apocalyptic Scrap Motorcycle",
-      "category": "vehicles",
-      "style": "post-apocalyptic",
-      "theme": null,
-      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
-      "tags": [
-        "motorcycle",
-        "scrap",
-        "postapoc"
-      ],
-      "tris": 9999,
-      "dims": [
-        0.827,
-        2.329,
-        1.3
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "rusted_metal",
-        "scratched_paint",
-        "rubber_tire"
-      ],
-      "files": {
-        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
-        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
-        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
-        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1144844,
-        "model.fbx": 2066636
-      },
-      "review": {
-        "score": 6,
-        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          6,
-          6
-        ],
-        "criteria": {
-          "silhouette": 6,
-          "teile": 6,
-          "proportionen": 6,
-          "details": 4
-        },
-        "draft": false
-      }
-    },
-    {
       "id": "low-poly-stylized-water-barrel",
       "name": "Low-Poly Stylized Water Barrel",
       "category": "containers",
@@ -13842,6 +13938,61 @@
           "details": 4
         },
         "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
       }
     },
     {

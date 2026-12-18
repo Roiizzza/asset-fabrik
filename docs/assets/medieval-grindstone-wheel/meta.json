@@ -11,7 +11,6 @@
     "workshop",
     "crank"
   ],
-  "poly_budget": 7000,
   "size_m": [
     0.7,
     0.55,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted heavy wrought iron texture, dark with hammer scale, rivet heads visible"
     }
   ],
-  "image_prompt": "Concept art of a medieval treadle grindstone with wooden frame, isolated on neutral background, hand-painted fantasy style, large sandstone wheel in water trough, crank handle, foot pedal, tool rest, iron rivets and axle, earthy colors",
-  "trellis_prompt": "hand-painted medieval grindstone wheel wood frame stone crank",
-  "build_notes": "The wheel is a wide cylinder (torus-like) with a central cylinder axle. The frame uses four vertical box posts and two horizontal box beams. The trough is a long box with a hollow center (two boxes). The crank is a bent cylinder (two cylinders + torus). The foot pedal is a box lever on a cylinder pivot. The tool rest is a box on a sliding box post. Rivets are small cylinders at joints.",
-  "created": "2026-12-18T16:31:18Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T16:58:18Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9297,
+  "dims": [
+    1.046,
+    0.425,
+    1.05
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1144856,
+    "model.fbx": 1964844
+  }
 }

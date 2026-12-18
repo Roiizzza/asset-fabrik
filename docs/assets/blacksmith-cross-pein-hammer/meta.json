@@ -11,7 +11,6 @@
     "forging",
     "cross-pein"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.12,
     0.12,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted raw iron texture, dark grey, rough cast surface"
     }
   ],
-  "image_prompt": "Concept art of a blacksmith cross-pein hammer, isolated on neutral background, hand-painted stylized, square flat face and sharp horizontal pein, wooden handle with iron wedge and ferrule, realistic proportions, warm lighting",
-  "trellis_prompt": "hand-painted blacksmith cross pein hammer iron wood leather",
-  "build_notes": "The head is a box primitive with a thin wide box extruded for the pein. The eye is represented by a cylinder boolean difference (modeled as tube sections). The handle is a tapered cylinder. A wooden wedge is a thin triangular prism in the top. An iron ferrule is a short cylinder at the handle top. The grip swell is a subtle sphere deformation on the handle end.",
-  "created": "2026-12-18T16:31:18Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T16:49:55Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 3998,
+  "verts": 3049,
+  "dims": [
+    0.304,
+    0.069,
+    0.42
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 495336,
+    "model.fbx": 1563244
+  }
 }

@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T16:57:56Z",
-  "pending": 9,
+  "updated": "2026-12-18T17:01:30Z",
+  "pending": 5,
   "failed": 154,
-  "today": 42,
+  "today": 46,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 42,
-    "trixie": 42,
-    "vera": 70,
-    "ida": 9
+    "flo": 46,
+    "trixie": 46,
+    "vera": 74,
+    "ida": 5
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 78,
-      "pending": 4
+      "assets": 82,
+      "pending": 0
     },
     {
       "slot": "B",
@@ -30,8 +30,22 @@
       "pending": 0
     }
   ],
-  "total": 299,
+  "total": 303,
   "recent": [
+    {
+      "id": "two-handed-war-maul",
+      "name": "Two-Handed War Maul",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T17:00:36Z"
+    },
+    {
+      "id": "medieval-grindstone-wheel",
+      "name": "Medieval Grindstone Wheel",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:58:18Z"
+    },
     {
       "id": "sci-fi-hard-surface-hull-welder",
       "name": "Sci-Fi Hard Surface Hull Welder",
@@ -68,25 +82,11 @@
       "created": "2026-12-18T16:53:53Z"
     },
     {
-      "id": "low-poly-stylized-harpoon-gun",
-      "name": "Low-Poly Stylized Harpoon Gun",
+      "id": "medieval-heavy-sideboard",
+      "name": "Medieval Heavy Sideboard",
       "score": null,
       "method": "trellis",
-      "created": "2026-12-18T16:45:46Z"
-    },
-    {
-      "id": "cartoon-chunky-fuel-rod-caddy",
-      "name": "Cartoon Chunky Fuel Rod Caddy",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:43:58Z"
-    },
-    {
-      "id": "low-poly-stylized-lava-tube-entrance",
-      "name": "Low-Poly Stylized Lava Tube Entrance",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T16:42:00Z"
+      "created": "2026-12-18T16:52:42Z"
     }
   ]
 }
