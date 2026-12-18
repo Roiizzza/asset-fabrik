@@ -1,0 +1,51 @@
+{
+  "id": "village-stocks",
+  "name": "Village Stocks",
+  "category": "architecture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Pranger auf steinernem Fundament. Zwei massive Pfosten tragen einen beweglichen Oberbalken mit fünf Halsschlössern. Eisenbeschläge, Kettenösen und ein abgenutztes Schloss richten das Gerät.",
+  "tags": [
+    "architecture",
+    "punishment",
+    "village",
+    "wood",
+    "stone",
+    "iron",
+    "justice"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    1.6,
+    0.5,
+    1.3
+  ],
+  "materials": [
+    {
+      "name": "rough_timber",
+      "color": "#5c4033",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough hewn timber texture with axe marks, deep cracks, moss in grooves and grey weathering, vertical"
+    },
+    {
+      "name": "stone_base",
+      "color": "#6a6a6a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable irregular cobblestone mortar texture with moss, lichen and dirt accumulation, top-down"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#282828",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable heavy wrought iron texture with forge scale, rust streaks and hammer marks"
+    }
+  ],
+  "image_prompt": "medieval village stocks pillory device, two heavy timber posts on stone base, hinged upper beam with five semi-circular neck holes, iron hinges, hasp and staple lock, chain rings, hand-painted fantasy style, earth tones, weathered wood and rusty iron, isolated on neutral background",
+  "trellis_prompt": "hand-painted medieval village stocks wooden posts stone base iron hinges lock",
+  "build_notes": "Two large box posts sit on two flat stone box bases. A lower horizontal box beam connects posts at ankle height with semi-circular cutouts (boolean cylinders). An upper beam mirrors it, attached via two cylinder hinge pins on one side. A hasp (bent box) and staple (U-box) with a box padlock secure the other side. Five torus rings hang from lower beam. Decorative chamfers on post tops via beveled boxes.",
+  "created": "2026-12-18T19:16:45Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

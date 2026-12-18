@@ -1,0 +1,48 @@
+{
+  "id": "retro-arcade-hologram-projector",
+  "name": "Retro Arcade Hologram Projector",
+  "category": "sci-fi",
+  "style": "retro arcade",
+  "description": "Ein würfelförmiger Projektor mit großem Linselement, seitlichen Lüftungsschlitzen und einem holografischen Emissionsring.",
+  "tags": [
+    "hologram",
+    "projector",
+    "retro",
+    "arcade",
+    "tech"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.5,
+    0.5,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "chassis",
+      "color": "#0d0d0d",
+      "roughness": 0.2,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable anodized black metal texture, fine perpendicular brush lines, retro arcade cabinet feel, top-down"
+    },
+    {
+      "name": "lens_ring",
+      "color": "#ff00ff",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable iridescent chromatic lens coating texture, magenta green shift, top-down"
+    },
+    {
+      "name": "vents_knobs",
+      "color": "#ffcc00",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed gold metal texture, retro knob indicator lines, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a retro arcade sci-fi hologram projector, cube chassis with large front fresnel lens, glowing magenta emission ring around lens, side ventilation grills, top control knobs, pixel art aesthetic, isometric view, neutral background",
+  "trellis_prompt": "retro arcade hologram projector cube lens emission ring low poly",
+  "build_notes": "The main body is a large cube. A cylinder protrudes from the front face as the lens housing. A torus sits flush at the end of the cylinder as the emission ring. Six thin boxes on each side face act as ventilation grills. Three small cylinders on top are control knobs. A flat box on the back is a cable port. A small cone on top is an antenna.",
+  "created": "2026-12-18T19:15:31Z",
+  "attempts": 0
+}

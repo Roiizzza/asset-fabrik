@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-macaron-tower",
+  "name": "Cute Pastel Macaron Tower",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein hoher, stabiler Turm aus pastellfarbenen Macarons auf einem dekorativen Teller, gekrönt von einer Schleife.",
+  "tags": [
+    "dessert",
+    "tower",
+    "pastel",
+    "bakery",
+    "stackable"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.25,
+    0.25,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "macaron_shell",
+      "color": "#ffb3d9",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth macaron shell texture, subtle almond flour grain, pastel pink, top-down"
+    },
+    {
+      "name": "filling",
+      "color": "#ffe6cc",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth buttercream texture, soft matte, pale yellow, top-down"
+    },
+    {
+      "name": "plate_ribbon",
+      "color": "#fff0f5",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed ceramic texture, subtle speckles, glossy white, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a cute pastel macaron tower, 8 macarons stacked on a decorative plate with a ribbon on top, soft studio lighting, neutral gray background, high detail, 3d render style",
+  "trellis_prompt": "cute pastel macaron tower on plate with ribbon, low poly",
+  "build_notes": "The base is a flat cylinder for the plate. Eight macaron units stack vertically, each made of two flat cylinders (shells) and a slightly thinner cylinder (filling). A torus forms the ribbon bow on the top macaron. Small cylinders act as decorative sprinkles on the top shell. All parts align on a central vertical axis.",
+  "created": "2026-12-18T19:15:31Z",
+  "attempts": 0
+}

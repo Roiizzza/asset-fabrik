@@ -1,0 +1,50 @@
+{
+  "id": "warhammer",
+  "name": "Warhammer",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein schwerer zweihändiger Kriegshammer mit quadratischem Schlagkopf, Dorn auf der Rückseite und verstärkten Langetten am Stiel. Grobes Holz, dunkles Eisen und gewickeltes Leder prägen das abgenutzte Erscheinungsbild.",
+  "tags": [
+    "weapon",
+    "hammer",
+    "two-handed",
+    "blunt",
+    "iron",
+    "wood"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.35,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "iron_head",
+      "color": "#3a3f44",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark forged iron texture with hammer marks, scratches and subtle rust streaks, top-down view"
+    },
+    {
+      "name": "wood_shaft",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood grain with knots, cracks and dark weathered stains, vertical orientation"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#2b1b0e",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather wrap texture with stitching holes, creases and dirt in grooves, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a medieval fantasy warhammer, heavy square hammer head with rear spike, long wooden shaft with iron langets and leather grip, hand-painted stylized, warm earth tones, worn metal and wood, isolated on neutral grey background",
+  "trellis_prompt": "stylized hand-painted medieval warhammer with iron head, wooden shaft, leathe",
+  "build_notes": "The hammer head is a scaled box with a conical spike on the rear face. Two long thin boxes run down the shaft sides as langets, attached with small cylinder rivets. The shaft is a long tapered cylinder. The grip area uses stacked flattened tori for leather wrapping. A pommel cylinder caps the end. The head socket is a hollow cylinder boolean-subtracted from the shaft top.",
+  "created": "2026-12-18T19:16:45Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

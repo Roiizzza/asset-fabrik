@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-stalagmite-cluster",
+  "name": "Hand-Painted Fantasy Stalagmite Cluster",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Eine Gruppe von unterschiedlich hohen Tropfsteinsäulen auf einem felsigen Sockel, bemalt mit leuchtenden Moos-Akzenten.",
+  "tags": [
+    "cave",
+    "stalagmite",
+    "fantasy",
+    "glowing",
+    "formation"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    1.0,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "stone_base",
+      "color": "#4a4a4a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough cave rock texture, jagged edges, dark gray, hand-painted style, top-down"
+    },
+    {
+      "name": "stalagmite_body",
+      "color": "#6b6b6b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable limestone stalagmite texture, vertical flow lines, hand-painted highlights, top-down"
+    },
+    {
+      "name": "moss_glow",
+      "color": "#8fff8f",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing moss texture, bioluminescent tips, soft green emission, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a fantasy stalagmite cluster, 7 stone cones of varying heights on a rocky base, glowing green moss patches painted on tips, hand-painted fantasy style, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy stalagmite cluster glowing moss low poly",
+  "build_notes": "A large flattened box forms the rocky base. Seven stalagmites rise from it, each a tall cone atop a short cylinder. The tallest is central, others ring around. Small flattened cones on the base represent fallen debris. Moss patches are small flattened spheres placed on tips and crevices. All parts share the central vertical axis per stalagmite.",
+  "created": "2026-12-18T19:15:31Z",
+  "attempts": 0
+}

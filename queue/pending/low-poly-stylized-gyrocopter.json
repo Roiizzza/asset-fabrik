@@ -1,0 +1,48 @@
+{
+  "id": "low-poly-stylized-gyrocopter",
+  "name": "Low-Poly Stylized Gyrocopter",
+  "category": "vehicles",
+  "style": "low-poly stylized",
+  "description": "Ein einsitziges Tragschrauber-Modell mit freiliegendem Rotormast, Heckausleger und Kufenlandegestell.",
+  "tags": [
+    "gyrocopter",
+    "aircraft",
+    "low-poly",
+    "vehicle",
+    "rotorcraft"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    4.0,
+    1.5,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "airframe",
+      "color": "#d4a574",
+      "roughness": 0.6,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable painted aluminum texture, rivet lines, weathered panels, top-down"
+    },
+    {
+      "name": "rotor_blades",
+      "color": "#1a1a2e",
+      "roughness": 0.4,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable carbon fiber composite texture, dark weave pattern, matte finish, top-down"
+    },
+    {
+      "name": "glass_canopy",
+      "color": "#88ccee",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tinted cockpit glass texture, subtle reflections, clean transparency, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a low-poly stylized gyrocopter, single seat open cockpit, two-blade main rotor on mast, pusher propeller at tail, boxy tail boom, twin landing skids, bright sandbox colors, neutral background",
+  "trellis_prompt": "low-poly stylized gyrocopter rotor mast twin skids sandbox",
+  "build_notes": "The main rotor is two long boxes crossing at a central cylinder hub. The mast is a vertical cylinder. The cockpit is a sphere cut in half, sitting on a box fuselage. The engine is a box at the rear. The tail boom is a long cylinder. The tail fin is a vertical box. The tail rotor is two small boxes on a cylinder. Two long bent cylinders (approximated by angled boxes) form the landing skids.",
+  "created": "2026-12-18T19:15:31Z",
+  "attempts": 0
+}

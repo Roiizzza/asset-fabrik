@@ -1,0 +1,43 @@
+{
+  "id": "ironbound-tankard",
+  "name": "Ironbound Tankard",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein zylindrischer Trinkbecher aus Holzdauben, zusammengehalten von drei eisernen Reifen. Der Henkel ist ein geschmiedeter Eisenbügel mit Daumenauflage. Innen mit Pech abgedichtet, außen verwittert.",
+  "tags": [
+    "prop",
+    "drinkware",
+    "tavern",
+    "wood",
+    "iron",
+    "household"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.12,
+    0.1,
+    0.18
+  ],
+  "materials": [
+    {
+      "name": "stave_wood",
+      "color": "#6b4423",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical wood stave texture with tight grain, tar stains at bottom, metal hoop impressions, weathered"
+    },
+    {
+      "name": "iron_hoops",
+      "color": "#3d3d3d",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forged iron band texture with rivet heads, rust pitting and hammer facets, horizontal tile"
+    }
+  ],
+  "image_prompt": "close-up concept art of a medieval wooden tankard with three iron hoops, swung iron handle with thumb rest, tarred interior visible at rim, hand-painted stylized, warm browns and greys, worn surfaces, isolated on neutral grey",
+  "trellis_prompt": "stylized medieval wooden tankard iron hoops handle hand-painted low poly",
+  "build_notes": "The body is a cylinder segmented vertically into 12 thin box staves. Three thin torus hoops encircle top, middle, bottom. The handle is a bent tube (torus segment) flattened on top for thumb rest, attached to upper and lower hoop. Base is a thin cylinder plate recessed into staves. Rim is a thin torus.",
+  "created": "2026-12-18T19:16:45Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "medieval-drinking-horn",
+  "name": "Medieval Drinking Horn",
+  "category": "characters-accessories",
+  "style": "medieval",
+  "description": "Ein großer Trinkhorn aus Rinderhorn mit Metallbeschlägen, Randverstärkung und einem einfachen Holzständer.",
+  "tags": [
+    "drinking",
+    "horn",
+    "viking",
+    "feast",
+    "prop"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "horn",
+      "color": "#3b2a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable polished horn texture, translucent dark brown bands, subtle ridges, top-down"
+    },
+    {
+      "name": "metal_fittings",
+      "color": "#b8a99a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable aged brass metal texture, hammered finish, tarnished edges, top-down"
+    },
+    {
+      "name": "wood_stand",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough oak wood texture, visible grain, dark knots, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval drinking horn with brass rim and tip fittings, resting on a simple wooden stand, neutral lighting, isolated on gray background, realistic texture detail",
+  "trellis_prompt": "medieval drinking horn brass fittings wooden stand low poly",
+  "build_notes": "The horn body is a large tapered cone, slightly bent using vertex offset. A torus forms the reinforced rim at the wide end. A small cone caps the narrow tip. Three torus bands wrap the body for decoration. The stand is a flat cylinder base with three short cylinder legs. A box connects the horn curve to the stand.",
+  "created": "2026-12-18T19:15:31Z",
+  "attempts": 0
+}

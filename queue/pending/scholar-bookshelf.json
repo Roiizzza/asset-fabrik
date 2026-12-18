@@ -1,0 +1,43 @@
+{
+  "id": "scholar-bookshelf",
+  "name": "Scholar Bookshelf",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hohes, schmales Regal aus dunklem Holz mit vier verstellbaren Böden, eisernen Winkeln an den Ecken und einer dezenten Gesimsleiste oben. Wirkt beladen und gebraucht, typisch für Gelehrtenkammern.",
+  "tags": [
+    "furniture",
+    "storage",
+    "shelves",
+    "wood",
+    "iron",
+    "interior"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.6,
+    0.35,
+    1.9
+  ],
+  "materials": [
+    {
+      "name": "dark_wood",
+      "color": "#4a2f1a",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark walnut wood planks with visible grain, nail holes, scratches and subtle color variation, vertical grain direction"
+    },
+    {
+      "name": "iron_brackets",
+      "color": "#2c2c2c",
+      "roughness": 0.5,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable rough cast iron texture with pitting, rust stains and hammered finish, top-down"
+    }
+  ],
+  "image_prompt": "isometric view of a tall narrow medieval wooden bookshelf, four shelves with iron corner brackets, decorative cornice top, hand-painted fantasy style, warm earth colors, worn textures, isolated on neutral background",
+  "trellis_prompt": "low-poly hand-painted medieval bookshelf dark wood iron brackets four shelves",
+  "build_notes": "Two tall boxes form the side panels. Four horizontal boxes serve as shelves, inset slightly. Eight small L-shaped prism brackets (two per shelf) connect shelves to sides. A top cornice uses a box with a chamfered edge (beveled box). A base plinth box sits at bottom. Back panel is a thin box. Decorative finials are cones on top corners.",
+  "created": "2026-12-18T19:16:45Z",
+  "attempts": 0,
+  "theme": "medieval"
+}
