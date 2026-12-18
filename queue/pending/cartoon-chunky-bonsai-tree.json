@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-bonsai-tree",
+  "name": "Cartoon Chunky Bonsai Tree",
+  "category": "nature",
+  "style": "cartoon chunky",
+  "description": "Ein stilisierter Bonsai-Baum in einem dicken Keramiktopf mit geschichteten, runden Blätterkugeln und einem gedrehten Stamm.",
+  "tags": [
+    "bonsai",
+    "tree",
+    "plant",
+    "pot",
+    "decor"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.35,
+    0.35,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "ceramic_pot",
+      "color": "#d4a574",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glazed ceramic texture, subtle speckles, warm terracotta tone"
+    },
+    {
+      "name": "trunk",
+      "color": "#5d4037",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized bark texture, thick chunky lines, dark brown"
+    },
+    {
+      "name": "foliage",
+      "color": "#2e7d32",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon leaf cluster texture, flat shaded green, simple shapes"
+    }
+  ],
+  "image_prompt": "cartoon chunky style bonsai tree, thick twisted trunk, three distinct round foliage layers, chunky ceramic pot, isolated on neutral background, bold colors, simple shapes, game asset",
+  "trellis_prompt": "cartoon chunky bonsai tree with twisted trunk and round foliage layers in pot",
+  "build_notes": "The pot is a wide cylinder with a flared rim (torus) and a drainage hole (cylinder boolean). The trunk is a bent cylinder tapered at top. Three foliage layers are large flattened spheres (ellipsoids) stacked with offset rotation. Roots are 4 cylinders emerging from trunk base into soil. Soil is a flat cylinder inside pot. Decorative moss patches are small flattened spheres on soil. Total parts: pot body, pot rim, trunk, 3 foliage spheres, 4 root cylinders, soil disc, 3 moss patches = 13 parts.",
+  "created": "2026-12-18T05:03:44Z",
+  "attempts": 0
+}

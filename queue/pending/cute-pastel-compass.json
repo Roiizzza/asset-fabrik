@@ -1,0 +1,48 @@
+{
+  "id": "cute-pastel-compass",
+  "name": "Cute Pastel Compass",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Ein kleiner, runder Kompass mit pastellfarbenem Gehäuse, Glasdeckel, drehbarer Nadel und einer Öse für eine Kette.",
+  "tags": [
+    "compass",
+    "navigation",
+    "accessory",
+    "jewelry",
+    "explorer"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "brass_case",
+      "color": "#f4d58d",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable polished brass metal texture, subtle scratches, warm pastel gold"
+    },
+    {
+      "name": "glass",
+      "color": "#e8f5e9",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture, very slight dust imperfections"
+    },
+    {
+      "name": "needle",
+      "color": "#ef5350",
+      "roughness": 0.2,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable painted metal texture, matte red tip, matte white tail"
+    }
+  ],
+  "image_prompt": "cute pastel style pocket compass, round brass case with bail, glass cover, red and white needle, directional letters N E S W painted on face, soft lighting, isolated on pastel blue background, game asset render",
+  "trellis_prompt": "cute pastel pocket compass brass case glass cover red needle bail",
+  "build_notes": "Main case is a flat cylinder. Front bezel is a thin torus. Back cover is a flat cylinder. Glass lens is a thin cylinder. Needle is a thin flattened cone (red) + cone (white) joined at center on a tiny cylinder pivot. Bail (loop) is a torus segment on top. Directional markers are 4 thin boxes on face. Rim detailing is 8 small cylinders (rivets). Total parts: case, bezel, back, glass, needle red, needle white, pivot, bail, 4 markers, 8 rivets = 19 parts.",
+  "created": "2026-12-18T05:03:44Z",
+  "attempts": 0
+}

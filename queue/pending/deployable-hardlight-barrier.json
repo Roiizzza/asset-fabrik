@@ -1,0 +1,49 @@
+{
+  "id": "deployable-hardlight-barrier",
+  "name": "Deployable Hardlight Barrier",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer Projektor, der ein festes Lichtschild erzeugt. Basis mit Akku, Emitter-Array und Klappbeinen. Für taktische Deckung im Einsatz.",
+  "tags": [
+    "deployable",
+    "shield",
+    "barrier",
+    "tactical",
+    "hard-surface"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.5,
+    0.4,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#282e38",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark slate metal texture with panel lines and recessed screws, top-down"
+    },
+    {
+      "name": "emitter_lens",
+      "color": "#00ffee",
+      "roughness": 0.05,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cyan fresnel lens texture with concentric rings, top-down"
+    },
+    {
+      "name": "battery_green",
+      "color": "#00ff88",
+      "roughness": 0.2,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable glowing green energy cell texture with circuit lines, top-down"
+    }
+  ],
+  "image_prompt": "Deployable Hardlight Barrier projector, sci-fi hard surface, portable unit with emitter array, folding legs, battery pack, dark metal with cyan and green accents, isolated on neutral grey background, orthographic view, high detail 3d render",
+  "trellis_prompt": "sci-fi hard surface deployable hardlight barrier projector with emitter array",
+  "build_notes": "Base is a flat box. Emitter array is a grid of thin cylinders on a front plate. Folding legs are four boxes hinged at corners. Battery pack is a box on rear with cylinder cells. Handle is a torus on top. Cooling slots are thin boxes on sides. Antenna is a thin cone on top rear.",
+  "created": "2026-12-18T05:05:03Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

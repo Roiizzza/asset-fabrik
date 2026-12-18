@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-apple-barrel",
+  "name": "Hand-Painted Fantasy Apple Barrel",
+  "category": "food",
+  "style": "hand-painted fantasy",
+  "description": "Ein offenes Holzfass, gefüllt mit leuchtend roten Äpfeln, mit Eisenreifen und einem losen Deckel daneben.",
+  "tags": [
+    "barrel",
+    "apples",
+    "harvest",
+    "prop",
+    "market"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.6,
+    0.6,
+    0.85
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wood planks texture, vertical grain, stylized brush strokes, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark iron metal texture, slight rust edges, hand-painted style"
+    },
+    {
+      "name": "apple_skin",
+      "color": "#c0392b",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized apple skin texture, subtle spots, hand-painted"
+    }
+  ],
+  "image_prompt": "hand-painted fantasy style wooden barrel filled with red apples, loose lid on side, iron hoops, isolated on neutral grey background, stylized brush strokes, game asset render",
+  "trellis_prompt": "hand-painted fantasy wooden apple barrel with iron hoops and red apples",
+  "build_notes": "The barrel body is a cylinder segmented into vertical plank boxes. Two torus shapes form the top and bottom iron hoops, two more for middle hoops. The lid is a flat cylinder with a smaller cylinder handle. Apples are spheres clustered inside and spilling out. A rectangular box serves as a wooden stand base. Total distinct parts: barrel staves (8 boxes), 4 hoops (torus), lid base (cylinder), lid handle (cylinder), apples (6 spheres), stand (4 boxes).",
+  "created": "2026-12-18T05:03:44Z",
+  "attempts": 0
+}

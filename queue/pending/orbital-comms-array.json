@@ -1,0 +1,48 @@
+{
+  "id": "orbital-comms-array",
+  "name": "Orbital Comms Array",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Eine große, drehbare Kommunikationsantenne auf einem stabilen Turmgestell mit Solarpaneelen und Kühlrippen. Für Planetenbasen oder Orbitalstationen.",
+  "tags": [
+    "antenna",
+    "communications",
+    "base",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    4.0,
+    4.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#3a3f4b",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed stainless steel panel texture with subtle scratches and bolt seams, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffff",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan emissive strip texture for sci-fi edge lighting, top-down"
+    },
+    {
+      "name": "solar_glass",
+      "color": "#1a2a3a",
+      "roughness": 0.05,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark blue photovoltaic cell texture with grid lines, top-down"
+    }
+  ],
+  "image_prompt": "Orbital Comms Array, sci-fi hard surface, large parabolic dish on lattice tower, solar panels, cool metal tones with cyan glow strips, isolated on neutral grey background, orthographic view, high detail 3d render",
+  "trellis_prompt": "sci-fi hard surface orbital comms array with dish tower and solar panels",
+  "build_notes": "Base is a large box. Tower uses four tapered boxes forming a pyramid trunk. Dish is a flattened cone approximated by a scaled sphere cut in half. Feed horn is a cylinder on a box arm. Solar panels are thin boxes rotated outward. Cooling fins are thin boxes arrayed on tower sides. Antenna details are small cylinders and cones.",
+  "created": "2026-12-18T05:05:03Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

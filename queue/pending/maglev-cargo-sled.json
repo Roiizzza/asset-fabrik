@@ -1,0 +1,49 @@
+{
+  "id": "maglev-cargo-sled",
+  "name": "Maglev Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein schwebender Frachtenschlitten mit Magnetspulen, modularen Containerverriegelungen und Manövrierdüsen. Für Hangarboden und Mondoberfläche.",
+  "tags": [
+    "vehicle",
+    "hover",
+    "cargo",
+    "maglev",
+    "hard-surface"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    3.0,
+    6.0,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#2c313a",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal grey plate texture with panel lines and rivets, top-down"
+    },
+    {
+      "name": "coil_glow",
+      "color": "#ff8800",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing orange emissive coil texture for sci-fi maglev engine, top-down"
+    },
+    {
+      "name": "lock_yellow",
+      "color": "#ffcc00",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable industrial yellow black hazard stripe texture, top-down"
+    }
+  ],
+  "image_prompt": "Maglev Cargo Sled, sci-fi hard surface, low flat hover platform with magnetic coils, container locks, maneuvering thrusters, dark metal with orange and yellow accents, isolated on neutral grey background, orthographic view, high detail 3d render",
+  "trellis_prompt": "sci-fi hard surface maglev cargo sled with coils and container locks",
+  "build_notes": "Main hull is a long flat box with beveled edges. Four maglev coils are large toruses under each corner. Container locks are box clusters at corners and mid-sides. Thrusters are cones at rear. Control panel is a small box on top. Cooling vents are thin boxes on sides. Cable runs are cylinders along edges.",
+  "created": "2026-12-18T05:05:03Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
