@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T18:56:14Z",
-  "count": 325,
+  "generated": "2026-12-18T19:04:52Z",
+  "count": 327,
   "usable": 27,
-  "triangles": 2856839,
+  "triangles": 2876837,
   "by_pack": {
     "Allrounder": {
-      "count": 187,
+      "count": 189,
       "categories": {
         "characters-accessories": 26,
-        "food": 23,
+        "food": 24,
         "nature": 23,
         "vehicles": 19,
         "weapons": 16,
-        "furniture": 14,
+        "furniture": 15,
         "props": 13,
         "containers": 12,
         "decoration": 11,
@@ -2482,6 +2482,39 @@
       }
     },
     {
+      "id": "low-poly-stylized-corn-cob",
+      "name": "Low-Poly Stylized Corn Cob",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        0.271,
+        0.255,
+        0.25
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:01:52Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "vegetable",
+        "harvest",
+        "stylized"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-corn-cob/model.glb",
+        "preview": "assets/low-poly-stylized-corn-cob/preview.webp",
+        "fbx": "assets/low-poly-stylized-corn-cob/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1105176,
+        "model.fbx": 1739692
+      }
+    },
+    {
       "id": "low-poly-stylized-watermelon-slice",
       "name": "Low-Poly Stylized Watermelon Slice",
       "theme": null,
@@ -3028,6 +3061,40 @@
       "bytes": {
         "model.glb": 1085984,
         "model.fbx": 1669116
+      }
+    },
+    {
+      "id": "low-poly-stylized-bookshelf",
+      "name": "Low-Poly Stylized Bookshelf",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "tris": 9999,
+      "dims": [
+        1.851,
+        0.527,
+        1.85
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:03:49Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "bookshelf",
+        "storage",
+        "low-poly",
+        "interior"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-bookshelf/model.glb",
+        "preview": "assets/low-poly-stylized-bookshelf/preview.webp",
+        "fbx": "assets/low-poly-stylized-bookshelf/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136000,
+        "model.fbx": 1898716
       }
     },
     {

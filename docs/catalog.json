@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-18T18:56:14Z",
-  "count": 325,
+  "generated": "2026-12-18T19:04:52Z",
+  "count": 327,
   "categories": {
+    "furniture": 29,
     "containers": 29,
     "decoration": 29,
-    "furniture": 28,
     "weapons": 28,
     "props": 28,
     "vehicles": 27,
@@ -13,13 +13,88 @@
     "architecture": 27,
     "nature": 26,
     "characters-accessories": 26,
-    "food": 23
+    "food": 24
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-bookshelf",
+      "name": "Low-Poly Stylized Bookshelf",
+      "category": "furniture",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stabiles, niedrig-polygones Bücherregal mit vier Fächern, seitlichen Rahmen, Rückwand, Sockel und Kranzleiste.",
+      "tags": [
+        "furniture",
+        "bookshelf",
+        "storage",
+        "low-poly",
+        "interior"
+      ],
+      "tris": 9999,
+      "dims": [
+        1.851,
+        0.527,
+        1.85
+      ],
+      "created": "2026-12-18T19:03:49Z",
+      "method": "trellis",
+      "materials": [
+        "wood_frame",
+        "back_panel",
+        "metal_brackets"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-bookshelf/model.glb",
+        "preview": "assets/low-poly-stylized-bookshelf/preview.webp",
+        "fbx": "assets/low-poly-stylized-bookshelf/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1136000,
+        "model.fbx": 1898716
+      },
+      "review": null
+    },
+    {
+      "id": "low-poly-stylized-corn-cob",
+      "name": "Low-Poly Stylized Corn Cob",
+      "category": "food",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Maiskolben mit klar definierten Kernreihen und nach unten gewellten Hüllblättern, optimiert für Low-Poly-Darstellung.",
+      "tags": [
+        "food",
+        "vegetable",
+        "harvest",
+        "stylized"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.271,
+        0.255,
+        0.25
+      ],
+      "created": "2026-12-18T19:01:52Z",
+      "method": "trellis",
+      "materials": [
+        "kernels",
+        "husk",
+        "stem"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-corn-cob/model.glb",
+        "preview": "assets/low-poly-stylized-corn-cob/preview.webp",
+        "fbx": "assets/low-poly-stylized-corn-cob/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1105176,
+        "model.fbx": 1739692
+      },
+      "review": null
+    },
     {
       "id": "sci-fi-modular-workstation",
       "name": "Sci-Fi Modular Workstation",

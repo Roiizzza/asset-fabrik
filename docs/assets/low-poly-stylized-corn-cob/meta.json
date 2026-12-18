@@ -10,7 +10,6 @@
     "harvest",
     "stylized"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.15,
     0.15,
@@ -38,9 +37,33 @@
       "metallic": 0
     }
   ],
-  "image_prompt": "Low-poly stylized 3D model of a corn cob with distinct kernel rows and peeled back husk leaves, isolated on neutral grey background, orthographic view, clean hard edges, game asset style",
-  "trellis_prompt": "low-poly stylized corn cob with husk leaves",
-  "build_notes": "The central cob is a tapered cylinder. Kernels are represented by 8-10 rings of small cubes or scaled spheres parented to the cylinder. The husk consists of 6-8 tapered boxes or cones flared outward at the base. A small cylinder forms the stem at the top. All parts use hard edges and flat shading.",
-  "created": "2026-12-18T18:26:00Z",
-  "attempts": 0
+  "created": "2026-12-18T19:01:52Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8687,
+  "dims": [
+    0.271,
+    0.255,
+    0.25
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1105176,
+    "model.fbx": 1739692
+  }
 }

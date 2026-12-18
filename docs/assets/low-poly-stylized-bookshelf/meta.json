@@ -11,7 +11,6 @@
     "low-poly",
     "interior"
   ],
-  "poly_budget": 4000,
   "size_m": [
     0.8,
     0.35,
@@ -39,9 +38,33 @@
       "metallic": 1
     }
   ],
-  "image_prompt": "Low-poly stylized wooden bookshelf, 4 shelves, visible side frames, back panel, decorative crown molding and base plinth, isolated on neutral background, clean geometry, flat shading, game ready asset",
-  "trellis_prompt": "low-poly stylized wooden bookshelf metal brackets",
-  "build_notes": "Two tall side frames are boxes. Top and bottom horizontal frames are boxes. Three internal shelf boxes span between sides. Back panel is a thin large box. Base plinth is a flattened box. Crown molding is 2-3 stepped boxes on top. 4 corner bracket boxes at shelf joints.",
-  "created": "2026-12-18T18:26:00Z",
-  "attempts": 0
+  "created": "2026-12-18T19:03:49Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 11064,
+  "dims": [
+    1.851,
+    0.527,
+    1.85
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1136000,
+    "model.fbx": 1898716
+  }
 }

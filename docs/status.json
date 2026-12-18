@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T18:56:14Z",
-  "pending": 18,
+  "updated": "2026-12-18T19:04:52Z",
+  "pending": 16,
   "failed": 156,
-  "today": 68,
+  "today": 70,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 68,
-    "trixie": 68,
-    "vera": 96,
-    "ida": 18
+    "flo": 70,
+    "trixie": 70,
+    "vera": 98,
+    "ida": 16
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 11
     }
   ],
-  "total": 325,
+  "total": 327,
   "recent": [
+    {
+      "id": "low-poly-stylized-bookshelf",
+      "name": "Low-Poly Stylized Bookshelf",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:03:49Z"
+    },
+    {
+      "id": "low-poly-stylized-corn-cob",
+      "name": "Low-Poly Stylized Corn Cob",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:01:52Z"
+    },
     {
       "id": "sci-fi-modular-workstation",
       "name": "Sci-Fi Modular Workstation",
@@ -73,20 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:42:58Z"
-    },
-    {
-      "id": "medieval-bookshelf",
-      "name": "Medieval Bookshelf",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:41:50Z"
-    },
-    {
-      "id": "scrap-pauldron",
-      "name": "Scrap Pauldron",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:34:10Z"
     }
   ]
 }
