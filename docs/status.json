@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T19:36:31Z",
-  "pending": 18,
+  "updated": "2026-12-18T19:41:26Z",
+  "pending": 14,
   "failed": 156,
-  "today": 85,
+  "today": 89,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 85,
-    "trixie": 85,
-    "vera": 113,
-    "ida": 18
+    "flo": 89,
+    "trixie": 89,
+    "vera": 117,
+    "ida": 14
   },
   "themes": [
     {
@@ -26,18 +26,32 @@
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
-      "assets": 59,
-      "pending": 4
+      "assets": 63,
+      "pending": 0
     }
   ],
-  "total": 342,
+  "total": 346,
   "recent": [
+    {
+      "id": "vertical-lift-shaft-segment",
+      "name": "Vertical Lift Shaft Segment",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:40:07Z"
+    },
     {
       "id": "cartoon-chunky-telecom-array",
       "name": "Cartoon Chunky Telecom Array",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:35:17Z"
+    },
+    {
+      "id": "plasma-arc-welder",
+      "name": "Plasma Arc Welder",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:33:54Z"
     },
     {
       "id": "medieval-drinking-horn",
@@ -54,39 +68,25 @@
       "created": "2026-12-18T19:27:53Z"
     },
     {
+      "id": "mag-lock-cargo-sled",
+      "name": "Mag-Lock Cargo Sled",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:27:42Z"
+    },
+    {
+      "id": "hardlight-barrier-emitter",
+      "name": "Hardlight Barrier Emitter",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:25:55Z"
+    },
+    {
       "id": "low-poly-stylized-corn-cob",
       "name": "Low-Poly Stylized Corn Cob",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:20:03Z"
-    },
-    {
-      "id": "low-poly-stylized-bookshelf",
-      "name": "Low-Poly Stylized Bookshelf",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:20:02Z"
-    },
-    {
-      "id": "low-poly-stylized-fire-hydrant",
-      "name": "Low-Poly Stylized Fire Hydrant",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:14:11Z"
-    },
-    {
-      "id": "cartoon-chunky-tractor",
-      "name": "Cartoon Chunky Tractor",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:13:10Z"
-    },
-    {
-      "id": "shield-generator-unit",
-      "name": "Shield Generator Unit",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:12:17Z"
     }
   ]
 }

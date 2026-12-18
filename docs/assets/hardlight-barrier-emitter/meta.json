@@ -11,7 +11,6 @@
     "emitter",
     "tactical"
   ],
-  "poly_budget": 3800,
   "size_m": [
     0.45,
     0.45,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable sci-fi touchscreen display texture with subtle grid lines and corner brackets, dark background, top-down"
     }
   ],
-  "image_prompt": "Product shot of a sci-fi hard surface hardlight barrier emitter, cylindrical body, three rotating emitter rings with cyan glass, tactical display screen, folded tripod base, matte dark metal finish, studio lighting, neutral background, 8k render",
-  "trellis_prompt": "sci-fi hardlight barrier emitter with rotating cyan rings and display",
-  "build_notes": "Main body is a vertical cylinder. Three thin torus rings stacked near top as emitter arrays. Conical nozzle at very top. Rectangular box display on side mid-height. Three folded leg boxes at bottom (hinged look). Cylindrical battery magazine at rear. Antenna cone on top. Thin box handle on side. Status light cylinders on display face.",
-  "created": "2026-12-18T18:53:41Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T19:25:55Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 6709,
+  "verts": 7132,
+  "dims": [
+    2.7,
+    3.73,
+    1.1
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 902296,
+    "model.fbx": 2199644
+  }
 }

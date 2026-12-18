@@ -11,7 +11,6 @@
     "industrial",
     "vacuum-rated"
   ],
-  "poly_budget": 3200,
   "size_m": [
     0.42,
     0.16,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable glowing orange plasma cell texture with hexagonal cell structure and emissive veins, top-down"
     }
   ],
-  "image_prompt": "Close-up concept of a sci-fi hard surface plasma arc welder, angular gun shape, orange glowing energy magazine, exposed finned heat sink, conical plasma nozzle, trigger guard, rugged industrial design, floating on dark grey gradient, high detail",
-  "trellis_prompt": "sci-fi plasma arc welder with orange cell and finned heat sink",
-  "build_notes": "Main housing is a long box with rounded front (cone). Cylindrical nozzle at muzzle. Boxy trigger guard underneath. Rectangular magazine box inserts at rear bottom. Three thin box fins radiating from barrel as heat sink. Cylindrical cable connector at rear. Small box screen on top. Rounded box safety switch near trigger.",
-  "created": "2026-12-18T18:53:41Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T19:33:54Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11867,
+  "dims": [
+    0.147,
+    0.229,
+    0.22
+  ],
+  "poly_budget": 3200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1121260,
+    "model.fbx": 1899916
+  }
 }

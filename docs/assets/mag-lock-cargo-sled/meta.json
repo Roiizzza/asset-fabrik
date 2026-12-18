@@ -11,7 +11,6 @@
     "maglock",
     "utility"
   ],
-  "poly_budget": 4500,
   "size_m": [
     2.0,
     1.2,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable carbon fiber reinforced rubber mat texture with fine diamond pattern, top-down"
     }
   ],
-  "image_prompt": "Isometric concept art of a sci-fi hard surface mag-lock cargo sled, clean metallic panels, cyan glow strips, modular cargo rails, floating slightly above ground, neutral grey background, sharp focus, unreal engine 5 render style",
-  "trellis_prompt": "low-poly sci-fi maglock cargo sled with cyan glow strips and cargo rails",
-  "build_notes": "Base is a flattened box with chamfered edges. Four cylindrical mag-coils mounted at corners underneath. Central rectangular control box on top rear. Two long thin box rails running lengthwise on top deck. Battery block box at front. Thin torus rings as coil housings. Small cylinder antennas on control box. Glow strips are thin boxes along side edges.",
-  "created": "2026-12-18T18:53:41Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T19:27:42Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 7905,
+  "dims": [
+    1.857,
+    0.918,
+    0.55
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1137684,
+    "model.fbx": 1954924
+  }
 }

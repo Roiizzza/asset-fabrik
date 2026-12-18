@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T19:36:31Z",
-  "count": 342,
+  "generated": "2026-12-18T19:41:26Z",
+  "count": 346,
   "usable": 27,
-  "triangles": 3019279,
+  "triangles": 3055986,
   "by_pack": {
     "Allrounder": {
       "count": 195,
@@ -36,15 +36,15 @@
       }
     },
     "Sci-Fi": {
-      "count": 59,
+      "count": 63,
       "categories": {
         "sci-fi": 19,
-        "architecture": 9,
+        "architecture": 10,
+        "tools": 8,
+        "vehicles": 8,
         "containers": 7,
-        "tools": 7,
-        "vehicles": 7,
         "decoration": 5,
-        "props": 4,
+        "props": 5,
         "weapons": 1
       }
     }
@@ -10088,6 +10088,40 @@
       }
     },
     {
+      "id": "vertical-lift-shaft-segment",
+      "name": "Vertical Lift Shaft Segment",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        4.71,
+        2.618,
+        4.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:40:07Z",
+      "method": "trellis",
+      "tags": [
+        "elevator",
+        "shaft",
+        "modular",
+        "vertical-transport",
+        "corridor"
+      ],
+      "files": {
+        "glb": "assets/vertical-lift-shaft-segment/model.glb",
+        "preview": "assets/vertical-lift-shaft-segment/preview.webp",
+        "fbx": "assets/vertical-lift-shaft-segment/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1140520,
+        "model.fbx": 1975756
+      }
+    },
+    {
       "id": "cryo-pod-canister",
       "name": "Cryo-Pod Canister",
       "theme": "scifi",
@@ -10531,6 +10565,40 @@
       "bytes": {
         "model.glb": 1115004,
         "model.fbx": 1804332
+      }
+    },
+    {
+      "id": "hardlight-barrier-emitter",
+      "name": "Hardlight Barrier Emitter",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "props",
+      "style": "sci-fi hard surface",
+      "tris": 6709,
+      "dims": [
+        2.7,
+        3.73,
+        1.1
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:25:55Z",
+      "method": "trellis",
+      "tags": [
+        "shield",
+        "deployable",
+        "defense",
+        "emitter",
+        "tactical"
+      ],
+      "files": {
+        "glb": "assets/hardlight-barrier-emitter/model.glb",
+        "preview": "assets/hardlight-barrier-emitter/preview.webp",
+        "fbx": "assets/hardlight-barrier-emitter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 902296,
+        "model.fbx": 2199644
       }
     },
     {
@@ -11353,6 +11421,40 @@
       }
     },
     {
+      "id": "plasma-arc-welder",
+      "name": "Plasma Arc Welder",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "tools",
+      "style": "sci-fi hard surface",
+      "tris": 10000,
+      "dims": [
+        0.147,
+        0.229,
+        0.22
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:33:54Z",
+      "method": "trellis",
+      "tags": [
+        "welder",
+        "plasma",
+        "repair",
+        "industrial",
+        "vacuum-rated"
+      ],
+      "files": {
+        "glb": "assets/plasma-arc-welder/model.glb",
+        "preview": "assets/plasma-arc-welder/preview.webp",
+        "fbx": "assets/plasma-arc-welder/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121260,
+        "model.fbx": 1899916
+      }
+    },
+    {
       "id": "plasma-cutter-tool",
       "name": "Plasma Cutter Tool",
       "theme": "scifi",
@@ -11589,6 +11691,40 @@
       "bytes": {
         "model.glb": 1122856,
         "model.fbx": 1928828
+      }
+    },
+    {
+      "id": "mag-lock-cargo-sled",
+      "name": "Mag-Lock Cargo Sled",
+      "theme": "scifi",
+      "paket": "Sci-Fi",
+      "category": "vehicles",
+      "style": "sci-fi hard surface",
+      "tris": 9999,
+      "dims": [
+        1.857,
+        0.918,
+        0.55
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:27:42Z",
+      "method": "trellis",
+      "tags": [
+        "hover",
+        "cargo",
+        "logistics",
+        "maglock",
+        "utility"
+      ],
+      "files": {
+        "glb": "assets/mag-lock-cargo-sled/model.glb",
+        "preview": "assets/mag-lock-cargo-sled/preview.webp",
+        "fbx": "assets/mag-lock-cargo-sled/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1137684,
+        "model.fbx": 1954924
       }
     },
     {

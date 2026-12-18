@@ -11,7 +11,6 @@
     "vertical-transport",
     "corridor"
   ],
-  "poly_budget": 6500,
   "size_m": [
     3.0,
     3.0,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable sci-fi linear light diffuser texture with subtle prismatic pattern, emissive white, top-down"
     }
   ],
-  "image_prompt": "Architectural visualization of a sci-fi hard surface vertical lift shaft segment, square tube structure, four corner guide rails, center split sliding doors on two sides, recessed ceiling light strips, cable trays along walls, clean technical aesthetic, cool blue-white lighting, neutral background",
-  "trellis_prompt": "modular sci-fi elevator shaft segment with guide rails and sliding doors",
-  "build_notes": "Floor and ceiling are thick boxes with recessed light strips (thin boxes). Four corner posts are tall boxes with T-profile rail boxes attached vertically. Two sliding door pairs per level (front/back) made of two boxes each overlapping. Vertical cable tray boxes on two side walls. Control panel box beside doors. Bevelled top/bottom edges for modular stacking. Warning stripe boxes on floor edge.",
-  "created": "2026-12-18T18:53:41Z",
-  "attempts": 0,
-  "theme": "scifi"
+  "created": "2026-12-18T19:40:07Z",
+  "theme": "scifi",
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 11773,
+  "dims": [
+    4.71,
+    2.618,
+    4.5
+  ],
+  "poly_budget": 6500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1140520,
+    "model.fbx": 1975756
+  }
 }
