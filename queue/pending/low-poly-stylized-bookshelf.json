@@ -1,0 +1,47 @@
+{
+  "id": "low-poly-stylized-bookshelf",
+  "name": "Low-Poly Stylized Bookshelf",
+  "category": "furniture",
+  "style": "low-poly stylized",
+  "description": "Ein stabiles, niedrig-polygones Bücherregal mit vier Fächern, seitlichen Rahmen, Rückwand, Sockel und Kranzleiste.",
+  "tags": [
+    "furniture",
+    "bookshelf",
+    "storage",
+    "low-poly",
+    "interior"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.8,
+    0.35,
+    1.85
+  ],
+  "materials": [
+    {
+      "name": "wood_frame",
+      "color": "#8B5E3C",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable low-poly wood texture, warm brown, visible grain, top-down view"
+    },
+    {
+      "name": "back_panel",
+      "color": "#5D3A1A",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark wood panel texture, subtle planks, top-down view"
+    },
+    {
+      "name": "metal_brackets",
+      "color": "#666666",
+      "roughness": 0.3,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Low-poly stylized wooden bookshelf, 4 shelves, visible side frames, back panel, decorative crown molding and base plinth, isolated on neutral background, clean geometry, flat shading, game ready asset",
+  "trellis_prompt": "low-poly stylized wooden bookshelf metal brackets",
+  "build_notes": "Two tall side frames are boxes. Top and bottom horizontal frames are boxes. Three internal shelf boxes span between sides. Back panel is a thin large box. Base plinth is a flattened box. Crown molding is 2-3 stepped boxes on top. 4 corner bracket boxes at shelf joints.",
+  "created": "2026-12-18T18:26:00Z",
+  "attempts": 0
+}

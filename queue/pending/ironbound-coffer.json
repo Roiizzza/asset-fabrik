@@ -1,0 +1,43 @@
+{
+  "id": "ironbound-coffer",
+  "name": "Ironbound Coffer",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Truhe aus gehobeltem Holz, komplett umspannt mit geschmiedeten Eisenbändern. Ein massives Vorhängeschloss und zwei Traggriffe an den Seiten sichern den Inhalt.",
+  "tags": [
+    "container",
+    "chest",
+    "storage",
+    "iron",
+    "wood",
+    "lock"
+  ],
+  "poly_budget": 5800,
+  "size_m": [
+    0.8,
+    0.45,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "aged_wood",
+      "color": "#6d4c41",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted aged wooden plank texture, dark warm brown, cracks and nail holes, stylized"
+    },
+    {
+      "name": "black_iron",
+      "color": "#1c1c1c",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable hand-painted blackened iron texture, hammered surface, subtle rust at edges, stylized medieval"
+    }
+  ],
+  "image_prompt": "fantasy ironbound wooden coffer chest, hand-painted style, heavy iron bands, padlock, side handles, worn medieval look, isolated on neutral background",
+  "trellis_prompt": "stylized ironbound wooden coffer with metal bands",
+  "build_notes": "The base is a large box. The lid is a slightly larger box with a curved top (arched box primitive). Four vertical corner brackets are L-shaped boxes. Two horizontal strap boxes run around the body. One strap box runs over the lid center. Three hinge barrels (cylinders) with strap boxes attach lid to base. A lock plate box and lock body box sit on front. Two side handles use torus primitives with mount boxes. Numerous rivet cylinders dot the bands.",
+  "created": "2026-12-18T18:27:23Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

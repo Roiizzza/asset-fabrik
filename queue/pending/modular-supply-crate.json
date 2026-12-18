@@ -1,0 +1,48 @@
+{
+  "id": "modular-supply-crate",
+  "name": "Modular Supply Crate",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Stapelbarer Frachtcontainer mit Verriegelungsbolzen, integrierten Griffen und Statusanzeige für automatisierte Logistik.",
+  "tags": [
+    "crate",
+    "storage",
+    "modular",
+    "logistics",
+    "hard-surface"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.0,
+    0.6,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#4a5058",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable structural aluminum alloy texture with rivet rows and extrusion profiles, top-down"
+    },
+    {
+      "name": "panel_metal",
+      "color": "#5a6068",
+      "roughness": 0.45,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable corrugated steel plate texture with subtle dents and scratch lines, top-down"
+    },
+    {
+      "name": "seal_rubber",
+      "color": "#101010",
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface modular supply crate, isolated on neutral grey background, rectangular box with exposed corner frame beams, corrugated side panels, cylindrical locking bolts on edges, recessed handle bars, small status display panel, clean industrial look, cool tone lighting, product render",
+  "trellis_prompt": "stackable sci-fi cargo crate with frame corners and locking bolts",
+  "build_notes": "Eight corner posts are long boxes forming the frame. Six side panels are flat boxes inset into frame. Lid and bottom are boxes with recessed centers. Eight cylindrical locking bolts protrude from frame edges. Two U-shaped handle bars are bent cylinders (approximated by boxes and cylinders) on long sides. Front panel hosts a small box display with cylinder indicator lights. Rubber seal runs as thin torus along lid rim. Corner protectors are small boxes at frame ends.",
+  "created": "2026-12-18T18:28:34Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

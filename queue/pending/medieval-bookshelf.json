@@ -1,0 +1,42 @@
+{
+  "id": "medieval-bookshelf",
+  "name": "Medieval Bookshelf",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein massives, hohes Bücherregal aus dunklem Eichenholz mit geschmiedeten Eisenbeschlägen an den Ecken und halbrunden Zierleisten. Die Fächer sind tief genug für Folianten und Schriftrollen.",
+  "tags": [
+    "furniture",
+    "storage",
+    "library",
+    "wood",
+    "iron"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    1.0,
+    0.4,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted oak wood texture, visible grain and knots, warm brown tones, stylized brush strokes, top-down view"
+    },
+    {
+      "name": "wrought_iron",
+      "color": "#3a3a3c",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey with subtle rust spots and hammer marks, stylized"
+    }
+  ],
+  "image_prompt": "isometric view of a medieval fantasy hand-painted wooden bookshelf with iron brackets, warm earth tones, stylized game asset, neutral grey background",
+  "trellis_prompt": "hand-painted medieval wooden bookshelf with iron brackets",
+  "build_notes": "The main carcass uses two tall box primitives for side panels and a top/bottom box. Four shelf boxes sit recessed between the sides. Four leg boxes extend downwards. Decorative corbels are wedge primitives under each shelf front. Iron corner brackets are thin L-shaped boxes. Rivets are small cylinders on brackets. The back panel is a thin box.",
+  "created": "2026-12-18T18:27:23Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

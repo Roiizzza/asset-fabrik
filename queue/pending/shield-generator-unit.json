@@ -1,0 +1,48 @@
+{
+  "id": "shield-generator-unit",
+  "name": "Shield Generator Unit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Kompakter Schildprojektor mit vier Emissionsspulen, Kondensatorbänken und Kühlrippen für stationären oder mobilen Einsatz.",
+  "tags": [
+    "generator",
+    "shield",
+    "defense",
+    "emitter",
+    "hard-surface"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.8,
+    0.8,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#2c313a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture with hexagonal bolt pattern and subtle wear, top-down"
+    },
+    {
+      "name": "coil_conductor",
+      "color": "#00ffaa",
+      "roughness": 0.1,
+      "metallic": 1
+    },
+    {
+      "name": "panel_interface",
+      "color": "#101820",
+      "roughness": 0.2,
+      "metallic": 0.5,
+      "texture_prompt": "seamless tileable carbon composite panel texture with recessed display cutouts, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface shield generator unit, isolated on neutral grey background, cubic dark metal chassis with four glowing teal toroidal coils on top, capacitor bank boxes on sides, cooling fin arrays, control panel face, sharp angular design, volumetric lighting, product render",
+  "trellis_prompt": "sci-fi shield generator cube with four glowing toroidal emitter coils",
+  "build_notes": "Base is a thick box plate with four corner mounting boxes. Central column is a large cylinder housing the core. Four torus primitives sit atop as emitter coils, connected by cylinder struts. Two rectangular capacitor banks (boxes) flank the column. Radiator fins are thin elongated boxes arrayed radially. Front face holds a flat box control panel with cylinder knobs. Top antenna array uses thin cylinders. Emissive strips are thin boxes along coil edges.",
+  "created": "2026-12-18T18:28:34Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

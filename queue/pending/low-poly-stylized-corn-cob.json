@@ -1,0 +1,46 @@
+{
+  "id": "low-poly-stylized-corn-cob",
+  "name": "Low-Poly Stylized Corn Cob",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Maiskolben mit klar definierten Kernreihen und nach unten gewellten Hüllblättern, optimiert für Low-Poly-Darstellung.",
+  "tags": [
+    "food",
+    "vegetable",
+    "harvest",
+    "stylized"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.15,
+    0.15,
+    0.25
+  ],
+  "materials": [
+    {
+      "name": "kernels",
+      "color": "#FFD700",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized corn kernel pattern, yellow gold, flat shading, top-down view"
+    },
+    {
+      "name": "husk",
+      "color": "#4A7C2A",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized green leaf texture, cel shaded, visible veins, top-down view"
+    },
+    {
+      "name": "stem",
+      "color": "#8B6B4A",
+      "roughness": 0.8,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly stylized 3D model of a corn cob with distinct kernel rows and peeled back husk leaves, isolated on neutral grey background, orthographic view, clean hard edges, game asset style",
+  "trellis_prompt": "low-poly stylized corn cob with husk leaves",
+  "build_notes": "The central cob is a tapered cylinder. Kernels are represented by 8-10 rings of small cubes or scaled spheres parented to the cylinder. The husk consists of 6-8 tapered boxes or cones flared outward at the base. A small cylinder forms the stem at the top. All parts use hard edges and flat shading.",
+  "created": "2026-12-18T18:26:00Z",
+  "attempts": 0
+}

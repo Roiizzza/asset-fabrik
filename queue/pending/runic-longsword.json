@@ -1,0 +1,49 @@
+{
+  "id": "runic-longsword",
+  "name": "Runic Longsword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein langes, zweischneidiges Schwert mit breiter Klinge, durchbrochener Parierstange und gewickeltem Ledergriff. Runenverzierungen auf der Klinge leuchten schwach magisch.",
+  "tags": [
+    "weapon",
+    "sword",
+    "magic",
+    "runes",
+    "steel"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.22,
+    0.05,
+    1.15
+  ],
+  "materials": [
+    {
+      "name": "steel_blade",
+      "color": "#bdc3c7",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted polished steel texture, subtle scratches and engravings lines, cool silver tone, stylized"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3e2723",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted wrapped leather texture, dark brown, visible stitching and wear, stylized"
+    },
+    {
+      "name": "runic_gold",
+      "color": "#d4a843",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted gold inlay texture, glowing runic symbols, warm gold, stylized fantasy"
+    }
+  ],
+  "image_prompt": "concept art of a fantasy runic longsword, hand-painted style, glowing runes on blade, leather wrapped grip, steel crossguard, isolated on neutral background",
+  "trellis_prompt": "stylized fantasy runic longsword with leather grip",
+  "build_notes": "The blade is a long tapered box with a central fuller box on each side. The crossguard is a flattened box with flared cone ends. The grip is a cylinder. The pommel is a sphere flattened on top. A thin cylinder serves as rain guard. Rune inlays are thin flat boxes on the blade faces. The chappe is a small box at grip base.",
+  "created": "2026-12-18T18:27:23Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

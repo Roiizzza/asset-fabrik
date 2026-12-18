@@ -1,0 +1,48 @@
+{
+  "id": "hand-painted-fantasy-arcane-crystal",
+  "name": "Hand-Painted Fantasy Arcane Crystal",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Eine schwebende, geometrische Arkan-Kristallformation auf einem runenverzierten Steinsockel, gehalten von goldenen Metallbändern.",
+  "tags": [
+    "magic",
+    "crystal",
+    "fantasy",
+    "arcane",
+    "prop"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.35,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "crystal",
+      "color": "#A8D0E6",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted fantasy crystal texture, translucent blue glow, subtle internal facets, top-down view"
+    },
+    {
+      "name": "metal_bands",
+      "color": "#D4AF37",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aged gold metal texture, engraved runes, worn edges, top-down view"
+    },
+    {
+      "name": "stone_base",
+      "color": "#5A5A6E",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted dark stone texture, mossy cracks, runic carvings, top-down view"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy style 3D asset of a large geometric arcane crystal cluster floating above a runic stone base, bound by ornate gold bands, isolated on neutral background, soft painterly lighting, concept art style",
+  "trellis_prompt": "hand-painted fantasy arcane crystal on stone base",
+  "build_notes": "The main crystal is a cluster of 5-7 elongated hexagonal prisms and pyramids intersecting at the center. Three gold torus rings encircle the cluster horizontally. The base is a flattened cube with 4 corner boxes as feet. 3-4 small prism shards float nearby. Rune plates are thin boxes on base faces.",
+  "created": "2026-12-18T18:26:00Z",
+  "attempts": 0
+}
