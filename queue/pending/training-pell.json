@@ -1,0 +1,49 @@
+{
+  "id": "training-pell",
+  "name": "Training Pell",
+  "category": "decoration",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzerner Schlagpfosten auf stabilem Standfuß, umwickelt mit Seil und Lederflicken, umgeben von Eisenbändern. Dient dem Schwerttraining.",
+  "tags": [
+    "training",
+    "combat",
+    "practice",
+    "wood",
+    "rope"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.5,
+    0.5,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "wood_post",
+      "color": "#4a3728",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical grain hardwood post texture, axe marks, weathered grey patches, hand-painted style, top-down"
+    },
+    {
+      "name": "rope_hemp",
+      "color": "#8a7a5a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse hemp rope texture, twisted fibers, frayed ends, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_band",
+      "color": "#333335",
+      "roughness": 0.55,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable wrought iron band texture, rivet heads, rust pitting, hand-painted style, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval training pell weapon practice post, hand-painted style, isolated on neutral background. Thick wooden post on square base frame, wrapped with hemp rope and leather scraps, reinforced with iron bands. Sturdy, weathered, functional appearance.",
+  "trellis_prompt": "hand-painted medieval training pell wood post rope wrap iron bands",
+  "build_notes": "The base is a square frame of four boxes (legs) connected by four boxes (stretchers). A central thick cylinder (post) rises from the base center. Three iron bands (tori) are clamped at bottom, middle, top of post. Rope wrapping is a series of thin torus coils around the post middle section. Leather patches are flattened boxes tucked under rope. The post top is a chamfered cylinder cap. The base legs have iron shoes (boxes).",
+  "created": "2026-12-18T18:52:28Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "plasma-arc-welder",
+  "name": "Plasma Arc Welder",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Schweres Handschweissgerät mit Plasmadüse, austauschbarem Energiemagazin und integriertem Kühlkörper. Für Rumpfreparaturen im Vakuum.",
+  "tags": [
+    "welder",
+    "plasma",
+    "repair",
+    "industrial",
+    "vacuum-rated"
+  ],
+  "poly_budget": 3200,
+  "size_m": [
+    0.42,
+    0.16,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "tool_body",
+      "color": "#4a505c",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed titanium alloy texture with subtle anisotropic highlights and panel lines, top-down"
+    },
+    {
+      "name": "heat_sink",
+      "color": "#88909c",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable aluminum fin heat sink texture with parallel grooves and sharp edges, top-down"
+    },
+    {
+      "name": "energy_cell",
+      "color": "#ff6600",
+      "roughness": 0.1,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable glowing orange plasma cell texture with hexagonal cell structure and emissive veins, top-down"
+    }
+  ],
+  "image_prompt": "Close-up concept of a sci-fi hard surface plasma arc welder, angular gun shape, orange glowing energy magazine, exposed finned heat sink, conical plasma nozzle, trigger guard, rugged industrial design, floating on dark grey gradient, high detail",
+  "trellis_prompt": "sci-fi plasma arc welder with orange cell and finned heat sink",
+  "build_notes": "Main housing is a long box with rounded front (cone). Cylindrical nozzle at muzzle. Boxy trigger guard underneath. Rectangular magazine box inserts at rear bottom. Three thin box fins radiating from barrel as heat sink. Cylindrical cable connector at rear. Small box screen on top. Rounded box safety switch near trigger.",
+  "created": "2026-12-18T18:53:41Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

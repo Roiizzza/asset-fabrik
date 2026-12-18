@@ -1,0 +1,49 @@
+{
+  "id": "hardlight-barrier-emitter",
+  "name": "Hardlight Barrier Emitter",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer Projektor für energiereiche Hardlight-Schilde. Zylindrischer Korpus mit drehbaren Emissionsringen und taktischem Display.",
+  "tags": [
+    "shield",
+    "deployable",
+    "defense",
+    "emitter",
+    "tactical"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.45,
+    0.45,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#2c313a",
+      "roughness": 0.3,
+      "metallic": 0.98,
+      "texture_prompt": "seamless tileable dark gunmetal panel texture with micro-bevel edges and faint scratch marks, top-down"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00e5ff",
+      "roughness": 0.02,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable holographic emitter lens texture with concentric hexagon Fresnel pattern, emissive cyan, top-down"
+    },
+    {
+      "name": "ui_panel",
+      "color": "#0a0f14",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sci-fi touchscreen display texture with subtle grid lines and corner brackets, dark background, top-down"
+    }
+  ],
+  "image_prompt": "Product shot of a sci-fi hard surface hardlight barrier emitter, cylindrical body, three rotating emitter rings with cyan glass, tactical display screen, folded tripod base, matte dark metal finish, studio lighting, neutral background, 8k render",
+  "trellis_prompt": "sci-fi hardlight barrier emitter with rotating cyan rings and display",
+  "build_notes": "Main body is a vertical cylinder. Three thin torus rings stacked near top as emitter arrays. Conical nozzle at very top. Rectangular box display on side mid-height. Three folded leg boxes at bottom (hinged look). Cylindrical battery magazine at rear. Antenna cone on top. Thin box handle on side. Status light cylinders on display face.",
+  "created": "2026-12-18T18:53:41Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

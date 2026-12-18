@@ -1,0 +1,41 @@
+{
+  "id": "low-poly-stylized-fire-hydrant",
+  "name": "Low-Poly Stylized Fire Hydrant",
+  "category": "props",
+  "style": "low-poly stylized",
+  "description": "Ein klassischer Standhydrant mit zylindrischem Körper, vierseitigem Ventilkopf und zwei seitlichen Anschlüssen. Die Geometrie ist auf einfache Primitiven reduziert und eignet sich für modulare Stadtumgebungen.",
+  "tags": [
+    "prop",
+    "fire",
+    "hydrant",
+    "urban",
+    "lowpoly"
+  ],
+  "poly_budget": 4100,
+  "size_m": [
+    0.3,
+    0.3,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#c0392b",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable painted cast iron texture, red enamel with subtle rust spots"
+    },
+    {
+      "name": "brass_valve",
+      "color": "#b7950b",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable polished brass texture, slight patina"
+    }
+  ],
+  "image_prompt": "Low-poly stylized fire hydrant, isolated on neutral background, red cast iron body, brass valve caps, simple geometric shapes, flat shading",
+  "trellis_prompt": "low-poly stylized red fire hydrant with brass valves",
+  "build_notes": "Body: vertical cylinder (height 0.9m, radius 0.12m). Base flange: thin wide cylinder at bottom. Valve head: cube scaled to 0.25m per side on top. Four outlet ports: four small cylinders protruding from valve head sides. Operating nut: hexagonal prism (approximated by cylinder with 6 sides) on top of valve head. Bonnet: short cylinder covering valve stem. Bolt details: tiny cylinders around base flange.",
+  "created": "2026-12-18T18:51:00Z",
+  "attempts": 0
+}

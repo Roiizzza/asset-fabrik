@@ -1,0 +1,40 @@
+{
+  "id": "cartoon-chunky-cereal-box",
+  "name": "Cartoon Chunky Cereal Box",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Eine überdimensionale, bunte Cerealien-Schachtel mit klappbarem Deckel und aufgedrucktem Maskottchen. Der Karton besteht aus dicken, abgerundeten Kanten und einem herausnehmbaren Innenteil.",
+  "tags": [
+    "cartoon",
+    "food",
+    "box",
+    "breakfast"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.3,
+    0.2,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "cardboard",
+      "color": "#d9b38c",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable corrugated cardboard texture, top-down, subtle fiber lines"
+    },
+    {
+      "name": "glossy_print",
+      "color": "#ff6b6b",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon cereal box art, bright colors, mascot illustration"
+    }
+  ],
+  "image_prompt": "Cartoon chunky cereal box, isolated on neutral gray background, bright saturated colors, thick outlines, stylized 3D render",
+  "trellis_prompt": "low-poly cartoon chunky cereal box with colorful print",
+  "build_notes": "Main box: scaled cube for body. Lid: thinner cube placed on top, slightly larger to overhang. Front panel: flattened cube for printed art. Side panels: two thin cubes for nutrition facts. Inner tray: shallow box inside. Mascot emblem: small cylinder on front. Flaps: four thin boxes folded at top edges. Rounded edges achieved by beveling cube corners.",
+  "created": "2026-12-18T18:51:00Z",
+  "attempts": 0
+}

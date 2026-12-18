@@ -1,0 +1,49 @@
+{
+  "id": "vertical-lift-shaft-segment",
+  "name": "Vertical Lift Shaft Segment",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Modulares Schachtsegment für vertikale Aufzüge. Vier Führungs schienen, doppelte Schiebetüren, Deckenbeleuchtung und Kabelkanäle.",
+  "tags": [
+    "elevator",
+    "shaft",
+    "modular",
+    "vertical-transport",
+    "corridor"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    3.0,
+    3.0,
+    4.5
+  ],
+  "materials": [
+    {
+      "name": "structural_metal",
+      "color": "#282d35",
+      "roughness": 0.38,
+      "metallic": 0.92,
+      "texture_prompt": "seamless tileable heavy industrial sci-fi wall panel texture with recessed bolt rows and ventilation slots, dark grey, top-down"
+    },
+    {
+      "name": "rail_metal",
+      "color": "#5a606e",
+      "roughness": 0.2,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel rail texture with longitudinal grooves and mounting holes, top-down"
+    },
+    {
+      "name": "light_lens",
+      "color": "#ffffff",
+      "roughness": 0.05,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable sci-fi linear light diffuser texture with subtle prismatic pattern, emissive white, top-down"
+    }
+  ],
+  "image_prompt": "Architectural visualization of a sci-fi hard surface vertical lift shaft segment, square tube structure, four corner guide rails, center split sliding doors on two sides, recessed ceiling light strips, cable trays along walls, clean technical aesthetic, cool blue-white lighting, neutral background",
+  "trellis_prompt": "modular sci-fi elevator shaft segment with guide rails and sliding doors",
+  "build_notes": "Floor and ceiling are thick boxes with recessed light strips (thin boxes). Four corner posts are tall boxes with T-profile rail boxes attached vertically. Two sliding door pairs per level (front/back) made of two boxes each overlapping. Vertical cable tray boxes on two side walls. Control panel box beside doors. Bevelled top/bottom edges for modular stacking. Warning stripe boxes on floor edge.",
+  "created": "2026-12-18T18:53:41Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

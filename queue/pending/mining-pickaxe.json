@@ -1,0 +1,49 @@
+{
+  "id": "mining-pickaxe",
+  "name": "Mining Pickaxe",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine schwere Bergbau-Spitzhacke mit langem Stiel, doppeltem Metallkopf (Spitze und Meißel) und Lederschnüren zur Sicherung. Robust und funktional.",
+  "tags": [
+    "mining",
+    "excavation",
+    "pickaxe",
+    "iron",
+    "haft"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.35,
+    0.12,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "wood_haft",
+      "color": "#3d2b1f",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable straight grain ash wood texture, smooth handle wear, hand-painted style, top-down"
+    },
+    {
+      "name": "steel_forged",
+      "color": "#4e4e50",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable forged steel texture, hammer scale, subtle grind marks, hand-painted style, top-down"
+    },
+    {
+      "name": "leather_strap",
+      "color": "#3b2414",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick leather strap texture, tooling marks, rivet holes, hand-painted style, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a heavy medieval mining pickaxe, hand-painted style, isolated on neutral background. Long wooden haft, double-sided forged steel head with sharp pick and flat chisel, leather binding straps near head. Utilitarian, worn, warm earth tones.",
+  "trellis_prompt": "hand-painted medieval mining pickaxe wood haft steel head leather",
+  "build_notes": "The haft is a long cylinder with a slight oval taper (scaled box/cylinder). The head is a central box (eye) with a long cone (pick) on one end and a flattened wedge box (chisel) on the other. Two leather straps are thin boxes wrapping the haft top and head eye. Iron rivets are small cylinders through the straps. The pick tip and chisel edge are separate cone/box primitives for hard edges. A metal ferrule (cylinder) caps the haft bottom.",
+  "created": "2026-12-18T18:52:28Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mag-lock-cargo-sled",
+  "name": "Mag-Lock Cargo Sled",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein flacher, schwebender Transportschlitten mit Magnetkufen und modularen Ladungsschienen. Kompakt, industriell, für Hangar- und Schiffseinsätze.",
+  "tags": [
+    "hover",
+    "cargo",
+    "logistics",
+    "maglock",
+    "utility"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    2.0,
+    1.2,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#3a3f4b",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal grid pattern, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffcc",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan energy strip texture with sharp edges, emissive map ready, top-down"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#1a1d21",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable carbon fiber reinforced rubber mat texture with fine diamond pattern, top-down"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a sci-fi hard surface mag-lock cargo sled, clean metallic panels, cyan glow strips, modular cargo rails, floating slightly above ground, neutral grey background, sharp focus, unreal engine 5 render style",
+  "trellis_prompt": "low-poly sci-fi maglock cargo sled with cyan glow strips and cargo rails",
+  "build_notes": "Base is a flattened box with chamfered edges. Four cylindrical mag-coils mounted at corners underneath. Central rectangular control box on top rear. Two long thin box rails running lengthwise on top deck. Battery block box at front. Thin torus rings as coil housings. Small cylinder antennas on control box. Glow strips are thin boxes along side edges.",
+  "created": "2026-12-18T18:53:41Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
