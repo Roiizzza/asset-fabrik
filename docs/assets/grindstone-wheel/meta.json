@@ -10,7 +10,6 @@
     "workshop",
     "village"
   ],
-  "poly_budget": 6000,
   "size_m": [
     0.85,
     0.65,
@@ -39,11 +38,33 @@
       "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey, hammer marks, rust streaks near joints"
     }
   ],
-  "image_prompt": "concept art of a medieval grindstone, isolated on neutral grey background, hand-painted style, large sandstone wheel on wooden A-frame with iron axle, crank handle, water trough, foot pedal, warm earth colors, game asset",
-  "trellis_prompt": "hand-painted medieval grindstone wood frame stone wheel iron crank",
-  "build_notes": "The frame uses four angled boxes for legs, two horizontal boxes for cross beams, and one top box for the axle mount. The wheel is a thick cylinder (or torus) with a central cylindrical hole. The axle is a long cylinder passing through the wheel and frame mounts. The crank is a bent box (handle) on a short cylinder (hub). The water trough is a hollowed box (box with inverted box boolean or 5 boxes) on top. The foot pedal is a flat box connected via a cylinder rod to the axle. A small box holds the dressing tool.",
-  "created": "2026-12-17T14:17:40Z",
-  "attempts": 2,
+  "created": "2026-12-18T16:22:34Z",
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9547,
+  "dims": [
+    1.125,
+    0.527,
+    1.05
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1127104,
+    "model.fbx": 1852668
+  }
 }

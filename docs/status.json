@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T16:08:42Z",
-  "pending": 22,
+  "updated": "2026-12-18T16:23:18Z",
+  "pending": 19,
   "failed": 152,
-  "today": 19,
+  "today": 22,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 19,
-    "trixie": 19,
-    "vera": 47,
-    "ida": 22
+    "flo": 22,
+    "trixie": 22,
+    "vera": 50,
+    "ida": 19
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 75,
-      "pending": 3
+      "assets": 78,
+      "pending": 0
     },
     {
       "slot": "B",
@@ -30,8 +30,29 @@
       "pending": 8
     }
   ],
-  "total": 276,
+  "total": 279,
   "recent": [
+    {
+      "id": "grindstone-wheel",
+      "name": "Grindstone Wheel",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:22:34Z"
+    },
+    {
+      "id": "leather-scroll-case",
+      "name": "Leather Scroll Case",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:20:28Z"
+    },
+    {
+      "id": "fantasy-rune-plaque",
+      "name": "Fantasy Rune Plaque",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:18:55Z"
+    },
     {
       "id": "oak-bookshelf",
       "name": "Oak Bookshelf",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T15:58:39Z"
-    },
-    {
-      "id": "forge-bellows",
-      "name": "Forge Bellows",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T15:57:09Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-cable-splicer",
-      "name": "Sci-Fi Hard Surface Cable Splicer",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T15:52:33Z"
-    },
-    {
-      "id": "hand-painted-fantasy-apple-barrel",
-      "name": "Hand-Painted Fantasy Apple Barrel",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T15:52:32Z"
     }
   ]
 }

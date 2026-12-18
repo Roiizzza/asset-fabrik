@@ -10,7 +10,6 @@
     "documents",
     "adventure"
   ],
-  "poly_budget": 3500,
   "size_m": [
     0.12,
     0.12,
@@ -39,11 +38,33 @@
       "texture_prompt": "seamless tileable hand-painted sealing wax texture, deep red, smooth with slight drips, impression of a crest"
     }
   ],
-  "image_prompt": "concept art of a leather scroll case, isolated on neutral grey background, hand-painted fantasy style, cylindrical leather tube with brass caps and rings, leather shoulder strap with buckle, red wax seal on lid, warm earth tones",
-  "trellis_prompt": "hand-painted leather scroll case metal caps strap wax seal",
-  "build_notes": "Main body is a cylinder. Top and bottom caps are short cylinders with larger radius (flanges). The lid is a slightly taller cylinder fitting over the top cap. A carrying strap is a long flattened box passing through two torus rings on the body. The buckle is a small box with a cylinder pin. The wax seal is a flattened sphere on the lid center. A small cylinder loop on the lid allows tying shut.",
-  "created": "2026-12-17T14:17:40Z",
-  "attempts": 2,
+  "created": "2026-12-18T16:20:28Z",
   "theme": "medieval",
-  "last_error": "trellis: Review-Score 3/10 unter Mindestwert 5 (trellis)"
+  "method": "trellis",
+  "tris": 8195,
+  "verts": 5627,
+  "dims": [
+    2.592,
+    3.053,
+    0.75
+  ],
+  "poly_budget": 3500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 911208,
+    "model.fbx": 1587420
+  }
 }

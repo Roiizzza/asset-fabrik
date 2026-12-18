@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T16:08:42Z",
-  "count": 276,
+  "generated": "2026-12-18T16:23:18Z",
+  "count": 279,
   "usable": 27,
-  "triangles": 2415786,
+  "triangles": 2443981,
   "by_pack": {
     "Allrounder": {
       "count": 162,
@@ -22,14 +22,14 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 75,
+      "count": 78,
       "categories": {
+        "decoration": 12,
         "furniture": 12,
-        "decoration": 11,
+        "containers": 11,
         "architecture": 10,
-        "containers": 10,
+        "props": 10,
         "tools": 10,
-        "props": 9,
         "weapons": 9,
         "nature": 3,
         "vehicles": 1
@@ -6054,6 +6054,39 @@
       }
     },
     {
+      "id": "leather-scroll-case",
+      "name": "Leather Scroll Case",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "tris": 8195,
+      "dims": [
+        2.592,
+        3.053,
+        0.75
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:20:28Z",
+      "method": "trellis",
+      "tags": [
+        "scroll",
+        "case",
+        "documents",
+        "adventure"
+      ],
+      "files": {
+        "glb": "assets/leather-scroll-case/model.glb",
+        "preview": "assets/leather-scroll-case/preview.webp",
+        "fbx": "assets/leather-scroll-case/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 911208,
+        "model.fbx": 1587420
+      }
+    },
+    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "theme": "medieval",
@@ -6333,6 +6366,40 @@
       "bytes": {
         "model.glb": 1167748,
         "model.fbx": 2132604
+      }
+    },
+    {
+      "id": "fantasy-rune-plaque",
+      "name": "Fantasy Rune Plaque",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.9,
+        0.129,
+        0.9
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:18:55Z",
+      "method": "trellis",
+      "tags": [
+        "plaque",
+        "rune",
+        "stone",
+        "iron",
+        "wood"
+      ],
+      "files": {
+        "glb": "assets/fantasy-rune-plaque/model.glb",
+        "preview": "assets/fantasy-rune-plaque/preview.webp",
+        "fbx": "assets/fantasy-rune-plaque/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1101868,
+        "model.fbx": 1733228
       }
     },
     {
@@ -7309,6 +7376,39 @@
       "bytes": {
         "model.glb": 1119180,
         "model.fbx": 1863980
+      }
+    },
+    {
+      "id": "grindstone-wheel",
+      "name": "Grindstone Wheel",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "props",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        1.125,
+        0.527,
+        1.05
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:22:34Z",
+      "method": "trellis",
+      "tags": [
+        "grindstone",
+        "sharpening",
+        "workshop",
+        "village"
+      ],
+      "files": {
+        "glb": "assets/grindstone-wheel/model.glb",
+        "preview": "assets/grindstone-wheel/preview.webp",
+        "fbx": "assets/grindstone-wheel/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1127104,
+        "model.fbx": 1852668
       }
     },
     {
