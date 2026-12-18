@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:16:34Z",
+  "generated": "2026-12-18T17:44:53Z",
   "count": 306,
   "categories": {
     "props": 27,
@@ -5827,6 +5827,62 @@
       }
     },
     {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -5878,62 +5934,6 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
           "details": 4
         },
         "draft": true
@@ -14000,61 +14000,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -14107,6 +14052,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {
