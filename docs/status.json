@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T16:02:56Z",
-  "pending": 32,
+  "updated": "2026-12-18T16:03:46Z",
+  "pending": 29,
   "failed": 152,
-  "today": 9,
+  "today": 12,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 9,
-    "trixie": 9,
-    "vera": 29,
-    "ida": 32
+    "flo": 12,
+    "trixie": 12,
+    "vera": 32,
+    "ida": 29
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 266,
+  "total": 269,
   "recent": [
+    {
+      "id": "cartoon-chunky-teleporter",
+      "name": "Cartoon Chunky Teleporter",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:03:13Z"
+    },
     {
       "id": "retro-arcade-cyber-arm",
       "name": "Retro Arcade Cyber Arm",
@@ -40,11 +47,25 @@
       "created": "2026-12-18T16:02:17Z"
     },
     {
+      "id": "cartoon-chunky-tool-chest",
+      "name": "Cartoon Chunky Tool Chest",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:01:26Z"
+    },
+    {
       "id": "sci-fi-hard-surface-cable-splicer",
       "name": "Sci-Fi Hard Surface Cable Splicer",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T15:52:33Z"
+    },
+    {
+      "id": "hand-painted-fantasy-apple-barrel",
+      "name": "Hand-Painted Fantasy Apple Barrel",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T15:52:32Z"
     },
     {
       "id": "medieval-stocks-pillory",
@@ -66,27 +87,6 @@
       "score": 8,
       "method": "trellis",
       "created": "2026-12-18T15:08:56Z"
-    },
-    {
-      "id": "cartoon-chunky-bonsai-tree",
-      "name": "Cartoon Chunky Bonsai Tree",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-18T14:45:39Z"
-    },
-    {
-      "id": "sci-fi-hard-surface-railgun-rifle",
-      "name": "Sci-Fi Hard Surface Railgun Rifle",
-      "score": 7,
-      "method": "trellis",
-      "created": "2026-12-18T14:44:06Z"
-    },
-    {
-      "id": "retro-arcade-plasma-rifle",
-      "name": "Retro Arcade Plasma Rifle",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-18T14:23:11Z"
     }
   ]
 }

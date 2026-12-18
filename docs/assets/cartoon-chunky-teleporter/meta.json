@@ -1,0 +1,69 @@
+{
+  "id": "cartoon-chunky-teleporter",
+  "name": "Cartoon Chunky Teleporter",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Eine schwere, quadratische Teleporter-Plattform mit leuchtendem Ring, vier massiven Eckpylonen und einer zentralen Steuersäule. Wirkt stabil und cartoonhaft überzeichnet.",
+  "tags": [
+    "teleporter",
+    "sci-fi",
+    "platform",
+    "chunky",
+    "effects"
+  ],
+  "size_m": [
+    2.5,
+    2.5,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "bright_plastic",
+      "color": "#FFD93D",
+      "roughness": 0.4,
+      "metallic": 0
+    },
+    {
+      "name": "accent_blue",
+      "color": "#00A8FF",
+      "roughness": 0.3,
+      "metallic": 0.5
+    },
+    {
+      "name": "emissive_core",
+      "color": "#00FFFF",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-18T16:03:13Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8481,
+  "dims": [
+    2.506,
+    2.504,
+    0.6
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1151344,
+    "model.fbx": 2003724
+  }
+}

@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-18T16:02:56Z",
-  "count": 266,
+  "generated": "2026-12-18T16:03:46Z",
+  "count": 269,
   "usable": 27,
-  "triangles": 2326974,
+  "triangles": 2356973,
   "by_pack": {
     "Allrounder": {
-      "count": 159,
+      "count": 162,
       "categories": {
         "characters-accessories": 21,
-        "food": 19,
+        "food": 20,
         "nature": 18,
         "vehicles": 17,
         "weapons": 14,
         "furniture": 13,
+        "props": 12,
         "containers": 11,
-        "props": 11,
         "decoration": 10,
         "tools": 10,
         "architecture": 9,
-        "sci-fi": 6
+        "sci-fi": 7
       }
     },
     "Mittelalter-Fantasy": {
@@ -2107,6 +2107,41 @@
       }
     },
     {
+      "id": "hand-painted-fantasy-apple-barrel",
+      "name": "Hand-Painted Fantasy Apple Barrel",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "hand-painted fantasy",
+      "tris": 9999,
+      "dims": [
+        0.866,
+        0.581,
+        0.85
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T15:52:32Z",
+      "method": "trellis",
+      "tags": [
+        "barrel",
+        "apples",
+        "harvest",
+        "prop",
+        "market"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-apple-barrel/model.glb",
+        "preview": "assets/hand-painted-fantasy-apple-barrel/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-apple-barrel/model.fbx",
+        "concept": "assets/hand-painted-fantasy-apple-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132640,
+        "model.fbx": 1951564
+      }
+    },
+    {
       "id": "low-poly-stylized-cheese-wheel",
       "name": "Low-Poly Stylized Cheese Wheel",
       "theme": null,
@@ -3618,6 +3653,41 @@
       }
     },
     {
+      "id": "cartoon-chunky-tool-chest",
+      "name": "Cartoon Chunky Tool Chest",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.941,
+        0.723,
+        0.55
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:01:26Z",
+      "method": "trellis",
+      "tags": [
+        "toolbox",
+        "workshop",
+        "storage",
+        "cartoon",
+        "mobile"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-tool-chest/model.glb",
+        "preview": "assets/cartoon-chunky-tool-chest/preview.webp",
+        "fbx": "assets/cartoon-chunky-tool-chest/model.fbx",
+        "concept": "assets/cartoon-chunky-tool-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110804,
+        "model.fbx": 1763692
+      }
+    },
+    {
       "id": "cartoon-chunky-trash-can",
       "name": "Cartoon Chunky Trash Can",
       "theme": null,
@@ -3925,6 +3995,41 @@
       "bytes": {
         "model.glb": 1132900,
         "model.fbx": 1909452
+      }
+    },
+    {
+      "id": "cartoon-chunky-teleporter",
+      "name": "Cartoon Chunky Teleporter",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        2.506,
+        2.504,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T16:03:13Z",
+      "method": "trellis",
+      "tags": [
+        "teleporter",
+        "sci-fi",
+        "platform",
+        "chunky",
+        "effects"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-teleporter/model.glb",
+        "preview": "assets/cartoon-chunky-teleporter/preview.webp",
+        "fbx": "assets/cartoon-chunky-teleporter/model.fbx",
+        "concept": "assets/cartoon-chunky-teleporter/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1151344,
+        "model.fbx": 2003724
       }
     },
     {

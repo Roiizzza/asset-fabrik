@@ -1,0 +1,70 @@
+{
+  "id": "cartoon-chunky-tool-chest",
+  "name": "Cartoon Chunky Tool Chest",
+  "category": "props",
+  "style": "cartoon chunky",
+  "description": "Eine rollbare Werkzeugkiste im Cartoon-Look: massiver Korpus, schwere Griffe, große Räder, drei Schubladenfronten und ein Deckel mit Schnappverschlüssen. Sehr robust wirkend.",
+  "tags": [
+    "toolbox",
+    "workshop",
+    "storage",
+    "cartoon",
+    "mobile"
+  ],
+  "size_m": [
+    0.7,
+    0.35,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "sheet_metal",
+      "color": "#95A5A6",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable sheet metal texture, subtle rolling marks, rivet lines, industrial"
+    },
+    {
+      "name": "rubber_tire",
+      "color": "#D32F2F",
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "name": "red_plastic",
+      "color": "#D32F2F",
+      "roughness": 0.4,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-18T16:01:26Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8672,
+  "dims": [
+    0.941,
+    0.723,
+    0.55
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1110804,
+    "model.fbx": 1763692
+  }
+}

@@ -1,25 +1,64 @@
 {
-  "generated": "2026-12-18T16:02:56Z",
-  "count": 266,
+  "generated": "2026-12-18T16:03:46Z",
+  "count": 269,
   "categories": {
     "tools": 24,
     "containers": 24,
     "decoration": 24,
+    "props": 23,
     "architecture": 23,
     "vehicles": 23,
     "weapons": 23,
     "furniture": 23,
-    "props": 22,
     "characters-accessories": 21,
     "nature": 21,
-    "food": 19,
-    "sci-fi": 19
+    "sci-fi": 20,
+    "food": 20
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-teleporter",
+      "name": "Cartoon Chunky Teleporter",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Eine schwere, quadratische Teleporter-Plattform mit leuchtendem Ring, vier massiven Eckpylonen und einer zentralen Steuersäule. Wirkt stabil und cartoonhaft überzeichnet.",
+      "tags": [
+        "teleporter",
+        "sci-fi",
+        "platform",
+        "chunky",
+        "effects"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.506,
+        2.504,
+        0.6
+      ],
+      "created": "2026-12-18T16:03:13Z",
+      "method": "trellis",
+      "materials": [
+        "bright_plastic",
+        "accent_blue",
+        "emissive_core"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-teleporter/model.glb",
+        "preview": "assets/cartoon-chunky-teleporter/preview.webp",
+        "fbx": "assets/cartoon-chunky-teleporter/model.fbx",
+        "concept": "assets/cartoon-chunky-teleporter/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1151344,
+        "model.fbx": 2003724
+      },
+      "review": null
+    },
     {
       "id": "retro-arcade-cyber-arm",
       "name": "Retro Arcade Cyber Arm",
@@ -60,6 +99,45 @@
       "review": null
     },
     {
+      "id": "cartoon-chunky-tool-chest",
+      "name": "Cartoon Chunky Tool Chest",
+      "category": "props",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Eine rollbare Werkzeugkiste im Cartoon-Look: massiver Korpus, schwere Griffe, große Räder, drei Schubladenfronten und ein Deckel mit Schnappverschlüssen. Sehr robust wirkend.",
+      "tags": [
+        "toolbox",
+        "workshop",
+        "storage",
+        "cartoon",
+        "mobile"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.941,
+        0.723,
+        0.55
+      ],
+      "created": "2026-12-18T16:01:26Z",
+      "method": "trellis",
+      "materials": [
+        "sheet_metal",
+        "rubber_tire",
+        "red_plastic"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-tool-chest/model.glb",
+        "preview": "assets/cartoon-chunky-tool-chest/preview.webp",
+        "fbx": "assets/cartoon-chunky-tool-chest/model.fbx",
+        "concept": "assets/cartoon-chunky-tool-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1110804,
+        "model.fbx": 1763692
+      },
+      "review": null
+    },
+    {
       "id": "sci-fi-hard-surface-cable-splicer",
       "name": "Sci-Fi Hard Surface Cable Splicer",
       "category": "tools",
@@ -96,6 +174,45 @@
       "bytes": {
         "model.glb": 809148,
         "model.fbx": 1826716
+      },
+      "review": null
+    },
+    {
+      "id": "hand-painted-fantasy-apple-barrel",
+      "name": "Hand-Painted Fantasy Apple Barrel",
+      "category": "food",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Ein offenes Holzfass, gefüllt mit leuchtend roten Äpfeln, mit Eisenreifen und einem losen Deckel daneben.",
+      "tags": [
+        "barrel",
+        "apples",
+        "harvest",
+        "prop",
+        "market"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.866,
+        0.581,
+        0.85
+      ],
+      "created": "2026-12-18T15:52:32Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "iron",
+        "apple_skin"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-apple-barrel/model.glb",
+        "preview": "assets/hand-painted-fantasy-apple-barrel/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-apple-barrel/model.fbx",
+        "concept": "assets/hand-painted-fantasy-apple-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132640,
+        "model.fbx": 1951564
       },
       "review": null
     },
@@ -4215,6 +4332,62 @@
       }
     },
     {
+      "id": "medieval-stone-font",
+      "name": "Medieval Stone Font",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
+      "tags": [
+        "holy",
+        "water",
+        "stone",
+        "church",
+        "ritual"
+      ],
+      "tris": 6037,
+      "dims": [
+        0.378,
+        0.377,
+        1.1
+      ],
+      "created": "2026-12-16T22:28:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-stone-font/model.glb",
+        "preview": "assets/medieval-stone-font/preview.webp",
+        "fbx": "assets/medieval-stone-font/model.fbx",
+        "concept": "assets/medieval-stone-font/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 725428,
+        "model.fbx": 1723996
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
       "id": "medieval-craftsman-chest",
       "name": "Medieval Craftsman Chest",
       "category": "containers",
@@ -4266,62 +4439,6 @@
           "silhouette": 5,
           "teile": 5,
           "proportionen": 4,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
-      "id": "medieval-stone-font",
-      "name": "Medieval Stone Font",
-      "category": "decoration",
-      "style": "medieval fantasy hand-painted",
-      "theme": "medieval",
-      "description": "Ein steinernes Weihwasserbecken auf einem verzierten Säulenfuß mit Deckel. Grobe behauene Optik, moosige Vertiefungen und Eisenringe zum Tragen.",
-      "tags": [
-        "holy",
-        "water",
-        "stone",
-        "church",
-        "ritual"
-      ],
-      "tris": 6037,
-      "dims": [
-        0.378,
-        0.377,
-        1.1
-      ],
-      "created": "2026-12-16T22:28:35Z",
-      "method": "trellis",
-      "materials": [
-        "stone",
-        "iron"
-      ],
-      "files": {
-        "glb": "assets/medieval-stone-font/model.glb",
-        "preview": "assets/medieval-stone-font/preview.webp",
-        "fbx": "assets/medieval-stone-font/model.fbx",
-        "concept": "assets/medieval-stone-font/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 725428,
-        "model.fbx": 1723996
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein stilisiertes, zu schlankes steinernes Becken ohne Kreuz, ohne herabhängende Ketten und ohne Blattreliefs an der Säule.",
-        "passes": 2,
-        "chosen_pass": 1,
-        "source": "trellis",
-        "candidates": 5,
-        "scores": [
-          5,
-          3
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
           "details": 4
         },
         "draft": true
@@ -12388,61 +12505,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -12495,6 +12557,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

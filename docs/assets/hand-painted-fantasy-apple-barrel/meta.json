@@ -11,7 +11,6 @@
     "prop",
     "market"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.6,
     0.6,
@@ -20,30 +19,54 @@
   "materials": [
     {
       "name": "wood",
-      "color": "#8b5a2b",
+      "color": "#8D6E63",
       "roughness": 0.85,
       "metallic": 0,
       "texture_prompt": "seamless tileable hand-painted wood planks texture, vertical grain, stylized brush strokes, top-down"
     },
     {
       "name": "iron",
-      "color": "#4a4a4a",
+      "color": "#37474F",
       "roughness": 0.6,
       "metallic": 0.9,
       "texture_prompt": "seamless tileable dark iron metal texture, slight rust edges, hand-painted style"
     },
     {
       "name": "apple_skin",
-      "color": "#c0392b",
+      "color": "#C62828",
       "roughness": 0.4,
       "metallic": 0,
       "texture_prompt": "seamless tileable stylized apple skin texture, subtle spots, hand-painted"
     }
   ],
-  "image_prompt": "hand-painted fantasy style wooden barrel filled with red apples, loose lid on side, iron hoops, isolated on neutral grey background, stylized brush strokes, game asset render",
-  "trellis_prompt": "hand-painted fantasy wooden apple barrel with iron hoops and red apples",
-  "build_notes": "The barrel body is a cylinder segmented into vertical plank boxes. Two torus shapes form the top and bottom iron hoops, two more for middle hoops. The lid is a flat cylinder with a smaller cylinder handle. Apples are spheres clustered inside and spilling out. A rectangular box serves as a wooden stand base. Total distinct parts: barrel staves (8 boxes), 4 hoops (torus), lid base (cylinder), lid handle (cylinder), apples (6 spheres), stand (4 boxes).",
-  "created": "2026-12-18T05:03:44Z",
-  "attempts": 1,
-  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
+  "created": "2026-12-18T15:52:32Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 9926,
+  "dims": [
+    0.866,
+    0.581,
+    0.85
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1132640,
+    "model.fbx": 1951564
+  }
 }
