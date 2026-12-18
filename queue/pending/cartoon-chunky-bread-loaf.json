@@ -36,5 +36,5 @@
   "build_notes": "Main loaf body is a scaled box with rounded edges via bevel. Top crust is a thinner box scaled to fit the top face. Bottom crust mirrors the top. Four side crust strips are thin boxes covering the vertical faces. The score cut is a narrow box recessed into the top crust. Small air pocket spheres can dot the crumb face. All parts align to a simple grid.",
   "created": "2026-12-18T19:40:46Z",
   "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
