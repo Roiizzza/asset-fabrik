@@ -42,5 +42,6 @@
   "trellis_prompt": "cartoon chunky blue tin lunchbox with red handle and silver latch",
   "build_notes": "Base is a box with rounded corners (beveled). Lid is a slightly larger box with rounded top edges. Handle: two vertical cylinders at lid sides connected by a horizontal cylinder (torus segment). Latch: box on front lid face + cylinder pivot + box catch on base. Hinges: two small cylinders at rear. Inner tray: shallow box inside base. Sticker: thin box on side face. Eight corner protectors: small cylinders or cubes at box corners. Rubber seal: thin torus around lid rim.",
   "created": "2026-12-18T19:40:46Z",
-  "attempts": 0
+  "attempts": 0,
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
