@@ -1,0 +1,190 @@
+{
+  "id": "cartoon-chunky-mine-cart",
+  "name": "Cartoon Chunky Mine Cart",
+  "category": "vehicles",
+  "style": "cartoon chunky",
+  "description": "Ein überdimensionierter Lorenwagen mit kastenförmiger Mulde, dicken Speichenrädern mit Flanschen, einer schweren Kupplungskette und einem Bremshebel. Gefüllt mit lose geschichteten Erzkuben.",
+  "tags": [
+    "vehicle",
+    "minecart",
+    "cartoon",
+    "mining",
+    "train"
+  ],
+  "size_m": [
+    1.3,
+    0.85,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "wood_body",
+      "color": "#8b5e3c",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable cartoon chunky wood texture, thick planks, exaggerated grain, metal band straps, bright diffuse color"
+    },
+    {
+      "name": "metal_parts",
+      "color": "#555555",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable cartoon metal texture, dark grey steel wheels, axles, brackets, rivets, stylized specular"
+    },
+    {
+      "name": "ore_load",
+      "color": "#a0522d",
+      "roughness": 0.9,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable cartoon ore rock texture, rough crystalline chunks, rusty red and grey tones, low poly facets"
+    }
+  ],
+  "created": "2026-12-18T15:08:56Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 13635,
+  "dims": [
+    0.732,
+    0.989,
+    0.95
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 8,
+    "looks_like": "Ein brauner Lorenwagen mit Speichenrädern und Erzladung, der grob als Cartoon Chunky Mine Cart erkennbar ist, aber etwas dunkel und weniger übertrieben wirkt.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      8,
+      5
+    ],
+    "criteria": {
+      "silhouette": 8,
+      "teile": 8,
+      "proportionen": 7,
+      "details": 7
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 8,
+      "looks_like": "Ein brauner Lorenwagen mit Speichenrädern und Erzladung, der grob als Cartoon Chunky Mine Cart erkennbar ist, aber etwas dunkel und weniger übertrieben wirkt.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 8,
+        "teile": 8,
+        "proportionen": 7,
+        "details": 7
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein stilisierter Lorenwagen mit Holzmulde und Speichenrädern, aber ohne Erzkuben, Kupplungskette und Bremshebel.",
+      "geometry_problems": [
+        "Mulde: Füge lose geschichtete Erzkuben bis zum Rand hinzu, ca. 0.2 m große Würfel, statt leerem Innenraum.",
+        "Vorder- und Rückseite: Füge eine schwere Kupplungskette hinzu, hängend ca. 0.1 m tief zwischen den Rahmenenden.",
+        "Seite: Füge einen Bremshebel an der Mulde hinzu, ca. 0.3 m hoch, nach außen ragend.",
+        "Räder: Vergrößere die Speichenräder und füge dicke Flansche hinzu, Gesamtdurchmesser ca. 0.4 m, um den chunky Look zu erreichen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein brauner Lorenwagen in vier Ansichten, der jedoch keine Erzkuben, keinen Bremshebel, keine Kupplungskette und keine unterschiedlichen Materialien für Holz, Metall und Erz zeigt.",
+      "geometry_problems": [
+        "Mulde: Fehlende lose geschichtete Erzkuben im Inneren hinzufügen, ca. 0.3 m hoch aufgeschichtet.",
+        "Seite: Bremshebel am seitlichen Rahmen anbringen, ca. 0.2 m lang, nach oben gerichtet.",
+        "Vorne: Schwere Kupplungskette an der Front hinzufügen, ca. 0.15 m lang, herabhängend.",
+        "Räder: Speichenräder mit dickeren Speichen und sichtbaren Flanschen überarbeiten, Durchmesser ca. 0.35 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein einfarbig brauner Lorenwagen ohne Erzkuben, Kupplungskette, Bremshebel oder erkennbare Unterschiede zwischen Holz- und Metallteilen.",
+      "geometry_problems": [
+        "ore_load: Füge lose geschichtete Erzkuben in die Mulde ein, etwa 0.2 m hoch über dem Rand.",
+        "kupplungskette: Füge eine schwere Kupplungskette an Vorder- und Rückseite des Fahrgestells an, Länge ca. 0.15 m.",
+        "bremshebel: Füge einen Bremshebel an der linken Seite des Wagens hinzu, Höhe ca. 0.3 m.",
+        "raeder: Ersetze die aktuellen Räder durch dicke Speichenräder mit Flanschen, Durchmesser ca. 0.35 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein brauner Holz-Lorenwagen mit grauen Rädern und leerer Mulde, gesehen aus vier Ansichten, ohne Erzkubenlast.",
+      "geometry_problems": [
+        "Mulde: Füge lose geschichtete Erzkuben in die Mulde ein, ca. 0.2 m hohe Stapel, passend zur Zielgröße.",
+        "Kupplung vorne: Ersetze den starren Balken durch eine schwere Kupplungskette mit Gliedern, ca. 0.15 m lang.",
+        "Holzmulde: Füge Metallband straps um die äußere Kante der Mulde hinzu, ca. 0.05 m breit.",
+        "Räder: Modelle ausgeprägte Speichen und Flansche an den Rädern, aktuell wirken sie wie solide Scheiben."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 5,
+        "proportionen": 6,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1128264,
+    "model.fbx": 1958604
+  }
+}

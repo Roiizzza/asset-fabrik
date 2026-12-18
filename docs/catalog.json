@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-18T15:53:06Z",
-  "count": 263,
+  "generated": "2026-12-18T16:02:56Z",
+  "count": 266,
   "categories": {
     "tools": 24,
     "containers": 24,
     "decoration": 24,
     "architecture": 23,
+    "vehicles": 23,
+    "weapons": 23,
     "furniture": 23,
-    "weapons": 22,
     "props": 22,
-    "vehicles": 22,
+    "characters-accessories": 21,
     "nature": 21,
-    "characters-accessories": 20,
     "food": 19,
     "sci-fi": 19
   },
@@ -20,6 +20,45 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "retro-arcade-cyber-arm",
+      "name": "Retro Arcade Cyber Arm",
+      "category": "characters-accessories",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein klobiger, cybernetischer Unterarm im 80er-Jahre-Arcade-Look mit sichtbaren Kolben, Kabeln und einer leuchtenden Energiezelle am Handgelenk.",
+      "tags": [
+        "cybernetic",
+        "prosthetic",
+        "sci-fi",
+        "retro",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.564,
+        0.564,
+        0.55
+      ],
+      "created": "2026-12-18T16:02:17Z",
+      "method": "trellis",
+      "materials": [
+        "chrome_plating",
+        "dark_plastic",
+        "energy_glow"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-cyber-arm/model.glb",
+        "preview": "assets/retro-arcade-cyber-arm/preview.webp",
+        "fbx": "assets/retro-arcade-cyber-arm/model.fbx",
+        "concept": "assets/retro-arcade-cyber-arm/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1128876,
+        "model.fbx": 1901420
+      },
+      "review": null
+    },
     {
       "id": "sci-fi-hard-surface-cable-splicer",
       "name": "Sci-Fi Hard Surface Cable Splicer",
@@ -173,6 +212,62 @@
       }
     },
     {
+      "id": "cartoon-chunky-mine-cart",
+      "name": "Cartoon Chunky Mine Cart",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein überdimensionierter Lorenwagen mit kastenförmiger Mulde, dicken Speichenrädern mit Flanschen, einer schweren Kupplungskette und einem Bremshebel. Gefüllt mit lose geschichteten Erzkuben.",
+      "tags": [
+        "vehicle",
+        "minecart",
+        "cartoon",
+        "mining",
+        "train"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.732,
+        0.989,
+        0.95
+      ],
+      "created": "2026-12-18T15:08:56Z",
+      "method": "trellis",
+      "materials": [
+        "wood_body",
+        "metal_parts",
+        "ore_load"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-mine-cart/model.glb",
+        "preview": "assets/cartoon-chunky-mine-cart/preview.webp",
+        "fbx": "assets/cartoon-chunky-mine-cart/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1128264,
+        "model.fbx": 1958604
+      },
+      "review": {
+        "score": 8,
+        "looks_like": "Ein brauner Lorenwagen mit Speichenrädern und Erzladung, der grob als Cartoon Chunky Mine Cart erkennbar ist, aber etwas dunkel und weniger übertrieben wirkt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          8,
+          5
+        ],
+        "criteria": {
+          "silhouette": 8,
+          "teile": 8,
+          "proportionen": 7,
+          "details": 7
+        },
+        "draft": false
+      }
+    },
+    {
       "id": "cartoon-chunky-bonsai-tree",
       "name": "Cartoon Chunky Bonsai Tree",
       "category": "nature",
@@ -227,6 +322,61 @@
           "details": 3
         },
         "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-railgun-rifle",
+      "name": "Sci-Fi Hard Surface Railgun Rifle",
+      "category": "weapons",
+      "style": "sci-fi hard surface",
+      "theme": null,
+      "description": "Ein futuristisches Railgun-Gewehr mit langem Lauf, Gehäuse, Schulterstütze, Griff, Abzugsbügel, Kühlrippen, Energiezelle, Visier und Mündungsbremse.",
+      "tags": [
+        "railgun",
+        "rifle",
+        "sci-fi",
+        "weapon"
+      ],
+      "tris": 8417,
+      "dims": [
+        0.307,
+        0.06,
+        0.2
+      ],
+      "created": "2026-12-18T14:44:06Z",
+      "method": "trellis",
+      "materials": [
+        "metal_dark",
+        "glow_accent",
+        "grip_rubber"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-railgun-rifle/model.glb",
+        "preview": "assets/sci-fi-hard-surface-railgun-rifle/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-railgun-rifle/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 974996,
+        "model.fbx": 1887292
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein futuristisches Railgun-Gewehr mit langem Lauf, Pistolengriff und cyanfarbenen Leuchtakzenten.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          7,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
       }
     },
     {

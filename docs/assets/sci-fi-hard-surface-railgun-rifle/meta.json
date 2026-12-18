@@ -1,0 +1,166 @@
+{
+  "id": "sci-fi-hard-surface-railgun-rifle",
+  "name": "Sci-Fi Hard Surface Railgun Rifle",
+  "category": "weapons",
+  "style": "sci-fi hard surface",
+  "description": "Ein futuristisches Railgun-Gewehr mit langem Lauf, Gehäuse, Schulterstütze, Griff, Abzugsbügel, Kühlrippen, Energiezelle, Visier und Mündungsbremse.",
+  "tags": [
+    "railgun",
+    "rifle",
+    "sci-fi",
+    "weapon"
+  ],
+  "size_m": [
+    0.9,
+    0.2,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "metal_dark",
+      "color": "#1f1f1f",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable gunmetal brushed texture with fine scratches, top-down view"
+    },
+    {
+      "name": "glow_accent",
+      "color": "#00ffea",
+      "roughness": 0.05,
+      "metallic": 0.9
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#2a2a2a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable textured rubber grip pattern, top-down view"
+    }
+  ],
+  "created": "2026-12-18T14:44:06Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 8417,
+  "verts": 7154,
+  "dims": [
+    0.307,
+    0.06,
+    0.2
+  ],
+  "poly_budget": 6000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 7,
+    "looks_like": "Ein futuristisches Railgun-Gewehr mit langem Lauf, Pistolengriff und cyanfarbenen Leuchtakzenten.",
+    "passes": 2,
+    "chosen_pass": 1,
+    "source": "trellis",
+    "candidates": 4,
+    "scores": [
+      7,
+      6
+    ],
+    "criteria": {
+      "silhouette": 7,
+      "teile": 7,
+      "proportionen": 7,
+      "details": 6
+    },
+    "draft": false
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Eine kompakte schwarze Sci-Fi-Waffe mit hellgrünen Akzenten, die eher einer Pistole als einem 0,9 m langen Railgun-Gewehr ähnelt.",
+      "geometry_problems": [
+        "Schulterstütze fehlt oder ist nicht erkennbar; muss als separates Teil ca. 0,25 m nach hinten am Gehäuse angebracht werden.",
+        "Lauf ist zu kurz für ein Railgun-Gewehr; muss auf ca. 0,4 m Länge verlängert werden.",
+        "Gesamtlänge des Objekts ist deutlich unter der Zielgröße von 0,9 m; muss proportional gestreckt werden.",
+        "Abzugsbügel und Griff wirken zu kompakt und nicht wie bei einem Gewehr; Griffwinkel und Position anpassen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 1,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 6,
+        "proportionen": 4,
+        "details": 4
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 7,
+      "looks_like": "Ein futuristisches Railgun-Gewehr mit langem Lauf, Pistolengriff und cyanfarbenen Leuchtakzenten.",
+      "geometry_problems": [
+        "Schulterstütze am Hinterende fehlt als separates ergonomisches Teil und geht unsauber im Gehäuse auf; als nach hinten geneigtes Teil mit ca. 0.15 m Länge modellieren.",
+        "Mündungsbremse am Laufvorderende ist unregelmäßig und nicht als zylindrische Struktur mit seitlichen Auslässen ausgebildet; glätten und ca. 0.05 m Durchmesser anpassen.",
+        "Abzugsbügel verbindet sich unsauber mit dem Griffansatz und zeigt kleine Lücken; nahtlos verbinden und ca. 0.08 m hoch ausbilden."
+      ],
+      "texture_fixes": 1,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 6
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein grobes, einfarbig graues Low-Poly-Gewehr mit erkennbarer Railgun-Silhouette, Lauf, Griff und Schulterstütze, aber ohne feine Details, Texturen oder farbliche Akzente.",
+      "geometry_problems": [
+        "Abzugsbügel: als offener Bügel unter dem Gehäuse vor dem Griff modellieren, ca. 0.05 m hoch und 0.08 m breit.",
+        "Energiezelle: als separates Modul unter dem Lauf oder im Griff hinzufügen, ca. 0.15 x 0.05 x 0.05 m.",
+        "Schulterstütze: nach hinten verlängern und schmaler formen, ca. 0.2 m lang und 0.1 m hoch.",
+        "Lauf: Kühlrippen als gleichmäßige, ausgeprägte Rillen entlang des Laufs arbeiten, Tiefe ca. 0.01 m."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 6,
+        "proportionen": 7,
+        "details": 4
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 6,
+      "looks_like": "Ein dunkelgraues Low-Poly Sci-Fi Railgun-Gewehr mit langem Lauf und Visier, das jedoch keine Leuchtakzente oder Oberflächendetails zeigt.",
+      "geometry_problems": [],
+      "texture_fixes": 2,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 7,
+        "teile": 7,
+        "proportionen": 7,
+        "details": 4
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 974996,
+    "model.fbx": 1887292
+  }
+}

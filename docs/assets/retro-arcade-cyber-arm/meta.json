@@ -1,0 +1,70 @@
+{
+  "id": "retro-arcade-cyber-arm",
+  "name": "Retro Arcade Cyber Arm",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger, cybernetischer Unterarm im 80er-Jahre-Arcade-Look mit sichtbaren Kolben, Kabeln und einer leuchtenden Energiezelle am Handgelenk.",
+  "tags": [
+    "cybernetic",
+    "prosthetic",
+    "sci-fi",
+    "retro",
+    "accessory"
+  ],
+  "size_m": [
+    0.18,
+    0.18,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "chrome_plating",
+      "color": "#A0A8B0",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed metal texture, fine anisotropic scratches, chrome finish"
+    },
+    {
+      "name": "dark_plastic",
+      "color": "#2B3A5A",
+      "roughness": 0.7,
+      "metallic": 0
+    },
+    {
+      "name": "energy_glow",
+      "color": "#00E5FF",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "created": "2026-12-18T16:02:17Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8855,
+  "dims": [
+    0.564,
+    0.564,
+    0.55
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1128876,
+    "model.fbx": 1901420
+  }
+}

@@ -37,5 +37,6 @@
   "trellis_prompt": "low-poly stylized stone sundial bronze gnomon hour markers stepped base",
   "build_notes": "A large cube forms the stepped base (three scaled cubes stacked). A cylinder serves as the pedestal. A thin cylinder is the dial plate. A triangular prism (wedge) is the gnomon, angled at 45 degrees. Twelve small cubes are placed radially on the dial plate as hour markers. A thin torus sits at the base of the pedestal as a decorative ring. A small cylinder acts as the center pivot pin.",
   "created": "2026-12-17T21:59:41Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }

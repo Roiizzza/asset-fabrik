@@ -44,5 +44,6 @@
   "trellis_prompt": "hand-painted fantasy leather potion bandolier glass vials crystal pouch",
   "build_notes": "The main strap is a long box bent slightly (or straight for simplicity). A box with a cylinder hole forms the buckle. Four potion vials are cylinders topped with cones (corks). A small box with a folded plane (or scaled box) is the herb pouch. A prism (elongated pyramid) is the crystal vial. Small cylinders are rivets on the strap. A bent cylinder is the carrying hook.",
   "created": "2026-12-17T21:59:41Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 2/10 unter Mindestwert 5 (trellis)"
 }

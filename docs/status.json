@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T15:53:06Z",
-  "pending": 35,
+  "updated": "2026-12-18T16:02:56Z",
+  "pending": 32,
   "failed": 152,
-  "today": 6,
+  "today": 9,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 6,
-    "trixie": 6,
-    "vera": 19,
-    "ida": 35
+    "flo": 9,
+    "trixie": 9,
+    "vera": 29,
+    "ida": 32
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 8
     }
   ],
-  "total": 263,
+  "total": 266,
   "recent": [
+    {
+      "id": "retro-arcade-cyber-arm",
+      "name": "Retro Arcade Cyber Arm",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T16:02:17Z"
+    },
     {
       "id": "sci-fi-hard-surface-cable-splicer",
       "name": "Sci-Fi Hard Surface Cable Splicer",
@@ -54,6 +61,13 @@
       "created": "2026-12-18T15:21:30Z"
     },
     {
+      "id": "cartoon-chunky-mine-cart",
+      "name": "Cartoon Chunky Mine Cart",
+      "score": 8,
+      "method": "trellis",
+      "created": "2026-12-18T15:08:56Z"
+    },
+    {
       "id": "cartoon-chunky-bonsai-tree",
       "name": "Cartoon Chunky Bonsai Tree",
       "score": 5,
@@ -61,32 +75,18 @@
       "created": "2026-12-18T14:45:39Z"
     },
     {
+      "id": "sci-fi-hard-surface-railgun-rifle",
+      "name": "Sci-Fi Hard Surface Railgun Rifle",
+      "score": 7,
+      "method": "trellis",
+      "created": "2026-12-18T14:44:06Z"
+    },
+    {
       "id": "retro-arcade-plasma-rifle",
       "name": "Retro Arcade Plasma Rifle",
       "score": 6,
       "method": "trellis",
       "created": "2026-12-18T14:23:11Z"
-    },
-    {
-      "id": "cute-pastel-doghouse",
-      "name": "Cute Pastel Doghouse",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-18T14:15:22Z"
-    },
-    {
-      "id": "automated-medkit-dispenser",
-      "name": "Automated Medkit Dispenser",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T16:06:15Z"
-    },
-    {
-      "id": "low-poly-stylized-iceberg",
-      "name": "Low-Poly Stylized Iceberg",
-      "score": 5,
-      "method": "trellis",
-      "created": "2026-12-17T15:32:34Z"
     }
   ]
 }

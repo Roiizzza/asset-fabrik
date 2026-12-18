@@ -44,5 +44,6 @@
   "trellis_prompt": "medieval arbalest crossbow wood stock steel prod crank trigger sight stirrup ",
   "build_notes": "The stock is a long tapered box with a cheek rest box on top. The prod (bow) is two long curved boxes meeting at the center, reinforced by a central box plate. A stirrup is a vertical torus at the front. A winding crank box with a cylinder handle sits at the rear. The trigger mechanism is a box housing with a lever box. A sight bridge box spans the top rear with a notch box. A front sight post is a cone on the prod center. A quiver cylinder attaches to the side stock with cone-tipped bolt boxes inside. The string is a thin cylinder connecting prod tips.",
   "created": "2026-12-17T09:47:22Z",
-  "attempts": 0
+  "attempts": 1,
+  "last_error": "trellis: Review-Score 4/10 unter Mindestwert 5 (trellis)"
 }
