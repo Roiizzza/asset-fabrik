@@ -1,0 +1,41 @@
+{
+  "id": "jack-plane",
+  "name": "Jack Plane",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassischer Holzhandhobel (Schrupphobel) aus Buche mit Messingbeschlägen, Eisen und Kappeinstellung. Unverzichtbares Werkzeug für jeden mittelalterlichen Tischler oder Wagner.",
+  "tags": [
+    "woodworking",
+    "carpentry",
+    "hand-tool",
+    "bench-plane"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.35,
+    0.06,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "wood_beech",
+      "color": "#9b7653",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable beech wood grain texture, warm brown, worn smooth by hands, hand-painted style, top-down view"
+    },
+    {
+      "name": "metal_brass_iron",
+      "color": "#b5a642",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed brass metal texture, slightly tarnished, hand-painted fantasy style"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval wooden jack plane with brass fittings, hand-painted fantasy style, warm earth tones, isolated on neutral grey background, high detail, game asset render",
+  "trellis_prompt": "low-poly stylized wooden jack plane with brass fittings hand-painted",
+  "build_notes": "The main body is a long rectangular box with a rectangular hole cut through the center for the throat. A wedge-shaped frog box sits inside the throat bed. The iron blade is a thin wide box protruding through the throat. The cap iron is a slightly curved thin box resting on the blade. The lever cap is a curved box locking via a central screw cylinder. The tote (rear handle) is a shaped box with rounded top. The front knob is a flattened sphere on a short cylinder. A brass depth adjustment wheel (cylinder) and lateral lever (small box) sit at the rear.",
+  "created": "2026-12-18T19:42:44Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "banded-wooden-bucket",
+  "name": "Banded Wooden Bucket",
+  "category": "containers",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassischer hölzerner Wassereimer mit Dauben, drei Eisenspannen, gewölbtem Boden und einem geschwungenen Henkel aus Draht. Alltägliches Objekt in jedem mittelalterlichen Haushalt.",
+  "tags": [
+    "bucket",
+    "pail",
+    "water",
+    "cooperage",
+    "iron-bands",
+    "household"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.3,
+    0.3,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "wood_oak_wet",
+      "color": "#6d4c31",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable vertical oak stave wood texture, wet darkened grain, hand-painted style, top-down"
+    },
+    {
+      "name": "iron_blackened",
+      "color": "#2b2b2b",
+      "roughness": 0.6,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable blackened wrought iron texture, hammered surface, rust spots, hand-painted fantasy"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval wooden bucket with vertical staves, three iron hoops, wooden handle with metal ears, hand-painted fantasy style, warm earth tones, isolated on neutral grey background",
+  "trellis_prompt": "low-poly wooden bucket iron hoops handle hand-painted medieval",
+  "build_notes": "The bucket wall consists of 8 vertical stave boxes arranged in a circle, tapered slightly towards the bottom. A bottom head (cylinder box) fits into a groove in the staves. Three iron hoops (tori) cinch the staves at top, middle, and bottom. The bail handle is a thick torus segment. Two handle lugs (small boxes) are mortised into opposite staves to anchor the bail. The top rim is a slightly wider torus. Rivets (small cylinders) secure the hoops overlap.",
+  "created": "2026-12-18T19:42:44Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

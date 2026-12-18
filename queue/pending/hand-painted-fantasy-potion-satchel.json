@@ -1,0 +1,46 @@
+{
+  "id": "hand-painted-fantasy-potion-satchel",
+  "name": "Hand-Painted Fantasy Potion Satchel",
+  "category": "characters-accessories",
+  "style": "hand-painted fantasy",
+  "description": "Eine abgenutzte Ledertasche mit Klappe, Riemen und drei glasernen Fläschchen darin, verziert mit Metallbeschlägen und Runen.",
+  "tags": [
+    "satchel",
+    "potions",
+    "adventure"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.25,
+    0.1,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "leather",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather texture, subtle grain and scratches, hand-painted fantasy style, top-down"
+    },
+    {
+      "name": "glass",
+      "color": "#66ccff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glass bottle texture, subtle refraction lines, fantasy potion colors, top-down"
+    },
+    {
+      "name": "metal_fittings",
+      "color": "#c0b898",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged brass metal texture, engraved runes, tarnished edges, top-down"
+    }
+  ],
+  "image_prompt": "Hand-painted fantasy potion satchel, worn leather bag with flap, brass buckle and runes, three glass vials with glowing liquid visible inside, thick leather strap, isolated on neutral background, painterly texture style",
+  "trellis_prompt": "hand-painted fantasy leather satchel with potion bottles and brass fittings",
+  "build_notes": "Main bag body is a box. Flap is a tapered box hinged at the top rear. Strap is a long bent box approximated by three boxes. Buckle frame is a torus, pin a cylinder. Three potion bottles: each a cylinder body, cone neck, sphere stopper, capped by a small cylinder cork. Belt loops are flattened boxes on the back. Reinforcement corners are small cubes.",
+  "created": "2026-12-18T19:40:46Z",
+  "attempts": 0
+}

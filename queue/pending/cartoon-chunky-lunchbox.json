@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-lunchbox",
+  "name": "Cartoon Chunky Lunchbox",
+  "category": "containers",
+  "style": "cartoon chunky",
+  "description": "Eine quadratische Blechdose mit gewölbtem Deckel, klappbarem Bügelgriff, Vorderverschluss und bunten Aufklebern.",
+  "tags": [
+    "lunchbox",
+    "tin",
+    "school"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.2,
+    0.15,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "tin_metal",
+      "color": "#4a90d9",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable painted tin metal texture, slight dents, glossy finish, cartoon colors, top-down"
+    },
+    {
+      "name": "plastic_handle",
+      "color": "#ff6b6b",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth plastic texture, matte red, top-down"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#222222",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rubber gasket texture, ribbed profile, black, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky metal lunchbox, bright blue tin body, red plastic carry handle, silver latch clasp, hinged lid with rounded corners, corner protectors, fun stickers on side, isolated on neutral background, vibrant cel-shaded look",
+  "trellis_prompt": "cartoon chunky blue tin lunchbox with red handle and silver latch",
+  "build_notes": "Base is a box with rounded corners (beveled). Lid is a slightly larger box with rounded top edges. Handle: two vertical cylinders at lid sides connected by a horizontal cylinder (torus segment). Latch: box on front lid face + cylinder pivot + box catch on base. Hinges: two small cylinders at rear. Inner tray: shallow box inside base. Sticker: thin box on side face. Eight corner protectors: small cylinders or cubes at box corners. Rubber seal: thin torus around lid rim.",
+  "created": "2026-12-18T19:40:46Z",
+  "attempts": 0
+}

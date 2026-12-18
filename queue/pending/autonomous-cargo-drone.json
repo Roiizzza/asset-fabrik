@@ -1,0 +1,50 @@
+{
+  "id": "autonomous-cargo-drone",
+  "name": "Autonomous Cargo Drone",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Ein kompakter Lieferdroide mit kastenförmigem Rumpf, vier schwenkbaren Rotorarmen und modularem Frachtgreifer. Das Design verzichtet auf organische Kurven zugunsten klarer Kanten und funktionaler Paneele.",
+  "tags": [
+    "sci-fi",
+    "drone",
+    "cargo",
+    "autonomous",
+    "vtol",
+    "hard-surface"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    1.2,
+    1.2,
+    0.45
+  ],
+  "materials": [
+    {
+      "name": "hull_plating",
+      "color": "#d0d8e0",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable white light-grey sci-fi hull plating texture with recessed panel lines and rivet rows, top-down"
+    },
+    {
+      "name": "mechanical_dark",
+      "color": "#1a1e24",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal mechanical texture with fine machining marks and bolt heads, top-down"
+    },
+    {
+      "name": "signal_lights",
+      "color": "#ff6600",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable emissive orange warning light strip texture with lens flare effect, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface autonomous cargo drone, boxy fuselage, four articulated rotor arms, cylindrical motor housings, four-bladed propellers, modular cargo clamp underneath, sensor array nose, orange and blue status lights, clean panel lines, isolated on neutral grey background, unreal engine 5 render, 8k",
+  "trellis_prompt": "sci-fi hard surface cargo drone, boxy hull, four rotor arms, modular clamp, p",
+  "build_notes": "The central fuselage is a flat box with chamfered edges. Four long boxes extend outwards as rotor arms. Cylinders at arm ends house the motors. Four thin rotated boxes per motor form the propeller blades. A large box under the fuselage acts as the battery pack. A smaller box on the nose holds the sensor suite. Two bent boxes serve as landing skids. A boxy clamp mechanism with hinged fingers hangs below. Small spheres and cylinders mark navigation lights.",
+  "created": "2026-12-18T19:44:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

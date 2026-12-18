@@ -1,0 +1,50 @@
+{
+  "id": "knightly-arming-sword",
+  "name": "Knightly Arming Sword",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein einhändiges Ritterschwert (Typ XII) mit breiter Klinge, Hohlkehle, geradem Parierstab, Holzgriff mit Lederwicklung und Scheibenknauf. Die Standardwaffe des Hochmittelalters.",
+  "tags": [
+    "sword",
+    "arming-sword",
+    "knight",
+    "one-handed",
+    "steel",
+    "scabbard-less"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    1.0,
+    0.2,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "steel_polished",
+      "color": "#cccccc",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished steel texture, subtle scratches, hand-painted fantasy highlight"
+    },
+    {
+      "name": "leather_brown",
+      "color": "#4a2c1a",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable wrapped leather grip texture, diamond stitch pattern, worn, hand-painted"
+    },
+    {
+      "name": "wood_grip_core",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hard wood texture, end grain, hand-painted"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval knightly arming sword, broad blade with fuller, straight crossguard, leather wrapped grip, disk pommel, hand-painted fantasy style, metallic shine, isolated on neutral grey background",
+  "trellis_prompt": "low-poly medieval arming sword steel blade leather grip disk pommel hand-pain",
+  "build_notes": "The blade is a long tapered box with a central fuller represented by two inset thinner boxes on each face. The crossguard is a horizontal cylinder or box with flared ends (cones). The grip core is a cylinder. The leather wrap is a texture on the grip cylinder. The pommel is a flat disk (short cylinder) or a spherical pommel (sphere) with a central rivet cylinder (pommel nut). A rain guard (chappe) is a thin flat box at the blade base. The tang extends through grip into pommel nut.",
+  "created": "2026-12-18T19:42:44Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

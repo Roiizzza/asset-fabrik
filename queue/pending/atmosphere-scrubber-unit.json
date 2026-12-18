@@ -1,0 +1,50 @@
+{
+  "id": "atmosphere-scrubber-unit",
+  "name": "Atmosphere Scrubber Unit",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Bodenstehendes Luftreinigungsmodul mit zylindrischen Filterkassetten, einstellbaren Lamellen und Leuchtstreifen für Statusanzeige. Für Habitat-Module und Schiffskorridore konzipiert, rein funktionales Design.",
+  "tags": [
+    "sci-fi",
+    "life-support",
+    "scrubber",
+    "environmental",
+    "station",
+    "hard-surface"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.45,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "chassis_white",
+      "color": "#e8ebef",
+      "roughness": 0.3,
+      "metallic": 0.75,
+      "texture_prompt": "seamless tileable clean white sci-fi panel texture with subtle panel lines and access hatch outlines, top-down"
+    },
+    {
+      "name": "grille_dark",
+      "color": "#101418",
+      "roughness": 0.6,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable black metal grille texture with hexagonal perforations and rigid borders, top-down"
+    },
+    {
+      "name": "status_emissive",
+      "color": "#00ffaa",
+      "roughness": 0,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable bright cyan-green emissive strip texture with pulsing gradient variation, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface atmosphere scrubber unit, vertical floor module, white metal chassis, front intake grille with hexagonal holes, side exhaust grille, three cylindrical filter canisters with twist locks, control panel with buttons, cyan light strips indicating flow rate, pipe connectors on top, adjustable feet, isolated on neutral grey background, unreal engine 5 render, 8k",
+  "trellis_prompt": "sci-fi hard surface air scrubber, white chassis, dark grilles, cyan filter ca",
+  "build_notes": "The main chassis is a tall box with beveled edges. The front face is an array of thin boxes forming a hexagonal grille. The back face mirrors this for exhaust. Three cylinders stacked vertically on one side are the filter canisters, each with a smaller cylinder cap. A flat box on the front lower section is the control panel with tiny box buttons. Two cylinders on top rear are pipe connectors. Four short boxes at the bottom corners are adjustable feet. A long thin box running vertically on the face is the status light strip. A bent box on top serves as a carry handle.",
+  "created": "2026-12-18T19:44:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

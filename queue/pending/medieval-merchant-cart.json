@@ -1,0 +1,46 @@
+{
+  "id": "medieval-merchant-cart",
+  "name": "Medieval Merchant Cart",
+  "category": "vehicles",
+  "style": "medieval",
+  "description": "Ein zweirädriger Holzkarren mit Ladefläche, Deichseln, Plane und abnehmbarem Heckbrett, ganz aus Brettern und Eisenbändern.",
+  "tags": [
+    "cart",
+    "merchant",
+    "medieval"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    2.5,
+    1.0,
+    1.4
+  ],
+  "materials": [
+    {
+      "name": "wood",
+      "color": "#6b4423",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable rough medieval wood planks texture, iron nail heads, weathered grain, top-down"
+    },
+    {
+      "name": "iron",
+      "color": "#3a3a3c",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable wrought iron band texture, rivets, dark rust patches, top-down"
+    },
+    {
+      "name": "canvas",
+      "color": "#d4c4a8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable coarse canvas tarp texture, folded creases, faded beige, top-down"
+    }
+  ],
+  "image_prompt": "Medieval merchant cart, two large spoked wheels, wooden bed with side rails, canvas cover over arched frame, removable tailgate, iron reinforcements, shafts for horse, isolated on neutral ground, realistic medieval style",
+  "trellis_prompt": "medieval two-wheel merchant cart with canvas cover and iron bands",
+  "build_notes": "Bed is a long box. Two wheels: each a cylinder (hub) + torus (rim) + 8 thin boxes (spokes). Axle is a cylinder through hubs. Shafts are two long boxes extending forward. Side rails are boxes on bed edges. Tailgate is a box hinged at bottom. Cover frame: 4 arched boxes (two sides, two ribs). Tarp is a scaled box draped over frame. Iron bands: thin boxes wrapping wheels, bed corners, and axle mounts.",
+  "created": "2026-12-18T19:40:46Z",
+  "attempts": 0
+}

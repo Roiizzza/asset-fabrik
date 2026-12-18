@@ -1,0 +1,49 @@
+{
+  "id": "diagnostic-multi-tool",
+  "name": "Diagnostic Multi-Tool",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handliches Diagnosegerät mit ausklappbarer Sonde, Touch-Display und magnetischem Bit-Halter für schnelle Reparaturen im Feld. Die klare Geometrie aus Paneelen und Zylindern betont den technischen Hard-Surface-Look.",
+  "tags": [
+    "sci-fi",
+    "handheld",
+    "diagnostic",
+    "repair",
+    "hard-surface"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.25,
+    0.08,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "chassis_metal",
+      "color": "#2a3a4a",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal grid lines, top-down"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00bfff",
+      "roughness": 0.1,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished cyan metal edge trim texture with fine groove details, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#001122",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark glass screen texture with faint pixel grid and smudge marks, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface diagnostic multi-tool, handheld device, angular metal chassis, cyan accent lights, fold-out probe, touch screen, magnetic bit holder, clean technical design, isolated on neutral grey background, unreal engine 5 render, 8k",
+  "trellis_prompt": "sci-fi hard surface diagnostic multi-tool, angular metal, cyan lights, handhe",
+  "build_notes": "The main body is a chamfered box. A cylindrical grip protrudes from the bottom rear. A flat box on top forms the touch screen. Small boxes arrayed on the side act as buttons. A thin cylinder extends from the front as the probe. A cone tip sits on the probe. A rectangular slot on the side holds the magnetic bit. Thin emissive boxes run along the edges as light strips.",
+  "created": "2026-12-18T19:44:01Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

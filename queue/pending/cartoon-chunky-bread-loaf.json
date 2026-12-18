@@ -1,0 +1,39 @@
+{
+  "id": "cartoon-chunky-bread-loaf",
+  "name": "Cartoon Chunky Bread Loaf",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Ein dickes, weiches Brotlaib mit goldbrauner Kruste und einem tiefen Einschschnitt auf der Oberseite, im übertriebenen Cartoon-Look.",
+  "tags": [
+    "bread",
+    "bakery",
+    "stylized"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.3,
+    0.15,
+    0.12
+  ],
+  "materials": [
+    {
+      "name": "crumb",
+      "color": "#f5e6c8",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable soft bread crumb texture, subtle air pockets, top-down"
+    },
+    {
+      "name": "crust",
+      "color": "#8b5e3c",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked bread crust texture, golden brown, slightly cracked, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky style bread loaf, exaggerated proportions, thick golden crust, soft pale crumb visible at deep score cut, isolated on neutral grey background, soft studio lighting",
+  "trellis_prompt": "cartoon chunky bread loaf with thick crust and deep score mark",
+  "build_notes": "Main loaf body is a scaled box with rounded edges via bevel. Top crust is a thinner box scaled to fit the top face. Bottom crust mirrors the top. Four side crust strips are thin boxes covering the vertical faces. The score cut is a narrow box recessed into the top crust. Small air pocket spheres can dot the crumb face. All parts align to a simple grid.",
+  "created": "2026-12-18T19:40:46Z",
+  "attempts": 0
+}

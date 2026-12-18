@@ -1,0 +1,42 @@
+{
+  "id": "floor-reading-lectern",
+  "name": "Floor Reading Lectern",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein hölzernes Stehpult für Klöster oder Gelehrtenstuben, mit verstellbarer Neigung, Kerzenhaltern und gedrechselter Säule. Robuste Eiche mit Messingdetails.",
+  "tags": [
+    "monastery",
+    "scriptorium",
+    "lectern",
+    "reading-stand",
+    "candle-holder"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.5,
+    0.4,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "wood_oak_dark",
+      "color": "#4a3728",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark aged oak wood texture, visible grain, hand-painted fantasy style, warm shadows"
+    },
+    {
+      "name": "metal_brass",
+      "color": "#c9b037",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished brass metal texture, medieval fantasy hand-painted look"
+    }
+  ],
+  "image_prompt": "Isometric concept art of a medieval floor reading lectern with slanted book rest, candle arms, turned column and tripod base, hand-painted fantasy style, warm earth tones, isolated on neutral grey background",
+  "trellis_prompt": "low-poly medieval oak reading lectern with brass candle arms hand-painted",
+  "build_notes": "The base is a hexagonal prism (box approximation) for stability. Three splayed legs (tapered cylinders) attach to the base corners. A central turned column (stack of cylinders/cones) rises to the book rest. The book rest is an angled box frame with a flat rectangular box top. A thin lip box runs along the bottom edge. Two candle arms (horizontal cylinders) extend from the column sides ending in socket cylinders. A decorative finial (cone on sphere) caps the column. A height adjustment pin (cylinder) fits through holes in the column.",
+  "created": "2026-12-18T19:42:44Z",
+  "attempts": 0,
+  "theme": "medieval"
+}
