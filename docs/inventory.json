@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-18T19:41:26Z",
-  "count": 346,
+  "generated": "2026-12-18T19:55:01Z",
+  "count": 352,
   "usable": 27,
-  "triangles": 3055986,
+  "triangles": 3112859,
   "by_pack": {
     "Allrounder": {
-      "count": 195,
+      "count": 201,
       "categories": {
         "characters-accessories": 27,
-        "food": 25,
-        "nature": 24,
-        "vehicles": 20,
-        "weapons": 16,
+        "food": 27,
+        "nature": 25,
+        "vehicles": 21,
+        "weapons": 17,
         "furniture": 15,
         "props": 14,
         "containers": 12,
+        "sci-fi": 12,
         "decoration": 11,
-        "sci-fi": 11,
         "architecture": 10,
         "tools": 10
       }
@@ -2238,6 +2238,39 @@
       }
     },
     {
+      "id": "cartoon-chunky-giant-sandwich",
+      "name": "Cartoon Chunky Giant Sandwich",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        0.716,
+        0.716,
+        0.55
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:41:25Z",
+      "method": "trellis",
+      "tags": [
+        "food",
+        "prop",
+        "oversized",
+        "stylized"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-giant-sandwich/model.glb",
+        "preview": "assets/cartoon-chunky-giant-sandwich/preview.webp",
+        "fbx": "assets/cartoon-chunky-giant-sandwich/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1146172,
+        "model.fbx": 1997964
+      }
+    },
+    {
       "id": "cartoon-chunky-ice-cream-sundae",
       "name": "Cartoon Chunky Ice Cream Sundae",
       "theme": null,
@@ -2407,6 +2440,40 @@
       "bytes": {
         "model.glb": 946796,
         "model.fbx": 1507228
+      }
+    },
+    {
+      "id": "cute-pastel-macaron-tower",
+      "name": "Cute Pastel Macaron Tower",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cute pastel",
+      "tris": 10000,
+      "dims": [
+        0.816,
+        0.816,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:38:21Z",
+      "method": "trellis",
+      "tags": [
+        "dessert",
+        "tower",
+        "pastel",
+        "bakery",
+        "stackable"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-macaron-tower/model.glb",
+        "preview": "assets/cute-pastel-macaron-tower/preview.webp",
+        "fbx": "assets/cute-pastel-macaron-tower/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123396,
+        "model.fbx": 1927404
       }
     },
     {
@@ -3604,6 +3671,40 @@
       "bytes": {
         "model.glb": 1117060,
         "model.fbx": 1948460
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-stalagmite-cluster",
+      "name": "Hand-Painted Fantasy Stalagmite Cluster",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "tris": 10000,
+      "dims": [
+        1.071,
+        1.0,
+        1.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:52:03Z",
+      "method": "trellis",
+      "tags": [
+        "cave",
+        "stalagmite",
+        "fantasy",
+        "glowing",
+        "formation"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-stalagmite-cluster/model.glb",
+        "preview": "assets/hand-painted-fantasy-stalagmite-cluster/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-stalagmite-cluster/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1089164,
+        "model.fbx": 1662556
       }
     },
     {
@@ -5086,6 +5187,40 @@
       }
     },
     {
+      "id": "retro-arcade-hologram-projector",
+      "name": "Retro Arcade Hologram Projector",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "tris": 10000,
+      "dims": [
+        0.355,
+        0.345,
+        0.6
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:51:47Z",
+      "method": "trellis",
+      "tags": [
+        "hologram",
+        "projector",
+        "retro",
+        "arcade",
+        "tech"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-hologram-projector/model.glb",
+        "preview": "assets/retro-arcade-hologram-projector/preview.webp",
+        "fbx": "assets/retro-arcade-hologram-projector/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1098488,
+        "model.fbx": 1671756
+      }
+    },
+    {
       "id": "retro-arcade-power-crate",
       "name": "Retro Arcade Power Crate",
       "theme": null,
@@ -5803,6 +5938,40 @@
       }
     },
     {
+      "id": "low-poly-stylized-gyrocopter",
+      "name": "Low-Poly Stylized Gyrocopter",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "tris": 10000,
+      "dims": [
+        1.687,
+        3.045,
+        2.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:53:29Z",
+      "method": "trellis",
+      "tags": [
+        "gyrocopter",
+        "aircraft",
+        "low-poly",
+        "vehicle",
+        "rotorcraft"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-gyrocopter/model.glb",
+        "preview": "assets/low-poly-stylized-gyrocopter/preview.webp",
+        "fbx": "assets/low-poly-stylized-gyrocopter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1132836,
+        "model.fbx": 1968876
+      }
+    },
+    {
       "id": "low-poly-stylized-hay-wagon",
       "name": "Low-Poly Stylized Hay Wagon",
       "theme": null,
@@ -6349,6 +6518,39 @@
       "bytes": {
         "model.glb": 486196,
         "model.fbx": 1597372
+      }
+    },
+    {
+      "id": "cute-pastel-heart-mace",
+      "name": "Cute Pastel Heart Mace",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "weapons",
+      "style": "cute pastel",
+      "tris": 6873,
+      "dims": [
+        0.452,
+        0.346,
+        0.75
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:37:45Z",
+      "method": "trellis",
+      "tags": [
+        "weapon",
+        "magic",
+        "cute",
+        "fantasy"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-heart-mace/model.glb",
+        "preview": "assets/cute-pastel-heart-mace/preview.webp",
+        "fbx": "assets/cute-pastel-heart-mace/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 829876,
+        "model.fbx": 1821484
       }
     },
     {

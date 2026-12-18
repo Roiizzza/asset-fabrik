@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T19:41:26Z",
-  "pending": 14,
+  "updated": "2026-12-18T19:55:01Z",
+  "pending": 29,
   "failed": 156,
-  "today": 89,
+  "today": 95,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 89,
-    "trixie": 89,
-    "vera": 117,
-    "ida": 14
+    "flo": 95,
+    "trixie": 95,
+    "vera": 123,
+    "ida": 29
   },
   "themes": [
     {
@@ -20,18 +20,46 @@
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
       "assets": 88,
-      "pending": 8
+      "pending": 14
     },
     {
       "slot": "B",
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 63,
-      "pending": 0
+      "pending": 7
     }
   ],
-  "total": 346,
+  "total": 352,
   "recent": [
+    {
+      "id": "low-poly-stylized-gyrocopter",
+      "name": "Low-Poly Stylized Gyrocopter",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:53:29Z"
+    },
+    {
+      "id": "hand-painted-fantasy-stalagmite-cluster",
+      "name": "Hand-Painted Fantasy Stalagmite Cluster",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:52:03Z"
+    },
+    {
+      "id": "retro-arcade-hologram-projector",
+      "name": "Retro Arcade Hologram Projector",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:51:47Z"
+    },
+    {
+      "id": "cartoon-chunky-giant-sandwich",
+      "name": "Cartoon Chunky Giant Sandwich",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:41:25Z"
+    },
     {
       "id": "vertical-lift-shaft-segment",
       "name": "Vertical Lift Shaft Segment",
@@ -40,53 +68,25 @@
       "created": "2026-12-18T19:40:07Z"
     },
     {
+      "id": "cute-pastel-macaron-tower",
+      "name": "Cute Pastel Macaron Tower",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:38:21Z"
+    },
+    {
+      "id": "cute-pastel-heart-mace",
+      "name": "Cute Pastel Heart Mace",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:37:45Z"
+    },
+    {
       "id": "cartoon-chunky-telecom-array",
       "name": "Cartoon Chunky Telecom Array",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:35:17Z"
-    },
-    {
-      "id": "plasma-arc-welder",
-      "name": "Plasma Arc Welder",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:33:54Z"
-    },
-    {
-      "id": "medieval-drinking-horn",
-      "name": "Medieval Drinking Horn",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:32:07Z"
-    },
-    {
-      "id": "post-apocalyptic-scrap-tumbleweed",
-      "name": "Post-Apocalyptic Scrap Tumbleweed",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:27:53Z"
-    },
-    {
-      "id": "mag-lock-cargo-sled",
-      "name": "Mag-Lock Cargo Sled",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:27:42Z"
-    },
-    {
-      "id": "hardlight-barrier-emitter",
-      "name": "Hardlight Barrier Emitter",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:25:55Z"
-    },
-    {
-      "id": "low-poly-stylized-corn-cob",
-      "name": "Low-Poly Stylized Corn Cob",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:20:03Z"
     }
   ]
 }

@@ -11,7 +11,6 @@
     "glowing",
     "formation"
   ],
-  "poly_budget": 5000,
   "size_m": [
     1.2,
     1.0,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable glowing moss texture, bioluminescent tips, soft green emission, top-down"
     }
   ],
-  "image_prompt": "Concept art of a fantasy stalagmite cluster, 7 stone cones of varying heights on a rocky base, glowing green moss patches painted on tips, hand-painted fantasy style, isolated on neutral background",
-  "trellis_prompt": "hand-painted fantasy stalagmite cluster glowing moss low poly",
-  "build_notes": "A large flattened box forms the rocky base. Seven stalagmites rise from it, each a tall cone atop a short cylinder. The tallest is central, others ring around. Small flattened cones on the base represent fallen debris. Moss patches are small flattened spheres placed on tips and crevices. All parts share the central vertical axis per stalagmite.",
-  "created": "2026-12-18T19:15:31Z",
-  "attempts": 0
+  "created": "2026-12-18T19:52:03Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8814,
+  "dims": [
+    1.071,
+    1.0,
+    1.5
+  ],
+  "poly_budget": 5000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1089164,
+    "model.fbx": 1662556
+  }
 }

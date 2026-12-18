@@ -10,7 +10,6 @@
     "oversized",
     "stylized"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.35,
     0.35,
@@ -38,9 +37,33 @@
       "metallic": 1
     }
   ],
-  "image_prompt": "Concept art of a cartoon chunky giant club sandwich, distinct thick layers of bread, lettuce, tomato, cheese, meat, held by a large wooden skewer with a triangular flag, exaggerated proportions, vibrant colors, neutral grey background, orthographic view",
-  "trellis_prompt": "cartoon chunky giant club sandwich with wooden skewer, distinct layers",
-  "build_notes": "The base and top bun are flat cylinders scaled on Y. Three filling layers (lettuce, tomato, cheese, patty) are flattened boxes or cylinders with slight random Z-offsets for volume. The tomato is a thin cylinder. The cheese is a box with Boolean-subtracted cylinders for holes. The wooden skewer is a long cylinder through the center. A small flat box on top of the skewer acts as the flag. Sesame seeds on the top bun are tiny flattened spheres.",
-  "created": "2026-12-18T19:10:22Z",
-  "attempts": 0
+  "created": "2026-12-18T19:41:25Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8723,
+  "dims": [
+    0.716,
+    0.716,
+    0.55
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1146172,
+    "model.fbx": 1997964
+  }
 }

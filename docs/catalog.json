@@ -1,25 +1,176 @@
 {
-  "generated": "2026-12-18T19:41:26Z",
-  "count": 346,
+  "generated": "2026-12-18T19:55:01Z",
+  "count": 352,
   "categories": {
+    "sci-fi": 31,
     "containers": 31,
+    "vehicles": 30,
     "architecture": 30,
-    "sci-fi": 30,
     "tools": 30,
     "props": 30,
     "decoration": 30,
-    "vehicles": 29,
+    "weapons": 29,
     "furniture": 29,
-    "weapons": 28,
-    "characters-accessories": 27,
-    "nature": 27,
-    "food": 25
+    "nature": 28,
+    "food": 27,
+    "characters-accessories": 27
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-gyrocopter",
+      "name": "Low-Poly Stylized Gyrocopter",
+      "category": "vehicles",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein einsitziges Tragschrauber-Modell mit freiliegendem Rotormast, Heckausleger und Kufenlandegestell.",
+      "tags": [
+        "gyrocopter",
+        "aircraft",
+        "low-poly",
+        "vehicle",
+        "rotorcraft"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.687,
+        3.045,
+        2.5
+      ],
+      "created": "2026-12-18T19:53:29Z",
+      "method": "trellis",
+      "materials": [
+        "airframe",
+        "rotor_blades",
+        "glass_canopy"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-gyrocopter/model.glb",
+        "preview": "assets/low-poly-stylized-gyrocopter/preview.webp",
+        "fbx": "assets/low-poly-stylized-gyrocopter/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1132836,
+        "model.fbx": 1968876
+      },
+      "review": null
+    },
+    {
+      "id": "hand-painted-fantasy-stalagmite-cluster",
+      "name": "Hand-Painted Fantasy Stalagmite Cluster",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "theme": null,
+      "description": "Eine Gruppe von unterschiedlich hohen Tropfsteinsäulen auf einem felsigen Sockel, bemalt mit leuchtenden Moos-Akzenten.",
+      "tags": [
+        "cave",
+        "stalagmite",
+        "fantasy",
+        "glowing",
+        "formation"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.071,
+        1.0,
+        1.5
+      ],
+      "created": "2026-12-18T19:52:03Z",
+      "method": "trellis",
+      "materials": [
+        "stone_base",
+        "stalagmite_body",
+        "moss_glow"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-stalagmite-cluster/model.glb",
+        "preview": "assets/hand-painted-fantasy-stalagmite-cluster/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-stalagmite-cluster/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1089164,
+        "model.fbx": 1662556
+      },
+      "review": null
+    },
+    {
+      "id": "retro-arcade-hologram-projector",
+      "name": "Retro Arcade Hologram Projector",
+      "category": "sci-fi",
+      "style": "retro arcade",
+      "theme": null,
+      "description": "Ein würfelförmiger Projektor mit großem Linselement, seitlichen Lüftungsschlitzen und einem holografischen Emissionsring.",
+      "tags": [
+        "hologram",
+        "projector",
+        "retro",
+        "arcade",
+        "tech"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.355,
+        0.345,
+        0.6
+      ],
+      "created": "2026-12-18T19:51:47Z",
+      "method": "trellis",
+      "materials": [
+        "chassis",
+        "lens_ring",
+        "vents_knobs"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-hologram-projector/model.glb",
+        "preview": "assets/retro-arcade-hologram-projector/preview.webp",
+        "fbx": "assets/retro-arcade-hologram-projector/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1098488,
+        "model.fbx": 1671756
+      },
+      "review": null
+    },
+    {
+      "id": "cartoon-chunky-giant-sandwich",
+      "name": "Cartoon Chunky Giant Sandwich",
+      "category": "food",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein überdimensioniertes Club-Sandwich mit dicken, klar getrennten Schichten aus Brot, Salat, Tomate, Käse und Fleisch, zusammengehalten von einem riesigen Holzspieß mit Fähnchen.",
+      "tags": [
+        "food",
+        "prop",
+        "oversized",
+        "stylized"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.716,
+        0.716,
+        0.55
+      ],
+      "created": "2026-12-18T19:41:25Z",
+      "method": "trellis",
+      "materials": [
+        "bread",
+        "fillings",
+        "metal_skewer"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-giant-sandwich/model.glb",
+        "preview": "assets/cartoon-chunky-giant-sandwich/preview.webp",
+        "fbx": "assets/cartoon-chunky-giant-sandwich/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1146172,
+        "model.fbx": 1997964
+      },
+      "review": null
+    },
     {
       "id": "vertical-lift-shaft-segment",
       "name": "Vertical Lift Shaft Segment",
@@ -55,6 +206,81 @@
       "bytes": {
         "model.glb": 1140520,
         "model.fbx": 1975756
+      },
+      "review": null
+    },
+    {
+      "id": "cute-pastel-macaron-tower",
+      "name": "Cute Pastel Macaron Tower",
+      "category": "food",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein hoher, stabiler Turm aus pastellfarbenen Macarons auf einem dekorativen Teller, gekrönt von einer Schleife.",
+      "tags": [
+        "dessert",
+        "tower",
+        "pastel",
+        "bakery",
+        "stackable"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.816,
+        0.816,
+        0.6
+      ],
+      "created": "2026-12-18T19:38:21Z",
+      "method": "trellis",
+      "materials": [
+        "macaron_shell",
+        "filling",
+        "plate_ribbon"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-macaron-tower/model.glb",
+        "preview": "assets/cute-pastel-macaron-tower/preview.webp",
+        "fbx": "assets/cute-pastel-macaron-tower/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1123396,
+        "model.fbx": 1927404
+      },
+      "review": null
+    },
+    {
+      "id": "cute-pastel-heart-mace",
+      "name": "Cute Pastel Heart Mace",
+      "category": "weapons",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Eine niedliche, keulenförmige Waffe mit einem rosa Herz als Schlagkopf, stumpfen goldenen Spikes, einem Perlengriff und einem funkelnden Edelstein am Knauf.",
+      "tags": [
+        "weapon",
+        "magic",
+        "cute",
+        "fantasy"
+      ],
+      "tris": 6873,
+      "dims": [
+        0.452,
+        0.346,
+        0.75
+      ],
+      "created": "2026-12-18T19:37:45Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_pink",
+        "gold_metal",
+        "gem_blue"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-heart-mace/model.glb",
+        "preview": "assets/cute-pastel-heart-mace/preview.webp",
+        "fbx": "assets/cute-pastel-heart-mace/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 829876,
+        "model.fbx": 1821484
       },
       "review": null
     },
@@ -15497,61 +15723,6 @@
       }
     },
     {
-      "id": "low-poly-stylized-water-barrel",
-      "name": "Low-Poly Stylized Water Barrel",
-      "category": "containers",
-      "style": "low-poly stylized",
-      "theme": null,
-      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
-      "tags": [
-        "barrel",
-        "water",
-        "lowpoly"
-      ],
-      "tris": 10000,
-      "dims": [
-        0.677,
-        0.676,
-        0.9
-      ],
-      "created": "2026-12-16T02:03:28Z",
-      "method": "trellis",
-      "materials": [
-        "weathered_metal",
-        "rubber_seal",
-        "painted_label"
-      ],
-      "files": {
-        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
-        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
-        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
-        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
-      },
-      "bytes": {
-        "model.glb": 1090832,
-        "model.fbx": 1735004
-      },
-      "review": {
-        "score": 5,
-        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
-        "passes": 2,
-        "chosen_pass": 2,
-        "source": "trellis",
-        "candidates": 4,
-        "scores": [
-          5,
-          5
-        ],
-        "criteria": {
-          "silhouette": 5,
-          "teile": 4,
-          "proportionen": 5,
-          "details": 4
-        },
-        "draft": true
-      }
-    },
-    {
       "id": "post-apocalyptic-scrap-motorcycle",
       "name": "Post-Apocalyptic Scrap Motorcycle",
       "category": "vehicles",
@@ -15604,6 +15775,61 @@
           "details": 4
         },
         "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
       }
     },
     {

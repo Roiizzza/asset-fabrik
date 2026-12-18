@@ -11,7 +11,6 @@
     "vehicle",
     "rotorcraft"
   ],
-  "poly_budget": 5500,
   "size_m": [
     4.0,
     1.5,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable tinted cockpit glass texture, subtle reflections, clean transparency, top-down"
     }
   ],
-  "image_prompt": "Concept art of a low-poly stylized gyrocopter, single seat open cockpit, two-blade main rotor on mast, pusher propeller at tail, boxy tail boom, twin landing skids, bright sandbox colors, neutral background",
-  "trellis_prompt": "low-poly stylized gyrocopter rotor mast twin skids sandbox",
-  "build_notes": "The main rotor is two long boxes crossing at a central cylinder hub. The mast is a vertical cylinder. The cockpit is a sphere cut in half, sitting on a box fuselage. The engine is a box at the rear. The tail boom is a long cylinder. The tail fin is a vertical box. The tail rotor is two small boxes on a cylinder. Two long bent cylinders (approximated by angled boxes) form the landing skids.",
-  "created": "2026-12-18T19:15:31Z",
-  "attempts": 0
+  "created": "2026-12-18T19:53:29Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11017,
+  "dims": [
+    1.687,
+    3.045,
+    2.5
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1132836,
+    "model.fbx": 1968876
+  }
 }

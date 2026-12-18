@@ -11,7 +11,6 @@
     "bakery",
     "stackable"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.25,
     0.25,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable glazed ceramic texture, subtle speckles, glossy white, top-down"
     }
   ],
-  "image_prompt": "Concept art of a cute pastel macaron tower, 8 macarons stacked on a decorative plate with a ribbon on top, soft studio lighting, neutral gray background, high detail, 3d render style",
-  "trellis_prompt": "cute pastel macaron tower on plate with ribbon, low poly",
-  "build_notes": "The base is a flat cylinder for the plate. Eight macaron units stack vertically, each made of two flat cylinders (shells) and a slightly thinner cylinder (filling). A torus forms the ribbon bow on the top macaron. Small cylinders act as decorative sprinkles on the top shell. All parts align on a central vertical axis.",
-  "created": "2026-12-18T19:15:31Z",
-  "attempts": 0
+  "created": "2026-12-18T19:38:21Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 8928,
+  "dims": [
+    0.816,
+    0.816,
+    0.6
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1123396,
+    "model.fbx": 1927404
+  }
 }

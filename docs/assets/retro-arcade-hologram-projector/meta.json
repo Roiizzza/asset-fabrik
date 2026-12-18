@@ -11,7 +11,6 @@
     "arcade",
     "tech"
   ],
-  "poly_budget": 4000,
   "size_m": [
     0.5,
     0.5,
@@ -40,9 +39,33 @@
       "texture_prompt": "seamless tileable brushed gold metal texture, retro knob indicator lines, top-down"
     }
   ],
-  "image_prompt": "Concept art of a retro arcade sci-fi hologram projector, cube chassis with large front fresnel lens, glowing magenta emission ring around lens, side ventilation grills, top control knobs, pixel art aesthetic, isometric view, neutral background",
-  "trellis_prompt": "retro arcade hologram projector cube lens emission ring low poly",
-  "build_notes": "The main body is a large cube. A cylinder protrudes from the front face as the lens housing. A torus sits flush at the end of the cylinder as the emission ring. Six thin boxes on each side face act as ventilation grills. Three small cylinders on top are control knobs. A flat box on the back is a cable port. A small cone on top is an antenna.",
-  "created": "2026-12-18T19:15:31Z",
-  "attempts": 0
+  "created": "2026-12-18T19:51:47Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 5959,
+  "dims": [
+    0.355,
+    0.345,
+    0.6
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1098488,
+    "model.fbx": 1671756
+  }
 }
