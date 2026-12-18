@@ -1,0 +1,40 @@
+{
+  "id": "post-apocalyptic-hardtack-biscuit",
+  "name": "Post-Apocalyptic Hardtack Biscuit",
+  "category": "food",
+  "style": "post-apocalyptic",
+  "description": "A dense, square survival biscuit with four circular holes and rough crumb texture, modeled from simple boxes and cylinders.",
+  "tags": [
+    "hardtack",
+    "survival",
+    "ration",
+    "hard-surface"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "biscuit_dough",
+      "color": "#c9b896",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable baked dough texture with subtle crumb detail, top-down"
+    },
+    {
+      "name": "hole_metal",
+      "color": "#4a4a4a",
+      "roughness": 0.6,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable rusted metal texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic hardtack biscuit, square with four holes, rough crumb surface, neutral gray background, realistic lighting",
+  "trellis_prompt": "low-poly hardtack biscuit four holes baked dough rusted metal",
+  "build_notes": "Create a 12cm cube for the biscuit base. Add a thin 2mm top plate box. Cut four 2cm diameter cylinders through the center for holes. Add four small rectangular ridges on each side using thin boxes. Combine all parts into a single mesh.",
+  "created": "2026-12-18T18:19:45Z",
+  "attempts": 0
+}

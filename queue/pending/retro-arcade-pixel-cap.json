@@ -1,0 +1,40 @@
+{
+  "id": "retro-arcade-pixel-cap",
+  "name": "Retro Arcade Pixel Cap",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "A low-poly pixel-art style baseball cap with a flat brim, crown, top button, visor, and four side vent cylinders.",
+  "tags": [
+    "cap",
+    "pixel",
+    "retro",
+    "accessory"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.25,
+    0.2,
+    0.15
+  ],
+  "materials": [
+    {
+      "name": "cap_fabric",
+      "color": "#1a1a2e",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable pixelated fabric texture with subtle grid pattern, top-down"
+    },
+    {
+      "name": "button_metal",
+      "color": "#ffd700",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable shiny metal texture, top-down"
+    }
+  ],
+  "image_prompt": "Retro arcade pixel art baseball cap, flat brim, crown, top button, visor, side vents, isolated on neutral background",
+  "trellis_prompt": "low-poly retro arcade pixel cap brim crown button visor vents",
+  "build_notes": "Create a flat cylinder for the brim (radius 12cm, height 1cm). Add a box for the crown (20x16x10cm) centered on brim. Add a small cylinder on top of crown for button (radius 1cm, height 0.5cm). Attach a thin box forward for visor (15x5x0.5cm). Add four small cylinders on sides of crown for vents (radius 0.5cm, height 0.3cm).",
+  "created": "2026-12-18T18:19:45Z",
+  "attempts": 0
+}

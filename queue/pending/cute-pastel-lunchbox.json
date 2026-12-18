@@ -1,0 +1,40 @@
+{
+  "id": "cute-pastel-lunchbox",
+  "name": "Cute Pastel Lunchbox",
+  "category": "containers",
+  "style": "cute pastel",
+  "description": "A rounded rectangular lunchbox with a hinged lid, a carrying handle, two side clasps, and a pastel color scheme.",
+  "tags": [
+    "lunchbox",
+    "pastel",
+    "container",
+    "cute"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.2,
+    0.12,
+    0.1
+  ],
+  "materials": [
+    {
+      "name": "pastel_plastic",
+      "color": "#ffb6c1",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth pastel plastic texture with subtle speckle, top-down"
+    },
+    {
+      "name": "metal_clasp",
+      "color": "#c0c0c0",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable brushed steel texture, top-down"
+    }
+  ],
+  "image_prompt": "Cute pastel lunchbox, rounded rectangular body, hinged lid, top handle, side clasps, soft lighting, isolated",
+  "trellis_prompt": "low-poly cute pastel lunchbox rounded box hinged lid handle clasps",
+  "build_notes": "Make a rounded box (20x12x10cm) using a box with beveled edges approximated by a box plus four corner cylinders. Create a matching lid box (20x12x2cm) placed on top. Add a half-torus (radius 6cm, tube 1cm) as carrying handle attached to lid center. Add two small boxes (2x1x1cm) on front sides as clasps. Include a thin box (18x10x0.2cm) inside as divider.",
+  "created": "2026-12-18T18:19:45Z",
+  "attempts": 0
+}

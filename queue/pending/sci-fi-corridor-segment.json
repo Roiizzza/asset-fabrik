@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-corridor-segment",
+  "name": "Sci-Fi Corridor Segment",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Ein modulares Korridor-Element mit Boden-, Decken- und Wandpaneellen, integrierten Kabelrinnen und Leuchtstreifen. Entwickelt für nahtlose Verbindung zu weiteren Segmenten.",
+  "tags": [
+    "corridor",
+    "modular",
+    "hard-surface",
+    "sci-fi",
+    "level-design"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    3.0,
+    3.0,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#2a2e35",
+      "roughness": 0.4,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable brushed dark sci-fi metal panel texture with subtle hexagonal bolt pattern, top-down view"
+    },
+    {
+      "name": "accent_trim",
+      "color": "#00ffcc",
+      "roughness": 0.05,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable glowing cyan emissive strip texture for sci-fi edge lighting, top-down view"
+    },
+    {
+      "name": "rubber_seal",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Isometric view of a sci-fi hard surface corridor segment module, clean metal panels, cyan glow strips, technical details, neutral grey background, unreal engine 5 render, sharp focus",
+  "trellis_prompt": "modular sci-fi corridor segment metal panels cyan lights hard surface",
+  "build_notes": "Create floor and ceiling from scaled boxes (3x3x0.2m). Add four wall panels as boxes (3x0.2x2.8m) positioned inside floor/ceiling edges. Build two vertical support beams as boxes (0.2x0.2x2.8m) at corners. Add a door frame using four thin boxes (0.1 thick) outlining a 1.5x2.2m opening on one wall. Model cable trays as long thin boxes (0.15x0.1x2.8m) running along ceiling corners. Add light strip housings as thin boxes (0.05x0.02x2.8m) along floor-wall junctions. Detail panels with inset boxes for bolt heads and panel lines.",
+  "created": "2026-12-18T18:21:33Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

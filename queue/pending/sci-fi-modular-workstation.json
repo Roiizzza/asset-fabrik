@@ -1,0 +1,40 @@
+{
+  "id": "sci-fi-modular-workstation",
+  "name": "Sci-Fi Modular Workstation",
+  "category": "furniture",
+  "style": "sci-fi",
+  "description": "A sleek modular workstation with a rectangular tabletop, four tapered legs, two support beams, a cable tray, and a monitor stand, all built from boxes and cylinders.",
+  "tags": [
+    "workstation",
+    "sci-fi",
+    "modular",
+    "furniture"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    0.6,
+    0.75
+  ],
+  "materials": [
+    {
+      "name": "metal_frame",
+      "color": "#3a3f4b",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed metal texture with subtle panel lines, top-down"
+    },
+    {
+      "name": "glass_top",
+      "color": "#a0c8e8",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clear glass texture with faint reflections, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi modular workstation, clean lines, metal frame, glass tabletop, cable tray, monitor stand, isolated on neutral background",
+  "trellis_prompt": "low-poly sci-fi workstation metal frame glass top cable tray monitor stand",
+  "build_notes": "Make a 1.2x0.6x0.04m box for glass tabletop. Add four tapered cylinders (radius 0.04m base, 0.02m top, height 0.71m) at corners for legs. Connect legs with two horizontal boxes (1.1x0.05x0.05m) as support beams. Add a thin box (1.1x0.1x0.02m) under tabletop for cable tray. Place a small box (0.3x0.2x0.4m) on tabletop for monitor stand.",
+  "created": "2026-12-18T18:19:45Z",
+  "attempts": 0
+}

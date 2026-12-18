@@ -1,0 +1,47 @@
+{
+  "id": "sci-fi-maglock-breacher",
+  "name": "Sci-Fi Maglock Breacher",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Ein handgeführtes Brechwerkzeug für Magnetschlösser mit kompaktem Gehäuse, Emitter-Düse, Akkupack und Diagnosebildschirm. Kühlrippen und ergonomischer Griff runden das Design ab.",
+  "tags": [
+    "tool",
+    "breacher",
+    "maglock",
+    "handheld",
+    "security"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.2,
+    0.15,
+    0.35
+  ],
+  "materials": [
+    {
+      "name": "gunmetal_body",
+      "color": "#3a3f47",
+      "roughness": 0.3,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable dark gunmetal brushed steel texture with fine anisotropic highlights, top-down view"
+    },
+    {
+      "name": "accent_cyan",
+      "color": "#00e5ff",
+      "roughness": 0.1,
+      "metallic": 1
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#101010",
+      "roughness": 0.85,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface maglock breacher tool, angular gunmetal body, cylindrical emitter nozzle, battery pack, trigger guard, cyan accent lights, rubber grip, diagnostic screen, neutral background, product photography style",
+  "trellis_prompt": "handheld sci-fi maglock breacher gunmetal cyan emitter screen hard surface",
+  "build_notes": "Construct main body from a box (0.18x0.12x0.2m) with beveled edges. Attach emitter nozzle as a cylinder (0.04m diameter, 0.1m length) at front. Add battery pack as a box (0.1x0.08x0.15m) on rear bottom. Model trigger guard as a thin torus (0.08m major, 0.008m minor) rotated vertically under body front. Create handle as a cylinder (0.03m diameter, 0.12m length) angled back from trigger guard. Add screen housing as a flat box (0.08x0.015x0.06m) on top rear. Build cooling vents as an array of thin boxes (0.005x0.02x0.08m) on body sides. Add mounting rail as a long box (0.15x0.02x0.01m) on top front.",
+  "created": "2026-12-18T18:21:33Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
