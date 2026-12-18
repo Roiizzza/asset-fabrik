@@ -11,7 +11,6 @@
     "wood",
     "iron"
   ],
-  "poly_budget": 5500,
   "size_m": [
     1.0,
     0.4,
@@ -33,10 +32,33 @@
       "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark grey with subtle rust spots and hammer marks, stylized"
     }
   ],
-  "image_prompt": "isometric view of a medieval fantasy hand-painted wooden bookshelf with iron brackets, warm earth tones, stylized game asset, neutral grey background",
-  "trellis_prompt": "hand-painted medieval wooden bookshelf with iron brackets",
-  "build_notes": "The main carcass uses two tall box primitives for side panels and a top/bottom box. Four shelf boxes sit recessed between the sides. Four leg boxes extend downwards. Decorative corbels are wedge primitives under each shelf front. Iron corner brackets are thin L-shaped boxes. Rivets are small cylinders on brackets. The back panel is a thin box.",
-  "created": "2026-12-18T18:27:23Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T18:41:50Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11383,
+  "dims": [
+    1.339,
+    0.682,
+    2.0
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1121720,
+    "model.fbx": 1931884
+  }
 }

@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18T18:46:26Z",
-  "count": 319,
+  "generated": "2026-12-18T18:46:38Z",
+  "count": 322,
   "categories": {
+    "containers": 29,
     "decoration": 29,
-    "containers": 28,
+    "weapons": 28,
     "props": 28,
+    "furniture": 27,
     "vehicles": 27,
     "sci-fi": 27,
-    "weapons": 27,
     "tools": 27,
     "architecture": 27,
-    "furniture": 26,
     "characters-accessories": 25,
     "nature": 25,
     "food": 23
@@ -20,6 +20,44 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "ironbound-coffer",
+      "name": "Ironbound Coffer",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine schwere Truhe aus gehobeltem Holz, komplett umspannt mit geschmiedeten Eisenbändern. Ein massives Vorhängeschloss und zwei Traggriffe an den Seiten sichern den Inhalt.",
+      "tags": [
+        "container",
+        "chest",
+        "storage",
+        "iron",
+        "wood",
+        "lock"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.369,
+        0.258,
+        0.4
+      ],
+      "created": "2026-12-18T18:45:28Z",
+      "method": "trellis",
+      "materials": [
+        "aged_wood",
+        "black_iron"
+      ],
+      "files": {
+        "glb": "assets/ironbound-coffer/model.glb",
+        "preview": "assets/ironbound-coffer/preview.webp",
+        "fbx": "assets/ironbound-coffer/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125360,
+        "model.fbx": 1788732
+      },
+      "review": null
+    },
     {
       "id": "cute-pastel-lunchbox",
       "name": "Cute Pastel Lunchbox",
@@ -53,6 +91,81 @@
       "bytes": {
         "model.glb": 1111968,
         "model.fbx": 1816636
+      },
+      "review": null
+    },
+    {
+      "id": "runic-longsword",
+      "name": "Runic Longsword",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein langes, zweischneidiges Schwert mit breiter Klinge, durchbrochener Parierstange und gewickeltem Ledergriff. Runenverzierungen auf der Klinge leuchten schwach magisch.",
+      "tags": [
+        "weapon",
+        "sword",
+        "magic",
+        "runes",
+        "steel"
+      ],
+      "tris": 1972,
+      "dims": [
+        0.238,
+        0.063,
+        1.15
+      ],
+      "created": "2026-12-18T18:42:58Z",
+      "method": "trellis",
+      "materials": [
+        "steel_blade",
+        "leather_grip",
+        "runic_gold"
+      ],
+      "files": {
+        "glb": "assets/runic-longsword/model.glb",
+        "preview": "assets/runic-longsword/preview.webp",
+        "fbx": "assets/runic-longsword/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 292804,
+        "model.fbx": 914076
+      },
+      "review": null
+    },
+    {
+      "id": "medieval-bookshelf",
+      "name": "Medieval Bookshelf",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein massives, hohes Bücherregal aus dunklem Eichenholz mit geschmiedeten Eisenbeschlägen an den Ecken und halbrunden Zierleisten. Die Fächer sind tief genug für Folianten und Schriftrollen.",
+      "tags": [
+        "furniture",
+        "storage",
+        "library",
+        "wood",
+        "iron"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.339,
+        0.682,
+        2.0
+      ],
+      "created": "2026-12-18T18:41:50Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-bookshelf/model.glb",
+        "preview": "assets/medieval-bookshelf/preview.webp",
+        "fbx": "assets/medieval-bookshelf/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121720,
+        "model.fbx": 1931884
       },
       "review": null
     },

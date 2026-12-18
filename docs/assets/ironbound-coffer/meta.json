@@ -12,7 +12,6 @@
     "wood",
     "lock"
   ],
-  "poly_budget": 5800,
   "size_m": [
     0.8,
     0.45,
@@ -34,10 +33,33 @@
       "texture_prompt": "seamless tileable hand-painted blackened iron texture, hammered surface, subtle rust at edges, stylized medieval"
     }
   ],
-  "image_prompt": "fantasy ironbound wooden coffer chest, hand-painted style, heavy iron bands, padlock, side handles, worn medieval look, isolated on neutral background",
-  "trellis_prompt": "stylized ironbound wooden coffer with metal bands",
-  "build_notes": "The base is a large box. The lid is a slightly larger box with a curved top (arched box primitive). Four vertical corner brackets are L-shaped boxes. Two horizontal strap boxes run around the body. One strap box runs over the lid center. Three hinge barrels (cylinders) with strap boxes attach lid to base. A lock plate box and lock body box sit on front. Two side handles use torus primitives with mount boxes. Numerous rivet cylinders dot the bands.",
-  "created": "2026-12-18T18:27:23Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T18:45:28Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 9011,
+  "dims": [
+    0.369,
+    0.258,
+    0.4
+  ],
+  "poly_budget": 5800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1125360,
+    "model.fbx": 1788732
+  }
 }

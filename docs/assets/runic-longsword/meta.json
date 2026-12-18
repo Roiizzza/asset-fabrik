@@ -11,7 +11,6 @@
     "runes",
     "steel"
   ],
-  "poly_budget": 4000,
   "size_m": [
     0.22,
     0.05,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable hand-painted gold inlay texture, glowing runic symbols, warm gold, stylized fantasy"
     }
   ],
-  "image_prompt": "concept art of a fantasy runic longsword, hand-painted style, glowing runes on blade, leather wrapped grip, steel crossguard, isolated on neutral background",
-  "trellis_prompt": "stylized fantasy runic longsword with leather grip",
-  "build_notes": "The blade is a long tapered box with a central fuller box on each side. The crossguard is a flattened box with flared cone ends. The grip is a cylinder. The pommel is a sphere flattened on top. A thin cylinder serves as rain guard. Rune inlays are thin flat boxes on the blade faces. The chappe is a small box at grip base.",
-  "created": "2026-12-18T18:27:23Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T18:42:58Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 1972,
+  "verts": 1389,
+  "dims": [
+    0.238,
+    0.063,
+    1.15
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 292804,
+    "model.fbx": 914076
+  }
 }

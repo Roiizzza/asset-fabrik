@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T18:46:26Z",
-  "pending": 15,
+  "updated": "2026-12-18T18:46:38Z",
+  "pending": 12,
   "failed": 156,
-  "today": 62,
+  "today": 65,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 62,
-    "trixie": 62,
-    "vera": 90,
-    "ida": 15
+    "flo": 65,
+    "trixie": 65,
+    "vera": 93,
+    "ida": 12
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 83,
-      "pending": 3
+      "assets": 86,
+      "pending": 0
     },
     {
       "slot": "B",
@@ -30,14 +30,35 @@
       "pending": 7
     }
   ],
-  "total": 319,
+  "total": 322,
   "recent": [
+    {
+      "id": "ironbound-coffer",
+      "name": "Ironbound Coffer",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:45:28Z"
+    },
     {
       "id": "cute-pastel-lunchbox",
       "name": "Cute Pastel Lunchbox",
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:45:25Z"
+    },
+    {
+      "id": "runic-longsword",
+      "name": "Runic Longsword",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:42:58Z"
+    },
+    {
+      "id": "medieval-bookshelf",
+      "name": "Medieval Bookshelf",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T18:41:50Z"
     },
     {
       "id": "scrap-pauldron",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:27:31Z"
-    },
-    {
-      "id": "magnetic-lodestone",
-      "name": "Magnetic Lodestone",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:19:58Z"
-    },
-    {
-      "id": "hull-inspection-drone",
-      "name": "Hull Inspection Drone",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:18:52Z"
-    },
-    {
-      "id": "maglev-cargo-pallet",
-      "name": "Maglev Cargo Pallet",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:18:04Z"
     }
   ]
 }

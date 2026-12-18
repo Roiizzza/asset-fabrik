@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T18:46:26Z",
-  "count": 319,
+  "generated": "2026-12-18T18:46:38Z",
+  "count": 322,
   "usable": 27,
-  "triangles": 2804868,
+  "triangles": 2826840,
   "by_pack": {
     "Allrounder": {
       "count": 184,
@@ -22,15 +22,15 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 83,
+      "count": 86,
       "categories": {
+        "furniture": 14,
         "decoration": 13,
-        "furniture": 13,
-        "containers": 11,
+        "containers": 12,
         "props": 11,
         "tools": 11,
+        "weapons": 11,
         "architecture": 10,
-        "weapons": 10,
         "nature": 3,
         "vehicles": 1
       }
@@ -6778,6 +6778,41 @@
       }
     },
     {
+      "id": "ironbound-coffer",
+      "name": "Ironbound Coffer",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "containers",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        0.369,
+        0.258,
+        0.4
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:45:28Z",
+      "method": "trellis",
+      "tags": [
+        "container",
+        "chest",
+        "storage",
+        "iron",
+        "wood",
+        "lock"
+      ],
+      "files": {
+        "glb": "assets/ironbound-coffer/model.glb",
+        "preview": "assets/ironbound-coffer/preview.webp",
+        "fbx": "assets/ironbound-coffer/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125360,
+        "model.fbx": 1788732
+      }
+    },
+    {
       "id": "ironbound-keg",
       "name": "Ironbound Keg",
       "theme": "medieval",
@@ -7749,6 +7784,40 @@
       "bytes": {
         "model.glb": 1087468,
         "model.fbx": 1616892
+      }
+    },
+    {
+      "id": "medieval-bookshelf",
+      "name": "Medieval Bookshelf",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "furniture",
+      "style": "medieval fantasy hand-painted",
+      "tris": 10000,
+      "dims": [
+        1.339,
+        0.682,
+        2.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:41:50Z",
+      "method": "trellis",
+      "tags": [
+        "furniture",
+        "storage",
+        "library",
+        "wood",
+        "iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-bookshelf/model.glb",
+        "preview": "assets/medieval-bookshelf/preview.webp",
+        "fbx": "assets/medieval-bookshelf/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1121720,
+        "model.fbx": 1931884
       }
     },
     {
@@ -9207,6 +9276,40 @@
       "bytes": {
         "model.glb": 302564,
         "model.fbx": 1031996
+      }
+    },
+    {
+      "id": "runic-longsword",
+      "name": "Runic Longsword",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "weapons",
+      "style": "medieval fantasy hand-painted",
+      "tris": 1972,
+      "dims": [
+        0.238,
+        0.063,
+        1.15
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T18:42:58Z",
+      "method": "trellis",
+      "tags": [
+        "weapon",
+        "sword",
+        "magic",
+        "runes",
+        "steel"
+      ],
+      "files": {
+        "glb": "assets/runic-longsword/model.glb",
+        "preview": "assets/runic-longsword/preview.webp",
+        "fbx": "assets/runic-longsword/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 292804,
+        "model.fbx": 914076
       }
     },
     {
