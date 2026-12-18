@@ -1,0 +1,49 @@
+{
+  "id": "low-poly-stylized-fabricator-unit",
+  "name": "Low-Poly Stylized Fabricator Unit",
+  "category": "sci-fi",
+  "style": "low-poly stylized",
+  "description": "Ein kompakter 3D-Drucker / Fabricator mit quaderförmigem Korpus, Druckbett, Portalrahmen, Druckkopf, Filamentrolle und Bedienpanel.",
+  "tags": [
+    "sci-fi",
+    "fabricator",
+    "3d-printer",
+    "tech",
+    "hard-surface",
+    "low-poly"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.5,
+    0.5,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "frame_metal",
+      "color": "#3a3f47",
+      "roughness": 0.5,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable anodized dark aluminum texture, subtle hex panel lines, matte metallic, top-down"
+    },
+    {
+      "name": "accent_lights",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing sci-fi panel texture, cyan emission lines, grid pattern, top-down"
+    },
+    {
+      "name": "spool_plastic",
+      "color": "#ffffff",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable white plastic filament spool texture, circular ridges, center hole, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a low-poly stylized sci-fi fabricator unit, boxy chassis, rectangular print bed, gantry frame with linear rails, boxy print head, side filament spool, control panel with glowing screen, clean hard-surface geometry, isolated on neutral background",
+  "trellis_prompt": "low-poly sci-fi fabricator 3d printer boxy gantry print head filament spool",
+  "build_notes": "Chassis is a hollow box (6 faces). Print bed is a thick box sliding on Z-axis rails (4 thin boxes). Gantry frame uses 4 vertical boxes and 2 horizontal boxes for X/Y axes. Print head is a box with a cone nozzle. Filament spool is a short cylinder with flange boxes. Bowden tube is a bent cylinder. Control panel is a flat box on front. Cooling fans are 2 small cylinders on print head. Status lights are small flat cylinders.",
+  "created": "2026-12-18T21:52:47Z",
+  "attempts": 0
+}

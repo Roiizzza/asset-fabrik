@@ -1,0 +1,42 @@
+{
+  "id": "post-apocalyptic-barrel-stove",
+  "name": "Post-Apocalyptic Barrel Stove",
+  "category": "props",
+  "style": "post-apocalyptic",
+  "description": "Ein improvisierter Ofen aus einem alten Ölfass mit aufgeschnittener Tür, Schornsteinrohr, vier Beinen, Lüftungsklappe und Grillrost.",
+  "tags": [
+    "prop",
+    "stove",
+    "barrel",
+    "post-apocalyptic",
+    "scrap",
+    "survival"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.6,
+    0.6,
+    1.2
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5c3d2e",
+      "roughness": 0.9,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable heavy rusted corrugated metal texture, flaking paint, orange brown iron oxide, pitted surface, top-down"
+    },
+    {
+      "name": "fire_brick",
+      "color": "#e07b39",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable firebrick refractory texture, soot stains, cracked ceramic, dark red brown, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a post-apocalyptic barrel stove, 55 gallon oil drum, cutout door with hinge and latch, stovepipe chimney, four scrap metal legs, damper handle, wire grill grate inside, rusty weathered look, isolated on neutral background",
+  "trellis_prompt": "post-apocalyptic rusty barrel stove oil drum chimney legs door grate",
+  "build_notes": "Main drum is a vertical cylinder. Door is a box cut from the cylinder side, attached with two small cylinder hinges. Latch is a box and lever cylinder. Four legs are tapered boxes welded to bottom rim. Chimney is a cylinder on top lid. Damper is a flat box inside chimney with external handle cylinder. Internal grate is a grid of 5x5 thin boxes. Ash tray is a shallow box at bottom. Rivets are small cylinders along seams.",
+  "created": "2026-12-18T21:52:47Z",
+  "attempts": 0
+}

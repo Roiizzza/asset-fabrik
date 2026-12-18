@@ -1,0 +1,49 @@
+{
+  "id": "cute-pastel-box-camera",
+  "name": "Cute Pastel Box Camera",
+  "category": "characters-accessories",
+  "style": "cute pastel",
+  "description": "Eine kleine, würfelförmige Retro-Kamera in Pastellfarben mit Zylinder-Objektiv, Prismensucher, Auslöserknopf und Trageriemen-Ösen.",
+  "tags": [
+    "accessory",
+    "camera",
+    "cute",
+    "pastel",
+    "retro",
+    "prop"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.12,
+    0.08,
+    0.09
+  ],
+  "materials": [
+    {
+      "name": "body_plastic",
+      "color": "#ffb3d9",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth matte plastic texture, subtle injection molding marks, pastel pink, top-down"
+    },
+    {
+      "name": "lens_glass",
+      "color": "#a5d8ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable camera lens glass coating, subtle purple flare, clean transparent, top-down"
+    },
+    {
+      "name": "metal_accents",
+      "color": "#e8e8e8",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed aluminum texture, fine linear scratches, shiny, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a cute pastel box camera, cube body, cylindrical lens barrel, prism viewfinder, round shutter button, winding knob, metal strap loops, soft pastel pink and blue colors, isolated on neutral background, soft studio lighting",
+  "trellis_prompt": "cute pastel box camera cube body cylindrical lens prism viewfinder",
+  "build_notes": "Main body is a single cube. Lens barrel is a cylinder extruded from front face. Lens glass is a flat cylinder at barrel end. Viewfinder is a triangular prism on top rear. Shutter button is a small cylinder on top front. Winding knob is a cylinder on top right. Two strap loops are thin tori on left/right sides. Flash unit is a small cube on top left. All edges are beveled slightly for the chunky cute look.",
+  "created": "2026-12-18T21:52:47Z",
+  "attempts": 0
+}

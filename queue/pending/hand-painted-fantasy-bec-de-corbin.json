@@ -1,0 +1,50 @@
+{
+  "id": "hand-painted-fantasy-bec-de-corbin",
+  "name": "Hand-Painted Fantasy Bec de Corbin",
+  "category": "weapons",
+  "style": "hand-painted fantasy",
+  "description": "Eine mittelalterliche Hellebarde/Hammerwaffe (Bec de Corbin) mit langem Schaft, Hammerkopf, Axtblatt, Oberer Spitze und verstärkten Languetten.",
+  "tags": [
+    "weapon",
+    "polearm",
+    "hammer",
+    "axe",
+    "fantasy",
+    "medieval",
+    "hand-painted"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.25,
+    0.25,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "wood_shaft",
+      "color": "#4a3728",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted dark wood grain texture, worn grip area, subtle knots, vertical orientation, top-down"
+    },
+    {
+      "name": "steel_head",
+      "color": "#c0c0c0",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable polished steel weapon texture, etched runes, battle scratches, sharp edges, top-down"
+    },
+    {
+      "name": "leather_wrap",
+      "color": "#2b1b15",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable worn leather grip texture, stitched seams, dark brown, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy bec de corbin polearm, long wooden shaft, steel head with hammer face, axe blade, top spike, langets riveted down shaft, leather grip wrap, stylized proportions, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy bec de corbin polearm hammer axe spike steel head wood s",
+  "build_notes": "Shaft is a long cylinder. Grip wrap is a slightly fatter cylinder segment near bottom. Pommel is a sphere at bottom. Head assembly: Hammer face is a box. Axe blade is a thin wedge (triangular prism) perpendicular to hammer. Top spike is a tall cone. Two langets are flat boxes running down shaft sides from head. Rivets are 6 small cylinders through langets and shaft. Total distinct primitives: 14.",
+  "created": "2026-12-18T21:52:47Z",
+  "attempts": 0
+}

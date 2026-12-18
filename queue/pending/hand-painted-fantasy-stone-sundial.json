@@ -1,0 +1,42 @@
+{
+  "id": "hand-painted-fantasy-stone-sundial",
+  "name": "Hand-Painted Fantasy Stone Sundial",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein antiker Steinsonnenuhr mit quadratischem Sockel, gedrehtem Säulenfuß, runder Ziffernplatte und dreieckigem Schattenwerfer, bemalt mit Runenverzierungen.",
+  "tags": [
+    "nature",
+    "stone",
+    "sundial",
+    "fantasy",
+    "hand-painted",
+    "prop"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.6,
+    0.6,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "stone_base",
+      "color": "#7d7a74",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted weathered stone texture, moss in cracks, subtle green tint, stylized brush strokes, top-down"
+    },
+    {
+      "name": "bronze_gnomon",
+      "color": "#b87333",
+      "roughness": 0.4,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable aged bronze metal texture, patina green highlights, worn edges, top-down"
+    }
+  ],
+  "image_prompt": "concept art of a hand-painted fantasy stone sundial, square base, twisted column pedestal, circular dial plate with roman numerals, triangular gnomon, mossy weathered stone, ornate but geometric, isolated on neutral background",
+  "trellis_prompt": "hand-painted fantasy stone sundial square base twisted column triangular gnom",
+  "build_notes": "The base is a large cube. Four smaller cubes form a stepped plinth. The pedestal is a cylinder tapered via scaling. A torus sits at the column top and bottom as decorative rings. The dial plate is a flat cylinder. The gnomon is a triangular prism (wedge) oriented north-south. Hour markers are thin flat boxes radiating on the dial. Four corner bolts are small cylinders. Total part count exceeds 10 distinct primitives.",
+  "created": "2026-12-18T21:52:47Z",
+  "attempts": 0
+}

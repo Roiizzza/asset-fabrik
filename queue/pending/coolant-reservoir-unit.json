@@ -1,0 +1,47 @@
+{
+  "id": "coolant-reservoir-unit",
+  "name": "Coolant Reservoir Unit",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein vertikaler Zylindertank mit Kühlmittelfüllstand, Doppelpumpengehäuse, Druckventilen und Montageflanschen für Wandmontage.",
+  "tags": [
+    "coolant",
+    "reservoir",
+    "tank",
+    "plumbing",
+    "industrial"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.8,
+    0.8,
+    2.0
+  ],
+  "materials": [
+    {
+      "name": "tank_metal",
+      "color": "#4a505c",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed aluminium sheet metal with subtle horizontal weld seams, top-down"
+    },
+    {
+      "name": "pipe_accent",
+      "color": "#00aaff",
+      "roughness": 0.2,
+      "metallic": 1
+    },
+    {
+      "name": "gauge_glass",
+      "color": "#ffffff",
+      "roughness": 0,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Sci-fi hard surface vertical coolant reservoir, cylindrical tank with sight glass strip, dual pump housings at base, flanged pipe connections top and bottom, pressure relief valve, mounting brackets, cable conduits, clean technical aesthetic, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "sci-fi vertical coolant tank with pumps, pipes and sight glass",
+  "build_notes": "A large vertical cylinder forms the main tank body. A flat box segment cut into the side acts as a transparent sight glass with internal prism baffles. Two horizontal cylinder pump housings attach at the bottom via flange boxes. Inlet and outlet pipes are bent cylinders with torus flanges top and bottom. A conical pressure relief valve caps the top. Four rectangular box brackets weld to the tank mid-height for wall mounting. Cable conduit tubes run vertically along one side. A small box control panel sits near the base.",
+  "created": "2026-12-18T21:53:47Z",
+  "attempts": 0,
+  "theme": "scifi"
+}
