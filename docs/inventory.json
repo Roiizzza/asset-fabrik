@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T14:05:27Z",
-  "count": 257,
+  "generated": "2026-12-18T14:15:56Z",
+  "count": 258,
   "usable": 27,
-  "triangles": 2246697,
+  "triangles": 2256696,
   "by_pack": {
     "Allrounder": {
-      "count": 152,
+      "count": 153,
       "categories": {
         "characters-accessories": 20,
         "food": 19,
@@ -17,7 +17,7 @@
         "props": 11,
         "decoration": 10,
         "tools": 10,
-        "architecture": 7,
+        "architecture": 8,
         "sci-fi": 6
       }
     },
@@ -118,6 +118,41 @@
       "bytes": {
         "model.glb": 1129436,
         "model.fbx": 1884604
+      }
+    },
+    {
+      "id": "cute-pastel-doghouse",
+      "name": "Cute Pastel Doghouse",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "architecture",
+      "style": "cute pastel",
+      "tris": 9999,
+      "dims": [
+        0.819,
+        0.854,
+        0.7
+      ],
+      "score": 5,
+      "usable": false,
+      "created": "2026-12-18T14:15:22Z",
+      "method": "trellis",
+      "tags": [
+        "doghouse",
+        "pet",
+        "building",
+        "cute",
+        "outdoor"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-doghouse/model.glb",
+        "preview": "assets/cute-pastel-doghouse/preview.webp",
+        "fbx": "assets/cute-pastel-doghouse/model.fbx",
+        "concept": "assets/cute-pastel-doghouse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1109404,
+        "model.fbx": 1655388
       }
     },
     {

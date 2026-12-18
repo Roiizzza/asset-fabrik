@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-18T14:05:27Z",
-  "count": 257,
+  "generated": "2026-12-18T14:15:56Z",
+  "count": 258,
   "categories": {
     "decoration": 24,
     "tools": 23,
     "furniture": 23,
     "containers": 23,
+    "architecture": 22,
     "props": 22,
     "vehicles": 22,
     "weapons": 21,
-    "architecture": 21,
     "nature": 20,
     "characters-accessories": 20,
     "food": 19,
@@ -20,6 +20,63 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cute-pastel-doghouse",
+      "name": "Cute Pastel Doghouse",
+      "category": "architecture",
+      "style": "cute pastel",
+      "theme": null,
+      "description": "Ein kleines, niedliches Hundehäuschen mit Satteldach, rundem Eingang, Schornstein, Veranda und einem Knochen-Schild.",
+      "tags": [
+        "doghouse",
+        "pet",
+        "building",
+        "cute",
+        "outdoor"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.819,
+        0.854,
+        0.7
+      ],
+      "created": "2026-12-18T14:15:22Z",
+      "method": "trellis",
+      "materials": [
+        "walls",
+        "roof",
+        "accent"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-doghouse/model.glb",
+        "preview": "assets/cute-pastel-doghouse/preview.webp",
+        "fbx": "assets/cute-pastel-doghouse/model.fbx",
+        "concept": "assets/cute-pastel-doghouse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1109404,
+        "model.fbx": 1655388
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grobes Pastell-Hundehäuschen ohne Kamin, Knochen-Schild und mit falscher Türgestaltung.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
     {
       "id": "automated-medkit-dispenser",
       "name": "Automated Medkit Dispenser",

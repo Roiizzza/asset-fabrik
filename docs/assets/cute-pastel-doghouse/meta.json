@@ -1,0 +1,196 @@
+{
+  "id": "cute-pastel-doghouse",
+  "name": "Cute Pastel Doghouse",
+  "category": "architecture",
+  "style": "cute pastel",
+  "description": "Ein kleines, niedliches Hundehäuschen mit Satteldach, rundem Eingang, Schornstein, Veranda und einem Knochen-Schild.",
+  "tags": [
+    "doghouse",
+    "pet",
+    "building",
+    "cute",
+    "outdoor"
+  ],
+  "size_m": [
+    0.8,
+    0.9,
+    0.7
+  ],
+  "materials": [
+    {
+      "name": "walls",
+      "color": "#F9DCC4",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood siding texture, horizontal planks, pastel peach, hand-painted feel"
+    },
+    {
+      "name": "roof",
+      "color": "#C7B3E0",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clay roof tile texture, curved shapes, pastel lavender"
+    },
+    {
+      "name": "accent",
+      "color": "#FDE08A",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth painted wood texture, pastel yellow"
+    }
+  ],
+  "created": "2026-12-18T14:15:22Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 11884,
+  "dims": [
+    0.819,
+    0.854,
+    0.7
+  ],
+  "poly_budget": 4000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": "black-forest-labs/flux.2-klein-4b",
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": {
+    "score": 5,
+    "looks_like": "Ein grobes Pastell-Hundehäuschen ohne Kamin, Knochen-Schild und mit falscher Türgestaltung.",
+    "passes": 2,
+    "chosen_pass": 2,
+    "source": "trellis",
+    "candidates": 5,
+    "scores": [
+      5,
+      5
+    ],
+    "criteria": {
+      "silhouette": 5,
+      "teile": 4,
+      "proportionen": 6,
+      "details": 3
+    },
+    "draft": true
+  },
+  "review_history": [
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein pfirsichfarbenes Häuschen mit lila Satteldach und Kamin, das den groben Umriss trifft, aber den grünen Sockel, gelbe Eckleisten, Türknopf, Fenster und alle Oberflächendetails vermissen lässt.",
+      "geometry_problems": [
+        "Sockel fehlt: Füge einen flachen hellgrünen Quader unter die Wände hinzu, ca. 0.05 m hoch, über die gesamte Grundfläche.",
+        "Eckleisten fehlen: Füge schmale gelbe Quader an den vorderen rechten Kanten der Wände hinzu.",
+        "Türknopf fehlt: Füge eine kleine weiße Kugel am Türrahmen hinzu.",
+        "Fenster fehlt: Füge ein kleines dunkelbraunes Quadrat in den Türbogen ein."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 6,
+        "teile": 4,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein braunes Blockhaus mit blauem Dach, das weder die pastellen Farben noch die spezifischen Teile wie Schornstein, runden Eingang oder Knochenschild der Referenz aufweist.",
+      "geometry_problems": [
+        "Schornstein fehlt komplett; füge einen Quader mit lila Deckel oben rechts auf dem Dach hinzu.",
+        "Eingang ist nicht rund; forme den Türrahmen als Bogenausschnitt in gelb vorne links an der Wand um.",
+        "Knochen-Schild fehlt; füge ein hellgraues Knochen-Schild mit Schriftzug 'Love' rechts an der Wand hinzu.",
+        "Sockel fehlt oder ist falsch gefärbt; setze einen flachen hellgrünen Quader unter das Haus als Basis."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 3,
+        "proportionen": 5,
+        "details": 3
+      }
+    },
+    {
+      "pass": 1,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 4,
+      "looks_like": "Ein graues, untexturiertes Low-Poly-Haus mit Satteldach und rundem Eingang, das weder die pastellen Farben noch die spezifischen Details der Referenz aufweist.",
+      "geometry_problems": [
+        "Füge einen flachen hellgrünen Sockel-Quader unter den Wandkörper hinzu, Höhe ca. 0.05 m, leicht überstehend an allen Seiten.",
+        "Ersetze den runden Eingang durch einen gelben Türrahmen-Quader mit Bogenausschnitt vorne links an der Wand, Breite ca. 0.25 m.",
+        "Füge ein hellgraues Knochen-Schild mit Schriftzug 'Love' rechts an die Wand hinzu, ca. 0.2 m breit.",
+        "Ändere den Schornstein zu einem pfirsichfarbenen Quader mit lila Deckel oben rechts auf dem Dach, Höhe ca. 0.15 m."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 3,
+      "criteria": {
+        "silhouette": 4,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 2
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 5,
+      "looks_like": "Ein grobes Pastell-Hundehäuschen ohne Kamin, Knochen-Schild und mit falscher Türgestaltung.",
+      "geometry_problems": [
+        "Kamin fehlt komplett auf dem Dach; füge einen Quader oben rechts hinzu (pfirsich mit lila Deckel, ca. 0.1x0.1x0.15 m).",
+        "Knochen-Schild fehlt an der rechten Wand; füge eine Knochenform hellgrau mit Schriftzug hinzu.",
+        "Türrahmen ist nicht gelb und hat keinen Bogenausschnitt; forme den Türrahmen als gelben Quader mit Bogen vorne links um.",
+        "Türknopf fehlt; füge eine kleine weiße Kugel am Türrahmen hinzu."
+      ],
+      "texture_fixes": 3,
+      "color_fixes": 0,
+      "criteria": {
+        "silhouette": 5,
+        "teile": 4,
+        "proportionen": 6,
+        "details": 3
+      }
+    },
+    {
+      "pass": 2,
+      "method": "trellis",
+      "source": "trellis",
+      "score": 2,
+      "looks_like": "Ein Fachwerkhaus mit lila Dach und grauem Sockel statt eines niedlichen Pastel-Hundehäuschens mit rundem Eingang, Schornstein und Knochen-Schild.",
+      "geometry_problems": [
+        "Tür vorne links ist rechteckig statt rund; gelben Türrahmen mit Bogenausschnitt (ca. 0.3 m breit, 0.4 m hoch) modellieren und einsetzen.",
+        "Schornstein fehlt oben rechts auf dem Dach; Quader pfirsich mit lila Deckel (ca. 0.15 m x 0.15 m x 0.2 m) dort hinzufügen.",
+        "Knochen-Schild fehlt rechts an der Wand; hellgraues Knochen-Schild mit Schriftzug 'Love' (ca. 0.2 m hoch) anbringen.",
+        "Eckleisten fehlen vorne rechts; schmale gelbe Quader (ca. 0.05 m breit) an den vorderen Ecken als Eckleisten anbringen."
+      ],
+      "texture_fixes": 2,
+      "color_fixes": 2,
+      "criteria": {
+        "silhouette": 2,
+        "teile": 2,
+        "proportionen": 3,
+        "details": 1
+      }
+    }
+  ],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx",
+    "concept": "concept.webp"
+  },
+  "bytes": {
+    "model.glb": 1109404,
+    "model.fbx": 1655388
+  }
+}

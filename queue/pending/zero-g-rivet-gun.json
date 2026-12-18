@@ -45,6 +45,5 @@
   "build_notes": "The main receiver is a large box with beveled edges. A forward cylinder forms the barrel assembly. A detachable box magazine inserts into the bottom well. The pistol grip is an angled box with rounded cylinder edges. A trigger guard is a thin torus. The gas reservoir is a cylinder at the rear with a conical valve. Exhaust ports are arrays of small cylinders on the barrel shroud. A carrying handle box sits atop the receiver.",
   "created": "2026-12-17T08:44:14Z",
   "attempts": 0,
-  "theme": "scifi",
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 11 Versuchen kein Ergebnis: 200, aber kein Modell erkannt: ['artifacts']"
+  "theme": "scifi"
 }

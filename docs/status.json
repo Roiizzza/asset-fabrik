@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T14:05:27Z",
-  "pending": 42,
+  "updated": "2026-12-18T14:15:56Z",
+  "pending": 41,
   "failed": 151,
-  "today": 0,
+  "today": 1,
   "cap": 192,
   "trellis": {
-    "state": "stoerung",
-    "affected": 7
+    "state": "ok",
+    "affected": 0
   },
   "ai_today": {
-    "flo": 0,
-    "trixie": 0,
-    "vera": 0,
-    "ida": 42
+    "flo": 1,
+    "trixie": 1,
+    "vera": 5,
+    "ida": 41
   },
   "themes": [
     {
@@ -30,8 +30,15 @@
       "pending": 10
     }
   ],
-  "total": 257,
+  "total": 258,
   "recent": [
+    {
+      "id": "cute-pastel-doghouse",
+      "name": "Cute Pastel Doghouse",
+      "score": 5,
+      "method": "trellis",
+      "created": "2026-12-18T14:15:22Z"
+    },
     {
       "id": "automated-medkit-dispenser",
       "name": "Automated Medkit Dispenser",
@@ -80,13 +87,6 @@
       "score": 5,
       "method": "trellis",
       "created": "2026-12-17T14:14:46Z"
-    },
-    {
-      "id": "brass-armillary-sphere",
-      "name": "Brass Armillary Sphere",
-      "score": 6,
-      "method": "trellis",
-      "created": "2026-12-17T14:14:01Z"
     }
   ]
 }
