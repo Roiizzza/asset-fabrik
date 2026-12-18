@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-18T19:21:18Z",
-  "count": 339,
+  "generated": "2026-12-18T19:36:31Z",
+  "count": 342,
   "categories": {
     "containers": 31,
+    "sci-fi": 30,
     "decoration": 30,
     "furniture": 29,
     "props": 29,
-    "sci-fi": 29,
     "tools": 29,
     "architecture": 29,
     "vehicles": 28,
     "weapons": 28,
-    "nature": 26,
-    "characters-accessories": 26,
+    "characters-accessories": 27,
+    "nature": 27,
     "food": 25
   },
   "license": {
@@ -20,6 +20,118 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "cartoon-chunky-telecom-array",
+      "name": "Cartoon Chunky Telecom Array",
+      "category": "sci-fi",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Eine kompakte, stilisierte Satellitenkommunikationsanlage mit großer Schüssel, verstellbarem Montagearm, Basisstation und Solarflügeln.",
+      "tags": [
+        "sci-fi",
+        "prop",
+        "communication",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        4.877,
+        4.87,
+        3.0
+      ],
+      "created": "2026-12-18T19:35:17Z",
+      "method": "trellis",
+      "materials": [
+        "white_metal",
+        "dark_frame",
+        "solar_glass"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-telecom-array/model.glb",
+        "preview": "assets/cartoon-chunky-telecom-array/preview.webp",
+        "fbx": "assets/cartoon-chunky-telecom-array/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1158680,
+        "model.fbx": 2174588
+      },
+      "review": null
+    },
+    {
+      "id": "medieval-drinking-horn",
+      "name": "Medieval Drinking Horn",
+      "category": "characters-accessories",
+      "style": "medieval",
+      "theme": null,
+      "description": "Ein großer Trinkhorn aus Rinderhorn mit Metallbeschlägen, Randverstärkung und einem einfachen Holzständer.",
+      "tags": [
+        "drinking",
+        "horn",
+        "viking",
+        "feast",
+        "prop"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.282,
+        0.282,
+        0.25
+      ],
+      "created": "2026-12-18T19:32:07Z",
+      "method": "trellis",
+      "materials": [
+        "horn",
+        "metal_fittings",
+        "wood_stand"
+      ],
+      "files": {
+        "glb": "assets/medieval-drinking-horn/model.glb",
+        "preview": "assets/medieval-drinking-horn/preview.webp",
+        "fbx": "assets/medieval-drinking-horn/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1129860,
+        "model.fbx": 1919292
+      },
+      "review": null
+    },
+    {
+      "id": "post-apocalyptic-scrap-tumbleweed",
+      "name": "Post-Apocalyptic Scrap Tumbleweed",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "theme": null,
+      "description": "Ein kugelförmiges Gestrüpp aus verrosteten Metallstäben, Stacheldraht-Resten, Blechschrott und Schrauben, das als Wüsten-Tumbleweed dient.",
+      "tags": [
+        "nature",
+        "debris",
+        "hazard",
+        "wasteland"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.206,
+        1.716,
+        0.9
+      ],
+      "created": "2026-12-18T19:27:53Z",
+      "method": "trellis",
+      "materials": [
+        "rusty_iron",
+        "scrap_steel",
+        "wire_metal"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-tumbleweed/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-tumbleweed/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-tumbleweed/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1142640,
+        "model.fbx": 2065372
+      },
+      "review": null
+    },
     {
       "id": "low-poly-stylized-corn-cob",
       "name": "Low-Poly Stylized Corn Cob",

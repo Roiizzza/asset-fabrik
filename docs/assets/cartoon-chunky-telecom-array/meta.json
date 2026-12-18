@@ -10,7 +10,6 @@
     "communication",
     "hard-surface"
   ],
-  "poly_budget": 7000,
   "size_m": [
     2.2,
     2.2,
@@ -39,9 +38,33 @@
       "texture_prompt": "seamless tileable solar panel texture, dark blue cells, silver grid lines, top-down view"
     }
   ],
-  "image_prompt": "Concept art of a cartoon chunky telecom array, large white parabolic dish on a chunky azimuth-elevation mount, boxy base station with blinking lights, two folded solar panel wings, thick hydraulic struts, stylized proportions, bright daylight, neutral grey background, side view",
-  "trellis_prompt": "cartoon chunky satellite dish array white metal base solar panels",
-  "build_notes": "Base is a wide box with four short cylinder feet. Pedestal is a vertical cylinder. Azimuth motor is a box on top. Elevation arm is a thick box hinged to motor. Dish is a deep cone (frustum) with the tip cut off, scaled wide. Feed horn is a small cone on a cylinder arm facing dish. Two solar wings are large flat boxes with beveled edges, hinged to base sides. Hydraulic struts are cylinders connecting base to wings. Antenna cluster on base are thin cylinders with sphere tops. Cable runs are torus segments.",
-  "created": "2026-12-18T19:10:23Z",
-  "attempts": 0
+  "created": "2026-12-18T19:35:17Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12522,
+  "dims": [
+    4.877,
+    4.87,
+    3.0
+  ],
+  "poly_budget": 7000,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1158680,
+    "model.fbx": 2174588
+  }
 }

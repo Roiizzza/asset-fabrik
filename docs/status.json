@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T19:21:18Z",
-  "pending": 21,
+  "updated": "2026-12-18T19:36:31Z",
+  "pending": 18,
   "failed": 156,
-  "today": 82,
+  "today": 85,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 82,
-    "trixie": 82,
-    "vera": 110,
-    "ida": 21
+    "flo": 85,
+    "trixie": 85,
+    "vera": 113,
+    "ida": 18
   },
   "themes": [
     {
@@ -30,8 +30,29 @@
       "pending": 4
     }
   ],
-  "total": 339,
+  "total": 342,
   "recent": [
+    {
+      "id": "cartoon-chunky-telecom-array",
+      "name": "Cartoon Chunky Telecom Array",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:35:17Z"
+    },
+    {
+      "id": "medieval-drinking-horn",
+      "name": "Medieval Drinking Horn",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:32:07Z"
+    },
+    {
+      "id": "post-apocalyptic-scrap-tumbleweed",
+      "name": "Post-Apocalyptic Scrap Tumbleweed",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:27:53Z"
+    },
     {
       "id": "low-poly-stylized-corn-cob",
       "name": "Low-Poly Stylized Corn Cob",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:12:17Z"
-    },
-    {
-      "id": "mining-pickaxe",
-      "name": "Mining Pickaxe",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:08:23Z"
-    },
-    {
-      "id": "cartoon-chunky-cereal-box",
-      "name": "Cartoon Chunky Cereal Box",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:07:32Z"
-    },
-    {
-      "id": "training-pell",
-      "name": "Training Pell",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:07:17Z"
     }
   ]
 }

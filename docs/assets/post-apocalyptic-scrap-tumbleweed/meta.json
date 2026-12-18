@@ -10,7 +10,6 @@
     "hazard",
     "wasteland"
   ],
-  "poly_budget": 5500,
   "size_m": [
     0.9,
     0.9,
@@ -38,9 +37,33 @@
       "metallic": 1
     }
   ],
-  "image_prompt": "Concept art of a post-apocalyptic scrap tumbleweed, spherical cluster of rusty rebar rods, barbed wire loops, sheet metal shards and bolts, jagged silhouette, muted rust and steel colors, neutral grey background, orthographic view",
-  "trellis_prompt": "post-apocalyptic spherical scrap tumbleweed, rusty rebar and barbed wire",
-  "build_notes": "A central sphere acts as the hub. Eight to twelve long boxes radiate outward as main branches, rotated randomly. Each branch splits into two smaller boxes at the end. Barbed wire is represented by tori scaled thin and bent via rotation arrays around branches. Sheet metal scraps are flat boxes with random rotations attached to branches. Bolts are short cylinders with hexagonal heads (prisms) scattered on joints. Overall scale fits a 1m bounding sphere.",
-  "created": "2026-12-18T19:10:22Z",
-  "attempts": 0
+  "created": "2026-12-18T19:27:53Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 11643,
+  "dims": [
+    1.206,
+    1.716,
+    0.9
+  ],
+  "poly_budget": 5500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1142640,
+    "model.fbx": 2065372
+  }
 }
