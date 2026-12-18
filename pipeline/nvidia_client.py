@@ -298,7 +298,13 @@ def _trellis_parse(r) -> tuple[bytes | None, str]:
         return (r.content, "ok (roh)") if r.content[:4] == b"glTF" else (None, f"keine JSON-Antwort: {r.text[:120]}")
     b64 = _find_b64(data)
     if not b64:
-        return None, f"200, aber kein Modell erkannt: {list(data.keys()) if isinstance(data, dict) else type(data)}"
+        def _short(o, d=0):
+            if isinstance(o, dict):
+                return {k: _short(v, d + 1) for k, v in o.items()}
+            if isinstance(o, list):
+                return [_short(v, d + 1) for v in o[:3]]
+            return (o[:60] + f"...({len(o)})") if isinstance(o, str) and len(o) > 60 else o
+        return None, f"200, aber kein Modell erkannt: {json.dumps(_short(data), default=str)[:400]}"
     try:
         glb = base64.b64decode(b64.split(",")[-1])
     except ValueError:
