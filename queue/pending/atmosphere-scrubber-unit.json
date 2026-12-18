@@ -46,5 +46,6 @@
   "build_notes": "The main chassis is a tall box with beveled edges. The front face is an array of thin boxes forming a hexagonal grille. The back face mirrors this for exhaust. Three cylinders stacked vertically on one side are the filter canisters, each with a smaller cylinder cap. A flat box on the front lower section is the control panel with tiny box buttons. Two cylinders on top rear are pipe connectors. Four short boxes at the bottom corners are adjustable feet. A long thin box running vertically on the face is the status light strip. A bent box on top serves as a carry handle.",
   "created": "2026-12-18T19:44:01Z",
   "attempts": 0,
-  "theme": "scifi"
+  "theme": "scifi",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

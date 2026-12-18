@@ -45,5 +45,6 @@
   "build_notes": "The main body is a chamfered box. A cylindrical grip protrudes from the bottom rear. A flat box on top forms the touch screen. Small boxes arrayed on the side act as buttons. A thin cylinder extends from the front as the probe. A cone tip sits on the probe. A rectangular slot on the side holds the magnetic bit. Thin emissive boxes run along the edges as light strips.",
   "created": "2026-12-18T19:44:01Z",
   "attempts": 0,
-  "theme": "scifi"
+  "theme": "scifi",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

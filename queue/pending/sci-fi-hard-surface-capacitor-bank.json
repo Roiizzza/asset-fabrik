@@ -46,5 +46,6 @@
   "build_notes": "Frame base and top are thick boxes. Four corner posts are cylinders connecting base and top. Six capacitor cells are large cylinders standing vertically between posts. Coolant pipe loop uses torus segments and cylinders connecting cells to pump unit. Pump unit is a box with a cylindrical motor on the side. Control panel is a box attached to the frame side with button cubes. Status display is a thin box on the panel. Ventilation grille is an array of thin boxes on the frame back. Cable terminals are cylinders at the base corners. All connections are flanged boxes.",
   "created": "2026-12-18T19:50:02Z",
   "attempts": 0,
-  "theme": "scifi"
+  "theme": "scifi",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

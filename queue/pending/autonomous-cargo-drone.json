@@ -46,5 +46,6 @@
   "build_notes": "The central fuselage is a flat box with chamfered edges. Four long boxes extend outwards as rotor arms. Cylinders at arm ends house the motors. Four thin rotated boxes per motor form the propeller blades. A large box under the fuselage acts as the battery pack. A smaller box on the nose holds the sensor suite. Two bent boxes serve as landing skids. A boxy clamp mechanism with hinged fingers hangs below. Small spheres and cylinders mark navigation lights.",
   "created": "2026-12-18T19:44:01Z",
   "attempts": 0,
-  "theme": "scifi"
+  "theme": "scifi",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
