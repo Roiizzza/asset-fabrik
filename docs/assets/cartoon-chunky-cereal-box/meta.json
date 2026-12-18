@@ -10,7 +10,6 @@
     "box",
     "breakfast"
   ],
-  "poly_budget": 4200,
   "size_m": [
     0.3,
     0.2,
@@ -32,9 +31,33 @@
       "texture_prompt": "seamless tileable cartoon cereal box art, bright colors, mascot illustration"
     }
   ],
-  "image_prompt": "Cartoon chunky cereal box, isolated on neutral gray background, bright saturated colors, thick outlines, stylized 3D render",
-  "trellis_prompt": "low-poly cartoon chunky cereal box with colorful print",
-  "build_notes": "Main box: scaled cube for body. Lid: thinner cube placed on top, slightly larger to overhang. Front panel: flattened cube for printed art. Side panels: two thin cubes for nutrition facts. Inner tray: shallow box inside. Mascot emblem: small cylinder on front. Flaps: four thin boxes folded at top edges. Rounded edges achieved by beveling cube corners.",
-  "created": "2026-12-18T18:51:00Z",
-  "attempts": 0
+  "created": "2026-12-18T19:07:32Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 9999,
+  "verts": 8115,
+  "dims": [
+    0.4,
+    0.305,
+    0.4
+  ],
+  "poly_budget": 4200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1125384,
+    "model.fbx": 1832284
+  }
 }

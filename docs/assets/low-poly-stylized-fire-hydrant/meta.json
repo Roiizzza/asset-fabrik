@@ -11,7 +11,6 @@
     "urban",
     "lowpoly"
   ],
-  "poly_budget": 4100,
   "size_m": [
     0.3,
     0.3,
@@ -33,9 +32,33 @@
       "texture_prompt": "seamless tileable polished brass texture, slight patina"
     }
   ],
-  "image_prompt": "Low-poly stylized fire hydrant, isolated on neutral background, red cast iron body, brass valve caps, simple geometric shapes, flat shading",
-  "trellis_prompt": "low-poly stylized red fire hydrant with brass valves",
-  "build_notes": "Body: vertical cylinder (height 0.9m, radius 0.12m). Base flange: thin wide cylinder at bottom. Valve head: cube scaled to 0.25m per side on top. Four outlet ports: four small cylinders protruding from valve head sides. Operating nut: hexagonal prism (approximated by cylinder with 6 sides) on top of valve head. Bonnet: short cylinder covering valve stem. Bolt details: tiny cylinders around base flange.",
-  "created": "2026-12-18T18:51:00Z",
-  "attempts": 0
+  "created": "2026-12-18T19:14:11Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 7609,
+  "verts": 6439,
+  "dims": [
+    0.614,
+    0.614,
+    1.0
+  ],
+  "poly_budget": 4100,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 864160,
+    "model.fbx": 1733132
+  }
 }

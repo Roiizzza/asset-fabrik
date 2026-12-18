@@ -10,7 +10,6 @@
     "tractor",
     "farm"
   ],
-  "poly_budget": 6200,
   "size_m": [
     2.5,
     1.2,
@@ -39,9 +38,33 @@
       "texture_prompt": "seamless tileable brushed steel texture, light scratches"
     }
   ],
-  "image_prompt": "Cartoon chunky tractor, isolated on neutral background, exaggerated proportions, bright orange body, huge rear tires, simple cabin, flat shading",
-  "trellis_prompt": "cartoon chunky tractor with huge rear wheels",
-  "build_notes": "Chassis: long rectangular box. Engine hood: shorter box at front. Cabin: tall box on rear of chassis. Rear wheels: two large cylinders (diameter ~1.2m). Front wheels: two smaller cylinders. Axles: thin cylinders connecting wheels. Exhaust pipe: vertical cylinder on hood. Fender: curved boxes over rear wheels (approximated by rotated boxes). Hitch: small box at rear.",
-  "created": "2026-12-18T18:51:00Z",
-  "attempts": 0
+  "created": "2026-12-18T19:13:10Z",
+  "theme": null,
+  "method": "trellis",
+  "tris": 10000,
+  "verts": 12397,
+  "dims": [
+    1.362,
+    1.938,
+    1.5
+  ],
+  "poly_budget": 6200,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1149856,
+    "model.fbx": 2098636
+  }
 }

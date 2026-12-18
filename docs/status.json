@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T19:13:21Z",
-  "pending": 15,
+  "updated": "2026-12-18T19:15:21Z",
+  "pending": 12,
   "failed": 156,
-  "today": 79,
+  "today": 82,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 79,
-    "trixie": 79,
-    "vera": 107,
-    "ida": 15
+    "flo": 82,
+    "trixie": 82,
+    "vera": 110,
+    "ida": 12
   },
   "themes": [
     {
@@ -30,8 +30,22 @@
       "pending": 4
     }
   ],
-  "total": 336,
+  "total": 339,
   "recent": [
+    {
+      "id": "low-poly-stylized-fire-hydrant",
+      "name": "Low-Poly Stylized Fire Hydrant",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:14:11Z"
+    },
+    {
+      "id": "cartoon-chunky-tractor",
+      "name": "Cartoon Chunky Tractor",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:13:10Z"
+    },
     {
       "id": "shield-generator-unit",
       "name": "Shield Generator Unit",
@@ -45,6 +59,13 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:08:23Z"
+    },
+    {
+      "id": "cartoon-chunky-cereal-box",
+      "name": "Cartoon Chunky Cereal Box",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:07:32Z"
     },
     {
       "id": "training-pell",
@@ -66,27 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T19:03:25Z"
-    },
-    {
-      "id": "low-poly-stylized-corn-cob",
-      "name": "Low-Poly Stylized Corn Cob",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:01:52Z"
-    },
-    {
-      "id": "sci-fi-maglock-breacher",
-      "name": "Sci-Fi Maglock Breacher",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T19:00:10Z"
-    },
-    {
-      "id": "corridor-junction-segment",
-      "name": "Corridor Junction Segment",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:57:39Z"
     }
   ]
 }

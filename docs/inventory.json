@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-18T19:13:21Z",
-  "count": 336,
+  "generated": "2026-12-18T19:15:21Z",
+  "count": 339,
   "usable": 27,
-  "triangles": 2961670,
+  "triangles": 2989278,
   "by_pack": {
     "Allrounder": {
-      "count": 189,
+      "count": 192,
       "categories": {
         "characters-accessories": 26,
-        "food": 24,
+        "food": 25,
         "nature": 23,
-        "vehicles": 19,
+        "vehicles": 20,
         "weapons": 16,
         "furniture": 15,
-        "props": 13,
+        "props": 14,
         "containers": 12,
         "decoration": 11,
         "architecture": 10,
@@ -2102,6 +2102,39 @@
       "bytes": {
         "model.glb": 1143600,
         "model.fbx": 1945148
+      }
+    },
+    {
+      "id": "cartoon-chunky-cereal-box",
+      "name": "Cartoon Chunky Cereal Box",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "food",
+      "style": "cartoon chunky",
+      "tris": 9999,
+      "dims": [
+        0.4,
+        0.305,
+        0.4
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:07:32Z",
+      "method": "trellis",
+      "tags": [
+        "cartoon",
+        "food",
+        "box",
+        "breakfast"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-cereal-box/model.glb",
+        "preview": "assets/cartoon-chunky-cereal-box/preview.webp",
+        "fbx": "assets/cartoon-chunky-cereal-box/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125384,
+        "model.fbx": 1832284
       }
     },
     {
@@ -4472,6 +4505,40 @@
       }
     },
     {
+      "id": "low-poly-stylized-fire-hydrant",
+      "name": "Low-Poly Stylized Fire Hydrant",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "props",
+      "style": "low-poly stylized",
+      "tris": 7609,
+      "dims": [
+        0.614,
+        0.614,
+        1.0
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:14:11Z",
+      "method": "trellis",
+      "tags": [
+        "prop",
+        "fire",
+        "hydrant",
+        "urban",
+        "lowpoly"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-fire-hydrant/model.glb",
+        "preview": "assets/low-poly-stylized-fire-hydrant/preview.webp",
+        "fbx": "assets/low-poly-stylized-fire-hydrant/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 864160,
+        "model.fbx": 1733132
+      }
+    },
+    {
       "id": "medieval-pillory",
       "name": "Medieval Pillory",
       "theme": null,
@@ -5530,6 +5597,39 @@
       "bytes": {
         "model.glb": 1128264,
         "model.fbx": 1958604
+      }
+    },
+    {
+      "id": "cartoon-chunky-tractor",
+      "name": "Cartoon Chunky Tractor",
+      "theme": null,
+      "paket": "Allrounder",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "tris": 10000,
+      "dims": [
+        1.362,
+        1.938,
+        1.5
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:13:10Z",
+      "method": "trellis",
+      "tags": [
+        "cartoon",
+        "vehicle",
+        "tractor",
+        "farm"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-tractor/model.glb",
+        "preview": "assets/cartoon-chunky-tractor/preview.webp",
+        "fbx": "assets/cartoon-chunky-tractor/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1149856,
+        "model.fbx": 2098636
       }
     },
     {

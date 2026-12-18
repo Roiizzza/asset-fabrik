@@ -1,25 +1,99 @@
 {
-  "generated": "2026-12-18T19:13:21Z",
-  "count": 336,
+  "generated": "2026-12-18T19:15:21Z",
+  "count": 339,
   "categories": {
     "containers": 31,
     "decoration": 30,
+    "props": 29,
     "sci-fi": 29,
     "tools": 29,
     "furniture": 29,
     "architecture": 29,
+    "vehicles": 28,
     "weapons": 28,
-    "props": 28,
-    "vehicles": 27,
     "nature": 26,
     "characters-accessories": 26,
-    "food": 24
+    "food": 25
   },
   "license": {
     "assets": "CC0-1.0",
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "low-poly-stylized-fire-hydrant",
+      "name": "Low-Poly Stylized Fire Hydrant",
+      "category": "props",
+      "style": "low-poly stylized",
+      "theme": null,
+      "description": "Ein klassischer Standhydrant mit zylindrischem Körper, vierseitigem Ventilkopf und zwei seitlichen Anschlüssen. Die Geometrie ist auf einfache Primitiven reduziert und eignet sich für modulare Stadtumgebungen.",
+      "tags": [
+        "prop",
+        "fire",
+        "hydrant",
+        "urban",
+        "lowpoly"
+      ],
+      "tris": 7609,
+      "dims": [
+        0.614,
+        0.614,
+        1.0
+      ],
+      "created": "2026-12-18T19:14:11Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "brass_valve"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-fire-hydrant/model.glb",
+        "preview": "assets/low-poly-stylized-fire-hydrant/preview.webp",
+        "fbx": "assets/low-poly-stylized-fire-hydrant/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 864160,
+        "model.fbx": 1733132
+      },
+      "review": null
+    },
+    {
+      "id": "cartoon-chunky-tractor",
+      "name": "Cartoon Chunky Tractor",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Ein massiver, bunter Traktor mit übergroßen Hinterrädern, kurzer Motorhaube und einem einfachen Kabinenaufbau. Alle Teile sind grob blockig und farblich abgesetzt.",
+      "tags": [
+        "cartoon",
+        "vehicle",
+        "tractor",
+        "farm"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.362,
+        1.938,
+        1.5
+      ],
+      "created": "2026-12-18T19:13:10Z",
+      "method": "trellis",
+      "materials": [
+        "body_paint",
+        "tire_rubber",
+        "metal_accent"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-tractor/model.glb",
+        "preview": "assets/cartoon-chunky-tractor/preview.webp",
+        "fbx": "assets/cartoon-chunky-tractor/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1149856,
+        "model.fbx": 2098636
+      },
+      "review": null
+    },
     {
       "id": "shield-generator-unit",
       "name": "Shield Generator Unit",
@@ -93,6 +167,42 @@
       "bytes": {
         "model.glb": 650308,
         "model.fbx": 1720700
+      },
+      "review": null
+    },
+    {
+      "id": "cartoon-chunky-cereal-box",
+      "name": "Cartoon Chunky Cereal Box",
+      "category": "food",
+      "style": "cartoon chunky",
+      "theme": null,
+      "description": "Eine überdimensionale, bunte Cerealien-Schachtel mit klappbarem Deckel und aufgedrucktem Maskottchen. Der Karton besteht aus dicken, abgerundeten Kanten und einem herausnehmbaren Innenteil.",
+      "tags": [
+        "cartoon",
+        "food",
+        "box",
+        "breakfast"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.4,
+        0.305,
+        0.4
+      ],
+      "created": "2026-12-18T19:07:32Z",
+      "method": "trellis",
+      "materials": [
+        "cardboard",
+        "glossy_print"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-cereal-box/model.glb",
+        "preview": "assets/cartoon-chunky-cereal-box/preview.webp",
+        "fbx": "assets/cartoon-chunky-cereal-box/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1125384,
+        "model.fbx": 1832284
       },
       "review": null
     },
