@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-18T19:04:52Z",
-  "count": 327,
+  "generated": "2026-12-18T19:09:33Z",
+  "count": 329,
   "categories": {
+    "decoration": 30,
     "furniture": 29,
     "containers": 29,
-    "decoration": 29,
+    "tools": 28,
     "weapons": 28,
     "props": 28,
     "vehicles": 27,
     "sci-fi": 27,
-    "tools": 27,
     "architecture": 27,
     "nature": 26,
     "characters-accessories": 26,
@@ -20,6 +20,82 @@
     "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
   },
   "assets": [
+    {
+      "id": "mining-pickaxe",
+      "name": "Mining Pickaxe",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Eine schwere Bergbau-Spitzhacke mit langem Stiel, doppeltem Metallkopf (Spitze und Meißel) und Lederschnüren zur Sicherung. Robust und funktional.",
+      "tags": [
+        "mining",
+        "excavation",
+        "pickaxe",
+        "iron",
+        "haft"
+      ],
+      "tris": 5230,
+      "dims": [
+        0.891,
+        0.112,
+        0.95
+      ],
+      "created": "2026-12-18T19:08:23Z",
+      "method": "trellis",
+      "materials": [
+        "wood_haft",
+        "steel_forged",
+        "leather_strap"
+      ],
+      "files": {
+        "glb": "assets/mining-pickaxe/model.glb",
+        "preview": "assets/mining-pickaxe/preview.webp",
+        "fbx": "assets/mining-pickaxe/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 650308,
+        "model.fbx": 1720700
+      },
+      "review": null
+    },
+    {
+      "id": "training-pell",
+      "name": "Training Pell",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "theme": "medieval",
+      "description": "Ein hölzerner Schlagpfosten auf stabilem Standfuß, umwickelt mit Seil und Lederflicken, umgeben von Eisenbändern. Dient dem Schwerttraining.",
+      "tags": [
+        "training",
+        "combat",
+        "practice",
+        "wood",
+        "rope"
+      ],
+      "tris": 9605,
+      "dims": [
+        2.168,
+        0.377,
+        1.8
+      ],
+      "created": "2026-12-18T19:07:17Z",
+      "method": "trellis",
+      "materials": [
+        "wood_post",
+        "rope_hemp",
+        "iron_band"
+      ],
+      "files": {
+        "glb": "assets/training-pell/model.glb",
+        "preview": "assets/training-pell/preview.webp",
+        "fbx": "assets/training-pell/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1105184,
+        "model.fbx": 1934668
+      },
+      "review": null
+    },
     {
       "id": "low-poly-stylized-bookshelf",
       "name": "Low-Poly Stylized Bookshelf",

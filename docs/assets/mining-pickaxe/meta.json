@@ -11,7 +11,6 @@
     "iron",
     "haft"
   ],
-  "poly_budget": 3800,
   "size_m": [
     0.35,
     0.12,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable thick leather strap texture, tooling marks, rivet holes, hand-painted style, top-down"
     }
   ],
-  "image_prompt": "Concept art of a heavy medieval mining pickaxe, hand-painted style, isolated on neutral background. Long wooden haft, double-sided forged steel head with sharp pick and flat chisel, leather binding straps near head. Utilitarian, worn, warm earth tones.",
-  "trellis_prompt": "hand-painted medieval mining pickaxe wood haft steel head leather",
-  "build_notes": "The haft is a long cylinder with a slight oval taper (scaled box/cylinder). The head is a central box (eye) with a long cone (pick) on one end and a flattened wedge box (chisel) on the other. Two leather straps are thin boxes wrapping the haft top and head eye. Iron rivets are small cylinders through the straps. The pick tip and chisel edge are separate cone/box primitives for hard edges. A metal ferrule (cylinder) caps the haft bottom.",
-  "created": "2026-12-18T18:52:28Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T19:08:23Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 5230,
+  "verts": 4500,
+  "dims": [
+    0.891,
+    0.112,
+    0.95
+  ],
+  "poly_budget": 3800,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 650308,
+    "model.fbx": 1720700
+  }
 }

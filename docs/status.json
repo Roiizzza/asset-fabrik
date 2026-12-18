@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T19:04:52Z",
-  "pending": 16,
+  "updated": "2026-12-18T19:09:33Z",
+  "pending": 14,
   "failed": 156,
-  "today": 70,
+  "today": 72,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 70,
-    "trixie": 70,
-    "vera": 98,
-    "ida": 16
+    "flo": 72,
+    "trixie": 72,
+    "vera": 100,
+    "ida": 14
   },
   "themes": [
     {
       "slot": "A",
       "slug": "medieval",
       "name": "Mittelalter-Fantasy",
-      "assets": 86,
-      "pending": 2
+      "assets": 88,
+      "pending": 0
     },
     {
       "slot": "B",
@@ -30,8 +30,22 @@
       "pending": 11
     }
   ],
-  "total": 327,
+  "total": 329,
   "recent": [
+    {
+      "id": "mining-pickaxe",
+      "name": "Mining Pickaxe",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:08:23Z"
+    },
+    {
+      "id": "training-pell",
+      "name": "Training Pell",
+      "score": null,
+      "method": "trellis",
+      "created": "2026-12-18T19:07:17Z"
+    },
     {
       "id": "low-poly-stylized-bookshelf",
       "name": "Low-Poly Stylized Bookshelf",
@@ -73,20 +87,6 @@
       "score": null,
       "method": "trellis",
       "created": "2026-12-18T18:45:28Z"
-    },
-    {
-      "id": "cute-pastel-lunchbox",
-      "name": "Cute Pastel Lunchbox",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:45:25Z"
-    },
-    {
-      "id": "runic-longsword",
-      "name": "Runic Longsword",
-      "score": null,
-      "method": "trellis",
-      "created": "2026-12-18T18:42:58Z"
     }
   ]
 }

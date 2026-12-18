@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T19:04:52Z",
-  "count": 327,
+  "generated": "2026-12-18T19:09:33Z",
+  "count": 329,
   "usable": 27,
-  "triangles": 2876837,
+  "triangles": 2891672,
   "by_pack": {
     "Allrounder": {
       "count": 189,
@@ -22,13 +22,13 @@
       }
     },
     "Mittelalter-Fantasy": {
-      "count": 86,
+      "count": 88,
       "categories": {
+        "decoration": 14,
         "furniture": 14,
-        "decoration": 13,
         "containers": 12,
+        "tools": 12,
         "props": 11,
-        "tools": 11,
         "weapons": 11,
         "architecture": 10,
         "nature": 3,
@@ -7746,6 +7746,40 @@
       }
     },
     {
+      "id": "training-pell",
+      "name": "Training Pell",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "decoration",
+      "style": "medieval fantasy hand-painted",
+      "tris": 9605,
+      "dims": [
+        2.168,
+        0.377,
+        1.8
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:07:17Z",
+      "method": "trellis",
+      "tags": [
+        "training",
+        "combat",
+        "practice",
+        "wood",
+        "rope"
+      ],
+      "files": {
+        "glb": "assets/training-pell/model.glb",
+        "preview": "assets/training-pell/preview.webp",
+        "fbx": "assets/training-pell/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1105184,
+        "model.fbx": 1934668
+      }
+    },
+    {
       "id": "cartographer-s-desk",
       "name": "Cartographer's Desk",
       "theme": "medieval",
@@ -9092,6 +9126,40 @@
       "bytes": {
         "model.glb": 574496,
         "model.fbx": 1528268
+      }
+    },
+    {
+      "id": "mining-pickaxe",
+      "name": "Mining Pickaxe",
+      "theme": "medieval",
+      "paket": "Mittelalter-Fantasy",
+      "category": "tools",
+      "style": "medieval fantasy hand-painted",
+      "tris": 5230,
+      "dims": [
+        0.891,
+        0.112,
+        0.95
+      ],
+      "score": null,
+      "usable": false,
+      "created": "2026-12-18T19:08:23Z",
+      "method": "trellis",
+      "tags": [
+        "mining",
+        "excavation",
+        "pickaxe",
+        "iron",
+        "haft"
+      ],
+      "files": {
+        "glb": "assets/mining-pickaxe/model.glb",
+        "preview": "assets/mining-pickaxe/preview.webp",
+        "fbx": "assets/mining-pickaxe/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 650308,
+        "model.fbx": 1720700
       }
     },
     {

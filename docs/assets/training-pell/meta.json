@@ -11,7 +11,6 @@
     "wood",
     "rope"
   ],
-  "poly_budget": 4500,
   "size_m": [
     0.5,
     0.5,
@@ -40,10 +39,33 @@
       "texture_prompt": "seamless tileable wrought iron band texture, rivet heads, rust pitting, hand-painted style, top-down"
     }
   ],
-  "image_prompt": "Concept art of a medieval training pell weapon practice post, hand-painted style, isolated on neutral background. Thick wooden post on square base frame, wrapped with hemp rope and leather scraps, reinforced with iron bands. Sturdy, weathered, functional appearance.",
-  "trellis_prompt": "hand-painted medieval training pell wood post rope wrap iron bands",
-  "build_notes": "The base is a square frame of four boxes (legs) connected by four boxes (stretchers). A central thick cylinder (post) rises from the base center. Three iron bands (tori) are clamped at bottom, middle, top of post. Rope wrapping is a series of thin torus coils around the post middle section. Leather patches are flattened boxes tucked under rope. The post top is a chamfered cylinder cap. The base legs have iron shoes (boxes).",
-  "created": "2026-12-18T18:52:28Z",
-  "attempts": 0,
-  "theme": "medieval"
+  "created": "2026-12-18T19:07:17Z",
+  "theme": "medieval",
+  "method": "trellis",
+  "tris": 9605,
+  "verts": 7932,
+  "dims": [
+    2.168,
+    0.377,
+    1.8
+  ],
+  "poly_budget": 4500,
+  "models": {
+    "llm": null,
+    "vision_modeller": false,
+    "image": null,
+    "text_to_3d": "microsoft/trellis",
+    "reviewer": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "review": null,
+  "review_history": [],
+  "files": {
+    "glb": "model.glb",
+    "preview": "preview.webp",
+    "fbx": "model.fbx"
+  },
+  "bytes": {
+    "model.glb": 1105184,
+    "model.fbx": 1934668
+  }
 }
