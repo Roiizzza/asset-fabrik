@@ -37,5 +37,6 @@
   "build_notes": "The main body is a long rectangular box with a rectangular hole cut through the center for the throat. A wedge-shaped frog box sits inside the throat bed. The iron blade is a thin wide box protruding through the throat. The cap iron is a slightly curved thin box resting on the blade. The lever cap is a curved box locking via a central screw cylinder. The tote (rear handle) is a shaped box with rounded top. The front knob is a flattened sphere on a short cylinder. A brass depth adjustment wheel (cylinder) and lateral lever (small box) sit at the rear.",
   "created": "2026-12-18T19:42:44Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

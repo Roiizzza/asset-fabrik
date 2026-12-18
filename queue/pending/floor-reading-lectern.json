@@ -38,5 +38,6 @@
   "build_notes": "The base is a hexagonal prism (box approximation) for stability. Three splayed legs (tapered cylinders) attach to the base corners. A central turned column (stack of cylinders/cones) rises to the book rest. The book rest is an angled box frame with a flat rectangular box top. A thin lip box runs along the bottom edge. Two candle arms (horizontal cylinders) extend from the column sides ending in socket cylinders. A decorative finial (cone on sphere) caps the column. A height adjustment pin (cylinder) fits through holes in the column.",
   "created": "2026-12-18T19:42:44Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

@@ -39,5 +39,6 @@
   "build_notes": "The bucket wall consists of 8 vertical stave boxes arranged in a circle, tapered slightly towards the bottom. A bottom head (cylinder box) fits into a groove in the staves. Three iron hoops (tori) cinch the staves at top, middle, and bottom. The bail handle is a thick torus segment. Two handle lugs (small boxes) are mortised into opposite staves to anchor the bail. The top rim is a slightly wider torus. Rivets (small cylinders) secure the hoops overlap.",
   "created": "2026-12-18T19:42:44Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

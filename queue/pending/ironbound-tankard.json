@@ -39,5 +39,6 @@
   "build_notes": "The body is a cylinder segmented vertically into 12 thin box staves. Three thin torus hoops encircle top, middle, bottom. The handle is a bent tube (torus segment) flattened on top for thumb rest, attached to upper and lower hoop. Base is a thin cylinder plate recessed into staves. Rim is a thin torus.",
   "created": "2026-12-18T19:16:45Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

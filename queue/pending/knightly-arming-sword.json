@@ -46,5 +46,6 @@
   "build_notes": "The blade is a long tapered box with a central fuller represented by two inset thinner boxes on each face. The crossguard is a horizontal cylinder or box with flared ends (cones). The grip core is a cylinder. The leather wrap is a texture on the grip cylinder. The pommel is a flat disk (short cylinder) or a spherical pommel (sphere) with a central rivet cylinder (pommel nut). A rain guard (chappe) is a thin flat box at the blade base. The tang extends through grip into pommel nut.",
   "created": "2026-12-18T19:42:44Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }

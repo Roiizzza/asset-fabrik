@@ -47,5 +47,6 @@
   "build_notes": "Two large box posts sit on two flat stone box bases. A lower horizontal box beam connects posts at ankle height with semi-circular cutouts (boolean cylinders). An upper beam mirrors it, attached via two cylinder hinge pins on one side. A hasp (bent box) and staple (U-box) with a box padlock secure the other side. Five torus rings hang from lower beam. Decorative chamfers on post tops via beveled boxes.",
   "created": "2026-12-18T19:16:45Z",
   "attempts": 0,
-  "theme": "medieval"
+  "theme": "medieval",
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
