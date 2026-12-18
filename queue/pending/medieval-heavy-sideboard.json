@@ -1,0 +1,42 @@
+{
+  "id": "medieval-heavy-sideboard",
+  "name": "Medieval Heavy Sideboard",
+  "category": "furniture",
+  "style": "medieval fantasy hand-painted",
+  "description": "Eine massive, hüfthohe Anrichte aus dunklem Eichenholz mit zwei schweren Flügeltüren und einer oberen Ablagefläche. Beschläge, Scharniere und ein Schloss sind aus grobem Schmiedeeisen gefertigt. Die Fronten zeigen einfache, eingezogene Paneele.",
+  "tags": [
+    "furniture",
+    "storage",
+    "sideboard",
+    "cupboard",
+    "oak"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    1.4,
+    0.55,
+    1.0
+  ],
+  "materials": [
+    {
+      "name": "oak_wood",
+      "color": "#5d4037",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted dark oak planks texture, prominent grain, subtle color variation between planks, worn edges"
+    },
+    {
+      "name": "iron_fittings",
+      "color": "#2c2c2c",
+      "roughness": 0.55,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted blackened iron texture, rough forged surface with slight rust patina, stylized"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval heavy oak sideboard, isolated on neutral background, hand-painted style, two paneled doors with iron hinges and lock, thick top shelf, sturdy block legs, warm brown wood tones, dark iron hardware, game ready asset",
+  "trellis_prompt": "hand-painted medieval heavy oak sideboard storage furniture",
+  "build_notes": "The carcass is constructed from six box primitives (top, bottom, sides, back, center divider). Two door panels are boxes with inset panel details via scaled boxes. Hinges are flattened cylinders. Legs are four chamfered boxes. Iron straps are thin boxes. A lock plate is a box with a cylinder keyhole. Top overhang is a larger box.",
+  "created": "2026-12-18T16:31:17Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

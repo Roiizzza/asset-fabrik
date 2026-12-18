@@ -1,0 +1,50 @@
+{
+  "id": "medieval-cannon-on-wheels",
+  "name": "Medieval Cannon on Wheels",
+  "category": "vehicles",
+  "style": "medieval",
+  "description": "Eine schwere Feldschlange auf hölzerner Lafette mit eisenbeschlagenen Rädern, Richtschraube und Munitionskasten. Klassisches Belagerungsgerät für Strategiespiele.",
+  "tags": [
+    "cannon",
+    "artillery",
+    "siege",
+    "wheel",
+    "carriage",
+    "medieval",
+    "weapon"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    2.5,
+    1.2,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "cast_iron",
+      "color": "#333333",
+      "roughness": 0.6,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable cast iron texture, rough sand-cast surface, dark grey with subtle pits, top-down view"
+    },
+    {
+      "name": "oak_wood",
+      "color": "#5d3a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood planks texture, visible grain, knots, weathered grey-brown, top-down view"
+    },
+    {
+      "name": "hemp_rope",
+      "color": "#8b7355",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable twisted hemp rope texture, fibrous natural beige-brown, top-down view"
+    }
+  ],
+  "image_prompt": "Medieval style 3D render of a cannon on wooden carriage, long tapered iron barrel with reinforcing rings, heavy oak carriage base with iron brackets, two large spoked wooden wheels with iron tires, iron trunnions, elevation screw at breech, rope cleats, rear spike, ammo box on side, isolated on neutral background, overcast daylight",
+  "trellis_prompt": "medieval cannon wooden carriage iron wheels elevation screw",
+  "build_notes": "The barrel is a long tapered cylinder with three thicker cylinder rings for reinforcement. The breech is a wider cylinder. The carriage base is a long box. Two wheels are 16-sided cylinders with a torus tire and box spokes. An axle cylinder runs through the carriage. Two blocky boxes on the carriage sides are trunnions. A long cylinder with a threaded box handle is the elevation screw. Small boxes on the rear are rope cleats. A cone at the very rear is the trail spike. A box on the side is the ammo box.",
+  "created": "2026-12-18T16:30:18Z",
+  "attempts": 0
+}

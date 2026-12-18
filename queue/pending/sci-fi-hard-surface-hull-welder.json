@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-hull-welder",
+  "name": "Sci-Fi Hard Surface Hull Welder",
+  "category": "tools",
+  "style": "sci-fi hard surface",
+  "description": "Schweres Handschweißgerät für Rumpfreparaturen im Vakuum. Integrierter Drahtvorschub, Gaspatrone, Kühlrippen und Statusdisplay.",
+  "tags": [
+    "welder",
+    "tool",
+    "repair",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.25,
+    0.45,
+    0.2
+  ],
+  "materials": [
+    {
+      "name": "tool_steel",
+      "color": "#4a4f5a",
+      "roughness": 0.45,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed stainless steel with industrial diamond plate pattern areas, top-down"
+    },
+    {
+      "name": "grip_rubber",
+      "color": "#1a1a1d",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber grip texture with hexagonal bump pattern, top-down"
+    },
+    {
+      "name": "ui_glass",
+      "color": "#003366",
+      "roughness": 0.1,
+      "metallic": 0.8
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface hull welder pistol, floating on neutral background. Blocky pistol grip with rubber texture, rectangular wire feed box on top, cylindrical gas canister at rear, conical nozzle with cooling fins, side-mounted rectangular display, cable port at bottom, industrial clean look, 8k render.",
+  "trellis_prompt": "sci-fi handheld hull welder with wire feed and gas canister",
+  "build_notes": "The main body is a large box housing the transformer. A cylindrical gas canister attaches to the rear via a box bracket. A rectangular wire feed box sits on top. The nozzle is a cone with a cylinder tip, surrounded by four thin box cooling fins. The grip is a box with a rubber overlay box. A small box display sits on the side. A torus-shaped cable port is at the grip bottom.",
+  "created": "2026-12-18T16:32:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

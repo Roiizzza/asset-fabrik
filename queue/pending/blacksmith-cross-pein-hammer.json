@@ -1,0 +1,49 @@
+{
+  "id": "blacksmith-cross-pein-hammer",
+  "name": "Blacksmith Cross-Pein Hammer",
+  "category": "tools",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein klassischer Schmiedehammer mit quadratischem Schlagkopf und querliegender, spitzer Bahn (Cross-Pein) zum Strecken von Metall. Der Stiel ist aus Esche, durch einen Holzkeil und einen Eisenring im Kopf gesichert. Der Griff endet in einer leichten Verdickung.",
+  "tags": [
+    "tool",
+    "hammer",
+    "blacksmith",
+    "forging",
+    "cross-pein"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.42
+  ],
+  "materials": [
+    {
+      "name": "steel_head",
+      "color": "#4e4e4e",
+      "roughness": 0.45,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted tool steel texture, polished faces with minor scratches, darker forged sides, stylized"
+    },
+    {
+      "name": "ash_wood",
+      "color": "#a1887f",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted light ash wood texture, straight fine grain, pale cream-brown color"
+    },
+    {
+      "name": "iron_wedge_ring",
+      "color": "#373737",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted raw iron texture, dark grey, rough cast surface"
+    }
+  ],
+  "image_prompt": "Concept art of a blacksmith cross-pein hammer, isolated on neutral background, hand-painted stylized, square flat face and sharp horizontal pein, wooden handle with iron wedge and ferrule, realistic proportions, warm lighting",
+  "trellis_prompt": "hand-painted blacksmith cross pein hammer iron wood leather",
+  "build_notes": "The head is a box primitive with a thin wide box extruded for the pein. The eye is represented by a cylinder boolean difference (modeled as tube sections). The handle is a tapered cylinder. A wooden wedge is a thin triangular prism in the top. An iron ferrule is a short cylinder at the handle top. The grip swell is a subtle sphere deformation on the handle end.",
+  "created": "2026-12-18T16:31:18Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

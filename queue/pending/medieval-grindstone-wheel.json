@@ -1,0 +1,49 @@
+{
+  "id": "medieval-grindstone-wheel",
+  "name": "Medieval Grindstone Wheel",
+  "category": "props",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein großer, von Hand bedienbarer Schleifstein in einem hölzernen Gestell mit Kurbel und Fußtritt. Der Sandstein-Rad ist in einer wassergefüllten Mulde gelagert. Das Gestell besteht aus grob gezimmerten Balken mit Eisennieten und einer verstellbaren Werkzeugauflage.",
+  "tags": [
+    "prop",
+    "grindstone",
+    "sharpening",
+    "workshop",
+    "crank"
+  ],
+  "poly_budget": 7000,
+  "size_m": [
+    0.7,
+    0.55,
+    1.05
+  ],
+  "materials": [
+    {
+      "name": "sandstone_wheel",
+      "color": "#9e9e9e",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted sandstone texture, porous rough surface, layered sediment lines, grey-beige"
+    },
+    {
+      "name": "frame_wood",
+      "color": "#4e342e",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted rough hewn timber texture, dark bark inclusions, axe marks, weathered"
+    },
+    {
+      "name": "iron_hardware",
+      "color": "#263238",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted heavy wrought iron texture, dark with hammer scale, rivet heads visible"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval treadle grindstone with wooden frame, isolated on neutral background, hand-painted fantasy style, large sandstone wheel in water trough, crank handle, foot pedal, tool rest, iron rivets and axle, earthy colors",
+  "trellis_prompt": "hand-painted medieval grindstone wheel wood frame stone crank",
+  "build_notes": "The wheel is a wide cylinder (torus-like) with a central cylinder axle. The frame uses four vertical box posts and two horizontal box beams. The trough is a long box with a hollow center (two boxes). The crank is a bent cylinder (two cylinders + torus). The foot pedal is a box lever on a cylinder pivot. The tool rest is a box on a sliding box post. Rivets are small cylinders at joints.",
+  "created": "2026-12-18T16:31:18Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

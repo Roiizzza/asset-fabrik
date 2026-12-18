@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-utility-locker",
+  "name": "Sci-Fi Hard Surface Utility Locker",
+  "category": "containers",
+  "style": "sci-fi hard surface",
+  "description": "Wandmontierter Spind mit Schiebetür, Tastatur-Schloss, Lüftungsschlitzen und Innenfach. Modular stapelbar für Quartiere oder Werkstätten.",
+  "tags": [
+    "locker",
+    "storage",
+    "wall-mounted",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    0.6,
+    0.45,
+    0.8
+  ],
+  "materials": [
+    {
+      "name": "panel_metal",
+      "color": "#555a66",
+      "roughness": 0.4,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable sci-fi wall panel texture with recessed lines, bolt holes, and subtle wear, top-down"
+    },
+    {
+      "name": "accent_light",
+      "color": "#00ffaa",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "keypad_plastic",
+      "color": "#111115",
+      "roughness": 0.3,
+      "metallic": 0.2,
+      "texture_prompt": "seamless tileable carbon fiber weave texture dark grey, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface utility locker, freestanding on neutral background. Rectangular box chassis, sliding door panel with recessed handle, side keypad, vertical vent grill strips, glowing status strip on top edge, four corner mounting brackets, internal shelf visible through vent, clean modular design, 8k render.",
+  "trellis_prompt": "wall-mounted sci-fi locker with sliding door and keypad",
+  "build_notes": "Main chassis is a large open box frame. The sliding door is a flat box panel on rail boxes top and bottom. A recessed handle box is cut into the door edge. A keypad box sits beside the door. Vent grills are thin boxes with boolean holes (simulated by texture). Four L-shaped bracket boxes at corners for mounting. An internal shelf box sits halfway up. A thin light strip box runs the top front edge.",
+  "created": "2026-12-18T16:32:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

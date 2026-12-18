@@ -1,0 +1,49 @@
+{
+  "id": "low-poly-stylized-lava-tube-entrance",
+  "name": "Low-Poly Stylized Lava Tube Entrance",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein felsiger Lavatunnel-Eingang mit gebrochenen Basaltsäulen, leuchtendem Magma-Rand und verrosteten Metallstreben. Dient als Level-Transition oder Hazard-Zone in einer Vulkankarte.",
+  "tags": [
+    "lava",
+    "cave",
+    "volcano",
+    "entrance",
+    "hazard",
+    "geology"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    3.0,
+    3.0,
+    2.5
+  ],
+  "materials": [
+    {
+      "name": "basalt_rock",
+      "color": "#1a1a1a",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark basalt rock texture, sharp angular fractures, porous surface, cool tones, top-down view"
+    },
+    {
+      "name": "glowing_magma",
+      "color": "#ff4400",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing lava crust texture, bright orange cracks on black cooled rock, emissive veins, top-down view"
+    },
+    {
+      "name": "rusted_metal",
+      "color": "#4a2c1a",
+      "roughness": 0.85,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable rusted iron texture, flaky orange-brown corrosion on dark metal, pitted surface, top-down view"
+    }
+  ],
+  "image_prompt": "Low-poly stylized 3D render of a lava tube cave entrance, jagged basalt rock formations forming an arch, glowing orange magma crust lining the inner rim, angular rusted metal support struts bolted to rock, debris piles of rock cones at base, isolated on dark neutral background, dramatic volcanic lighting",
+  "trellis_prompt": "low-poly stylized lava tube entrance glowing magma basalt rocks",
+  "build_notes": "The outer ring is built from 12 large tapered boxes rotated to form a rough arch. Four cylinder segments represent the lava tube depth, receding inward. A glowing torus sits at the transition between rock and tube. Six angled boxes act as metal support struts bolted across the top. Three cones and boxes form debris piles at the base. Two small cylinders on the sides are gas vents. A large flat box forms the ground platform. An inner ledge box runs along the tube entrance.",
+  "created": "2026-12-18T16:30:18Z",
+  "attempts": 0
+}

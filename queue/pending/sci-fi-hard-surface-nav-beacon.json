@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-nav-beacon",
+  "name": "Sci-Fi Hard Surface Nav Beacon",
+  "category": "sci-fi",
+  "style": "sci-fi hard surface",
+  "description": "Ein hoher, freistehender Navigationspeiler mit drehbarer Antennen-Schale, Solarauslegern und Statusleuchten. Dient als Wegpunkt-Marker in Hangars oder auf Landeplätzen.",
+  "tags": [
+    "navigation",
+    "beacon",
+    "antenna",
+    "hard-surface",
+    "sci-fi"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    1.2,
+    1.2,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "hull_metal",
+      "color": "#3a3f4a",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed aluminum metal texture with subtle panel lines and rivets, top-down"
+    },
+    {
+      "name": "emissive_trim",
+      "color": "#00ffff",
+      "roughness": 0,
+      "metallic": 1
+    },
+    {
+      "name": "solar_glass",
+      "color": "#1a2a3a",
+      "roughness": 0.1,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable dark solar panel texture with hexagonal cell grid, top-down"
+    }
+  ],
+  "image_prompt": "Concept art of a sci-fi hard surface navigation beacon, freestanding on neutral grey background. Tall tripod base, central column, rotating dish antenna, deployable solar panels, cyan and orange glow strips, clean technical design, high detail, 8k render.",
+  "trellis_prompt": "sci-fi hard surface navigation beacon with dish antenna and solar panels",
+  "build_notes": "The base consists of three angled box legs welded to a central base plate. A tall cylindrical column rises from the center housing the electronics box. A motorized rotating dish (cone frustum) sits on top. Two rectangular solar panel wings fold out from the mid-section. Thin box strips run along edges for glow accents. Antenna mast is a thin cylinder on the dish center.",
+  "created": "2026-12-18T16:32:07Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

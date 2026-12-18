@@ -1,0 +1,50 @@
+{
+  "id": "low-poly-stylized-harpoon-gun",
+  "name": "Low-Poly Stylized Harpoon Gun",
+  "category": "weapons",
+  "style": "low-poly stylized",
+  "description": "Eine kompakte Harpunenkanone mit Seilwinde, Visierschiene und Montagebock. Feuert einen schweren Bolzen mit angeschlagenem Seil – ideal für Jagd- oder Marine-Settings.",
+  "tags": [
+    "harpoon",
+    "gun",
+    "launcher",
+    "rope",
+    "winch",
+    "maritime",
+    "weapon"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.2,
+    0.2,
+    0.3
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#2a2a2e",
+      "roughness": 0.35,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable dark gunmetal texture, machined finish, subtle scratches, top-down view"
+    },
+    {
+      "name": "rubber_grip",
+      "color": "#111111",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black rubber grip texture, diamond plate pattern, top-down view"
+    },
+    {
+      "name": "rope_fibre",
+      "color": "#a08050",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable thick hemp rope coils texture, natural fiber strands, top-down view"
+    }
+  ],
+  "image_prompt": "Low-poly stylized 3D render of a mounted harpoon gun, angular metal barrel and boxy receiver, cylindrical winch mechanism on side, long spear shaft with conical tip loaded in breech, rope spool cylinder at rear, Picatinny-style sight rail on top, heavy mounting bracket at base, rubber grip panels, isolated on neutral background, crisp hard-surface shading",
+  "trellis_prompt": "low-poly stylized harpoon gun winch spear mounted bracket",
+  "build_notes": "The barrel is a long 12-sided cylinder. The receiver is a box behind the barrel. A torus below the receiver forms the trigger guard. A cylinder on the side is the winch. The spear is a long thin cylinder with a cone tip. A cylinder at the rear of the receiver is the rope spool. A thin box on top is the sight rail. A wide box at the bottom rear is the mounting bracket. Two flattened boxes on the receiver sides are rubber grip panels. A small cylinder connects spear to spool as cable.",
+  "created": "2026-12-18T16:30:18Z",
+  "attempts": 0
+}

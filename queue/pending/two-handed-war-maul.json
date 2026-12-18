@@ -1,0 +1,49 @@
+{
+  "id": "two-handed-war-maul",
+  "name": "Two-Handed War Maul",
+  "category": "weapons",
+  "style": "medieval fantasy hand-painted",
+  "description": "Ein schwerer, zweihändiger Kampfhammer mit massivem Stahlkopf und langem Holzstiel, umwickelt mit Leder für besseren Halt. Der Kopf besitzt auf einer Seite eine stumpfe Schlagfläche und auf der anderen eine pyramidenförmige Spitze zur Panzerdurchschlagung.",
+  "tags": [
+    "weapon",
+    "hammer",
+    "two-handed",
+    "blunt",
+    "war"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.18,
+    0.18,
+    1.1
+  ],
+  "materials": [
+    {
+      "name": "iron_head",
+      "color": "#3d3d3d",
+      "roughness": 0.5,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable hand-painted wrought iron texture, dark steel with subtle rust streaks and hammer marks, stylized fantasy"
+    },
+    {
+      "name": "wood_shaft",
+      "color": "#6b4423",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted aged oak wood texture, straight grain, darkened with age, visible knots"
+    },
+    {
+      "name": "leather_grip",
+      "color": "#3e2723",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable hand-painted worn leather texture, dark brown with cross-hatch stitching pattern and creases"
+    }
+  ],
+  "image_prompt": "Concept art of a medieval fantasy two-handed war maul, isolated on neutral grey background, hand-painted stylized texture, warm earth tones, worn steel head with spike and blunt face, long wooden shaft wrapped in dark leather, high quality game asset render",
+  "trellis_prompt": "hand-painted medieval two-handed war maul wood iron leather",
+  "build_notes": "The hammer head is a large box primitive with a cone primitive attached for the spike. Langets are thin boxes extending down the shaft sides. The shaft is a long cylinder. The grip area uses multiple thin torus primitives stacked for leather wrapping. The pommel is a flattened sphere. Metal bands are thin cylinders near the head joint.",
+  "created": "2026-12-18T16:31:17Z",
+  "attempts": 0,
+  "theme": "medieval"
+}

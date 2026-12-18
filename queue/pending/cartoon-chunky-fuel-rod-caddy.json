@@ -1,0 +1,50 @@
+{
+  "id": "cartoon-chunky-fuel-rod-caddy",
+  "name": "Cartoon Chunky Fuel Rod Caddy",
+  "category": "sci-fi",
+  "style": "cartoon chunky",
+  "description": "Ein gelb-schwarzer Transportbehälter für vier leuchtende Brennstäbe, mit Kühlrippen, Griff, Warnstreifen und Digitalanzeige. Schwerer Hard-Surface-Look für Sci-Fi-Logistik.",
+  "tags": [
+    "fuel",
+    "rod",
+    "nuclear",
+    "caddy",
+    "hazard",
+    "transport",
+    "sci-fi"
+  ],
+  "poly_budget": 4800,
+  "size_m": [
+    0.6,
+    0.3,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "hazard_plastic",
+      "color": "#ffcc00",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable yellow and black diagonal hazard stripe pattern on smooth plastic, high contrast, top-down view"
+    },
+    {
+      "name": "glowing_rod",
+      "color": "#0088ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing cyan energy rod texture, intense bloom, subtle hexagonal grid, top-down view"
+    },
+    {
+      "name": "steel_grey",
+      "color": "#666666",
+      "roughness": 0.4,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed stainless steel texture, fine linear grain, top-down view"
+    }
+  ],
+  "image_prompt": "Cartoon chunky style 3D render of a nuclear fuel rod caddy, boxy yellow frame with black diagonal hazard stripes, four vertical cylindrical slots containing glowing blue rods, prominent boxy cooling fins on sides, thick torus handle on top, digital readout panel, heavy latch, four stubby cylinder feet, cable port, isolated on neutral background, bright clean lighting",
+  "trellis_prompt": "cartoon chunky fuel rod caddy hazard stripes glowing blue rods",
+  "build_notes": "The main frame is a large box with the top face open. Four vertical cylinders inside are the rod slots. Eight thin boxes protruding from the sides are cooling fins. A thick torus on top is the handle. A flat box on the front is the readout panel. Thin flattened boxes wrapped around the frame are warning stripes. A box with a curved hook on the side is the latch. Four short cylinders on the bottom are feet. A small cylinder on the rear is the cable port.",
+  "created": "2026-12-18T16:30:18Z",
+  "attempts": 0
+}
