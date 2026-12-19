@@ -1,0 +1,49 @@
+{
+  "id": "cute-pastel-onigiri-platter",
+  "name": "Cute Pastel Onigiri Platter",
+  "category": "food",
+  "style": "cute pastel",
+  "description": "Ein niedliches Reisbällchen (Onigiri) auf einem Teller mit Sojasaucenschälchen und Essstäbchen. Weiche Pastellfarben, klare geometrische Formen.",
+  "tags": [
+    "cute",
+    "pastel",
+    "food",
+    "japanese",
+    "stylized",
+    "breakfast"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.22,
+    0.18,
+    0.06
+  ],
+  "materials": [
+    {
+      "name": "white_rice",
+      "color": "#ffffff",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable short-grain rice texture, tiny subtle bumps, matte white, top-down"
+    },
+    {
+      "name": "nori_sheet",
+      "color": "#1a1a2e",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dried seaweed nori texture, thin vertical lines, dark green-black, matte"
+    },
+    {
+      "name": "ceramic_plate",
+      "color": "#ffe4e1",
+      "roughness": 0.3,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable smooth glazed ceramic texture, pastel pink, subtle speckles"
+    }
+  ],
+  "image_prompt": "Concept art of a cute pastel onigiri rice ball on a ceramic plate with soy sauce dish and chopsticks, triangular prism rice ball, black nori strip, pastel pink plate, small round sauce dish, wooden chopsticks, isolated on neutral background, soft lighting, game asset style",
+  "trellis_prompt": "cute pastel onigiri rice ball triangular nori strip plate soy dish chopsticks",
+  "build_notes": "Rice ball is a triangular prism. Nori wrap is a thin scaled box wrapping the bottom third. Plate is a flat cylinder with a torus rim. Soy sauce dish is a smaller flat cylinder. Soy liquid is a scaled cylinder inside dish. Chopsticks are two long thin boxes with tapered ends. Sesame seeds on rice are tiny spheres (optional, merged). Divider on plate is a thin box.",
+  "created": "2026-12-19T11:55:10Z",
+  "attempts": 0
+}

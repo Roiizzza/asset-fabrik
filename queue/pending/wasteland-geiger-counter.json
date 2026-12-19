@@ -1,0 +1,48 @@
+{
+  "id": "wasteland-geiger-counter",
+  "name": "Wasteland Geiger Counter",
+  "category": "characters-accessories",
+  "style": "post-apocalyptic",
+  "description": "Ein klobiges, strahlungsmessendes Handgerät aus Blechgehäuse mit analogem Zähler, Sonde und Tragegriff. Wirkt improvisiert und robust.",
+  "tags": [
+    "post-apocalyptic",
+    "device",
+    "survival",
+    "hard-surface",
+    "electronics"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.18,
+    0.09,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#5a5a5a",
+      "roughness": 0.85,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable rusted scratched metal texture, top-down, iron oxide stains, pitting"
+    },
+    {
+      "name": "glass_lens",
+      "color": "#a0d0ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable clean glass texture, subtle scratches, transparency mask"
+    },
+    {
+      "name": "bakelite_knob",
+      "color": "#1a1a1a",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable black bakelite plastic texture, subtle grain, matte finish"
+    }
+  ],
+  "image_prompt": "Concept art of a post-apocalyptic geiger counter, boxy metal casing, analog needle gauge, wire probe, carrying handle, rusted steel and bakelite knobs, isolated on neutral grey background, hard-surface game asset style",
+  "trellis_prompt": "low-poly post-apocalyptic geiger counter rusted metal box analog gauge probe",
+  "build_notes": "Main body is a large box with beveled edges. The gauge housing is a cylinder on top with a flat glass cylinder for the face. Needle is a thin flat box. Probe is a long thin cylinder attached via a curved tube (torus segment). Handle is a thick torus cut in half. Knobs are cylinders. Battery hatch is a thin box. Speaker grill is a box with many small cylindrical holes (boolean or modeled as thin boxes). Strap loops are flat boxes.",
+  "created": "2026-12-19T11:55:10Z",
+  "attempts": 0
+}

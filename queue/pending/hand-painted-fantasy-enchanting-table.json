@@ -1,0 +1,51 @@
+{
+  "id": "hand-painted-fantasy-enchanting-table",
+  "name": "Hand-Painted Fantasy Enchanting Table",
+  "category": "furniture",
+  "style": "hand-painted fantasy",
+  "description": "Ein verzauberter Arbeitstisch mit Runenverzierungen, Buchständer, Kristallhaltern und gedrechselten Beinen. Mystisch und detailreich bemalt.",
+  "tags": [
+    "fantasy",
+    "hand-painted",
+    "furniture",
+    "enchanting",
+    "magic",
+    "table",
+    "runic",
+    "alchemy"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    1.2,
+    0.7,
+    0.95
+  ],
+  "materials": [
+    {
+      "name": "dark_oak",
+      "color": "#3b2a1f",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark oak wood texture, prominent grain, hand-painted fantasy style, subtle carvings"
+    },
+    {
+      "name": "runic_gold",
+      "color": "#d4a82a",
+      "roughness": 0.3,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable engraved gold inlay texture, Celtic knot patterns, hand-painted highlights"
+    },
+    {
+      "name": "crystal_core",
+      "color": "#8000ff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faceted amethyst crystal texture, translucent purple, internal fractures"
+    }
+  ],
+  "image_prompt": "Concept art of a hand-painted fantasy enchanting table, dark oak wood, gold runic inlays on tabletop, four turned legs, book stand on top, four crystal holders with purple gems, isolated on neutral background, painterly style, game asset",
+  "trellis_prompt": "hand-painted fantasy enchanting table dark oak gold runes book stand crystals",
+  "build_notes": "Tabletop is a box with beveled edges. Four legs are tapered cylinders (or boxes with scale). Aprons are 4 boxes connecting legs. Book stand is two angled boxes hinged (two boxes). Four crystal holders are cones inverted on tabletop. Crystals are octahedrons (two cones base-to-base). Runic inlays are thin flat boxes on tabletop surface. Center focus gem is a large octahedron on a short cylinder pedestal. Drawer front is a box with a torus handle.",
+  "created": "2026-12-19T11:55:10Z",
+  "attempts": 0
+}

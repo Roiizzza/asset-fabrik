@@ -1,0 +1,50 @@
+{
+  "id": "hand-painted-fantasy-runic-obelisk",
+  "name": "Hand-Painted Fantasy Runic Obelisk",
+  "category": "nature",
+  "style": "hand-painted fantasy",
+  "description": "Ein hoher, verjüngter Monolith aus Stein mit leuchtenden Runen, pyramidalem Abschluss und wurzelartigem Sockel. Bemalte Details, magische Atmosphäre.",
+  "tags": [
+    "fantasy",
+    "hand-painted",
+    "monolith",
+    "magic",
+    "stone",
+    "runic",
+    "environment"
+  ],
+  "poly_budget": 5500,
+  "size_m": [
+    0.8,
+    0.8,
+    3.5
+  ],
+  "materials": [
+    {
+      "name": "ancient_stone",
+      "color": "#7d7a73",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered sandstone texture, horizontal strata lines, moss patches in cracks, hand-painted style"
+    },
+    {
+      "name": "glowing_rune",
+      "color": "#00ffaa",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing magical rune texture, emissive cyan lines, dark stone background, hand-painted"
+    },
+    {
+      "name": "root_wood",
+      "color": "#3d2b1f",
+      "roughness": 0.9,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable twisted ancient root wood texture, dark bark, rough grain"
+    }
+  ],
+  "image_prompt": "Concept art of a hand-painted fantasy runic obelisk, tall tapered stone pillar, pyramidal top, glowing cyan runes on faces, twisted root base, moss details, isolated on neutral background, stylized fantasy game asset, painterly textures",
+  "trellis_prompt": "hand-painted fantasy runic obelisk tapered stone pillar glowing runes root ba",
+  "build_notes": "Main shaft is a tall box tapered via scaling (or two boxes). Pyramid top is a pyramid primitive. Base is 3-4 stepped boxes increasing in size. Four rune plates are thin boxes inset on each face. Glowing crystals on shoulders are 4 cones. Root base consists of 4-6 scaled cones twisted outward. Chain hooks on sides are torus primitives. Foundation pad is a flat box.",
+  "created": "2026-12-19T11:55:10Z",
+  "attempts": 0
+}
