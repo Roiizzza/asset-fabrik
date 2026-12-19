@@ -1,0 +1,48 @@
+{
+  "id": "medieval-spinning-wheel",
+  "name": "Medieval Spinning Wheel",
+  "category": "furniture",
+  "style": "medieval",
+  "description": "Funktionales Spinnrad mit großem Antriebsrad, Spindel, Tretbrett und Flügel. Klassisches Handwerks-Möbelstück aus Holz und Metall.",
+  "tags": [
+    "spinningwheel",
+    "loom",
+    "crafting",
+    "medieval",
+    "furniture"
+  ],
+  "poly_budget": 6000,
+  "size_m": [
+    0.65,
+    0.4,
+    1.25
+  ],
+  "materials": [
+    {
+      "name": "aged_wood",
+      "color": "#6d4c31",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood grain texture, dark knots, top-down"
+    },
+    {
+      "name": "iron_band",
+      "color": "#3a3a3c",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forged iron texture, dark grey hammered, top-down"
+    },
+    {
+      "name": "drive_band",
+      "color": "#e8dcc8",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable linen thread texture, off-white twisted, top-down"
+    }
+  ],
+  "image_prompt": "medieval wooden spinning wheel with large drive wheel and spindle, isolated on neutral background, game asset, handcrafted look",
+  "trellis_prompt": "medieval wooden spinning wheel with drive wheel and spindle",
+  "build_notes": "The frame is built from vertical and horizontal boxes forming an A-shape. The drive wheel is a large torus with eight cylinder spokes. The drive band is a thin torus connecting wheel and whorl. The spindle assembly uses a cone for the whorl and a cylinder for the shaft. The flyer is a U-shaped box with two cylinder arms. The treadle is a flat box pivoted on a cylinder axle. The distaff is a vertical cylinder on a base box. Bearings are small cylinders at rotation points.",
+  "created": "2026-12-19T04:56:56Z",
+  "attempts": 0
+}

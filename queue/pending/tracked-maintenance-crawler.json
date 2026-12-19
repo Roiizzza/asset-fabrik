@@ -1,0 +1,49 @@
+{
+  "id": "tracked-maintenance-crawler",
+  "name": "Tracked Maintenance Crawler",
+  "category": "vehicles",
+  "style": "sci-fi hard surface",
+  "description": "Kompakter, kettengetriebener Wartungsroboter mit Manipulatorarm, Bohrkopf, Sensormast und Antenne. Für enge Schächte und Hangars konzipiert.",
+  "tags": [
+    "sci-fi",
+    "vehicles",
+    "tracked",
+    "maintenance",
+    "robot"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    2.5,
+    1.5,
+    1.5
+  ],
+  "materials": [
+    {
+      "name": "hazard_yellow",
+      "color": "#e8a817",
+      "roughness": 0.4,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable industrial yellow metal plate texture with black hazard stripe decals, top-down"
+    },
+    {
+      "name": "track_rubber",
+      "color": "#1a1a1a",
+      "roughness": 0.85,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tank track rubber texture with chevron tread pattern, top-down"
+    },
+    {
+      "name": "sensor_glass",
+      "color": "#0066ff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable blue sensor lens texture with iris pattern, top-down"
+    }
+  ],
+  "image_prompt": "Tracked sci-fi maintenance crawler, boxy chassis, rubber tracks with drive sprockets, articulated manipulator arm, drill tool head, sensor mast, antenna, hazard yellow black paint, isolated neutral background, hard surface",
+  "trellis_prompt": "sci-fi tracked maintenance crawler manipulator arm drill sensor mast",
+  "build_notes": "Chassis is a long box with beveled bottom. Two track units: each has drive sprocket cylinder, idler cylinder, five road wheel cylinders, and track links as flattened boxes. Manipulator arm: three segment boxes connected by cylinder joints. Drill head is a cone on a cylinder. Sensor mast is a tall cylinder with a box sensor head. Antenna is thin cylinder with cone. Battery block is a box on rear. Cooling vents are grill boxes on sides.",
+  "created": "2026-12-19T04:58:15Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

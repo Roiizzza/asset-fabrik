@@ -1,0 +1,48 @@
+{
+  "id": "deployable-barrier-projector",
+  "name": "Deployable Barrier Projector",
+  "category": "props",
+  "style": "sci-fi hard surface",
+  "description": "Ein tragbarer Projektor für Hardlight-Barrieren mit Dreibein-Stativ, Kühlrippen, Akkupack und Richtantenne. Zusammenklappbar für Transport.",
+  "tags": [
+    "sci-fi",
+    "props",
+    "deployable",
+    "defense"
+  ],
+  "poly_budget": 4200,
+  "size_m": [
+    1.2,
+    1.2,
+    1.8
+  ],
+  "materials": [
+    {
+      "name": "chassis_white",
+      "color": "#e0e4ea",
+      "roughness": 0.25,
+      "metallic": 0.85,
+      "texture_prompt": "seamless tileable clean white sci-fi armor plating texture with panel lines, top-down"
+    },
+    {
+      "name": "graphite_accents",
+      "color": "#3a3f47",
+      "roughness": 0.4,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark graphite metal texture with fine machining marks, top-down"
+    },
+    {
+      "name": "emitter_glass",
+      "color": "#00fff0",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic emitter lens texture, subtle hex grid, top-down"
+    }
+  ],
+  "image_prompt": "Deployable sci-fi hardlight barrier projector, tripod base, cylindrical projector head, cooling fins, battery pack, antenna, isolated on neutral background, hard surface style, 4k render",
+  "trellis_prompt": "sci-fi deployable hardlight barrier projector tripod cooling fins",
+  "build_notes": "Three tripod legs are tapered boxes with hinge cylinders at top. Central column is a cylinder. Projector head is a large box with a front-facing cylinder emitter. Six cooling fins are thin boxes radiating from head rear. Battery pack is a box on column side. Antenna is a thin cylinder with a cone tip. Lens cover is a flattened sphere. Status lights are small cylinders on head.",
+  "created": "2026-12-19T04:58:15Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

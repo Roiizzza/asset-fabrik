@@ -1,0 +1,48 @@
+{
+  "id": "cartoon-chunky-blunderbuss",
+  "name": "Cartoon Chunky Blunderbuss",
+  "category": "weapons",
+  "style": "cartoon chunky",
+  "description": "Übertriebene Donnerbüchse mit trichterförmigem Lauf, kurzem Kolben und massivem Schloss. Knallbunte Cartoon-Ästhetik mit dicken Formen.",
+  "tags": [
+    "blunderbuss",
+    "gun",
+    "pirate",
+    "cartoon",
+    "chunky"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.85,
+    0.18,
+    0.28
+  ],
+  "materials": [
+    {
+      "name": "wood_stock",
+      "color": "#5d3a1a",
+      "roughness": 0.75,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable stylized wood texture, dark walnut, exaggerated grain, top-down"
+    },
+    {
+      "name": "brass_metal",
+      "color": "#d4a017",
+      "roughness": 0.25,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass texture, shiny yellow gold, top-down"
+    },
+    {
+      "name": "iron_barrel",
+      "color": "#444444",
+      "roughness": 0.35,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable dark gunmetal texture, slightly brushed, top-down"
+    }
+  ],
+  "image_prompt": "cartoon chunky blunderbuss with flared trumpet barrel and short stock, isolated on neutral background, vibrant colors, game asset render",
+  "trellis_prompt": "cartoon chunky blunderbuss flared barrel brass and wood",
+  "build_notes": "The barrel is a long cone flaring into a wide trumpet cone at the muzzle. The breech is a cylinder connecting to the stock. The stock is a shaped box with a curved butt plate (flattened cylinder). The lock plate is a flat box on the side. The hammer is an L-shaped box assembly. The trigger guard is a thick torus. The trigger is a small box. The ramrod is a thin cylinder under the barrel. A front sight bead is a small sphere on the muzzle rim.",
+  "created": "2026-12-19T04:56:56Z",
+  "attempts": 0
+}

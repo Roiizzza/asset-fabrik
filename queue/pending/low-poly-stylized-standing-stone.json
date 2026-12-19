@@ -1,0 +1,48 @@
+{
+  "id": "low-poly-stylized-standing-stone",
+  "name": "Low-Poly Stylized Standing Stone",
+  "category": "nature",
+  "style": "low-poly stylized",
+  "description": "Ein aufrechter Menhir mit Basissteinen, Moosflecken und einfachen Runen. Monumentales Natur-Objekt aus klaren Primitiven.",
+  "tags": [
+    "menhir",
+    "monolith",
+    "stone",
+    "ritual",
+    "lowpoly"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.9,
+    0.5,
+    2.8
+  ],
+  "materials": [
+    {
+      "name": "stone",
+      "color": "#7d7d7d",
+      "roughness": 0.95,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable weathered granite texture, grey speckled, top-down"
+    },
+    {
+      "name": "moss",
+      "color": "#4a6b3a",
+      "roughness": 0.98,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable green moss patches texture, fuzzy clumps, top-down"
+    },
+    {
+      "name": "rune_paint",
+      "color": "#c0392b",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faded red ochre pigment texture, matte, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized standing stone menhir with base rocks and moss, isolated on neutral background, game asset render, clean edges",
+  "trellis_prompt": "low-poly stylized standing stone menhir with moss and runes",
+  "build_notes": "The main monolith is a tall tapered box with beveled edges. Three flat boxes at the base form the foundation stones. Moss patches are flattened spheres scattered on top and sides. Runes are thin elongated boxes recessed into the stone face. A crack is a thin tall box penetrating the center. Lichen spots are tiny spheres. A small offering bowl is a shallow cylinder on the base. The ground contact uses a flattened torus.",
+  "created": "2026-12-19T04:56:56Z",
+  "attempts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sci-fi-hard-surface-blast-door-frame",
+  "name": "Sci-Fi Hard Surface Blast Door Frame",
+  "category": "architecture",
+  "style": "sci-fi hard surface",
+  "description": "Modularer Türrahmen für Sci-Fi-Basen mit Hydraulikzylindern, Kontrollpanel und Warnleuchten. Rein technische Hard-Surface-Konstruktion.",
+  "tags": [
+    "blastdoor",
+    "airlock",
+    "scifi",
+    "modular",
+    "hardsurface"
+  ],
+  "poly_budget": 7500,
+  "size_m": [
+    3.0,
+    0.45,
+    3.0
+  ],
+  "materials": [
+    {
+      "name": "titanium_alloy",
+      "color": "#a8b0b8",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable brushed titanium metal texture, subtle anisotropic lines, top-down"
+    },
+    {
+      "name": "panel_dark",
+      "color": "#1e1e24",
+      "roughness": 0.2,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable carbon fiber composite texture, dark grey, top-down"
+    },
+    {
+      "name": "emissive_red",
+      "color": "#ff1a1a",
+      "roughness": 0,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glowing warning light texture, emissive red, top-down"
+    }
+  ],
+  "image_prompt": "sci-fi hard surface blast door frame with hydraulic pistons and control panel, isolated on neutral background, modular game asset, high detail",
+  "trellis_prompt": "sci-fi hard surface blast door frame with hydraulics and panel",
+  "build_notes": "The outer frame consists of four thick boxes forming a rectangle. Two horizontal track boxes run along the top and bottom inside. Four hydraulic pistons are cylinders with thinner rod cylinders attached to the header. The control panel is a box with smaller button cylinders. Warning lights are flat cylinders on the corners. Reinforcement plates are boxes bolted with cylinder rivets. The floor threshold is a flat box with a groove. Sealing strips are thin tori along the inner edges.",
+  "created": "2026-12-19T04:56:56Z",
+  "attempts": 0
+}

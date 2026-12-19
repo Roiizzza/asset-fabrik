@@ -1,0 +1,48 @@
+{
+  "id": "ceiling-cable-junction",
+  "name": "Ceiling Cable Junction",
+  "category": "decoration",
+  "style": "sci-fi hard surface",
+  "description": "Ein industrieller Kabelverteilknoten für Deckenmontage mit vier Rohranschlüssen, Absperrventilen, Druckmanometern und Schutzgitter. Reine Hard-Surface-Detailarbeit.",
+  "tags": [
+    "sci-fi",
+    "decoration",
+    "industrial",
+    "ceiling"
+  ],
+  "poly_budget": 3800,
+  "size_m": [
+    0.8,
+    0.8,
+    0.6
+  ],
+  "materials": [
+    {
+      "name": "gunmetal",
+      "color": "#4a5058",
+      "roughness": 0.3,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable gunmetal sci-fi panel texture with recessed bolts and panel lines, top-down"
+    },
+    {
+      "name": "brass_valves",
+      "color": "#b5a642",
+      "roughness": 0.35,
+      "metallic": 1,
+      "texture_prompt": "seamless tileable polished brass metal texture, subtle scratches, top-down"
+    },
+    {
+      "name": "gauge_glass",
+      "color": "#ffffff",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable glass gauge face texture with printed markings, top-down"
+    }
+  ],
+  "image_prompt": "Sci-fi ceiling cable junction box, four pipe connections, valve handles, pressure gauges, mounting brackets, wire mesh cover, isolated on neutral grey, hard surface technical look, octane render",
+  "trellis_prompt": "sci-fi ceiling cable junction box pipes valves gauges hard surface",
+  "build_notes": "Main body is a large cube with beveled edges. Four pipe entries are cylinders protruding from each side. Valve handles are boxes on cylinders atop pipes. Four mounting brackets are L-shaped boxes at corners. Mesh cover is a box with thin cylindrical holes. Two pressure gauges are cylinders with glass faces on front. Cable bundles are torus knots entering pipes. Warning light is a small box on top.",
+  "created": "2026-12-19T04:58:15Z",
+  "attempts": 0,
+  "theme": "scifi"
+}

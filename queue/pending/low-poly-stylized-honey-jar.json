@@ -1,0 +1,48 @@
+{
+  "id": "low-poly-stylized-honey-jar",
+  "name": "Low-Poly Stylized Honey Jar",
+  "category": "food",
+  "style": "low-poly stylized",
+  "description": "Ein stilisierter Honigtopf aus Glas mit Holzdeckel und Holzlöffel, typisch für Low-Poly-Küchen-Szenen. Klare geometrische Formen ohne organische Wülste.",
+  "tags": [
+    "kitchen",
+    "honey",
+    "jar",
+    "dipper",
+    "lowpoly"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.1,
+    0.1,
+    0.22
+  ],
+  "materials": [
+    {
+      "name": "glass",
+      "color": "#f0e6d2",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable subtle glass noise texture, colorless transparent, top-down"
+    },
+    {
+      "name": "wood",
+      "color": "#8b5e3c",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable light wood grain texture, warm brown, top-down"
+    },
+    {
+      "name": "honey",
+      "color": "#e8a838",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable viscous amber liquid texture, translucent golden, top-down"
+    }
+  ],
+  "image_prompt": "low-poly stylized honey jar with wooden lid and dipper, isolated on neutral gray background, clean geometry, game asset render",
+  "trellis_prompt": "low-poly stylized glass honey jar with wooden lid and dipper",
+  "build_notes": "The jar body is a tapered cylinder. The neck is a shorter cylinder on top. The lid is a flat cylinder with a thin torus rim. The dipper handle is a long thin cylinder bent at the end via two segments. The dipper head is a flattened sphere. The honey fill is a cylinder inside the jar. A label is a thin box on the front. Air bubbles are a few small spheres inside the honey.",
+  "created": "2026-12-19T04:56:56Z",
+  "attempts": 0
+}
