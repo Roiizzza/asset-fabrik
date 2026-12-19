@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T04:55:32Z",
-  "pending": 31,
+  "updated": "2026-12-19T05:17:59Z",
+  "pending": 39,
   "failed": 156,
   "today": 0,
   "cap": 192,
@@ -12,7 +12,7 @@
     "flo": 0,
     "trixie": 0,
     "vera": 0,
-    "ida": 31
+    "ida": 39
   },
   "themes": [
     {
@@ -27,7 +27,7 @@
       "slug": "scifi",
       "name": "Sci-Fi",
       "assets": 63,
-      "pending": 8
+      "pending": 11
     }
   ],
   "total": 356,
