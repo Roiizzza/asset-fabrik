@@ -1,0 +1,46 @@
+{
+  "id": "cute-pastel-mini-rover",
+  "name": "Cute Pastel Mini Rover",
+  "category": "sci-fi",
+  "style": "cute pastel",
+  "description": "Ein kleiner, freundlicher Erkundungsrover mit Solarpanel, Kameraarm und sechs Rädern in weichen Pastellfarben.",
+  "tags": [
+    "rover",
+    "space",
+    "exploration",
+    "robot"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.85,
+    0.65,
+    0.55
+  ],
+  "materials": [
+    {
+      "name": "white_plastic",
+      "color": "#f0f0f5",
+      "roughness": 0.3,
+      "metallic": 0.05,
+      "texture_prompt": "seamless tileable smooth matte white plastic texture, top-down"
+    },
+    {
+      "name": "pastel_blue_glass",
+      "color": "#a8d0e6",
+      "roughness": 0.1,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable tinted glass texture with subtle grid lines, top-down"
+    },
+    {
+      "name": "grey_metal",
+      "color": "#888888",
+      "roughness": 0.4,
+      "metallic": 0.9
+    }
+  ],
+  "image_prompt": "Cute pastel mini rover, six wheels, boxy chassis, deployed solar panel, camera mast with lens, antenna, soft mint and lavender accents, studio lighting, isolated on pastel background",
+  "trellis_prompt": "cute pastel mini rover with solar panel antenna",
+  "build_notes": "Chassis is a rounded box. Six wheels are cylinders with hub boxes. Solar panel is a flat box on hinges (two boxes). Camera mast is a cylinder with a box camera head. Antenna is a thin cylinder with a sphere tip. Battery pack is a box at rear. Sensor array is three small boxes on front. Arm is two boxes with a claw (two cones). All edges beveled.",
+  "created": "2026-12-22T13:53:33Z",
+  "attempts": 0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "low-poly-stylized-arcade-cabinet",
+  "name": "Low-Poly Stylized Arcade Cabinet",
+  "category": "furniture",
+  "style": "low-poly stylized",
+  "description": "Ein klassischer Arcade-Automat mit kantigem Gehäuse, Joystick, Buttons, Münzeinwurf und beleuchtetem Marquee-Schild.",
+  "tags": [
+    "arcade",
+    "cabinet",
+    "retro",
+    "gaming"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.65,
+    0.85,
+    1.75
+  ],
+  "materials": [
+    {
+      "name": "painted_wood",
+      "color": "#1e1e2f",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark painted wood grain texture with subtle wear edges, top-down"
+    },
+    {
+      "name": "screen_glass",
+      "color": "#0a0a1a",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "plastic_controls",
+      "color": "#ff6b6b",
+      "roughness": 0.3,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Low-poly stylized arcade cabinet, dark body, red joystick and buttons, coin slot, glowing marquee top, side art decals, flat shaded facets, isolated on neutral grey background",
+  "trellis_prompt": "low-poly stylized arcade cabinet with joystick buttons",
+  "build_notes": "Main body is a large box. Monitor bezel is a recessed box frame. Screen is a thin box. Control panel is a sloped box at front. Joystick is a cylinder base with a sphere top. Six buttons are flat cylinders. Coin slot is a thin box with a cylinder hole. Marquee is a box on top with a transparent front box. Speakers are boxes with cylinder holes. Side panels are boxes with decal textures.",
+  "created": "2026-12-22T13:53:33Z",
+  "attempts": 0
+}

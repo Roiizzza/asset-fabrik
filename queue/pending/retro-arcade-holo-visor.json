@@ -1,0 +1,46 @@
+{
+  "id": "retro-arcade-holo-visor",
+  "name": "Retro Arcade Holo-Visor",
+  "category": "characters-accessories",
+  "style": "retro arcade",
+  "description": "Ein klobiger, neon-beleuchteter Kopfbildschirm im 80er-Jahre-Arcade-Look mit seitlichen Antennen und transparentem Visier.",
+  "tags": [
+    "headgear",
+    "cyberpunk",
+    "neon",
+    "accessory"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.22,
+    0.08,
+    0.16
+  ],
+  "materials": [
+    {
+      "name": "dark_plastic",
+      "color": "#1a1a2e",
+      "roughness": 0.3,
+      "metallic": 0.1,
+      "texture_prompt": "seamless tileable dark grey plastic texture with subtle scratches, top-down"
+    },
+    {
+      "name": "visor_glass",
+      "color": "#00ffff",
+      "roughness": 0.05,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable holographic glass texture with faint scanlines, top-down"
+    },
+    {
+      "name": "chrome_trim",
+      "color": "#cccccc",
+      "roughness": 0.1,
+      "metallic": 1
+    }
+  ],
+  "image_prompt": "Retro arcade style holographic visor, neon cyan and magenta accents, bulky plastic frame, side antennas, isolated on neutral grey background, orthographic view",
+  "trellis_prompt": "retro arcade holographic visor with neon accents",
+  "build_notes": "Main frame is a flattened box with beveled edges. Visor is a thin curved box intersecting the front. Two side pods are boxes with cylindrical antenna bases. Nose bridge is a small rounded box. Ear hooks are bent boxes. Decorative bolts are small cylinders on corners. Strap anchors are thin boxes on sides. All parts align to a blocky grid.",
+  "created": "2026-12-22T13:53:33Z",
+  "attempts": 0
+}

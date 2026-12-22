@@ -1,0 +1,40 @@
+{
+  "id": "post-apocalyptic-water-tower",
+  "name": "Post-Apocalyptic Water Tower",
+  "category": "architecture",
+  "style": "post-apocalyptic",
+  "description": "Ein verrosteter Wasserturm auf vier Stahlbeinen mit Leiter, Rohrleitungen und einem zylindrischen Tank, Zeichen vergangener Versorgung.",
+  "tags": [
+    "wasteland",
+    "infrastructure",
+    "rust",
+    "landmark"
+  ],
+  "poly_budget": 6500,
+  "size_m": [
+    6.0,
+    6.0,
+    14.0
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#6b3b2a",
+      "roughness": 0.95,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable heavily rusted corrugated metal texture with pitting and streaks, top-down"
+    },
+    {
+      "name": "weathered_steel",
+      "color": "#555555",
+      "roughness": 0.8,
+      "metallic": 0.8,
+      "texture_prompt": "seamless tileable scratched weathered steel plate texture, top-down"
+    }
+  ],
+  "image_prompt": "Post-apocalyptic water tower, rusted cylindrical tank on four braced legs, ladder cage, pipe valves, access hatch, desolate wasteland setting, harsh sunlight, isolated on neutral background",
+  "trellis_prompt": "post-apocalyptic rusted water tower with ladder",
+  "build_notes": "Tank is a large cylinder with a conical roof cone. Four legs are tapered boxes with cross-bracing boxes. Ladder is a series of thin boxes forming rungs and rails. Inlet pipe is a cylinder running up one leg. Outlet valve cluster is boxes and cylinders at tank bottom. Access hatch is a box on tank side. Railing around top is torus segments. Bolts are cylinders on joints.",
+  "created": "2026-12-22T13:53:33Z",
+  "attempts": 0
+}
