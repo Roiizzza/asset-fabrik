@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T12:33:36Z",
-  "pending": 43,
+  "updated": "2026-12-22T14:26:56Z",
+  "pending": 48,
   "failed": 156,
   "today": 0,
   "cap": 192,
@@ -12,7 +12,7 @@
     "flo": 0,
     "trixie": 0,
     "vera": 0,
-    "ida": 43
+    "ida": 48
   },
   "themes": [
     {
