@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-explorer-compass",
+  "name": "Cartoon Chunky Explorer Compass",
+  "category": "characters-accessories",
+  "style": "cartoon chunky",
+  "description": "Ein großer, bunt bemalter Kompass mit dickem Gehäuse, Nadel und Lünettenring, ideal als Accessoire für Abenteurer.",
+  "tags": [
+    "compass",
+    "explorer",
+    "accessory",
+    "cartoon"
+  ],
+  "poly_budget": 3500,
+  "size_m": [
+    0.12,
+    0.12,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "brass",
+      "color": "#b5a642",
+      "roughness": 0.3,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable brushed brass metal texture, top-down, subtle scratches"
+    },
+    {
+      "name": "glass",
+      "color": "#e0f7ff",
+      "roughness": 0.05,
+      "metallic": 0
+    },
+    {
+      "name": "enamel",
+      "color": "#ff6b35",
+      "roughness": 0.4,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable bright orange enamel paint texture, top-down"
+    }
+  ],
+  "image_prompt": "Cartoon chunky explorer compass, thick brass case, red enamel bezel, glass cover, floating needle, isolated on white background",
+  "trellis_prompt": "cartoon chunky explorer compass brass glass",
+  "build_notes": "Model the case as a thick cylinder. Add a thinner cylinder on top for the bezel. Create a flat disc for the glass cover. Build the needle from a thin elongated box. Add four small boxes as cardinal markers on the bezel. Attach a small loop (torus) for a strap.",
+  "created": "2026-12-22T22:59:01Z",
+  "attempts": 0
+}

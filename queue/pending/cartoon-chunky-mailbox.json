@@ -1,0 +1,46 @@
+{
+  "id": "cartoon-chunky-mailbox",
+  "name": "Cartoon Chunky Mailbox",
+  "category": "containers",
+  "style": "cartoon chunky",
+  "description": "Ein klassischer, bunt lackierter Briefkasten mit Klappe, Flagge und Standfuß.",
+  "tags": [
+    "mailbox",
+    "container",
+    "cartoon",
+    "street"
+  ],
+  "poly_budget": 4500,
+  "size_m": [
+    0.35,
+    0.25,
+    0.5
+  ],
+  "materials": [
+    {
+      "name": "painted_metal",
+      "color": "#1e90ff",
+      "roughness": 0.4,
+      "metallic": 0.7,
+      "texture_prompt": "seamless tileable glossy blue painted metal texture, top-down, subtle scratches"
+    },
+    {
+      "name": "rubber_flag",
+      "color": "#ff4444",
+      "roughness": 0.8,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable red rubber texture, top-down, matte"
+    },
+    {
+      "name": "glass_window",
+      "color": "#cceeff",
+      "roughness": 0.1,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Cartoon chunky mailbox, bright blue body, red flag raised, small glass window, sturdy post, isolated on sunny background",
+  "trellis_prompt": "cartoon chunky mailbox painted metal flag",
+  "build_notes": "Model the main box as a rectangular prism. Add a hinged flap using a thinner box rotated on a cylinder axle. Create a flag from a thin box attached to a vertical cylinder. Build a cylindrical post from a tall cylinder. Add a small glass window as a thin box on the front. Keep all parts blocky.",
+  "created": "2026-12-22T22:59:01Z",
+  "attempts": 0
+}

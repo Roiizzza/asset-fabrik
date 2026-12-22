@@ -1,0 +1,46 @@
+{
+  "id": "medieval-iron-shovel",
+  "name": "Medieval Iron Shovel",
+  "category": "tools",
+  "style": "medieval",
+  "description": "Ein robustes Eisenschaufelblatt an einem hölzernen Stiel, genietet und funktional.",
+  "tags": [
+    "shovel",
+    "tool",
+    "medieval",
+    "iron"
+  ],
+  "poly_budget": 5000,
+  "size_m": [
+    0.3,
+    0.1,
+    1.6
+  ],
+  "materials": [
+    {
+      "name": "iron",
+      "color": "#5a5a5a",
+      "roughness": 0.5,
+      "metallic": 0.9,
+      "texture_prompt": "seamless tileable forged iron texture, top-down, hammer marks"
+    },
+    {
+      "name": "wood",
+      "color": "#8b5a2b",
+      "roughness": 0.7,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable aged oak wood grain texture, top-down"
+    },
+    {
+      "name": "rivet",
+      "color": "#333333",
+      "roughness": 0.3,
+      "metallic": 0.95
+    }
+  ],
+  "image_prompt": "Medieval iron shovel, broad rectangular blade with rivets, long wooden handle, weathered look, isolated on stone floor",
+  "trellis_prompt": "medieval iron shovel wooden handle riveted",
+  "build_notes": "Create the blade as a wide flat box with a slight taper. Add a reinforcing ridge using a thinner box along the center. Model the handle as a long cylinder. Attach 4 small cylinders as rivets through blade and handle junction. Add a small box at the handle end as a grip. Keep geometry low-poly and angular.",
+  "created": "2026-12-22T22:59:01Z",
+  "attempts": 0
+}

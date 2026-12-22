@@ -1,0 +1,40 @@
+{
+  "id": "cartoon-chunky-chocolate-bar",
+  "name": "Cartoon Chunky Chocolate Bar",
+  "category": "food",
+  "style": "cartoon chunky",
+  "description": "Eine massive Schokoladentafel mit sichtbaren Segmenten, verpackt in einer glänzenden Folie.",
+  "tags": [
+    "chocolate",
+    "bar",
+    "food",
+    "cartoon"
+  ],
+  "poly_budget": 3000,
+  "size_m": [
+    0.18,
+    0.09,
+    0.05
+  ],
+  "materials": [
+    {
+      "name": "chocolate",
+      "color": "#3b2414",
+      "roughness": 0.6,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable dark chocolate texture, top-down, subtle gloss"
+    },
+    {
+      "name": "foil",
+      "color": "#d4af37",
+      "roughness": 0.1,
+      "metallic": 0.95,
+      "texture_prompt": "seamless tileable gold foil wrapper texture, top-down, slight crinkle"
+    }
+  ],
+  "image_prompt": "Cartoon chunky chocolate bar, segmented squares, shiny gold foil wrapper partially peeled, isolated on pastel background",
+  "trellis_prompt": "cartoon chunky chocolate bar segmented foil",
+  "build_notes": "Create a base box for the bar. Subdivide the top face into a 3x6 grid of smaller boxes to form segments. Add a thin box around the sides for the foil wrapper. Model a peeled corner using a tapered box. Keep all edges sharp for chunky look.",
+  "created": "2026-12-22T22:59:01Z",
+  "attempts": 0
+}

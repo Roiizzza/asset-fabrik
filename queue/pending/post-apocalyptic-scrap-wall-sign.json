@@ -1,0 +1,46 @@
+{
+  "id": "post-apocalyptic-scrap-wall-sign",
+  "name": "Post-Apocalyptic Scrap Wall Sign",
+  "category": "decoration",
+  "style": "post-apocalyptic",
+  "description": "Ein grob zusammen geschweißtes Wandschild aus Metallplatten, Rost und roter Warnfarbe.",
+  "tags": [
+    "sign",
+    "scrap",
+    "post-apocalyptic",
+    "decoration"
+  ],
+  "poly_budget": 4000,
+  "size_m": [
+    0.6,
+    0.05,
+    0.4
+  ],
+  "materials": [
+    {
+      "name": "rusted_metal",
+      "color": "#8b4513",
+      "roughness": 0.85,
+      "metallic": 0.6,
+      "texture_prompt": "seamless tileable rusted steel texture, top-down, orange-brown patina"
+    },
+    {
+      "name": "paint_red",
+      "color": "#c0392b",
+      "roughness": 0.5,
+      "metallic": 0,
+      "texture_prompt": "seamless tileable faded red paint texture, top-down, chipped edges"
+    },
+    {
+      "name": "glass",
+      "color": "#ffffff",
+      "roughness": 0.05,
+      "metallic": 0
+    }
+  ],
+  "image_prompt": "Post-apocalyptic scrap wall sign, welded metal plates with rust, red warning text, small cracked glass pane, isolated on gray background",
+  "trellis_prompt": "post-apocalyptic scrap wall sign rusted metal",
+  "build_notes": "Build a rectangular frame from four thick boxes. Fill the frame with a larger flat box as the sign face. Add three smaller boxes welded as reinforcement ribs. Model a cracked glass pane as a thin box with a boolean cut. Apply rust material to frame and ribs, red paint to sign face, glass to pane.",
+  "created": "2026-12-22T22:59:01Z",
+  "attempts": 0
+}
