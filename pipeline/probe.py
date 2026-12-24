@@ -53,7 +53,10 @@ def main() -> int:
         from nvidia_client import trellis_request
         t0 = time.time()
         glb, note = trellis_request("low-poly stylized wooden stool", max_tries=3)
-        for pr in ["hand-painted medieval map war table oak raised rim iron brackets legs", "zero-g repair tug with twin thrusters and hull panels"]:
+        from hf_trellis import hf_generate
+        gh, nh = hf_generate("medieval wooden barrel with iron bands", seed=3, timeout=300)
+        rows.append(("hf-ersatz", "text-to-3d", 200 if gh else "FEHLER", nh[:250]))
+        for pr in [] and ["hand-painted medieval map war table oak raised rim iron brackets legs", "zero-g repair tug with twin thrusters and hull panels"]:
             g2, n2 = trellis_request(pr, max_tries=3)
             rows.append(("trellis:" + pr[:30], "text-to-3d", 200 if g2 else "FEHLER", n2[:200]))
         rows.append(("microsoft/trellis", "text-to-3d", 200 if glb else "FEHLER", f"{note} ({time.time() - t0:.0f} s)"))

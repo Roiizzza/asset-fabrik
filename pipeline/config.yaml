@@ -29,6 +29,10 @@ trellis:
   # Qualitaet kommt aus: Prompts, die eine Vision-KI aus dem Konzeptbild ableitet (Form, Material, Farbe),
   # mehreren Kandidaten (andere Prompts/Seeds/CFG), Auswahl durch die Pruefer-KI und Prompt-Korrektur.
   enabled: true
+  hf:                         # Ersatzweg, wenn NVIDIA ausfaellt (oeffentliche HF-Spaces, Reihenfolge = Prioritaet)
+    enabled: true
+    steps: 12
+    spaces: [RihemXX/TRELLIS_TextTo3D, souging/TRELLIS_TextTo3D, PUM4CH3N/TRELLIS_TextTo3D]
   url: https://ai.api.nvidia.com/v1/genai/microsoft/trellis
   status_url: https://api.nvcf.nvidia.com/v2/nvcf/pexec/status
   mode: text

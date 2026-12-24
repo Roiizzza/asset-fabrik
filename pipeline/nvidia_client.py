@@ -319,10 +319,39 @@ def _trellis_parse(r) -> tuple[bytes | None, str]:
     return glb, f"GLB erhalten ({len(glb)} Bytes)"
 
 
+_nv_fails = 0
+
+
 def generate_trellis(prompt: str, extra: dict | None = None, deadline: float | None = None,
                      max_tries: int | None = None) -> tuple[bytes | None, str]:
+    global _nv_fails
+    hf_on = bool((_conf["trellis"].get("hf") or {}).get("enabled")) and not MOCK
+    if hf_on and _nv_fails >= 2:
+        # NVIDIA faellt gerade aus: zuerst der HF-Ersatz, NVIDIA nur noch mit einem Versuch als Gegenprobe
+        from hf_trellis import hf_generate
+        glb, note = hf_generate(prompt, seed=random.randint(0, 2**31 - 1))
+        print(f"[nvidia_client] TRELLIS (HF-Ersatz): {note}", flush=True)
+        if glb:
+            return glb, note
+        glb, note2 = trellis_request(prompt, extra=extra, deadline=deadline, max_tries=1)
+        if glb:
+            _nv_fails = 0
+        print(f"[nvidia_client] TRELLIS: {note2}", flush=True)
+        return glb, note2
     glb, note = trellis_request(prompt, extra=extra, deadline=deadline, max_tries=max_tries)
     print(f"[nvidia_client] TRELLIS: {note}", flush=True)
+    if glb:
+        _nv_fails = 0
+        return glb, note
+    if note.startswith("FILTER") or note.startswith("FATAL"):
+        return glb, note
+    _nv_fails += 1
+    if hf_on:
+        from hf_trellis import hf_generate
+        g2, n2 = hf_generate(prompt, seed=random.randint(0, 2**31 - 1))
+        print(f"[nvidia_client] TRELLIS (HF-Ersatz): {n2}", flush=True)
+        if g2:
+            return g2, n2
     return glb, note
 
 
