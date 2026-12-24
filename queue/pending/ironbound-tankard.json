@@ -40,5 +40,5 @@
   "created": "2026-12-18T19:16:45Z",
   "attempts": 0,
   "theme": "medieval",
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
