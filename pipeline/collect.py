@@ -6,7 +6,7 @@ import shutil
 from collections import Counter
 from pathlib import Path
 
-from common import DOCS, ASSETS, CATALOG, QUEUE_FAILED, QUEUE_PENDING, cfg, now_iso, read_json, write_json
+from common import inbox_glbs, DOCS, ASSETS, CATALOG, QUEUE_FAILED, QUEUE_PENDING, cfg, now_iso, read_json, write_json
 
 COPY = ("model.glb", "model.fbx", "preview.webp", "concept.webp", "script.py", "meta.json")
 
@@ -51,6 +51,8 @@ def main() -> None:
         sid = st.get("id") or status_path.parent.name
         src = status_path.parent
         pending = QUEUE_PENDING / f"{sid}.json"
+        for f in inbox_glbs(sid):      # Rohmodelle sind verbraucht (ob Erfolg oder nicht)
+            f.unlink(missing_ok=True)
         if st.get("ok") and (src / "model.glb").exists():
             dst = ASSETS / sid
             shutil.rmtree(dst, ignore_errors=True)

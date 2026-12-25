@@ -190,3 +190,11 @@ def owner_slot(spec: dict, active: str, conf: dict | None = None) -> int:
         return by_theme[th]
     free = [s for s in act if s not in by_theme.values()] or act
     return free[worker_of(spec["id"], len(free))]
+
+
+INBOX = ROOT / "inbox"
+
+
+def inbox_glbs(spec_id: str) -> list[Path]:
+    """Vorgefertigte TRELLIS-Rohmodelle (z. B. aus dem Colab-Notebook): inbox/<id>__<n>.glb"""
+    return sorted(INBOX.glob(f"{spec_id}__*.glb"))

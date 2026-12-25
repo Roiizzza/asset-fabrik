@@ -23,7 +23,7 @@ from dataclasses import dataclass, field
 
 from PIL import Image, ImageStat
 
-from common import ASSETS, DOCS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, load_catalog, now_iso, read_json, write_json
+from common import ASSETS, DOCS, HEX_RE, PIPELINE, QUEUE_PENDING, cfg, inbox_glbs, load_catalog, now_iso, read_json, write_json
 import nvidia_client
 from nvidia_client import ApiError, BudgetExceeded, chat, extract_code, extract_json, generate_image, generate_trellis, soften_prompt, working_image_models
 from review import build_sheet, describe_concept, feedback_text, review_asset, _data_url
@@ -266,7 +266,18 @@ def trellis_build(cx: Ctx, spec: dict, prompt: str, extra: dict | None = None,
     Fehlertexte mit Praefix "INFRA" bedeuten: TRELLIS hat gar kein Modell geliefert (Dienst gestoert)."""
     t = cx.conf["trellis"]
     live.event("trixie", "erzeugt das 3D-Modell")
-    glb, note = generate_trellis(prompt[:77], extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
+    pre = inbox_glbs(spec["id"])
+    glb = None
+    if pre:                      # Colab-Ersatzweg: fertiges TRELLIS-Rohmodell aus inbox/ verwenden
+        k = cx.counter
+        if k >= len(pre):
+            return None, "inbox-Rohmodelle verbraucht"
+        glb, note = pre[k].read_bytes(), f"inbox: {pre[k].name}"
+        print(f"[{spec['id']}] TRELLIS-Rohmodell aus inbox/: {pre[k].name}", flush=True)
+        if glb[:4] != b"glTF":
+            glb, note = None, "FATAL: inbox-Datei ist keine GLB"
+    else:
+        glb, note = generate_trellis(prompt[:77], extra=extra, deadline=cx.trellis_deadline, max_tries=max_tries)
     for lvl in (1, 2):          # Inhaltsfilter: Prompt entschaerfen, dann auf das Grundobjekt kuerzen
         if glb or not note.startswith("FILTER"):
             break
