@@ -43,5 +43,5 @@
   "build_notes": "Bed is a long box. Two wheels: each a cylinder (hub) + torus (rim) + 8 thin boxes (spokes). Axle is a cylinder through hubs. Shafts are two long boxes extending forward. Side rails are boxes on bed edges. Tailgate is a box hinged at bottom. Cover frame: 4 arched boxes (two sides, two ribs). Tarp is a scaled box draped over frame. Iron bands: thin boxes wrapping wheels, bed corners, and axle mounts.",
   "created": "2026-12-18T19:40:46Z",
   "attempts": 0,
-  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 9 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
+  "last_error": "trellis: INFRA: TRELLIS lieferte kein Modell: nach 8 Versuchen kein Ergebnis: ReadTimeout: HTTPSConnectionPool(host='ai.api.nvidia.com', port=443): Read timed out. (read timeout=180)"
 }
